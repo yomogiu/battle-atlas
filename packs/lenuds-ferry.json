@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "id": "lenuds-ferry",
+  "name": "Lenud’s Ferry · The cavalry scattered again",
+  "campaign": "American Revolution",
+  "theater": "Southern campaign",
+  "start": "1780-05-06",
+  "date": "6 May 1780",
+  "place": "Santee River near Jamestown, SC",
+  "overview": [
+    "Some of the men who escaped Monck’s Corner reached the Santee River. Anthony Walton White brought more dragoons from Virginia and took command. Abraham Buford’s infantry approached the north bank as White moved south.",
+    "On May 6 White returned to the ferry with prisoners. His horsemen and Buford’s Virginians were close enough to see one another but separated by the Santee."
+  ],
+  "review": "The Trust and article give May 6. Marshall and Lossing link the action to Fort Moultrie’s surrender, often dated May 7. Check the article’s 350 Americans against who was actually south of the river, the 41 casualties against Lossing’s thirty and the precise sequence of boats arriving.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "The remnant under White at Lanneau’s Ferry in the closing days of Charleston."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Note on the cavalry, retaking prisoners, Washington and Jamieson in the river and Major Call’s escape."
+    ],
+    [
+      "Wikipedia · Battle of Lenud's Ferry",
+      "https://en.wikipedia.org/wiki/Battle_of_Lenud%27s_Ferry",
+      "White’s arrival, his patrol south of the Santee, the British prisoners, force estimates and Tarleton’s account of the crossing."
+    ],
+    [
+      "American Battlefield Trust · Lenud’s Ferry",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/lenuds-ferry",
+      "Identifies the 1st and 3rd dragoons, 3rd Virginia Detachment, Ball’s plantation, the banks of the river, 150 dragoons and eighteen prisoners."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800506,
+    "woods": [
+      [
+        -44,
+        17,
+        19,
+        10,
+        30
+      ],
+      [
+        37,
+        -20,
+        18,
+        11,
+        24
+      ],
+      [
+        41,
+        24,
+        16,
+        10,
+        26
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.1,
+          -70.6
+        ],
+        [
+          -30,
+          -22
+        ],
+        [
+          0,
+          -4
+        ]
+      ],
+      [
+        3,
+        [
+          0,
+          9
+        ],
+        [
+          26,
+          31
+        ],
+        [
+          49,
+          38
+        ]
+      ],
+      [
+        3,
+        [
+          -148.5,
+          109.7
+        ],
+        [
+          -8,
+          16
+        ],
+        [
+          2,
+          10
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        12,
+        [
+          -148.3,
+          -30.3
+        ],
+        [
+          -22,
+          -2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          42,
+          2
+        ],
+        [
+          148.3,
+          39.1
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        28,
+        34,
+        2
+      ],
+      [
+        3,
+        10,
+        1
+      ]
+    ]
+  },
+  "places": {
+    "Santee River": [
+      27,
+      2
+    ],
+    "Ball’s plantation": [
+      30,
+      33
+    ],
+    "Lenud’s Ferry": [
+      0,
+      1
+    ],
+    "South landing": [
+      -3,
+      11
+    ],
+    "North road": [
+      -31,
+      -25
+    ]
+  },
+  "sides": [
+    {
+      "name": "White and Buford",
+      "label": "American",
+      "units": [
+        {
+          "id": "whi",
+          "name": "White · 1st Continental Light Dragoons",
+          "short": "White",
+          "kind": "Continental horse",
+          "note": "Lieutenant Colonel Anthony Walton White took command of the reassembled cavalry. The movement south includes only men who crossed with White.",
+          "at": [
+            -11,
+            -18
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of North road"
+        },
+        {
+          "id": "was",
+          "name": "Washington · 3rd Continental Light Dragoons",
+          "short": "Washington",
+          "kind": "Continental horse",
+          "note": "Lieutenant Colonel William Washington brought survivors from Monck’s Corner. He escaped across the Santee with other officers.",
+          "at": [
+            -23,
+            -22
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of North road"
+        },
+        {
+          "id": "cal",
+          "name": "Call and Jamieson · Detached riders",
+          "short": "Call and Jamieson",
+          "kind": "Continental horse",
+          "note": "Lossing distinguishes Major Call’s escape by land from Jamieson’s crossing by water. This marker follows Call after the force divides.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Major Call",
+              "Mounted party",
+              -2.1,
+              0.0
+            ],
+            [
+              "Jamieson",
+              "Cavalry officer",
+              2.1,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "buf",
+          "name": "Buford · 3rd Virginia Detachment",
+          "short": "Buford",
+          "kind": "Continental infantry",
+          "note": "Colonel Abraham Buford remained north of the Santee. The Trust places an artillery company with his Virginians. He would face Tarleton at Waxhaws.",
+          "at": [
+            -54,
+            -32
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "3rd Virginia Detachment",
+              "Continental infantry",
+              -2.1,
+              0.0
+            ],
+            [
+              "Artillery company",
+              "Continental infantry",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "West of North road",
+          "separate": true
+        }
+      ]
+    },
+    {
+      "name": "Tarleton’s mounted party",
+      "label": "British and Loyalist",
+      "units": [
+        {
+          "id": "tar",
+          "name": "Tarleton · British Legion",
+          "short": "Tarleton",
+          "kind": "Legion dragoons",
+          "note": "Lieutenant Colonel Banastre Tarleton led about 150 mounted men as part of the wider operations of Cornwallis east of the Cooper.",
+          "people": 150,
+          "estimate": true,
+          "at": [
+            -43,
+            37
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "Southwest of South landing",
+          "icon": "rider"
+        },
+        {
+          "id": "pri",
+          "name": "Ball’s plantation · British detachment",
+          "short": "Ball’s plantation",
+          "kind": "British patrol",
+          "note": "White’s party took eighteen men in the earlier encounter. Their parent unit is uncertain. They were prisoners at the ferry.",
+          "people": 18,
+          "estimate": true,
+          "at": [
+            30,
+            33
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Ball’s plantation",
+          "separate": true
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "5–6 May",
+      "title": "South of the Santee",
+      "focus": "Ball’s plantation",
+      "caption": "White crosses the Santee with the mounted men and takes eighteen prisoners. Buford’s infantry approach along the north bank. Tarleton is patrolling farther south.",
+      "why": "The lower portion of the diagram condenses the distance to the earlier encounter. The prisoners move with White until the fighting at the ferry.",
+      "watch": {
+        "whi": "Leads the patrol",
+        "buf": "Stays north of the river"
+      },
+      "paths": {
+        "whi": [
+          [
+            0.0,
+            -11,
+            -18
+          ],
+          [
+            0.47,
+            0,
+            2
+          ],
+          [
+            0.93,
+            24,
+            28
+          ]
+        ],
+        "was": [
+          [
+            0.0,
+            -23,
+            -22
+          ],
+          [
+            0.47,
+            1,
+            2
+          ],
+          [
+            0.93,
+            14,
+            32
+          ]
+        ]
+      },
+      "move": {
+        "buf": [
+          -30,
+          -25
+        ],
+        "tar": [
+          -26,
+          30
+        ]
+      },
+      "enter": {
+        "cal": [
+          35,
+          24
+        ]
+      },
+      "locations": {
+        "buf": "North road",
+        "tar": "Southwest of South landing",
+        "cal": "Northeast of Ball’s plantation",
+        "whi": "Northwest of Ball’s plantation",
+        "was": "West of Ball’s plantation"
+      }
+    },
+    {
+      "time": "6 May",
+      "title": "The march back",
+      "focus": "Lenud’s Ferry",
+      "caption": "White brings the cavalry and prisoners back to the south bank. The party stops to await boats. Tarleton learns of its movement from a local Loyalist and rides for the ferry.",
+      "why": "Buford’s column arrives on the opposite bank. It cannot simply join White by marching down the road.",
+      "watch": {
+        "whi": "Waits by the river",
+        "tar": "Turns toward the ferry"
+      },
+      "move": {
+        "whi": [
+          -3,
+          11
+        ],
+        "was": [
+          8,
+          12
+        ],
+        "cal": [
+          18,
+          17
+        ],
+        "pri": [
+          6,
+          19
+        ],
+        "buf": [
+          -9,
+          -13
+        ],
+        "tar": [
+          -20,
+          23
+        ]
+      },
+      "locations": {
+        "whi": "South landing",
+        "was": "East of South landing",
+        "cal": "Southwest of Santee River",
+        "pri": "Southeast of South landing",
+        "buf": "Northwest of Lenud’s Ferry",
+        "tar": "Southwest of South landing"
+      }
+    },
+    {
+      "time": "About 3 pm",
+      "title": "The cavalry break up",
+      "focus": "South landing",
+      "caption": "Tarleton’s dragoons reach the landing. The prisoners are freed. Some riders get away by land. White and Washington join men trying to swim the river.",
+      "why": "The accounts agree that many horses are left behind. They differ on the number of men killed, wounded or captured.",
+      "watch": {
+        "tar": "Reaches the landing",
+        "was": "Escapes by water"
+      },
+      "move": {
+        "tar": [
+          -8,
+          16
+        ],
+        "pri": [
+          -1,
+          20
+        ],
+        "cal": [
+          36,
+          23
+        ],
+        "whi": [
+          -8,
+          -9
+        ],
+        "was": [
+          13,
+          -9
+        ],
+        "buf": [
+          1,
+          -12
+        ]
+      },
+      "locations": {
+        "tar": "Southwest of South landing",
+        "pri": "South of South landing",
+        "cal": "Northeast of Ball’s plantation",
+        "whi": "Northwest of Lenud’s Ferry",
+        "was": "Northeast of Lenud’s Ferry",
+        "buf": "North of Lenud’s Ferry"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "Rebuilding the regiments",
+      "focus": "North road",
+      "caption": "Surviving officers leave for North Carolina to rebuild their regiments. Tarleton retains the horses and the British patrol. Charleston surrenders six days later.",
+      "why": "The third Virginia detachment remains in the field. Its subsequent retreat carries the story from the Lowcountry into the Waxhaws.",
+      "watch": {
+        "whi": "Heads north",
+        "buf": "Keeps the infantry together"
+      },
+      "exit": [
+        "cal"
+      ],
+      "move": {
+        "whi": [
+          -30,
+          -22
+        ],
+        "was": [
+          -16,
+          -33
+        ],
+        "buf": [
+          -35,
+          -13
+        ],
+        "tar": [
+          -17,
+          24
+        ],
+        "pri": [
+          -5,
+          29
+        ]
+      },
+      "locations": {
+        "whi": "North road",
+        "was": "Northeast of North road",
+        "buf": "South of North road",
+        "tar": "Southwest of South landing",
+        "pri": "South of South landing"
+      }
+    }
+  ],
+  "related": [
+    "moncks-corner",
+    "waxhaws"
+  ],
+  "fitScenes": true
+}

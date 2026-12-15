@@ -2,6 +2,7 @@
 // All runtime objects are derived here, so a scene only describes what changes.
 const BattleKit=(()=>{
  const limit=512*1024;
+ const isVessel=icon=>icon==='ship'||icon==='boat';
  function check(test,error){if(!test)throw Error(error)}
  function str(value,path,cap=800){
    check(typeof value==='string'&&value.trim()&&value.length<=cap&&!/[<\u0000]/.test(value),path+' needs plain text (1–'+cap+' characters).');return value
@@ -83,11 +84,22 @@ const BattleKit=(()=>{
    const data=typeof input==='string'?input:JSON.stringify(input);
    check(data?.length<=limit&&new TextEncoder().encode(data).length<=limit,'Choose a JSON file under 512 KB.');
    const pack=JSON.parse(data);
-   obj(pack,'Battle','version id name campaign date place overview accuracy sources terrain places sides scenes view bounds phoneSpan symbols strengthAt review start');
+   obj(pack,'Battle','version id name campaign date place overview accuracy sources terrain places sides scenes view bounds phoneSpan symbols strengthAt fleetAt theater review start related fitScenes');
+   if('fitScenes' in pack)check(typeof pack.fitScenes==='boolean','fitScenes must be true or false.');
+   if('theater' in pack)str(pack.theater,'Theater',60);
+   if('fleetAt' in pack)str(pack.fleetAt,'Fleet reference',90);
    if('review' in pack)str(pack.review,'review');
    if('start' in pack)check(/^\d{4}-\d{2}-\d{2}$/.test(str(pack.start,'start',10))&&Number.isFinite(Date.parse(pack.start))&&new Date(pack.start).toISOString().startsWith(pack.start),'Use YYYY-MM-DD for start.');
    if('strengthAt' in pack)str(pack.strengthAt,'Strength reference',90);
    check(pack.version===1,'Expected Battle Atlas version 1.');slug(pack.id);
+   if(pack.related!==undefined){
+     const otherIds=new Set([pack.id]);
+     for(const id of list(pack.related,'related',1,12)){
+       slug(id,'Related study');
+       check(!otherIds.has(id),'Related studies must have distinct IDs and exclude this battle.');
+       otherIds.add(id)
+     }
+   }
    for(const k of ['name','campaign','date','place'])str(pack[k],k,90);
    str(pack.accuracy,'accuracy');
    const overview=typeof pack.overview==='string'?[pack.overview]:pack.overview;
@@ -112,12 +124,13 @@ const BattleKit=(()=>{
    const ids=new Map(),current=new Map(),location=new Map();
    let figureCount=0;
    const sides=list(pack.sides,'sides',2).map((side,index)=>{
-     obj(side,'side','name label flag units people estimate');verifyPeople(side,'Side '+(index+1));str(side.name,'Side name',60);
+     obj(side,'side','name label flag units people estimate vessels');verifyPeople(side,'Side '+(index+1));str(side.name,'Side name',60);
+     if('vessels' in side)count(side.vessels,'Vessels',1,99999);
      const label=str(side.label??side.name,'Side label',60);
      const flag=side.flag??(index?'red':'blue');
      check(['blue','red','france','eagle','paris','king','guards','none'].includes(flag),'Unknown flag style.');
      const units=list(side.units,side.name+' units',1,50).map(u=>{
-       obj(u,'unit','id name short kind strength note icon at location columns rows children lift label people estimate separate');
+       obj(u,'unit','id name short kind strength note icon at location columns rows children roster lift label people estimate separate');
        verifyPeople(u,u.id||'Unit');
        if('separate' in u)check(typeof u.separate==='boolean',u.id+' separate must be true or false.');
        if(u.people!=null&&side.people!=null&&!u.separate)check(u.people<=side.people,u.id+' exceeds its side total. Check the reference strength or mark the unit separate.');
@@ -125,21 +138,28 @@ const BattleKit=(()=>{
        for(const f of ['short','kind','strength','location','label'])if(f in u)str(u[f],id+' '+f,100);
        if('note' in u)str(u.note,id+' note');
        const icon=u.icon??(index?'swiss':'guard');
-       check(['citizen','swiss','guard','prussian','veteran','officer','ship'].includes(icon),id+' has an unknown icon.');
+       check(isVessel(icon)||['citizen','swiss','guard','prussian','veteran','officer','rider'].includes(icon),id+' has an unknown icon.');
        if('lift' in u)num(u.lift,id+' lift',0,22);
        if(u.children!==undefined)for(let c of list(u.children,id+' children',1,18)){
          list(c,id+' child',4);str(c[0],id+' child name',80);str(c[1],id+' child type',90);point(c.slice(2),id+' child offset')
        }
-       const columns=count(u.columns??(icon==='ship'?1:8),id+' columns',1,20),rows=count(u.rows??(icon==='ship'?1:3),id+' rows',1,12);
-       if(icon==='ship')check(rows===1&&columns===1,'Use one ship per marker or child.');
+       // Some returns give names without positions. These entries are searchable
+       // within the formation and never contribute markers or extra headcounts.
+       if(u.roster!==undefined)for(const entry of list(u.roster,id+' roster',1,100)){
+         list(entry,id+' roster entry',2);
+         str(entry[0],id+' roster name',90);str(entry[1],id+' roster role',120)
+       }
+       const columns=count(u.columns??(isVessel(icon)?1:icon==='rider'?2:8),id+' columns',1,20),rows=count(u.rows??(isVessel(icon)||icon==='rider'?1:3),id+' rows',1,12);
+       if(isVessel(icon))check(rows===1&&columns===1,'Use one ship or boat per marker or child.');
        figureCount+=rows*columns*(u.children?.length||1);
        if(u.at!=null)current.set(id,resolve(u.at,id+' start'));
        location.set(id,u.location??(typeof u.at==='string'?u.at:null));
        const unit={kind:'Formation',strength:'Unknown',note:side.name,...u,icon,columns,rows,pos:[],locations:[],side:index};
        ids.set(id,unit);return unit
      });
-     return {name:side.name,label,flag,people:side.people,estimate:side.estimate,units}
+     return {name:side.name,label,flag,people:side.people,estimate:side.estimate,vessels:side.vessels,units}
    });
+   check(pack.fleetAt?sides.every(s=>s.vessels):sides.every(s=>!s.vessels),'Supply vessel counts for both sides and describe the comparison in fleetAt.');
    check(figureCount<=3500,'Reduce the number of representative figures.');
    const symbols=list(pack.symbols??[],'symbols',0,40);
    symbols.forEach(v=>{tuple(v,'symbol',5);count(v[0],'symbol side',0,1)});
@@ -227,8 +247,8 @@ const BattleKit=(()=>{
      return scene
    }
    return {id:pack.id,name:pack.name,campaign:pack.campaign,place:pack.place,date:pack.date,accuracy:pack.accuracy,
-     sources:pack.sources,strengthAt:pack.strengthAt,overview,pack:JSON.parse(data),sides,places,view,bounds,phoneSpan:pack.phoneSpan??150,
+     sources:pack.sources,strengthAt:pack.strengthAt,fleetAt:pack.fleetAt,overview,pack:JSON.parse(data),sides,places,view,bounds,phoneSpan:pack.phoneSpan??150,
      symbols,story,stages:story.map(s=>[s.time,s.title,s.cues[0][1]]),build,actors:fieldActors}
  }
- return Object.freeze({compile,limit,slug,headcount})
+ return Object.freeze({compile,limit,slug,headcount,isVessel})
 })();

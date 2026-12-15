@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "id": "belle-poule-arethusa",
+  "name": "Belle Poule and Arethusa",
+  "campaign": "American Revolution",
+  "theater": "European waters",
+  "start": "1778-06-17",
+  "date": "17–18 June 1778",
+  "place": "Western approaches to the Channel",
+  "overview": [
+    "The French alliance with the United States brought the fleets based at Brest and Portsmouth into the war. In June, Augustus Keppel was cruising with orders to watch the French. His ships encountered a small French scouting group.",
+    "The two governments had yet to make a formal declaration of war. The encounter became a public symbol in both countries and led into the much larger meeting off Ushant in July."
+  ],
+  "review": "The Arethusa history places the sighting south of the Lizard. Hannay says west. Check which ship overtook Licorne and when she surrendered. Hannay names Hector. The action article names Milford and America. The display follows the latter and uses the July list to identify captains. The same article says Hirondelle escaped in its narrative but counts her as captured in its aftermath. Coureur is the second capture shown here.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter IV, Keppel’s June sailing, the encounter between the frigates and the French government’s dating of hostilities."
+    ],
+    [
+      "Wikipedia · Action of 17 June 1778",
+      "https://en.wikipedia.org/wiki/Action_of_17_June_1778",
+      "Separate encounters involving Licorne and Coureur, the escape of Hirondelle and the condition of the two frigates."
+    ],
+    [
+      "Wikipedia · Battle of Ushant (1778)",
+      "https://en.wikipedia.org/wiki/Battle_of_Ushant_(1778)",
+      "July fleet list for the British captains and the campaign that followed."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "Account of Keppel leaving Plymouth in June. Names La Clocheterie and Samuel Marshall, places the sighting west of the Lizard and identifies Hector in the chase of Licorne."
+    ],
+    [
+      "Wikipedia · HMS Arethusa (1759)",
+      "https://en.wikipedia.org/wiki/HMS_Arethusa_(1759)",
+      "Date, four French vessels on reconnaissance and a reported position 23 miles south of the Lizard. This bearing differs from Hannay’s."
+    ],
+    [
+      "Wikipedia · HMS America (1777)",
+      "https://en.wikipedia.org/wiki/HMS_America_(1777)",
+      "The list of commanders assigns Lord Longford to America from 1777 to 1779. It does not resolve which ship first caught Licorne."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17780617,
+    "sea": true,
+    "islands": [
+      [
+        55,
+        57,
+        52,
+        24
+      ],
+      [
+        -36,
+        -65,
+        45,
+        22
+      ]
+    ]
+  },
+  "places": {
+    "Channel approaches": [
+      -4,
+      -8
+    ],
+    "Frigates": [
+      15,
+      8
+    ],
+    "Coastal waters": [
+      39,
+      23
+    ],
+    "Keppel’s fleet bearing": [
+      -47,
+      -26
+    ]
+  },
+  "sides": [
+    {
+      "name": "French scouting vessels",
+      "label": "French",
+      "units": [
+        {
+          "id": "bel",
+          "name": "Belle Poule · Jean Isaac Chadeau de la Clocheterie",
+          "short": "Belle Poule",
+          "kind": "French frigate",
+          "note": "The French lieutenant declined to accompany the British ships to their admiral. Wounded during the encounter, he brought his ship toward shore.",
+          "at": [
+            18,
+            7
+          ],
+          "icon": "ship",
+          "location": "Frigates"
+        },
+        {
+          "id": "lic",
+          "name": "Licorne · French frigate",
+          "short": "Licorne",
+          "kind": "French scouting group",
+          "note": "Licorne came under the control of two British ships. A later attempt to get clear failed.",
+          "at": [
+            1,
+            -5
+          ],
+          "icon": "ship",
+          "location": "Channel approaches"
+        },
+        {
+          "id": "cou",
+          "name": "Coureur · French cutter",
+          "short": "Coureur",
+          "kind": "French scouting group",
+          "note": "The cutter accompanied Belle Poule but became separated in the encounter with Alert.",
+          "at": [
+            12,
+            21
+          ],
+          "icon": "ship",
+          "location": "South of Frigates"
+        },
+        {
+          "id": "hir",
+          "name": "Hirondelle · French scout",
+          "short": "Hirondelle",
+          "kind": "French scouting group",
+          "note": "Hirondelle escaped the pursuit. Her course is illustrative.",
+          "at": [
+            35,
+            1
+          ],
+          "icon": "ship",
+          "location": "East of Frigates"
+        }
+      ]
+    },
+    {
+      "name": "Ships detached by Augustus Keppel",
+      "label": "British",
+      "units": [
+        {
+          "id": "are",
+          "name": "Arethusa · Samuel Marshall",
+          "short": "Arethusa",
+          "kind": "British frigate",
+          "note": "HMS Arethusa met Belle Poule. Other British ships later assisted her return.",
+          "at": [
+            -26,
+            -10
+          ],
+          "icon": "ship",
+          "location": "West of Channel approaches"
+        },
+        {
+          "id": "ale",
+          "name": "Alert · William George Fairfax",
+          "short": "Alert",
+          "kind": "British cutter",
+          "note": "HMS Alert followed the French cutter. Fairfax also appears with Alert in the July list.",
+          "at": [
+            -38,
+            2
+          ],
+          "icon": "ship",
+          "location": "South of Keppel’s fleet bearing"
+        },
+        {
+          "id": "mil",
+          "name": "Milford · William Burnaby",
+          "short": "Milford",
+          "kind": "British frigate",
+          "note": "The action article has Milford and America overtake Licorne. Hannay names Hector. The ships could have reached her at different stages. Burnaby’s assignment comes from the July list.",
+          "at": [
+            -19,
+            -21
+          ],
+          "icon": "ship",
+          "location": "Northwest of Channel approaches"
+        },
+        {
+          "id": "ame",
+          "name": "America · Lord Longford",
+          "short": "America",
+          "kind": "British ship of the line",
+          "note": "HMS America held Licorne after the latter attempted to escape. Keppel’s main fleet lies outside the chart.",
+          "at": [
+            -42,
+            -26
+          ],
+          "icon": "ship",
+          "location": "Keppel’s fleet bearing",
+          "roster": [
+            [
+              "HMS Hector · Possible participant",
+              "Hannay places her in the chase of Licorne. Sir John Hamilton commands Hector in the July list."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "17 Jun",
+      "title": "Four French ships sighted",
+      "focus": "Channel approaches",
+      "caption": "Keppel sends ships to bring the scouts to his flagship. The French vessels separate. Hirondelle escapes while Licorne is overtaken.",
+      "why": "The frigates have sighted the British fleet before their governments have openly declared war. Each captain has to decide how to react.",
+      "watch": {
+        "mil": "Follows Licorne",
+        "hir": "Sails clear"
+      },
+      "move": {
+        "hir": [
+          56,
+          20
+        ],
+        "lic": [
+          8,
+          -7
+        ],
+        "mil": [
+          0,
+          -15
+        ],
+        "ame": [
+          -18,
+          -14
+        ],
+        "are": [
+          -5,
+          2
+        ],
+        "ale": [
+          -14,
+          11
+        ]
+      },
+      "locations": {
+        "hir": "East of Coastal waters",
+        "lic": "East of Channel approaches",
+        "mil": "Northeast of Channel approaches",
+        "ame": "Northwest of Channel approaches",
+        "are": "South of Channel approaches",
+        "ale": "Southwest of Channel approaches"
+      }
+    },
+    {
+      "time": "Evening",
+      "title": "An order refused",
+      "focus": "Frigates",
+      "caption": "La Clocheterie refuses to follow Arethusa back to the British fleet. The two frigates begin a prolonged encounter. Alert follows Coureur.",
+      "why": "What might have been a meeting between patrols becomes a fight between several pairs of ships.",
+      "watch": {
+        "bel": "Continues toward France",
+        "are": "Keeps up"
+      },
+      "exit": [
+        "hir"
+      ],
+      "move": {
+        "bel": [
+          25,
+          11
+        ],
+        "are": [
+          16,
+          7
+        ],
+        "cou": [
+          8,
+          28
+        ],
+        "ale": [
+          0,
+          22
+        ],
+        "ame": [
+          -7,
+          -9
+        ]
+      },
+      "locations": {
+        "bel": "East of Frigates",
+        "are": "Frigates",
+        "cou": "South of Frigates",
+        "ale": "Southwest of Frigates",
+        "ame": "Channel approaches"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "Closer to the French coast",
+      "focus": "Coastal waters",
+      "caption": "The wind dies away. Belle Poule makes slow progress toward the French shore. Coureur is taken by Alert and Arethusa needs assistance.",
+      "why": "The better-known frigate action ends without either frigate being captured. The outcome for the smaller vessels differs.",
+      "watch": {
+        "bel": "Makes for the coast",
+        "ale": "Takes Coureur"
+      },
+      "move": {
+        "bel": [
+          40,
+          24
+        ],
+        "are": [
+          24,
+          20
+        ],
+        "cou": [
+          9,
+          27
+        ],
+        "ale": [
+          2,
+          26
+        ],
+        "lic": [
+          1,
+          -4
+        ]
+      },
+      "locations": {
+        "bel": "Coastal waters",
+        "are": "Southeast of Frigates",
+        "cou": "South of Frigates",
+        "ale": "Southwest of Frigates",
+        "lic": "Southeast of Channel approaches"
+      }
+    },
+    {
+      "time": "18 Jun",
+      "title": "A widening war at sea",
+      "focus": "Keppel’s fleet bearing",
+      "caption": "Licorne’s attempt to get away fails. The British return with two captures. A month later the main fleets will meet off Ushant.",
+      "why": "Mahan notes that France subsequently treated the June encounter as the opening of hostilities with Britain.",
+      "watch": {
+        "ame": "Retains Licorne",
+        "are": "Returns to the fleet"
+      },
+      "exit": [
+        "cou",
+        "lic"
+      ],
+      "move": {
+        "bel": [
+          46,
+          30
+        ],
+        "ale": [
+          -13,
+          13
+        ],
+        "mil": [
+          -38,
+          -23
+        ],
+        "ame": [
+          -24,
+          -20
+        ]
+      },
+      "paths": {
+        "are": [
+          [
+            0.0,
+            24,
+            20
+          ],
+          [
+            0.47,
+            1,
+            7
+          ],
+          [
+            0.93,
+            -30,
+            -9
+          ]
+        ]
+      },
+      "locations": {
+        "bel": "Southeast of Coastal waters",
+        "ale": "Southwest of Channel approaches",
+        "mil": "East of Keppel’s fleet bearing",
+        "ame": "Northwest of Channel approaches",
+        "are": "Southeast of Keppel’s fleet bearing"
+      }
+    }
+  ],
+  "related": [
+    "ushant"
+  ],
+  "fitScenes": true
+}

@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "id": "beaufort",
+  "name": "Beaufort · The encounter at Gray’s Hill",
+  "campaign": "American Revolution",
+  "theater": "Southern campaign",
+  "start": "1779-02-03",
+  "date": "3 February 1779",
+  "place": "Port Royal Island, SC",
+  "overview": [
+    "With Savannah in British hands, Augustine Prévost sent a small force by sea to Port Royal Island. The garrison abandoned Fort Lyttelton as the ships approached. Benjamin Lincoln sent William Moultrie south to hold Beaufort.",
+    "The opponents came onto the island by different routes. Moultrie crossed from the mainland by ferry. The British landed on the western shore. They met inland at Gray’s Hill on February 3."
+  ],
+  "review": "Marshall and Lossing spell the British commander’s name Gardiner. The modern article gives William Gardner. Lossing has about two hundred men with Moultrie against the article’s 300 militia and twenty regulars. Verify the two British regimental detachments and how many of the men overtaken in the pursuit were held.",
+  "accuracy": "The island outline is simplified. The boat marker shows the approach by sea. The road and both landings are approximate. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "Major Gardiner and the Port Royal expedition following Prévost’s arrival. Supports about two hundred men and their retreat."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "p. 759, dates the encounter, describes Moultrie’s militia, the escape by boat and the return to Lincoln."
+    ],
+    [
+      "Wikipedia · Battle of Beaufort",
+      "https://en.wikipedia.org/wiki/Battle_of_Beaufort",
+      "Names the two British regiments, DeTreville, the artillery company leaders and the two arrivals. Identifies the ferry, landing site, hill and differing prisoner counts."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17790203,
+    "woods": [
+      [
+        -4,
+        -12,
+        18,
+        7,
+        27
+      ],
+      [
+        5,
+        24,
+        19,
+        10,
+        27
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          1,
+          -23
+        ],
+        [
+          0,
+          -6
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          33,
+          24
+        ]
+      ],
+      [
+        3,
+        [
+          -27,
+          0
+        ],
+        [
+          0,
+          -6
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        21,
+        11,
+        4
+      ],
+      [
+        -26,
+        1,
+        2
+      ]
+    ],
+    "walls": [
+      [
+        28,
+        20,
+        38,
+        20
+      ],
+      [
+        38,
+        20,
+        38,
+        28
+      ],
+      [
+        38,
+        28,
+        28,
+        28
+      ],
+      [
+        28,
+        28,
+        28,
+        20
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        7,
+        7,
+        43,
+        34
+      ],
+      [
+        6,
+        -53,
+        64,
+        23
+      ],
+      [
+        -77,
+        5,
+        21,
+        53
+      ],
+      [
+        64,
+        48,
+        20,
+        36
+      ]
+    ]
+  },
+  "places": {
+    "Beaufort": [
+      21,
+      12
+    ],
+    "Mainland ferry": [
+      1,
+      -31
+    ],
+    "Fort Lyttelton": [
+      33,
+      24
+    ],
+    "Deveaux plantation": [
+      -27,
+      0
+    ],
+    "Gray’s Hill": [
+      0,
+      -6
+    ],
+    "Western landing": [
+      -26,
+      4
+    ]
+  },
+  "sides": [
+    {
+      "name": "Moultrie’s detachment",
+      "label": "American",
+      "units": [
+        {
+          "id": "det",
+          "name": "DeTreville · Fort Lyttelton",
+          "short": "DeTreville",
+          "kind": "Continental garrison",
+          "note": "Captain John DeTreville commanded the company at the fort. He abandoned it on learning of the approaching force. Its later strength in the field is uncertain.",
+          "at": [
+            33,
+            24
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fort Lyttelton"
+        },
+        {
+          "id": "mou",
+          "name": "Moultrie · South Carolina force",
+          "short": "Moultrie",
+          "kind": "Brigade command",
+          "note": "Brigadier General William Moultrie came from the mainland at Lincoln’s direction. The modern account places a few Continentals alongside the militia.",
+          "at": [
+            -2,
+            -39
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "North of Mainland ferry"
+        },
+        {
+          "id": "mil",
+          "name": "Lowcountry · South Carolina militia",
+          "short": "Lowcountry",
+          "kind": "Local militia",
+          "note": "Militia from around Beaufort made up most of the force that marched out with Moultrie.",
+          "at": [
+            9,
+            -40
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Mainland ferry"
+        },
+        {
+          "id": "art",
+          "name": "Charleston · Two artillery companies",
+          "short": "Charleston",
+          "kind": "South Carolina artillery",
+          "note": "The modern account names two former members of Congress among the officers.",
+          "at": [
+            -14,
+            -39
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Edward Rutledge",
+              "Company commander",
+              -2.1,
+              0.0
+            ],
+            [
+              "Thomas Heyward Jr.",
+              "Company commander",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Northwest of Mainland ferry"
+        },
+        {
+          "id": "hor",
+          "name": "Light horse · Pursuing party",
+          "short": "Light horse",
+          "kind": "Mounted militia",
+          "note": "A small company of mounted militia followed Gardner toward the boats. It could not hold all the prisoners taken.",
+          "rows": 2,
+          "columns": 2,
+          "icon": "rider"
+        }
+      ]
+    },
+    {
+      "name": "Gardner’s expedition",
+      "label": "British",
+      "units": [
+        {
+          "id": "vig",
+          "name": "Vigilant · Escort and flotilla",
+          "short": "Vigilant",
+          "kind": "Royal Navy",
+          "note": "HMS Vigilant accompanied the smaller craft. The single vessel represents the seaborne approach. Its position does not imply presence at Gray’s Hill.",
+          "at": [
+            -45,
+            27
+          ],
+          "icon": "ship",
+          "location": "Southwest of Western landing"
+        },
+        {
+          "id": "gar",
+          "name": "Gardner · Infantry detachment",
+          "short": "Gardner",
+          "kind": "British infantry",
+          "note": "Major William Gardner, also recorded as Gardiner, brought detachments from two regiments. The detachment at the ferry came from this force.",
+          "people": 200,
+          "estimate": true,
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "16th Foot",
+              "Detachment",
+              -2.1,
+              0.0
+            ],
+            [
+              "60th Foot",
+              "Royal Americans",
+              2.1,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "fer",
+          "name": "Ferry party · Detached infantry",
+          "short": "Ferry party",
+          "kind": "British detachment",
+          "note": "A small party went toward the landing of the mainland ferry. It returned on encountering American troops.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "29 Jan",
+      "title": "The fort is abandoned",
+      "focus": "Fort Lyttelton",
+      "caption": "Vigilant and smaller vessels enter the waters near Port Royal Island. DeTreville leaves the small fort. Moultrie approaches the northern ferry.",
+      "why": "The British naval presence and the later landing are separate events. The Americans have time to bring militia onto the island.",
+      "watch": {
+        "det": "Withdraws from the fort",
+        "vig": "Accompanies the transports"
+      },
+      "move": {
+        "vig": [
+          -42,
+          6
+        ],
+        "det": [
+          21,
+          13
+        ],
+        "mou": [
+          2,
+          -32
+        ],
+        "mil": [
+          12,
+          -35
+        ],
+        "art": [
+          -10,
+          -34
+        ]
+      },
+      "locations": {
+        "vig": "West of Western landing",
+        "det": "Beaufort",
+        "mou": "Mainland ferry",
+        "mil": "East of Mainland ferry",
+        "art": "West of Mainland ferry"
+      }
+    },
+    {
+      "time": "1–2 Feb",
+      "title": "Two arrivals",
+      "focus": "Deveaux plantation",
+      "caption": "Moultrie crosses on February 1 and occupies Beaufort. The next day Gardner lands at the Deveaux plantation. His party sent toward the ferry encounters Americans and returns.",
+      "why": "The two columns are converging from different parts of the island. Gray’s Hill stands between the ferry and Beaufort.",
+      "watch": {
+        "gar": "Lands on the western shore",
+        "mou": "Reaches Beaufort"
+      },
+      "paths": {
+        "mou": [
+          [
+            0.0,
+            2,
+            -32
+          ],
+          [
+            0.47,
+            0,
+            -20
+          ],
+          [
+            0.93,
+            22,
+            11
+          ]
+        ],
+        "mil": [
+          [
+            0.0,
+            12,
+            -35
+          ],
+          [
+            0.47,
+            3,
+            -20
+          ],
+          [
+            0.93,
+            12,
+            18
+          ]
+        ],
+        "art": [
+          [
+            0.0,
+            -10,
+            -34
+          ],
+          [
+            0.47,
+            -2,
+            -21
+          ],
+          [
+            0.93,
+            31,
+            9
+          ]
+        ],
+        "fer": [
+          [
+            0.0,
+            -6,
+            -17
+          ],
+          [
+            0.93,
+            -17,
+            -9
+          ]
+        ]
+      },
+      "enter": {
+        "gar": [
+          -25,
+          0
+        ]
+      },
+      "exit": [
+        "det"
+      ],
+      "locations": {
+        "gar": "Deveaux plantation",
+        "mou": "Beaufort",
+        "mil": "Southwest of Beaufort",
+        "art": "East of Beaufort",
+        "fer": "Northeast of Deveaux plantation"
+      }
+    },
+    {
+      "time": "3 Feb",
+      "title": "A meeting inland",
+      "focus": "Gray’s Hill",
+      "caption": "Gardner marches toward Beaufort. Moultrie comes out to meet him. The British form at the edge of the woods while much of the American force is in the open.",
+      "why": "Moultrie remarked on the reversal of the positions he had come to expect in encounters with British infantry.",
+      "watch": {
+        "gar": "Reaches the woods",
+        "mil": "Forms in the open"
+      },
+      "exit": [
+        "fer"
+      ],
+      "move": {
+        "gar": [
+          -7,
+          -10
+        ],
+        "mou": [
+          7,
+          0
+        ],
+        "mil": [
+          -2,
+          3
+        ],
+        "art": [
+          13,
+          -6
+        ]
+      },
+      "enter": {
+        "hor": [
+          20,
+          4
+        ]
+      },
+      "locations": {
+        "gar": "Northwest of Gray’s Hill",
+        "mou": "Southeast of Gray’s Hill",
+        "mil": "South of Gray’s Hill",
+        "art": "East of Gray’s Hill",
+        "hor": "North of Beaufort"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Both sides begin to pull away",
+      "focus": "Western landing",
+      "caption": "After about forty-five minutes Moultrie starts to retire, then sees the British leaving too. Mounted militia pursue. Gardner gets most of his survivors back to the boats.",
+      "why": "The British return toward Savannah. Moultrie rejoins Lincoln on the mainland. The expedition has failed to secure a permanent post at Beaufort.",
+      "watch": {
+        "hor": "Follows the retreat",
+        "gar": "Returns to the landing"
+      },
+      "move": {
+        "gar": [
+          -26,
+          3
+        ],
+        "hor": [
+          -16,
+          5
+        ],
+        "mou": [
+          10,
+          8
+        ],
+        "mil": [
+          0,
+          9
+        ],
+        "art": [
+          17,
+          1
+        ],
+        "vig": [
+          -46,
+          19
+        ]
+      },
+      "locations": {
+        "gar": "Western landing",
+        "hor": "East of Western landing",
+        "mou": "West of Beaufort",
+        "mil": "South of Gray’s Hill",
+        "art": "North of Beaufort",
+        "vig": "Southwest of Western landing"
+      }
+    }
+  ],
+  "related": [
+    "capture-savannah",
+    "kettle-creek"
+  ],
+  "fitScenes": true
+}

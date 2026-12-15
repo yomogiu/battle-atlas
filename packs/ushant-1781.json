@@ -1,0 +1,649 @@
+{
+  "version": 1,
+  "id": "ushant-1781",
+  "name": "Second Ushant · Guichen’s convoy",
+  "campaign": "American Revolution",
+  "theater": "European waters",
+  "start": "1781-12-12",
+  "date": "12 December 1781",
+  "place": "Southwest of Ushant, Bay of Biscay",
+  "overview": [
+    "In December a French convoy left Brest for two oceans. It carried the supplies that de Grasse needed after the Yorktown campaign and reinforcements for the French in India. Britain sent a smaller squadron to find it.",
+    "The convoy’s fate depended on who could see whom in the winter squalls. James Saumarez, commanding one of the smallest vessels, saw the gap between the transports and their escort. He would later carry the news across the Atlantic."
+  ],
+  "review": "The article’s summary lists 21 captures. Mahan and the narrative give 15. Hannay adds five taken later and Ross varies between 20 and 21. Check the prize lists. Mahan’s Saumarez chapter reports a sighting of 17 French ships of the line. Ross counts 21 the next day. The comparison uses the 19 reported leaving Brest. Check the names of the two that continued west and the number of transports that reached the islands.",
+  "accuracy": "Destinations organize the French groups. The final scene compresses the pursuit, storm and outbound voyages. The two child ships represent the survivors of a five-ship group. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "End of the 1781 campaign in Europe. Twelve, five and two French ships of the line, fifteen prizes, gale, Triomphant and Brave, and the dispatch to Hood."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "December 1781, Channel command. Positions in the fog, fifteen transports with 1,062 soldiers, then five more taken by Caldwell’s detachment."
+    ],
+    [
+      "John Ross · Memoirs and Correspondence of Admiral Lord de Saumarez, I",
+      "https://www.gutenberg.org/ebooks/26031",
+      "Saumarez aboard Tisiphone, the lookout report, differing totals, the passage to Barbados and John Stanhope’s written orders to locate Hood."
+    ],
+    [
+      "A. T. Mahan · Types of Naval Officers",
+      "https://www.gutenberg.org/ebooks/18314",
+      "Chapter on Saumarez. Seventeen ships of the line reportedly sighted and fifteen prizes secured. Compare Mahan’s later account of nineteen at departure."
+    ],
+    [
+      "Wikipedia · Battle of Ushant (1781)",
+      "https://en.wikipedia.org/wiki/Battle_of_Ushant_(1781)",
+      "Convoy sailing date, the 110 transports estimate, Victory, and conflicting numbers for captured and surviving transports. The separate Cádiz sailing is not placed in this encounter."
+    ],
+    [
+      "Wikipedia · HMS Agamemnon",
+      "https://en.wikipedia.org/wiki/HMS_Agamemnon_(1781)",
+      "Caldwell, Kempenfelt’s flagship, 15 transports before nightfall and five reaching the West Indies."
+    ],
+    [
+      "Wikipedia · French ship Triomphant",
+      "https://en.wikipedia.org/wiki/French_ship_Triomphant_(1779)",
+      "Places Chérisey de Nouroy in 1781 and lists a different officer at the Saintes."
+    ],
+    [
+      "Wikipedia · Luc Urbain du Bouëxic, comte de Guichen",
+      "https://en.wikipedia.org/wiki/Luc_Urbain_du_Bou%C3%ABxic,_comte_de_Guichen",
+      "Reports twenty captures in the Bay of Biscay. Compare the fifteen plus five in Hannay."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17811212,
+    "sea": true,
+    "islands": []
+  },
+  "places": {
+    "Bay of Biscay": [
+      -12,
+      -11
+    ],
+    "To windward": [
+      5,
+      1
+    ],
+    "Convoy": [
+      -8,
+      5
+    ],
+    "Rally": [
+      10,
+      12
+    ],
+    "Atlantic passage": [
+      -32,
+      20
+    ]
+  },
+  "sides": [
+    {
+      "name": "British Channel squadron",
+      "label": "Richard Kempenfelt",
+      "units": [
+        {
+          "id": "vic",
+          "name": "Victory · Kempenfelt",
+          "short": "Victory",
+          "kind": "Flagship and main body",
+          "note": "Rear Admiral Richard Kempenfelt left Spithead on 2 December according to Hannay. Mahan counts twelve ships of the line plus a smaller warship and frigates. Selected vessels appear here.",
+          "at": [
+            43,
+            17
+          ],
+          "icon": "ship",
+          "location": "East of Rally"
+        },
+        {
+          "id": "tis",
+          "name": "Tisiphone · James Saumarez",
+          "short": "Tisiphone",
+          "kind": "Lookout and dispatch vessel",
+          "note": "Commander Saumarez reported the separation of the transports from the escort. Ross credits him with taking a ship at the rear. The identity of that prize needs confirmation.",
+          "at": [
+            26,
+            8
+          ],
+          "icon": "ship",
+          "location": "East of Rally",
+          "roster": [
+            [
+              "James Saumarez",
+              "Commander"
+            ],
+            [
+              "Robb",
+              "Midshipman on the Caribbean passage"
+            ],
+            [
+              "John Stanhope",
+              "Captain of Pegasus, gives orders in Barbados"
+            ],
+            [
+              "Sir Samuel Hood",
+              "Receives the dispatch off Saint Kitts"
+            ]
+          ]
+        },
+        {
+          "id": "cal",
+          "name": "Agamemnon · Caldwell",
+          "short": "Agamemnon",
+          "kind": "Detached pursuit",
+          "note": "Captain Benjamin Caldwell later led two ships in pursuit. Their placement together before the chase is illustrative.",
+          "at": [
+            35,
+            31
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Agamemnon",
+              "Benjamin Caldwell",
+              -4.0,
+              0.0
+            ],
+            [
+              "Prudente",
+              "Consort named by Hannay",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "Southeast of Rally"
+        }
+      ],
+      "vessels": 12
+    },
+    {
+      "name": "French convoy",
+      "label": "Comte de Guichen",
+      "units": [
+        {
+          "id": "gui",
+          "name": "Guichen · Escort",
+          "short": "Guichen",
+          "kind": "Twelve ships of the line",
+          "note": "Luc Urbain du Bouëxic, comte de Guichen, was to accompany the convoy beyond the Bay of Biscay and proceed to Cádiz. The main escort had drawn ahead of the transports.",
+          "at": [
+            -20,
+            -17
+          ],
+          "icon": "ship",
+          "location": "Northwest of Bay of Biscay"
+        },
+        {
+          "id": "wes",
+          "name": "West Indies · Five ships",
+          "short": "West Indies",
+          "kind": "Reinforcements for de Grasse",
+          "note": "Five ships of the line were bound for the Caribbean. Mahan says only two continued after the storm. Ross names Triumphante and Terrible in a later encounter near Antigua. The marker follows the pair in Mahan’s account.",
+          "at": [
+            -8,
+            -24
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Triomphant",
+              "Continues west in Mahan",
+              -4.0,
+              0.0
+            ],
+            [
+              "Brave",
+              "Continues west in Mahan",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "North of Bay of Biscay",
+          "roster": [
+            [
+              "Chérisey de Nouroy",
+              "Named for Triomphant in 1781, December posting to check"
+            ]
+          ]
+        },
+        {
+          "id": "eas",
+          "name": "East Indies · Two ships",
+          "short": "East Indies",
+          "kind": "Reinforcements for India",
+          "note": "Mahan includes two additional ships of the line for the Indian Ocean. Separate groups show their destinations. Their order in Guichen’s formation is uncertain.",
+          "at": [
+            -31,
+            -9
+          ],
+          "icon": "ship",
+          "location": "West of Bay of Biscay"
+        },
+        {
+          "id": "trn",
+          "name": "Transports · Troops and stores",
+          "short": "Transports",
+          "kind": "Merchant convoy",
+          "note": "The article estimates 110 transports. The symbols divide them by eventual fate. Their number on the chart bears no relation to the number of hulls.",
+          "at": [
+            5,
+            -6
+          ],
+          "icon": "ship",
+          "location": "North of To windward"
+        },
+        {
+          "id": "dis",
+          "name": "Remainder · Scattered ships",
+          "short": "Remainder",
+          "kind": "Merchant convoy",
+          "note": "The article identifies two transports at Saint Croix. Mahan puts five on the continuing passage. The named survivors and ships still under way may count different things.",
+          "at": [
+            14,
+            -14
+          ],
+          "icon": "ship",
+          "location": "Northeast of To windward",
+          "roster": [
+            [
+              "Marquis de Castries",
+              "Reported at Saint Croix"
+            ],
+            [
+              "Neptune-Royal",
+              "Reported at Saint Croix"
+            ]
+          ]
+        },
+        {
+          "id": "rev",
+          "name": "Rear · Stragglers",
+          "short": "Rear",
+          "kind": "Merchant convoy",
+          "note": "Some of the vessels that got clear of Kempenfelt were caught in a later pursuit. This marker follows that part of the convoy.",
+          "at": [
+            2,
+            6
+          ],
+          "icon": "ship",
+          "location": "To windward"
+        }
+      ],
+      "vessels": 19
+    }
+  ],
+  "scenes": [
+    {
+      "time": "10–12 Dec",
+      "title": "A convoy in three parts",
+      "focus": "Bay of Biscay",
+      "caption": "Guichen leaves Brest on the 10th. Ships headed for the East and West Indies travel with his escort. In squalls and haze the warships draw ahead. The transports fall behind and to windward.",
+      "why": "The comparison counts ships of the line. Add twelve in the escort, five for the Caribbean and two for India. It leaves out the transports that made this voyage so important.",
+      "watch": {
+        "gui": "Ahead of the convoy",
+        "trn": "Falls behind",
+        "tis": "Searching"
+      },
+      "move": {
+        "gui": [
+          -32,
+          -13
+        ],
+        "wes": [
+          -21,
+          -21
+        ],
+        "eas": [
+          -40,
+          -6
+        ],
+        "trn": [
+          -6,
+          -4
+        ],
+        "dis": [
+          6,
+          -10
+        ],
+        "rev": [
+          -4,
+          10
+        ],
+        "tis": [
+          16,
+          3
+        ],
+        "vic": [
+          34,
+          14
+        ],
+        "cal": [
+          26,
+          21
+        ]
+      },
+      "locations": {
+        "gui": "West of Bay of Biscay",
+        "wes": "Northwest of Bay of Biscay",
+        "eas": "North of Atlantic passage",
+        "trn": "Southeast of Bay of Biscay",
+        "dis": "North of To windward",
+        "rev": "Southeast of Convoy",
+        "tis": "Northeast of Rally",
+        "vic": "East of Rally",
+        "cal": "Southeast of Rally"
+      },
+      "mist": 0.32
+    },
+    {
+      "time": "12 Dec",
+      "title": "Saumarez sees the gap",
+      "focus": "To windward",
+      "caption": "Visibility improves. Saumarez reports the French to Kempenfelt. The escort lies on the far side of the transports from the approaching British ships. Kempenfelt gives chase.",
+      "why": "An early estimate of the number of French ships differs from the number recorded at Brest. Flags seen through breaks in the weather give an observer only a partial count.",
+      "watch": {
+        "tis": "Reports the convoy",
+        "vic": "Orders a chase",
+        "gui": "To leeward"
+      },
+      "move": {
+        "tis": [
+          9,
+          0
+        ],
+        "vic": [
+          17,
+          9
+        ],
+        "cal": [
+          12,
+          18
+        ],
+        "gui": [
+          -36,
+          -7
+        ],
+        "eas": [
+          -44,
+          2
+        ]
+      },
+      "locations": {
+        "tis": "To windward",
+        "vic": "Northeast of Rally",
+        "cal": "South of Rally",
+        "gui": "West of Bay of Biscay",
+        "eas": "Northwest of Atlantic passage"
+      },
+      "mist": 0.09
+    },
+    {
+      "time": "Afternoon",
+      "title": "The transports scatter",
+      "focus": "Convoy",
+      "caption": "The British pass astern of Guichen and enter the convoy. Individual vessels scatter. Kempenfelt’s own squadron spreads out as crews take possession of French ships.",
+      "why": "The reports count different stages. Ships seen to surrender could still get away before a crew came aboard. Fifteen prizes are consistently reported for this encounter.",
+      "watch": {
+        "vic": "Between escort and convoy",
+        "trn": "Taken in the first chase",
+        "dis": "Gets clear"
+      },
+      "move": {
+        "vic": [
+          -16,
+          1
+        ],
+        "tis": [
+          -2,
+          -13
+        ],
+        "cal": [
+          -10,
+          16
+        ],
+        "gui": [
+          -30,
+          4
+        ],
+        "wes": [
+          -27,
+          -11
+        ],
+        "trn": [
+          -4,
+          3
+        ],
+        "dis": [
+          21,
+          -21
+        ],
+        "rev": [
+          -24,
+          25
+        ]
+      },
+      "locations": {
+        "vic": "Northwest of Convoy",
+        "tis": "East of Bay of Biscay",
+        "cal": "South of Convoy",
+        "gui": "North of Atlantic passage",
+        "wes": "West of Bay of Biscay",
+        "trn": "Convoy",
+        "dis": "Northeast of To windward",
+        "rev": "Southeast of Atlantic passage"
+      },
+      "mist": 0.05
+    },
+    {
+      "time": "Dusk",
+      "title": "Kempenfelt calls his ships back",
+      "focus": "Rally",
+      "caption": "As darkness approaches, Kempenfelt gathers his scattered ships. He declines a general engagement with Guichen. Agamemnon and Prudente follow part of the convoy.",
+      "why": "Hannay reports 1,062 soldiers aboard the fifteen transports and credits Caldwell with taking another five vessels later. The number carried away by the whole squadron still needs a prize list.",
+      "watch": {
+        "cal": "Detached in pursuit",
+        "vic": "Gathers the prizes",
+        "gui": "Reforms"
+      },
+      "move": {
+        "vic": [
+          8,
+          12
+        ],
+        "trn": [
+          19,
+          2
+        ],
+        "tis": [
+          3,
+          -4
+        ],
+        "cal": [
+          -21,
+          27
+        ],
+        "rev": [
+          -37,
+          32
+        ],
+        "gui": [
+          -18,
+          1
+        ],
+        "eas": [
+          -29,
+          10
+        ],
+        "wes": [
+          -26,
+          -8
+        ]
+      },
+      "locations": {
+        "vic": "Rally",
+        "trn": "Northeast of Rally",
+        "tis": "To windward",
+        "cal": "Southeast of Atlantic passage",
+        "rev": "Southwest of Atlantic passage",
+        "gui": "West of Convoy",
+        "eas": "North of Atlantic passage",
+        "wes": "West of Bay of Biscay"
+      },
+      "mist": 0.22
+    },
+    {
+      "time": "Afterward",
+      "title": "A gale completes the dispersal",
+      "focus": "Atlantic passage",
+      "caption": "A storm drives most of the French ships back to Brest. A small group continues west. Kempenfelt sends Tisiphone to warn Hood. The dispatch reaches him off Saint Kitts on 31 January.",
+      "why": "The crossing takes weeks. By the time Saumarez arrives, French troops have already landed on Saint Kitts. Guichen’s lost supplies will matter through the next campaign.",
+      "watch": {
+        "wes": "Two continue west",
+        "tis": "Carries news to Hood",
+        "gui": "Returns to Brest"
+      },
+      "paths": {
+        "vic": [
+          [
+            0.0,
+            8,
+            12
+          ],
+          [
+            0.47,
+            28,
+            -4
+          ],
+          [
+            0.93,
+            47,
+            -23
+          ]
+        ],
+        "gui": [
+          [
+            0.0,
+            -18,
+            1
+          ],
+          [
+            0.47,
+            -2,
+            -8
+          ],
+          [
+            0.93,
+            15,
+            -25
+          ]
+        ],
+        "eas": [
+          [
+            0.0,
+            -29,
+            10
+          ],
+          [
+            0.47,
+            -20,
+            -3
+          ],
+          [
+            0.93,
+            3,
+            -30
+          ]
+        ],
+        "wes": [
+          [
+            0.0,
+            -26,
+            -8
+          ],
+          [
+            0.47,
+            -37,
+            8
+          ],
+          [
+            0.93,
+            -52,
+            26
+          ]
+        ],
+        "tis": [
+          [
+            0.0,
+            3,
+            -4
+          ],
+          [
+            0.47,
+            -8,
+            22
+          ],
+          [
+            0.93,
+            -20,
+            38
+          ]
+        ]
+      },
+      "move": {
+        "trn": [
+          38,
+          -14
+        ],
+        "dis": [
+          39,
+          -32
+        ],
+        "cal": [
+          -32,
+          26
+        ],
+        "rev": [
+          -43,
+          36
+        ]
+      },
+      "locations": {
+        "trn": "Northeast of To windward",
+        "dis": "Northeast of To windward",
+        "cal": "South of Atlantic passage",
+        "rev": "Southwest of Atlantic passage",
+        "vic": "Northeast of To windward",
+        "gui": "North of To windward",
+        "eas": "Northeast of Bay of Biscay",
+        "wes": "West of Atlantic passage",
+        "tis": "Southeast of Atlantic passage"
+      },
+      "mist": 0.27
+    }
+  ],
+  "fleetAt": "Ships of the line assigned to the December encounter",
+  "fitScenes": true,
+  "related": [
+    "ushant",
+    "armada-1779",
+    "august-convoy",
+    "saint-kitts",
+    "sadras",
+    "saintes"
+  ]
+}

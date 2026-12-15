@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "id": "ramsours-mill",
+  "name": "Ramsour’s Mill · Neighbors on the ridge",
+  "campaign": "American Revolution",
+  "theater": "Southern campaign",
+  "start": "1780-06-20",
+  "date": "20 June 1780",
+  "place": "Near Lincolnton, NC",
+  "overview": [
+    "The fall of Charleston encouraged Loyalist recruiting across the Carolinas. At Ramsour’s Mill, John Moore and Nicholas Welch gathered local men on a rise east of the millstream. British regulars had yet to reach the district.",
+    "Griffith Rutherford sent word to Francis Locke to join him. At Mountain Creek the militia officers with Locke decided to move before the Loyalists could be reinforced. Men from the same region would fight on both sides."
+  ],
+  "review": "Lossing and the Trust name Nicholas Welch. The article’s command table names Nicholas Warlick and Abraham Keener. Check the local officer lists, the Dickey tradition and which of the 1,300 assembled actually fought. Lossing gives about seventy dead between both sides and explains why attribution was difficult.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Note on Ramsour’s Mills, Mountain Creek council, the mounted companies, Hardin, messengers to Rutherford and Davie and Davidson too late for the fighting."
+    ],
+    [
+      "Wikipedia · Battle of Ramsour's Mill",
+      "https://en.wikipedia.org/wiki/Battle_of_Ramsour%27s_Mill",
+      "Gives the initial numbers and describes the mounted approach, the account of John Dickey on the slope and the difficulty of recognizing the two militia forces."
+    ],
+    [
+      "American Battlefield Trust · Ramsour’s Mill · Neighbors on the ridge",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/ramsours-mill",
+      "Checks the strength estimates, names Moore and Welch, and follows the retreat beyond the mill."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800620,
+    "hills": [
+      [
+        -2,
+        1,
+        15,
+        19,
+        6
+      ]
+    ],
+    "woods": [
+      [
+        24,
+        24,
+        13,
+        16,
+        27
+      ],
+      [
+        -43,
+        -16,
+        20,
+        16,
+        32
+      ],
+      [
+        36,
+        -29,
+        13,
+        9,
+        19
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          148.7,
+          -88.4
+        ],
+        [
+          28,
+          -18
+        ],
+        [
+          -3,
+          1
+        ],
+        [
+          -20,
+          0
+        ],
+        [
+          -148.6,
+          30.6
+        ]
+      ],
+      [
+        3,
+        [
+          148.4,
+          93.6
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          -3,
+          1
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        6,
+        [
+          -27.5,
+          -148.7
+        ],
+        [
+          -17,
+          -26
+        ],
+        [
+          -14,
+          2
+        ],
+        [
+          -19,
+          24
+        ],
+        [
+          20.4,
+          148.8
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -22,
+        0,
+        1
+      ]
+    ],
+    "bridges": [
+      [
+        -20,
+        0,
+        -8,
+        0,
+        4
+      ]
+    ]
+  },
+  "places": {
+    "Approach from Charlotte": [
+      44,
+      34
+    ],
+    "Mountain Creek road": [
+      42,
+      -24
+    ],
+    "Eastern slope": [
+      11,
+      -6
+    ],
+    "Camp ridge": [
+      -3,
+      1
+    ],
+    "Ramsour’s Mill": [
+      -21,
+      0
+    ]
+  },
+  "sides": [
+    {
+      "name": "Locke’s assembled militia",
+      "label": "Patriot militia",
+      "units": [
+        {
+          "id": "loc",
+          "name": "Locke · Militia on foot",
+          "short": "Locke",
+          "kind": "North Carolina militia",
+          "note": "Francis Locke of Rowan commanded the arriving column. The strength includes the mounted companies and local parties shown separately.",
+          "at": [
+            46,
+            -25
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Mountain Creek road"
+        },
+        {
+          "id": "hor",
+          "name": "Mounted companies · Advance",
+          "short": "Mounted companies",
+          "kind": "North Carolina militia",
+          "note": "Lossing names the companies of Falls, McDowell and Brandon as the mounted advance. The precise company strengths are unknown.",
+          "at": [
+            27,
+            -19
+          ],
+          "rows": 1,
+          "columns": 1,
+          "children": [
+            [
+              "Captain Falls",
+              "North Carolina militia",
+              -4.2,
+              0.0
+            ],
+            [
+              "Captain McDowell",
+              "North Carolina militia",
+              0.0,
+              0.0
+            ],
+            [
+              "Captain Brandon",
+              "North Carolina militia",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "West of Mountain Creek road",
+          "icon": "rider"
+        },
+        {
+          "id": "dic",
+          "name": "Dickey · Militia company",
+          "short": "Dickey",
+          "kind": "North Carolina militia",
+          "note": "Captain John Dickey is credited in the modern narrative and local tradition with keeping his company on the higher ground when others fell back.",
+          "at": [
+            52,
+            -15
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Mountain Creek road"
+        },
+        {
+          "id": "har",
+          "name": "Hardin · Militia company",
+          "short": "Hardin",
+          "kind": "North Carolina militia",
+          "note": "Captain John Hardin reached the Loyalist right. His marker and Dickey’s represent men already included in Locke’s strength.",
+          "at": [
+            55,
+            -32
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Mountain Creek road"
+        },
+        {
+          "id": "rut",
+          "name": "Rutherford · Relief on the road",
+          "short": "Rutherford",
+          "kind": "Militia reinforcements",
+          "note": "Griffith Rutherford was still approaching. William Richardson Davie and William Lee Davidson came forward too late. They are outside the count of four hundred.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Davie",
+              "Mounted troops",
+              -2.1,
+              0.0
+            ],
+            [
+              "Davidson",
+              "Infantry",
+              2.1,
+              0.0
+            ]
+          ],
+          "separate": true
+        }
+      ],
+      "people": 400,
+      "estimate": true
+    },
+    {
+      "name": "Moore and Welch",
+      "label": "Loyalist militia",
+      "units": [
+        {
+          "id": "moo",
+          "name": "Moore · Recruits on the hill",
+          "short": "Moore",
+          "kind": "North Carolina militia",
+          "note": "John Moore had served with the British at Charleston. The figure for the camp describes those who gathered around the mill.",
+          "at": [
+            -4,
+            -2
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Camp ridge"
+        },
+        {
+          "id": "wel",
+          "name": "Welch · Local party",
+          "short": "Welch",
+          "kind": "North Carolina militia",
+          "note": "The Trust and Lossing identify Major Nicholas Welch as a leader. The distinct station of his party is illustrative.",
+          "at": [
+            -8,
+            10
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Camp ridge"
+        },
+        {
+          "id": "gua",
+          "name": "Road guards · Pickets",
+          "short": "Road guards",
+          "kind": "Detached militia",
+          "note": "The pickets were part of the Loyalist gathering. They fell back on the camp when the horsemen arrived.",
+          "at": [
+            11,
+            -10
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Eastern slope"
+        }
+      ],
+      "people": 1300,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "19 Jun",
+      "title": "A march without Rutherford",
+      "focus": "Mountain Creek road",
+      "caption": "Locke and his fellow officers march from Mountain Creek at night. They send Colonel Johnson to inform Rutherford, whose force is farther away.",
+      "why": "The two Patriot forces are on separate roads. The four hundred shown in the comparison are the troops with Locke.",
+      "watch": {
+        "loc": "Continues through the night",
+        "hor": "Leads the column"
+      },
+      "move": {
+        "loc": [
+          33,
+          -15
+        ],
+        "hor": [
+          19,
+          -12
+        ],
+        "dic": [
+          39,
+          -6
+        ],
+        "har": [
+          38,
+          5
+        ]
+      },
+      "locations": {
+        "loc": "Southwest of Mountain Creek road",
+        "hor": "Northeast of Eastern slope",
+        "dic": "South of Mountain Creek road",
+        "har": "East of Eastern slope"
+      }
+    },
+    {
+      "time": "Daybreak",
+      "title": "The mounted companies recoil",
+      "focus": "Eastern slope",
+      "caption": "The pickets run back toward the hill. The three mounted companies follow, then fall away as the main body of recruits responds. Locke’s foot companies arrive.",
+      "why": "The hill stands east of the mill. Its open slope makes the movements of the lead companies visible from the camp.",
+      "watch": {
+        "hor": "Falls back from the crest",
+        "loc": "Brings up the infantry"
+      },
+      "move": {
+        "gua": [
+          1,
+          -5
+        ],
+        "moo": [
+          0,
+          0
+        ],
+        "wel": [
+          -3,
+          9
+        ],
+        "loc": [
+          16,
+          -13
+        ],
+        "dic": [
+          13,
+          2
+        ],
+        "har": [
+          24,
+          15
+        ]
+      },
+      "paths": {
+        "hor": [
+          [
+            0.0,
+            19,
+            -12
+          ],
+          [
+            0.47,
+            7,
+            -7
+          ],
+          [
+            0.93,
+            19,
+            -2
+          ]
+        ]
+      },
+      "locations": {
+        "gua": "Northeast of Camp ridge",
+        "moo": "Camp ridge",
+        "wel": "South of Camp ridge",
+        "loc": "Northeast of Eastern slope",
+        "dic": "South of Eastern slope",
+        "har": "Southeast of Eastern slope",
+        "hor": "Southeast of Eastern slope"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "A fight among neighbors",
+      "focus": "Camp ridge",
+      "caption": "The fighting spreads along the ridge. Dickey’s company holds on in the local account. Hardin reaches the Loyalist right. Moore’s men leave the high ground and gather across the stream.",
+      "why": "Most of the men wear civilian clothing. After the fighting, witnesses have trouble assigning even the dead to one side or the other.",
+      "watch": {
+        "har": "Reaches the southern end of the ridge",
+        "moo": "Regroups across the water"
+      },
+      "move": {
+        "loc": [
+          5,
+          -7
+        ],
+        "dic": [
+          3,
+          2
+        ],
+        "har": [
+          1,
+          14
+        ],
+        "hor": [
+          8,
+          -16
+        ],
+        "moo": [
+          -26,
+          -4
+        ],
+        "wel": [
+          -30,
+          7
+        ],
+        "gua": [
+          -19,
+          -10
+        ]
+      },
+      "locations": {
+        "loc": "West of Eastern slope",
+        "dic": "East of Camp ridge",
+        "har": "South of Camp ridge",
+        "hor": "North of Eastern slope",
+        "moo": "Northwest of Ramsour’s Mill",
+        "wel": "Southwest of Ramsour’s Mill",
+        "gua": "North of Ramsour’s Mill"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The second column arrives too late",
+      "focus": "Ramsour’s Mill",
+      "caption": "Locke sends for help on seeing men across the stream. Davie and Davidson hurry forward, but the gathering breaks up before they arrive. Rutherford camps on the field.",
+      "why": "The Loyalist effort to assemble a force in this district has failed. Local families come to the field in search of relatives.",
+      "watch": {
+        "rut": "Approaches after the decision",
+        "loc": "Holds the ridge"
+      },
+      "exit": [
+        "gua"
+      ],
+      "move": {
+        "moo": [
+          -53,
+          -14
+        ],
+        "wel": [
+          -51,
+          21
+        ],
+        "loc": [
+          -5,
+          1
+        ],
+        "hor": [
+          2,
+          -12
+        ]
+      },
+      "paths": {
+        "rut": [
+          [
+            0.0,
+            42,
+            30
+          ],
+          [
+            0.93,
+            18,
+            17
+          ]
+        ]
+      },
+      "locations": {
+        "moo": "Northwest of Ramsour’s Mill",
+        "wel": "Southwest of Ramsour’s Mill",
+        "loc": "Camp ridge",
+        "hor": "Northwest of Eastern slope",
+        "rut": "South of Eastern slope"
+      }
+    }
+  ],
+  "strengthAt": "Assembled militia, excluding Rutherford’s relief force",
+  "related": [
+    "waxhaws",
+    "hucks-defeat"
+  ],
+  "fitScenes": true
+}

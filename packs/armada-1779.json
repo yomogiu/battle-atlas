@@ -1,0 +1,938 @@
+{
+  "version": 1,
+  "id": "armada-1779",
+  "name": "The Armada of 1779 · The abandoned crossing",
+  "campaign": "American Revolution",
+  "theater": "European waters",
+  "start": "1779-06-03",
+  "date": "3 June–14 September 1779",
+  "place": "Galicia and the English Channel",
+  "overview": [
+    "When Spain entered the war against Britain, the French and Spanish governments attempted to bring a combined fleet into the English Channel. An army would cross from northern France once the British Channel fleet was out of the way. Spain hoped to bargain for Gibraltar.",
+    "The fleets made contact and one British ship was captured. The army never crossed. Watch the days lost between leaving Brest and reaching Plymouth, then follow the two fleets in the last week of August."
+  ],
+  "review": "The Journal puts 30 ships at sea initially out of Hardy’s 36, the naval histories give him 35 and the article lists 38. The comparison uses 35. Check the assigned, sailed and present totals. The main Spanish arrival falls on 22–26 July depending on the source. French army estimates range from an original 20,000 to Mahan’s 50,000. Compare changing plans with embarkation returns. Check Marlborough’s movements against Ardent’s log.",
+  "accuracy": "Cornwall and southern England are at the top. Brittany and Normandy share a coast at lower right. Galicia is brought close to Brittany and the voyage from Cádiz starts off the chart. Separate markers track national contingents despite the mixed sailing order. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "The attempted invasion of 1779. Departure on 4 June, 23 July junction, sightings off the Lizard and Plymouth, Falmouth order, pursuit and dates at Spithead and Brest."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "End of the chapter on 1779. The Sisargas rendezvous, 66 allied and 35 British ships of the line, illness, the loss of Ardent and the wind driving the fleet west."
+    ],
+    [
+      "Wikipedia · Armada of 1779",
+      "https://en.wikipedia.org/wiki/Armada_of_1779",
+      "Commanders, deployment off Scilly, destination changes, capture of Ardent and abortive pursuit. The summary and narrative give different estimates of the army in France."
+    ],
+    [
+      "Journal of the American Revolution · France and Spain Invade England—Almost",
+      "https://allthingsliberty.com/2020/01/france-and-spain-invade-england-almost/",
+      "French and Spanish sailing dates, army plans, Darby, the sighting from Marlborough, the fog and reports of illness."
+    ],
+    [
+      "Wikipedia · HMS Ardent",
+      "https://en.wikipedia.org/wiki/HMS_Ardent_(1764)",
+      "Boteler, Marlborough and the French and Spanish ships in the capture. The illustration caption names Gentille."
+    ],
+    [
+      "Wikipedia · Noël Jourda de Vaux",
+      "https://en.wikipedia.org/wiki/No%C3%ABl_Jourda_de_Vaux",
+      "Date of his appointment and the assignments of Rochambeau and Lafayette to the planned expedition."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17790603,
+    "farms": [
+      [
+        4,
+        -23,
+        2
+      ],
+      [
+        37,
+        25,
+        2
+      ],
+      [
+        31,
+        -22,
+        3
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        27,
+        -44,
+        57,
+        30
+      ],
+      [
+        46,
+        45,
+        34,
+        25
+      ],
+      [
+        -37,
+        -12,
+        3,
+        2
+      ],
+      [
+        44,
+        -12,
+        4,
+        2
+      ],
+      [
+        3,
+        19,
+        2,
+        2
+      ],
+      [
+        -16,
+        53,
+        19,
+        15
+      ]
+    ]
+  },
+  "places": {
+    "Isle of Wight": [
+      44,
+      -12
+    ],
+    "Brest": [
+      16,
+      22
+    ],
+    "Ushant": [
+      3,
+      19
+    ],
+    "Falmouth": [
+      -5,
+      -16
+    ],
+    "Scilly": [
+      -37,
+      -12
+    ],
+    "Sisargas Islands": [
+      -25,
+      31
+    ],
+    "Off Corunna": [
+      -22,
+      30
+    ],
+    "Plymouth": [
+      10,
+      -13
+    ],
+    "Off Plymouth": [
+      14,
+      -6
+    ],
+    "Western approaches": [
+      -30,
+      6
+    ],
+    "South of Land’s End": [
+      -13,
+      -2
+    ],
+    "Spithead": [
+      48,
+      -10
+    ]
+  },
+  "sides": [
+    {
+      "name": "France and Spain",
+      "label": "D’Orvilliers and Córdova",
+      "units": [
+        {
+          "id": "orb",
+          "name": "D’Orvilliers · From Brest",
+          "short": "D’Orvilliers",
+          "kind": "French fleet",
+          "note": "Louis Guillouet, comte d’Orvilliers, held overall command. The Journal gives him 28 ships of the line from Brest and two more from Toulon. Months at sea took a particularly heavy toll on their crews.",
+          "at": [
+            12,
+            22
+          ],
+          "icon": "ship",
+          "location": "Brest",
+          "roster": [
+            [
+              "28 ships of the line",
+              "From Brest"
+            ],
+            [
+              "2 ships of the line",
+              "Arrived from Toulon"
+            ],
+            [
+              "Ville de Paris",
+              "560 reported sick in the Journal"
+            ],
+            [
+              "Palmier",
+              "330 reported sick in the Journal"
+            ]
+          ]
+        },
+        {
+          "id": "cor",
+          "name": "Córdova · From Cádiz",
+          "short": "Córdova",
+          "kind": "Spanish fleet",
+          "note": "Don Luis de Córdova y Córdova sailed with the larger of the two Spanish contingents, 28 ships of the line. The Journal describes his departure from Cádiz on 22 June.",
+          "at": [
+            -40,
+            40
+          ],
+          "icon": "ship",
+          "location": "Southwest of Sisargas Islands"
+        },
+        {
+          "id": "fer",
+          "name": "Ferrol · Eight ships",
+          "short": "Ferrol",
+          "kind": "Spanish squadron",
+          "note": "The eight ships from Ferrol reached the rendezvous first. After the junction, Spanish and French ships sailed intermixed. The three groups preserve the separate places of origin.",
+          "at": [
+            -15,
+            36
+          ],
+          "icon": "ship",
+          "location": "Southeast of Off Corunna"
+        },
+        {
+          "id": "jun",
+          "name": "Junon · Outlying ships",
+          "short": "Junon",
+          "kind": "Frigates and Spanish consort",
+          "note": "The account of Ardent’s capture names Junon and the Spanish Princesa. Its illustration also identifies Gentille. The other frigates and their stations remain to be confirmed.",
+          "icon": "ship",
+          "children": [
+            [
+              "Junon",
+              "French frigate",
+              -8.0,
+              0.0
+            ],
+            [
+              "Gentille",
+              "French frigate, illustration",
+              0.0,
+              0.0
+            ],
+            [
+              "Princesa",
+              "Spanish ship of the line",
+              8.0,
+              0.0
+            ]
+          ],
+          "separate": true
+        },
+        {
+          "id": "vau",
+          "name": "Vaux · Invasion force",
+          "short": "Vaux",
+          "kind": "Army in northern France",
+          "note": "The comte de Vaux gathered troops and shipping in northern France. A plan for 20,000 grew to 37,000 according to the Journal. Le Havre and Saint-Malo share one marker. None of these troops lands in England.",
+          "at": [
+            48,
+            27
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Brest",
+          "roster": [
+            [
+              "Noël Jourda de Vaux",
+              "Commander of the projected landing force"
+            ],
+            [
+              "Comte de Rochambeau",
+              "Eastney in an early plan"
+            ],
+            [
+              "Marquis de Lafayette",
+              "Assigned to the projected expedition"
+            ],
+            [
+              "50 infantry battalions",
+              "Revised proposal"
+            ],
+            [
+              "5 grenadier battalions",
+              "Revised proposal"
+            ],
+            [
+              "3,400 cavalry",
+              "Revised proposal"
+            ],
+            [
+              "1,200 artillerymen",
+              "Revised proposal"
+            ]
+          ],
+          "separate": true
+        }
+      ],
+      "vessels": 66
+    },
+    {
+      "name": "Britain",
+      "label": "Sir Charles Hardy",
+      "units": [
+        {
+          "id": "har",
+          "name": "Hardy · Channel fleet",
+          "short": "Hardy",
+          "kind": "Royal Navy",
+          "note": "Admiral Sir Charles Hardy took over from Augustus Keppel. Richard Kempenfelt served on his staff. The British total varies with the date and with the inclusion of ships preparing to sail.",
+          "at": [
+            47,
+            -7
+          ],
+          "icon": "ship",
+          "location": "Spithead",
+          "roster": [
+            [
+              "Richard Kempenfelt",
+              "On Hardy’s staff"
+            ],
+            [
+              "George Darby",
+              "Vice admiral, ten ships on return from convoy duty"
+            ],
+            [
+              "Lord Sandwich",
+              "First Lord of the Admiralty, ashore"
+            ]
+          ]
+        },
+        {
+          "id": "dar",
+          "name": "Darby · Convoy division",
+          "short": "Darby",
+          "kind": "Royal Navy",
+          "note": "Vice Admiral George Darby brought ten ships back from convoy duty in June according to the Journal. Their marker later moves with Hardy. They are included in the fleet estimate.",
+          "at": [
+            33,
+            -4
+          ],
+          "icon": "ship",
+          "location": "Southwest of Isle of Wight"
+        },
+        {
+          "id": "mar",
+          "name": "Marlborough · Sailing west",
+          "short": "Marlborough",
+          "kind": "Ship of the line",
+          "note": "Marlborough’s first lieutenant carried a report ashore, according to the Journal. Ardent’s ship history puts the two vessels in company. Their exact separation is uncertain.",
+          "icon": "ship"
+        },
+        {
+          "id": "ard",
+          "name": "Ardent · Boteler",
+          "short": "Ardent",
+          "kind": "Ship of the line",
+          "note": "Captain Phillip Boteler had only recently taken command. Ardent set out from Plymouth to join Hardy and instead met ships of the combined fleet. She remained in French service until 1782.",
+          "icon": "ship"
+        },
+        {
+          "id": "amh",
+          "name": "Amherst · Home defence",
+          "short": "Amherst",
+          "kind": "Army and militia",
+          "note": "Jeffery Amherst oversaw the army in Britain. The Journal places infantry and militia near the Thames, mounted troops in the southeast and guards in London. This map ends west of most of those positions.",
+          "at": [
+            52,
+            -29
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Isle of Wight",
+          "roster": [
+            [
+              "Dragoons",
+              "Kent and Sussex coasts"
+            ],
+            [
+              "Infantry and militia",
+              "Thames corridor"
+            ],
+            [
+              "Household Cavalry",
+              "London"
+            ],
+            [
+              "Foot Guards",
+              "London"
+            ]
+          ],
+          "separate": true
+        }
+      ],
+      "vessels": 35
+    }
+  ],
+  "scenes": [
+    {
+      "time": "June",
+      "title": "An empty rendezvous",
+      "focus": "Sisargas Islands",
+      "caption": "D’Orvilliers leaves Brest in the first days of June. His ships reach the coast of Galicia a week later. The Spanish fleet has yet to arrive. On 16 June Spain declares war on Britain and Hardy puts to sea.",
+      "why": "Hardy has been waiting for Darby’s ships to return from convoy duty. D’Orvilliers is also waiting. Every week he spends off Spain consumes water and provisions intended for the Channel.",
+      "watch": {
+        "orb": "Waits off Galicia",
+        "har": "From Spithead",
+        "dar": "Back from convoy duty"
+      },
+      "paths": {
+        "orb": [
+          [
+            0.0,
+            12,
+            22
+          ],
+          [
+            0.47,
+            -4,
+            26
+          ],
+          [
+            0.93,
+            -25,
+            29
+          ]
+        ],
+        "har": [
+          [
+            0.0,
+            47,
+            -7
+          ],
+          [
+            0.47,
+            11,
+            -4
+          ],
+          [
+            0.93,
+            -14,
+            1
+          ]
+        ],
+        "dar": [
+          [
+            0.0,
+            33,
+            -4
+          ],
+          [
+            0.47,
+            5,
+            4
+          ],
+          [
+            0.93,
+            -21,
+            7
+          ]
+        ]
+      },
+      "locations": {
+        "orb": "Sisargas Islands",
+        "har": "South of Land’s End",
+        "dar": "East of Western approaches"
+      }
+    },
+    {
+      "time": "July",
+      "title": "The fleets finally join",
+      "focus": "Off Corunna",
+      "caption": "The squadron from Ferrol arrives first. The ships from Cádiz struggle north against the wind. By late July sixty-six ships of the line are together. The French have already been waiting six weeks.",
+      "why": "The Journal counts thirty French ships and thirty-six Spanish. Different dates for the final junction may reflect arrivals spread over several days. Many of the crews are already ill.",
+      "watch": {
+        "fer": "First arrivals",
+        "cor": "Joins from Cádiz",
+        "vau": "Troops wait in France"
+      },
+      "move": {
+        "fer": [
+          -14,
+          29
+        ],
+        "cor": [
+          -32,
+          27
+        ],
+        "har": [
+          1,
+          -3
+        ],
+        "dar": [
+          -7,
+          4
+        ]
+      },
+      "locations": {
+        "fer": "East of Off Corunna",
+        "cor": "Northwest of Sisargas Islands",
+        "har": "West of Off Plymouth",
+        "dar": "Southeast of South of Land’s End"
+      }
+    },
+    {
+      "time": "11–16 Aug",
+      "title": "Hardy is west of the armada",
+      "focus": "Plymouth",
+      "caption": "The combined fleet passes Ushant, sights the Lizard and appears off Plymouth. Hardy is cruising southwest of the Isles of Scilly. Marlborough sends word ashore that the armada is already in the Channel.",
+      "why": "The fleet that is supposed to protect the crossing is in the Channel. The British fleet is still at sea. Vaux must wait for news of what has happened to Hardy.",
+      "watch": {
+        "orb": "Off Plymouth",
+        "har": "Beyond Scilly",
+        "mar": "Sends a report"
+      },
+      "paths": {
+        "orb": [
+          [
+            0.0,
+            -25,
+            29
+          ],
+          [
+            0.47,
+            -3,
+            17
+          ],
+          [
+            0.93,
+            5,
+            -6
+          ]
+        ],
+        "fer": [
+          [
+            0.0,
+            -14,
+            29
+          ],
+          [
+            0.47,
+            9,
+            11
+          ],
+          [
+            0.93,
+            14,
+            3
+          ]
+        ],
+        "cor": [
+          [
+            0.0,
+            -32,
+            27
+          ],
+          [
+            0.47,
+            -17,
+            13
+          ],
+          [
+            0.93,
+            -7,
+            -1
+          ]
+        ],
+        "mar": [
+          [
+            0.0,
+            33,
+            -8
+          ],
+          [
+            0.93,
+            22,
+            -5
+          ]
+        ]
+      },
+      "move": {
+        "har": [
+          -42,
+          4
+        ],
+        "dar": [
+          -51,
+          1
+        ]
+      },
+      "locations": {
+        "har": "West of Western approaches",
+        "dar": "Southwest of Scilly",
+        "orb": "Southwest of Plymouth",
+        "fer": "South of Off Plymouth",
+        "cor": "East of South of Land’s End",
+        "mar": "East of Off Plymouth"
+      },
+      "mist": 0.03
+    },
+    {
+      "time": "17 Aug",
+      "title": "Ardent meets the wrong fleet",
+      "focus": "Off Plymouth",
+      "caption": "Captain Boteler is trying to reach Hardy. He closes with the ships off Plymouth. French frigates and the Spanish Princesa meet him and Ardent surrenders. D’Orvilliers has received orders to shift the proposed landing toward Falmouth.",
+      "why": "The loss of one ship does little to resolve the larger question. The shift west takes the expedition away from the original objective at Portsmouth. D’Orvilliers asks for reconsideration.",
+      "watch": {
+        "ard": "Captured",
+        "jun": "Outlying ships",
+        "vau": "Still ashore"
+      },
+      "paths": {
+        "ard": [
+          [
+            0.0,
+            12,
+            -12
+          ],
+          [
+            0.93,
+            18,
+            -6
+          ]
+        ],
+        "jun": [
+          [
+            0.0,
+            24,
+            4
+          ],
+          [
+            0.93,
+            18,
+            1
+          ]
+        ]
+      },
+      "move": {
+        "mar": [
+          39,
+          -4
+        ],
+        "har": [
+          -51,
+          9
+        ]
+      },
+      "locations": {
+        "mar": "Southwest of Isle of Wight",
+        "har": "West of Western approaches",
+        "ard": "Off Plymouth",
+        "jun": "Southeast of Off Plymouth"
+      }
+    },
+    {
+      "time": "18–25 Aug",
+      "title": "An easterly gale",
+      "focus": "Western approaches",
+      "caption": "Strong winds drive the armada west into the Atlantic. News arrives that Hardy is near Scilly. The allied commanders decide to seek him before sickness and shortages force them to go home.",
+      "why": "The Journal reports hundreds sick aboard individual ships. The number of hulls at sea is becoming a poor measure of how many people can still work them.",
+      "watch": {
+        "orb": "Driven west",
+        "cor": "Searches for Hardy",
+        "har": "Near Scilly"
+      },
+      "exit": [
+        "ard",
+        "mar",
+        "jun"
+      ],
+      "paths": {
+        "orb": [
+          [
+            0.0,
+            5,
+            -6
+          ],
+          [
+            0.47,
+            -12,
+            3
+          ],
+          [
+            0.93,
+            -31,
+            2
+          ]
+        ],
+        "fer": [
+          [
+            0.0,
+            14,
+            3
+          ],
+          [
+            0.47,
+            -6,
+            9
+          ],
+          [
+            0.93,
+            -21,
+            8
+          ]
+        ]
+      },
+      "move": {
+        "cor": [
+          -29,
+          12
+        ],
+        "har": [
+          -52,
+          15
+        ],
+        "dar": [
+          -58,
+          6
+        ]
+      },
+      "locations": {
+        "cor": "South of Western approaches",
+        "har": "West of Western approaches",
+        "dar": "Southwest of Scilly",
+        "orb": "Western approaches",
+        "fer": "East of Western approaches"
+      },
+      "mist": 0.17
+    },
+    {
+      "time": "29–31 Aug",
+      "title": "Contact in fog",
+      "focus": "South of Land’s End",
+      "caption": "Both sides catch glimpses of sails in the fog. Hardy turns east. The armada pursues but fails to bring him to battle. The Journal reports a mistaken pursuit of merchant ships.",
+      "why": "Mahan dates a sighting to 29 August. The Journal separates British sightings on the 29th and 30th from a French sighting on the 31st. Contact does not mean the two admirals were looking at the same ships.",
+      "watch": {
+        "har": "Passes east",
+        "orb": "Loses contact"
+      },
+      "paths": {
+        "har": [
+          [
+            0.0,
+            -52,
+            15
+          ],
+          [
+            0.47,
+            -35,
+            -5
+          ],
+          [
+            0.93,
+            -5,
+            -4
+          ]
+        ],
+        "dar": [
+          [
+            0.0,
+            -58,
+            6
+          ],
+          [
+            0.47,
+            -32,
+            -2
+          ],
+          [
+            0.93,
+            -14,
+            2
+          ]
+        ],
+        "orb": [
+          [
+            0.0,
+            -31,
+            2
+          ],
+          [
+            0.47,
+            -27,
+            -1
+          ],
+          [
+            0.93,
+            -22,
+            1
+          ]
+        ]
+      },
+      "move": {
+        "cor": [
+          -33,
+          8
+        ],
+        "fer": [
+          -17,
+          10
+        ]
+      },
+      "locations": {
+        "cor": "Western approaches",
+        "fer": "South of South of Land’s End",
+        "har": "East of South of Land’s End",
+        "dar": "South of Land’s End",
+        "orb": "Northeast of Western approaches"
+      },
+      "mist": 0.31
+    },
+    {
+      "time": "3–14 Sep",
+      "title": "The army stays in France",
+      "focus": "Spithead",
+      "caption": "Hardy reaches Spithead on 3 September. Orders call the combined fleet back to Brest, where Mahan places it on the 14th. The plans for an invasion lapse.",
+      "why": "One of the officers assigned to the proposed expedition is the comte de Rochambeau. In 1780 he will cross a different stretch of water to command French troops in Rhode Island.",
+      "watch": {
+        "har": "Reaches Spithead",
+        "orb": "Back to Brest",
+        "vau": "No crossing"
+      },
+      "paths": {
+        "har": [
+          [
+            0.0,
+            -5,
+            -4
+          ],
+          [
+            0.47,
+            18,
+            -5
+          ],
+          [
+            0.93,
+            51,
+            -8
+          ]
+        ],
+        "dar": [
+          [
+            0.0,
+            -14,
+            2
+          ],
+          [
+            0.47,
+            7,
+            2
+          ],
+          [
+            0.93,
+            40,
+            -5
+          ]
+        ],
+        "orb": [
+          [
+            0.0,
+            -22,
+            1
+          ],
+          [
+            0.47,
+            -1,
+            14
+          ],
+          [
+            0.93,
+            12,
+            22
+          ]
+        ],
+        "cor": [
+          [
+            0.0,
+            -33,
+            8
+          ],
+          [
+            0.47,
+            -10,
+            18
+          ],
+          [
+            0.93,
+            4,
+            26
+          ]
+        ],
+        "fer": [
+          [
+            0.0,
+            -17,
+            10
+          ],
+          [
+            0.47,
+            6,
+            10
+          ],
+          [
+            0.93,
+            19,
+            17
+          ]
+        ]
+      },
+      "locations": {
+        "har": "Spithead",
+        "dar": "Southwest of Isle of Wight",
+        "orb": "Brest",
+        "cor": "South of Ushant",
+        "fer": "Brest"
+      },
+      "mist": 0.04
+    }
+  ],
+  "fleetAt": "Ships of the line, combined fleet and Hardy’s force in the naval histories",
+  "fitScenes": true,
+  "related": [
+    "ushant",
+    "st-ouen",
+    "great-siege-gibraltar",
+    "flamborough-head",
+    "august-convoy",
+    "jersey",
+    "march-to-yorktown",
+    "minorca",
+    "ushant-1781"
+  ]
+}

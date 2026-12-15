@@ -1,0 +1,875 @@
+{
+  "version": 1,
+  "id": "great-siege-gibraltar",
+  "name": "The Great Siege of Gibraltar",
+  "campaign": "American Revolution",
+  "theater": "European waters",
+  "start": "1779-06-24",
+  "date": "June 1779 – February 1783",
+  "place": "Gibraltar and Algeciras Bay",
+  "overview": [
+    "Spain entered the war against Britain in June 1779 with its own imperial aims. Recovering Gibraltar was one of them. A Spanish army closed the landward approach. Across the bay Spanish vessels tried to interrupt the food and supply traffic on which the garrison and civilian population relied.",
+    "Follow the three British relief fleets over nearly four years. Many officers seen in North America and the West Indies served here too. The decisive test of the blockade came after the land fighting in the United States had largely ended."
+  ],
+  "review": "British Battles gives an opening garrison of 5,382. The article’s 7,500 reflects a different stage and its list adds the 65th Foot. Check that regiment against the opening return. The November sortie reused garrison units. Date labels distinguish the declaration, blockade, assault and news of peace.",
+  "accuracy": "Each relief fleet has a single marker. The sortie is a temporary detachment from the garrison. No simultaneous army totals are inferred from the different years. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIII, the September attack, situation of the blockading fleet and final relief by Howe, October 1782."
+    ],
+    [
+      "Wikipedia · Great Siege of Gibraltar",
+      "https://en.wikipedia.org/wiki/Great_Siege_of_Gibraltar",
+      "British and French regiments, succession of commanders, batteries afloat, the September losses and the February 1783 end of the siege."
+    ],
+    [
+      "British Battles · The Great Siege of Gibraltar",
+      "https://www.britishbattles.com/war-of-the-revolution-1775-to-1783/siege-of-gibraltar/",
+      "Garrison at the outbreak, Hanoverian units, retained 2nd Battalion of the 73rd, Ross and Picton, Curtis’s rescue and regiments with Howe."
+    ],
+    [
+      "Richard Cannon · Historical Record of the Seventy-first Regiment",
+      "https://www.gutenberg.org/ebooks/60449",
+      "The 2nd Battalion at Gibraltar. See the 26 November 1781 garrison order for Ross and Picton, men in the 73rd flank companies, officers wounded and relief in October 1782."
+    ],
+    [
+      "Journal of the American Revolution · Our Man in Minorca: Lewis Littlepage, American Volunteer with the Spanish Armed Forces",
+      "https://allthingsliberty.com/2018/09/our-man-in-minorca-lewis-littlepage-american-volunteer-with-the-spanish-armed-forces/",
+      "Littlepage’s service with Crillon from Minorca to Gibraltar. Places him aboard Talla Piedra with Nassau-Siegen in September."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17790624,
+    "sea": true,
+    "islands": [
+      [
+        32,
+        2,
+        12,
+        30
+      ],
+      [
+        22,
+        -54,
+        81,
+        34
+      ],
+      [
+        -71,
+        -18,
+        34,
+        48
+      ]
+    ]
+  },
+  "places": {
+    "Algeciras": [
+      -43,
+      -6
+    ],
+    "The isthmus": [
+      32,
+      -22
+    ],
+    "New Mole": [
+      25,
+      13
+    ],
+    "Gibraltar town": [
+      27,
+      1
+    ],
+    "Northern lines": [
+      32,
+      -19
+    ],
+    "Spanish camp": [
+      15,
+      -34
+    ],
+    "West of the town": [
+      10,
+      -1
+    ],
+    "Bay entrance": [
+      6,
+      23
+    ],
+    "Gibraltar": [
+      34,
+      3
+    ]
+  },
+  "sides": [
+    {
+      "name": "George Augustus Eliott’s defenders",
+      "label": "British and Hanoverian",
+      "units": [
+        {
+          "id": "eli",
+          "name": "Eliott · British garrison",
+          "short": "Eliott",
+          "kind": "British regulars",
+          "note": "Governor George Augustus Eliott commanded throughout. These five infantry regiments appear in both accounts. The claim for the 65th is left for review.",
+          "at": [
+            34,
+            1
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "12th Foot",
+              "British regulars",
+              -6.3,
+              -2.0
+            ],
+            [
+              "39th Foot",
+              "British regulars",
+              -2.1,
+              -2.0
+            ],
+            [
+              "56th Foot",
+              "British regulars",
+              2.1,
+              -2.0
+            ],
+            [
+              "58th Foot",
+              "British regulars",
+              6.3,
+              -2.0
+            ],
+            [
+              "72nd Royal Manchester Volunteers",
+              "British regulars",
+              -6.3,
+              2.0
+            ],
+            [
+              "Brigade of Marines",
+              "British regulars",
+              -2.1,
+              2.0
+            ],
+            [
+              "Soldier Artificer Company",
+              "British regulars",
+              2.1,
+              2.0
+            ],
+            [
+              "Royal Artillery companies",
+              "British regulars",
+              6.3,
+              2.0
+            ]
+          ],
+          "location": "Gibraltar"
+        },
+        {
+          "id": "mot",
+          "name": "De la Motte · Hanoverians",
+          "short": "De la Motte",
+          "kind": "Hanoverian garrison",
+          "note": "Three Hanoverian units formed part of the garrison from the opening stage. Their names can change with the officers who held the regiments.",
+          "at": [
+            33,
+            13
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Hardenberg, later Sydow",
+              "Hanoverian garrison",
+              -4.2,
+              0.0
+            ],
+            [
+              "De la Motte",
+              "Hanoverian garrison",
+              0.0,
+              0.0
+            ],
+            [
+              "Reden",
+              "Hanoverian garrison",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "East of New Mole"
+        },
+        {
+          "id": "duf",
+          "name": "Duff · Gibraltar squadron",
+          "short": "Duff",
+          "kind": "Royal Navy",
+          "note": "Rear Admiral Robert Duff commanded the initial naval force. Ships and small craft changed during the siege.",
+          "at": [
+            13,
+            -3
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Panther",
+              "Flagship",
+              -4.0,
+              0.0
+            ],
+            [
+              "Enterprise",
+              "Frigate",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "West of the town"
+        },
+        {
+          "id": "rod",
+          "name": "Rodney · First relief",
+          "short": "Rodney",
+          "kind": "Relief fleet",
+          "note": "Sir George Rodney’s victory off Cape St Vincent in January 1780 cleared the way for his convoy. Soldiers bound for Minorca remained at Gibraltar.",
+          "icon": "ship"
+        },
+        {
+          "id": "hig",
+          "name": "Highland battalion · Reinforcement",
+          "short": "Highland battalion",
+          "kind": "British infantry",
+          "note": "The 2nd Battalion, 73rd Foot, stayed with Eliott after Rodney’s arrival. The figure is for this reinforcement alone.",
+          "people": 900,
+          "estimate": true,
+          "rows": 3,
+          "columns": 4,
+          "roster": [
+            [
+              "George Mackenzie",
+              "Lieutenant colonel, commanding 2nd Battalion, 73rd Foot"
+            ],
+            [
+              "John Fraser",
+              "Lieutenant wounded 4 November 1781"
+            ],
+            [
+              "Kenneth Mackenzie",
+              "Lieutenant wounded 4 October 1782"
+            ],
+            [
+              "John Mackenzie",
+              "Lieutenant wounded 23 November 1782"
+            ]
+          ]
+        },
+        {
+          "id": "dar",
+          "name": "Darby · Second relief",
+          "short": "Darby",
+          "kind": "Relief fleet",
+          "note": "Vice Admiral George Darby arrived in April 1781. The arrival of stores was followed by extensive damage to the town.",
+          "icon": "ship"
+        },
+        {
+          "id": "cur",
+          "name": "Curtis · Boats from the garrison",
+          "short": "Curtis",
+          "kind": "Naval detachment",
+          "note": "Captain Roger Curtis of Brilliant stayed at Gibraltar in 1781. During the great attack of 1782 his boats rescued hundreds from the bay.",
+          "icon": "ship"
+        },
+        {
+          "id": "ros",
+          "name": "William Ross · Sortie",
+          "short": "William Ross",
+          "kind": "Temporary detachment",
+          "note": "Brigadier William Ross led men drawn from the garrison. Colonel William Picton supported him with the 39th and 58th. These units also appear in their parent formations.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "12th Foot",
+              "Temporary detachment",
+              -6.3,
+              0.0
+            ],
+            [
+              "Hardenberg’s Hanoverians",
+              "Temporary detachment",
+              -2.1,
+              0.0
+            ],
+            [
+              "Light and grenadier companies",
+              "Temporary detachment",
+              2.1,
+              0.0
+            ],
+            [
+              "Artificers and seamen",
+              "Temporary detachment",
+              6.3,
+              0.0
+            ]
+          ],
+          "roster": [
+            [
+              "2nd Battalion, 73rd Foot",
+              "Flank companies in centre, included in garrison"
+            ],
+            [
+              "8 officers, 10 sergeants, 202 rank and file",
+              "73rd flank companies, 220 in all"
+            ],
+            [
+              "Garrison artillery",
+              "Captain, 3 lieutenants, 10 NCOs and 100 men"
+            ],
+            [
+              "Engineers",
+              "Three in the garrison order"
+            ],
+            [
+              "Line regiments",
+              "160 workmen"
+            ],
+            [
+              "Artificer corps",
+              "40 workmen"
+            ],
+            [
+              "Brigadier General Picton",
+              "Support on the Grand Parade"
+            ],
+            [
+              "39th Foot",
+              "Picton’s support"
+            ],
+            [
+              "58th Foot",
+              "Picton’s support"
+            ]
+          ]
+        },
+        {
+          "id": "how",
+          "name": "Howe · Third relief",
+          "short": "Howe",
+          "kind": "Channel Fleet and convoy",
+          "note": "Richard Howe’s supply ships carried the 25th and 59th Foot. Open the Cape Spartel study for the ships that covered this relief.",
+          "icon": "ship"
+        }
+      ]
+    },
+    {
+      "name": "Spanish and French siege forces",
+      "label": "Spanish and French",
+      "units": [
+        {
+          "id": "sot",
+          "name": "Álvarez de Sotomayor · Spanish army",
+          "short": "Álvarez de Sotomayor",
+          "kind": "Spanish siege lines",
+          "note": "Martín Álvarez de Sotomayor directed the early land siege. He commanded the Spanish contingent after Crillon arrived.",
+          "at": [
+            25,
+            -36
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Spanish camp"
+        },
+        {
+          "id": "bar",
+          "name": "Barceló · Algeciras squadron",
+          "short": "Barceló",
+          "kind": "Spanish blockade",
+          "note": "Antonio Barceló operated from the opposite side of the bay. Smaller supply vessels could sometimes get through.",
+          "at": [
+            -28,
+            -6
+          ],
+          "icon": "ship",
+          "location": "East of Algeciras"
+        },
+        {
+          "id": "cri",
+          "name": "Crillon · Combined army",
+          "short": "Crillon",
+          "kind": "French reinforcements",
+          "note": "Louis de Crillon took overall command after Minorca fell. The French regiments listed here represent two battalions apiece in the published list.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Lyonnais",
+              "French reinforcements",
+              -4.2,
+              -2.0
+            ],
+            [
+              "Bretagne",
+              "French reinforcements",
+              0.0,
+              -2.0
+            ],
+            [
+              "Angoumois",
+              "French reinforcements",
+              4.2,
+              -2.0
+            ],
+            [
+              "Royal-Suédois",
+              "French reinforcements",
+              -2.1,
+              2.0
+            ],
+            [
+              "Bouillon",
+              "French reinforcements",
+              2.1,
+              2.0
+            ]
+          ],
+          "roster": [
+            [
+              "Lewis Littlepage",
+              "Virginian volunteer on Crillon’s staff from June 1782"
+            ]
+          ]
+        },
+        {
+          "id": "cor",
+          "name": "Córdova · Combined fleet",
+          "short": "Córdova",
+          "kind": "Spanish and French fleet",
+          "note": "Luis de Córdova y Córdova commanded the main fleet. Its size and readiness varied between the great attack and Howe’s arrival.",
+          "icon": "ship"
+        },
+        {
+          "id": "mor",
+          "name": "Moreno · Ten floating batteries",
+          "short": "Moreno",
+          "kind": "Spanish assault force",
+          "note": "Buenaventura Moreno commanded the ten vessels involved in the September attack. Their loss led to a rescue effort in the bay.",
+          "icon": "ship",
+          "roster": [
+            [
+              "Prince of Nassau-Siegen",
+              "Talla Piedra in the Journal account"
+            ],
+            [
+              "Lewis Littlepage",
+              "Aboard Talla Piedra on 13 September, later on San Rafael"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "June 1779",
+      "title": "A land frontier closes",
+      "focus": "The isthmus",
+      "caption": "Spain enters the war. Access from the mainland is cut off. Eliott prepares the garrison and ships move to the southern anchorage. Civilians who can leave board departing vessels.",
+      "why": "The supply route across the water now matters to thousands of people. The shore opposite the town is in Spanish hands.",
+      "watch": {
+        "sot": "Closes the land approach",
+        "duf": "Moves toward the New Mole"
+      },
+      "move": {
+        "sot": [
+          31,
+          -29
+        ],
+        "bar": [
+          -5,
+          3
+        ],
+        "duf": [
+          12,
+          12
+        ]
+      },
+      "locations": {
+        "sot": "North of The isthmus",
+        "bar": "West of West of the town",
+        "duf": "Northeast of Bay entrance"
+      }
+    },
+    {
+      "time": "Jan 1780",
+      "title": "The first winter",
+      "focus": "New Mole",
+      "caption": "Food has become scarce. After the Moonlight Battle, Rodney brings stores into the bay. A Highland battalion originally bound for Minorca stays on the Rock.",
+      "why": "The British have gained time. After the relief ships go, the Spanish blockade resumes.",
+      "watch": {
+        "rod": "Reaches Gibraltar",
+        "hig": "Stays with Eliott"
+      },
+      "paths": {
+        "rod": [
+          [
+            0.0,
+            -55,
+            36
+          ],
+          [
+            0.47,
+            -5,
+            25
+          ],
+          [
+            0.93,
+            11,
+            10
+          ]
+        ]
+      },
+      "enter": {
+        "hig": [
+          38,
+          21
+        ]
+      },
+      "move": {
+        "bar": [
+          -31,
+          -8
+        ]
+      },
+      "locations": {
+        "bar": "East of Algeciras",
+        "hig": "Southeast of New Mole",
+        "rod": "South of West of the town"
+      }
+    },
+    {
+      "time": "April 1781",
+      "title": "Another relief and a damaged town",
+      "focus": "Gibraltar town",
+      "caption": "Darby’s ships appear through the fog. As unloading begins, bombardment devastates much of the town. Roger Curtis of Brilliant remains to serve in the local squadron.",
+      "why": "The civilian population faces both a shortage of food and the loss of homes. Relief at sea brings no end to the siege.",
+      "watch": {
+        "dar": "Brings the second convoy",
+        "cur": "Remains in the bay"
+      },
+      "exit": [
+        "rod",
+        "duf"
+      ],
+      "paths": {
+        "dar": [
+          [
+            0.0,
+            -54,
+            37
+          ],
+          [
+            0.47,
+            -13,
+            29
+          ],
+          [
+            0.93,
+            4,
+            16
+          ]
+        ]
+      },
+      "enter": {
+        "cur": [
+          16,
+          3
+        ]
+      },
+      "move": {
+        "bar": [
+          -23,
+          -3
+        ]
+      },
+      "locations": {
+        "bar": "East of Algeciras",
+        "cur": "Southeast of West of the town",
+        "dar": "North of Bay entrance"
+      }
+    },
+    {
+      "time": "27 Nov 1781",
+      "title": "A night outside the gates",
+      "focus": "Northern lines",
+      "caption": "Three columns under William Ross leave the north gates. They overrun forward works and withdraw before daybreak. William Picton’s troops support them.",
+      "why": "The raid delays the besiegers. The men who took part return to duties in their original regiments.",
+      "watch": {
+        "ros": "Goes out and returns",
+        "eli": "Retains the garrison"
+      },
+      "exit": [
+        "dar"
+      ],
+      "paths": {
+        "ros": [
+          [
+            0.0,
+            32,
+            -8
+          ],
+          [
+            0.47,
+            32,
+            -21
+          ],
+          [
+            0.93,
+            32,
+            -10
+          ]
+        ]
+      },
+      "move": {
+        "sot": [
+          29,
+          -32
+        ]
+      },
+      "locations": {
+        "sot": "North of The isthmus",
+        "ros": "South of Northern lines"
+      }
+    },
+    {
+      "time": "Spring 1782",
+      "title": "A new commander from Minorca",
+      "focus": "Spanish camp",
+      "caption": "After Minorca falls, Crillon comes to Gibraltar. French troops join the siege. More ships gather under Córdova in the bay.",
+      "why": "Crillon now directs the combined army. Sotomayor remains at the head of the Spanish contingent.",
+      "watch": {
+        "cri": "Takes overall command",
+        "cor": "Gathers the fleet"
+      },
+      "exit": [
+        "ros"
+      ],
+      "paths": {
+        "cri": [
+          [
+            0.0,
+            2,
+            -38
+          ],
+          [
+            0.93,
+            15,
+            -30
+          ]
+        ],
+        "cor": [
+          [
+            0.0,
+            -39,
+            30
+          ],
+          [
+            0.93,
+            -19,
+            12
+          ]
+        ]
+      },
+      "move": {
+        "bar": [
+          -31,
+          -5
+        ]
+      },
+      "locations": {
+        "bar": "East of Algeciras",
+        "cri": "Spanish camp",
+        "cor": "Northwest of Bay entrance"
+      }
+    },
+    {
+      "time": "13–14 Sep",
+      "title": "The great attack fails",
+      "focus": "West of the town",
+      "caption": "Ten floating batteries under Moreno move up to the town as the army presses from the north. All ten vessels are lost. Curtis’s boats go out among the burning hulks to rescue survivors.",
+      "why": "Despite the failure, shortages still threaten the garrison. A third British relief fleet has only just sailed from England.",
+      "watch": {
+        "mor": "Loses the assault vessels",
+        "cur": "Brings survivors ashore"
+      },
+      "paths": {
+        "mor": [
+          [
+            0.0,
+            -19,
+            3
+          ],
+          [
+            0.93,
+            9,
+            0
+          ]
+        ],
+        "cur": [
+          [
+            0.0,
+            16,
+            3
+          ],
+          [
+            0.47,
+            17,
+            10
+          ],
+          [
+            0.93,
+            11,
+            6
+          ]
+        ]
+      },
+      "move": {
+        "cor": [
+          -12,
+          20
+        ],
+        "cri": [
+          20,
+          -24
+        ],
+        "sot": [
+          33,
+          -27
+        ]
+      },
+      "locations": {
+        "cor": "West of Bay entrance",
+        "cri": "Southeast of Spanish camp",
+        "sot": "The isthmus",
+        "mor": "West of the town",
+        "cur": "South of West of the town"
+      }
+    },
+    {
+      "time": "October",
+      "title": "Howe returns the supply ships",
+      "focus": "Bay entrance",
+      "caption": "Most transports are carried east past the bay. An easterly wind lets them return. By October 18 all the supply ships have arrived and the 25th and 59th can reinforce the garrison.",
+      "why": "Howe has completed his mission before the fleets meet off Cape Spartel on October 20. The army ashore can stay for another winter.",
+      "watch": {
+        "how": "Delivers the third relief",
+        "cor": "Returns too late"
+      },
+      "exit": [
+        "mor"
+      ],
+      "paths": {
+        "cor": [
+          [
+            0.0,
+            -12,
+            20
+          ],
+          [
+            0.47,
+            -15,
+            29
+          ],
+          [
+            0.93,
+            46,
+            36
+          ]
+        ],
+        "how": [
+          [
+            0.0,
+            -46,
+            36
+          ],
+          [
+            0.23,
+            11,
+            34
+          ],
+          [
+            0.47,
+            49,
+            40
+          ],
+          [
+            0.7,
+            12,
+            31
+          ],
+          [
+            0.93,
+            6,
+            15
+          ]
+        ]
+      },
+      "move": {
+        "cur": [
+          17,
+          12
+        ]
+      },
+      "locations": {
+        "cur": "West of New Mole",
+        "cor": "Southeast of New Mole",
+        "how": "North of Bay entrance"
+      }
+    },
+    {
+      "time": "Feb 1783",
+      "title": "The blockade ends",
+      "focus": "Gibraltar",
+      "caption": "News of the preliminary peace arrives under a flag of truce. The besiegers withdraw. Britain retains Gibraltar.",
+      "why": "Compare the result with Minorca and Spanish conquests on the Gulf Coast. The belligerents’ war aims extended far beyond the thirteen states.",
+      "watch": {
+        "eli": "Remains at Gibraltar"
+      },
+      "exit": [
+        "how",
+        "bar",
+        "cor",
+        "cri",
+        "sot"
+      ]
+    }
+  ],
+  "related": [
+    "ushant",
+    "st-ouen",
+    "armada-1779",
+    "cape-st-vincent",
+    "august-convoy",
+    "jersey",
+    "minorca",
+    "cape-spartel",
+    "cuddalore-siege"
+  ],
+  "fitScenes": true
+}

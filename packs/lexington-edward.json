@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "lexington-edward",
+  "name": "Lexington and Edward · A prize for Philadelphia",
+  "campaign": "American Revolution",
+  "theater": "Atlantic",
+  "start": "1776-04-07",
+  "date": "7 April 1776",
+  "place": "Off the Virginia Capes",
+  "overview": [
+    "John Barry took the Continental brig Lexington down the Delaware while Esek Hopkins’s squadron was returning from the Bahamas. On 7 April off Virginia he met Edward, a small vessel serving the British fleet. The two actions at sea, off Block Island and off the Virginia Capes, involved different American commands.",
+    "Follow the captured vessel to Philadelphia. Reaching a friendly port mattered almost as much as taking the ship. There the admiralty court decided whether Edward could be sold and the proceeds divided."
+  ],
+  "review": "The Lexington article dates the breakout to 6 April. Griffin and the Barry biography say 31 March. Griffin first associates Edward with Roebuck, then quotes Barry identifying her with Liverpool. Retain Liverpool for the encounter. Check Boger’s spelling. Griffin places Richard Dale aboard Edward, the Lexington article aboard Lady Susan later that summer. Do not list him as a confirmed April prisoner.",
+  "accuracy": "The Delmarva peninsula and the two bays share a compressed chart. Philadelphia lies beyond its northern edge. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Martin I. J. Griffin · The Story of Commodore John Barry",
+      "https://www.gutenberg.org/ebooks/25100",
+      "Chapters I and II. Contradictory tender assignments, Barry’s account off Virginia, Richard Boger, the reported 25 prisoners, Dale and the admiralty sale of 1 May."
+    ],
+    [
+      "Wikipedia · USS Lexington (1776)",
+      "https://en.wikipedia.org/wiki/USS_Lexington_(1776)",
+      "The ship account puts the departure on 6 April and the fight on the 7th. It places Richard Dale among men later taken in Lady Susan."
+    ],
+    [
+      "Wikipedia · John Barry, naval officer",
+      "https://en.wikipedia.org/wiki/John_Barry_(naval_officer)",
+      "Alternative sailing date and encounter with a tender of Liverpool on 7 April."
+    ],
+    [
+      "Wikipedia · Richard Dale",
+      "https://en.wikipedia.org/wiki/Richard_Dale",
+      "Service in Virginia, capture by a tender and return to the American side aboard Lexington. Does not settle which vessel carried him on his return."
+    ],
+    [
+      "John Fiske · The American Revolution",
+      "https://www.gutenberg.org/ebooks/41266",
+      "Naval survey in the account of John Barry. Confirms the Virginia Capes, the capture in April and about an hour’s duration. His claim of priority depends on the definition of an American capture."
+    ],
+    [
+      "Willis J. Abbot · The Naval History of the United States, I",
+      "https://www.gutenberg.org/ebooks/22305",
+      "The first cruise of the regular navy. Locates Barry’s encounter with Edward off the capes of Virginia. Abbot also describes a later seizure of Lexington off Delaware, a separate event."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760407,
+    "sea": true,
+    "islands": [
+      [
+        -84,
+        -8,
+        65,
+        18
+      ],
+      [
+        -66,
+        59,
+        66,
+        32
+      ],
+      [
+        -58,
+        -70,
+        69,
+        32
+      ],
+      [
+        -51,
+        -20,
+        24,
+        14
+      ]
+    ]
+  },
+  "places": {
+    "Delaware Capes": [
+      -2,
+      -32
+    ],
+    "Virginia Capes": [
+      -24,
+      16
+    ],
+    "Off the capes": [
+      12,
+      14
+    ],
+    "Delaware approach": [
+      1,
+      -24
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Navy",
+      "label": "John Barry",
+      "units": [
+        {
+          "id": "lex",
+          "name": "Lexington · Capt. John Barry",
+          "short": "Lexington",
+          "kind": "Continental brig",
+          "note": "Barry sailed from the Delaware under Continental orders. He reported the capture to the Marine Committee. His later cruises included helping save stores from Nancy near Cape May.",
+          "at": [
+            0,
+            -35
+          ],
+          "icon": "ship",
+          "location": "Delaware Capes",
+          "roster": [
+            [
+              "Richard Dale",
+              "Later midshipman. Date and vessel of transfer disputed"
+            ]
+          ]
+        },
+        {
+          "id": "prz",
+          "name": "Edward · American prize crew",
+          "short": "Edward",
+          "kind": "Captured tender",
+          "note": "The same vessel that appears in the British roster. Barry brought the captured vessel to Philadelphia with prisoners. A court there condemned her as a lawful prize.",
+          "icon": "ship"
+        }
+      ],
+      "vessels": 1
+    },
+    {
+      "name": "Royal Navy",
+      "label": "Richard Boger",
+      "units": [
+        {
+          "id": "edw",
+          "name": "Edward · Lt. Richard Boger",
+          "short": "Edward",
+          "kind": "Tender attached to Liverpool",
+          "note": "Griffin quotes Barry calling this a sloop belonging to Liverpool. A reported 25 prisoners went to Philadelphia. That figure cannot safely be used as the vessel’s original complement.",
+          "at": [
+            -17,
+            24
+          ],
+          "icon": "ship",
+          "location": "Southeast of Virginia Capes"
+        }
+      ],
+      "vessels": 1
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Late March",
+      "title": "A brig heads down the Delaware",
+      "focus": "Delaware Capes",
+      "caption": "Captain John Barry takes Lexington through the Delaware Capes into the Atlantic. Farther south, small British vessels are moving between the Chesapeake and the sea.",
+      "why": "The dates given for Lexington’s departure differ by nearly a week. Barry’s April report provides a firmer point of agreement for the encounter off Virginia.",
+      "watch": {
+        "lex": "Leaves the Delaware",
+        "edw": "Serves off Virginia"
+      },
+      "paths": {
+        "lex": [
+          [
+            0.0,
+            0,
+            -35
+          ],
+          [
+            0.47,
+            12,
+            -29
+          ],
+          [
+            0.93,
+            35,
+            -12
+          ]
+        ]
+      },
+      "move": {
+        "edw": [
+          -8,
+          23
+        ]
+      },
+      "locations": {
+        "edw": "Southeast of Virginia Capes",
+        "lex": "Northeast of Off the capes"
+      }
+    },
+    {
+      "time": "7 April",
+      "title": "The ships meet off Virginia",
+      "focus": "Virginia Capes",
+      "caption": "Lexington encounters Edward off the Capes of Virginia. Lieutenant Richard Boger commands the smaller vessel. Fiske and the ship history put the encounter at about an hour.",
+      "why": "Edward was a tender, a smaller vessel serving a larger ship. The comparison here covers only the two vessels actually present.",
+      "watch": {
+        "lex": "Turns toward the sloop",
+        "edw": "Meets the brig"
+      },
+      "paths": {
+        "lex": [
+          [
+            0.0,
+            35,
+            -12
+          ],
+          [
+            0.47,
+            28,
+            6
+          ],
+          [
+            0.93,
+            17,
+            18
+          ]
+        ]
+      },
+      "move": {
+        "edw": [
+          3,
+          23
+        ]
+      },
+      "locations": {
+        "edw": "Southwest of Off the capes",
+        "lex": "Southeast of Off the capes"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Boger surrenders",
+      "focus": "Off the capes",
+      "caption": "Edward surrenders. Barry reports two of his men killed and two wounded. The later biography records 25 prisoners but leaves open the original size of Edward’s crew.",
+      "why": "The capture figures tell us what Barry could report at the end. They do not supply comparable crew strengths for both vessels at the outset.",
+      "watch": {
+        "edw": "Strikes her colors",
+        "lex": "Receives the surrender"
+      },
+      "move": {
+        "lex": [
+          12,
+          6
+        ],
+        "edw": [
+          12,
+          18
+        ]
+      },
+      "locations": {
+        "lex": "North of Off the capes",
+        "edw": "Off the capes"
+      }
+    },
+    {
+      "time": "Return",
+      "title": "A prize goes before the court",
+      "focus": "Delaware approach",
+      "caption": "A prize crew takes charge of Edward. Both vessels head back up the coast. On 1 May the captured sloop is sold at Philadelphia, and the government and Lexington’s company share the proceeds.",
+      "why": "The identity of one prisoner remains disputed. Richard Dale later served under Barry and John Paul Jones. Accounts place his return to American service on different cruises.",
+      "watch": {
+        "prz": "Returns with an American crew",
+        "lex": "Takes the prize north"
+      },
+      "exit": [
+        "edw"
+      ],
+      "paths": {
+        "lex": [
+          [
+            0.0,
+            12,
+            6
+          ],
+          [
+            0.31,
+            27,
+            -4
+          ],
+          [
+            0.62,
+            16,
+            -26
+          ],
+          [
+            0.93,
+            2,
+            -32
+          ]
+        ],
+        "prz": [
+          [
+            0.0,
+            12,
+            18
+          ],
+          [
+            0.47,
+            19,
+            -4
+          ],
+          [
+            0.93,
+            8,
+            -22
+          ]
+        ]
+      },
+      "locations": {
+        "lex": "Delaware Capes",
+        "prz": "East of Delaware approach"
+      }
+    }
+  ],
+  "fleetAt": "Ships in the 7 April encounter",
+  "fitScenes": true,
+  "related": [
+    "block-island",
+    "turtle-gut-inlet",
+    "whitehaven",
+    "flamborough-head",
+    "alliance-atalanta",
+    "alliance-havana"
+  ]
+}

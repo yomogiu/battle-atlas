@@ -1,0 +1,724 @@
+{
+  "version": 1,
+  "id": "saint-lucia",
+  "name": "Saint Lucia · Fleet and landing",
+  "campaign": "American Revolution",
+  "theater": "Caribbean",
+  "start": "1778-12-13",
+  "date": "13–30 December 1778",
+  "place": "Grand Cul de Sac, Saint Lucia",
+  "overview": [
+    "Both fleets came south from North America. William Hotham brought British troops from New York and joined Samuel Barrington at Barbados. D’Estaing sailed from Boston to Martinique. Barrington reached the French island of Saint Lucia just ahead of him.",
+    "The struggle turned on two places. The British transports lay in Grand Cul de Sac Bay, while troops held the heights of La Vigie farther north. Each depended on the other. British possession of the island gave the Royal Navy a base near Martinique."
+  ],
+  "review": "Wikipedia describes ten French ships in the first pass and twelve later. Mahan gives twelve available and places the afternoon movement farther south. Check the exact order, the first pass time and the number landed. The two French groups divide the list for display. They are not two documented columns.",
+  "accuracy": "The western shoreline is simplified and the bays widened. Only the French relief troops are shown ashore on their side. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter VI, the two voyages south, Barrington’s seven ships across the bay, supporting frigates and transports, La Vigie and the island’s surrender."
+    ],
+    [
+      "Wikipedia · Battle of St. Lucia",
+      "https://en.wikipedia.org/wiki/Battle_of_St._Lucia",
+      "Names and commanders in the two fleet tables, Ariadne’s warning, two passes on December 15 and the landing to the north."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "The December 13–14 landing and Barrington’s seven ships across the bay at Cul de Sac. Links the position to the earlier loss of Dominica."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17781213,
+    "sea": true,
+    "islands": [
+      [
+        81,
+        0,
+        49,
+        82
+      ],
+      [
+        51,
+        -20,
+        18,
+        9
+      ],
+      [
+        48,
+        30,
+        21,
+        10
+      ]
+    ]
+  },
+  "places": {
+    "Grand Cul de Sac": [
+      16,
+      13
+    ],
+    "Carénage": [
+      26,
+      -10
+    ],
+    "Southern point": [
+      -4,
+      30
+    ],
+    "La Vigie": [
+      39,
+      -19
+    ],
+    "Gros Islet Bay": [
+      29,
+      -37
+    ]
+  },
+  "sides": [
+    {
+      "name": "D’Estaing’s fleet and landing force",
+      "label": "French",
+      "units": [
+        {
+          "id": "est",
+          "name": "D’Estaing · Languedoc group",
+          "short": "D’Estaing",
+          "kind": "French battle fleet",
+          "note": "Vice Admiral Charles Henri d’Estaing sailed in Languedoc. Breugnon in Tonnant and de Broves in César also flew flags.",
+          "icon": "ship",
+          "children": [
+            [
+              "Zélé",
+              "Barras Saint-Laurent",
+              -5.6,
+              -3.8
+            ],
+            [
+              "Tonnant",
+              "Bruyères-Chalabre · Breugnon’s flag",
+              0.0,
+              -3.8
+            ],
+            [
+              "Marseillais",
+              "La Poype-Vertrieux",
+              5.6,
+              -3.8
+            ],
+            [
+              "Languedoc",
+              "Boulainvilliers · D’Estaing’s flag",
+              -5.6,
+              3.8
+            ],
+            [
+              "Hector",
+              "Moriès-Castellet",
+              0.0,
+              3.8
+            ],
+            [
+              "César",
+              "Castellet · De Broves’s flag",
+              5.6,
+              3.8
+            ]
+          ]
+        },
+        {
+          "id": "suf",
+          "name": "Fantasque group · Other French ships",
+          "short": "Fantasque group",
+          "kind": "French battle fleet",
+          "note": "Pierre André de Suffren commanded Fantasque. Louis-Antoine de Bougainville commanded Guerrier. The marker groups six vessels for clarity.",
+          "icon": "ship",
+          "children": [
+            [
+              "Fantasque",
+              "Suffren",
+              -5.6,
+              -3.8
+            ],
+            [
+              "Guerrier",
+              "Bougainville",
+              0.0,
+              -3.8
+            ],
+            [
+              "Protecteur",
+              "Saint-Germain d'Apchon",
+              5.6,
+              -3.8
+            ],
+            [
+              "Vaillant",
+              "Chabert-Cogolin",
+              -5.6,
+              3.8
+            ],
+            [
+              "Provence",
+              "Desmichels de Champorcin",
+              0.0,
+              3.8
+            ],
+            [
+              "Sagittaire",
+              "Albert de Rions",
+              5.6,
+              3.8
+            ]
+          ]
+        },
+        {
+          "id": "fri",
+          "name": "Frigates · French scouts",
+          "short": "Frigates",
+          "kind": "French frigates",
+          "note": "The fleet list includes four frigates, shown together. A frigate later watched the wind in the bay.",
+          "icon": "ship",
+          "separate": true,
+          "children": [
+            [
+              "Chimère",
+              "Cresp de Saint-Césaire",
+              -8.4,
+              0.0
+            ],
+            [
+              "Engageante",
+              "Gras-Préville",
+              -2.8,
+              0.0
+            ],
+            [
+              "Alcmène",
+              "Bonneval",
+              2.8,
+              0.0
+            ],
+            [
+              "Aimable",
+              "Saint-Eulalie",
+              8.4,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "boats",
+          "name": "Landing craft · Gros Islet Bay",
+          "short": "Landing craft",
+          "kind": "French transports",
+          "note": "A representative marker for the passage to shore after the fleet encounters.",
+          "icon": "ship",
+          "separate": true
+        },
+        {
+          "id": "land",
+          "name": "Landing force · D’Estaing",
+          "short": "Landing force",
+          "kind": "French troops",
+          "note": "D’Estaing’s troops landed north of the British positions and fought at La Vigie on December 18.",
+          "people": 7000,
+          "estimate": true,
+          "rows": 3,
+          "columns": 4
+        }
+      ],
+      "vessels": 12
+    },
+    {
+      "name": "Barrington and Grant’s expedition",
+      "label": "British",
+      "units": [
+        {
+          "id": "bar",
+          "name": "Barrington · Southern end",
+          "short": "Barrington",
+          "kind": "Royal Navy",
+          "note": "Rear Admiral Samuel Barrington flew his flag in Prince of Wales. Boyne was his other original ship at Barbados.",
+          "at": [
+            -20,
+            36
+          ],
+          "icon": "ship",
+          "location": "West of Southern point",
+          "children": [
+            [
+              "Prince of Wales",
+              "Benjamin Hill",
+              -2.8,
+              0.0
+            ],
+            [
+              "Boyne",
+              "Herbert Sawyer",
+              2.8,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "hot",
+          "name": "Hotham · Middle of the line",
+          "short": "Hotham",
+          "kind": "Royal Navy",
+          "note": "Commodore William Hotham in Preston had escorted Grant’s troops south. These four ships lay between Barrington and Isis.",
+          "at": [
+            0,
+            32
+          ],
+          "icon": "ship",
+          "location": "Southern point",
+          "children": [
+            [
+              "Preston",
+              "Samuel Uppleby",
+              -8.4,
+              0.0
+            ],
+            [
+              "St Albans",
+              "Richard Onslow",
+              -2.8,
+              0.0
+            ],
+            [
+              "Nonsuch",
+              "Walter Griffith",
+              2.8,
+              0.0
+            ],
+            [
+              "Centurion",
+              "Richard Braithwaite",
+              8.4,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "isi",
+          "name": "Isis · John Raynor",
+          "short": "Isis",
+          "kind": "Royal Navy",
+          "note": "HMS Isis occupied the northern end of the line beside the frigates.",
+          "at": [
+            -22,
+            21
+          ],
+          "icon": "ship",
+          "location": "Northwest of Southern point"
+        },
+        {
+          "id": "esc",
+          "name": "Ariadne and consorts · Northern end",
+          "short": "Ariadne and consorts",
+          "kind": "British frigates",
+          "note": "Thomas Pringle’s Ariadne gave warning of the French approach. The frigates lay near the shore beside Isis.",
+          "at": [
+            -15,
+            6
+          ],
+          "icon": "ship",
+          "location": "Northwest of Southern point",
+          "separate": true,
+          "children": [
+            [
+              "Venus",
+              "James Ferguson",
+              -5.6,
+              0.0
+            ],
+            [
+              "Aurora",
+              "James Cumming",
+              0.0,
+              0.0
+            ],
+            [
+              "Ariadne",
+              "Thomas Pringle",
+              5.6,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "tra",
+          "name": "Transport convoy · Inside the bay",
+          "short": "Transport convoy",
+          "kind": "Army transports",
+          "note": "Mahan estimates fifty to sixty transports. Two markers represent the convoy.",
+          "at": [
+            13,
+            23
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Leading transports",
+              "Army transports",
+              -4.0,
+              0.0
+            ],
+            [
+              "Following transports",
+              "Army transports",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "South of Grand Cul de Sac",
+          "separate": true
+        },
+        {
+          "id": "gra",
+          "name": "Grant · British landing force",
+          "short": "Grant",
+          "kind": "Army command",
+          "note": "Major General James Grant and Brigadier General Robert Prescott held the heights around the bay. Brigadier General William Medows moved north.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "James Grant’s troops",
+              "Army command",
+              -2.1,
+              0.0
+            ],
+            [
+              "Robert Prescott’s detachment",
+              "Army command",
+              2.1,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "med",
+          "name": "Medows · La Vigie",
+          "short": "Medows",
+          "kind": "Detached troops",
+          "note": "William Medows occupied the promontory beyond the Carénage, at the approaches to modern Castries.",
+          "rows": 3,
+          "columns": 4
+        }
+      ],
+      "vessels": 7
+    }
+  ],
+  "scenes": [
+    {
+      "time": "13–14 Dec",
+      "title": "An expedition arrives first",
+      "focus": "Grand Cul de Sac",
+      "caption": "Grant lands on the west coast. Medows moves north to La Vigie. Ariadne brings word that d’Estaing is approaching from Martinique.",
+      "why": "A day’s difference in the voyages gives the British time to land troops and bring most transports inside the bay.",
+      "watch": {
+        "med": "Moves toward La Vigie",
+        "bar": "Forms across the bay"
+      },
+      "move": {
+        "bar": [
+          -5,
+          30
+        ],
+        "hot": [
+          1,
+          15
+        ],
+        "isi": [
+          3,
+          3
+        ],
+        "esc": [
+          14,
+          -3
+        ],
+        "tra": [
+          21,
+          14
+        ]
+      },
+      "enter": {
+        "gra": [
+          41,
+          16
+        ],
+        "est": [
+          -35,
+          -34
+        ],
+        "suf": [
+          -55,
+          -26
+        ],
+        "fri": [
+          -25,
+          -15
+        ]
+      },
+      "paths": {
+        "med": [
+          [
+            0.0,
+            46,
+            5
+          ],
+          [
+            0.93,
+            40,
+            -19
+          ]
+        ]
+      },
+      "locations": {
+        "bar": "Southern point",
+        "hot": "West of Grand Cul de Sac",
+        "isi": "Northwest of Grand Cul de Sac",
+        "esc": "Southwest of Carénage",
+        "tra": "Grand Cul de Sac",
+        "gra": "East of Grand Cul de Sac",
+        "est": "West of Gros Islet Bay",
+        "suf": "Northwest of Southern point",
+        "fri": "Northwest of Grand Cul de Sac",
+        "med": "La Vigie"
+      }
+    },
+    {
+      "time": "15 Dec",
+      "title": "The first pass",
+      "focus": "Carénage",
+      "caption": "The French find the Carénage already held. D’Estaing’s leading ships pass south along the anchored British squadron late in the morning.",
+      "why": "The anchors keep the British ships near the transports. The French have more ships, but the wind is lighter close to shore.",
+      "watch": {
+        "est": "Passes from north to south",
+        "isi": "Holds the northern end"
+      },
+      "paths": {
+        "est": [
+          [
+            0.0,
+            -35,
+            -34
+          ],
+          [
+            0.47,
+            -20,
+            -6
+          ],
+          [
+            0.93,
+            -23,
+            21
+          ]
+        ],
+        "suf": [
+          [
+            0.0,
+            -55,
+            -26
+          ],
+          [
+            0.47,
+            -36,
+            -7
+          ],
+          [
+            0.93,
+            -27,
+            2
+          ]
+        ]
+      },
+      "move": {
+        "fri": [
+          -49,
+          9
+        ]
+      },
+      "locations": {
+        "fri": "Northwest of Southern point",
+        "est": "Northwest of Southern point",
+        "suf": "Northwest of Southern point"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "A second encounter",
+      "focus": "Southern point",
+      "caption": "D’Estaing tries again. The British ships stay in position across the bay. The French draw away after the second encounter.",
+      "why": "Barrington can still communicate with Grant. D’Estaing shifts his attention from the anchored squadron to the troops ashore.",
+      "watch": {
+        "bar": "Keeps the southern end",
+        "est": "Draws away"
+      },
+      "paths": {
+        "est": [
+          [
+            0.0,
+            -23,
+            21
+          ],
+          [
+            0.47,
+            -36,
+            32
+          ],
+          [
+            0.93,
+            -25,
+            12
+          ]
+        ],
+        "suf": [
+          [
+            0.0,
+            -27,
+            2
+          ],
+          [
+            0.47,
+            -47,
+            21
+          ],
+          [
+            0.93,
+            -33,
+            32
+          ]
+        ]
+      },
+      "move": {
+        "fri": [
+          -55,
+          -4
+        ]
+      },
+      "locations": {
+        "fri": "Northwest of Southern point",
+        "est": "Northwest of Southern point",
+        "suf": "West of Southern point"
+      }
+    },
+    {
+      "time": "16–18 Dec",
+      "title": "The fighting moves ashore",
+      "focus": "La Vigie",
+      "caption": "The French land at Gros Islet Bay and approach La Vigie. Three attacks fail to dislodge Medows and his men from the heights.",
+      "why": "British troops remain on the promontory overlooking the Carénage. The island’s French garrison cannot count on a breakthrough from the north.",
+      "watch": {
+        "land": "Reaches La Vigie",
+        "med": "Holds the promontory"
+      },
+      "move": {
+        "est": [
+          -27,
+          -18
+        ],
+        "suf": [
+          -46,
+          -3
+        ],
+        "fri": [
+          -11,
+          -32
+        ]
+      },
+      "enter": {
+        "boats": [
+          15,
+          -37
+        ]
+      },
+      "paths": {
+        "land": [
+          [
+            0.0,
+            49,
+            -39
+          ],
+          [
+            0.93,
+            49,
+            -24
+          ]
+        ]
+      },
+      "locations": {
+        "est": "Northwest of Grand Cul de Sac",
+        "suf": "Northwest of Southern point",
+        "fri": "West of Gros Islet Bay",
+        "boats": "West of Gros Islet Bay",
+        "land": "Northeast of La Vigie"
+      }
+    },
+    {
+      "time": "29–30 Dec",
+      "title": "The relief expedition sails",
+      "focus": "Gros Islet Bay",
+      "caption": "D’Estaing takes his men back aboard and departs on December 29. The French governor surrenders the island the next day.",
+      "why": "The British will use Saint Lucia as a base through the rest of the war. Martinique remains the neighboring French base.",
+      "watch": {
+        "est": "Sails north",
+        "gra": "Retains the island"
+      },
+      "exit": [
+        "land",
+        "boats"
+      ],
+      "move": {
+        "est": [
+          -24,
+          -37
+        ],
+        "suf": [
+          -47,
+          -25
+        ],
+        "fri": [
+          1,
+          -44
+        ],
+        "bar": [
+          3,
+          31
+        ],
+        "hot": [
+          6,
+          17
+        ]
+      },
+      "locations": {
+        "est": "West of Gros Islet Bay",
+        "suf": "Northwest of Southern point",
+        "fri": "West of Gros Islet Bay",
+        "bar": "East of Southern point",
+        "hot": "West of Grand Cul de Sac"
+      }
+    }
+  ],
+  "fleetAt": "Main battle lines on December 15, including the British fourth rates",
+  "related": [
+    "ushant",
+    "dominica",
+    "grenada",
+    "tobago"
+  ],
+  "fitScenes": true
+}

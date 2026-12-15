@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#191c2a">
 <title>Battle Atlas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23191c2a'/%3E%3Cpath fill='%23ffcc65' d='M5 4h2v24H5z'/%3E%3Cpath fill='%23f9efd2' d='M7 6h20v13H7z'/%3E%3Cpath fill='%233c6ae0' d='M7 6h7v13H7z'/%3E%3Cpath fill='%23cc422d' d='M20 6h7v13h-7z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,7 +26,7 @@
 <main>
   <canvas id="scene" tabindex="0" aria-label="Interactive 3D battle map. Drag to turn, shift-drag to pan, scroll to zoom. Keyboard controls in Field guide."></canvas>
   <div id="vignette"></div>
-  <div id="spot" hidden aria-hidden="true"><i></i><b></b></div><svg id="leaders" aria-hidden="true"></svg><div id="labels"></div>
+  <svg id="leaders" aria-hidden="true"></svg><div id="spot" hidden aria-hidden="true"><i></i><b></b></div><div id="labels"></div>
   <aside class="paper" id="panel">
     <div id="mast"></div>
     <div id="bodyPanel">

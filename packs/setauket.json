@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "id": "setauket",
+  "name": "Setauket · Parsons returns to Long Island",
+  "campaign": "American Revolution",
+  "theater": "New York and New Jersey",
+  "start": "1777-08-21",
+  "date": "21–22 August 1777",
+  "place": "Setauket, Long Island, New York",
+  "overview": [
+    "At Sag Harbor in May, Samuel Holden Parsons had stayed in Connecticut and sent Meigs across the Sound. In August Parsons crossed in person with a Connecticut regiment under Samuel Blachley Webb. At Setauket a Loyalist detachment had taken over the Presbyterian meeting house.",
+    "The landing succeeded. The attempt to take the post failed. The time available before the return crossing now weighed on every decision."
+  ],
+  "review": "The Journal confirms Parsons, the date and outcome. The landing site, the 500 and 260 estimates, the three-hour engagement and the captured horses rest mainly on the battle article. Check Webb’s report, the identity of the Loyalist companies in Hewlett’s detachment and the strength of the boat guard. The December crossing is a separate expedition.",
+  "accuracy": "The Sound is narrowed. Fairfield and Crane’s Neck represent the two shores. The meeting house stands for the entire post. The headquarters marker travels with Webb’s troops. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Wikipedia · Battle of Setauket",
+      "https://en.wikipedia.org/wiki/Battle_of_Setauket",
+      "Putnam’s authorization, Fairfield, Crane’s Neck, the meeting house, Richard Hewlett, the reported strength of both sides, Webb’s loss and the later attempt."
+    ],
+    [
+      "Journal of the American Revolution · General Samuel Parsons and the Tory",
+      "https://allthingsliberty.com/2018/01/general-samuel-parsons-tory/",
+      "Connecticut command, planning the Sag Harbor expedition and Parsons’s unsuccessful attack here on August 22."
+    ],
+    [
+      "Wikipedia · 9th Connecticut Regiment",
+      "https://en.wikipedia.org/wiki/Webb%27s_Additional_Continental_Regiment",
+      "Webb’s Additional Regiment at Setauket, the later numbering and Webb’s capture in December."
+    ],
+    [
+      "Wikipedia · De Lancey’s Brigade",
+      "https://en.wikipedia.org/wiki/De_Lancey%27s_Brigade",
+      "The separate battalions on Long Island and at Kingsbridge. Does not independently verify the Setauket muster."
+    ],
+    [
+      "Journal of the American Revolution · Maintaining Normalcy in British-Occupied Brookhaven",
+      "https://allthingsliberty.com/2018/07/maintaining-normalcy-in-british-occupied-brookhaven-eastern-long-island-new-york/",
+      "Caroline Church and the fortified Presbyterian meeting house stood across the green from one another. The account reports a hospital at Caroline after the summer action."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17770822,
+    "woods": [
+      [
+        -22,
+        23,
+        11,
+        11,
+        14
+      ],
+      [
+        6,
+        33,
+        10,
+        6,
+        8
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -8,
+          13
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          24,
+          22
+        ],
+        [
+          47,
+          28
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -27,
+        -39,
+        2
+      ],
+      [
+        22,
+        22,
+        1
+      ],
+      [
+        30,
+        28,
+        2
+      ]
+    ],
+    "walls": [
+      [
+        19,
+        18,
+        27,
+        18
+      ],
+      [
+        27,
+        18,
+        27,
+        26
+      ],
+      [
+        27,
+        26,
+        19,
+        26
+      ],
+      [
+        19,
+        26,
+        19,
+        18
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        0,
+        -54,
+        94,
+        24
+      ],
+      [
+        0,
+        53,
+        90,
+        44
+      ]
+    ]
+  },
+  "places": {
+    "Fairfield": [
+      -18,
+      -35
+    ],
+    "Long Island Sound": [
+      -12,
+      -10
+    ],
+    "Presbyterian meeting house": [
+      23,
+      22
+    ],
+    "Crane’s Neck": [
+      -7,
+      12
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental expedition",
+      "label": "Samuel Holden Parsons",
+      "units": [
+        {
+          "id": "par",
+          "name": "Parsons · Expedition command",
+          "short": "Parsons",
+          "kind": "Brigadier general",
+          "note": "Israel Putnam authorized an expedition against Long Island posts. Parsons came from the Hudson Highlands to Fairfield and crossed with Webb. His marker represents his headquarters.",
+          "at": [
+            -25,
+            -37
+          ],
+          "rows": 1,
+          "columns": 1,
+          "location": "West of Fairfield",
+          "icon": "officer",
+          "separate": true
+        },
+        {
+          "id": "web",
+          "name": "Webb · Additional Regiment",
+          "short": "Webb",
+          "kind": "Connecticut Continentals",
+          "note": "Colonel Samuel Blachley Webb had been raising an additional regiment. The name 9th Connecticut belongs to 1780. Companies are grouped pending a return for the crossing.",
+          "at": [
+            -11,
+            -35
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Fairfield",
+          "roster": [
+            [
+              "Samuel Blachley Webb",
+              "Colonel"
+            ],
+            [
+              "Zachariah Greene",
+              "Refugee on the expedition according to the battle account"
+            ]
+          ]
+        },
+        {
+          "id": "boa",
+          "name": "Whaleboats · From Fairfield",
+          "short": "Whaleboats",
+          "kind": "Transport",
+          "note": "The expedition crossed in open boats. Their number, crews and the guard that remained by them are uncertain. The men at the meeting house come from the force carried in these boats.",
+          "at": [
+            -17,
+            -26
+          ],
+          "icon": "boat",
+          "location": "South of Fairfield",
+          "separate": true
+        }
+      ],
+      "people": 500,
+      "estimate": true
+    },
+    {
+      "name": "Loyalists at Setauket",
+      "label": "Richard Hewlett",
+      "units": [
+        {
+          "id": "hew",
+          "name": "Hewlett · Meeting house",
+          "short": "Hewlett",
+          "kind": "Loyalist detachment",
+          "note": "Lieutenant Colonel Richard Hewlett commanded local Loyalists. The action article associates his Queens County recruits with the 3rd Battalion of De Lancey’s Brigade. A Brookhaven study distinguishes their fortified meeting house from Caroline Church across the green, reportedly used to care for the wounded.",
+          "at": [
+            23,
+            22
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Presbyterian meeting house"
+        }
+      ],
+      "people": 260,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "16–21 Aug",
+      "title": "From the Hudson to the Sound",
+      "focus": "Fairfield",
+      "caption": "Parsons receives authority from Major General Israel Putnam on 16 August. Webb’s regiment marches to Fairfield. Parsons arrives there on the 21st. Across the Sound, Hewlett expects an expedition.",
+      "why": "This concentration is farther west than the starting point for Meigs’s crossing in May. The regiment is on the Continental establishment even though it draws its recruits from Connecticut.",
+      "watch": {
+        "par": "Takes command",
+        "web": "Gathers the regiment",
+        "hew": "At Setauket"
+      },
+      "move": {
+        "par": [
+          -19,
+          -33
+        ],
+        "web": [
+          -12,
+          -33
+        ]
+      },
+      "locations": {
+        "par": "Fairfield",
+        "web": "East of Fairfield"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "A crossing from Fairfield",
+      "focus": "Long Island Sound",
+      "caption": "The expedition rows across the Sound. Before morning the boats reach Crane’s Neck, west of Setauket. The troops march toward the village.",
+      "why": "The boats are also needed for the return. Parsons has no assurance that the Sound will remain clear of British shipping throughout the day.",
+      "watch": {
+        "boa": "Reaches the north shore"
+      },
+      "exit": [
+        "par",
+        "web"
+      ],
+      "paths": {
+        "boa": [
+          [
+            0.0,
+            -17,
+            -26
+          ],
+          [
+            0.47,
+            -12,
+            -9
+          ],
+          [
+            0.93,
+            -7,
+            4
+          ]
+        ]
+      },
+      "locations": {
+        "boa": "North of Crane’s Neck"
+      },
+      "mist": 0.19
+    },
+    {
+      "time": "22 Aug",
+      "title": "Hewlett declines to surrender",
+      "focus": "Presbyterian meeting house",
+      "caption": "Parsons sends a demand for surrender. Hewlett refuses. An exchange lasting about three hours leaves his detachment in possession of the meeting house. Webb reports one man wounded.",
+      "why": "The battle account places Zachariah Greene, a refugee from Long Island, with the expedition. He later served as minister to this same congregation. His company and station are unknown.",
+      "watch": {
+        "web": "Outside the post",
+        "hew": "Holds the meeting house",
+        "par": "Calls off the attack"
+      },
+      "paths": {
+        "web": [
+          [
+            0.0,
+            -6,
+            13
+          ],
+          [
+            0.47,
+            4,
+            22
+          ],
+          [
+            0.93,
+            16,
+            23
+          ]
+        ],
+        "par": [
+          [
+            0.0,
+            -11,
+            14
+          ],
+          [
+            0.93,
+            10,
+            17
+          ]
+        ]
+      },
+      "locations": {
+        "web": "West of Presbyterian meeting house",
+        "par": "West of Presbyterian meeting house"
+      },
+      "mist": 0.08
+    },
+    {
+      "time": "Return",
+      "title": "Back to the boats",
+      "focus": "Crane’s Neck",
+      "caption": "Concerned that British vessels may come up, Parsons withdraws. His men take horses and blankets to the shore and return to Connecticut. Webb’s regiment goes on coastal patrol.",
+      "why": "Another attempt follows in December. Rough weather keeps Meigs from crossing and a British ship takes Webb prisoner. Those events belong to the later expedition.",
+      "watch": {
+        "web": "Returns to the shore",
+        "boa": "Awaits the troops"
+      },
+      "paths": {
+        "web": [
+          [
+            0.0,
+            16,
+            23
+          ],
+          [
+            0.47,
+            0,
+            20
+          ],
+          [
+            0.93,
+            -4,
+            15
+          ]
+        ]
+      },
+      "move": {
+        "par": [
+          -10,
+          13
+        ]
+      },
+      "locations": {
+        "par": "Crane’s Neck",
+        "web": "Crane’s Neck"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The patrol resumes",
+      "focus": "Fairfield",
+      "caption": "The force recrosses the Sound. Hewlett receives praise in orders for holding the post. The Loyalists later abandon it.",
+      "why": "In May a successful landing led to the capture of a guard and shipping. In August a successful landing still left the Loyalists in possession when the boats sailed for home.",
+      "watch": {
+        "boa": "Reaches Fairfield",
+        "hew": "Still at the post"
+      },
+      "exit": [
+        "web",
+        "par"
+      ],
+      "paths": {
+        "boa": [
+          [
+            0.0,
+            -7,
+            4
+          ],
+          [
+            0.47,
+            -9,
+            -9
+          ],
+          [
+            0.93,
+            -17,
+            -26
+          ]
+        ]
+      },
+      "locations": {
+        "boa": "South of Fairfield"
+      }
+    }
+  ],
+  "strengthAt": "Reported expedition and post strengths on 22 August",
+  "fitScenes": true,
+  "related": [
+    "ridgefield",
+    "sag-harbor",
+    "forts-clinton-and-montgomery",
+    "setauket-december",
+    "tryon-raid",
+    "fort-st-george",
+    "fort-slongo"
+  ]
+}

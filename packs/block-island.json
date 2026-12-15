@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "id": "block-island",
+  "name": "Block Island · Glasgow escapes",
+  "campaign": "American Revolution",
+  "theater": "Atlantic",
+  "start": "1776-04-06",
+  "date": "6 April 1776",
+  "place": "Off Rhode Island",
+  "overview": [
+    "The Continental Navy was on its way home from the Bahamas with captured stores, prisoners and prizes. Sailors transferred to those prizes left fewer hands aboard Esek Hopkins’s own ships. In moonlight southeast of Block Island, one British ship approached the returning squadron.",
+    "The encounter is a lesson in the gap between a fleet list and the ships actually in contact. Cabot and Alfred suffered almost all the American casualties. The pursuit ended when Hopkins feared meeting the rest of the British squadron off Newport."
+  ],
+  "review": "The battle article includes Wasp and Fly with the prizes. Wasp’s ship history places her in Philadelphia on April 4. She is omitted here pending confirmation from logs. Paullin names five American vessels in the encounter. Check the time Columbus joined and the separate proceedings concerning Whipple, Hazard and Hopkins.",
+  "accuracy": "The island is a distant reference point. Fly’s station among the prizes is provisional. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Naval Committee chapter, original squadron, April 6 encounter with Glasgow, loss of her tender and subsequent proceedings."
+    ],
+    [
+      "John S. C. Abbott · The Life and Adventures of Rear-Admiral John Paul Jones",
+      "https://www.gutenberg.org/ebooks/55867",
+      "Account of the return from Nassau and of Lieutenant Jones aboard Alfred, including a contemporary report from shore."
+    ],
+    [
+      "Wikipedia · Battle of Block Island",
+      "https://en.wikipedia.org/wiki/Battle_of_Block_Island",
+      "Two columns, order of contact, late arrival of Columbus, tender and aftermath. The escort positions need a separate log check."
+    ],
+    [
+      "Wikipedia · USS Wasp (1775)",
+      "https://en.wikipedia.org/wiki/USS_Wasp_(1775)",
+      "Wasp’s separate return from Nassau and arrival at Philadelphia on April 4 conflict with her reported place off Rhode Island."
+    ],
+    [
+      "Wikipedia · USS Fly",
+      "https://en.wikipedia.org/wiki/USS_Fly_(1776)",
+      "The voyage back from the Bahamas, the American squadron’s presence on April 6 and the return to New London."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760406,
+    "sea": true,
+    "islands": [
+      [
+        -54,
+        -35,
+        10,
+        16
+      ]
+    ]
+  },
+  "places": {
+    "Block Island": [
+      -54,
+      -35
+    ],
+    "Southeast of Block Island": [
+      5,
+      15
+    ],
+    "First contact": [
+      11,
+      16
+    ],
+    "Main encounter": [
+      5,
+      8
+    ],
+    "Newport bearing": [
+      13,
+      -38
+    ]
+  },
+  "sides": [
+    {
+      "name": "Esek Hopkins’s returning squadron",
+      "label": "Continental Navy",
+      "units": [
+        {
+          "id": "cab",
+          "name": "Cabot · John Burroughs Hopkins",
+          "short": "Cabot",
+          "kind": "Continental brig",
+          "note": "The commodore’s son commanded the eastern leader and was wounded in the opening exchange.",
+          "at": [
+            4,
+            8
+          ],
+          "icon": "ship",
+          "location": "Main encounter"
+        },
+        {
+          "id": "alf",
+          "name": "Alfred · Dudley Saltonstall",
+          "short": "Alfred",
+          "kind": "Flagship",
+          "note": "Commodore Esek Hopkins sailed in Captain Saltonstall’s ship. John Paul Jones was her first lieutenant.",
+          "at": [
+            3,
+            -8
+          ],
+          "icon": "ship",
+          "location": "North of Main encounter"
+        },
+        {
+          "id": "and",
+          "name": "Andrew Doria · Nicholas Biddle",
+          "short": "Andrew Doria",
+          "kind": "Continental brig",
+          "note": "The western leader had difficulty getting past the drifting Cabot.",
+          "at": [
+            -19,
+            7
+          ],
+          "icon": "ship",
+          "location": "West of Main encounter"
+        },
+        {
+          "id": "col",
+          "name": "Columbus · Abraham Whipple",
+          "short": "Columbus",
+          "kind": "Continental ship",
+          "note": "Whipple joined late. A court martial he requested cleared him of cowardice but criticized his judgment.",
+          "at": [
+            -22,
+            -8
+          ],
+          "icon": "ship",
+          "location": "Northwest of Main encounter"
+        },
+        {
+          "id": "pro",
+          "name": "Providence · John Hazard",
+          "short": "Providence",
+          "kind": "Continental sloop",
+          "note": "Hazard’s sloop remained behind the leading ships. He lost his commission after a court martial.",
+          "at": [
+            -8,
+            -22
+          ],
+          "icon": "ship",
+          "location": "Southwest of Newport bearing"
+        },
+        {
+          "id": "esc",
+          "name": "Fly · Hoysted Hacker",
+          "short": "Fly",
+          "kind": "Prize escort",
+          "note": "The ship history places Fly with the returning squadron, and the battle article puts her among the prizes. The same article lists Wasp, whose ship history records arrival at Philadelphia two days earlier. Only Fly is shown here.",
+          "at": [
+            -12,
+            -36
+          ],
+          "icon": "ship",
+          "location": "West of Newport bearing"
+        }
+      ]
+    },
+    {
+      "name": "Tyringham Howe’s dispatch ship",
+      "label": "Royal Navy",
+      "units": [
+        {
+          "id": "gla",
+          "name": "Glasgow · Tyringham Howe",
+          "short": "Glasgow",
+          "kind": "Royal Navy post ship",
+          "note": "HMS Glasgow was bound from Newport toward the British expedition against Charleston. She returned without her dispatches.",
+          "at": [
+            49,
+            21
+          ],
+          "icon": "ship",
+          "location": "East of First contact"
+        },
+        {
+          "id": "ten",
+          "name": "Tender · Attached to Glasgow",
+          "short": "Tender",
+          "kind": "Auxiliary vessel",
+          "note": "Separated from Glasgow, the tender fell to the Americans and went to New London.",
+          "at": [
+            59,
+            29
+          ],
+          "icon": "ship",
+          "location": "East of First contact"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "1–2 am",
+      "title": "Two columns under moonlight",
+      "focus": "Southeast of Block Island",
+      "caption": "Andrew Doria and Glasgow sight each other. While the Americans sail south, Howe turns to investigate the unfamiliar squadron.",
+      "why": "Prizes, escorts and the returning ships spread across the water. Hopkins has to account for vessels well behind the leaders.",
+      "watch": {
+        "and": "Sights a ship",
+        "gla": "Closes with Cabot"
+      },
+      "move": {
+        "gla": [
+          27,
+          15
+        ],
+        "ten": [
+          48,
+          24
+        ],
+        "cab": [
+          5,
+          15
+        ],
+        "and": [
+          -18,
+          15
+        ],
+        "alf": [
+          4,
+          -1
+        ],
+        "col": [
+          -20,
+          -1
+        ],
+        "pro": [
+          -8,
+          -14
+        ],
+        "esc": [
+          -11,
+          -28
+        ]
+      },
+      "locations": {
+        "gla": "East of First contact",
+        "ten": "East of First contact",
+        "cab": "Southeast of Block Island",
+        "and": "West of Southeast of Block Island",
+        "alf": "North of Main encounter",
+        "col": "West of Main encounter",
+        "pro": "Northwest of Main encounter",
+        "esc": "Southwest of Newport bearing"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "Cabot drops away",
+      "focus": "First contact",
+      "caption": "Cabot meets Glasgow first. The wounded captain’s brig drifts clear. Alfred comes up, but she too loses steering.",
+      "why": "The tracks of the two damaged ships cross the route Biddle needs to reach Glasgow.",
+      "watch": {
+        "cab": "Drifts west",
+        "alf": "Comes forward"
+      },
+      "move": {
+        "gla": [
+          15,
+          15
+        ],
+        "cab": [
+          -5,
+          21
+        ],
+        "alf": [
+          6,
+          10
+        ],
+        "and": [
+          -14,
+          19
+        ],
+        "col": [
+          -18,
+          9
+        ],
+        "ten": [
+          39,
+          25
+        ],
+        "pro": [
+          -5,
+          -6
+        ]
+      },
+      "locations": {
+        "gla": "First contact",
+        "cab": "Southwest of Southeast of Block Island",
+        "alf": "Main encounter",
+        "and": "West of Southeast of Block Island",
+        "col": "West of Main encounter",
+        "ten": "East of First contact",
+        "pro": "Northwest of Main encounter"
+      }
+    },
+    {
+      "time": "Before dawn",
+      "title": "The other ships arrive",
+      "focus": "Main encounter",
+      "caption": "Biddle works around Cabot. Columbus finally approaches. Howe turns north toward Newport, leaving his tender behind.",
+      "why": "A squadron that looked overwhelming on paper has been unable to bring its ships together at the same time.",
+      "watch": {
+        "and": "Clears Cabot",
+        "gla": "Turns for Newport"
+      },
+      "paths": {
+        "and": [
+          [
+            0.0,
+            -14,
+            19
+          ],
+          [
+            0.47,
+            -9,
+            29
+          ],
+          [
+            0.93,
+            8,
+            24
+          ]
+        ],
+        "gla": [
+          [
+            0.0,
+            15,
+            15
+          ],
+          [
+            0.47,
+            17,
+            5
+          ],
+          [
+            0.93,
+            21,
+            -7
+          ]
+        ]
+      },
+      "move": {
+        "col": [
+          -5,
+          13
+        ],
+        "alf": [
+          -3,
+          5
+        ],
+        "cab": [
+          -19,
+          26
+        ],
+        "ten": [
+          33,
+          23
+        ],
+        "pro": [
+          -7,
+          0
+        ]
+      },
+      "locations": {
+        "col": "West of Southeast of Block Island",
+        "alf": "West of Main encounter",
+        "cab": "Southwest of Southeast of Block Island",
+        "ten": "East of First contact",
+        "pro": "Northwest of Main encounter",
+        "and": "South of First contact",
+        "gla": "Northeast of Main encounter"
+      }
+    },
+    {
+      "time": "Daybreak",
+      "title": "Hopkins recalls the pursuit",
+      "focus": "Newport bearing",
+      "caption": "Glasgow escapes toward Newport. Hopkins turns away from the possibility of meeting other British ships. The Americans take the tender to New London.",
+      "why": "The failed pursuit led to inquiries into individual captains. The separate dispute over Hopkins’s orders concerned the Nassau voyage as a whole.",
+      "watch": {
+        "gla": "Gains distance",
+        "col": "Breaks off"
+      },
+      "move": {
+        "gla": [
+          15,
+          -38
+        ],
+        "alf": [
+          -8,
+          -6
+        ],
+        "pro": [
+          -17,
+          -4
+        ]
+      },
+      "paths": {
+        "and": [
+          [
+            0.0,
+            8,
+            24
+          ],
+          [
+            0.47,
+            22,
+            4
+          ],
+          [
+            0.93,
+            13,
+            -14
+          ]
+        ],
+        "col": [
+          [
+            0.0,
+            -5,
+            13
+          ],
+          [
+            0.47,
+            4,
+            1
+          ],
+          [
+            0.93,
+            4,
+            -11
+          ]
+        ]
+      },
+      "exit": [
+        "ten"
+      ],
+      "locations": {
+        "gla": "Newport bearing",
+        "alf": "Northwest of Main encounter",
+        "pro": "Northwest of Main encounter",
+        "and": "North of Main encounter",
+        "col": "North of Main encounter"
+      }
+    }
+  ],
+  "related": [
+    "nassau",
+    "lexington-edward",
+    "christiana-creek",
+    "hancock-and-fox",
+    "nassau-1778",
+    "randolph-yarmouth"
+  ],
+  "fitScenes": true
+}

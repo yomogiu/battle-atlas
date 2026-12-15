@@ -2,9 +2,12 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const canvas=$('#scene'),ctx=canvas.getContext('2d',{alpha:false}),main=$('main');
 const small=()=>matchMedia('(max-width:820px),(max-height:575px)').matches;
+// On short phones in landscape the timeline sits beside the map.
+const mapBottom=()=>$('#timeline').offsetParent===main?$('#timeline').offsetTop:main.clientHeight;
 const reduced=matchMedia('(prefers-reduced-motion:reduce)');
 const prefs={routes:true,artillery:true,hints:true,units:true,places:false,figures:true,effects:!reduced.matches,overhead:false,contours:false};
 let battle,world,staticLength,units,step=0,tab='roster',active=null,child=-1,hover=null;
+let rosterQuery='';
 let customView=false,actors,cam,base,frame,view,zoom=1,px=1,dirty=true,last=0,moving=false;
 let playing=false,elapsed=0,speed=1,tick=0,muted=true,audio;
 let collapsed=small();
@@ -30,17 +33,21 @@ function chime(tone=440){
 }
 function setBattle(b,n=0){
  pause();battle=b;step=clamp(n,0,b.stages.length-1);
- active=null;child=-1;hover=null;tab='story';collapsed=small();
+ active=null;child=-1;hover=null;tab='story';collapsed=small();rosterQuery='';
  units=b.sides.flatMap((side,index)=>side.units.map(u=>({...u,side:index})));
  world=b.build();prefs.contours=false;staticLength=world.faces.length;shadowMap(world);
  document.title=b.name+' · Battle Atlas';
- $('#mast').innerHTML='<div class="eyebrow">'+b.campaign+'</div><h1>'+b.name+'</h1><div class="meta">'+icon('calendar',16)+b.date+'<span></span>'+icon('pin',16)+b.place+'</div><button id="collapse"></button>';
+ const [title,...subtitle]=b.name.split(' · ');
+ const deck=subtitle.length?'<small> '+attr(subtitle.join(' · '))+'</small>':'';
+ const stacked=b.date.length+b.place.length>25;
+ $('#mast').innerHTML='<div class="eyebrow">'+attr(b.campaign)+'</div>'+
+  '<h1 class="'+(title.length>23?'long':'')+'">'+attr(title)+deck+'</h1>'+
+  '<div class="meta'+(stacked?' stacked':'')+'">'+icon('calendar',16)+attr(b.date)+'<span></span>'+icon('pin',16)+attr(b.place)+'</div><button id="collapse"></button>';
  $('#collapse').onclick=()=>fold(!collapsed);
  $('#mast h1').onclick=()=>{if(collapsed)fold(false)};
- renderLibrary();
  $('#stops').classList.toggle('many',b.stages.length>8);
  $('#stops').classList.toggle('dense',b.stages.length>14);
- $('#stops').innerHTML=b.stages.map(([time,name],i)=>'<button style="--count:'+b.stages.length+';left:'+i*100/b.stages.length+'%" title="'+attr(name)+'" aria-label="'+attr(time+' '+name)+'"><i></i><span>'+time+'</span></button>').join('');
+ $('#stops').innerHTML=b.stages.map(([time,name],i)=>'<button data-step="'+(i+1)+'" style="--count:'+b.stages.length+';left:'+i*100/b.stages.length+'%" title="'+attr(time+' · '+name)+'" aria-label="'+attr(time+' '+name)+'"><i></i><span>'+time+'</span></button>').join('');
  $$('#stops button').forEach((e,i)=>e.onclick=ev=>{if(ev.detail===0)jump(i)});
  fold(collapsed);home();setStep(step,false);
 }
@@ -82,6 +89,7 @@ function sampleScene(force=false){
   beat=next;marked=cues[beat];
   const bar=$('#timeline'),oldHeight=bar.offsetHeight;
   $('#eventText').textContent=marked[1];
+  $('#event').scrollTop=0;
   if(oldHeight!==bar.offsetHeight)dirty=true;
   $('#beat').textContent=story?(step+1)+' / '+battle.stages.length:'';
   $('#spot b').textContent=marked[2]||'';
@@ -170,34 +178,44 @@ function formationType(u){
  return [u.kind,old&&!headcount(u)&&!['Unknown','Mixed',u.kind].includes(old)?old:null].filter(Boolean).join(' · ')
 }
 function sideTitle(i,withTotal=false){
- const army=battle.sides[i],n=headcount(army);
+ const army=battle.sides[i],n=[headcount(army),army.vessels?army.vessels+(army.vessels===1?' ship':' ships'):null].filter(Boolean).join(' · ');
  return '<div class="faction" style="--side:var(--'+(i?'red':'blue')+')">'+flagIcon(i)+
    '<span>'+army.name+'</span>'+(withTotal&&n?'<strong>'+n+'</strong>':'')+'</div>'
 }
 function compareForces(){
- if(!battle.sides.every(s=>headcount(s)))return '';
- return '<button class="comparison" id="compare" title="Open the order of battle"><small>'+attr(battle.strengthAt||'Reference strength')+' · People</small>'+
-   battle.sides.map((side,i)=>'<span style="--side:var(--'+(i?'red':'blue')+')">'+flagIcon(i)+'<b>'+headcount(side)+'</b><em class="captionSide">'+side.label+'</em></span>').join('')+'</button>'
+ if(!battle.fleetAt&&!battle.sides.every(s=>headcount(s)))return '';
+ const label=battle.fleetAt?battle.fleetAt+' · Vessels':(battle.strengthAt||'Reference strength')+' · People';
+ return '<button class="comparison" id="compare" title="Open the order of battle"><small>'+attr(label)+'</small>'+
+   battle.sides.map((side,i)=>'<span style="--side:var(--'+(i?'red':'blue')+')">'+flagIcon(i)+'<b>'+(side.vessels||headcount(side))+'</b><em class="captionSide">'+side.label+'</em></span>').join('')+'</button>'
 }
 function strengthLine(u){
  const n=headcount(u),army=battle.sides[u.side];
  if(n)return countText(u)+(battle.strengthAt&&!u.separate?' · '+attr(battle.strengthAt):'');
  if(!u.separate&&headcount(army))return 'Part of '+headcount(army)+' · unit count unknown';
- return u.strength==='Disputed'?'Headcount disputed':'Headcount unknown'
+ return BattleKit.isVessel(u.icon)?'Crew size unknown':u.strength==='Disputed'?'Headcount disputed':'Headcount unknown'
 }
 function reviewNote(){
  const note=battle.pack?.review;
  return note?'<aside class="review"><strong>For review</strong> '+attr(note)+'</aside>':''
 }
+function rosterMatches(entries,words){
+ if(!words.length)return [];
+ return entries.flatMap(([name,role],i)=>{
+   const text=searchText(name+' '+role);
+   return words.every(w=>text.includes(w))?[i]:[]
+ })
+}
 function renderRoster(){
- const summary=battle.strengthAt?'<div class="countScope">'+attr(battle.strengthAt)+' · People</div>':'';
+ const summary=(battle.strengthAt?'<div class="countScope">'+attr(battle.strengthAt)+' · People</div>':'')+
+   (battle.fleetAt?'<div class="countScope">'+attr(battle.fleetAt)+' · Vessels</div>':'');
  const row=u=>{
    const army=battle.sides[u.side],size=headcount(u);
    const state=u.pos[step]?'':u.pos.findIndex(Boolean)>step?'Enters '+battle.stages[u.pos.findIndex(Boolean)][0]:'Off map';
    const pooled=!u.separate&&headcount(army)&&army.units.filter(v=>!v.separate).every(v=>!headcount(v));
-   const value=size||(pooled?'':u.strength==='Disputed'?'Disputed':'Unknown');
+   const value=size||(pooled||BattleKit.isVessel(u.icon)?'':u.strength==='Disputed'?'Disputed':'Unknown');
+   const count=(u.children?.length||0)+(u.roster?.length||0);
    return '<button class="row" data-id="'+u.id+'">'+portrait(u.icon,u.side)+
-    '<span><b>'+u.name+'</b><small>'+formationType(u)+(state?' · '+state:'')+'</small></span>'+
+   '<span><b>'+u.name+'</b><small>'+formationType(u)+(count?' · '+count+(count===1?' entry':' entries'):'')+(state?' · '+state:'')+'</small><small class="matches"></small></span>'+
     (value?'<strong class="rowCount'+(size?'':' uncertain')+'">'+value+'</strong>':'')+icon('right',16)+'</button>'
  };
  const groups=battle.sides.map((side,i)=>{
@@ -205,18 +223,25 @@ function renderRoster(){
    if(!members.length)return '';
    const pooled=headcount(side)&&members.every(u=>!headcount(u));
    return '<div class="group">'+sideTitle(i,true)+
-    (pooled?'<div class="countNote">Combined count for the units below.</div>':'')+
+    (pooled?'<div class="countNote">Side total includes the units below.</div>':'')+
     members.map(row).join('')+'</div>'
  }).join('');
  const separate=units.filter(u=>u.separate).sort((a,b)=>Number(!!b.pos[step])-Number(!!a.pos[step]));
- const others=separate.length?'<div class="group apart"><div class="countScope">Outside the comparison</div>'+
+ const others=separate.length?'<div class="group apart"><div class="countScope">'+(summary?'Outside the comparison':'Other detachments')+'</div>'+
    battle.sides.map((side,i)=>separate.some(u=>u.side===i)?sideTitle(i)+separate.filter(u=>u.side===i).map(row).join(''):'').join('')+'</div>':'';
- return summary+groups+others+reviewNote()+'<div class="countNote">≈ means approximate. Figures on the map are symbolic.</div><button id="countSources" class="textBtn">'+icon('book',16)+'Sources and map notes</button>'
+ const find=(battle.pack?.theater||units.some(u=>u.roster||u.children))?'<input type="search" id="findUnit" aria-label="Find in this roster" placeholder="Find a commander, unit or ship"><p id="noUnits" hidden>No matching units.</p>':'';
+ return summary+find+groups+others+reviewNote()+'<div class="countNote">≈ means approximate. Figures on the map are symbolic.</div><button id="countSources" class="textBtn">'+icon('book',16)+'Sources and map notes</button>'
+}
+function relatedStudies(){
+ const related=(battle.pack?.related||[]).map(id=>atlas.find(b=>b.id===id)).filter(Boolean);
+ if(!related.length)return '';
+ return '<nav class="related" aria-label="Related studies"><h3>Related studies</h3>'+
+   related.map(b=>'<a href="#'+b.id+'/0"><span>'+attr(b.name)+'<small>'+attr(b.date)+'</small></span>'+icon('right',16)+'</a>').join('')+'</nav>'
 }
 function storyPanel(content){
  const s=lesson();
  if(!s||tab==='overview'){
-  content.innerHTML='<div class="copy">'+(s?'<button id="backStory" class="back">'+icon('back',15)+'Battle story</button>':'')+battle.overview.map(p=>'<p>'+p+'</p>').join('')+reviewNote()+'<button class="textBtn">'+icon('book',17)+'Sources and map notes</button></div>';
+  content.innerHTML='<div class="copy">'+(s?'<button id="backStory" class="back">'+icon('back',15)+'Battle story</button>':'')+battle.overview.map(p=>'<p>'+p+'</p>').join('')+reviewNote()+'<button class="textBtn">'+icon('book',17)+'Sources and map notes</button>'+relatedStudies()+'</div>';
   if(s)$('#backStory').onclick=()=>switchTab('story');
   content.querySelector('.textBtn').onclick=()=>guide(true);return
  }
@@ -228,6 +253,16 @@ function storyPanel(content){
  }).join('');
  content.innerHTML='<section class="lesson"><div class="chapter">Scene '+(step+1)+' of '+battle.stages.length+'<button id="sceneReplay">'+icon('reset',15)+'Replay scene</button></div>'+compareForces()+'<p>'+s.why+'</p><div class="follow">'+rows+'</div><button id="overviewLink">'+icon('book',16)+'Battle overview</button></section>';
  if($('#compare'))$('#compare').onclick=()=>{pause();switchTab('roster')};
+ if(step===battle.stages.length-1&&battle.pack?.start){
+   const sequence=atlas.filter(b=>b.campaign===battle.campaign&&b.pack?.start).sort(byStart);
+   const next=sequence[sequence.indexOf(battle)+1];
+   if(next){
+     const link=document.createElement('a');link.className='textBtn';link.id='nextStudy';
+     link.textContent='Next by date · '+next.name;
+     link.href='#'+next.id+'/0';content.append(link)
+   }
+   content.insertAdjacentHTML('beforeend',relatedStudies())
+ }
  $('#sceneReplay').onclick=replayScene;$('#overviewLink').onclick=()=>{pause();switchTab('overview')};
  for(let row of $$('.watch'))bindUnit(row);
  content.scrollTop=0
@@ -243,19 +278,50 @@ function renderPanel(){
  if(!u){
   content.innerHTML=renderRoster();
   $('#countSources').onclick=()=>guide(true);
+  const find=$('#findUnit');
+  if(find){
+    find.value=rosterQuery;
+    find.oninput=()=>{
+      rosterQuery=find.value;
+      const words=searchText(find.value.trim()).split(/\s+/).filter(Boolean);
+      for(const row of $$('#content .row')){
+        const unit=units.find(v=>v.id===row.dataset.id);
+        const text=searchText([unit.name,unit.short,unit.note,unit.kind].join(' '));
+        const entries=[...(unit.children||[]),...(unit.roster||[])];
+        const matches=rosterMatches(entries,words.filter(word=>!text.includes(word)));
+        row.hidden=!words.every(word=>text.includes(word))&&!matches.length;
+        const hits=matches.length?matches:rosterMatches(entries,words);
+        row.querySelector('.matches').textContent=hits.slice(0,2).map(i=>entries[i].slice(0,2).join(' · ')).join(' / ')+(hits.length>2?' +'+(hits.length-2):'');
+        row.dataset.child=hits.length===1&&hits[0]<unit.children?.length?hits[0]:-1
+      }
+      for(const group of $$('#content .group'))group.hidden=!group.querySelector('.row:not([hidden])');
+      $('#noUnits').hidden=!!$('#content .row:not([hidden])')
+    };
+    if(rosterQuery)find.oninput()
+  }
   $$('.row').forEach(e=>bindUnit(e));content.scrollTop=scroll;return
  }
  let loc=u.locations[min(step,u.locations.length-1)];
  let label=loc||'Off map at this time';
  let kids=u.children||[];
+ const names=u.roster||[];
+ const terms=searchText(rosterQuery.trim()).split(/\s+/).filter(Boolean);
+ const context=searchText([u.name,u.short,u.note,u.kind].join(' '));
+ const specific=terms.filter(w=>!context.includes(w));
+ const hits=new Set(rosterMatches(names,specific.length?specific:terms));
+ const roster=names.length?'<h3>Roster</h3><small>Individual positions are unverified.</small><ul class="rosterNames">'+
+   names.map(([name,role],i)=>'<li'+(hits.has(i)?' class="hit"':'')+'>'+attr(name)+'<small>'+attr(role)+'</small></li>').join('')+'</ul>':'';
  content.innerHTML='<div class="detail"><button class="back">'+icon('back',15)+'All forces</button>'+sideTitle(u.side)+'<div class="unitHead">'+portrait(u.icon,u.side)+'<div><h2>'+u.name+'</h2><small>'+formationType(u)+'</small><b class="detailCount">'+strengthLine(u)+'</b></div></div><div class="note">'+battle.stages[step][0]+' · '+label+'</div><p>'+u.note+'</p>'+
   (!loc?'<button id="arrival" class="textBtn">View at '+battle.stages[u.pos.findIndex(Boolean)][0]+'</button>':'<button id="locate" class="textBtn">'+icon('focus',16)+'Center on unit</button>')+
-  (kids.length&&loc?'<h3>Selected formations</h3>'+kids.map(([n,d],i)=>'<button class="child '+(child===i?'chosen':'')+'"><span>'+n+'<small>'+d+'</small></span>'+icon('focus',16)+'</button>').join(''):'')+'</div>';
+  (kids.length?'<h3>'+(BattleKit.isVessel(u.icon)?'Vessels and groups':'Selected formations')+'</h3>'+kids.map(([n,d],i)=>'<button class="child '+(child===i?'chosen':'')+'"><span>'+n+'<small>'+d+'</small></span>'+icon('focus',16)+'</button>').join(''):'')+
+  roster+'<button id="unitSources" class="textBtn">'+icon('book',16)+'Sources and map notes</button></div>';
+ $('#unitSources').onclick=()=>guide(true);
  $('.back').onclick=()=>switchTab('roster');
  if($('#arrival'))$('#arrival').onclick=()=>{jump(u.pos.findIndex(Boolean));if(small())fold(true)};
  if($('#locate'))$('#locate').onclick=()=>{child=-1;focusUnit();buildLabels();renderPanel();if(small())fold(true)};
- $$('.child').forEach((btn,i)=>btn.onclick=()=>{child=i;focusUnit();buildLabels();renderPanel();if(small())fold(true)});
+ $$('.child').forEach((btn,i)=>btn.onclick=()=>{if(!loc)jump(u.pos.findIndex(Boolean),0,false);child=i;focusUnit();buildLabels();renderPanel();if(small())fold(true)});
  content.scrollTop=scroll
+ if(!scroll&&hits.size)content.querySelector('.rosterNames .hit')?.scrollIntoView({block:'center'})
 }
 function switchTab(next){
  tab=next;if(active)home();else if(!customView)frameStory();active=null;hover=null;child=-1;$('#content').scrollTop=0;renderPanel();buildLabels()
@@ -263,10 +329,10 @@ function switchTab(next){
 function bindUnit(e){
  e.onmouseenter=()=>{hover=e.dataset.id;highlight()};
  e.onmouseleave=()=>{hover=null;highlight()};
- e.onclick=()=>pick(e.dataset.id)
+ e.onclick=()=>pick(e.dataset.id,Number(e.dataset.child??-1))
 }
-function pick(id){
- document.body.classList.remove('expanded');screenState();pause();chime();active=id;hover=null;child=-1;tab='roster';$('#content').scrollTop=0;
+function pick(id,sub=-1){
+ document.body.classList.remove('expanded');screenState();pause();chime();active=id;hover=null;child=sub;tab='roster';$('#content').scrollTop=0;
  focusUnit();renderPanel();buildLabels();fold(false);
 }
 function highlight(){
@@ -295,7 +361,30 @@ function buildLabels(){
  highlight();dirty=true
 }
 function placeLabels(){
- let occupied=[],maxY=$('#timeline').offsetTop-9;let svg='';
+ let occupied=[],maxY=mapBottom()-9;let svg='';
+ const labelGap=maxY<300?7:11;
+ const figures=[];
+ let landmark;
+ if(prefs.figures&&actors.shipCount){
+  for(const f of actors.figures)if(BattleKit.isVessel(f.icon)){
+    const [x,y]=cam.point(f.x,f.z,f.h),s=shipScale(cam.scale,f,actors);
+    figures.push([(x-9*s)*px,(y-18*s)*px,(x+9*s)*px,(y+s)*px])
+  }
+ }
+ const story=tab==='story'&&battle.pack?.fitScenes;
+ if(story&&prefs.figures)for(const f of actors.flags){
+   const [x,y]=cam.point(f.x,f.z,f.h),s=cam.scale*f.size;
+   figures.push([(x-1.75*s)*px,(y-10*s)*px,(x+6.5*s)*px,(y+s)*px])
+ }
+ if(story&&prefs.hints&&marked?.[2]&&!prefs.places){
+   const [x,y]=cam.point(...marked.slice(3));
+   figures.push([x*px-20,y*px-19,x*px+20,y*px+19])
+   landmark=positionHint([],figures,maxY);
+   if(landmark)occupied.push(landmark)
+ }
+ const box=$('#panel'),tools=$('#tools');
+ const panelX=box.offsetLeft+box.offsetWidth+4,panelY=box.offsetTop+box.offsetHeight+4;
+ const toolsX=tools.offsetLeft-6,toolsY=tools.offsetTop-4,width=main.clientWidth;
  for(let tag of $('#labels').children){
   if(tag.dataset.id){
    const u=units.find(u=>u.id===tag.dataset.id);
@@ -312,30 +401,52 @@ function placeLabels(){
   if(tab==='story'&&unit&&tag.lift>=13&&!prefs.overhead){
     l+=round(min(92,cam.scale*px*17));t+=22
   }
-  const box=$('#panel'),tools=$('#tools');
-  const valid=(l,t)=>l>=5&&l+w<=main.clientWidth-5&&t+h<maxY&&t>=6&&
-    (l>box.offsetLeft+box.offsetWidth+4||t>box.offsetTop+box.offsetHeight+4)&&
-    (l+w<tools.offsetLeft-6||(t+h<tools.offsetTop-4&&t>94))&&
-    occupied.every(B=>l>B[2]+5||l+w<B[0]-5||t>B[3]+11||t+h<B[1]-11);
+  const valid=(l,t)=>l>=5&&l+w<=width-5&&t+h<maxY&&t>=6&&
+    (l>panelX||t>panelY)&&(l+w<toolsX||(t+h<toolsY&&t>94))&&
+    occupied.every(B=>l>B[2]+5||l+w<B[0]-5||t>B[3]+labelGap||t+h<B[1]-labelGap);
   let found=false;
-  if(x>0&&x<main.clientWidth&&y>0&&y<maxY+15){
+  if(x>0&&x<width&&y>0&&y<maxY+15){
     const candidates=unit?[t,topAnchor,topAnchor-43,topAnchor-85,topAnchor-122]:[t];
-    for(let ny of candidates){
-      let nx=clamp(l,6,main.clientWidth-w-6);
-      if(valid(nx,ny)){found=true;l=nx;t=ny;break}
+    if(unit&&story)candidates.push(round(y+20),round(y+63),round(y+106));
+    // Prefer a short leader to covering a ship, a flag or the landmark.
+    const offsets=unit&&(figures.length||story)?[0,round(w*.65),-round(w*.65)]:[0];
+    let fallback;
+    for(const dx of offsets){
+      const left=clamp(l+dx,6,width-w-6);
+      for(const top of candidates){
+        if(!valid(left,top))continue;
+        fallback??=[left,top];
+        if(figures.some(B=>left<=B[2]&&left+w>=B[0]&&top<=B[3]&&top+h>=B[1]))continue;
+        found=true;l=left;t=top;break
+      }
+      if(found)break
+    }
+    if(!found&&fallback){[l,t]=fallback;found=true}
+    // On a short screen a long name may have only one gap between the
+    // mast, tools and earlier labels. Use their edges as final candidates.
+    if(!found&&unit&&story){
+      const tops=[7,panelY+1,maxY-h-1,...occupied.flatMap(b=>[b[1]-h-labelGap-1,b[3]+labelGap+1])];
+      const lefts=[clamp(l,6,toolsX-w-1),6,panelX+1,toolsX-w-1,width-w-6,...occupied.flatMap(b=>[b[0]-w-6,b[2]+6])];
+      lefts.sort((a,b)=>abs(a-l)-abs(b-l));
+      for(const top of tops.sort((a,b)=>abs(a-y)-abs(b-y))){
+        const left=lefts.find(a=>valid(a,top)&&(top>=y+9||top+h<=y-13||a>x+9||a+w<x-9));
+        if(left!==undefined){found=true;l=left;t=top;break}
+      }
     }
   }
   tag.style.visibility=found?'visible':'hidden';if(!found)continue;
   if(unit){
-    let end=round(y-clamp(cam.scale*px*2.3,9,34)),start=t+h+5,mid=round(l+w/2);
-    if(end-start>10||abs(mid-x)>10)svg+='<path d="M'+mid+' '+start+'L'+round(x)+' '+end+'" stroke="#301f25" stroke-width="3"/><path d="M'+mid+' '+start+'L'+round(x)+' '+end+'" stroke="#ffe9b3" stroke-width="1.4"/><circle cx="'+round(x)+'" cy="'+end+'" r="3" fill="#ffdf93" stroke="#241823" stroke-width="1.5"/>';
+    const below=t>y;
+    tag.classList.toggle('below',below);
+    let end=round(y+(below?3:-clamp(cam.scale*px*2.3,9,34))),start=below?t-5:t+h+5,mid=round(l+w/2);
+    if(abs(end-start)>10||abs(mid-x)>10)svg+='<path d="M'+mid+' '+start+'L'+round(x)+' '+end+'" stroke="#301f25" stroke-width="3"/><path d="M'+mid+' '+start+'L'+round(x)+' '+end+'" stroke="#ffe9b3" stroke-width="1.4"/><circle cx="'+round(x)+'" cy="'+end+'" r="3" fill="#ffdf93" stroke="#241823" stroke-width="1.5"/>';
   }
   tag.style.transform='translate('+l+'px,'+t+'px)';occupied.push([l,t,l+w,t+h])
  }
  if($('#leaders').dataset.layout!==svg){$('#leaders').innerHTML=svg;$('#leaders').dataset.layout=svg}
- positionHint(occupied,maxY);
+ if(!landmark)positionHint(occupied,figures,maxY);
 }
-function positionHint(occupied,maxY){
+function positionHint(occupied,figures,maxY){
  const spot=$('#spot');spot.hidden=true;
  if(!prefs.hints||!marked?.[2]||active||prefs.places||tab!=='story')return;
  const [u,v]=cam.point(...marked.slice(3));
@@ -346,17 +457,60 @@ function positionHint(occupied,maxY){
  const badge=$('#spot b');badge.style.visibility='hidden';
  const w=badge.offsetWidth,h=badge.offsetHeight;
  const lower=marked[2]==='La Lune'||marked[2]==='Governor’s court';
- const sides=[[22,-h/2],[-w-22,-h/2]],up=[-w/2,-h-20],down=[-w/2,19];
- for(let [a,b] of (lower?[down,...sides,up]:[up,...sides,down])){
+ const mid=clamp(x-w/2,6,width-w-9)-x;
+ const sides=[[22,-h/2],[-w-22,-h/2]],up=[mid,-h-20],down=[mid,19];
+ const options=lower?[down,...sides,up]:[up,...sides,down];
+ for(let dx of [-w-14,14])options.push([dx,-h-14],[dx,14]);
+ for(const dx of [0,-w])options.push([dx,20],[dx,-h-20]);
+ let best;
+ for(let [a,b] of options){
    let l=a+x,t=b+y;
    if(l<5||l+w>width-8||t<8||t+h>maxY||l<box.offsetLeft+box.offsetWidth&&t<box.offsetTop+box.offsetHeight||l+w>$('#tools').offsetLeft-7&&t+h>$('#tools').offsetTop-2)continue;
    if(occupied.some(B=>l<B[2]+4&&l+w>B[0]-4&&t<B[3]+6&&t+h>B[1]-6))continue;
-   badge.style.transform='translate('+round(a)+'px,'+round(b)+'px)';badge.style.visibility='visible';break;
+   best??=[a,b];
+   if(figures.some(B=>l<B[2]&&l+w>B[0]&&t<B[3]&&t+h>B[1]))continue;
+   best=[a,b];break
+ }
+ if(best){
+   const [a,b]=best.map(round);
+   badge.style.transform='translate('+a+'px,'+b+'px)';badge.style.visibility='visible';
+   return [x+a-5,y+b-6,x+a+w+5,y+b+h+6]
  }
 }
 function frameStory(){
  const shot=tab==='story'&&!prefs.overhead?lesson()?.camera:null;
  view=(shot||battle.view).slice(0,5);zoom=shot?.[5]||1;dirty=true
+}
+// Fit the entire movement, not the instantaneous positions. A stable camera
+// during playback also makes the same view reproducible when seeking.
+function fitScene(usable,available,scale){
+ const s=lesson();
+ if(!battle.pack?.fitScenes||tab!=='story'||customView||prefs.overhead||s.camera)return;
+ const [,,,angle,tilt]=battle.view;
+ const projection=camera(0,0,1,angle,tilt,0,0,0);
+ const watched=new Set(s.keys.map(([id])=>id));
+ const action=[],rest=[];
+ for(const u of units){
+   const end=u.pos[step];if(!end)continue;
+   const path=s.paths[u.id],points=!step||path||watched.has(u.id)?action:rest;
+   for(const [,x,z,h=0] of path||[[0,...end]]){
+     points.push(projection.point(x,z,world.terrain(x,z)+h));
+     for(const [,,a,b] of u.children||[])points.push(projection.point(x+a,z+b,world.terrain(x+a,z+b)+h))
+   }
+ }
+ for(const cue of s.cues)if(cue.length>2)action.push(projection.point(...cue.slice(3)));
+ const fit=points=>{
+   const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
+   const l=min(...xs),r=max(...xs),t=min(...ys),b=max(...ys);
+   return {x:(l+r)/2,y:(t+b)/2,k:min((usable-28)/(r-l+12),(available-64)/(b-t+14),scale*2.35)}
+ };
+ const whole=fit(action.concat(rest)),detail=fit(action);
+ // Keep nearby stationary groups in context. Only leave out distant groups
+ // when they would substantially reduce the scale of the scene.
+ const {x,y,k}=detail.k>whole.k*1.33?detail:whole;
+ zoom=clamp(k/scale,.58,2.35);
+ const [east,south]=projection.unproject(x,y-22/(scale*zoom));
+ view=[east,south,0,angle,tilt]
 }
 function home(){
  customView=false;prefs.overhead=false;frameStory();layerButtons();dirty=true
@@ -380,13 +534,15 @@ function scaleBy(k,x,y){
  dirty=true
 }
 function renderScene(){
- const W=main.clientWidth,H=main.clientHeight,T=$('#timeline').offsetTop;
+ const W=main.clientWidth,H=main.clientHeight,T=mapBottom();
  main.style.setProperty('--actual-bar', (H-T)+'px');
  const offset=collapsed||small()||document.body.classList.contains('expanded')?0:$('#panel').offsetLeft+$('#panel').offsetWidth;
  let top=small()?58:0,right=small()?20:46;
  let usable=W-offset-right,available=T-top;
- let s=zoom*min(usable/battle.view[5],available/(prefs.overhead?161:battle.view[6]));
- if(small())s=zoom*min(usable/(battle.phoneSpan||135),available/(prefs.overhead?158:103));
+ const scale=small()?min(usable/(battle.phoneSpan||135),available/(prefs.overhead?158:103)):
+   min(usable/battle.view[5],available/(prefs.overhead?161:battle.view[6]));
+ if(scale>0)fitScene(usable,available,scale);
+ let s=zoom*scale;
  const [a,b,c,d]=battle.bounds;
  view[0]=clamp(view[0],a,b);view[1]=clamp(view[1],c,d);
  let tilt=prefs.overhead?1.545:view[4];
@@ -431,8 +587,27 @@ function loop(now){
 
 function guide(notes=false){
  pause();closeMenus();
- let modal=$('#manual');
- $('#guideText').innerHTML='<h3>Play the battle</h3><p>Press Play to follow the whole battle. Choose a time to watch one scene or drag the gold marker to move through it. Replay scene repeats the current chapter. The return button starts the battle again.</p><p>Blue and red arrows follow the groups named in Battle story. A gold ring marks the landmark or event in the caption. Flashes and smoke represent exchanges of fire. The speaker turns on sound effects. Read aloud uses a local English voice when one is available.</p><h3>Exploring the map</h3><dl><dt>Rotate and tilt</dt><dd>Drag the map</dd><dt>Pan</dt><dd>Shift + drag or two fingers</dd><dt>Zoom</dt><dd>Scroll, pinch or + / −</dd><dt>Face north</dt><dd>Select the compass</dd><dt>Reset view</dt><dd>Home</dd><dt>Play or pause</dt><dd>Space</dd><dt>Change event</dt><dd>Left / right arrow</dd></dl><p>Select a formation on the map or in the roster to see its position at each event. Battle story labels the groups in the scene. Order of battle restores the full set of unit labels. Use Map layers to switch to an overhead view or reveal place names.</p><h3>Reading troop strengths</h3><p>Counts refer to people. The ≈ sign marks estimates. Side totals include their listed formations. Separate detachments fall outside the comparison, even when they appear later on the map. A company or battalion can vary in size.</p><h3 id="notes">'+battle.name+'</h3><p>'+battle.accuracy+'</p>'+reviewNote()+'<p>Times are approximate. Each marker is a representative position. A figure may stand for many people. The flags and side colors are visual keys. The paths, cannon symbols, smoke and rhythm of fire illustrate events. They do not establish exact positions, trajectories, gun counts or elapsed time.</p><h3>Sources</h3>'+(battle.sources.length?'':'<p>No references supplied. Treat this entry as a study draft.</p>')+battle.sources.map(([t,link,d])=>'<a href="'+link+'" target="_blank" rel="noopener noreferrer">'+t+icon('link',16)+'</a><small>'+d+'</small>').join('');
+ const modal=$('#manual');
+ const sources=battle.sources.map(([title,link,scope])=>
+   '<a href="'+attr(link)+'" target="_blank" rel="noopener noreferrer">'+attr(title)+icon('link',16)+'</a><small>'+attr(scope)+'</small>').join('');
+ $('#guideText').innerHTML=[
+  '<h3>Find a study</h3>',
+  '<p>Open <b>Battles</b> to look for a commander, regiment, ship or place. Choose a year or theater to narrow the list. Use <b>With ships</b> to include river crossings and landings, <b>Naval charts</b> for open water and island maps, or <b>Vessel totals</b> to compare fleets.</p>',
+  '<p>Choose <b>For review</b> to see disputed details and sources together. Export saves the notes for the results on screen. Open <b>Battle overview</b> to find related studies in the campaign.</p>',
+  '<h3>Play the battle</h3>',
+  '<p>Press Play to follow the whole battle. Choose a time or scene number to watch one scene, or drag the gold marker to move through it. Replay scene repeats that chapter. The return button starts the battle again.</p>',
+  '<p>Blue and red arrows follow the groups named in Battle story. A gold ring marks the landmark or event in the caption. The speaker turns on sound effects. Read aloud uses a local English voice when one is available.</p>',
+  '<h3>Exploring the map</h3>',
+  '<dl><dt>Rotate and tilt</dt><dd>Drag the map</dd><dt>Pan</dt><dd>Shift + drag or two fingers</dd><dt>Zoom</dt><dd>Scroll, pinch or + / −</dd><dt>Face north</dt><dd>Select the compass</dd><dt>Reset view</dt><dd>Home</dd><dt>Play or pause</dt><dd>Space</dd><dt>Change event</dt><dd>Left / right arrow</dd></dl>',
+  '<p>Select a formation on the map or in the roster to follow its position. Battle story labels the groups in the scene. Order of battle restores the full set of unit labels. Use Map layers for an overhead view or place names.</p>',
+  '<h3>Reading the roster</h3>',
+  '<p>The ≈ sign marks estimates. Side totals include their listed formations. Separate detachments fall outside the comparison. The reference time stays fixed as you play. A vessel total may count only ships of the line, even when the roster includes smaller escorts.</p>',
+  '<p>Choose a formation or squadron to find its companies, captains and ships. Select a mapped entry to focus on it. A list headed Roster records people or groups whose individual positions remain uncertain. Some names come from service records that cover several days.</p>',
+  '<h3 id="notes">'+attr(battle.name)+(battle.pack?.theater?' · '+attr(battle.pack.theater):'')+'</h3>',
+  '<p>'+attr(battle.accuracy)+'</p>',reviewNote(),
+  '<p>Times and paths are approximate. Each marker represents a position. One figure can stand for many people, and a ship or boat may represent a group of vessels. Mounted figures identify parties on horseback. Flags and colors distinguish sides. Smoke and flashes illustrate the sequence of events.</p>',
+  '<h3>Sources</h3>',sources||'<p>No references supplied. Treat this entry as a study draft.</p>'
+ ].join('');
  modal.showModal();modal.scrollTop=notes?$('#notes').offsetTop-15:0
 }
 function closeMenus(){
@@ -441,10 +616,10 @@ function closeMenus(){
 function popup(id){
  const e=$('#'+id),m=$('#'+e.getAttribute('aria-controls')),open=m.hidden;closeMenus();if(!open)return;
  e.setAttribute('aria-expanded',true);m.hidden=false;
- m.style.left=clamp(e.getBoundingClientRect().left,10,main.clientWidth-m.offsetWidth-10)+'px';
+ m.style.left=clamp(e.getBoundingClientRect().left,10,document.documentElement.clientWidth-m.offsetWidth-10)+'px';
 }
 function layerButtons(){
- let options={routes:'Movement arrows',artillery:'Battle effects',hints:'Story highlights',units:'Unit labels',places:'Place names',figures:'Troops and flags',effects:'Smooth motion',overhead:'Overhead view'};
+ let options={routes:'Movement arrows',artillery:'Battle effects',hints:'Story highlights',units:'Unit labels',places:'Place names',figures:'People, ships and flags',effects:'Smooth motion',overhead:'Overhead view'};
  if(world.hasRelief)options.contours='Relief lines';
  $('#layerMenu').innerHTML='<h2>Map layers</h2>'+Object.entries(options).map(([k,v])=>'<button class="choice" role="checkbox" aria-checked="'+prefs[k]+'" data-k="'+k+'">'+v+'<i>'+(prefs[k]?icon('check',15):'')+'</i></button>').join('');
  $$('.choice').forEach(e=>e.onclick=()=>{
@@ -523,14 +698,20 @@ canvas.onpointerup=e=>{
  pointers.delete(e.pointerId);canvas.classList.remove('moving');
  if(!dragged&&prefs.figures){
   let X=e.offsetX/px,Y=e.offsetY/px;
-  let f=actors.figures.find(q=>q.visible&&Math.hypot(q.screen[0]-X,q.screen[1]-Y)<max(6,cam.scale*1.6));
-  if(f)pick(f.id);
+  let f,nearest=Infinity;
+  for(const q of actors.figures){
+    if(!q.visible)continue;
+    const d=Math.hypot(q.screen[0]-X,q.screen[1]-Y);
+    if(d<nearest&&d<max(6,cam.scale*(BattleKit.isVessel(q.icon)?3.6:1.6))){nearest=d;f=q}
+  }
+  if(f)pick(f.id,f.squadron?f.sub:-1);
  }
 };
 canvas.onpointercancel=e=>{pointers.delete(e.pointerId);canvas.classList.remove('moving')};
 canvas.oncontextmenu=e=>e.preventDefault();
 canvas.addEventListener('wheel',e=>{e.preventDefault();scaleBy(Math.exp(-clamp(e.deltaY,-160,160)*.002),e.offsetX,e.offsetY);interaction()},{passive:false});
 document.addEventListener('keydown',e=>{
+ if(e.code==='Escape'&&$('.popup:not([hidden])')){closeMenus();$('#battles').focus();return}
  if($('dialog[open]')||e.target.matches('input,textarea,select')||e.metaKey||e.altKey||e.ctrlKey)return;
  if(e.code==='Escape'){
   if($('.popup:not([hidden])'))closeMenus();else if(active)switchTab('roster');else if(small())fold(true);
@@ -549,6 +730,13 @@ addEventListener('resize',()=>{if(small()!==previousSmall){previousSmall=small()
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)pause()});
 document.fonts.ready.then(()=>{dirty=true});
 initWorkshop();
-const [key,initial]=location.hash.slice(1).split('/');
-setBattle(atlas.find(b=>b.id===key)||atlas[0],Number.parseInt(initial,10)||0);
+function openLocation(){
+ const [key,initial]=location.hash.slice(1).split('/');
+ const entry=atlas.find(b=>b.id===(key||document.body.dataset.start));
+ if(!entry&&battle)return;
+ closeMenus();
+ setBattle(entry||atlas[0],Number.parseInt(initial,10)||0)
+}
+addEventListener('hashchange',openLocation);
+openLocation();
 requestAnimationFrame(loop);

@@ -2,6 +2,9 @@
 const attr=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const shelf='battle-atlas:pack:1:';
 const bundled=new Set(atlas.map(b=>b.id));
+// Keep draft layout edits out of the portable ship/boat format. Key by ID
+// because the JSON tab and placement tool both replace the unit objects.
+const landLayouts=new Map();
 let working,previewEntry=null,editingId=null,unitId='',page='story',chapter=0,raw=null,changed=false;
 let planImage,planKey,planCam;
 function initWorkshop(){
@@ -101,42 +104,106 @@ function reviewBatch(batch){
    message('Collection added to Battles.')
  }
 }
+// Keep the timeline consistent across the library, review queue and next-study link.
+function byStart(a,b){
+ const date=(a.pack?.start||'9999').localeCompare(b.pack?.start||'9999');
+ const april19=['lexington','concord','battle-road'];
+ return date||april19.indexOf(a.id)-april19.indexOf(b.id)||a.id.localeCompare(b.id)
+}
+function withShips(b){
+ return b.pack?.terrain?.sea||b.sides.some(s=>s.units.some(u=>BattleKit.isVessel(u.icon)))
+}
+function searchText(s){
+ return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’‘'ʼ]/g,'')
+   .replace(/ł/g,'l').replace(/ø/g,'o').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/ß/g,'ss')
+   .replace(/[–—‑-]/g,' ')
+}
+const libraryFilter={query:'',theater:'',year:'',water:'',review:false};
 function renderLibrary(){
- const menu=$('#battleMenu');
+ const menu=$('#battleMenu'),state=libraryFilter;
+ const rows=atlas.map((b,i)=>{
+   const roster=b.sides.flatMap(s=>[s.name,...s.units.flatMap(u=>[u.name,u.short,u.kind,u.note,...(u.children||[]).flatMap(c=>c.slice(0,2)),...(u.roster||[]).flat()])]);
+   const terms=[b.name,b.place,b.date,b.campaign,b.id,b.pack?.theater,...roster,...b.overview,
+     ...b.places.map(p=>p[0]),...b.stages.flat(),...b.sources.flatMap(([name,,scope])=>[name,scope]),
+     ...b.story?.flatMap(s=>[s.why,...s.cues.flatMap(c=>c.slice(1,3))])||[],
+     withShips(b)?'ship':'',b.pack?.terrain?.sea?'naval sea':'',b.fleetAt?'fleet '+b.fleetAt:'',
+     b.pack?.review?'review '+b.pack.review:''];
+   return {b,i,title:searchText(b.name+' '+b.id),terms:searchText(terms.join(' '))}
+ }).sort((a,b)=>byStart(a.b,b.b));
+ const options=(values,key)=>{
+   const choices=[...new Set(values.filter(Boolean))].sort();
+   if(!choices.includes(state[key]))state[key]='';
+   return choices.map(v=>'<option'+(v===state[key]?' selected':'')+'>'+attr(v)+'</option>').join('')
+ };
  menu.innerHTML='<div class="shelfTop"><h2>Battles</h2><button id="newStudy">'+icon('plus',17)+'Workshop</button></div>'+
-   '<input type="search" id="filterBattles" aria-label="Search battles" placeholder="Battle, year, commander, unit or ship"><div id="libraryList"></div>'+(atlas.some(b=>b.local)?'<button id="backup" class="textBtn">Export saved studies</button>':'');
+   '<div class="shelfFilter"><input type="search" id="filterBattles" aria-label="Search battles" value="'+attr(state.query)+'" placeholder="Battle, commander, regiment or ship">'+
+   '<div class="shelfSelect"><select id="libraryYear" aria-label="Start year"><option value="">All years</option>'+options(rows.map(({b})=>b.pack?.start?.slice(0,4)),'year')+'</select>'+
+   '<select id="libraryTheater" aria-label="Theater"><option value="">All theaters</option>'+options(rows.map(({b})=>b.pack?.theater),'theater')+'</select></div>'+
+   '<div class="shelfToggles"><select id="libraryWater" aria-label="Naval studies">'+
+   '<option value="">All studies</option><option value="sea">Naval charts</option><option value="ships">With ships</option>'+
+   '<option value="vessels">Vessel totals</option></select><button id="reviewOnly" aria-pressed="'+state.review+'">For review</button>'+
+   '<button id="clearLibrary">Clear</button></div></div><div id="libraryList"></div>'+
+   (atlas.some(b=>b.local)?'<button id="backup" class="textBtn">Export saved studies</button>':'');
  if($('#backup'))$('#backup').onclick=()=>download('My-Battle-Atlas.json',JSON.stringify(atlas.filter(b=>b.local).map(b=>b.pack),null,2),'application/json');
+ function review({pack,sources}){
+   if(!state.review)return '';
+   return '<div class="queueNote">'+attr(pack.review)+'<details><summary>Sources ('+sources.length+')</summary>'+
+     sources.map(([title,url,scope])=>'<a href="'+attr(url)+'" target="_blank" rel="noopener noreferrer">'+attr(title)+'</a><small>'+attr(scope)+'</small>').join('')+
+     '</details></div>'
+ }
  function filter(){
-   const q=$('#filterBattles').value.trim().toLowerCase();
+   const words=searchText(state.query.trim()).split(/\s+/);
    const groups=new Map();
-   for(const [i,b] of atlas.entries()){
-     const roster=b.sides.flatMap(s=>[s.name,...s.units.flatMap(u=>[u.name,u.kind,u.note,...(u.children||[]).flatMap(c=>c.slice(0,2))])]);
-     const terms=[b.name,b.place,b.date,b.campaign,b.id,...roster, ...b.overview,
-       b.pack?.terrain?.sea?'naval sea fleet':'',b.pack?.review?'review':''].join(' ').toLowerCase();
-     if(!q.split(/\s+/).every(word=>terms.includes(word)))continue;
+   // Prefer a match in the title over a passing reference in another study.
+   // Retain the campaign chronology within each set of results.
+   const inTitle=row=>words.every(word=>row.title.includes(word));
+   const ordered=words[0]?[...rows.filter(inTitle),...rows.filter(row=>!inTitle(row))]:rows;
+   for(const {b,i,terms} of ordered){
+     if(state.year&&!b.pack?.start?.startsWith(state.year))continue;
+     if(state.theater&&state.theater!==b.pack?.theater)continue;
+     if(state.water==='sea'&&!b.pack?.terrain?.sea)continue;
+     if(state.water==='ships'&&!withShips(b))continue;
+     if(state.water==='vessels'&&!b.fleetAt||state.review&&!b.pack?.review)continue;
+     if(!words.every(word=>terms.includes(word)))continue;
      if(!groups.has(b.campaign))groups.set(b.campaign,[]);
      groups.get(b.campaign).push([b,i])
    }
-   for(const entries of groups.values())entries.sort(([a],[b])=>{
-     const byDate=(a.pack?.start||'9999').localeCompare(b.pack?.start||'9999');
-     const april19=['lexington','concord','battle-road'];
-     return byDate||april19.indexOf(a.id)-april19.indexOf(b.id)
-   });
-   $('#libraryList').innerHTML=[...groups].map(([campaign,entries])=>
-    '<h3>'+attr(campaign)+' · '+entries.length+'</h3>'+entries.map(([b,i])=>'<div class="shelfRow"><button class="menuRow" data-i="'+i+'"><span>'+attr(b.name)+(b.pack?.terrain?.sea?' <em class="seaTag">Naval</em>':'')+'<small>'+attr(b.date)+' · '+attr(b.place)+(b.local?' · Local':b===previewEntry?' · Preview':'')+'</small></span>'+(battle===b?icon('check',18):'')+'</button>'+
-      (b.local?'<button class="editLocal" data-i="'+i+'">Edit</button>':'')+'</div>').join('')).join('')||'<p>No matching battles.</p>';
+   const filtered=[...groups.values()].flat();
+   $('#clearLibrary').disabled=!Object.values(state).some(Boolean);
+   $('#libraryList').innerHTML=(state.review&&filtered.length?'<button id="exportReview" class="textBtn">Export '+filtered.length+' review note'+(filtered.length===1?'':'s')+'</button>':'')+
+    ([...groups].map(([campaign,entries])=>'<h3>'+attr(campaign)+' · '+entries.length+'</h3>'+
+     entries.map(([b,i])=>'<div class="shelfRow"><button class="menuRow" data-i="'+i+'"'+(battle===b?' aria-current="true"':'')+'><span>'+attr(b.name)+(withShips(b)?' <em class="seaTag">'+(b.pack?.terrain?.sea?'Naval':'Ships')+'</em>':'')+
+       '<small>'+attr(b.date)+' · '+attr(b.place)+(b.local?' · Local':b===previewEntry?' · Preview':'')+'</small></span>'+(battle===b?icon('check',18):'')+'</button>'+
+       (b.local?'<button class="editLocal" data-i="'+i+'">Edit</button>':'')+'</div>'+review(b)).join('')).join('')||'<p>No matching battles.</p>');
+   if($('#exportReview'))$('#exportReview').onclick=()=>{
+     const notes=filtered.map(([b])=>({id:b.id,name:b.name,date:b.date,review:b.pack.review,sources:b.sources}));
+     download('Battle-Atlas-review.json',JSON.stringify(notes,null,2),'application/json')
+   };
    for(const e of $$('.menuRow'))e.onclick=()=>{closeMenus();if(battle!==atlas[e.dataset.i])setBattle(atlas[e.dataset.i]);chime()};
-   for(const e of $$('.editLocal'))e.onclick=()=>openWorkshop(atlas[e.dataset.i])
+   for(const e of $$('.editLocal'))e.onclick=()=>openWorkshop(atlas[e.dataset.i]);
+   $('#libraryList').scrollTop=0
  }
- $('#filterBattles').oninput=filter;filter();
- $('#newStudy').onclick=()=>openWorkshop()
+ $('#filterBattles').oninput=e=>{state.query=e.target.value;filter()};
+ $('#libraryYear').onchange=e=>{state.year=e.target.value;filter()};
+ $('#libraryTheater').onchange=e=>{state.theater=e.target.value;filter()};
+ $('#libraryWater').value=state.water;
+ $('#libraryWater').onchange=e=>{state.water=e.target.value;filter()};
+ $('#reviewOnly').onclick=e=>{
+   state.review=!state.review;e.currentTarget.setAttribute('aria-pressed',state.review);filter()
+ };
+ $('#clearLibrary').onclick=()=>{
+   Object.assign(state,{query:'',theater:'',year:'',water:'',review:false});
+   renderLibrary();$('#filterBattles').focus()
+ };
+ $('#newStudy').onclick=()=>openWorkshop();
+ filter()
 }
 function download(filename,text,type){
  const src=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');
  a.href=src;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(src),5000)
 }
 function studyBrief(){
- return 'Create a Battle Atlas v1 JSON file for [battle, date and war]. Research the landscape, order of battle and timeline using reliable primary or historical sources. Include the HTTPS links with their scope. Write an engaging 5–8 scene playthrough with concise captions, causes and consequences. Identify uncertain placements, strengths and times. Do not invent units or sources. Output only a valid .json file, no code changes.\n\nUse the attached fictional example as a structural model. Use a unique lowercase slug, 2 sides and at least 2 scenes. Supply numeric people for each sourced headcount (side or unit), with estimate:true when approximate. Use kind for organizational descriptions such as 4 companies. Omit unsupported headcounts. Set strengthAt to the time and place for the comparison and separate:true on units outside it. Never add a parent to its own detachments. Coordinates are [east,south] in a compressed field, north up, roughly -70 to 70 horizontally and -45 to 45 vertically. Keep relative heights and crossings. Each hill or grove is [x,z,eastRadius,southRadius,height or tree count]. Roads and rivers are [width, point, point, ...], bridges [x,z,x2,z2,width], walls [x,z,x2,z2], farms [x,z,buildingCount]. Unit at, scene move and enter accept a place name or [x,z]. Omit at for late arrivals, use enter to place them, exit is a list of IDs. Omitted units hold. For bends use paths instead of move for that unit, e.g. {"west":[[0,-30,10],[0.5,-20,0],[0.9,0,0]]}. Start at prior endpoint. Optional watch maps present IDs to short actions. Use cues instead of caption and focus for multiple beats, e.g. [[0,"First caption","Bridge"],[0.5,"Next caption","East bank"]]. Use seconds for duration. Optional exchange pairs show symbolic smoke. See the example for all required metadata.\n\n'+JSON.stringify(starterPack,null,2)
+ return 'Create a Battle Atlas v1 JSON file for [battle, date and war]. Research the landscape, order of battle and timeline using reliable primary or historical sources. Include the HTTPS links with their scope. Write an engaging 5–8 scene playthrough with concise captions, causes and consequences. Give a start date (YYYY-MM-DD), optional theater, and a review note identifying uncertain placements, strengths and times. Set fitScenes to true for automatic story framing. For a sea chart set terrain.sea to true and use islands [east,south,eastRadius,southRadius]. Use icon ship or boat for vessels with one figure per marker, rider for mounted parties, citizen for civilians. Use vessels on both sides with fleetAt for a comparable ship count. For units include children [name,role,eastOffset,southOffset] for mapped subdivisions and roster [name,role] for entries without individual positions. Both are arrays of entries. Do not invent units or sources. Output only a valid .json file, no code changes.\n\nUse the attached fictional example as a structural model. Use a unique lowercase slug, 2 sides and at least 2 scenes. Supply numeric people for each sourced headcount (side or unit), with estimate:true when approximate. Use kind for organizational descriptions such as 4 companies. Omit unsupported headcounts. Set strengthAt to the time and place for the comparison and separate:true on units outside it. Never add a parent to its own detachments. Coordinates are [east,south] in a compressed field, north up, roughly -70 to 70 horizontally and -45 to 45 vertically. Keep relative heights and crossings. Each hill or grove is [x,z,eastRadius,southRadius,height or tree count]. Roads and rivers are [width, point, point, ...], bridges [x,z,x2,z2,width], walls [x,z,x2,z2], farms [x,z,buildingCount]. Unit at, scene move and enter accept a place name or [x,z]. Omit at for late arrivals, use enter to place them, exit is a list of IDs. Omitted units hold. For bends use a single paths entry for that unit, e.g. {"west":[[0,-30,10],[0.5,-20,0],[0.9,0,0]]}. Start at prior endpoint. Optional watch maps present IDs to short actions. For multiple beats supply cues only, e.g. [[0,"First caption","Bridge"],[0.5,"Next caption","East bank"]]. Use seconds for duration. Optional exchange pairs show symbolic smoke. See the example for all required metadata.\n\n'+JSON.stringify(starterPack,null,2)
 }
 function openWorkshop(entry){
  closeMenus();pause();
@@ -159,6 +226,7 @@ function unique(id){
  return next
 }
 function loadDraft(input,existing=null){
+ landLayouts.clear();
  working=JSON.parse(JSON.stringify(input));editingId=existing;
  if(!editingId&&atlas.some(b=>b.id===working.id)){
    working.id=unique(working.id+'-copy');working.name=working.name.slice(0,82)+' (copy)'
@@ -197,6 +265,19 @@ const allUnits=()=>working.sides.flatMap(side=>side.units);
 const chosen=()=>allUnits().find(u=>u.id===unitId);
 const workScene=()=>working.scenes[chapter];
 function markEdit(){changed=true;message('Unsaved changes · Preview to check the playthrough.')}
+function changeFigure(u,value){
+ const vessel=BattleKit.isVessel(value);
+ if(vessel&&!BattleKit.isVessel(u.icon)){
+   const layout={};
+   for(const key of ['columns','rows'])if(key in u){layout[key]=u[key];delete u[key]}
+   landLayouts.set(u.id,layout)
+ }else if(!vessel&&BattleKit.isVessel(u.icon)&&landLayouts.has(u.id)){
+   Object.assign(u,landLayouts.get(u.id));
+   landLayouts.delete(u.id)
+ }
+ if(value)u.icon=value;else delete u.icon;
+ markEdit()
+}
 function placeUnit(pos){
  safely(()=>{
    syncRaw();
@@ -306,7 +387,7 @@ function drawForm(){
  function field(o,k,label,rows=0,root=form){
    const wrap=append('label',label,root),e=append(rows?'textarea':'input','',wrap);
    if(rows)e.rows=rows;
-   e.value=o[k]??'';e.oninput=()=>{if(!e.value&&['short','strength','note','label','kind'].includes(k))delete o[k];else o[k]=e.value;markEdit()};
+   e.value=o[k]??'';e.oninput=()=>{if(!e.value&&['short','strength','note','label','kind','start','theater','review','fleetAt'].includes(k))delete o[k];else o[k]=e.value;markEdit()};
    return e
  }
  function button(text,fn,root=form){
@@ -328,6 +409,17 @@ function drawForm(){
    field(working,'name','Battle name');field(working,'id','Unique ID');
    field(working,'campaign','War or campaign');
    let pair=row();field(working,'date','Date',0,pair);field(working,'place','Place',0,pair);
+   const dates=row();field(working,'start','Sort date',0,dates).type='date';field(working,'theater','Theater',0,dates);
+   select('Story framing',[['fixed','Map view'],['fit','Fit movements to screen']],working.fitScenes?'fit':'fixed',value=>{
+     working.fitScenes=value==='fit';markEdit()
+   });
+   field(working,'review','For review',3);
+   const related=field({ids:working.related?.join(', ')},'ids','Related study IDs, separated by commas');
+   related.oninput=()=>{
+     const ids=related.value.split(',').map(s=>s.trim()).filter(Boolean);
+     if(ids.length)working.related=ids;else delete working.related;
+     markEdit()
+   };
    if(Array.isArray(working.overview))working.overview.forEach((v,i)=>field(working.overview,i,'Overview '+(i+1),3));
    else field(working,'overview','Overview',3);
    field(working,'accuracy','Reconstruction limits',3);
@@ -379,7 +471,7 @@ function drawForm(){
    }
  }else if(page==='roster'){
    const u=chosen(),side=working.sides.find(s=>s.units.includes(u));
-   const pair=row();field(side,'name','Army name',0,pair);field(side,'label','Short label',0,pair);
+   const pair=row();field(side,'name','Side name',0,pair);field(side,'label','Short label',0,pair);
    function peopleInput(obj,title){
      const pair=row(),amount=field(obj,'people',title,0,pair);
      amount.type='number';amount.min=1;amount.max=99999999;amount.placeholder='Unknown';
@@ -394,12 +486,25 @@ function drawForm(){
    }
    field(working,'strengthAt','Comparison place and time').oninput=e=>{if(e.target.value)working.strengthAt=e.target.value;else delete working.strengthAt;markEdit()};
    peopleInput(side,'Side total (people)');
-   field(u,'name','Formation name');field(u,'kind','Formation type or company count');
+   const fleet=row();
+   field(working,'fleetAt','Vessel comparison',0,fleet);
+   const vessels=field(side,'vessels','Side total (vessels)',0,fleet);
+   vessels.type='number';vessels.min=1;vessels.max=99999;
+   vessels.oninput=()=>{if(vessels.value)side.vessels=Number(vessels.value);else delete side.vessels;markEdit()};
+   append('p','For a fleet comparison, describe which vessels count and enter a total for each side.');
+   field(u,'name','Formation name');field(u,'short','Map label');field(u,'kind','Formation type or company count');
+   select('Map figure', [['','Side default'],['citizen','Civilian'],['guard','Guard'],['swiss','Swiss'],['prussian','Prussian'],['veteran','Veteran'],['officer','Officer'],['rider','Mounted'],['ship','Ship'],['boat','Open boat']],u.icon||'',value=>changeFigure(u,value));
    peopleInput(u,'Unit size (people)');
    if('strength' in u)field(u,'strength','Legacy strength label');
    select('Unit in side total', [['in','Included'],['out','Separate detachment']],u.separate?'out':'in',v=>{u.separate=v==='out';markEdit()});
    append('p','Enter the inclusive side total once. Leave unknown headcounts blank.');
    field(u,'note','Formation notes',3);
+   append('p','List people or contingents whose individual positions are unknown. These records are searchable within this formation.');
+   for(const [i,record] of (u.roster||[]).entries()){
+     const pair=row();field(record,0,'Name',0,pair);field(record,1,'Role or command',0,pair);
+     button('Remove',()=>{u.roster.splice(i,1);if(!u.roster.length)delete u.roster;markEdit();drawForm()},pair)
+   }
+   button('Add roster entry',()=>{(u.roster??=[]).push(['','']);markEdit();drawForm();form.scrollTop=form.scrollHeight});
    const add=row();
    working.sides.forEach((s,i)=>button(i?'Add red unit':'Add blue unit',()=>{
      let id='unit-'+(allUnits().length+1);while(allUnits().some(u=>u.id===id))id+='a';

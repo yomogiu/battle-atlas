@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "id": "ranger-drake",
+  "name": "Ranger and Drake",
+  "campaign": "American Revolution",
+  "theater": "Atlantic",
+  "start": "1778-04-24",
+  "date": "24 April 1778",
+  "place": "Off Carrickfergus, Ireland",
+  "overview": [
+    "John Paul Jones took Ranger from Brest into the Irish Sea. After the raid on Whitehaven and an unsuccessful attempt to find the Earl of Selkirk in Scotland, he returned to the approaches to Belfast Lough.",
+    "Drake came out from Carrickfergus with extra volunteers. The two ships met in the North Channel between Ireland and Scotland. The captured British ship became a test of authority between Jones and his own first lieutenant."
+  ],
+  "review": "The published durations differ. Abbott gives 64 minutes, Wikipedia gives 65 and Paullin gives 74. Check Drake’s muster after the volunteers joined, the timing of the Whitehaven warning and when Dobbs came aboard. The two ocean tracks after capture are highly compressed. Green places the boat’s capture about noon and the action near six to five past seven. Compare his named casualties with aggregate returns. The diary does not clearly tie Nathaniel Wells’s later death to the duel.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Naval Office at Paris, Ranger’s cruise, Burdon’s surrender and the arrival at Brest."
+    ],
+    [
+      "John S. C. Abbott · The Life and Adventures of Rear-Admiral John Paul Jones",
+      "https://www.gutenberg.org/ebooks/55867",
+      "Chapter on Drake, the wait outside the lough, release of fishermen and dispute with Simpson. Abbott argues Jones’s side."
+    ],
+    [
+      "Wikipedia · North Channel Naval Duel",
+      "https://en.wikipedia.org/wiki/North_Channel_Naval_Duel",
+      "Local volunteer William Dobbs, approach to the channel, last officers aboard Drake and the length of the encounter."
+    ],
+    [
+      "Ezra Green · Diary aboard Ranger, 1777–78",
+      "https://www.gutenberg.org/ebooks/36204",
+      "Entries for 24–25 April, 4–9 May and 27 July. The boat party, times, named casualties, burial of Burdon, hospital admissions at Brest and the change of command."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17780424,
+    "sea": true,
+    "islands": [
+      [
+        -66,
+        -25,
+        47,
+        34
+      ],
+      [
+        -60,
+        50,
+        60,
+        26
+      ],
+      [
+        75,
+        -40,
+        28,
+        31
+      ]
+    ]
+  },
+  "places": {
+    "Irish coast": [
+      -49,
+      -8
+    ],
+    "Scotland": [
+      53,
+      -31
+    ],
+    "Carrickfergus": [
+      -40,
+      8
+    ],
+    "Belfast Lough": [
+      -17,
+      12
+    ],
+    "North Channel": [
+      18,
+      -9
+    ],
+    "Northward passage": [
+      13,
+      -31
+    ]
+  },
+  "sides": [
+    {
+      "name": "Ranger on the Irish coast",
+      "label": "Continental Navy",
+      "units": [
+        {
+          "id": "ran",
+          "name": "Ranger · Captain John Paul Jones",
+          "short": "Ranger",
+          "kind": "Continental sloop of war",
+          "note": "Jones sailed from Brest on April 10. Lieutenant Thomas Simpson later took charge of the prize. Ranger carried the American colors at the encounter.",
+          "at": [
+            8,
+            6
+          ],
+          "icon": "ship",
+          "location": "Southwest of North Channel",
+          "roster": [
+            [
+              "Thomas Simpson",
+              "Lieutenant, commands the prize after surrender"
+            ],
+            [
+              "Dr. Ezra Green",
+              "Surgeon and keeper of the shipboard diary"
+            ],
+            [
+              "Samuel Wallingford",
+              "Lieutenant of Marines, killed"
+            ],
+            [
+              "John W. Dangle",
+              "Killed, spelling as printed in Green’s diary"
+            ],
+            [
+              "Pierce Powers",
+              "Wounded, sent to hospital at Brest on 9 May"
+            ],
+            [
+              "James Falls",
+              "Wounded, sent to hospital at Brest on 9 May"
+            ],
+            [
+              "Thomas Taylor",
+              "Wounded, sent to hospital at Brest on 9 May"
+            ],
+            [
+              "Nathaniel Wells",
+              "Died of wounds on 4 May, connection to this action uncertain"
+            ]
+          ]
+        },
+        {
+          "id": "prz",
+          "name": "Drake as prize · Thomas Simpson",
+          "short": "Drake as prize",
+          "kind": "Captured vessel",
+          "note": "The first party put aboard numbered 35 according to the duel article. Simpson and Jones disagreed over the separation of the ships on the passage to France. Simpson took command of Ranger on 27 July.",
+          "icon": "ship"
+        }
+      ],
+      "vessels": 1
+    },
+    {
+      "name": "Drake from Carrickfergus",
+      "label": "Royal Navy",
+      "units": [
+        {
+          "id": "dra",
+          "name": "Drake · Commander George Burdon",
+          "short": "Drake",
+          "kind": "Royal Navy sloop of war",
+          "note": "An estimated 100 aboard rose to about 160 with local volunteers. Lieutenant William Dobbs came from shore. With George Burdon dead and Dobbs wounded, master John Walsh took charge and signalled surrender.",
+          "at": [
+            -36,
+            14
+          ],
+          "icon": "ship",
+          "location": "Southeast of Carrickfergus",
+          "roster": [
+            [
+              "William Dobbs",
+              "Volunteer lieutenant, mortally wounded"
+            ],
+            [
+              "John Walsh",
+              "Master, succeeded to command and signalled surrender"
+            ],
+            [
+              "John Mott",
+              "Prisoner from Drake sent to hospital on 13 May"
+            ]
+          ]
+        },
+        {
+          "id": "boa",
+          "name": "Ship’s boat · Drake’s scouting party",
+          "short": "Ship’s boat",
+          "kind": "Boat crew",
+          "note": "A midshipman and five men from Drake were detained on Ranger. Green saw the boat at about noon. The later narrative puts its departure earlier.",
+          "icon": "boat",
+          "roster": [
+            [
+              "One midshipman",
+              "Taken aboard Ranger"
+            ],
+            [
+              "Five men",
+              "Taken with the midshipman according to Green"
+            ]
+          ],
+          "people": 6
+        }
+      ],
+      "vessels": 1
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "A slow departure",
+      "focus": "Carrickfergus",
+      "caption": "Drake leaves Carrickfergus with local volunteers. Wind and tide slow her passage. A boat goes ahead to examine Ranger.",
+      "why": "The party in the boat is captured. The British crew must go on without several experienced hands.",
+      "watch": {
+        "dra": "Works out of the lough",
+        "boa": "Approaches Ranger"
+      },
+      "move": {
+        "dra": [
+          -28,
+          13
+        ],
+        "ran": [
+          6,
+          6
+        ]
+      },
+      "paths": {
+        "boa": [
+          [
+            0.0,
+            -31,
+            14
+          ],
+          [
+            0.93,
+            -3,
+            7
+          ]
+        ]
+      },
+      "locations": {
+        "dra": "West of Belfast Lough",
+        "ran": "Southwest of North Channel",
+        "boa": "East of Belfast Lough"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Out into the channel",
+      "focus": "Belfast Lough",
+      "caption": "William Dobbs joins Drake. As the tide changes, Burdon makes better progress. Ranger waits, then moves out ahead of him.",
+      "why": "The lough opens northeast into the waters between Ireland and Scotland. The ships come within hailing distance toward evening.",
+      "watch": {
+        "ran": "Stays within sight",
+        "dra": "Clears the lough"
+      },
+      "exit": [
+        "boa"
+      ],
+      "move": {
+        "ran": [
+          17,
+          -3
+        ],
+        "dra": [
+          -2,
+          8
+        ]
+      },
+      "locations": {
+        "ran": "South of North Channel",
+        "dra": "East of Belfast Lough"
+      }
+    },
+    {
+      "time": "About 6 pm",
+      "title": "An hour or more",
+      "focus": "North Channel",
+      "caption": "The ships meet around six. Samuel Wallingford and John W. Dangle are killed aboard Ranger. On Drake, Dobbs is badly wounded and Burdon killed. John Walsh, the master, takes over. He calls out and waves his hat in surrender.",
+      "why": "Green records a finish at five past seven. His shipboard diary agrees closely with the 65 minutes given in the duel article. On the next day Burdon is buried with military honours.",
+      "watch": {
+        "dra": "Loses her commander",
+        "ran": "Receives the surrender"
+      },
+      "paths": {
+        "dra": [
+          [
+            0.0,
+            -2,
+            8
+          ],
+          [
+            0.47,
+            9,
+            2
+          ],
+          [
+            0.93,
+            13,
+            -7
+          ]
+        ]
+      },
+      "move": {
+        "ran": [
+          23,
+          -10
+        ]
+      },
+      "locations": {
+        "ran": "North Channel",
+        "dra": "North Channel"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "Two ships under one command",
+      "focus": "Northward passage",
+      "caption": "Thomas Simpson takes charge of the captured Drake. The two ships move northwest. Jones releases Irish fishermen before the long passage around Ireland to France.",
+      "why": "Green records the arrival of both ships at Brest on 7 May. Two days later he sends three wounded Americans and thirteen prisoners to hospital. His entries let us follow individuals beyond the point of surrender.",
+      "watch": {
+        "prz": "Sails as an American prize",
+        "ran": "Leads the passage"
+      },
+      "exit": [
+        "dra"
+      ],
+      "paths": {
+        "prz": [
+          [
+            0.0,
+            13,
+            -7
+          ],
+          [
+            0.93,
+            5,
+            -29
+          ]
+        ]
+      },
+      "move": {
+        "ran": [
+          19,
+          -26
+        ]
+      },
+      "locations": {
+        "ran": "Southeast of Northward passage",
+        "prz": "West of Northward passage"
+      }
+    }
+  ],
+  "fleetAt": "Sloops in the evening encounter",
+  "related": [
+    "randolph-yarmouth",
+    "whitehaven",
+    "flamborough-head"
+  ],
+  "fitScenes": true
+}

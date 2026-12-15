@@ -1,0 +1,664 @@
+{
+  "version": 1,
+  "id": "gwynns-island",
+  "name": "Gwynn’s Island · Dunmore evacuates",
+  "campaign": "American Revolution",
+  "theater": "Virginia",
+  "start": "1776-07-08",
+  "date": "8–10 July 1776",
+  "place": "Gwynn’s Island, VA",
+  "overview": [
+    "After Norfolk burned, the former royal governor Lord Dunmore still had a fleet in Virginia waters. Crowding, hunger and illness made a new anchorage urgent. On 26 May his ships reached Hills Bay near the Piankatank River. The next day sailors and troops occupied Gwynn’s Island.",
+    "Among the people seeking refuge were Black Virginians who had escaped slavery in response to Dunmore’s proclamation. Disease killed many in the camp. The number of soldiers available for duty was a fraction of the people on or near the island by July."
+  ],
+  "review": "Lossing’s roughly 500 men and Captain Hamond’s no more than 200 fit men at the landing have different bases. Posey’s estimates of deaths during the occupation are not a casualty return. Check McClanahan’s command, the size of the crossing force and the fate of evacuees. Accounts disagree on damage to Dunmore’s vessel.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Norfolk and Gwyn’s Island, pp. 537–538. Provides a broader strength estimate and describes Lewis’s arrival and conditions on the island."
+    ],
+    [
+      "Wikipedia · Battle of Gwynn's Island",
+      "https://en.wikipedia.org/wiki/Battle_of_Gwynn%27s_Island",
+      "Names McClanahan and estimates 200 in the crossing. Compares ship assignments and the evacuation with Posey’s and Hamond’s evidence in the Journal article."
+    ],
+    [
+      "Journal of the American Revolution · Gwynn’s Island",
+      "https://allthingsliberty.com/2016/05/battle-of-gwynns-island-lord-dunmores-last-stand-in-virginia/",
+      "Quotes Posey’s journal, Hamond’s naval narrative and Dunmore’s letters. Checks the company sequence, illness, departure and crossing."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760708,
+    "woods": [
+      [
+        -44,
+        -14,
+        15,
+        20,
+        20
+      ],
+      [
+        37,
+        5,
+        6,
+        10,
+        13
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -80,
+          2
+        ],
+        [
+          -37,
+          1
+        ],
+        [
+          -16,
+          2
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        22,
+        3,
+        1
+      ]
+    ],
+    "walls": [
+      [
+        7,
+        -5,
+        17,
+        -5
+      ],
+      [
+        17,
+        -5,
+        17,
+        7
+      ],
+      [
+        17,
+        7,
+        7,
+        7
+      ],
+      [
+        7,
+        7,
+        7,
+        -5
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        -98,
+        10,
+        88,
+        115
+      ],
+      [
+        27,
+        3,
+        25,
+        24
+      ]
+    ]
+  },
+  "places": {
+    "Hills Bay": [
+      12,
+      -26
+    ],
+    "Fort Hamond": [
+      12,
+      1
+    ],
+    "Mainland shore": [
+      -15,
+      -6
+    ],
+    "Island camp": [
+      29,
+      2
+    ],
+    "Milford Haven": [
+      -2,
+      8
+    ]
+  },
+  "sides": [
+    {
+      "name": "Andrew Lewis · Virginia forces",
+      "label": "American",
+      "units": [
+        {
+          "id": "pos",
+          "name": "Posey · First company",
+          "short": "Posey",
+          "kind": "7th Virginia Regiment",
+          "note": "Captain Thomas Posey collected his company and reached the channel before the rest of the regiment. He left a journal of the occupation and the July crossing.",
+          "at": [
+            -42,
+            -16
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Mainland shore"
+        },
+        {
+          "id": "dai",
+          "name": "Daingerfield · 7th Virginia",
+          "short": "Daingerfield",
+          "kind": "Continental infantry",
+          "note": "Colonel William Daingerfield took charge on arrival. Four companies came with him, following Posey. The half of the regiment previously at Williamsburg joined later.",
+          "at": [
+            -60,
+            2
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Four companies",
+              "From Gloucester",
+              -2.1,
+              0.0
+            ],
+            [
+              "Five companies",
+              "From Williamsburg",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "West of Mainland shore"
+        },
+        {
+          "id": "mil",
+          "name": "Local militia · Mainland",
+          "short": "Local militia",
+          "kind": "Virginia militia",
+          "note": "Local militia gathered opposite the island before Daingerfield took command. Their numbers varied and Posey describes considerable confusion in the first days.",
+          "at": [
+            -19,
+            12
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Milford Haven"
+        },
+        {
+          "id": "lew",
+          "name": "Lewis · Virginia brigade",
+          "short": "Lewis",
+          "kind": "Continental command",
+          "note": "Brigadier General Andrew Lewis came from Williamsburg on 8 July. Captain Dohickey Arundel was among the officers on the mainland and died on 9 July.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Brigade headquarters",
+              "Andrew Lewis",
+              -2.1,
+              0.0
+            ],
+            [
+              "Mainland artillery",
+              "Dohickey Arundel and others",
+              2.1,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "mac",
+          "name": "McClanahan · Crossing party",
+          "short": "McClanahan",
+          "kind": "7th Virginia detachment",
+          "note": "The online narrative identifies Lieutenant Colonel Alexander McClanahan as leader of about 200. Posey was among the first across. Both markers belong to the same crossing.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    },
+    {
+      "name": "Lord Dunmore and Andrew Hamond",
+      "label": "British and Loyalist",
+      "units": [
+        {
+          "id": "dun",
+          "name": "Dunmore · Governor’s ship",
+          "short": "Dunmore",
+          "kind": "Governor’s flotilla",
+          "note": "John Murray, Earl of Dunmore, remained close to the occupied shore in the vessel Dunmore. He was slightly wounded during the action.",
+          "at": [
+            14,
+            -32
+          ],
+          "icon": "ship",
+          "location": "North of Hills Bay"
+        },
+        {
+          "id": "roe",
+          "name": "Roebuck · Hamond’s command",
+          "short": "Roebuck",
+          "kind": "Royal Navy squadron",
+          "note": "Captain Andrew Snape Hamond described the landing and the effects of illness. The ships supplied Royal Marines for shore duty. Their positions are representative.",
+          "at": [
+            37,
+            -36
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Roebuck",
+              "Andrew Snape Hamond",
+              -8.0,
+              0.0
+            ],
+            [
+              "Fowey",
+              "Royal Navy",
+              0.0,
+              0.0
+            ],
+            [
+              "Otter",
+              "Royal Navy",
+              8.0,
+              0.0
+            ]
+          ],
+          "location": "East of Hills Bay"
+        },
+        {
+          "id": "ten",
+          "name": "Tenders · Milford Haven",
+          "short": "Tenders",
+          "kind": "Naval support craft",
+          "note": "Three small vessels remained in the channel after much of the fleet had moved away. They fell into Virginian hands at the crossing. Names unresolved.",
+          "icon": "ship"
+        },
+        {
+          "id": "mar",
+          "name": "Royal Marines · Landing force",
+          "short": "Royal Marines",
+          "kind": "Shore detachment",
+          "note": "Marines from Roebuck, Fowey and Otter led the landing. They took on more guard duty as the numbers of fit soldiers declined.",
+          "at": [
+            26,
+            -15
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "North of Island camp"
+        },
+        {
+          "id": "reg",
+          "name": "Regulars and Loyal Virginians",
+          "short": "Regulars and Loyal Virginians",
+          "kind": "British and Loyalist infantry",
+          "note": "The contingent of the 14th Foot was weakened by illness. Hamond reported that the Queen’s Own Loyal Virginians were sick with smallpox.",
+          "at": [
+            38,
+            -9
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "14th Foot",
+              "Regular detachment",
+              -2.1,
+              0.0
+            ],
+            [
+              "Queen’s Own Loyal Virginians",
+              "Provincial corps",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Island camp"
+        },
+        {
+          "id": "eth",
+          "name": "Ethiopian Regiment · Camp",
+          "short": "Ethiopian Regiment",
+          "kind": "Black Loyalists",
+          "note": "Men escaping slavery had joined Dunmore’s Ethiopian Regiment. Hamond describes severe losses from fever. The soldier marker represents men in service. Families and other civilians were stranded on the island as well.",
+          "at": [
+            17,
+            -9
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Fort Hamond"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "26–27 May",
+      "title": "Dunmore leaves the ships",
+      "focus": "Hills Bay",
+      "caption": "Ships arrive off the island. The Marines lead the landing on its north shore. A Virginia outpost reports the movement. Posey comes up to join local militia along the channel.",
+      "why": "The Virginians still hold the mainland. The narrow water separating the two shores keeps the rival forces apart for six weeks.",
+      "watch": {
+        "pos": "Joins the militia",
+        "mar": "Lands from the squadron"
+      },
+      "move": {
+        "pos": [
+          -19,
+          -12
+        ],
+        "dai": [
+          -41,
+          2
+        ],
+        "mar": [
+          12,
+          -3
+        ],
+        "reg": [
+          19,
+          6
+        ],
+        "eth": [
+          28,
+          1
+        ],
+        "dun": [
+          -4,
+          -12
+        ]
+      },
+      "enter": {
+        "ten": [
+          -3,
+          17
+        ]
+      },
+      "locations": {
+        "pos": "Northwest of Mainland shore",
+        "dai": "West of Mainland shore",
+        "mar": "Fort Hamond",
+        "reg": "Southeast of Fort Hamond",
+        "eth": "Island camp",
+        "dun": "Northeast of Mainland shore",
+        "ten": "South of Milford Haven"
+      }
+    },
+    {
+      "time": "June",
+      "title": "The camp grows weaker",
+      "focus": "Fort Hamond",
+      "caption": "Daingerfield brings up more of the 7th Virginia. Across the channel, Dunmore’s men occupy Fort Hamond and a camp behind it. Smallpox and a separate fever spread through the force.",
+      "why": "The correspondence describes a rising death toll before the battle began. Many who had come to the island seeking freedom were among the sick.",
+      "watch": {
+        "dai": "Commands on the mainland",
+        "mar": "Takes over guard duty"
+      },
+      "move": {
+        "dai": [
+          -28,
+          3
+        ],
+        "pos": [
+          -17,
+          -8
+        ],
+        "mil": [
+          -28,
+          18
+        ],
+        "mar": [
+          10,
+          2
+        ],
+        "reg": [
+          21,
+          11
+        ],
+        "eth": [
+          29,
+          3
+        ],
+        "roe": [
+          27,
+          -31
+        ]
+      },
+      "locations": {
+        "dai": "Southwest of Mainland shore",
+        "pos": "Mainland shore",
+        "mil": "Southwest of Mainland shore",
+        "mar": "Fort Hamond",
+        "reg": "Southwest of Island camp",
+        "eth": "Island camp",
+        "roe": "East of Hills Bay"
+      }
+    },
+    {
+      "time": "8–9 July",
+      "title": "The governor’s vessel draws off",
+      "focus": "Mainland shore",
+      "caption": "Lewis reaches the camp on the evening of 8 July. The next morning a bombardment forces Dunmore’s vessel away. Other ships move into the bay and troops leave the forward post.",
+      "why": "Hamond and Dunmore agree about the need to leave. Reports of how badly the governor’s ship was damaged differ. Lewis lacks boats for an immediate crossing.",
+      "watch": {
+        "lew": "Takes charge",
+        "dun": "Towed away from shore"
+      },
+      "paths": {
+        "lew": [
+          [
+            0.0,
+            -50,
+            -22
+          ],
+          [
+            0.93,
+            -25,
+            -9
+          ]
+        ],
+        "dun": [
+          [
+            0.0,
+            -4,
+            -12
+          ],
+          [
+            0.47,
+            -1,
+            -23
+          ],
+          [
+            0.93,
+            8,
+            -36
+          ]
+        ]
+      },
+      "move": {
+        "roe": [
+          46,
+          -33
+        ],
+        "mar": [
+          20,
+          -5
+        ],
+        "reg": [
+          32,
+          9
+        ],
+        "pos": [
+          -19,
+          4
+        ],
+        "dai": [
+          -32,
+          8
+        ]
+      },
+      "locations": {
+        "roe": "East of Hills Bay",
+        "mar": "Northeast of Fort Hamond",
+        "reg": "Southeast of Island camp",
+        "pos": "South of Mainland shore",
+        "dai": "Southwest of Mainland shore",
+        "lew": "West of Mainland shore",
+        "dun": "North of Hills Bay"
+      }
+    },
+    {
+      "time": "Night of 9th",
+      "title": "An evacuation in progress",
+      "focus": "Island camp",
+      "caption": "Dunmore and Hamond arrange to embark their force. Boats carry stores away during the night. Virginia troops collect small craft of their own on the opposite shore.",
+      "why": "Three tenders remain in Milford Haven. The vulnerable people still in the camp have few means of leaving without help from the fleet.",
+      "watch": {
+        "mac": "Assembles the crossing party",
+        "ten": "Remains in the channel"
+      },
+      "enter": {
+        "mac": [
+          -23,
+          14
+        ]
+      },
+      "move": {
+        "pos": [
+          -16,
+          9
+        ],
+        "ten": [
+          -1,
+          11
+        ],
+        "reg": [
+          38,
+          -6
+        ],
+        "mar": [
+          34,
+          -13
+        ],
+        "eth": [
+          27,
+          -10
+        ],
+        "roe": [
+          55,
+          -22
+        ]
+      },
+      "locations": {
+        "pos": "West of Milford Haven",
+        "ten": "Milford Haven",
+        "reg": "Northeast of Island camp",
+        "mar": "North of Island camp",
+        "eth": "North of Island camp",
+        "roe": "Northeast of Island camp",
+        "mac": "South of Mainland shore"
+      }
+    },
+    {
+      "time": "10 July",
+      "title": "Posey reaches the island",
+      "focus": "Milford Haven",
+      "caption": "The tenders are abandoned and taken. Posey and other men of the 7th Virginia cross. The remaining guard retires to the ships. On the island the Virginians find sick and dying Black people left behind.",
+      "why": "Posey reported the evacuation complete by about one. Dunmore’s force left Virginia waters in stages. Some ships went to New York and others to Florida.",
+      "watch": {
+        "pos": "Describes those left behind",
+        "mac": "Crosses with the 7th"
+      },
+      "exit": [
+        "ten",
+        "mar",
+        "reg",
+        "eth"
+      ],
+      "paths": {
+        "pos": [
+          [
+            0.0,
+            -16,
+            9
+          ],
+          [
+            0.47,
+            8,
+            5
+          ],
+          [
+            0.93,
+            19,
+            3
+          ]
+        ],
+        "mac": [
+          [
+            0.0,
+            -23,
+            14
+          ],
+          [
+            0.47,
+            11,
+            14
+          ],
+          [
+            0.93,
+            24,
+            12
+          ]
+        ]
+      },
+      "move": {
+        "dun": [
+          32,
+          -37
+        ],
+        "roe": [
+          61,
+          -16
+        ]
+      },
+      "locations": {
+        "dun": "Northeast of Hills Bay",
+        "roe": "Northeast of Island camp",
+        "pos": "East of Fort Hamond",
+        "mac": "Southwest of Island camp"
+      }
+    }
+  ],
+  "related": [
+    "norfolk",
+    "chesapeake-raid"
+  ],
+  "fitScenes": true
+}

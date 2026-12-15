@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "id": "delaware-bay",
+  "name": "Delaware Bay · Hyder Ally",
+  "campaign": "American Revolution",
+  "theater": "Atlantic",
+  "start": "1782-04-07",
+  "date": "7–8 April 1782",
+  "place": "Cape May and Delaware Bay",
+  "overview": [
+    "The merchants of Philadelphia needed an escort to get their ships through Delaware Bay. They backed a vessel owned by John Willcocks and found a commander with experience of the river and of British prisons. Joshua Barney, a lieutenant in the Continental Navy, accepted a Pennsylvania captain’s commission on 3 April according to the Journal.",
+    "Five days later, three ships appeared at the mouth of the bay. The convoy turned back. Three groundings left Barney and Josias Rogers to decide the outcome of the pursuit."
+  ],
+  "review": "Use 8 April after Paullin and the two Barney articles. Chadwick gives 7 April in the narrative and 8 in his table. Rogers’s biography also gives the 7th and puts his own ship aground. Check Hyder Ally’s legal status, order of the groundings, fate of Charming Sally, crews and the stop at Chester. The Journal articles count seven convoy vessels plus Barney or five merchants and three escorts. These may be the same eight vessels.",
+  "accuracy": "Groundings appear as stops in shallow water. The diagram ends inside the bay, well short of Chester and Philadelphia. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Pennsylvania’s state navy, the merchants’ initiative and the two ships entering state service after the encounter. Washington was lent to Morris and subsequently purchased for Congress."
+    ],
+    [
+      "French Ensor Chadwick · The American Navy",
+      "https://www.gutenberg.org/ebooks/67270",
+      "The narrative of the loss of Trumbull and the later table of Continental vessels. Compare the two dates for the recapture of General Monk."
+    ],
+    [
+      "Willis J. Abbot · The Naval History of the United States, I",
+      "https://www.gutenberg.org/ebooks/22305",
+      "The section on state cruisers describes a retreat up the bay and two ships arriving at Philadelphia. The ownership and movement of Quebec differ from other accounts."
+    ],
+    [
+      "Wikipedia · Battle of Delaware Bay",
+      "https://en.wikipedia.org/wiki/Battle_of_Delaware_Bay",
+      "The five merchants, two accompanying sloops, the boat sent for Charming Sally, general sequence and stop at Chester. The article’s assignment of the former General Washington to Fair American conflicts with other accounts."
+    ],
+    [
+      "Journal of the American Revolution · Joshua Barney's Victory in Delaware Bay",
+      "https://allthingsliberty.com/2016/06/joshua-barney-victory-delaware-bay/",
+      "Willcocks and the merchants, Barney’s Pennsylvania commission, five merchants and three escorts, crews of 110 and 136, losses, 35-man prize crew and the recollection of a Philadelphia witness."
+    ],
+    [
+      "Journal of the American Revolution · Joshua Barney, the Hyder-Ally's Triumph, and its Aftermath",
+      "https://allthingsliberty.com/2019/10/joshua-barney-the-hyder-ally-s-triumph-and-its-aftermath/",
+      "Seven ships including the two sloops, Overfalls shoal, Cape May Point, six convoy vessels recovered upriver and the later service of Washington."
+    ],
+    [
+      "Wikipedia · Josias Rogers",
+      "https://en.wikipedia.org/wiki/Josias_Rogers",
+      "Earlier service in the Delaware, wounds and losses among his officers, plus a differing date and report of grounding."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17820408,
+    "sea": true,
+    "islands": [
+      [
+        62,
+        -31,
+        36,
+        41
+      ],
+      [
+        -66,
+        9,
+        34,
+        46
+      ]
+    ],
+    "farms": [
+      [
+        46,
+        -25,
+        2
+      ],
+      [
+        -54,
+        22,
+        1
+      ]
+    ],
+    "woods": [
+      [
+        51,
+        -32,
+        14,
+        23,
+        26
+      ],
+      [
+        -57,
+        -9,
+        23,
+        20,
+        29
+      ]
+    ]
+  },
+  "places": {
+    "Cape Henlopen": [
+      -33,
+      25
+    ],
+    "Cape May": [
+      36,
+      1
+    ],
+    "Bay entrance": [
+      10,
+      4
+    ],
+    "Bay shoals": [
+      11,
+      -15
+    ],
+    "Delaware Bay": [
+      -9,
+      -9
+    ],
+    "Upstream passage": [
+      -20,
+      -23
+    ]
+  },
+  "sides": [
+    {
+      "name": "Joshua Barney’s convoy",
+      "label": "Pennsylvania and private shipping",
+      "units": [
+        {
+          "id": "hyd",
+          "name": "Hyder Ally · Joshua Barney",
+          "short": "Hyder Ally",
+          "kind": "Pennsylvania convoy escort",
+          "note": "Continental lieutenant and, by one account, Pennsylvania captain from 3 April. Philadelphia merchants funded the vessel. Reports name four dead and eleven wounded, including Barney with a minor wound.",
+          "people": 110,
+          "estimate": true,
+          "at": [
+            7,
+            -4
+          ],
+          "icon": "ship",
+          "location": "North of Bay entrance"
+        },
+        {
+          "id": "cha",
+          "name": "Charming Sally · Accompanying sloop",
+          "short": "Charming Sally",
+          "kind": "Armed merchant shipping",
+          "note": "Given an escort role in one Journal article and counted among seven merchants in the other. Grounded on the Overfalls and abandoned. A British boat reportedly took possession.",
+          "at": [
+            21,
+            0
+          ],
+          "icon": "ship",
+          "location": "East of Bay entrance"
+        },
+        {
+          "id": "gre",
+          "name": "General Greene · Accompanying sloop",
+          "short": "General Greene",
+          "kind": "Armed merchant shipping",
+          "note": "Remained near Barney when most of the convoy withdrew. Grounded near Cape May Point and later got free. The captain and exact moment of refloating remain uncertain.",
+          "at": [
+            3,
+            -18
+          ],
+          "icon": "ship",
+          "location": "West of Bay shoals"
+        },
+        {
+          "id": "com",
+          "name": "Merchantmen · Five reported",
+          "short": "Merchantmen",
+          "kind": "Convoy under escort",
+          "note": "Five vessels besides the three American ships listed separately. Individual names are unverified. The two marks represent the head and rear of the convoy.",
+          "at": [
+            -12,
+            -19
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Leading merchantman",
+              "Convoy under escort",
+              -4.0,
+              0.0
+            ],
+            [
+              "Following merchantman",
+              "Convoy under escort",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "Southeast of Upstream passage",
+          "separate": true
+        },
+        {
+          "id": "prz",
+          "name": "General Monk · Prize crew",
+          "short": "General Monk",
+          "kind": "Men from Hyder Ally",
+          "note": "The Journal places 35 of Barney’s men aboard after the surrender. Those men are already included in the count for Hyder Ally. The captured ship entered Pennsylvania service as Washington.",
+          "people": 35,
+          "estimate": true,
+          "icon": "ship",
+          "separate": true
+        }
+      ],
+      "vessels": 3
+    },
+    {
+      "name": "British and Loyalist vessels",
+      "label": "Quebec and two pursuers",
+      "units": [
+        {
+          "id": "que",
+          "name": "Quebec · Capt. Christopher Mason",
+          "short": "Quebec",
+          "kind": "Royal Navy frigate",
+          "note": "Mason’s ship remained close to Cape Henlopen during the main encounter. Accounts differ about how close Quebec came to the returning ships.",
+          "at": [
+            -16,
+            35
+          ],
+          "icon": "ship",
+          "location": "Southeast of Cape Henlopen"
+        },
+        {
+          "id": "mon",
+          "name": "General Monk · Josias Rogers",
+          "short": "General Monk",
+          "kind": "Royal Navy sloop",
+          "note": "Rogers was badly wounded. The Journal reports 20 killed and 33 wounded. Paullin and Chadwick trace the ship to a captured American private vessel called Washington or General Washington.",
+          "people": 136,
+          "estimate": true,
+          "at": [
+            27,
+            27
+          ],
+          "icon": "ship",
+          "location": "South of Cape May",
+          "roster": [
+            [
+              "Lieutenant",
+              "Reported killed, name to verify"
+            ],
+            [
+              "Master",
+              "Reported killed, name to verify"
+            ],
+            [
+              "Midshipman",
+              "Reported to have lowered the colours, name to verify"
+            ]
+          ]
+        },
+        {
+          "id": "fai",
+          "name": "Fair American · New York privateer",
+          "short": "Fair American",
+          "kind": "Loyalist brig",
+          "note": "Led the pursuit of the merchantmen before running aground. The identification with an earlier American ship is disputed. Its master has yet to be confirmed.",
+          "at": [
+            22,
+            17
+          ],
+          "icon": "ship",
+          "location": "Southeast of Bay entrance"
+        }
+      ],
+      "vessels": 3
+    }
+  ],
+  "scenes": [
+    {
+      "time": "7 April",
+      "title": "Waiting for wind",
+      "focus": "Cape May",
+      "caption": "The convoy reaches Cape May and anchors for the night. Barney’s instructions are to see the merchants out of the bay and then remain in the area to help other shipping.",
+      "why": "Five merchants and three vessels escorting them make eight. Count Charming Sally and General Greene among the merchants and there are seven under Barney’s protection.",
+      "watch": {
+        "hyd": "Stops inside the cape",
+        "que": "Off the other shore"
+      },
+      "move": {
+        "que": [
+          -19,
+          31
+        ],
+        "mon": [
+          22,
+          27
+        ]
+      },
+      "locations": {
+        "que": "Southeast of Cape Henlopen",
+        "mon": "Southeast of Bay entrance"
+      }
+    },
+    {
+      "time": "8 April",
+      "title": "The convoy turns back",
+      "focus": "Bay entrance",
+      "caption": "Three vessels approach from the sea. The merchants head back up the bay. Charming Sally runs aground. General Greene stays near Barney. Quebec holds near Cape Henlopen while the two smaller ships follow the convoy.",
+      "why": "The accounts agree on three groundings among the ships in the chase. They disagree over which of the American sloops first came to grief.",
+      "watch": {
+        "cha": "Grounds on the Overfalls",
+        "com": "Turns upriver",
+        "que": "Stays near Cape Henlopen"
+      },
+      "move": {
+        "com": [
+          -27,
+          -31
+        ],
+        "hyd": [
+          -5,
+          -3
+        ],
+        "gre": [
+          7,
+          -11
+        ],
+        "cha": [
+          27,
+          -6
+        ],
+        "fai": [
+          14,
+          8
+        ],
+        "mon": [
+          21,
+          11
+        ],
+        "que": [
+          -26,
+          27
+        ]
+      },
+      "locations": {
+        "com": "Northwest of Upstream passage",
+        "hyd": "Southeast of Delaware Bay",
+        "gre": "Bay shoals",
+        "cha": "Northwest of Cape May",
+        "fai": "Bay entrance",
+        "mon": "Southeast of Bay entrance",
+        "que": "East of Cape Henlopen"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Two more groundings",
+      "focus": "Bay shoals",
+      "caption": "General Greene grounds off Cape May Point. Fair American passes her in pursuit of the merchants but runs aground too. Rogers sends a boat for the abandoned Charming Sally before closing on Barney.",
+      "why": "A convoy of eight has broken into several small groups. Only two ships remain in close contact with each other when the main encounter begins.",
+      "watch": {
+        "gre": "Caught near the point",
+        "fai": "Grounds in pursuit",
+        "mon": "Catches up with Barney"
+      },
+      "move": {
+        "gre": [
+          12,
+          -22
+        ],
+        "fai": [
+          16,
+          -14
+        ],
+        "hyd": [
+          -5,
+          -10
+        ],
+        "com": [
+          -32,
+          -40
+        ]
+      },
+      "paths": {
+        "mon": [
+          [
+            0.0,
+            21,
+            11
+          ],
+          [
+            0.47,
+            18,
+            2
+          ],
+          [
+            0.93,
+            6,
+            -4
+          ]
+        ]
+      },
+      "locations": {
+        "gre": "North of Bay shoals",
+        "fai": "Bay shoals",
+        "hyd": "Delaware Bay",
+        "com": "Northwest of Upstream passage",
+        "mon": "Northwest of Bay entrance"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The ships come together",
+      "focus": "Delaware Bay",
+      "caption": "Hyder Ally and General Monk come alongside. In less than half an hour Rogers is badly wounded. The lieutenant and master are reported killed. A surviving midshipman brings down the British colours.",
+      "why": "Barney can send only part of his own crew to take charge of the prize. Thirty-five men are reported to have crossed over. Counting them again would overstate the American force.",
+      "watch": {
+        "mon": "Surrenders after heavy losses",
+        "hyd": "Sends a prize crew"
+      },
+      "move": {
+        "hyd": [
+          -10,
+          -11
+        ],
+        "mon": [
+          0,
+          -9
+        ]
+      },
+      "locations": {
+        "hyd": "Delaware Bay",
+        "mon": "East of Delaware Bay"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "A new name for an old ship",
+      "focus": "Upstream passage",
+      "caption": "The prize follows the returning convoy toward Chester. General Greene gets free. Barney brings General Monk to Philadelphia, where people crowd the waterfront to see the captured ship.",
+      "why": "One account leaves Hyder Ally at Chester. A witness quoted in the Journal recalls both ships at Philadelphia. The former General Monk will sail for the Americans again as Washington.",
+      "watch": {
+        "prz": "Continues toward Philadelphia",
+        "gre": "Clear of the shoal",
+        "hyd": "Reaches the convoy"
+      },
+      "exit": [
+        "mon",
+        "cha",
+        "com"
+      ],
+      "paths": {
+        "prz": [
+          [
+            0.0,
+            0,
+            -9
+          ],
+          [
+            0.47,
+            -15,
+            -27
+          ],
+          [
+            0.93,
+            -28,
+            -35
+          ]
+        ]
+      },
+      "move": {
+        "hyd": [
+          -21,
+          -25
+        ],
+        "gre": [
+          1,
+          -30
+        ],
+        "que": [
+          -12,
+          40
+        ]
+      },
+      "locations": {
+        "hyd": "Upstream passage",
+        "gre": "Northwest of Bay shoals",
+        "que": "Southeast of Cape Henlopen",
+        "prz": "Northwest of Upstream passage"
+      }
+    }
+  ],
+  "fleetAt": "Three escorts and three pursuers, excluding five other merchants",
+  "fitScenes": true,
+  "related": [
+    "christiana-creek",
+    "turtle-gut-inlet",
+    "chestnut-neck",
+    "flamborough-head",
+    "capture-of-trumbull",
+    "congress-savage",
+    "aigle",
+    "delaware-capes"
+  ]
+}

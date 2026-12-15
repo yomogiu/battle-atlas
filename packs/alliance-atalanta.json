@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "id": "alliance-atalanta",
+  "name": "Alliance takes Atalanta and Trepassey",
+  "campaign": "American Revolution",
+  "theater": "Atlantic",
+  "start": "1781-05-28",
+  "date": "Late May 1781",
+  "place": "North Atlantic, on the passage to Boston",
+  "overview": [
+    "After carrying John Laurens to France to seek aid, John Barry was bringing Alliance home. He had sent some of his sailors away with captured ships. A storm had damaged his own ship and injured men aboard her. Many of the people on board were already prisoners.",
+    "Two smaller Royal Navy vessels appeared in a calm. In a few hours one captain would be wounded, a second killed and the third asked to hand over both his ship and his crew. The fate of the prisoners would soon take the two captured vessels in different directions."
+  ],
+  "review": "Use 28 May for sorting after Griffin and the Atalanta article. Compare 27 May in Trepassey and 29 May in Barry. Confirm Hoysted Hacker’s post, the spelling Smyth or Smith, who took over the brig and whether the cartel went to Halifax or St. John’s. Check the date and ships in the recapture of Atalanta. Abbot counts 21 wounded Americans and Griffin 24. Earlier crew totals predate sickness and prize detachments.",
+  "accuracy": "The precise position is uncertain. The final tracks separate the three voyages and end well before land. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Martin I. J. Griffin · The Story of Commodore John Barry",
+      "https://www.gutenberg.org/ebooks/25100",
+      "The Laurens mission, log extracts, 28 May exchange with Edwards, recollections of John Kessler, the loss of the brig’s captain, Lieutenant King and the disposition of prisoners."
+    ],
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Board of Admiralty section on Barry’s homeward passage, four-hour encounter and shoulder wound. The appendix lists Hoysted Hacker among the earlier captains."
+    ],
+    [
+      "Willis J. Abbot · The Naval History of the United States, I",
+      "https://www.gutenberg.org/ebooks/22305",
+      "The cruise of Alliance in 1781, calm weather and the transfer of prisoners. Abbot puts the first sighting late on the 28th and gives different casualty figures."
+    ],
+    [
+      "Wikipedia · USS Alliance (1778)",
+      "https://en.wikipedia.org/wiki/USS_Alliance_(1778)",
+      "Storm on 17 May, the two approaching vessels, Hoystead Hacker’s role, the divergent St. John’s destination and return to Boston. Compare with the individual ship histories."
+    ],
+    [
+      "Wikipedia · HMS Atalanta (1775)",
+      "https://en.wikipedia.org/wiki/HMS_Atalanta_(1775)",
+      "Gives 28 May and a recapture three days later. Its description of Alliance as a privateer conflicts with the Continental service record."
+    ],
+    [
+      "Wikipedia · HMS Trepassey (1779)",
+      "https://en.wikipedia.org/wiki/HMS_Trepassey_(1779)",
+      "Wildcat, change of commanders, death of Smyth and the later voyage under master Phillip Windsor. Gives 27 May."
+    ],
+    [
+      "Wikipedia · John Barry (naval officer)",
+      "https://en.wikipedia.org/wiki/John_Barry_(naval_officer)",
+      "His wound is dated to 29 May in this biographical summary."
+    ],
+    [
+      "Wikipedia · Sampson Edwards",
+      "https://en.wikipedia.org/wiki/Sampson_Edwards",
+      "Post-captain from October 1781. The identification aboard Atalanta comes from Griffin."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810528,
+    "sea": true,
+    "islands": []
+  },
+  "places": {
+    "First sighting": [
+      10,
+      -4
+    ],
+    "Within hail": [
+      -3,
+      3
+    ],
+    "Becalmed": [
+      -6,
+      4
+    ],
+    "The breeze": [
+      -11,
+      4
+    ],
+    "Exchange arrangements": [
+      -3,
+      4
+    ],
+    "Separate voyages": [
+      -36,
+      -7
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Navy",
+      "label": "John Barry",
+      "units": [
+        {
+          "id": "all",
+          "name": "Alliance · Capt. John Barry",
+          "short": "Alliance",
+          "kind": "Frigate returning from France",
+          "note": "Griffin gives an earlier complement of 280 and says that three prize crews had left and about 50 people were sick. It is unclear how many men were fit for duty on the day.",
+          "at": [
+            -40,
+            10
+          ],
+          "icon": "ship",
+          "location": "South of Separate voyages",
+          "roster": [
+            [
+              "Hoysted Hacker",
+              "Lieutenant identified as Hoystead Hacker in the ship history, post under review"
+            ],
+            [
+              "John Kessler",
+              "Shipboard witness quoted by Griffin"
+            ]
+          ]
+        },
+        {
+          "id": "ata2",
+          "name": "Atalanta · Prize crew",
+          "short": "Atalanta",
+          "kind": "Captured British vessel",
+          "note": "An American crew tried to bring her to Boston. She was recaptured en route, with Charlestown named in the Alliance history and Vulture also credited in Griffin.",
+          "icon": "ship",
+          "separate": true
+        },
+        {
+          "id": "tre2",
+          "name": "Trepassey · Prisoner exchange",
+          "short": "Trepassey",
+          "kind": "Cartel under a British master",
+          "note": "A ship assigned to carry prisoners for exchange. The brig’s history names Phillip Windsor as master. Her passengers included people taken before this encounter.",
+          "icon": "ship",
+          "separate": true
+        }
+      ],
+      "vessels": 1
+    },
+    {
+      "name": "Royal Navy",
+      "label": "Two vessels in company",
+      "units": [
+        {
+          "id": "ata",
+          "name": "Atalanta · Sampson Edwards",
+          "short": "Atalanta",
+          "kind": "Royal Navy ship-sloop",
+          "note": "Griffin names Edwards as the commanding officer in an exchange between the captains. His promotion to post-captain came later in the year. The vessel was back in British hands within days.",
+          "at": [
+            29,
+            -16
+          ],
+          "icon": "ship",
+          "location": "Northeast of First sighting"
+        },
+        {
+          "id": "tre",
+          "name": "Trepassey · James Smyth",
+          "short": "Trepassey",
+          "kind": "Royal Navy brig-sloop",
+          "note": "Taken from the Americans as Wildcat in 1779. Smyth, rendered Smith in Griffin, had succeeded Henry Edwyn Stanhope. He died in the encounter. The ship is also called Trepassy.",
+          "at": [
+            42,
+            -4
+          ],
+          "icon": "ship",
+          "location": "East of First sighting",
+          "roster": [
+            [
+              "Lt. King",
+              "Surviving officer summoned by Barry, command succession uncertain"
+            ],
+            [
+              "Phillip Windsor",
+              "Master, associated with the voyage to exchange prisoners"
+            ]
+          ]
+        }
+      ],
+      "vessels": 2
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Late May",
+      "title": "Two ships follow Alliance",
+      "focus": "First sighting",
+      "caption": "Two vessels approach the homeward-bound frigate. Barry’s crew have worked for days to make good the damage from a storm. Now the wind dies away and all three vessels slow.",
+      "why": "Accounts differ by a day on either side of 28 May. What they share is the sequence that follows, beginning with a calm that lasts much of the encounter.",
+      "watch": {
+        "all": "Homeward bound",
+        "ata": "Comes within sight",
+        "tre": "Keeps company"
+      },
+      "move": {
+        "all": [
+          -19,
+          7
+        ],
+        "ata": [
+          11,
+          -12
+        ],
+        "tre": [
+          23,
+          1
+        ]
+      },
+      "locations": {
+        "all": "West of The breeze",
+        "ata": "North of First sighting",
+        "tre": "East of First sighting"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "The captains exchange names",
+      "focus": "Within hail",
+      "caption": "The ships drift close enough for the captains to speak. Sampson Edwards gives the name Atalanta. Barry identifies Alliance. He calls on Edwards to give up his vessel. Edwards declines.",
+      "why": "A ship’s name could remain unknown to the other side for much of a pursuit. Griffin places this exchange about an hour before noon.",
+      "watch": {
+        "ata": "Edwards answers Barry",
+        "all": "Nearly motionless"
+      },
+      "move": {
+        "all": [
+          -8,
+          6
+        ],
+        "ata": [
+          0,
+          -6
+        ],
+        "tre": [
+          9,
+          8
+        ]
+      },
+      "locations": {
+        "all": "Becalmed",
+        "ata": "North of Within hail",
+        "tre": "South of First sighting"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "Barry goes below",
+      "focus": "Becalmed",
+      "caption": "The two smaller vessels move around the nearly motionless frigate. Barry is wounded in the shoulder. He stays on deck until he is too weak to continue. His senior lieutenant takes charge.",
+      "why": "The Alliance history names Hoystead Hacker. Kessler remembers a lieutenant asking whether to surrender and Barry refusing. His account as printed in Griffin leaves the lieutenant unnamed.",
+      "watch": {
+        "all": "A change of command on deck",
+        "ata": "Moves around the frigate",
+        "tre": "Accompanies Atalanta"
+      },
+      "move": {
+        "all": [
+          -7,
+          6
+        ]
+      },
+      "paths": {
+        "ata": [
+          [
+            0.0,
+            0,
+            -6
+          ],
+          [
+            0.47,
+            -12,
+            -7
+          ],
+          [
+            0.93,
+            -21,
+            1
+          ]
+        ],
+        "tre": [
+          [
+            0.0,
+            9,
+            8
+          ],
+          [
+            0.47,
+            -5,
+            20
+          ],
+          [
+            0.93,
+            -17,
+            13
+          ]
+        ]
+      },
+      "locations": {
+        "all": "Becalmed",
+        "ata": "West of The breeze",
+        "tre": "Southwest of The breeze"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The wind returns",
+      "focus": "The breeze",
+      "caption": "A breeze gives the frigate steerage again. Smyth has been killed on Trepassey. Both British vessels surrender and Edwards goes aboard Alliance. Barry receives him below deck.",
+      "why": "Two surrenders leave Barry with more prisoners than he can readily accommodate. Griffin names Lieutenant King among the officers who come under his authority.",
+      "watch": {
+        "all": "Under way again",
+        "tre": "Loses her captain",
+        "ata": "Edwards surrenders"
+      },
+      "move": {
+        "all": [
+          -4,
+          -5
+        ],
+        "ata": [
+          -19,
+          4
+        ],
+        "tre": [
+          -6,
+          14
+        ]
+      },
+      "locations": {
+        "all": "North of Within hail",
+        "ata": "West of The breeze",
+        "tre": "South of Becalmed"
+      }
+    },
+    {
+      "time": "Next day",
+      "title": "Prisoners change ships",
+      "focus": "Exchange arrangements",
+      "caption": "The Americans put a prize crew aboard Atalanta and transfer prisoners to Trepassey. The brig is to sail as a cartel, carrying captives to a British port for exchange.",
+      "why": "Griffin and the Trepassey article say Halifax. The Alliance article names St. John’s. Both destinations lie beyond this chart. The distinction matters when searching for a prisoner’s record.",
+      "watch": {
+        "tre2": "Assigned to the exchange",
+        "ata2": "A prize crew comes aboard",
+        "all": "Transfers prisoners"
+      },
+      "exit": [
+        "ata",
+        "tre"
+      ],
+      "paths": {
+        "ata2": [
+          [
+            0.0,
+            -19,
+            4
+          ],
+          [
+            0.93,
+            -17,
+            -6
+          ]
+        ],
+        "tre2": [
+          [
+            0.0,
+            -6,
+            14
+          ],
+          [
+            0.93,
+            -1,
+            7
+          ]
+        ]
+      },
+      "locations": {
+        "ata2": "Northwest of The breeze",
+        "tre2": "Exchange arrangements"
+      }
+    },
+    {
+      "time": "By 6 June",
+      "title": "Only one reaches Boston as planned",
+      "focus": "Separate voyages",
+      "caption": "Trepassey takes the prisoners away. Atalanta sets off for Boston but is retaken by the Royal Navy. Alliance reaches Boston on 6 June with Barry still recovering from his wound.",
+      "why": "Paullin counts seven prizes on the cruise. Counting vessels that surrendered gives a different answer from counting those that reached an American port under a prize crew.",
+      "watch": {
+        "ata2": "Recaptured on the passage",
+        "tre2": "Bound for a British port",
+        "all": "Reaches Boston"
+      },
+      "paths": {
+        "tre2": [
+          [
+            0.0,
+            -1,
+            7
+          ],
+          [
+            0.47,
+            -20,
+            -24
+          ],
+          [
+            0.93,
+            -44,
+            -36
+          ]
+        ],
+        "ata2": [
+          [
+            0.0,
+            -17,
+            -6
+          ],
+          [
+            0.47,
+            -35,
+            -18
+          ],
+          [
+            0.93,
+            -55,
+            -17
+          ]
+        ],
+        "all": [
+          [
+            0.0,
+            -4,
+            -5
+          ],
+          [
+            0.47,
+            -21,
+            11
+          ],
+          [
+            0.93,
+            -50,
+            15
+          ]
+        ]
+      },
+      "locations": {
+        "tre2": "North of Separate voyages",
+        "ata2": "Northwest of Separate voyages",
+        "all": "Southwest of Separate voyages"
+      }
+    }
+  ],
+  "fleetAt": "Vessels in the encounter, before the surrender",
+  "fitScenes": true,
+  "related": [
+    "lexington-edward",
+    "raleigh",
+    "flamborough-head",
+    "trumbull-watt",
+    "alliance-havana"
+  ]
+}

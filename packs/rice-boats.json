@@ -1,0 +1,907 @@
+{
+  "version": 1,
+  "id": "rice-boats",
+  "name": "Savannah · The Rice Boats",
+  "campaign": "American Revolution",
+  "theater": "Southern campaign",
+  "start": "1776-03-02",
+  "date": "2–3 March 1776",
+  "place": "Savannah River, Georgia",
+  "overview": [
+    "The army besieged in Boston needed food. British ships entered the Savannah River to buy rice. When the sale fell through, the crews turned to the loaded merchant ships moored beside Hutchinson Island. Georgia’s royal governor had already escaped to the fleet.",
+    "The island divided the harbour into two channels. Follow the arriving forces on the Back River and the people in Savannah who learned that the merchant ships had changed hands during the night."
+  ],
+  "review": "The Journal places Marine Captain John Maitland over the mixed landing party. Wikipedia gives Major James Grant of the 40th. Check their commands and the sequence of the parley. The Journal has 153 South Carolinians initially and about 400 more on 7 March. The article puts 500 in the battle. Verify the Creek numbers, the fires and the 30 or 31 March departure. The ultimate fate of people seeking freedom on Tybee remains uncertain.",
+  "accuracy": "The town is south of the island. Five-Fathom Hole is brought closer to town. Tybee, the raid and the voyage north are outside the map. A British prize marker replaces the local merchant group at capture. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "Wikipedia · Battle of the Rice Boats",
+      "https://en.wikipedia.org/wiki/Battle_of_the_Rice_Boats",
+      "Ships from Tybee, Grant’s troops, the Back River passage, the named messengers, the vessel Inverness and the squadron’s later route. Compare the landing commander and the timing of the South Carolina force with the Journal."
+    ],
+    [
+      "Journal of the American Revolution · The American Revolution Comes to Georgia: The Battle of the Riceboats, 1776",
+      "https://allthingsliberty.com/2026/01/the-american-revolution-comes-to-georgia-the-battle-of-the-riceboats-1776/",
+      "Robert S. Davis on the two sides, John Maitland, the dates of South Carolina reinforcements, Creek involvement, the rice cargo and people seeking freedom on Tybee."
+    ],
+    [
+      "New Georgia Encyclopedia · Revolutionary War in Georgia",
+      "https://www.georgiaencyclopedia.org/articles/history-archaeology/revolutionary-war-in-georgia/",
+      "The Rice Boats section confirms McIntosh’s appointment, the March 2–3 seizure, the fleet’s objective and Wright’s departure."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760302,
+    "hills": [
+      [
+        -18,
+        22,
+        17,
+        6,
+        3
+      ]
+    ],
+    "woods": [
+      [
+        15,
+        -6,
+        11,
+        5,
+        8
+      ],
+      [
+        -43,
+        32,
+        10,
+        8,
+        9
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -50,
+          28
+        ],
+        [
+          -18,
+          19
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          42,
+          33
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        16,
+        [
+          -148.0,
+          6.0
+        ],
+        [
+          148.0,
+          6.0
+        ]
+      ],
+      [
+        13,
+        [
+          -44,
+          6
+        ],
+        [
+          -30,
+          -20
+        ],
+        [
+          30,
+          -20
+        ],
+        [
+          44,
+          6
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -5,
+        18,
+        3
+      ],
+      [
+        -14,
+        28,
+        3
+      ]
+    ]
+  },
+  "places": {
+    "Back River": [
+      3,
+      -20
+    ],
+    "Five-Fathom Hole": [
+      48,
+      6
+    ],
+    "Hutchinson Island": [
+      4,
+      -7
+    ],
+    "Yamacraw Bluff": [
+      -20,
+      16
+    ],
+    "Rice boats": [
+      -6,
+      4
+    ],
+    "Toward Tybee": [
+      57,
+      6
+    ],
+    "Savannah": [
+      0,
+      23
+    ]
+  },
+  "sides": [
+    {
+      "name": "Georgia and South Carolina",
+      "label": "Lachlan McIntosh",
+      "units": [
+        {
+          "id": "mci",
+          "name": "McIntosh · Georgia recruits",
+          "short": "McIntosh",
+          "kind": "Continental battalion",
+          "note": "Colonel Lachlan McIntosh directed the defence. The Journal places only twenty to thirty recruits of the new Georgia battalion at his disposal.",
+          "at": [
+            -14,
+            20
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "Southeast of Yamacraw Bluff",
+          "roster": [
+            [
+              "George Walton",
+              "President of the Council of Safety"
+            ],
+            [
+              "Archibald Bulloch",
+              "Led the Tybee raid on 25 March"
+            ],
+            [
+              "Creek visitors",
+              "In Savannah to meet Jonathan Bryan"
+            ],
+            [
+              "Creek reinforcements",
+              "Reported 500 in the Journal, date and number to verify"
+            ]
+          ]
+        },
+        {
+          "id": "elb",
+          "name": "Elbert · Georgia militia",
+          "short": "Elbert",
+          "kind": "Provincial militia",
+          "note": "Colonel Samuel Elbert had an estimated three hundred to four hundred militia. The three hundred who respond with McIntosh in the battle account may include many of these men.",
+          "at": [
+            4,
+            20
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "Savannah"
+        },
+        {
+          "id": "hab",
+          "name": "Habersham · Militia detachment",
+          "short": "Habersham",
+          "kind": "Georgia militia",
+          "note": "Major Joseph Habersham had placed Governor James Wright under house arrest in January. His militia later confronted Hinchinbrook. These men may already be included under Elbert.",
+          "at": [
+            -29,
+            19
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "West of Yamacraw Bluff",
+          "separate": true
+        },
+        {
+          "id": "sou",
+          "name": "Bourguin · South Carolinians",
+          "short": "Bourguin",
+          "kind": "Militia",
+          "note": "Major John Bourguin’s men are the early contingent in the Journal. They are kept apart from the later force under Stephen Bull.",
+          "people": 153,
+          "estimate": true,
+          "at": [
+            16,
+            28
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Savannah"
+        },
+        {
+          "id": "bul",
+          "name": "Bull · Later arrivals",
+          "short": "Bull",
+          "kind": "South Carolina militia",
+          "note": "Colonel Stephen Bull arrived on 7 March according to the Journal. The battle narrative includes five hundred South Carolinians during the fighting. The timing changes the apparent balance ashore.",
+          "people": 400,
+          "estimate": true,
+          "rows": 3,
+          "columns": 4,
+          "separate": true
+        },
+        {
+          "id": "ric",
+          "name": "Rice boats · Merchant shipping",
+          "short": "Rice boats",
+          "kind": "Commercial vessels",
+          "note": "The ships lay close to Hutchinson Island with their cargoes aboard. Some burned or came back into local hands. This group marks the town’s shipping before the seizure. Its colour does not indicate the owners’ loyalties.",
+          "at": [
+            -6,
+            4
+          ],
+          "icon": "ship",
+          "location": "Rice boats"
+        },
+        {
+          "id": "par",
+          "name": "Parleys · From Savannah",
+          "short": "Parleys",
+          "kind": "Boats from the town",
+          "note": "The first party included Lieutenant Daniel Roberts and Major Raymond Demeré. A second mission under Captain Rogers came back under fire. The Journal describes the capture of men sent to immobilize ships.",
+          "icon": "boat",
+          "roster": [
+            [
+              "Daniel Roberts",
+              "Lieutenant, detained"
+            ],
+            [
+              "Raymond Demeré II",
+              "Major, detained"
+            ],
+            [
+              "Captain Rogers",
+              "Second party"
+            ]
+          ],
+          "separate": true
+        },
+        {
+          "id": "inv",
+          "name": "Inverness · Upstream",
+          "short": "Inverness",
+          "kind": "Supply ship",
+          "note": "The article names Inverness as the burning vessel. The Journal describes two attempts, one grounding. The identity of the successful vessel and number of ships burned need checking.",
+          "at": [
+            -35,
+            7
+          ],
+          "icon": "ship",
+          "location": "Northwest of Yamacraw Bluff"
+        }
+      ]
+    },
+    {
+      "name": "British expedition",
+      "label": "Andrew Barclay",
+      "units": [
+        {
+          "id": "sca",
+          "name": "Scarborough · Barclay",
+          "short": "Scarborough",
+          "kind": "Naval commander",
+          "note": "Andrew Barclay, also Barkley, commanded the expedition. Governor Sir James Wright escaped on 11 February and reached the British ships. The motives of some shipowners were disputed.",
+          "at": [
+            58,
+            6
+          ],
+          "icon": "ship",
+          "location": "Toward Tybee",
+          "roster": [
+            [
+              "Sir James Wright",
+              "Royal governor aboard after his escape"
+            ],
+            [
+              "Siren",
+              "Earlier off Tybee"
+            ],
+            [
+              "Raven",
+              "Earlier off Tybee"
+            ]
+          ]
+        },
+        {
+          "id": "nav",
+          "name": "Tamar · Other naval vessels",
+          "short": "Tamar",
+          "kind": "Naval escorts",
+          "note": "These vessels accompany the movement to Five-Fathom Hole in the battle narrative. Siren and Raven are reported off Tybee earlier. Their March stations are uncertain.",
+          "at": [
+            45,
+            4
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Tamar",
+              "Naval escort",
+              -4.0,
+              0.0
+            ],
+            [
+              "Cherokee",
+              "Naval escort",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "Five-Fathom Hole"
+        },
+        {
+          "id": "hin",
+          "name": "Hinchinbrook · Back River",
+          "short": "Hinchinbrook",
+          "kind": "Naval vessel",
+          "note": "The account reports that Hinchinbrook went aground above town and floated free with the tide. This movement preceded the main seizure.",
+          "at": [
+            48,
+            11
+          ],
+          "icon": "ship",
+          "location": "Five-Fathom Hole"
+        },
+        {
+          "id": "trn",
+          "name": "Transports · British troops",
+          "short": "Transports",
+          "kind": "Army transports",
+          "note": "Whitby and Symmetry carried regulars. One transport went up the Back River. The article does not identify which. The marker follows the one sent upriver.",
+          "at": [
+            65,
+            10
+          ],
+          "icon": "ship",
+          "location": "Southeast of Toward Tybee",
+          "roster": [
+            [
+              "Whitby",
+              "Transport"
+            ],
+            [
+              "Symmetry",
+              "Transport"
+            ],
+            [
+              "40th Foot",
+              "About 200 regulars aboard in the battle article"
+            ],
+            [
+              "James Grant",
+              "Major of the 40th in that account"
+            ]
+          ]
+        },
+        {
+          "id": "boa",
+          "name": "Boats · Crossing to the island",
+          "short": "Boats",
+          "kind": "Landing craft",
+          "note": "The Journal describes men landing from smaller vessels. Their number is uncertain.",
+          "icon": "boat",
+          "separate": true
+        },
+        {
+          "id": "lan",
+          "name": "Landing party · Hutchinson Island",
+          "short": "Landing party",
+          "kind": "Marines, sailors and soldiers",
+          "note": "The Journal gives John Maitland command ashore. The battle article emphasizes James Grant and his men of the 40th Foot. The two groups may overlap. They have one marker on the island.",
+          "people": 300,
+          "estimate": true,
+          "rows": 2,
+          "columns": 2,
+          "roster": [
+            [
+              "John Maitland",
+              "Marine captain, landing commander in the Journal"
+            ],
+            [
+              "James Grant",
+              "Major, landing commander in the battle article"
+            ]
+          ]
+        },
+        {
+          "id": "tak",
+          "name": "Prizes · Taken downstream",
+          "short": "Prizes",
+          "kind": "Captured merchant ships",
+          "note": "The Journal follows ten rice boats away from Savannah. Both accounts give a total of sixteen hundred barrels transferred to two vessels after some rice was lost.",
+          "icon": "ship"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "1 Mar",
+      "title": "Two channels lead to town",
+      "focus": "Five-Fathom Hole",
+      "caption": "Negotiations over rice fail. The British ships come upriver from Tybee. A transport and Hinchinbrook turn into the Back River on the far side of Hutchinson Island. Hinchinbrook grounds above town.",
+      "why": "Georgia’s Council of Safety has put McIntosh in charge. The royal governor is already with the fleet. Both the town and the merchant shipping are at stake.",
+      "watch": {
+        "hin": "Grounds above town",
+        "trn": "Behind the island",
+        "hab": "At the upper shore"
+      },
+      "move": {
+        "sca": [
+          40,
+          9
+        ],
+        "nav": [
+          27,
+          5
+        ],
+        "hab": [
+          -40,
+          18
+        ]
+      },
+      "paths": {
+        "trn": [
+          [
+            0.0,
+            65,
+            10
+          ],
+          [
+            0.31,
+            44,
+            6
+          ],
+          [
+            0.62,
+            30,
+            -20
+          ],
+          [
+            0.93,
+            7,
+            -20
+          ]
+        ],
+        "hin": [
+          [
+            0.0,
+            48,
+            11
+          ],
+          [
+            0.23,
+            44,
+            6
+          ],
+          [
+            0.47,
+            30,
+            -20
+          ],
+          [
+            0.7,
+            -29,
+            -20
+          ],
+          [
+            0.93,
+            -44,
+            6
+          ]
+        ]
+      },
+      "locations": {
+        "sca": "West of Five-Fathom Hole",
+        "nav": "West of Five-Fathom Hole",
+        "hab": "West of Yamacraw Bluff",
+        "trn": "Back River",
+        "hin": "Northwest of Yamacraw Bluff"
+      },
+      "mist": 0.03
+    },
+    {
+      "time": "2 Mar",
+      "title": "A landing after dark",
+      "focus": "Hutchinson Island",
+      "caption": "British boats carry men to the island. They cross it at night and reach the merchant ships before dawn. Most of the defenders are deployed in Savannah across the river.",
+      "why": "The Journal describes a mixed force under a marine captain. The battle article puts an army major at its head. The group here represents the landing once, regardless of which officer led it.",
+      "watch": {
+        "lan": "Across the island",
+        "ric": "Moored on the south side",
+        "elb": "In town"
+      },
+      "paths": {
+        "hin": [
+          [
+            0.0,
+            -44,
+            6
+          ],
+          [
+            0.47,
+            -30,
+            -20
+          ],
+          [
+            0.93,
+            -12,
+            -20
+          ]
+        ],
+        "boa": [
+          [
+            0.0,
+            15,
+            -20
+          ],
+          [
+            0.93,
+            5,
+            -15
+          ]
+        ],
+        "lan": [
+          [
+            0.0,
+            5,
+            -12
+          ],
+          [
+            0.93,
+            -5,
+            -4
+          ]
+        ]
+      },
+      "locations": {
+        "hin": "West of Back River",
+        "boa": "Back River",
+        "lan": "North of Rice boats"
+      },
+      "mist": 0.21
+    },
+    {
+      "time": "3 Mar",
+      "title": "The town learns of the seizure",
+      "focus": "Yamacraw Bluff",
+      "caption": "By morning the British have control of the rice boats. McIntosh moves men to Yamacraw Bluff. The first party from shore is detained. Another goes out and comes back as fighting begins across the water.",
+      "why": "The names of Roberts, Demeré and Rogers come from the battle narrative. The Journal gives the captured party a different task. An agreement for their release will come later.",
+      "watch": {
+        "par": "Two missions from shore",
+        "tak": "British take the ships",
+        "mci": "Reaches the bluff"
+      },
+      "exit": [
+        "ric"
+      ],
+      "enter": {
+        "tak": [
+          -6,
+          4
+        ]
+      },
+      "paths": {
+        "par": [
+          [
+            0.0,
+            -12,
+            11
+          ],
+          [
+            0.47,
+            -4,
+            9
+          ],
+          [
+            0.93,
+            -15,
+            12
+          ]
+        ]
+      },
+      "move": {
+        "mci": [
+          -20,
+          16
+        ],
+        "elb": [
+          -10,
+          18
+        ],
+        "sou": [
+          9,
+          19
+        ],
+        "lan": [
+          -9,
+          -3
+        ]
+      },
+      "locations": {
+        "mci": "Yamacraw Bluff",
+        "elb": "East of Yamacraw Bluff",
+        "sou": "Northeast of Savannah",
+        "lan": "Northwest of Rice boats",
+        "tak": "Rice boats",
+        "par": "Northeast of Yamacraw Bluff"
+      },
+      "mist": 0.08
+    },
+    {
+      "time": "Afternoon",
+      "title": "Fire spreads among the vessels",
+      "focus": "Rice boats",
+      "caption": "A burning vessel reaches the ships. Crews try to move their cargoes away. Some ships burn and others escape the flames. The landing party withdraws from the island.",
+      "why": "The Journal describes an earlier attempt that went aground and more ships lost than the battle article records. The withdrawal from the island does not mean the British have lost all the rice.",
+      "watch": {
+        "inv": "Fire among the ships",
+        "tak": "Part of the cargo escapes",
+        "lan": "Leaves the island"
+      },
+      "paths": {
+        "inv": [
+          [
+            0.0,
+            -35,
+            7
+          ],
+          [
+            0.47,
+            -23,
+            6
+          ],
+          [
+            0.93,
+            -12,
+            5
+          ]
+        ],
+        "tak": [
+          [
+            0.0,
+            -6,
+            4
+          ],
+          [
+            0.47,
+            6,
+            5
+          ],
+          [
+            0.93,
+            19,
+            8
+          ]
+        ]
+      },
+      "move": {
+        "lan": [
+          1,
+          -11
+        ],
+        "boa": [
+          3,
+          -17
+        ],
+        "elb": [
+          -4,
+          15
+        ],
+        "nav": [
+          34,
+          4
+        ]
+      },
+      "locations": {
+        "lan": "Hutchinson Island",
+        "boa": "Back River",
+        "elb": "Northwest of Savannah",
+        "nav": "West of Five-Fathom Hole",
+        "inv": "West of Rice boats",
+        "tak": "Southeast of Hutchinson Island"
+      },
+      "mist": 0.15
+    },
+    {
+      "time": "4–7 Mar",
+      "title": "The prizes go downriver",
+      "focus": "Toward Tybee",
+      "caption": "The British move captured vessels down the shallows, throwing rice overboard on the way. Two ships take on sixteen hundred barrels. McIntosh negotiates over the captives. A further militia force arrives from South Carolina.",
+      "why": "The Journal puts Bull’s arrival on the 7th. The Back River was another escape route for shipping. This track follows the vessels that came down the town side.",
+      "watch": {
+        "tak": "Downstream with rice",
+        "bul": "Later reinforcement",
+        "sca": "Falls back to Tybee"
+      },
+      "exit": [
+        "lan",
+        "inv",
+        "par"
+      ],
+      "paths": {
+        "tak": [
+          [
+            0.0,
+            19,
+            8
+          ],
+          [
+            0.47,
+            35,
+            8
+          ],
+          [
+            0.93,
+            51,
+            11
+          ]
+        ],
+        "trn": [
+          [
+            0.0,
+            7,
+            -20
+          ],
+          [
+            0.31,
+            30,
+            -20
+          ],
+          [
+            0.62,
+            44,
+            6
+          ],
+          [
+            0.93,
+            62,
+            6
+          ]
+        ],
+        "hin": [
+          [
+            0.0,
+            -12,
+            -20
+          ],
+          [
+            0.47,
+            29,
+            -20
+          ],
+          [
+            0.93,
+            45,
+            5
+          ]
+        ],
+        "boa": [
+          [
+            0.0,
+            3,
+            -17
+          ],
+          [
+            0.47,
+            27,
+            -19
+          ],
+          [
+            0.93,
+            39,
+            -5
+          ]
+        ],
+        "bul": [
+          [
+            0.0,
+            31,
+            32
+          ],
+          [
+            0.93,
+            17,
+            23
+          ]
+        ]
+      },
+      "move": {
+        "sca": [
+          56,
+          3
+        ],
+        "nav": [
+          42,
+          4
+        ]
+      },
+      "locations": {
+        "sca": "Toward Tybee",
+        "nav": "West of Five-Fathom Hole",
+        "tak": "Five-Fathom Hole",
+        "trn": "Toward Tybee",
+        "hin": "Five-Fathom Hole",
+        "boa": "Northwest of Five-Fathom Hole",
+        "bul": "East of Savannah"
+      }
+    },
+    {
+      "time": "Late March",
+      "title": "A cargo without a destination",
+      "focus": "Savannah",
+      "caption": "The fleet remains near Tybee. A party led by Archibald Bulloch raids the island on 25 March. British ships finally sail north with Wright and members of his council. By then the British army has evacuated Boston.",
+      "why": "People escaping slavery had sought protection at Tybee. The Journal cautions against assuming their fate after the raid. British government in Georgia lapses until the return to Savannah in 1778.",
+      "watch": {
+        "mci": "Retains the town",
+        "elb": "Remains in Georgia"
+      },
+      "exit": [
+        "boa",
+        "hin",
+        "nav",
+        "trn",
+        "tak",
+        "sca"
+      ],
+      "move": {
+        "mci": [
+          -9,
+          24
+        ],
+        "elb": [
+          6,
+          24
+        ]
+      },
+      "locations": {
+        "mci": "West of Savannah",
+        "elb": "East of Savannah"
+      }
+    }
+  ],
+  "fitScenes": true,
+  "related": [
+    "siege-boston",
+    "sullivans-island-south-carolina",
+    "capture-savannah",
+    "savannah"
+  ]
+}

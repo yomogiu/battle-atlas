@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "id": "delaware-capes",
+  "name": "The Delaware Capes · South Carolina",
+  "campaign": "American Revolution",
+  "theater": "Atlantic",
+  "start": "1782-12-20",
+  "date": "20–21 December 1782",
+  "place": "Off Delaware Bay",
+  "overview": [
+    "Even after American and British negotiators signed preliminary articles in Europe, the blockade off the Delaware continued. John Joyner commanded South Carolina, a frigate acquired on an unusual contract for state service. Three smaller vessels accompanied her to sea.",
+    "The four captains took different courses when they met the blockading frigates. One escaped. The capture of South Carolina started a dispute over payment that survived the war by decades."
+  ],
+  "review": "Paullin and Chadwick support a rental despite the battle article’s reference to a sale. Compare their different settlement years. Confirm Squire or Squires, the three companion captains and crew returns, including recruits from Saratoga. The action article runs into 21 December while some ship accounts give 20 December for the capture. The 466, 42 and 30 crew estimates predate casualties and releases.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "South Carolina Navy chapter, Gillon’s replacement by Joyner, the eighteen-hour pursuit and the financial claims."
+    ],
+    [
+      "Wikipedia · Battle of the Delaware Capes",
+      "https://en.wikipedia.org/wiki/Battle_of_the_Delaware_Capes",
+      "Named captains and companion vessels, the initial split, escape of Seagrove, separate captures and the timetable."
+    ],
+    [
+      "French Ensor Chadwick · The American Navy",
+      "https://www.gutenberg.org/ebooks/67270",
+      "State navies and the cost of South Carolina. Supports the rental and the loss off the capes. His date of 1874 for settlement differs from Paullin’s 1814."
+    ],
+    [
+      "John S. C. Abbott · The Life and Adventures of Rear-Admiral John Paul Jones",
+      "https://www.gutenberg.org/ebooks/55867",
+      "Chapter on the proposed command for John Paul Jones, Amsterdam construction, three-year term and Luxembourg’s interest in prizes."
+    ],
+    [
+      "Wikipedia · Indien (1778)",
+      "https://en.wikipedia.org/wiki/Indien_(1778)",
+      "Terms of use by South Carolina, Bahamas expedition, Joyner replacing Gillon, the crew, reported former prisoners and the fate of the four vessels."
+    ],
+    [
+      "Wikipedia · HMS Astraea (1781)",
+      "https://en.wikipedia.org/wiki/HMS_Astraea_(1781)",
+      "Matthew Squire in command, the other two captains and the attribution of the capture to 20 December."
+    ],
+    [
+      "Wikipedia · Thomas Frederick",
+      "https://en.wikipedia.org/wiki/Thomas_Frederick_(Royal_Navy_officer)",
+      "Frederick and the long pursuit. His account does not name every ship in company."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17821220,
+    "sea": true,
+    "islands": [
+      [
+        -66,
+        -44,
+        36,
+        35
+      ],
+      [
+        -68,
+        27,
+        28,
+        37
+      ]
+    ]
+  },
+  "places": {
+    "Cape May Channel": [
+      -32,
+      -10
+    ],
+    "Off the capes": [
+      0,
+      0
+    ],
+    "Southward track": [
+      1,
+      19
+    ],
+    "Open Atlantic": [
+      36,
+      31
+    ]
+  },
+  "sides": [
+    {
+      "name": "John Joyner and outward-bound vessels",
+      "label": "American",
+      "units": [
+        {
+          "id": "sou",
+          "name": "South Carolina · John Joyner",
+          "short": "South Carolina",
+          "kind": "South Carolina Navy frigate",
+          "note": "Built at Amsterdam as Indien. The state leased her through Alexander Gillon for a share of prizes. An agent of Luxembourg replaced Gillon with John Joyner in Philadelphia. The reported 466 aboard include six killed and eight wounded.",
+          "at": [
+            -32,
+            0
+          ],
+          "icon": "ship",
+          "location": "South of Cape May Channel",
+          "people": 466,
+          "estimate": true,
+          "roster": [
+            [
+              "German recruits",
+              "About 50 former prisoners from Burgoyne’s army, reported as marines"
+            ],
+            [
+              "British recruits",
+              "Eight former prisoners from Burgoyne’s army, according to the ship account"
+            ]
+          ]
+        },
+        {
+          "id": "hop",
+          "name": "Hope · John Prole",
+          "short": "Hope",
+          "kind": "Privateer brig",
+          "note": "Carrying tobacco and flour, Hope stayed with the frigate for much of the chase.",
+          "at": [
+            -20,
+            -5
+          ],
+          "icon": "ship",
+          "location": "Southeast of Cape May Channel",
+          "people": 42,
+          "estimate": true
+        },
+        {
+          "id": "con",
+          "name": "Constance · Jesse Harding",
+          "short": "Constance",
+          "kind": "Privateer brig",
+          "note": "Constance continued east when the other ships altered course.",
+          "at": [
+            -16,
+            7
+          ],
+          "icon": "ship",
+          "location": "Southwest of Off the capes",
+          "people": 30,
+          "estimate": true
+        },
+        {
+          "id": "sea",
+          "name": "Seagrove · Benjamin Bradhurst",
+          "short": "Seagrove",
+          "kind": "Schooner",
+          "note": "Her captain learned of three vessels patrolling outside the bay. His schooner alone escaped capture.",
+          "at": [
+            -26,
+            -15
+          ],
+          "icon": "ship",
+          "location": "Northeast of Cape May Channel"
+        }
+      ],
+      "vessels": 4
+    },
+    {
+      "name": "Thomas Frederick’s blockade",
+      "label": "Royal Navy",
+      "units": [
+        {
+          "id": "dio",
+          "name": "Diomede · Thomas Frederick",
+          "short": "Diomede",
+          "kind": "Royal Navy frigate",
+          "note": "HMS Diomede followed Seagrove before turning south after Joyner.",
+          "at": [
+            14,
+            -14
+          ],
+          "icon": "ship",
+          "location": "Northeast of Off the capes"
+        },
+        {
+          "id": "que",
+          "name": "Quebec · Christopher Mason",
+          "short": "Quebec",
+          "kind": "Royal Navy frigate",
+          "note": "HMS Quebec had also been present at Barney’s encounter inside the bay in April.",
+          "at": [
+            31,
+            2
+          ],
+          "icon": "ship",
+          "location": "North of Open Atlantic"
+        },
+        {
+          "id": "ast",
+          "name": "Astraea · Matthew Squire",
+          "short": "Astraea",
+          "kind": "Royal Navy frigate",
+          "note": "HMS Astraea accompanied Quebec and then joined the longer pursuit. The ship history gives Squire, whereas the battle and Indien articles add a final s.",
+          "at": [
+            17,
+            13
+          ],
+          "icon": "ship",
+          "location": "East of Southward track"
+        }
+      ],
+      "vessels": 3
+    }
+  ],
+  "scenes": [
+    {
+      "time": "20 Dec",
+      "title": "A way out of the bay",
+      "focus": "Cape May Channel",
+      "caption": "The American vessels clear the Delaware. Between ten and half past ten at night, each group sees the other in the open Atlantic.",
+      "why": "Joyner is already beyond the capes. The ships leaving in company have very different sailing qualities.",
+      "watch": {
+        "sou": "Leads out to sea",
+        "dio": "Spots a large frigate"
+      },
+      "move": {
+        "sou": [
+          -13,
+          3
+        ],
+        "hop": [
+          -9,
+          -4
+        ],
+        "con": [
+          -3,
+          6
+        ],
+        "sea": [
+          -18,
+          -17
+        ],
+        "dio": [
+          5,
+          -11
+        ],
+        "que": [
+          20,
+          -2
+        ],
+        "ast": [
+          12,
+          12
+        ]
+      },
+      "locations": {
+        "sou": "West of Off the capes",
+        "hop": "Northwest of Off the capes",
+        "con": "Southwest of Off the capes",
+        "sea": "Northeast of Cape May Channel",
+        "dio": "Northeast of Off the capes",
+        "que": "East of Off the capes",
+        "ast": "Northeast of Southward track"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "Three courses",
+      "focus": "Off the capes",
+      "caption": "Seagrove goes north, pursued by Diomede. South Carolina and Hope turn south. Constance continues east and surrenders to the other frigates.",
+      "why": "The schooner draws one pursuer away. Once Frederick turns back to the south, all three frigates can follow Joyner.",
+      "watch": {
+        "sea": "Escapes north",
+        "con": "Runs into two frigates"
+      },
+      "move": {
+        "sea": [
+          -9,
+          -33
+        ],
+        "dio": [
+          0,
+          -24
+        ],
+        "sou": [
+          -10,
+          15
+        ],
+        "hop": [
+          -17,
+          11
+        ],
+        "con": [
+          6,
+          4
+        ],
+        "que": [
+          13,
+          0
+        ],
+        "ast": [
+          11,
+          10
+        ]
+      },
+      "locations": {
+        "sea": "Northeast of Cape May Channel",
+        "dio": "North of Off the capes",
+        "sou": "West of Southward track",
+        "hop": "Northwest of Southward track",
+        "con": "Southeast of Off the capes",
+        "que": "East of Off the capes",
+        "ast": "Northeast of Southward track"
+      }
+    },
+    {
+      "time": "21 Dec",
+      "title": "The chase outlasts the night",
+      "focus": "Southward track",
+      "caption": "Hope and South Carolina change places as they run. The frigates catch Hope around one in the afternoon. Joyner carries on alone.",
+      "why": "The pursuers have spent much of a day at sea since sighting the vessels. Joyner has lost the company of both brigs.",
+      "watch": {
+        "hop": "Falls behind",
+        "dio": "Rejoins the pursuit"
+      },
+      "exit": [
+        "sea",
+        "con"
+      ],
+      "paths": {
+        "dio": [
+          [
+            0.0,
+            0,
+            -24
+          ],
+          [
+            0.47,
+            2,
+            -4
+          ],
+          [
+            0.93,
+            1,
+            9
+          ]
+        ],
+        "sou": [
+          [
+            0.0,
+            -10,
+            15
+          ],
+          [
+            0.47,
+            -9,
+            25
+          ],
+          [
+            0.93,
+            10,
+            32
+          ]
+        ]
+      },
+      "move": {
+        "que": [
+          13,
+          13
+        ],
+        "ast": [
+          21,
+          17
+        ],
+        "hop": [
+          5,
+          20
+        ]
+      },
+      "locations": {
+        "que": "Northeast of Southward track",
+        "ast": "East of Southward track",
+        "hop": "Southward track",
+        "dio": "South of Off the capes",
+        "sou": "Southeast of Southward track"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Joyner surrenders",
+      "focus": "Open Atlantic",
+      "caption": "The three frigates close on South Carolina. After an exchange lasting about two hours, Joyner consults his officers and strikes his colors.",
+      "why": "The British take three prizes to New York. Seagrove escapes. The reports of nearly 530 prisoners and some 58 former British and German soldiers released refer to different stages of the accounting.",
+      "watch": {
+        "sou": "Surrenders the frigate",
+        "dio": "Reaches the last ship"
+      },
+      "exit": [
+        "hop"
+      ],
+      "move": {
+        "sou": [
+          39,
+          34
+        ],
+        "dio": [
+          30,
+          31
+        ],
+        "que": [
+          34,
+          21
+        ],
+        "ast": [
+          44,
+          26
+        ]
+      },
+      "locations": {
+        "sou": "Open Atlantic",
+        "dio": "West of Open Atlantic",
+        "que": "North of Open Atlantic",
+        "ast": "Northeast of Open Atlantic"
+      }
+    }
+  ],
+  "fleetAt": "Vessels sighted on the night of December 20",
+  "related": [
+    "delaware-bay",
+    "nassau-1782",
+    "aigle",
+    "alliance-havana"
+  ],
+  "fitScenes": true
+}

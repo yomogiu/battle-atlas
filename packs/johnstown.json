@@ -1,0 +1,836 @@
+{
+  "version": 1,
+  "id": "johnstown",
+  "name": "Johnstown · After Yorktown",
+  "campaign": "American Revolution",
+  "theater": "Susquehanna and Mohawk",
+  "start": "1781-10-25",
+  "date": "25–30 October 1781",
+  "place": "Johnstown and West Canada Creek, NY",
+  "overview": [
+    "Six days after the surrender at Yorktown, British regulars, Loyalist units and Haudenosaunee warriors fought Marinus Willett in the Mohawk Valley. John Ross had already decided to turn north after the destruction of farms and mills at Warrensborough.",
+    "Willett gathered 416 men and crossed the Mohawk. His later pursuit included reinforcements and about sixty Oneida warriors. The two stages need different orders of battle."
+  ],
+  "review": "The eight figures Stone attributes to Walter Butler’s pocketbook add to 613, despite a printed total of 670. The article gives 707 but names only 155 regulars, 310 provincials and about 100 warriors in its summary of Ross’s force. Check the manuscript, Rowley’s strength and the conflicting accounts of Butler’s death.",
+  "accuracy": "The final two scenes compress several days of pursuit into the northwest corner of the chart. Group strengths in the roster preserve the disputed transcription. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "W. L. Stone · Life of Joseph Brant, II",
+      "https://www.gutenberg.org/ebooks/53353",
+      "Expedition of Ross and Butler, note citing Willett’s letter to Lord Stirling for the eight entries, Rowley’s command, Willett’s pursuit and accounts of Walter Butler’s death."
+    ],
+    [
+      "Wikipedia · Battle of Johnstown",
+      "https://en.wikipedia.org/wiki/Battle_of_Johnstown",
+      "Gives 416 at Johnstown, Hill and Tice, rival estimates of the British force, the return to Stone Arabia and the date of the action at West Canada Creek."
+    ],
+    [
+      "Journal of the American Revolution · Marinus Willett: The Exploits of an Unheralded War Hero",
+      "https://allthingsliberty.com/2022/09/marinus-willett-the-exploits-of-an-unheralded-war-hero/",
+      "About 400 men and 60 Oneida in the pursuit, the snow and the encounter at Canada Creek. Treat the story of Butler’s final words with caution."
+    ],
+    [
+      "Journal of the American Revolution · Walter Butler—The Dastardly Loyalist",
+      "https://allthingsliberty.com/2022/08/walter-butler-the-dastardly-loyalist/",
+      "Willett’s account of marching more than twenty miles on 29 October, contact at eight on the 30th and conflicting later accounts of Butler’s death."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17811025,
+    "hills": [
+      [
+        -24,
+        -32,
+        23,
+        14,
+        6
+      ],
+      [
+        35,
+        -28,
+        18,
+        9,
+        4
+      ]
+    ],
+    "woods": [
+      [
+        -13,
+        -24,
+        22,
+        12,
+        38
+      ],
+      [
+        12,
+        -31,
+        24,
+        14,
+        34
+      ],
+      [
+        -55,
+        -28,
+        19,
+        19,
+        32
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          148.3,
+          43.1
+        ],
+        [
+          43,
+          22
+        ],
+        [
+          35,
+          7
+        ],
+        [
+          11,
+          -11
+        ],
+        [
+          -23,
+          -4
+        ],
+        [
+          -51,
+          -9
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        8,
+        [
+          -148.9,
+          17.1
+        ],
+        [
+          -19,
+          10
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          49,
+          8
+        ],
+        [
+          148.8,
+          1.1
+        ]
+      ],
+      [
+        5,
+        [
+          -60.6,
+          -148.6
+        ],
+        [
+          -49,
+          -29
+        ],
+        [
+          -55,
+          -8
+        ],
+        [
+          -52,
+          12
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        35,
+        22,
+        4
+      ],
+      [
+        12,
+        -12,
+        3
+      ],
+      [
+        -21,
+        -5,
+        3
+      ]
+    ],
+    "walls": [
+      [
+        44,
+        16,
+        58,
+        16
+      ],
+      [
+        58,
+        16,
+        58,
+        26
+      ],
+      [
+        58,
+        26,
+        44,
+        26
+      ],
+      [
+        44,
+        26,
+        44,
+        16
+      ]
+    ]
+  },
+  "places": {
+    "Fort Hunter": [
+      51,
+      21
+    ],
+    "Mohawk River": [
+      16,
+      8
+    ],
+    "Warrensborough": [
+      35,
+      22
+    ],
+    "Johnstown": [
+      12,
+      -12
+    ],
+    "Open field": [
+      13,
+      -13
+    ],
+    "Woods west of town": [
+      -12,
+      -18
+    ],
+    "Stone Arabia": [
+      -23,
+      -4
+    ],
+    "West Canada Creek": [
+      -49,
+      -29
+    ]
+  },
+  "sides": [
+    {
+      "name": "Willett’s valley force",
+      "label": "American and Oneida",
+      "units": [
+        {
+          "id": "wil",
+          "name": "Willett · Main column",
+          "short": "Willett",
+          "kind": "New York levies and militia",
+          "note": "Colonel Marinus Willett gathered 416 men for the October 25 action, including Rowley’s party. Later strengths refer to a different column.",
+          "at": [
+            28,
+            36
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Warrensborough"
+        },
+        {
+          "id": "row",
+          "name": "Rowley · Detached column",
+          "short": "Rowley",
+          "kind": "Massachusetts and Tryon County",
+          "note": "Major Aaron Rowley took a roundabout route. Stone describes about sixty Massachusetts levies and a smaller party of Tryon militia. The modern article assigns him half the force.",
+          "at": [
+            14,
+            31
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Massachusetts levies",
+              "About 60 in Stone",
+              -2.1,
+              0.0
+            ],
+            [
+              "Tryon County militia",
+              "Detached party",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Southwest of Warrensborough"
+        },
+        {
+          "id": "mil",
+          "name": "Militia · Right wing",
+          "short": "Militia",
+          "kind": "Local militia",
+          "note": "This wing broke during the fight in the open. Stone mentions Captain Gardenier of Oriskany among those who distinguished themselves, without fixing his station.",
+          "at": [
+            40,
+            32
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Warrensborough"
+        },
+        {
+          "id": "one",
+          "name": "Akiatonharónkwen · Oneida party",
+          "short": "Akiatonharónkwen",
+          "kind": "Allied warriors",
+          "note": "Louis Cook, Akiatonharónkwen, led the Oneida who joined during the pursuit after Johnstown. Several incompatible accounts name individuals in the death of Walter Butler.",
+          "people": 60,
+          "estimate": true,
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    },
+    {
+      "name": "Ross’s expedition",
+      "label": "British, Loyalist and allies",
+      "units": [
+        {
+          "id": "ros",
+          "name": "Ross · Regulars",
+          "short": "Ross",
+          "kind": "British detachments",
+          "note": "Major John Ross commanded the expedition. The three regular entries below total 161 in the pocketbook list transcribed by Stone.",
+          "at": [
+            33,
+            25
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "8th Foot",
+              "25 in the transcription",
+              -4.2,
+              0.0
+            ],
+            [
+              "34th Foot",
+              "100 in the transcription",
+              0.0,
+              0.0
+            ],
+            [
+              "84th Foot",
+              "36 in the transcription",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "Warrensborough"
+        },
+        {
+          "id": "yor",
+          "name": "Royal Yorkers · Provincial infantry",
+          "short": "Royal Yorkers",
+          "kind": "King’s Royal Regiment of New York",
+          "note": "Stone transcribes 120 for Sir John’s regiment and forty for the independent company. The two sources spell the latter name differently.",
+          "at": [
+            20,
+            14
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Royal Yorkers",
+              "120 recorded",
+              -2.1,
+              0.0
+            ],
+            [
+              "Leake’s Independent Company",
+              "40 recorded",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Southeast of Mohawk River"
+        },
+        {
+          "id": "but",
+          "name": "Walter Butler · Butler’s Rangers",
+          "short": "Walter Butler",
+          "kind": "Provincial Rangers",
+          "note": "Captain Walter Butler accompanied Ross. The entry for the Rangers is 150. Butler died during the retreat, five days after the main engagement.",
+          "at": [
+            8,
+            22
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Mohawk River"
+        },
+        {
+          "id": "jag",
+          "name": "Jägers · Detachment",
+          "short": "Jägers",
+          "kind": "German troops",
+          "note": "A separate entry for twelve Jägers appears in Stone’s transcription of Butler’s list. The article does not break these men out.",
+          "at": [
+            44,
+            17
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Fort Hunter"
+        },
+        {
+          "id": "hil",
+          "name": "Hill and Tice · Allied parties",
+          "short": "Hill and Tice",
+          "kind": "Haudenosaunee warriors",
+          "note": "The article associates Mohawk leader David Hill and Captain Gilbert Tice with about a hundred warriors. Stone’s list gives 130 without identifying the nations separately.",
+          "at": [
+            7,
+            13
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "David Hill",
+              "Karonghyontye",
+              -2.1,
+              0.0
+            ],
+            [
+              "Gilbert Tice",
+              "British Indian Department",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Southwest of Mohawk River"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "24 Oct",
+      "title": "News from the south bank",
+      "focus": "Warrensborough",
+      "caption": "After Currytown, Ross’s expedition reaches Warrensborough and destroys farms, mills and a granary. Willett marches east to Fort Hunter as Ross heads across the Mohawk.",
+      "why": "The fields in this part of the valley feed local families and help supply American posts farther west.",
+      "watch": {
+        "ros": "Heads north",
+        "wil": "Gathers his column"
+      },
+      "move": {
+        "ros": [
+          12,
+          -2
+        ],
+        "yor": [
+          3,
+          -10
+        ],
+        "but": [
+          22,
+          0
+        ],
+        "jag": [
+          24,
+          -9
+        ],
+        "hil": [
+          -7,
+          -6
+        ],
+        "wil": [
+          53,
+          23
+        ],
+        "row": [
+          40,
+          26
+        ],
+        "mil": [
+          57,
+          15
+        ]
+      },
+      "locations": {
+        "ros": "South of Johnstown",
+        "yor": "West of Johnstown",
+        "but": "Northeast of Mohawk River",
+        "jag": "East of Open field",
+        "hil": "Southeast of Woods west of town",
+        "wil": "Fort Hunter",
+        "row": "Southeast of Warrensborough",
+        "mil": "Northeast of Fort Hunter"
+      }
+    },
+    {
+      "time": "25 Oct",
+      "title": "A separate march",
+      "focus": "Johnstown",
+      "caption": "Willett crosses with the aid of floats and follows. On learning where Ross has formed, he sends Rowley on a separate route. The main column comes into the open near the town.",
+      "why": "The two accounts agree on Rowley’s independent movement but give very different impressions of the number with him.",
+      "watch": {
+        "row": "Turns away from the main column",
+        "wil": "Comes onto the field"
+      },
+      "paths": {
+        "wil": [
+          [
+            0.0,
+            53,
+            23
+          ],
+          [
+            0.47,
+            41,
+            3
+          ],
+          [
+            0.93,
+            23,
+            -7
+          ]
+        ],
+        "mil": [
+          [
+            0.0,
+            57,
+            15
+          ],
+          [
+            0.47,
+            48,
+            1
+          ],
+          [
+            0.93,
+            34,
+            -14
+          ]
+        ],
+        "row": [
+          [
+            0.0,
+            40,
+            26
+          ],
+          [
+            0.47,
+            30,
+            0
+          ],
+          [
+            0.93,
+            -4,
+            -2
+          ]
+        ]
+      },
+      "move": {
+        "ros": [
+          5,
+          -18
+        ],
+        "yor": [
+          -4,
+          -20
+        ],
+        "but": [
+          -11,
+          -13
+        ],
+        "jag": [
+          16,
+          -23
+        ],
+        "hil": [
+          -16,
+          -23
+        ]
+      },
+      "locations": {
+        "ros": "Northwest of Johnstown",
+        "yor": "East of Woods west of town",
+        "but": "Woods west of town",
+        "jag": "North of Open field",
+        "hil": "Northwest of Woods west of town",
+        "wil": "Southeast of Open field",
+        "mil": "East of Open field",
+        "row": "Southeast of Woods west of town"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The American right gives way",
+      "focus": "Open field",
+      "caption": "Ross forms near the woods. Willett presses forward. The militia on the American right suddenly withdraw. Rowley has not yet come into view.",
+      "why": "The cause of the withdrawal is unclear. The continuing movement of Rowley’s party will change the course of the fight.",
+      "watch": {
+        "mil": "Withdraws toward the crossing",
+        "row": "Reaches the far side of the woods"
+      },
+      "paths": {
+        "mil": [
+          [
+            0.0,
+            34,
+            -14
+          ],
+          [
+            0.47,
+            20,
+            -17
+          ],
+          [
+            0.93,
+            42,
+            -5
+          ]
+        ],
+        "row": [
+          [
+            0.0,
+            -4,
+            -2
+          ],
+          [
+            0.47,
+            -20,
+            -3
+          ],
+          [
+            0.93,
+            -25,
+            -20
+          ]
+        ]
+      },
+      "move": {
+        "wil": [
+          15,
+          -11
+        ],
+        "ros": [
+          9,
+          -18
+        ],
+        "yor": [
+          1,
+          -16
+        ],
+        "but": [
+          -8,
+          -12
+        ],
+        "jag": [
+          23,
+          -22
+        ]
+      },
+      "locations": {
+        "wil": "Open field",
+        "ros": "Northwest of Open field",
+        "yor": "West of Johnstown",
+        "but": "Southeast of Woods west of town",
+        "jag": "Northeast of Open field",
+        "mil": "North of Fort Hunter",
+        "row": "West of Woods west of town"
+      }
+    },
+    {
+      "time": "Dusk",
+      "title": "Rowley returns to the fight",
+      "focus": "Woods west of town",
+      "caption": "Rowley strikes Ross’s right. The fighting breaks up into smaller encounters. At dark the expedition withdraws into the woods. Willett has the wounded of both sides brought in.",
+      "why": "The immediate danger to Johnstown passes. Willett now has to discover which way Ross has gone.",
+      "watch": {
+        "row": "Rejoins the action",
+        "ros": "Withdraws northward"
+      },
+      "move": {
+        "row": [
+          -16,
+          -17
+        ],
+        "wil": [
+          5,
+          -11
+        ],
+        "mil": [
+          25,
+          -5
+        ],
+        "ros": [
+          -8,
+          -30
+        ],
+        "yor": [
+          -20,
+          -26
+        ],
+        "but": [
+          -3,
+          -23
+        ],
+        "jag": [
+          2,
+          -33
+        ],
+        "hil": [
+          -29,
+          -33
+        ]
+      },
+      "locations": {
+        "row": "Woods west of town",
+        "wil": "West of Johnstown",
+        "mil": "Southeast of Open field",
+        "ros": "North of Woods west of town",
+        "yor": "Northwest of Woods west of town",
+        "but": "Northeast of Woods west of town",
+        "jag": "Northeast of Woods west of town",
+        "hil": "East of West Canada Creek"
+      }
+    },
+    {
+      "time": "26–29 Oct",
+      "title": "A false lead west",
+      "focus": "Stone Arabia",
+      "caption": "Released prisoners suggest Ross is going west. Willett waits at Stone Arabia. Scouts recover the trail and a new pursuit heads north through snow and rain with about sixty Oneida.",
+      "why": "Willett reportedly selects some four hundred men after reinforcements arrive. Rowley’s earlier party and the militia are now represented within the pursuing body.",
+      "watch": {
+        "wil": "Turns north",
+        "one": "Joins the pursuit"
+      },
+      "exit": [
+        "row",
+        "mil",
+        "jag",
+        "yor",
+        "hil"
+      ],
+      "enter": {
+        "one": [
+          -36,
+          -16
+        ]
+      },
+      "paths": {
+        "wil": [
+          [
+            0.0,
+            5,
+            -11
+          ],
+          [
+            0.47,
+            -23,
+            -4
+          ],
+          [
+            0.93,
+            -25,
+            -19
+          ]
+        ]
+      },
+      "move": {
+        "ros": [
+          -40,
+          -37
+        ],
+        "but": [
+          -35,
+          -25
+        ]
+      },
+      "locations": {
+        "ros": "Northeast of West Canada Creek",
+        "but": "East of West Canada Creek",
+        "one": "Northwest of Stone Arabia",
+        "wil": "West of Woods west of town"
+      }
+    },
+    {
+      "time": "30 Oct",
+      "title": "The pursuit stops",
+      "focus": "West Canada Creek",
+      "caption": "After more than twenty miles in snow on the 29th, Willett’s party catches the rear at West Canada Creek at about eight next morning. Walter Butler is killed. The pursuit ends. Ross continues toward Carleton Island, reaching it on 6 November.",
+      "why": "The outcome at Yorktown has not ended local fighting. Reports differ on exactly how Butler died and who was responsible.",
+      "watch": {
+        "wil": "Ends the pursuit",
+        "ros": "Escapes toward Carleton Island"
+      },
+      "exit": [
+        "but"
+      ],
+      "paths": {
+        "ros": [
+          [
+            0.0,
+            -40,
+            -37
+          ],
+          [
+            0.47,
+            -52,
+            -31
+          ],
+          [
+            0.93,
+            -62,
+            -36
+          ]
+        ]
+      },
+      "move": {
+        "wil": [
+          -41,
+          -23
+        ],
+        "one": [
+          -43,
+          -33
+        ]
+      },
+      "locations": {
+        "wil": "Southeast of West Canada Creek",
+        "one": "Northeast of West Canada Creek",
+        "ros": "Northwest of West Canada Creek"
+      }
+    }
+  ],
+  "related": [
+    "klocks-field"
+  ],
+  "fitScenes": true
+}

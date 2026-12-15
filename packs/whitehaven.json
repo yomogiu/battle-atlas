@@ -1,0 +1,615 @@
+{
+  "version": 1,
+  "id": "whitehaven",
+  "name": "Whitehaven · Two landings from Ranger",
+  "campaign": "American Revolution",
+  "theater": "Atlantic",
+  "start": "1778-04-22",
+  "date": "22–23 April 1778",
+  "place": "Whitehaven, England and St Mary’s Isle, Scotland",
+  "overview": [
+    "John Paul Jones had sailed from Whitehaven as a boy. In 1778 he returned as captain of a Continental Navy ship. He wanted the British public to feel some of the danger facing American coastal towns and hoped to secure an exchange of prisoners.",
+    "The surgeon of Ranger, Ezra Green, waited offshore. He saw two small boats coming out of the harbour and smoke above the ships. Alongside his diary, the editors printed Jones’s account of what had happened on land."
+  ],
+  "review": "Jones gives 31 volunteers. The British report and Green give about 30. The diary’s weekday and date labels conflict with one another. Jones’s letter to Lady Selkirk places the second landing on 23 April, the same day he reports going ashore at Whitehaven. Check Hill’s rank, the identity of a Mr. Green ashore, the prisoners, the number of ships damaged and the size of the Scottish landing party.",
+  "accuracy": "The English coast is to the east. The much longer crossing to Scotland is compressed. Boats and landing parties represent successive stages of the same detachment. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Ezra Green · Diary aboard Ranger, 1777–78",
+      "https://www.gutenberg.org/ebooks/36204",
+      "April entries and notes 15–18. Green’s view from Ranger, the two boat parties in Jones’s report, three prisoners, one man left behind, the second landing and Selkirk correspondence."
+    ],
+    [
+      "John S. C. Abbott · The Life and Adventures of Rear-Admiral John Paul Jones",
+      "https://www.gutenberg.org/ebooks/55867",
+      "Chapters on the cruise to Britain. Jones’s letter dated 8 May gives 23 April for St Mary’s Isle. Compare the author’s opinions of the crew with the diary."
+    ],
+    [
+      "Wikipedia · John Paul Jones",
+      "https://en.wikipedia.org/wiki/John_Paul_Jones",
+      "Two boats, Whitehaven shipping, crossing the Solway Firth, identity of the absent earl and later return of the family silver."
+    ],
+    [
+      "Journal of the American Revolution · A Chink in Britain's Armor: John Paul Jones's 1778 Raid on Whitehaven",
+      "https://allthingsliberty.com/2019/06/a-chink-in-britains-armor-john-paul-joness-1778-raid-on-whitehaven/",
+      "The local report of 23 April, Jones’s account of the two boats, David Freeman’s name, the return of three prisoners and the Penrith Fencibles’ later arrival."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17780423,
+    "sea": true,
+    "islands": [
+      [
+        73,
+        9,
+        42,
+        57
+      ],
+      [
+        -38,
+        -53,
+        51,
+        30
+      ]
+    ],
+    "farms": [
+      [
+        47,
+        -16,
+        3
+      ],
+      [
+        59,
+        -4,
+        4
+      ],
+      [
+        58,
+        21,
+        3
+      ],
+      [
+        -46,
+        -40,
+        2
+      ]
+    ],
+    "woods": [
+      [
+        -57,
+        -46,
+        12,
+        9,
+        17
+      ],
+      [
+        72,
+        24,
+        13,
+        14,
+        15
+      ]
+    ]
+  },
+  "places": {
+    "Off Whitehaven": [
+      0,
+      13
+    ],
+    "Harbour entrance": [
+      22,
+      9
+    ],
+    "Town waterfront": [
+      38,
+      7
+    ],
+    "Boats returning": [
+      5,
+      19
+    ],
+    "Scottish shore": [
+      -25,
+      -20
+    ],
+    "Solway Firth": [
+      -43,
+      0
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Navy",
+      "label": "John Paul Jones",
+      "units": [
+        {
+          "id": "ran",
+          "name": "Ranger · Capt. John Paul Jones",
+          "short": "Ranger",
+          "kind": "Continental sloop",
+          "note": "Jones came from the Scottish side of the Solway. His home waters were familiar to him. The ship stayed offshore while volunteers went in by boat.",
+          "at": [
+            -22,
+            20
+          ],
+          "icon": "ship",
+          "location": "West of Off Whitehaven",
+          "roster": [
+            [
+              "Ezra Green",
+              "Surgeon aboard Ranger, observer of the returning boats"
+            ],
+            [
+              "David Smith",
+              "Crewman who stayed in Whitehaven, identified as David Freeman"
+            ]
+          ]
+        },
+        {
+          "id": "sou",
+          "name": "Jones’s boat · South side",
+          "short": "Jones’s boat",
+          "kind": "Sailors from Ranger",
+          "note": "One of two small boats. Jones headed the southern party and described visiting the fort with a man he calls Mr. Green. Surgeon Ezra Green describes watching from the ship. The identities should not be combined.",
+          "icon": "boat"
+        },
+        {
+          "id": "nor",
+          "name": "Hill’s boat · North side",
+          "short": "Hill’s boat",
+          "kind": "Sailors and Marines",
+          "note": "Jones names Mr. Hill and Lieutenant Wallingford with the second party. They returned to the south side of the harbour without carrying out their assignment in the north.",
+          "icon": "boat",
+          "roster": [
+            [
+              "Mr. Hill",
+              "Officer directing the northern boat, rank to verify"
+            ],
+            [
+              "Samuel Wallingford",
+              "Lieutenant of Marines"
+            ]
+          ]
+        },
+        {
+          "id": "jon",
+          "name": "Jones ashore · Southern party",
+          "short": "Jones ashore",
+          "kind": "Landing party",
+          "note": "The same people as the southern boat party. The two crews met again before leaving Whitehaven. Their captain later had to account for the scale of the damage and the conduct of his men.",
+          "rows": 3,
+          "columns": 4
+        },
+        {
+          "id": "sel",
+          "name": "Second landing · Jones and Wallingford",
+          "short": "Second landing",
+          "kind": "Party at St Mary’s Isle",
+          "note": "Green records about twelve men accompanying the two officers. The intended prisoner, Dunbar Douglas, fourth Earl of Selkirk, was away. Jones later arranged for the return of the household silver.",
+          "rows": 2,
+          "columns": 3,
+          "roster": [
+            [
+              "John Paul Jones",
+              "Commander of the second landing party"
+            ],
+            [
+              "Samuel Wallingford",
+              "Lieutenant named in Green’s diary"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "British coast",
+      "label": "Harbour and residents",
+      "units": [
+        {
+          "id": "gua",
+          "name": "Harbour guard · South side",
+          "short": "Harbour guard",
+          "kind": "Garrison on duty",
+          "note": "Jones says that his party briefly held members of the guard. Their precise number and unit are unclear.",
+          "at": [
+            35,
+            21
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Town waterfront"
+        },
+        {
+          "id": "mer",
+          "name": "Whitehaven shipping · Merchantmen",
+          "short": "Whitehaven shipping",
+          "kind": "Harbour vessels",
+          "note": "These three markers stand for the crowded harbour. Jones estimated that hundreds of vessels lay there. The Journal’s account describes one ship burned. Later American reports greatly overstated the damage.",
+          "at": [
+            26,
+            -4
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "North harbour vessels",
+              "Harbour vessels",
+              0.0,
+              -8.0
+            ],
+            [
+              "Middle harbour vessels",
+              "Harbour vessels",
+              0.0,
+              0.0
+            ],
+            [
+              "South harbour vessels",
+              "Harbour vessels",
+              0.0,
+              8.0
+            ]
+          ],
+          "location": "North of Harbour entrance"
+        },
+        {
+          "id": "tow",
+          "name": "Residents · Whitehaven",
+          "short": "Residents",
+          "kind": "Townspeople",
+          "note": "The residents gathered at the waterfront when the alarm spread. The Penrith Fencibles arrived the following day. They are not placed among the people who met the boats.",
+          "at": [
+            55,
+            10
+          ],
+          "rows": 2,
+          "columns": 3,
+          "location": "East of Town waterfront",
+          "icon": "citizen"
+        },
+        {
+          "id": "fre",
+          "name": "David Freeman · Also David Smith",
+          "short": "David Freeman",
+          "kind": "Crewman who stayed ashore",
+          "note": "An Irish former soldier who had served on Ranger under the name David Smith. He went to warn the residents and is shown with them after he left the landing party.",
+          "rows": 1,
+          "columns": 1,
+          "icon": "citizen"
+        },
+        {
+          "id": "hou",
+          "name": "Selkirk household · St Mary’s Isle",
+          "short": "Selkirk household",
+          "kind": "Lady Selkirk and household",
+          "note": "The Countess of Selkirk was at home. The Americans left with the family silver. They did not take the earl or his family away.",
+          "at": [
+            -34,
+            -35
+          ],
+          "rows": 2,
+          "columns": 3,
+          "location": "Northwest of Scottish shore",
+          "icon": "citizen"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "22–23 Apr",
+      "title": "Two boats leave the ship",
+      "focus": "Off Whitehaven",
+      "caption": "Around midnight Jones leaves Ranger with volunteers in two boats. The passage takes so long that daylight is beginning when they reach the outer pier. The shipping lies close together inside the harbour.",
+      "why": "Jones recalled 31 volunteers. A local report and Green’s diary put the number near 30. Both estimates cover the men in the two boats. They exclude the men who stayed aboard Ranger.",
+      "watch": {
+        "ran": "Remains offshore",
+        "sou": "Jones heads toward the pier",
+        "nor": "Hill and Wallingford accompany him"
+      },
+      "move": {
+        "ran": [
+          -13,
+          19
+        ]
+      },
+      "paths": {
+        "sou": [
+          [
+            0.0,
+            -6,
+            17
+          ],
+          [
+            0.93,
+            17,
+            18
+          ]
+        ],
+        "nor": [
+          [
+            0.0,
+            -8,
+            9
+          ],
+          [
+            0.93,
+            9,
+            5
+          ]
+        ]
+      },
+      "locations": {
+        "ran": "Southwest of Off Whitehaven",
+        "sou": "Southwest of Harbour entrance",
+        "nor": "Northeast of Off Whitehaven"
+      },
+      "mist": 0.14
+    },
+    {
+      "time": "Dawn",
+      "title": "The parties separate",
+      "focus": "Harbour entrance",
+      "caption": "Hill and Samuel Wallingford take one boat toward the northern part of the harbour. Jones lands on the south side. Some of the harbour guard are briefly detained.",
+      "why": "The accounts differ over why the northern party achieved so little. Jones blamed his subordinates. Green, still aboard Ranger, knew only that the men were late coming back.",
+      "watch": {
+        "nor": "Heads north",
+        "jon": "Goes ashore",
+        "gua": "Guard detained"
+      },
+      "paths": {
+        "nor": [
+          [
+            0.0,
+            9,
+            5
+          ],
+          [
+            0.47,
+            13,
+            -5
+          ],
+          [
+            0.93,
+            21,
+            -16
+          ]
+        ]
+      },
+      "move": {
+        "sou": [
+          25,
+          20
+        ],
+        "gua": [
+          43,
+          25
+        ]
+      },
+      "enter": {
+        "jon": [
+          35,
+          14
+        ]
+      },
+      "locations": {
+        "sou": "South of Harbour entrance",
+        "gua": "South of Town waterfront",
+        "jon": "Southwest of Town waterfront",
+        "nor": "North of Harbour entrance"
+      },
+      "mist": 0.05
+    },
+    {
+      "time": "Morning",
+      "title": "A crewman raises the alarm",
+      "focus": "Town waterfront",
+      "caption": "Hill’s boat returns. David Freeman makes his way into town and warns the residents. People hurry toward the waterfront as smoke rises from one of the ships.",
+      "why": "The log calls the man left behind David Smith. The Journal connects that name to Freeman’s published affidavit. It also compares the limited damage with later reports of a harbour in ruins.",
+      "watch": {
+        "fre": "Warns the town",
+        "tow": "Comes to the water",
+        "mer": "Smoke seen from Ranger"
+      },
+      "paths": {
+        "fre": [
+          [
+            0.0,
+            36,
+            4
+          ],
+          [
+            0.93,
+            53,
+            1
+          ]
+        ],
+        "nor": [
+          [
+            0.0,
+            21,
+            -16
+          ],
+          [
+            0.47,
+            10,
+            -5
+          ],
+          [
+            0.93,
+            14,
+            14
+          ]
+        ]
+      },
+      "move": {
+        "tow": [
+          41,
+          5
+        ],
+        "jon": [
+          34,
+          22
+        ]
+      },
+      "locations": {
+        "tow": "Town waterfront",
+        "jon": "South of Town waterfront",
+        "fre": "East of Town waterfront",
+        "nor": "Southwest of Harbour entrance"
+      },
+      "mist": 0.12
+    },
+    {
+      "time": "Sunrise",
+      "title": "The surgeon sees both boats",
+      "focus": "Boats returning",
+      "caption": "The crews leave Whitehaven. Green, waiting aboard Ranger, sees the boats coming back and smoke behind them. He counts three prisoners on their return. One of the crew is still ashore.",
+      "why": "The surgeon’s diary gives a view from the ship. The detailed account of events ashore printed next to it comes from Jones. The distinction matters when weighing the two accounts.",
+      "watch": {
+        "sou": "Returns with the landing party",
+        "nor": "Returns to Ranger",
+        "ran": "Green watches from the ship"
+      },
+      "exit": [
+        "jon"
+      ],
+      "paths": {
+        "sou": [
+          [
+            0.0,
+            25,
+            20
+          ],
+          [
+            0.47,
+            14,
+            23
+          ],
+          [
+            0.93,
+            -5,
+            25
+          ]
+        ]
+      },
+      "move": {
+        "nor": [
+          -2,
+          13
+        ],
+        "gua": [
+          35,
+          18
+        ]
+      },
+      "locations": {
+        "nor": "Off Whitehaven",
+        "gua": "South of Town waterfront",
+        "sou": "Southwest of Boats returning"
+      }
+    },
+    {
+      "time": "23 April",
+      "title": "Across the Solway Firth",
+      "focus": "Scottish shore",
+      "caption": "Ranger crosses to the Scottish coast. Jones and Wallingford go ashore near Kirkcudbright with a smaller party. They hope to take the Earl of Selkirk for an exchange of prisoners. He is away.",
+      "why": "The letter Jones wrote to Lady Selkirk places both landings on the same day. Green’s diary labels the return from Whitehaven as Thursday the 24th, then calls the following day Friday the 24th.",
+      "watch": {
+        "ran": "Crosses to Scotland",
+        "sel": "Lands at St Mary’s Isle",
+        "hou": "The earl is absent"
+      },
+      "exit": [
+        "nor",
+        "sou",
+        "fre",
+        "gua",
+        "mer",
+        "tow"
+      ],
+      "paths": {
+        "ran": [
+          [
+            0.0,
+            -13,
+            19
+          ],
+          [
+            0.47,
+            -18,
+            -3
+          ],
+          [
+            0.93,
+            -28,
+            -15
+          ]
+        ]
+      },
+      "enter": {
+        "sel": [
+          -25,
+          -29
+        ]
+      },
+      "locations": {
+        "sel": "North of Scottish shore",
+        "ran": "Scottish shore"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Back toward Ireland",
+      "focus": "Solway Firth",
+      "caption": "The men return with the Selkirk family silver. Jones later writes to the countess and arranges for its return after the war. Ranger heads toward the Irish coast, where Drake is preparing to sail.",
+      "why": "Wallingford has been ashore in both England and Scotland. The following evening he will be among those killed during Ranger’s encounter with Drake.",
+      "watch": {
+        "ran": "Heads for the North Channel",
+        "hou": "The silver is eventually returned"
+      },
+      "exit": [
+        "sel"
+      ],
+      "paths": {
+        "ran": [
+          [
+            0.0,
+            -28,
+            -15
+          ],
+          [
+            0.47,
+            -47,
+            -5
+          ],
+          [
+            0.93,
+            -61,
+            10
+          ]
+        ]
+      },
+      "locations": {
+        "ran": "Southwest of Solway Firth"
+      }
+    }
+  ],
+  "fitScenes": true,
+  "related": [
+    "falmouth",
+    "lexington-edward",
+    "ranger-drake",
+    "flamborough-head"
+  ]
+}

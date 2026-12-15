@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "id": "saint-pierre",
+  "name": "Saint-Pierre · Neighbors on opposite sides",
+  "campaign": "American Revolution",
+  "theater": "Canada",
+  "start": "1776-03-25",
+  "date": "25 March 1776",
+  "place": "Saint-Pierre-du-Sud, QC",
+  "overview": [
+    "The failed assault of 31 December left an American army outside Quebec. Across the St. Lawrence, local residents supplied information and men to both sides. Some hoped to restore the governor’s authority. Others were helping the army that had come north from the colonies.",
+    "At Saint-Pierre the main body supporting the Crown never reached the fighting. A party from that force met other Canadians recruited in some of the same parishes, accompanied by men sent by Benedict Arnold."
+  ],
+  "review": "How many men did Beaujeu assemble? Garneau gives about 350, the biography 150, and the action article over a hundred plus seventy. These numbers concern the wider gathering. Only the advance party reached the house. Check the identification of Couillard, the casualty totals and how many prisoners reached camp. Gosselin’s biography calls the Loyalist recruiter Daniel. The study follows the action account and Louis’s biography pending an original list.",
+  "accuracy": "The riverbanks and parishes are compressed. A single marker locates the house. The courier is shown only on the St. Lawrence. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "Wikipedia · Battle of Saint-Pierre",
+      "https://en.wikipedia.org/wiki/Battle_of_Saint-Pierre",
+      "Chasson’s journey, assembly at Saint-Thomas, the detachment with Dubois, the guard at the house and the disposal of prisoners."
+    ],
+    [
+      "Journal of the American Revolution · Les Habitants",
+      "https://allthingsliberty.com/2019/07/les-habitants-collaboration-and-pro-american-violence-in-canada-1774-1776/",
+      "The section on Canadian resistance places the engagement at Michel Blais’s house, describes both Canadian parties and gives the result."
+    ],
+    [
+      "Wikipedia · Michel Blais",
+      "https://en.wikipedia.org/wiki/Michel_Blais",
+      "Pierre Ayotte’s recruiting effort and the use of Blais’s home by the advance guard."
+    ],
+    [
+      "Wikipedia · Louis Liénard de Beaujeu de Villemonde",
+      "https://en.wikipedia.org/wiki/Louis_Liénard_de_Beaujeu_de_Villemonde",
+      "Gives 150 for the relief force, then the capture of the advance guard and dispersal of the rest."
+    ],
+    [
+      "Wikipedia · Clément Gosselin",
+      "https://en.wikipedia.org/wiki/Clément_Gosselin",
+      "Identifies him as a captain in Hazen’s 7th Company in March. The biography conflates the scale of the relief column with that of the advance guard."
+    ],
+    [
+      "François-Xavier Garneau · Histoire du Canada, III",
+      "https://www.gutenberg.org/ebooks/27133",
+      "French account in L’armée américaine devant Québec. Garneau puts the March gathering at about 350. He describes Canadians marching with American troops, the surprise of the advance party, divided families and the subsequent dispersal."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760325,
+    "hills": [
+      [
+        -22,
+        14,
+        17,
+        11,
+        3
+      ]
+    ],
+    "woods": [
+      [
+        -39,
+        17,
+        18,
+        13,
+        16
+      ],
+      [
+        41,
+        21,
+        14,
+        17,
+        20
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.4,
+          -17.2
+        ],
+        [
+          -24,
+          -2
+        ],
+        [
+          -4,
+          2
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          26,
+          -6
+        ],
+        [
+          148.5,
+          -30.5
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        14,
+        [
+          -148.0,
+          -29.5
+        ],
+        [
+          -25,
+          -26
+        ],
+        [
+          26,
+          -24
+        ],
+        [
+          148.4,
+          -40.6
+        ]
+      ],
+      [
+        4,
+        [
+          54,
+          -24
+        ],
+        [
+          28,
+          8
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          -6,
+          22
+        ],
+        [
+          -67.2,
+          148.4
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        9,
+        9,
+        1
+      ],
+      [
+        5,
+        16,
+        1
+      ],
+      [
+        -20,
+        -7,
+        2
+      ],
+      [
+        27,
+        -6,
+        2
+      ]
+    ]
+  },
+  "places": {
+    "Route to Quebec": [
+      -42,
+      -26
+    ],
+    "Saint-Thomas": [
+      28,
+      -8
+    ],
+    "Blais house": [
+      9,
+      9
+    ],
+    "South shore road": [
+      -10,
+      0
+    ]
+  },
+  "sides": [
+    {
+      "name": "John Dubois, Pierre Ayotte and Clément Gosselin",
+      "label": "Continental allies",
+      "units": [
+        {
+          "id": "dub",
+          "name": "Dubois · Continental detachment",
+          "short": "Dubois",
+          "kind": "Troops from the Quebec siege",
+          "note": "John Dubois led the detachment sent by Arnold. The eighty refers to this body, before the local volunteers joined.",
+          "people": 80,
+          "estimate": true,
+          "at": [
+            -55,
+            -9
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Route to Quebec"
+        },
+        {
+          "id": "gos",
+          "name": "Gosselin and Ayotte · Parish volunteers",
+          "short": "Gosselin and Ayotte",
+          "kind": "Canadian militia",
+          "note": "Clément Gosselin and Pierre Ayotte recruited for Moses Hazen of the 2nd Canadian Regiment. The estimated 150 were local supporters. They cannot all be identified as enlisted men of the regiment.",
+          "people": 150,
+          "estimate": true,
+          "at": [
+            -36,
+            -7
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Route to Quebec",
+          "roster": [
+            [
+              "Clément Gosselin",
+              "Recruiter for Moses Hazen"
+            ],
+            [
+              "Pierre Ayotte",
+              "Recruiter for Moses Hazen"
+            ],
+            [
+              "Clément Gosselin",
+              "Captain, 7th Company of Hazen’s 2nd Canadian Regiment according to his biography"
+            ],
+            [
+              "Pierre Ayotte",
+              "Recruiting among the parishes. Presence of his entire company unverified"
+            ]
+          ]
+        },
+        {
+          "id": "bea",
+          "name": "Beaumont · Local party",
+          "short": "Beaumont",
+          "kind": "Residents and militia",
+          "note": "People from Beaumont carried the warning to Pointe-Lévy. A small party later arrested the messenger at Saint-Michel. Its membership may overlap the parish contingent.",
+          "at": [
+            -29,
+            -14
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Route to Quebec",
+          "separate": true
+        }
+      ]
+    },
+    {
+      "name": "Louis Liénard de Beaujeu",
+      "label": "Crown supporters",
+      "units": [
+        {
+          "id": "cha",
+          "name": "Chasson · Messenger",
+          "short": "Chasson",
+          "kind": "Canoe and courier",
+          "note": "Jean-Baptiste Chasson, a miller from Saint-Vallier, carried information to Governor Guy Carleton and returned with orders for Beaujeu. The boat marks the river journey alone.",
+          "at": [
+            -41,
+            -27
+          ],
+          "icon": "boat",
+          "location": "Route to Quebec",
+          "separate": true
+        },
+        {
+          "id": "bau",
+          "name": "Beaujeu · Main body",
+          "short": "Beaujeu",
+          "kind": "Loyalist militia",
+          "note": "The battle article places over a hundred men with Louis Liénard de Beaujeu near Sainte-Anne-de-la-Pocatière and adds about seventy at Saint-Thomas. Garneau gives about 350 in the parishes below Quebec. Both counts include the advance party.",
+          "at": [
+            56,
+            -13
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Saint-Thomas"
+        },
+        {
+          "id": "gua",
+          "name": "Couillard and Gaspé · Advance",
+          "short": "Couillard and Gaspé",
+          "kind": "Detached militia",
+          "note": "Couillard and Ignace Aubert de Gaspé led about 46 sent ahead from Beaujeu’s body. The priest Charles-François Bailly de Messein was wounded in the encounter.",
+          "people": 46,
+          "estimate": true,
+          "rows": 3,
+          "columns": 4,
+          "roster": [
+            [
+              "Ignace Aubert de Gaspé",
+              "Advance party"
+            ],
+            [
+              "Couillard",
+              "Advance party, given name to verify"
+            ],
+            [
+              "Charles-François Bailly de Messein",
+              "Priest, wounded"
+            ],
+            [
+              "Couillard",
+              "Reported commander of the advance party, identification uncertain"
+            ],
+            [
+              "Ignace Aubert de Gaspé",
+              "With the advance party"
+            ],
+            [
+              "Charles-François Bailly de Messein",
+              "Priest reported wounded in the encounter"
+            ]
+          ],
+          "separate": true
+        },
+        {
+          "id": "bla",
+          "name": "Blais · Local household",
+          "short": "Blais",
+          "kind": "Local Loyalists",
+          "note": "Michel Blais, also written Michael Blay, was a former militia commander. His house became the meeting point. No extra military strength is inferred from its occupants.",
+          "at": [
+            9,
+            9
+          ],
+          "rows": 2,
+          "columns": 3,
+          "location": "Blais house",
+          "separate": true,
+          "icon": "citizen"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "14 Mar",
+      "title": "A message crosses the river",
+      "focus": "Route to Quebec",
+      "caption": "Chasson reaches Quebec by canoe. He reports preparations on the south shore and tells Carleton that residents there will rise in support of the Crown. He carries a reply for Beaujeu.",
+      "why": "Carleton offers an amnesty to people prepared to change sides. Messages cross between the besieged city and the parishes farther east.",
+      "watch": {
+        "cha": "Returns with instructions",
+        "bau": "Begins gathering supporters"
+      },
+      "paths": {
+        "cha": [
+          [
+            0.0,
+            -41,
+            -27
+          ],
+          [
+            0.47,
+            -49,
+            -28
+          ],
+          [
+            0.93,
+            -31,
+            -26
+          ]
+        ]
+      },
+      "move": {
+        "bau": [
+          47,
+          -9
+        ]
+      },
+      "locations": {
+        "bau": "East of Saint-Thomas",
+        "cha": "East of Route to Quebec"
+      }
+    },
+    {
+      "time": "23–24 Mar",
+      "title": "Two recruiting efforts",
+      "focus": "Saint-Thomas",
+      "caption": "Beaujeu’s local force grows as it moves west to Saint-Thomas. He sends about 46 men on to Blais’s house. News from Beaumont has already reached Pointe-Lévy. Arnold sends Dubois east.",
+      "why": "Gosselin and Ayotte rally volunteers to accompany Dubois. The opposing groups draw on some of the same communities. A Beaumont party arrests Chasson at Saint-Michel.",
+      "watch": {
+        "gua": "Sent ahead",
+        "dub": "Marches from the siege",
+        "gos": "Recruits Canadians",
+        "bea": "Carries the warning"
+      },
+      "exit": [
+        "cha"
+      ],
+      "move": {
+        "bau": [
+          30,
+          -7
+        ],
+        "dub": [
+          -37,
+          -3
+        ],
+        "gos": [
+          -24,
+          1
+        ],
+        "bea": [
+          -18,
+          -9
+        ]
+      },
+      "paths": {
+        "gua": [
+          [
+            0.0,
+            26,
+            -3
+          ],
+          [
+            0.93,
+            13,
+            6
+          ]
+        ]
+      },
+      "locations": {
+        "bau": "Saint-Thomas",
+        "dub": "South of Route to Quebec",
+        "gos": "West of South shore road",
+        "bea": "Northwest of South shore road",
+        "gua": "Blais house"
+      }
+    },
+    {
+      "time": "25 Mar",
+      "title": "The parties meet at the house",
+      "focus": "Blais house",
+      "caption": "Dubois and the Canadian volunteers reach Saint-Pierre. Couillard and Gaspé’s advance party takes shelter at the house. A fight follows and the greater part of the advance party surrenders.",
+      "why": "The size of Beaujeu’s entire gathering gives a misleading picture of this encounter. Only its advance guard is identified at the house. Some of the men manage to get away.",
+      "watch": {
+        "dub": "Reaches the house",
+        "gua": "Most surrender",
+        "bau": "Outside the action"
+      },
+      "exit": [
+        "bea"
+      ],
+      "paths": {
+        "dub": [
+          [
+            0.0,
+            -37,
+            -3
+          ],
+          [
+            0.47,
+            -14,
+            6
+          ],
+          [
+            0.93,
+            0,
+            8
+          ]
+        ],
+        "gos": [
+          [
+            0.0,
+            -24,
+            1
+          ],
+          [
+            0.47,
+            -4,
+            0
+          ],
+          [
+            0.93,
+            5,
+            2
+          ]
+        ]
+      },
+      "move": {
+        "gua": [
+          12,
+          12
+        ],
+        "bau": [
+          24,
+          -4
+        ]
+      },
+      "locations": {
+        "gua": "Blais house",
+        "bau": "Saint-Thomas",
+        "dub": "West of Blais house",
+        "gos": "Northwest of Blais house"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "The main body disperses",
+      "focus": "South shore road",
+      "caption": "Beaujeu disbands his remaining men and goes into hiding. Dubois releases some of the prisoners after receiving promises that they will take no further part. Twenty-one go on to the American camp.",
+      "why": "The result prevents this local attempt to help Carleton. It does little to resolve mounting disputes over the costs of the American occupation and relations between neighbors.",
+      "watch": {
+        "bau": "Disbands the gathering",
+        "gua": "Prisoners sent west",
+        "dub": "Returns toward Quebec"
+      },
+      "move": {
+        "bau": [
+          41,
+          -13
+        ],
+        "dub": [
+          -20,
+          -3
+        ],
+        "gos": [
+          -3,
+          5
+        ],
+        "gua": [
+          -12,
+          3
+        ]
+      },
+      "locations": {
+        "bau": "East of Saint-Thomas",
+        "dub": "West of South shore road",
+        "gos": "Southeast of South shore road",
+        "gua": "South shore road"
+      }
+    }
+  ],
+  "related": [
+    "quebec",
+    "relief-quebec"
+  ],
+  "fitScenes": true
+}

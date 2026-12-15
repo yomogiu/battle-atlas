@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "id": "moncks-corner",
+  "name": "Monck’s Corner · A route to Charleston",
+  "campaign": "American Revolution",
+  "theater": "Southern campaign",
+  "start": "1780-04-14",
+  "date": "14 April 1780",
+  "place": "Biggin Bridge, SC",
+  "overview": [
+    "As the siege closed around Charleston, the countryside northeast of the Cooper River remained a route for supplies, messages and men. Benjamin Lincoln sent Isaac Huger to cover the approaches around Monck’s Corner, about thirty miles from town.",
+    "The British sent a larger column under James Webster. Banastre Tarleton and Patrick Ferguson reached the American encampment ahead of the regular infantry."
+  ],
+  "review": "The comparison includes Webster’s reserve. At the camp the attacking party was much smaller. Lossing gives about 300 cavalry with Huger where the Trust counts 500 including militia. Check the separate cavalry detachments, the conflicting American casualty totals and estimates of horses taken, about 300 in Lossing against about 400 in Marshall.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "The force on the Cooper, Webster’s delegation to Tarleton and the dispersal of the mounted troops."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Charleston, Biggin Bridge and the flight on foot. Gives about three hundred horses lost."
+    ],
+    [
+      "Wikipedia · Battle of Monck's Corner",
+      "https://en.wikipedia.org/wiki/Battle_of_Monck%27s_Corner",
+      "Identifies Washington and Vernier, the British Legion and 17th Light Dragoons, time of contact and reports of casualties that differ within the article."
+    ],
+    [
+      "American Battlefield Trust · Monck’s Corner",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/moncks-corner",
+      "Checks the banks of the creek, militia, Webster’s reserve, Ferguson, Vernier’s fate and figures used for the larger forces."
+    ],
+    [
+      "National Park Service · Lieutenant Colonel Banastre Tarleton",
+      "https://www.nps.gov/articles/000/lieutenant-colonel-banastre-tarleton.htm",
+      "Confirms the April 14 defeat of Huger and the connection to Charleston’s communications."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800414,
+    "woods": [
+      [
+        -36,
+        -13,
+        17,
+        17,
+        31
+      ],
+      [
+        -3,
+        26,
+        15,
+        16,
+        24
+      ],
+      [
+        29,
+        11,
+        13,
+        18,
+        33
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.7,
+          129.7
+        ],
+        [
+          -16,
+          0
+        ],
+        [
+          7,
+          -12
+        ],
+        [
+          36,
+          -22
+        ],
+        [
+          148.6,
+          -82.3
+        ]
+      ],
+      [
+        3,
+        [
+          -48,
+          -33
+        ],
+        [
+          -16,
+          0
+        ],
+        [
+          0,
+          38
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        8,
+        [
+          9.8,
+          -148.0
+        ],
+        [
+          7,
+          -12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          47.8,
+          148.3
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        26,
+        -23,
+        1
+      ],
+      [
+        -17,
+        -6,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        0,
+        -12,
+        15,
+        -12,
+        6
+      ]
+    ]
+  },
+  "places": {
+    "Biggin Church": [
+      26,
+      -23
+    ],
+    "Monck’s Corner": [
+      -16,
+      0
+    ],
+    "Road from Charleston": [
+      -26,
+      13
+    ],
+    "Cavalry camp": [
+      -19,
+      3
+    ],
+    "Biggin Bridge": [
+      7,
+      -12
+    ]
+  },
+  "sides": [
+    {
+      "name": "Huger’s field force",
+      "label": "American",
+      "units": [
+        {
+          "id": "hug",
+          "name": "Huger · Field command",
+          "short": "Huger",
+          "kind": "South Carolina command",
+          "note": "Brigadier General Isaac Huger covered the Cooper River route for Lincoln. He escaped into the swamps.",
+          "at": [
+            -15,
+            -3
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Monck’s Corner"
+        },
+        {
+          "id": "was",
+          "name": "Washington · Continental horse",
+          "short": "Washington",
+          "kind": "Continental dragoons",
+          "note": "Lieutenant Colonel William Washington and other cavalry officers got away on foot. A portion of the mounted force later reassembled on the Santee.",
+          "at": [
+            -27,
+            2
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "William Washington",
+              "3rd Continental Light Dragoons",
+              -2.1,
+              0.0
+            ],
+            [
+              "Jamieson",
+              "Mounted detachment",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "West of Cavalry camp"
+        },
+        {
+          "id": "ver",
+          "name": "Vernier · Pulaski’s Legion",
+          "short": "Vernier",
+          "kind": "Legion detachment",
+          "note": "Chevalier Pierre-François Vernier led the surviving element of Pulaski’s Legion. The Trust reports that he was mortally wounded after asking for quarter.",
+          "at": [
+            -15,
+            7
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Cavalry camp"
+        },
+        {
+          "id": "mil",
+          "name": "Militia · Bridge and church",
+          "short": "Militia",
+          "kind": "Local militia",
+          "note": "Huger assigned militia to the crossing and toward Biggin Church on the opposite bank. Company identifications remain open.",
+          "at": [
+            4,
+            -12
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Bridge party",
+              "Local militia",
+              -2.1,
+              0.0
+            ],
+            [
+              "Church party",
+              "Local militia",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Biggin Bridge"
+        }
+      ],
+      "people": 500,
+      "estimate": true
+    },
+    {
+      "name": "Webster’s column",
+      "label": "British and Loyalist",
+      "units": [
+        {
+          "id": "web",
+          "name": "Webster · Reserve",
+          "short": "Webster",
+          "kind": "British infantry",
+          "note": "Lieutenant Colonel James Webster directed the larger operation. His two regiments remained behind the advance during the action in the camp.",
+          "at": [
+            -56,
+            35
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "33rd Foot",
+              "British infantry",
+              -2.1,
+              0.0
+            ],
+            [
+              "64th Foot",
+              "British infantry",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Southwest of Road from Charleston"
+        },
+        {
+          "id": "tar",
+          "name": "Tarleton · British Legion",
+          "short": "Tarleton",
+          "kind": "Provincial corps",
+          "note": "Lieutenant Colonel Banastre Tarleton led the forward party. The National Park Service identifies the action as a turning point in control of the route.",
+          "at": [
+            -42,
+            20
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Legion dragoons",
+              "Provincial corps",
+              -2.1,
+              0.0
+            ],
+            [
+              "Mounted infantry",
+              "Provincial corps",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Southwest of Road from Charleston"
+        },
+        {
+          "id": "fer",
+          "name": "Ferguson · Volunteers",
+          "short": "Ferguson",
+          "kind": "Provincial troops",
+          "note": "Major Patrick Ferguson joined Tarleton on April 13 according to the Trust.",
+          "at": [
+            -55,
+            23
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "American Volunteers",
+              "Provincial troops",
+              -2.1,
+              0.0
+            ],
+            [
+              "North Carolina Loyalists",
+              "Provincial troops",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "West of Road from Charleston"
+        },
+        {
+          "id": "dra",
+          "name": "17th Light Dragoons · Detachment",
+          "short": "17th Light Dragoons",
+          "kind": "British cavalry",
+          "note": "The modern article includes men from the 17th. Their numbers, command and individual positions need checking.",
+          "at": [
+            -32,
+            34
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "South of Road from Charleston",
+          "icon": "rider"
+        }
+      ],
+      "people": 1400,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "13 Apr",
+      "title": "The Cooper route",
+      "focus": "Monck’s Corner",
+      "caption": "Huger’s cavalry camp west of Biggin Bridge. Militia extend from the crossing toward Biggin Church. Webster’s column approaches from the Charleston side with the regulars behind the mounted parties.",
+      "why": "The comparison covers the larger expedition. Webster gives Tarleton the forward command.",
+      "watch": {
+        "hug": "Covers the route",
+        "web": "Keeps the regulars back"
+      },
+      "move": {
+        "tar": [
+          -35,
+          18
+        ],
+        "fer": [
+          -45,
+          19
+        ],
+        "dra": [
+          -27,
+          23
+        ],
+        "web": [
+          -52,
+          31
+        ]
+      },
+      "locations": {
+        "tar": "Southwest of Road from Charleston",
+        "fer": "West of Road from Charleston",
+        "dra": "South of Road from Charleston",
+        "web": "Southwest of Road from Charleston"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "The forward party arrives",
+      "focus": "Road from Charleston",
+      "caption": "Tarleton and Ferguson continue through the night. A messenger from Huger has been intercepted on the way to Lincoln. The mounted parties reach the outskirts of camp before daybreak.",
+      "why": "The timing matters because the force in camp and the militia near the bridge do not form up as a single body.",
+      "watch": {
+        "tar": "Approaches the camp",
+        "mil": "Remains near the crossing"
+      },
+      "move": {
+        "tar": [
+          -27,
+          10
+        ],
+        "fer": [
+          -35,
+          12
+        ],
+        "dra": [
+          -20,
+          18
+        ],
+        "web": [
+          -44,
+          29
+        ]
+      },
+      "locations": {
+        "tar": "Road from Charleston",
+        "fer": "West of Road from Charleston",
+        "dra": "Southeast of Road from Charleston",
+        "web": "Southwest of Road from Charleston"
+      }
+    },
+    {
+      "time": "About 3 am",
+      "title": "Huger’s camp scatters",
+      "focus": "Cavalry camp",
+      "caption": "The Legion enters the camp. Huger and Washington escape on foot. Vernier is mortally wounded. Men retreat into the swamps and leave many of their horses behind.",
+      "why": "The loss of horses will make it difficult to assemble another mounted force even where officers and men have escaped.",
+      "watch": {
+        "was": "Escapes without his horse",
+        "tar": "Reaches the camp"
+      },
+      "move": {
+        "was": [
+          -39,
+          -11
+        ],
+        "hug": [
+          -21,
+          -19
+        ],
+        "ver": [
+          -11,
+          4
+        ],
+        "tar": [
+          -22,
+          2
+        ],
+        "fer": [
+          -32,
+          4
+        ],
+        "dra": [
+          -14,
+          11
+        ],
+        "mil": [
+          19,
+          -17
+        ]
+      },
+      "locations": {
+        "was": "Northwest of Cavalry camp",
+        "hug": "North of Monck’s Corner",
+        "ver": "Southeast of Monck’s Corner",
+        "tar": "Cavalry camp",
+        "fer": "Northwest of Road from Charleston",
+        "dra": "Southeast of Cavalry camp",
+        "mil": "Southwest of Biggin Church"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "The road changes hands",
+      "focus": "Biggin Bridge",
+      "caption": "Webster follows the advance. The British take wagons, supplies and hundreds of horses. Some Americans head toward the Santee and join Anthony Walton White.",
+      "why": "Control of the country between the Cooper and Wando makes withdrawal from Charleston increasingly difficult. The survivors will meet Tarleton again at Lenud’s Ferry.",
+      "watch": {
+        "web": "Reaches the crossroads",
+        "hug": "Withdraws toward the Santee"
+      },
+      "exit": [
+        "ver"
+      ],
+      "move": {
+        "was": [
+          -46,
+          -33
+        ],
+        "hug": [
+          -24,
+          -38
+        ],
+        "mil": [
+          33,
+          -28
+        ],
+        "web": [
+          -10,
+          1
+        ],
+        "tar": [
+          6,
+          -12
+        ],
+        "fer": [
+          -8,
+          -9
+        ],
+        "dra": [
+          0,
+          -3
+        ]
+      },
+      "locations": {
+        "was": "Northwest of Monck’s Corner",
+        "hug": "North of Monck’s Corner",
+        "mil": "Northeast of Biggin Church",
+        "web": "East of Monck’s Corner",
+        "tar": "Biggin Bridge",
+        "fer": "Northeast of Monck’s Corner",
+        "dra": "Southwest of Biggin Bridge"
+      }
+    }
+  ],
+  "strengthAt": "Huger’s combined force and Webster’s entire column, including the reserve",
+  "related": [
+    "charleston",
+    "lenuds-ferry"
+  ],
+  "fitScenes": true
+}

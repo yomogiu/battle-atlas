@@ -31,6 +31,7 @@ function routeArrow(ctx,pts,side,clock){
 }
 function drawRoutes(ctx,cam,W,battle,step,phase,clock,active){
  const lesson=battle.story?.[step];if(!lesson)return;
+ const busy=!active&&battle.pack?.fitScenes&&Object.keys(lesson.paths).length>5;
  for(let [i,side] of battle.sides.entries())for(let u of side.units){
   const path=lesson.paths[u.id];if(!path||active&&active!==u.id)continue;
   // For the two return movements, change the arrow at the turning point.
@@ -38,6 +39,7 @@ function drawRoutes(ctx,cam,W,battle,step,phase,clock,active){
   const run=reversed?(phase<path[2][0]?path.slice(0,2):path.slice(2)):path;
   if(phase<path[0][0]-.16)continue;
   ctx.globalAlpha=phase>path.at(-1)[0]?.35:.98;
+  if(busy&&!lesson.keys.some(([id])=>id===u.id))ctx.globalAlpha*=.48;
   routeArrow(ctx,projectRoute(cam,W,run),i,clock);
  }
  ctx.globalAlpha=1

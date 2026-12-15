@@ -3,15 +3,27 @@
   "id": "lexington",
   "name": "Lexington Green",
   "campaign": "American Revolution",
+  "theater": "New England",
   "start": "1775-04-19",
   "date": "19 April 1775",
   "place": "Lexington, MA",
   "overview": [
-    "Before daylight, riders brought news of regulars marching out of Boston. Captain John Parker recalled the town militia to the common. Lieutenant Colonel Francis Smith’s expedition was bound for Concord."
+    "General Thomas Gage sent Lieutenant Colonel Francis Smith from Boston to destroy military supplies in Concord. Dr. Joseph Warren sent Paul Revere and William Dawes to warn the countryside. The riders reached Lexington long before the regulars did.",
+    "Captain John Parker had sent his neighbors to wait within call of the drum. When scout Thaddeus Bowman saw the approaching column, Parker recalled them to the common. Many of those present were onlookers."
   ],
-  "review": "The first shot remains unattributed. The Trust describes more than 70 militiamen and Wikipedia lists 77. The six light companies belong to the advance guard, not necessarily the line on the common.",
-  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust confirms Parker and Pitcairn, the dispersal and eight deaths. The six-company detail follows the expedition narrative on Wikipedia.",
+  "review": "The first shot remains unattributed. The park and Wikipedia’s table give 77 in Parker’s ranks. The Trust says more than 70. Compare the accounts of Adair, Sutherland and Pitcairn at the head of the column. The park identifies two light companies deploying, while Wikipedia describes a larger advance guard. Check the other four companies before assigning them positions.",
+  "accuracy": "The two light companies named by the park share the leading marker. Smith’s roster lists the entire expedition for reference, including the advance guard. His position on the road represents the main body. The diagram compresses the approach and does not locate individual witnesses.",
   "sources": [
+    [
+      "National Park Service · April 19, 1775",
+      "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm",
+      "The alarm and the 4:30–5 a.m. entries. Parker’s statement, Bowman’s return, Sutherland’s testimony, the 4th and 10th Foot and the eight killed and ten wounded."
+    ],
+    [
+      "Don N. Hagist · The British Soldiers Who Marched to Concord",
+      "https://allthingsliberty.com/2022/04/the-british-soldiers-who-marched-to-concord-april-19-1775/",
+      "The expedition’s eleven grenadier and ten light companies, their parent regiments in note 3, and examples of soldiers known to have marched. The full rolls include absentees."
+    ],
     [
       "American Battlefield Trust · Lexington Green",
       "https://www.battlefields.org/learn/revolutionary-war/battles/lexington-and-concord",
@@ -20,7 +32,7 @@
     [
       "Wikipedia · Battles of Lexington and Concord",
       "https://en.wikipedia.org/wiki/Battles_of_Lexington_and_Concord",
-      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+      "The six companies sent ahead, Lieutenant Jesse Adair and the disputed sequence of orders on the common. Its strength table counts 400 British at Lexington, a different population from Smith’s whole expedition."
     ]
   ],
   "view": [
@@ -48,8 +60,8 @@
       [
         3,
         [
-          85,
-          50
+          148.2,
+          84.5
         ],
         [
           10,
@@ -60,8 +72,8 @@
           3
         ],
         [
-          -85,
-          -11
+          -148.3,
+          -25.8
         ]
       ],
       [
@@ -75,8 +87,8 @@
           -40
         ],
         [
-          -30,
-          -78
+          -63.4,
+          -148.5
         ]
       ]
     ],
@@ -140,7 +152,17 @@
           ],
           "rows": 3,
           "columns": 4,
-          "location": "Common"
+          "location": "Common",
+          "roster": [
+            [
+              "William Munroe",
+              "Sergeant · earlier guard at Hancock-Clarke House"
+            ],
+            [
+              "Thaddeus Bowman",
+              "Scout · reported the approaching column"
+            ]
+          ]
         }
       ]
     },
@@ -153,28 +175,128 @@
           "name": "Pitcairn · Light infantry",
           "short": "Pitcairn",
           "kind": "Advance guard",
-          "note": "Major John Pitcairn went ahead with six light companies. Lieutenant Jesse Adair led men toward the common. The marker combines the companies that arrived first.",
+          "note": "Major John Pitcairn of the Marines advanced with six light companies. Lieutenant Jesse Adair appears at the head in one account. Lieutenant William Sutherland of the 38th Foot described the mounted officers riding among Parker’s men.",
           "at": [
             48,
             24
           ],
-          "rows": 3,
-          "columns": 4,
-          "location": "Southeast of Meetinghouse"
+          "rows": 2,
+          "columns": 2,
+          "location": "Southeast of Meetinghouse",
+          "children": [
+            [
+              "4th Foot",
+              "Light company",
+              -2.1,
+              0.0
+            ],
+            [
+              "10th Foot",
+              "Light company",
+              2.1,
+              0.0
+            ]
+          ]
         },
         {
           "id": "smith",
           "name": "Smith · Main column",
           "short": "Smith",
           "kind": "Composite grenadier and light companies",
-          "note": "Lieutenant Colonel Francis Smith commanded the expedition of roughly 700 in all. He restored order and resumed the march. The total includes the advance guard.",
+          "note": "Lieutenant Colonel Francis Smith of the 10th Foot commanded roughly 700 men. Lieutenant Colonel Benjamin Bernard led the grenadiers. Pitcairn had general charge of the light infantry. The list covers the whole detachment from Boston, with the 4th and 10th light companies shown at the front.",
           "at": [
             65,
             38
           ],
           "rows": 3,
           "columns": 4,
-          "location": "Southeast of Meetinghouse"
+          "location": "Southeast of Meetinghouse",
+          "roster": [
+            [
+              "4th Foot",
+              "Light company"
+            ],
+            [
+              "5th Foot",
+              "Light company"
+            ],
+            [
+              "10th Foot",
+              "Light company"
+            ],
+            [
+              "23rd Foot",
+              "Light company"
+            ],
+            [
+              "38th Foot",
+              "Light company"
+            ],
+            [
+              "43rd Foot",
+              "Light company"
+            ],
+            [
+              "47th Foot",
+              "Light company"
+            ],
+            [
+              "52nd Foot",
+              "Light company"
+            ],
+            [
+              "59th Foot",
+              "Light company"
+            ],
+            [
+              "Marines",
+              "Light company"
+            ],
+            [
+              "4th Foot",
+              "Grenadier company"
+            ],
+            [
+              "5th Foot",
+              "Grenadier company"
+            ],
+            [
+              "10th Foot",
+              "Grenadier company"
+            ],
+            [
+              "23rd Foot",
+              "Grenadier company"
+            ],
+            [
+              "38th Foot",
+              "Grenadier company"
+            ],
+            [
+              "43rd Foot",
+              "Grenadier company"
+            ],
+            [
+              "47th Foot",
+              "Grenadier company"
+            ],
+            [
+              "52nd Foot",
+              "Grenadier company"
+            ],
+            [
+              "59th Foot",
+              "Grenadier company"
+            ],
+            [
+              "Marines",
+              "Grenadier company"
+            ],
+            [
+              "18th Foot",
+              "Grenadier company"
+            ]
+          ]
         }
       ]
     }
@@ -184,7 +306,7 @@
       "time": "Dawn",
       "title": "The militia musters",
       "focus": "Common",
-      "caption": "Parker draws up his neighbors beside the road. Pitcairn reaches the village before Smith’s main body.",
+      "caption": "Bowman brings word that the column is half a mile away. Parker’s neighbors form beside the road. The first light infantry reach the village ahead of Smith’s main body.",
       "why": "The road divides near the meetinghouse. The expedition can continue northwest to Concord while the militia stands off the road.",
       "watch": {
         "parker": "Assemble near the road",
@@ -209,8 +331,8 @@
       "time": "About 5 am",
       "title": "A line breaks up",
       "focus": "Meetinghouse",
-      "caption": "Parker orders his company to disperse. A shot rings out. Regulars fire as men turn away.",
-      "why": "Surviving accounts disagree about the first shot. Eight Lexington men die and others are wounded.",
+      "caption": "Light infantry from the 4th and 10th Foot deploy as mounted officers call for the militia to disperse. Parker orders his men to break ranks. A shot rings out, then the regulars fire as men turn away.",
+      "why": "Witnesses disagree over the first shot. Within minutes eight men of Lexington are dead and ten wounded. The troops on the road have little idea what is happening on the common.",
       "watch": {
         "parker": "Disperse",
         "pit": "Enter the common"
@@ -280,5 +402,11 @@
         "smith": "Southwest of Common"
       }
     }
-  ]
+  ],
+  "related": [
+    "concord",
+    "fort-ticonderoga-1775",
+    "boston"
+  ],
+  "fitScenes": true
 }

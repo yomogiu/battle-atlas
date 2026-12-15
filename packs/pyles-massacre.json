@@ -1,0 +1,645 @@
+{
+  "version": 1,
+  "id": "pyles-massacre",
+  "name": "Pyle’s Massacre · Mistaken identity at Haw River",
+  "campaign": "American Revolution",
+  "theater": "Southern campaign",
+  "start": "1781-02-25",
+  "date": "25 February 1781",
+  "place": "Holt’s Race Paths, NC",
+  "overview": [
+    "Cornwallis called for Loyalists to assemble while his army was at Hillsborough. Dr. John Pyle recruited mounted men between the Haw and Deep rivers. Banastre Tarleton was sent to join them, but neither party knew exactly where to find the other.",
+    "Henry Lee and Andrew Pickens had crossed back into North Carolina to watch the British. When Lee’s cavalry met Pyle’s men along a lane, the recruits took them for Tarleton’s Legion. Very few accounts survive from Pyle’s side."
+  ],
+  "review": "Jim Piecuch dates this encounter to 25 February, Wikipedia to the 24th. Estimates for Pyle range from 200 to 400. Lee’s contemporary report and later memoir differ over his intentions. Compare Graham, Higdon and Findley before attributing the opening violence, a precise death count or individual responsibility for attacks on wounded men.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "The recruitment effort around Hillsborough, Lee leading the column, the lane and Tarleton’s withdrawal across the Haw."
+    ],
+    [
+      "Wikipedia · Pyle's Massacre",
+      "https://en.wikipedia.org/wiki/Pyle%27s_Massacre",
+      "Provides the alternative date and names the encounter the Battle of Haw River. The reported strengths, losses and claims about the order of events need review."
+    ],
+    [
+      "Journal of the American Revolution · Jim Piecuch on Pyle’s Massacre",
+      "https://allthingsliberty.com/2013/06/light-horse-harry-lee-and-pyles-massacre/",
+      "Compares reports, memoirs and pension accounts, including those of Graham, Philip Higdon and Samuel Findley. Basis for the date and disputed sequence."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810225,
+    "woods": [
+      [
+        -19,
+        -22,
+        22,
+        10,
+        27
+      ],
+      [
+        27,
+        -21,
+        26,
+        13,
+        28
+      ],
+      [
+        -3,
+        24,
+        17,
+        9,
+        32
+      ],
+      [
+        47,
+        20,
+        14,
+        10,
+        20
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.8,
+          -63.6
+        ],
+        [
+          -25,
+          -11
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          148.0,
+          20.6
+        ]
+      ],
+      [
+        3,
+        [
+          -54,
+          37
+        ],
+        [
+          -23,
+          15
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          25,
+          1
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -34,
+        -6,
+        1
+      ],
+      [
+        -48,
+        27,
+        1
+      ]
+    ]
+  },
+  "places": {
+    "O’Neal’s Plantation": [
+      -50,
+      27
+    ],
+    "Salisbury road": [
+      -20,
+      -11
+    ],
+    "Holt’s Race Paths": [
+      2,
+      -5
+    ],
+    "The lane": [
+      12,
+      0
+    ],
+    "Holt’s lane": [
+      17,
+      4
+    ],
+    "Road toward the Haw": [
+      -37,
+      12
+    ]
+  },
+  "sides": [
+    {
+      "name": "Henry Lee and Andrew Pickens",
+      "label": "Continental and allied troops",
+      "units": [
+        {
+          "id": "lee",
+          "name": "Lee · Legion horse",
+          "short": "Lee",
+          "kind": "Continental cavalry",
+          "note": "Lieutenant Colonel Henry Lee led his mounted men alongside the Loyalists. His description of the encounter changed between his report to Greene and his memoirs.",
+          "at": [
+            -43,
+            -19
+          ],
+          "rows": 1,
+          "columns": 1,
+          "children": [
+            [
+              "Legion vanguard",
+              "Mounted scouts",
+              -2.1,
+              0.0
+            ],
+            [
+              "Legion cavalry",
+              "Henry Lee",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "West of Salisbury road",
+          "icon": "rider"
+        },
+        {
+          "id": "gra",
+          "name": "Graham · Carolina horse",
+          "short": "Graham",
+          "kind": "North Carolina militia",
+          "note": "Captain Joseph Graham rode behind the Legion horse. His later account is an important source for both the confusion and violence. William Moore had reported British movements earlier that day.",
+          "at": [
+            -50,
+            -13
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "Northwest of Road toward the Haw",
+          "roster": [
+            [
+              "William Moore",
+              "North Carolina militia · Reported British movements"
+            ],
+            [
+              "Samuel Findley",
+              "Civilian guide with Lee"
+            ]
+          ],
+          "icon": "rider"
+        },
+        {
+          "id": "pic",
+          "name": "Pickens · Militia following",
+          "short": "Pickens",
+          "kind": "Carolina and Georgia militia",
+          "note": "Brigadier General Andrew Pickens reported difficulty retaining men. Marshall gives between three and four hundred militia at the junction with Lee. The exact number reaching the lane is uncertain.",
+          "at": [
+            -56,
+            -23
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "North Carolina militia",
+              "Carolina and Georgia militia",
+              -4.2,
+              0.0
+            ],
+            [
+              "South Carolina militia",
+              "Carolina and Georgia militia",
+              0.0,
+              0.0
+            ],
+            [
+              "Georgia militia",
+              "Carolina and Georgia militia",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "West of Salisbury road"
+        },
+        {
+          "id": "cat",
+          "name": "Catawba · Allied party",
+          "short": "Catawba",
+          "kind": "Catawba allies",
+          "note": "Piecuch lists Catawba men among Pickens’s force. Graham reported that a party arrived near the end and killed wounded men. That attribution rests on testimony from a participant.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    },
+    {
+      "name": "John Pyle’s recruits and the absent British column",
+      "label": "Loyalists",
+      "units": [
+        {
+          "id": "pyl",
+          "name": "Pyle · Mounted recruits",
+          "short": "Pyle",
+          "kind": "North Carolina Loyalists",
+          "note": "John Pyle rode near the rear of a column recruited between the Haw and Deep rivers. Tarleton estimated two hundred men. Lee gave 350 in his first report and four hundred in his memoirs.",
+          "at": [
+            44,
+            7
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "East of Holt’s lane",
+          "icon": "rider"
+        },
+        {
+          "id": "van",
+          "name": "Head of column · Recruits",
+          "short": "Head of column",
+          "kind": "Loyalist militia",
+          "note": "These men halted along the road to receive the troops they believed were coming to join them. Pyle’s column also held American prisoners, including Philip Higdon.",
+          "at": [
+            29,
+            1
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Holt’s lane"
+        },
+        {
+          "id": "mes",
+          "name": "Messengers · Advance pair",
+          "short": "Messengers",
+          "kind": "Loyalist riders",
+          "note": "Pyle sent two men ahead to look for Tarleton. They spoke openly when they met Lee’s vanguard.",
+          "at": [
+            13,
+            -5
+          ],
+          "rows": 1,
+          "columns": 2,
+          "location": "The lane",
+          "icon": "rider"
+        },
+        {
+          "id": "tar",
+          "name": "Tarleton · Separate column",
+          "short": "Tarleton",
+          "kind": "British and allied detachment",
+          "note": "Tarleton was close by but never joined Pyle on the lane. Piecuch lists 200 cavalry, 150 British foot and 100 Hessian light troops with the separate expedition.",
+          "at": [
+            -42,
+            32
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "British Legion horse",
+              "British and allied detachment",
+              -4.2,
+              0.0
+            ],
+            [
+              "British infantry",
+              "British and allied detachment",
+              0.0,
+              0.0
+            ],
+            [
+              "German Jäger",
+              "British and allied detachment",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "Southeast of O’Neal’s Plantation",
+          "separate": true
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "Two searches for the Legion",
+      "focus": "Salisbury road",
+      "caption": "William Moore tells Lee and Pickens of British troops in the area. A local guide, Samuel Findley, leads the Americans toward their trail. Pyle has also sent men to find Tarleton.",
+      "why": "The British commander is several miles from the encounter. His marker shows his separate journey and represents no troops fighting alongside Pyle.",
+      "watch": {
+        "lee": "Follows reports of British troops",
+        "mes": "Looks for the Legion"
+      },
+      "move": {
+        "lee": [
+          -28,
+          -12
+        ],
+        "gra": [
+          -37,
+          -14
+        ],
+        "pic": [
+          -44,
+          -22
+        ],
+        "mes": [
+          -9,
+          -8
+        ],
+        "van": [
+          15,
+          -1
+        ],
+        "pyl": [
+          35,
+          6
+        ],
+        "tar": [
+          -51,
+          22
+        ]
+      },
+      "locations": {
+        "lee": "West of Salisbury road",
+        "gra": "West of Salisbury road",
+        "pic": "Northwest of Salisbury road",
+        "mes": "East of Salisbury road",
+        "van": "The lane",
+        "pyl": "East of Holt’s lane",
+        "tar": "O’Neal’s Plantation"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The riders make a mistake",
+      "focus": "Holt’s Race Paths",
+      "caption": "Pyle’s messengers take Lee’s cavalry for friends. Lee discovers their mistake and lets them keep believing it. The mounted Loyalists halt to one side of the road.",
+      "why": "Men in the two Legions wore similar clothing. Lee’s account of what he planned to do after the meeting is contested.",
+      "watch": {
+        "mes": "Reports to the wrong commander",
+        "pic": "Falls out of view of the road"
+      },
+      "move": {
+        "mes": [
+          -20,
+          -10
+        ],
+        "lee": [
+          -15,
+          -8
+        ],
+        "gra": [
+          -28,
+          -10
+        ],
+        "pic": [
+          -20,
+          -22
+        ],
+        "van": [
+          -1,
+          -2
+        ],
+        "pyl": [
+          26,
+          3
+        ]
+      },
+      "locations": {
+        "mes": "Salisbury road",
+        "lee": "Salisbury road",
+        "gra": "West of Salisbury road",
+        "pic": "North of Salisbury road",
+        "van": "Holt’s Race Paths",
+        "pyl": "East of Holt’s lane"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The columns come alongside",
+      "focus": "The lane",
+      "caption": "Lee passes along the line toward Pyle. His mounted men are next to the recruits when the fighting begins. Graham and men behind the Legion see only part of what happens.",
+      "why": "The testimony differs on who first recognized the other party and whether Lee ordered the attack. Higdon, a prisoner travelling with Pyle, remembered the fighting beginning almost at once.",
+      "watch": {
+        "lee": "Reaches the rear of the column",
+        "gra": "Follows the Legion"
+      },
+      "paths": {
+        "lee": [
+          [
+            0.0,
+            -15,
+            -8
+          ],
+          [
+            0.47,
+            2,
+            -6
+          ],
+          [
+            0.93,
+            23,
+            -2
+          ]
+        ]
+      },
+      "move": {
+        "gra": [
+          6,
+          -6
+        ],
+        "pic": [
+          -8,
+          -16
+        ],
+        "mes": [
+          -3,
+          4
+        ],
+        "van": [
+          6,
+          2
+        ],
+        "pyl": [
+          29,
+          4
+        ]
+      },
+      "locations": {
+        "gra": "Holt’s Race Paths",
+        "pic": "Northeast of Salisbury road",
+        "mes": "Southwest of Holt’s Race Paths",
+        "van": "West of The lane",
+        "pyl": "East of Holt’s lane",
+        "lee": "Northeast of Holt’s lane"
+      }
+    },
+    {
+      "time": "Minutes",
+      "title": "The recruits are overwhelmed",
+      "focus": "Holt’s lane",
+      "caption": "Pyle’s party breaks apart within minutes. Some continue calling out that they are loyal to the king. Many are killed or wounded. Accounts also describe attacks on wounded men near the end.",
+      "why": "The losses were overwhelmingly among the recruits. Individual recollections and later counts differ. The immediate confusion also makes it difficult to assign responsibility for each death.",
+      "watch": {
+        "pyl": "Wounded as his men disperse",
+        "cat": "Reported to arrive late"
+      },
+      "move": {
+        "lee": [
+          22,
+          5
+        ],
+        "gra": [
+          7,
+          0
+        ],
+        "pic": [
+          2,
+          -9
+        ],
+        "van": [
+          5,
+          15
+        ],
+        "pyl": [
+          42,
+          16
+        ],
+        "mes": [
+          -6,
+          17
+        ]
+      },
+      "enter": {
+        "cat": [
+          -12,
+          -8
+        ]
+      },
+      "locations": {
+        "lee": "Holt’s lane",
+        "gra": "The lane",
+        "pic": "Holt’s Race Paths",
+        "van": "Southwest of Holt’s lane",
+        "pyl": "Southeast of Holt’s lane",
+        "mes": "South of Holt’s Race Paths",
+        "cat": "East of Salisbury road"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "Tarleton remains out of reach",
+      "focus": "Road toward the Haw",
+      "caption": "Lee and Pickens struggle to reassemble their men. They postpone further movement. Tarleton receives orders to return to Cornwallis and crosses the Haw before Lee can catch him.",
+      "why": "The news discourages Loyalist recruiting. Greene’s army is again south of the Dan, maneuvering toward a meeting with Cornwallis at Guilford Court House.",
+      "watch": {
+        "tar": "Returns to Cornwallis",
+        "lee": "Resumes the pursuit too late"
+      },
+      "exit": [
+        "mes",
+        "van",
+        "pyl"
+      ],
+      "paths": {
+        "tar": [
+          [
+            0.0,
+            -51,
+            22
+          ],
+          [
+            0.23,
+            -37,
+            27
+          ],
+          [
+            0.47,
+            -24,
+            15
+          ],
+          [
+            0.7,
+            11,
+            11
+          ],
+          [
+            0.93,
+            52,
+            4
+          ]
+        ],
+        "lee": [
+          [
+            0.0,
+            22,
+            5
+          ],
+          [
+            0.47,
+            -4,
+            1
+          ],
+          [
+            0.93,
+            -24,
+            9
+          ]
+        ]
+      },
+      "move": {
+        "gra": [
+          -14,
+          4
+        ],
+        "pic": [
+          -9,
+          -6
+        ],
+        "cat": [
+          -23,
+          -5
+        ]
+      },
+      "locations": {
+        "gra": "South of Salisbury road",
+        "pic": "West of Holt’s Race Paths",
+        "cat": "Southwest of Salisbury road",
+        "tar": "East of Holt’s lane",
+        "lee": "East of Road toward the Haw"
+      }
+    }
+  ],
+  "related": [
+    "race-to-the-dan",
+    "wetzells-mill"
+  ],
+  "fitScenes": true
+}

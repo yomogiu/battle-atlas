@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "id": "ridgefield",
+  "name": "Ridgefield",
+  "campaign": "American Revolution",
+  "theater": "New England",
+  "start": "1777-04-27",
+  "date": "27–28 April 1777",
+  "place": "Ridgefield, CT",
+  "overview": [
+    "On April 25 William Tryon landed on the Connecticut coast. His expedition destroyed Continental stores at Danbury. Its march back to the ships put two very different groups of militia in its path."
+  ],
+  "review": "The Wikipedia infobox labels two officers Arthur Silliman and John Erskine. Its narrative and the expedition accounts support Gold Selleck Silliman and Sir William Erskine. Marshall gives 300 and 500 for the split at Bethel, Lossing about 200 and 400 before reinforcements. Check the individual British company returns.",
+  "accuracy": "The map links three days of marching to the coast. Agnew and Erskine held senior roles throughout, although their markers follow particular episodes. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, II",
+      "https://www.gutenberg.org/ebooks/18592",
+      "Danbury expedition. Names Tryon’s two brigadiers and distinguishes the two American columns from the larger pursuit on the 28th."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, I",
+      "https://www.gutenberg.org/ebooks/49351",
+      "Pages 402–410. Places Silliman with Arnold, Agnew at the village and Erskine at Compo."
+    ],
+    [
+      "Wikipedia · Battle of Ridgefield",
+      "https://en.wikipedia.org/wiki/Battle_of_Ridgefield",
+      "The narrative supplies the six infantry regiments, dragoons and Loyalists in the landing force. The infobox conflicts with that text and Marshall on two names."
+    ],
+    [
+      "American Battlefield Trust · Ridgefield",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/ridgefield",
+      "Dates the landing and embarkation and confirms the breakthrough at Ridgefield."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17770427,
+    "woods": [
+      [
+        -48,
+        -10,
+        14,
+        16,
+        41
+      ],
+      [
+        24,
+        -30,
+        12,
+        13,
+        30
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          1,
+          -35
+        ],
+        [
+          -32,
+          -25
+        ],
+        [
+          -29,
+          5
+        ],
+        [
+          -21,
+          16
+        ],
+        [
+          31,
+          35
+        ]
+      ],
+      [
+        3,
+        [
+          2,
+          -35
+        ],
+        [
+          30,
+          -13
+        ],
+        [
+          -29,
+          5
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        23,
+        [
+          -148.9,
+          62.4
+        ],
+        [
+          22,
+          53
+        ],
+        [
+          148.0,
+          48.5
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        1,
+        -39,
+        2
+      ],
+      [
+        -40,
+        4
+      ],
+      [
+        -17,
+        5
+      ],
+      [
+        40,
+        30
+      ]
+    ],
+    "walls": [
+      [
+        -35,
+        3,
+        -24,
+        3
+      ]
+    ]
+  },
+  "places": {
+    "Bethel": [
+      28,
+      -13
+    ],
+    "Danbury": [
+      2,
+      -35
+    ],
+    "North road": [
+      -32,
+      -16
+    ],
+    "Ridgefield": [
+      -29,
+      4
+    ],
+    "Compo": [
+      31,
+      35
+    ]
+  },
+  "sides": [
+    {
+      "name": "Connecticut response",
+      "label": "American",
+      "units": [
+        {
+          "id": "woo",
+          "name": "Wooster · Pursuit",
+          "short": "Wooster",
+          "kind": "Connecticut militia",
+          "note": "Major General David Wooster left the main militia body to follow Tryon. He was mortally wounded north of the village and died on May 2.",
+          "at": [
+            -1,
+            -24
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Danbury"
+        },
+        {
+          "id": "arn",
+          "name": "Arnold · Village line",
+          "short": "Arnold",
+          "kind": "Militia and Continental volunteers",
+          "note": "Brigadier General Benedict Arnold, in Connecticut to recruit, hurried across country to Ridgefield. He escaped when his horse fell and rejoined the pursuit.",
+          "at": [
+            31,
+            -13
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Bethel"
+        },
+        {
+          "id": "sil",
+          "name": "Silliman · County militia",
+          "short": "Silliman",
+          "kind": "Fairfield County",
+          "note": "Brigadier General Gold Selleck Silliman had sent out the alarm and assembled local companies. He went with Arnold. Both markers share the same command total.",
+          "at": [
+            40,
+            -9
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Bethel"
+        },
+        {
+          "id": "lamb",
+          "name": "Lamb · Reinforcements",
+          "short": "Lamb",
+          "kind": "Continental detachment",
+          "note": "Colonel John Lamb joined the forces pressing Tryon on his way back to the Sound. He was wounded during the pursuit.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    },
+    {
+      "name": "Danbury expedition",
+      "label": "British",
+      "units": [
+        {
+          "id": "try",
+          "name": "Tryon · Expedition",
+          "short": "Tryon",
+          "kind": "British regulars and Loyalists",
+          "note": "Major General William Tryon, royal governor of New York, commanded the expedition. These units supplied detachments across the column, including Agnew’s men and the rear guard. Their symbols show the parent units only.",
+          "at": [
+            -9,
+            -33
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "4th Foot",
+              "Regulars, detachment",
+              -6.3,
+              -2.0
+            ],
+            [
+              "15th Foot",
+              "Regulars, detachment",
+              -2.1,
+              -2.0
+            ],
+            [
+              "23rd Foot",
+              "Regulars, detachment",
+              2.1,
+              -2.0
+            ],
+            [
+              "27th Foot",
+              "Regulars, detachment",
+              6.3,
+              -2.0
+            ],
+            [
+              "44th Foot",
+              "Regulars, detachment",
+              -6.3,
+              2.0
+            ],
+            [
+              "64th Foot",
+              "Regulars, detachment",
+              -2.1,
+              2.0
+            ],
+            [
+              "Prince of Wales’s American Regiment",
+              "Montfort Browne, Loyalists",
+              2.1,
+              2.0
+            ],
+            [
+              "17th Light Dragoons",
+              "Detachment",
+              6.3,
+              2.0
+            ]
+          ],
+          "location": "West of Danbury"
+        },
+        {
+          "id": "agn",
+          "name": "Agnew · Main body",
+          "short": "Agnew",
+          "kind": "British infantry",
+          "note": "Brigadier General James Agnew led the main advance through the village. The companies that turned the position are grouped with him.",
+          "at": [
+            -20,
+            -29
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of North road"
+        },
+        {
+          "id": "rear",
+          "name": "Rear guard",
+          "short": "Rear guard",
+          "kind": "British detachment",
+          "note": "Wooster twice caught up with this part of the column. Tryon continued toward the village.",
+          "at": [
+            -5,
+            -41
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Danbury"
+        },
+        {
+          "id": "ers",
+          "name": "Erskine · Embarkation",
+          "short": "Erskine",
+          "kind": "Expedition troops and marines",
+          "note": "Brigadier General Sir William Erskine was Tryon’s other senior assistant. Lossing associates him with the marines who covered the return to the boats.",
+          "rows": 3,
+          "columns": 4
+        }
+      ],
+      "people": 2000,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "27 Apr, am",
+      "title": "Two roads from Danbury",
+      "focus": "Danbury",
+      "caption": "As Tryon leaves Danbury, the militia divide. Wooster follows the British rear. Arnold and Silliman hurry southwest toward Ridgefield.",
+      "why": "The route home has changed. The troops at Bethel can still reach the village before Tryon.",
+      "watch": {
+        "woo": "Follow the rear",
+        "arn": "Take the shorter road"
+      },
+      "move": {
+        "try": [
+          -32,
+          -24
+        ],
+        "agn": [
+          -35,
+          -15
+        ],
+        "rear": [
+          -22,
+          -28
+        ],
+        "woo": [
+          -10,
+          -26
+        ],
+        "arn": [
+          -17,
+          2
+        ],
+        "sil": [
+          -4,
+          5
+        ]
+      },
+      "locations": {
+        "try": "North of North road",
+        "agn": "North road",
+        "rear": "Northeast of North road",
+        "woo": "Southwest of Danbury",
+        "arn": "East of Ridgefield",
+        "sil": "East of Ridgefield"
+      }
+    },
+    {
+      "time": "Late morning",
+      "title": "Wooster falls",
+      "focus": "North road",
+      "caption": "Wooster catches the rear guard again. He falls mortally wounded. His small following disperses as the British resume their march.",
+      "why": "The two American groups are now separated by the British column.",
+      "watch": {
+        "woo": "Fall back from the road",
+        "rear": "Rejoin the column"
+      },
+      "move": {
+        "rear": [
+          -32,
+          -18
+        ],
+        "woo": [
+          -22,
+          -20
+        ],
+        "agn": [
+          -29,
+          -6
+        ],
+        "try": [
+          -34,
+          -12
+        ],
+        "arn": [
+          -30,
+          6
+        ],
+        "sil": [
+          -19,
+          8
+        ]
+      },
+      "locations": {
+        "rear": "North road",
+        "woo": "East of North road",
+        "agn": "North of Ridgefield",
+        "try": "North road",
+        "arn": "Ridgefield",
+        "sil": "East of Ridgefield"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The village gives way",
+      "focus": "Ridgefield",
+      "caption": "Agnew reaches the barricade. As British detachments appear at its sides, Arnold’s men leave the street. Tryon camps south of town.",
+      "why": "The road has opened, but more militia are arriving along the route to the coast.",
+      "watch": {
+        "agn": "Pass through the village",
+        "arn": "Regroup east of town"
+      },
+      "exit": [
+        "woo"
+      ],
+      "paths": {
+        "agn": [
+          [
+            0.0,
+            -29,
+            -6
+          ],
+          [
+            0.47,
+            -30,
+            7
+          ],
+          [
+            0.93,
+            -23,
+            16
+          ]
+        ]
+      },
+      "move": {
+        "try": [
+          -31,
+          0
+        ],
+        "rear": [
+          -32,
+          -10
+        ],
+        "arn": [
+          -6,
+          15
+        ],
+        "sil": [
+          7,
+          19
+        ]
+      },
+      "locations": {
+        "try": "Ridgefield",
+        "rear": "South of North road",
+        "arn": "Southeast of Ridgefield",
+        "sil": "Northwest of Compo",
+        "agn": "Southeast of Ridgefield"
+      }
+    },
+    {
+      "time": "28 Apr",
+      "title": "Back to the Sound",
+      "focus": "Compo",
+      "caption": "Arnold and fresh companies follow the British through Wilton. Erskine’s men and marines cover the last stretch. Tryon gets the expedition aboard.",
+      "why": "The expedition has destroyed supplies including tents needed for the summer campaign. It leaves no permanent British post in Connecticut.",
+      "watch": {
+        "ers": "Cover the boats",
+        "try": "Embark for New York"
+      },
+      "paths": {
+        "try": [
+          [
+            0.0,
+            -31,
+            0
+          ],
+          [
+            0.47,
+            -23,
+            14
+          ],
+          [
+            0.93,
+            29,
+            35
+          ]
+        ],
+        "agn": [
+          [
+            0.0,
+            -23,
+            16
+          ],
+          [
+            0.47,
+            9,
+            25
+          ],
+          [
+            0.93,
+            41,
+            35
+          ]
+        ],
+        "rear": [
+          [
+            0.0,
+            -32,
+            -10
+          ],
+          [
+            0.47,
+            -17,
+            18
+          ],
+          [
+            0.93,
+            16,
+            30
+          ]
+        ]
+      },
+      "move": {
+        "arn": [
+          4,
+          21
+        ],
+        "sil": [
+          17,
+          18
+        ]
+      },
+      "enter": {
+        "lamb": [
+          29,
+          13
+        ],
+        "ers": [
+          32,
+          26
+        ]
+      },
+      "locations": {
+        "arn": "Northwest of Compo",
+        "sil": "Northwest of Compo",
+        "lamb": "North of Compo",
+        "ers": "North of Compo",
+        "try": "Compo",
+        "agn": "East of Compo",
+        "rear": "West of Compo"
+      }
+    }
+  ],
+  "strengthAt": "Expedition at the landing, April 25",
+  "related": [
+    "princeton",
+    "millstone",
+    "sag-harbor",
+    "setauket",
+    "coochs-bridge",
+    "tryon-raid",
+    "groton-heights"
+  ],
+  "fitScenes": true
+}

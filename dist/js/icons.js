@@ -34,9 +34,14 @@ function flagIcon(side='logo'){
   return art(22,21,f)
 }
 function portrait(type,side=0){
-  if(type==='ship'){
+  if(type==='rider'){
     let svg='';
-    paintShip((...args)=>svg+=box(...args),side);
+    paintRider((...args)=>svg+=box(...args),side);
+    return art(20,20,svg)
+  }
+  if(BattleKit.isVessel(type)){
+    let svg='';
+    paintShip((...args)=>svg+=box(...args),side,false,type);
     return art(20,20,svg)
   }
   let citizen=type==='citizen',red=type==='swiss',brass=red||type==='officer',elder=type==='veteran',dark=type==='prussian'||type==='officer';

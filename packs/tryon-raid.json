@@ -1,0 +1,821 @@
+{
+  "version": 1,
+  "id": "tryon-raid",
+  "name": "Tryon’s raids · Three towns on the Sound",
+  "campaign": "American Revolution",
+  "theater": "New England",
+  "start": "1779-07-03",
+  "date": "3–14 July 1779",
+  "place": "New Haven, Fairfield and Norwalk, Connecticut",
+  "overview": [
+    "The ports of Connecticut supplied the Continental Army and sheltered vessels that harassed British commerce. Sir Henry Clinton also had his eye on the Hudson. Would an attack on the coast pull George Washington out of the Highlands?",
+    "Troops under William Tryon moved from town to town in George Collier’s ships. Militia opposition grew as word spread. Washington sent Samuel Holden Parsons and orders for reinforcements. The main army stayed on the Hudson."
+  ],
+  "review": "Check the regiments and company strengths against embarkation returns. Marshall and Lossing put Tryon’s troops near 2,600. Wikipedia also gives 2,700, and the Journal reports 5,000 in a larger force. Compare 7 and 8 July for the Fairfield landing, the lists of buildings lost, and the identity of the fifty men at Norwalk. The arrival of Parsons and the position of Betts need reconciliation.",
+  "accuracy": "The Sound is compressed east to west. Towns stand for their harbors and districts. Land parties disappear when they reembark. The two ships represent Collier’s larger fleet. The Horse Neck detachment is separate. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "Connecticut expedition just before Stony Point. Clinton’s aims, 2,600 troops, Norwalk landing, the separate move toward Horse Neck, Parsons with about 150 Continentals and orders for recall."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, I",
+      "https://www.gutenberg.org/ebooks/49351",
+      "Norwalk, New Haven and Fairfield sections. The two ships, Hillhouse, Bradley, Betts, Old Well, Dwight on the Fairfield landing and Tryon’s account of reembarkation."
+    ],
+    [
+      "Wikipedia · Tryon's raid",
+      "https://en.wikipedia.org/wiki/Tryon%27s_raid",
+      "Division lists, Black Rock Fort, embarkation and losses. Compare the 83 homes at Fairfield with 97 in Connecticut History. Lossing calls the small force at Norwalk Continentals."
+    ],
+    [
+      "Journal of the American Revolution · William Tryon and the Park that Still Bears His Name",
+      "https://allthingsliberty.com/2021/05/william-tryon-and-the-park-that-still-bears-his-name/",
+      "Camilla, the initial landing under Garth, Fanning, camps, growing resistance and return on 14 July. The opening fleet and manpower estimates differ sharply from Lossing and Marshall."
+    ],
+    [
+      "Connecticut History · British Burn Fairfield",
+      "https://connecticuthistory.org/british-burn-fairfield/",
+      "Fog, 7 July date, about 2,000 ashore, accounting for buildings and compensation for displaced families."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17790703,
+    "hills": [
+      [
+        -28,
+        -21,
+        9,
+        6,
+        2
+      ],
+      [
+        20,
+        -20,
+        8,
+        7,
+        3
+      ]
+    ],
+    "woods": [
+      [
+        -22,
+        -34,
+        9,
+        6,
+        9
+      ],
+      [
+        13,
+        -32,
+        10,
+        7,
+        10
+      ],
+      [
+        -7,
+        32,
+        13,
+        6,
+        14
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -65,
+          -24
+        ],
+        [
+          -34,
+          -21
+        ],
+        [
+          -4,
+          -22
+        ],
+        [
+          21,
+          -20
+        ],
+        [
+          36,
+          -26
+        ],
+        [
+          49,
+          -23
+        ],
+        [
+          66,
+          -27
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        30,
+        -30,
+        3
+      ],
+      [
+        -9,
+        -23,
+        2
+      ],
+      [
+        -38,
+        -25,
+        2
+      ],
+      [
+        -25,
+        29,
+        2
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        0,
+        -43,
+        107,
+        34
+      ],
+      [
+        0,
+        53,
+        103,
+        33
+      ]
+    ]
+  },
+  "places": {
+    "Long Island Sound": [
+      0,
+      4
+    ],
+    "New Haven": [
+      37,
+      -26
+    ],
+    "Fairfield": [
+      -5,
+      -20
+    ],
+    "Huntington Bay": [
+      -21,
+      19
+    ],
+    "Norwalk": [
+      -33,
+      -21
+    ]
+  },
+  "sides": [
+    {
+      "name": "Connecticut and Continental troops",
+      "label": "Parsons and local officers",
+      "units": [
+        {
+          "id": "hil",
+          "name": "Hillhouse · Local volunteers",
+          "short": "Hillhouse",
+          "kind": "New Haven",
+          "note": "Lossing places twenty-five inhabitants, including Yale students, with Captain Hillhouse at Milford Hill. The Journal describes fifty men in the early resistance. These groups may overlap.",
+          "at": [
+            22,
+            -29
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "West of New Haven"
+        },
+        {
+          "id": "bra",
+          "name": "Bradley · West Bridge party",
+          "short": "Bradley",
+          "kind": "New Haven militia",
+          "note": "Captain Phineas Bradley moved from West Bridge to oppose Garth at Thompson’s Bridge. Lossing says the British were already across.",
+          "at": [
+            32,
+            -30
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "Northwest of New Haven"
+        },
+        {
+          "id": "eas",
+          "name": "East Haven · Local militia",
+          "short": "East Haven",
+          "kind": "Town defenders",
+          "note": "Militia contested Tryon’s landing on the eastern side of the harbor. More men arrived from neighboring towns in the course of the day.",
+          "at": [
+            56,
+            -22
+          ],
+          "rows": 2,
+          "columns": 2,
+          "location": "East of New Haven"
+        },
+        {
+          "id": "fai",
+          "name": "Fairfield · Militia",
+          "short": "Fairfield",
+          "kind": "Scattered parties",
+          "note": "Timothy Dwight, quoted by Lossing, describes a day of dispersed resistance. Tryon himself cited opposition from the houses. Wikipedia gives a different impression of the strength of resistance.",
+          "rows": 2,
+          "columns": 2
+        },
+        {
+          "id": "bet",
+          "name": "Betts · Gruman’s Hill",
+          "short": "Betts",
+          "kind": "Norwalk advance party",
+          "note": "Lossing identifies Captain Stephen Betts and about fifty Continentals. Wikipedia calls the fifty local militia. A separate count risks duplicating men in Parsons’s command.",
+          "rows": 2,
+          "columns": 2,
+          "separate": true
+        },
+        {
+          "id": "par",
+          "name": "Parsons · Continental force",
+          "short": "Parsons",
+          "kind": "Brigadier general",
+          "note": "Samuel Holden Parsons returned to his home state under Washington’s orders. Marshall describes about 150 Continental soldiers and additional militia at Norwalk.",
+          "people": 150,
+          "estimate": true,
+          "rows": 3,
+          "columns": 4
+        },
+        {
+          "id": "nor",
+          "name": "Norwalk · Militia",
+          "short": "Norwalk",
+          "kind": "Connecticut",
+          "note": "The strength of the surrounding militia fluctuated. The Journal’s estimate of roughly two thousand by this stage may include men away from the landing places.",
+          "rows": 2,
+          "columns": 2
+        }
+      ]
+    },
+    {
+      "name": "Crown expedition",
+      "label": "Tryon and Collier",
+      "units": [
+        {
+          "id": "col",
+          "name": "Collier · Royal Navy",
+          "short": "Collier",
+          "kind": "Commodore",
+          "note": "Sir George Collier led the fleet of warships, transports and tenders. Lossing names these two ships. The Journal puts Tryon aboard Camilla.",
+          "at": [
+            -51,
+            7
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Camilla",
+              "Tryon aboard",
+              -4.0,
+              0.0
+            ],
+            [
+              "Scorpion",
+              "Royal Navy",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "West of Huntington Bay",
+          "separate": true
+        },
+        {
+          "id": "gar",
+          "name": "Garth · First division",
+          "short": "Garth",
+          "kind": "Brigadier general",
+          "note": "George Garth went ashore on the west side of New Haven harbor. The Journal estimates 1,500 in the first landing. The division list includes detachments of several regiments.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "54th Foot",
+              "Brigadier general",
+              -6.3,
+              0.0
+            ],
+            [
+              "Royal Fusiliers",
+              "Companies",
+              -2.1,
+              0.0
+            ],
+            [
+              "Foot Guards",
+              "Companies",
+              2.1,
+              0.0
+            ],
+            [
+              "Hessian jägers",
+              "Detachment",
+              6.3,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "try",
+          "name": "Tryon · Second division",
+          "short": "Tryon",
+          "kind": "Major general",
+          "note": "William Tryon commanded the entire expedition as well as this division. Edmund Fanning’s provincial regiment served alongside British and Hessian regulars.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Landgraf Regiment",
+              "Hesse-Kassel",
+              -4.2,
+              0.0
+            ],
+            [
+              "Royal Welch Fusiliers",
+              "23rd Foot",
+              0.0,
+              0.0
+            ],
+            [
+              "King’s American Regiment",
+              "Edmund Fanning",
+              4.2,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "hor",
+          "name": "Horse Neck · Diversion",
+          "short": "Horse Neck",
+          "kind": "Separate detachment",
+          "note": "Marshall records a larger detachment threatening the coast farther west while Tryon crossed from Huntington to Norwalk. It belongs to Clinton’s army outside the expedition total.",
+          "rows": 3,
+          "columns": 4,
+          "separate": true
+        }
+      ],
+      "people": 2600,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "3–4 July",
+      "title": "The fleet passes Hell Gate",
+      "focus": "Long Island Sound",
+      "caption": "Collier’s fleet sails east into the Sound. Tryon and Collier prepare an appeal for the people of Connecticut to return to British allegiance. By night on the 4th the ships are off New Haven.",
+      "why": "Washington is examining the Hudson forts when reports of the sailing reach his headquarters. The warning reaches Connecticut too late. British ships are already in sight.",
+      "watch": {
+        "col": "Carries both divisions",
+        "hil": "Townsmen gather"
+      },
+      "paths": {
+        "col": [
+          [
+            0.0,
+            -51,
+            7
+          ],
+          [
+            0.47,
+            -9,
+            5
+          ],
+          [
+            0.93,
+            39,
+            -6
+          ]
+        ]
+      },
+      "locations": {
+        "col": "South of New Haven"
+      },
+      "mist": 0.06
+    },
+    {
+      "time": "5 July",
+      "title": "Landings on both shores of the harbor",
+      "focus": "New Haven",
+      "caption": "Garth lands first in West Haven. Hillhouse’s party meets his advance. Bradley tries to reach Thompson’s Bridge. Across the harbor Tryon lands in East Haven, where the militia oppose him at Black Rock Fort.",
+      "why": "Lossing names two separate American parties on the western approach. A local account of a few dozen men at one point cannot tell us how many defended the whole town that day.",
+      "watch": {
+        "gar": "West Haven",
+        "try": "East Haven",
+        "bra": "Moves to Thompson’s Bridge"
+      },
+      "paths": {
+        "gar": [
+          [
+            0.0,
+            20,
+            -15
+          ],
+          [
+            0.93,
+            22,
+            -22
+          ]
+        ],
+        "try": [
+          [
+            0.0,
+            53,
+            -17
+          ],
+          [
+            0.93,
+            49,
+            -22
+          ]
+        ]
+      },
+      "move": {
+        "hil": [
+          21,
+          -24
+        ],
+        "bra": [
+          27,
+          -27
+        ],
+        "eas": [
+          51,
+          -26
+        ]
+      },
+      "locations": {
+        "hil": "West of New Haven",
+        "bra": "West of New Haven",
+        "eas": "East of New Haven",
+        "gar": "West of New Haven",
+        "try": "East of New Haven"
+      },
+      "mist": 0.04
+    },
+    {
+      "time": "5–6 July",
+      "title": "The town survives",
+      "focus": "New Haven",
+      "caption": "Garth reaches New Haven. British troops destroy stores, damage shipping and plunder homes. They leave much of the town standing. Tryon’s troops take the fort to the east. The two divisions return to their ships.",
+      "why": "Accounts differ about who persuaded Garth and Tryon to spare New Haven. The Journal names Edmund Fanning, a Loyalist colonel who had studied at Yale. The next two towns fare worse.",
+      "watch": {
+        "gar": "In the town",
+        "try": "Takes the fort",
+        "col": "Awaits reembarkation"
+      },
+      "move": {
+        "gar": [
+          34,
+          -26
+        ],
+        "try": [
+          45,
+          -21
+        ],
+        "hil": [
+          25,
+          -35
+        ],
+        "bra": [
+          36,
+          -37
+        ],
+        "eas": [
+          54,
+          -34
+        ]
+      },
+      "locations": {
+        "gar": "New Haven",
+        "try": "Southeast of New Haven",
+        "hil": "Northwest of New Haven",
+        "bra": "North of New Haven",
+        "eas": "Northeast of New Haven"
+      }
+    },
+    {
+      "time": "7–8 July",
+      "title": "Fairfield in the fog",
+      "focus": "Fairfield",
+      "caption": "The fleet sails west to Fairfield. Fog delays the landing. Scattered militia oppose the troops but cannot keep them from burning homes, barns, meetinghouses, the courthouse and jail.",
+      "why": "Connecticut History dates the attack to 7 July and counts 97 homes lost. Dwight places the landing the morning after the fleet sailed on the 7th. Wikipedia counts 83 homes. Both accounts describe families losing homes and their means of support.",
+      "watch": {
+        "fai": "Militia assemble",
+        "col": "Transports the landing force"
+      },
+      "exit": [
+        "hil",
+        "bra",
+        "eas",
+        "gar",
+        "try"
+      ],
+      "paths": {
+        "col": [
+          [
+            0.0,
+            39,
+            -6
+          ],
+          [
+            0.47,
+            16,
+            0
+          ],
+          [
+            0.93,
+            -5,
+            1
+          ]
+        ]
+      },
+      "enter": {
+        "fai": [
+          -9,
+          -25
+        ]
+      },
+      "locations": {
+        "fai": "Northwest of Fairfield",
+        "col": "Long Island Sound"
+      },
+      "mist": 0.28
+    },
+    {
+      "time": "7–8 July",
+      "title": "Who can count the losses?",
+      "focus": "Fairfield",
+      "caption": "An estimated 2,000 troops come ashore at Fairfield. Those who lose their homes later face a choice between compensation and land far away in what is now Ohio.",
+      "why": "Connecticut History also counts 67 barns and 48 stores. Wikipedia gives 54 barns and 47 storehouses. A register of claims would help establish whether each list covers the same area and dates.",
+      "watch": {
+        "gar": "Lands at Fairfield",
+        "try": "Directs the expedition",
+        "fai": "Scattered resistance"
+      },
+      "paths": {
+        "gar": [
+          [
+            0.0,
+            -11,
+            -14
+          ],
+          [
+            0.93,
+            -13,
+            -20
+          ]
+        ],
+        "try": [
+          [
+            0.0,
+            2,
+            -13
+          ],
+          [
+            0.93,
+            0,
+            -19
+          ]
+        ]
+      },
+      "move": {
+        "fai": [
+          -7,
+          -31
+        ]
+      },
+      "locations": {
+        "fai": "North of Fairfield",
+        "gar": "West of Fairfield",
+        "try": "Fairfield"
+      },
+      "mist": 0.11
+    },
+    {
+      "time": "To 11 July",
+      "title": "Back across the Sound",
+      "focus": "Huntington Bay",
+      "caption": "The troops reembark and cross to Huntington Bay on Long Island. They rest and resupply before turning north for Norwalk. At the same time a separate British force threatens Horse Neck farther west.",
+      "why": "Huntington is a base for more than one crossing. The expedition can return to Long Island between attacks. Marshall distinguishes the diversion near Horse Neck from the soldiers on the fleet.",
+      "watch": {
+        "col": "Stops at Huntington",
+        "hor": "Separate movement",
+        "bet": "Near Norwalk"
+      },
+      "exit": [
+        "fai",
+        "gar",
+        "try"
+      ],
+      "paths": {
+        "col": [
+          [
+            0.0,
+            -5,
+            1
+          ],
+          [
+            0.47,
+            -20,
+            15
+          ],
+          [
+            0.93,
+            -30,
+            5
+          ]
+        ],
+        "hor": [
+          [
+            0.0,
+            -61,
+            -18
+          ],
+          [
+            0.93,
+            -55,
+            -22
+          ]
+        ]
+      },
+      "enter": {
+        "bet": [
+          -27,
+          -22
+        ]
+      },
+      "locations": {
+        "bet": "East of Norwalk",
+        "col": "Northwest of Huntington Bay",
+        "hor": "West of Norwalk"
+      },
+      "mist": 0.03
+    },
+    {
+      "time": "11–12 July",
+      "title": "Two sides of Norwalk Harbor",
+      "focus": "Norwalk",
+      "caption": "Tryon comes ashore on the east side of the harbor. The other division lands at Old Well on the west. At daybreak a small party meets Tryon near Gruman’s Hill. Parsons has reached the area with Continental troops.",
+      "why": "Betts’s fifty in Lossing and Parsons’s 150 in Marshall describe different levels of command. The record here cannot establish that the two groups were separate. The scene places Betts forward without adding fifty to Parsons’s figure.",
+      "watch": {
+        "try": "East landing",
+        "gar": "Old Well",
+        "bet": "Gruman’s Hill",
+        "par": "Joins the militia"
+      },
+      "paths": {
+        "try": [
+          [
+            0.0,
+            -24,
+            -14
+          ],
+          [
+            0.93,
+            -25,
+            -19
+          ]
+        ],
+        "gar": [
+          [
+            0.0,
+            -42,
+            -12
+          ],
+          [
+            0.93,
+            -41,
+            -18
+          ]
+        ],
+        "par": [
+          [
+            0.0,
+            -35,
+            -36
+          ],
+          [
+            0.93,
+            -33,
+            -30
+          ]
+        ],
+        "nor": [
+          [
+            0.0,
+            -45,
+            -32
+          ],
+          [
+            0.93,
+            -41,
+            -26
+          ]
+        ]
+      },
+      "move": {
+        "bet": [
+          -28,
+          -25
+        ]
+      },
+      "locations": {
+        "bet": "Northeast of Norwalk",
+        "try": "East of Norwalk",
+        "gar": "West of Norwalk",
+        "par": "North of Norwalk",
+        "nor": "Northwest of Norwalk"
+      },
+      "mist": 0.19
+    },
+    {
+      "time": "12–14 July",
+      "title": "The Highlands remain defended",
+      "focus": "Norwalk",
+      "caption": "The Americans contest the advance through the day. British troops destroy most of Norwalk, then withdraw to the fleet and return to Huntington. Clinton recalls Tryon. Within days Anthony Wayne will lead the attack on Stony Point.",
+      "why": "The coastal losses are severe. Clinton has failed in his larger aim. Washington can still concentrate on the Hudson posts. New London, considered as a further target, will face a different British expedition in 1781.",
+      "watch": {
+        "par": "Still in Connecticut",
+        "col": "Returns west",
+        "nor": "Town burned"
+      },
+      "exit": [
+        "bet",
+        "gar",
+        "try",
+        "hor"
+      ],
+      "move": {
+        "par": [
+          -30,
+          -26
+        ],
+        "nor": [
+          -37,
+          -23
+        ]
+      },
+      "paths": {
+        "col": [
+          [
+            0.0,
+            -30,
+            5
+          ],
+          [
+            0.47,
+            -22,
+            14
+          ],
+          [
+            0.93,
+            -51,
+            7
+          ]
+        ]
+      },
+      "locations": {
+        "par": "Norwalk",
+        "nor": "Norwalk",
+        "col": "West of Huntington Bay"
+      },
+      "mist": 0.02
+    }
+  ],
+  "strengthAt": "Tryon’s expeditionary troops. Town and Continental strengths changed with each landing.",
+  "fitScenes": true,
+  "related": [
+    "ridgefield",
+    "sag-harbor",
+    "setauket",
+    "stony-point",
+    "fort-st-george",
+    "groton-heights"
+  ]
+}

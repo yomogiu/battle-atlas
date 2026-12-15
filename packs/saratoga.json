@@ -1,0 +1,638 @@
+{
+  "version": 1,
+  "id": "saratoga",
+  "name": "Saratoga · The surrender",
+  "campaign": "American Revolution",
+  "theater": "Northern campaign",
+  "start": "1777-10-09",
+  "date": "9–17 October 1777",
+  "place": "Schuylerville, NY",
+  "overview": [
+    "The army that left Bemis Heights still had to find a way back to Canada. At old Saratoga, now Schuylerville, Burgoyne crossed Fish Creek. Rain, lost supplies and American detachments on both banks of the Hudson narrowed his choices."
+  ],
+  "review": "The NPS handbook estimates about 5,800 surrendering and 20,000 surrounding them. Wikipedia rounds the first figure to 6,000. Verify how returns count sick men, noncombatants and detachments. The famous surrender painting combines people and moments.",
+  "accuracy": "The field moves north from Bemis Heights to Fish Creek. The endpoint shows the meeting of commanders separately from the troops assembling at Fort Hardy. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "National Park Service · Saratoga National Historical Park",
+      "https://www.gutenberg.org/ebooks/56428",
+      "Retreat and Surrender. Comparison at the end of the campaign, positions on the Hudson, Fort Hardy and the terms for the Convention Army."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, I",
+      "https://www.gutenberg.org/ebooks/49351",
+      "Pages 75–80. Fellows across the Hudson, the fog at Fish Creek, Nixon, Glover, Morgan and the march to the floodplain."
+    ],
+    [
+      "S. A. Drake · Burgoyne’s Invasion of 1777",
+      "https://www.gutenberg.org/ebooks/31206",
+      "Retreat and Surrender, notes 54 and 55. Fellows’s orders and the identification of Fish Creek."
+    ],
+    [
+      "Wikipedia · Saratoga campaign",
+      "https://en.wikipedia.org/wiki/Saratoga_campaign",
+      "The retreat, Lincoln’s wound, the council on the 13th, the terms agreed on the 16th and the formal surrender on the 17th."
+    ],
+    [
+      "National Park Service · The British Army at Saratoga",
+      "https://www.nps.gov/sara/learn/historyculture/the-british-army.htm",
+      "Regiments present in the battles, six companies of the 47th, and the component companies of the light and grenadier battalions. The 53rd supplied its grenadier and light infantry companies."
+    ],
+    [
+      "American Battlefield Trust · Saratoga",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/saratoga",
+      "From the two battles to the French alliance."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17771009,
+    "hills": [
+      [
+        1,
+        -24,
+        30,
+        15,
+        5
+      ],
+      [
+        -5,
+        23,
+        32,
+        10,
+        3
+      ]
+    ],
+    "woods": [
+      [
+        -56,
+        -13,
+        16,
+        29,
+        54
+      ],
+      [
+        -37,
+        33,
+        17,
+        13,
+        27
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          30.6,
+          -148.2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          38
+        ],
+        [
+          32.1,
+          145.5
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        17,
+        [
+          41.4,
+          -148.0
+        ],
+        [
+          38,
+          8
+        ],
+        [
+          42.2,
+          148.0
+        ]
+      ],
+      [
+        6,
+        [
+          -148.9,
+          -23.5
+        ],
+        [
+          -39,
+          -2
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          39,
+          4
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -12,
+        14
+      ],
+      [
+        18,
+        -35
+      ]
+    ],
+    "walls": [
+      [
+        -32,
+        -32,
+        -10,
+        -35
+      ],
+      [
+        -10,
+        -35,
+        20,
+        -28
+      ]
+    ]
+  },
+  "places": {
+    "Fish Creek": [
+      9,
+      3
+    ],
+    "South bank": [
+      4,
+      13
+    ],
+    "British camp": [
+      0,
+      -21
+    ],
+    "Fort Hardy": [
+      23,
+      -6
+    ]
+  },
+  "sides": [
+    {
+      "name": "Gates and the converging forces",
+      "label": "American",
+      "units": [
+        {
+          "id": "gat",
+          "name": "Gates · Main army",
+          "short": "Gates",
+          "kind": "Continentals and militia",
+          "note": "Major General Horatio Gates followed north on the west bank. Both Arnold and Lincoln had been wounded. Gates directed the negotiations with Burgoyne.",
+          "at": [
+            0,
+            42
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Headquarters",
+              "Horatio Gates and James Wilkinson",
+              -4.2,
+              0.0
+            ],
+            [
+              "Paterson’s brigade",
+              "Support at Fish Creek",
+              0.0,
+              0.0
+            ],
+            [
+              "Learned’s brigade",
+              "Support at Fish Creek",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "South of South bank"
+        },
+        {
+          "id": "nix",
+          "name": "Nixon and Glover",
+          "short": "Nixon and Glover",
+          "kind": "Continental brigades",
+          "note": "The brigades of John Nixon and John Glover moved toward the creek on reports that Burgoyne had left. The reports proved false.",
+          "at": [
+            17,
+            34
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Nixon’s brigade",
+              "Massachusetts Continentals",
+              -2.1,
+              0.0
+            ],
+            [
+              "Glover’s brigade",
+              "Massachusetts Continentals",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Southeast of South bank"
+        },
+        {
+          "id": "mor",
+          "name": "Morgan · Western detachment",
+          "short": "Morgan",
+          "kind": "Continental light troops",
+          "note": "Daniel Morgan encountered British outposts in the fog. His men subsequently occupied ground behind the British camp.",
+          "at": [
+            -29,
+            37
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of South bank"
+        },
+        {
+          "id": "fel",
+          "name": "Fellows · East bank",
+          "short": "Fellows",
+          "kind": "New England militia",
+          "note": "John Fellows watched the crossings on the opposite side of the Hudson. Parties farther north also stood between Burgoyne and Fort Edward.",
+          "at": [
+            57,
+            25
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Fort Hardy"
+        }
+      ],
+      "people": 20000,
+      "estimate": true
+    },
+    {
+      "name": "Convention Army",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "bur",
+          "name": "Burgoyne · Headquarters",
+          "short": "Burgoyne",
+          "kind": "Army command and escort",
+          "note": "Lieutenant General John Burgoyne consulted his officers before negotiating. He insisted on the word convention for the agreement signed with Gates.",
+          "at": [
+            13,
+            19
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of South bank"
+        },
+        {
+          "id": "phi",
+          "name": "Phillips · British troops",
+          "short": "Phillips",
+          "kind": "Surviving regulars",
+          "note": "Major General William Phillips was among the senior British officers who went into captivity. The listed regiments had lost large numbers since September.",
+          "at": [
+            3,
+            29
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "9th and 20th Foot",
+              "Surviving regulars",
+              -6.3,
+              0.0
+            ],
+            [
+              "21st and 24th Foot",
+              "Surviving regulars",
+              -2.1,
+              0.0
+            ],
+            [
+              "47th and 62nd Foot",
+              "Surviving regulars",
+              2.1,
+              0.0
+            ],
+            [
+              "Combined companies",
+              "Light infantry and grenadiers",
+              6.3,
+              0.0
+            ]
+          ],
+          "location": "South of South bank"
+        },
+        {
+          "id": "rie",
+          "name": "Riedesel · German troops",
+          "short": "Riedesel",
+          "kind": "Brunswick and Hesse-Hanau",
+          "note": "Friedrich Riedesel led the surviving German troops. His wife Friederike’s journal describes the experience of families sheltering near the camp.",
+          "at": [
+            -9,
+            20
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Brunswick battalions",
+              "Riedesel, Rhetz and Specht",
+              -4.2,
+              0.0
+            ],
+            [
+              "Hesse-Hanau infantry",
+              "Erbprinz",
+              0.0,
+              0.0
+            ],
+            [
+              "Advance corps survivors",
+              "Light infantry and grenadiers",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "Southwest of South bank"
+        },
+        {
+          "id": "boat",
+          "name": "Supply boats",
+          "short": "Supply boats",
+          "kind": "Hudson transport",
+          "note": "Boat crews brought the remaining stores to the mouth of Fish Creek. Some boats and their contents were lost. The marker represents several craft.",
+          "at": [
+            38,
+            24
+          ],
+          "icon": "boat",
+          "location": "Southeast of Fort Hardy"
+        }
+      ],
+      "people": 5800,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "9–10 Oct",
+      "title": "The retreat reaches Saratoga",
+      "focus": "Fish Creek",
+      "caption": "Burgoyne’s weary columns move north across Fish Creek. The British boats reach its junction with the Hudson. Gates follows a day behind.",
+      "why": "The army needs food from the boats. The east bank, where it might have crossed, is already watched by Fellows.",
+      "watch": {
+        "bur": "Reach the high ground",
+        "fel": "Watch the east bank"
+      },
+      "paths": {
+        "bur": [
+          [
+            0.0,
+            13,
+            19
+          ],
+          [
+            0.47,
+            10,
+            4
+          ],
+          [
+            0.93,
+            7,
+            -16
+          ]
+        ],
+        "phi": [
+          [
+            0.0,
+            3,
+            29
+          ],
+          [
+            0.47,
+            10,
+            4
+          ],
+          [
+            0.93,
+            18,
+            -25
+          ]
+        ],
+        "rie": [
+          [
+            0.0,
+            -9,
+            20
+          ],
+          [
+            0.47,
+            -9,
+            3
+          ],
+          [
+            0.93,
+            -13,
+            -17
+          ]
+        ]
+      },
+      "move": {
+        "boat": [
+          38,
+          4
+        ],
+        "fel": [
+          57,
+          -6
+        ]
+      },
+      "locations": {
+        "boat": "Southeast of Fort Hardy",
+        "fel": "East of Fort Hardy",
+        "bur": "Southeast of British camp",
+        "phi": "East of British camp",
+        "rie": "West of British camp"
+      }
+    },
+    {
+      "time": "11 Oct",
+      "title": "Mist on the creek",
+      "focus": "South bank",
+      "caption": "Reports suggest the camp is empty. Morgan meets British outposts in the fog. Nixon and Glover move up, then halt.",
+      "why": "Wilkinson’s report reaches Gates in time to check the advance. The main British force is still on the heights.",
+      "watch": {
+        "mor": "Find the outposts",
+        "nix": "Stop at the creek"
+      },
+      "paths": {
+        "mor": [
+          [
+            0.0,
+            -29,
+            37
+          ],
+          [
+            0.47,
+            -28,
+            2
+          ],
+          [
+            0.93,
+            -33,
+            -9
+          ]
+        ]
+      },
+      "move": {
+        "nix": [
+          11,
+          7
+        ],
+        "gat": [
+          0,
+          21
+        ]
+      },
+      "locations": {
+        "nix": "Fish Creek",
+        "gat": "Southwest of South bank",
+        "mor": "West of British camp"
+      }
+    },
+    {
+      "time": "13 Oct",
+      "title": "No open road",
+      "focus": "British camp",
+      "caption": "Morgan moves around the western side of the camp. The American army grows on both sides of the river. Burgoyne calls a council.",
+      "why": "With the way north closed and supplies nearly gone, the council votes to negotiate.",
+      "watch": {
+        "mor": "Reach the rear of camp",
+        "bur": "Consult the officers"
+      },
+      "paths": {
+        "mor": [
+          [
+            0.0,
+            -33,
+            -9
+          ],
+          [
+            0.47,
+            -44,
+            -25
+          ],
+          [
+            0.93,
+            -14,
+            -41
+          ]
+        ]
+      },
+      "move": {
+        "fel": [
+          56,
+          -22
+        ],
+        "nix": [
+          14,
+          13
+        ]
+      },
+      "exit": [
+        "boat"
+      ],
+      "locations": {
+        "fel": "Northeast of Fort Hardy",
+        "nix": "East of South bank",
+        "mor": "Northwest of British camp"
+      }
+    },
+    {
+      "time": "16–17 Oct",
+      "title": "The Convention of Saratoga",
+      "focus": "Fort Hardy",
+      "caption": "The armies agree on terms on October 16. The next day the British and German troops march down from the heights and surrender near Fort Hardy.",
+      "why": "The promised return to Europe stalls, leaving the Convention Army in captivity. News of Saratoga helps persuade France to enter a formal alliance with the United States.",
+      "watch": {
+        "phi": "Move onto the floodplain",
+        "bur": "Meet Gates"
+      },
+      "move": {
+        "phi": [
+          23,
+          -12
+        ],
+        "rie": [
+          8,
+          -9
+        ],
+        "gat": [
+          0,
+          15
+        ]
+      },
+      "paths": {
+        "bur": [
+          [
+            0.0,
+            7,
+            -16
+          ],
+          [
+            0.31,
+            21,
+            -4
+          ],
+          [
+            0.62,
+            10,
+            4
+          ],
+          [
+            0.93,
+            8,
+            15
+          ]
+        ]
+      },
+      "locations": {
+        "phi": "North of Fort Hardy",
+        "rie": "North of Fish Creek",
+        "gat": "South bank",
+        "bur": "South bank"
+      }
+    }
+  ],
+  "strengthAt": "Around Saratoga at the surrender",
+  "related": [
+    "freemans-farm",
+    "forts-clinton-and-montgomery",
+    "bemis-heights"
+  ],
+  "fitScenes": true
+}

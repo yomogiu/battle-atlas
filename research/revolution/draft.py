@@ -1,4 +1,5 @@
-# Optional checkpoint authoring script. Writes isolated drafts only. packs/ remains authoritative.
+# Archived 20-study checkpoint. The revised studies in packs/ supersede these drafts.
+# This helper only writes to the ignored drafts/ directory and is separate from the build.
 from pathlib import Path
 import json,datetime,math
 d=Path(__file__).resolve().parent

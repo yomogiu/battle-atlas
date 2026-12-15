@@ -75,17 +75,32 @@ function makeField(spec){
      W.rod(a,b,mix(x,u,(i+1)/n),mix(z,v,(i+1)/n),.83,h-.6,h+1.22+r()*.33,limestone,cap)
    }
  }
+ // Decorative trees and buildings must not occupy a channel or a ship track.
+ function dry(x,z,margin){
+   if(spec.sea&&!spec.islands?.some(([a,b,w,d])=>
+     (1-Math.hypot((x-a)/w,(z-b)/d))*min(w,d)>margin))return false;
+   for(const channel of rivers){
+     for(let i=2;i<channel.length;i++){
+       const [a,b]=channel[i-1],[u,v]=channel[i],dx=u-a,dz=v-b;
+       const t=clamp(((x-a)*dx+(z-b)*dz)/(dx*dx+dz*dz),0,1);
+       if(Math.hypot(x-a-t*dx,z-b-t*dz)<channel[0]/2+margin)return false
+     }
+   }
+   return true
+ }
  for(const [x,z,w,d,n] of spec.woods||[]){
    for(let i=0;i<n;i++){
-     let a=TAU*r(),b=sqrt(r());W.tree(x+w*cos(a)*b,z+d*sin(a)*b,2.9+r()*4.8)
+     const a=TAU*r(),b=sqrt(r()),u=x+w*cos(a)*b,v=z+d*sin(a)*b,size=2.9+r()*4.8;
+     if(dry(u,v,1))W.tree(u,v,size)
    }
  }
  for(const [x,z,count=1] of spec.farms||[]){
    for(let j=0;j<count;j++){
      const a=x+(j%3)*10,b=z+floor(j/3)*9,h=H(a,b);
+     if(!dry(a,b,4.4))continue;
      W.block(a-3.5,b-2.6,7,5.2,h-4,h+.05,'#887266');
      house(W,a-3.5,b-2.6,7,5.2,j?1:2,h,j%2===1?6:2,false);
-     W.tree(a+4.6,b-2.9,4+r()*2)
+     if(dry(a+4.6,b-2.9,1))W.tree(a+4.6,b-2.9,4+r()*2)
    }
  }
  return W

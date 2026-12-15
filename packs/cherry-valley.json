@@ -1,0 +1,592 @@
+{
+  "version": 1,
+  "id": "cherry-valley",
+  "name": "Cherry Valley · The fort and the village",
+  "campaign": "American Revolution",
+  "theater": "Susquehanna and Mohawk",
+  "start": "1778-11-11",
+  "date": "11 November 1778",
+  "place": "Cherry Valley, NY",
+  "overview": [
+    "The fort at Cherry Valley enclosed a meetinghouse. The officers of its Massachusetts garrison lodged in nearby homes. When an expedition under Walter Butler reached the settlement, the officers, the troops in the fort and the families across the valley faced different fates.",
+    "Earlier in the autumn American forces had destroyed the Haudenosaunee communities at Unadilla and Onaquaga. At Cherry Valley about thirty civilians were killed and dozens taken away. The garrison kept the fort. Its survival tells little about the fate of the surrounding community."
+  ],
+  "review": "Check who led the main Seneca contingent. The article names either Cornplanter or Sayenqueraghta. It also gives several strengths inconsistent with McKendry’s journal. The Trust reports 13–16 soldiers killed, about thirty civilians killed and seventy people taken. Reports of individual interventions and responsibility vary.",
+  "accuracy": "The village and sites outside the wall are illustrative. Markers trace the movement of groups. Individual actions and the locations of victims remain uncertain. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "W. L. Stone · Life of Joseph Brant, I",
+      "https://www.gutenberg.org/ebooks/52072",
+      "Cherry Valley chapter, the November 8 warning, overnight camp, actions near the Wells home, accounts of people protected and Walter Butler’s November 12 letter."
+    ],
+    [
+      "Wikipedia · Cherry Valley massacre",
+      "https://en.wikipedia.org/wiki/Cherry_Valley_massacre",
+      "Names the Ranger captains, the King’s detachment and participating nations, and contrasts the estimated strength with Lieutenant McKendry’s journal."
+    ],
+    [
+      "American Battlefield Trust · Cherry Valley",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/cherry-valley",
+      "Checks the destruction of the village, survival of the fort, range for soldiers killed, civilian casualties and the later expedition."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17781111,
+    "hills": [
+      [
+        -48,
+        36,
+        20,
+        14,
+        5
+      ],
+      [
+        31,
+        -27,
+        21,
+        12,
+        3
+      ]
+    ],
+    "woods": [
+      [
+        -52,
+        25,
+        18,
+        14,
+        37
+      ],
+      [
+        -30,
+        -19,
+        12,
+        23,
+        40
+      ],
+      [
+        50,
+        22,
+        11,
+        15,
+        28
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.2,
+          107.7
+        ],
+        [
+          -17,
+          14
+        ],
+        [
+          11,
+          -9
+        ],
+        [
+          57,
+          -38
+        ]
+      ],
+      [
+        3,
+        [
+          -38,
+          -18
+        ],
+        [
+          11,
+          -9
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          148.2,
+          50.4
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -18,
+        15,
+        3
+      ],
+      [
+        9,
+        -10,
+        1
+      ],
+      [
+        25,
+        15,
+        4
+      ],
+      [
+        31,
+        -12,
+        2
+      ],
+      [
+        -31,
+        6,
+        2
+      ]
+    ],
+    "walls": [
+      [
+        2,
+        -17,
+        20,
+        -17
+      ],
+      [
+        20,
+        -17,
+        20,
+        -1
+      ],
+      [
+        20,
+        -1,
+        2,
+        -1
+      ],
+      [
+        2,
+        -1,
+        2,
+        -17
+      ]
+    ]
+  },
+  "places": {
+    "Wells home": [
+      -17,
+      14
+    ],
+    "Southwest road": [
+      -31,
+      19
+    ],
+    "Road to the fort": [
+      -3,
+      3
+    ],
+    "Cherry Valley": [
+      25,
+      15
+    ],
+    "Road out of the valley": [
+      -42,
+      30
+    ]
+  },
+  "sides": [
+    {
+      "name": "Alden’s Massachusetts garrison",
+      "label": "American",
+      "units": [
+        {
+          "id": "ald",
+          "name": "Alden · Headquarters at the Wells home",
+          "short": "Alden",
+          "kind": "Regimental staff",
+          "note": "Colonel Ichabod Alden had received word of danger from Fort Schuyler. He was killed between his quarters and the fort.",
+          "at": [
+            -19,
+            13
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Wells home"
+        },
+        {
+          "id": "sta",
+          "name": "Stacy · Headquarters party",
+          "short": "Stacy",
+          "kind": "Regimental staff",
+          "note": "Lieutenant Colonel William Stacy was captured and later held at Niagara. Contemporary sources also spell his name Stacey.",
+          "at": [
+            -10,
+            15
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Wells home"
+        },
+        {
+          "id": "gar",
+          "name": "7th Massachusetts · Fort Alden",
+          "short": "7th Massachusetts",
+          "kind": "Continental infantry",
+          "note": "The published account puts roughly three hundred soldiers in the garrison. Some were quartered outside it. Quartermaster William McKendry recorded the attack in his journal.",
+          "at": [
+            11,
+            -9
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Garrison at the meetinghouse",
+              "Continental infantry",
+              -4.2,
+              0.0
+            ],
+            [
+              "Quarters guard",
+              "Detached soldiers",
+              0.0,
+              0.0
+            ],
+            [
+              "William McKendry",
+              "Regimental quartermaster",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Road to the fort"
+        }
+      ]
+    },
+    {
+      "name": "Walter Butler and allies",
+      "label": "Loyalists, British and allies",
+      "units": [
+        {
+          "id": "but",
+          "name": "Walter Butler · Two Ranger companies",
+          "short": "Walter Butler",
+          "kind": "Butler’s Rangers",
+          "note": "Captain Walter Butler, son of John Butler, commanded the expedition. His attempts to control actions in the village are disputed.",
+          "at": [
+            -46,
+            32
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "McDonell’s company",
+              "Capt. John McDonell",
+              -2.1,
+              0.0
+            ],
+            [
+              "Caldwell’s company",
+              "Capt. William Caldwell",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Road out of the valley"
+        },
+        {
+          "id": "kin",
+          "name": "King’s detachment · 8th Foot",
+          "short": "King’s detachment",
+          "kind": "British regulars",
+          "note": "A small detachment of the King’s Regiment appears in the modern compilation. Its exact station is unconfirmed.",
+          "people": 50,
+          "estimate": true,
+          "at": [
+            -57,
+            34
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Road out of the valley"
+        },
+        {
+          "id": "bra",
+          "name": "Brant · Mohawk volunteers",
+          "short": "Brant",
+          "kind": "Mohawk and Loyalist party",
+          "note": "Joseph Brant, Thayendanegea, took part here. Accounts describe efforts by Brant and other individuals to protect some of the captives.",
+          "at": [
+            -38,
+            39
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Road out of the valley"
+        },
+        {
+          "id": "sen",
+          "name": "Little Beard · Seneca parties",
+          "short": "Little Beard",
+          "kind": "Seneca warriors",
+          "note": "Little Beard is associated with the party at the Wells home. The leadership of the larger Seneca contingent remains disputed.",
+          "at": [
+            -57,
+            22
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Road out of the valley"
+        },
+        {
+          "id": "cay",
+          "name": "Fish Carrier · Cayuga party",
+          "short": "Fish Carrier",
+          "kind": "Cayuga warriors",
+          "note": "A Cayuga party under Fish Carrier joined the expedition. Its exact route through the settlement is unknown.",
+          "at": [
+            -44,
+            21
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "North of Road out of the valley"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "8–10 Nov",
+      "title": "A warning reaches the garrison",
+      "focus": "Wells home",
+      "caption": "A message from Fort Schuyler warns Alden of an expedition. Stone traces the warning through an Onondaga informant and a Oneida messenger. Several officers are still quartered outside the fort.",
+      "why": "The village spreads beyond the meetinghouse enclosure. Families and soldiers cannot all reach it at the same time.",
+      "watch": {
+        "ald": "Stays in the village",
+        "but": "Camps southwest of the fort"
+      },
+      "move": {
+        "but": [
+          -40,
+          31
+        ],
+        "kin": [
+          -49,
+          34
+        ],
+        "bra": [
+          -34,
+          36
+        ],
+        "sen": [
+          -45,
+          22
+        ],
+        "cay": [
+          -33,
+          24
+        ]
+      },
+      "locations": {
+        "but": "Road out of the valley",
+        "kin": "Southwest of Road out of the valley",
+        "bra": "Southeast of Road out of the valley",
+        "sen": "North of Road out of the valley",
+        "cay": "Southwest road"
+      },
+      "mist": 0.22
+    },
+    {
+      "time": "11 Nov",
+      "title": "An alarm in the morning",
+      "focus": "Southwest road",
+      "caption": "After overnight snow and morning rain, a settler brings the alarm. A party reaches the Wells home as the main body moves toward the fort.",
+      "why": "The two destinations separate the story of the headquarters from the fighting at the palisade.",
+      "watch": {
+        "sen": "Reaches the Wells home",
+        "ald": "Tries to reach the fort"
+      },
+      "move": {
+        "sen": [
+          -23,
+          17
+        ],
+        "but": [
+          -9,
+          1
+        ],
+        "kin": [
+          -18,
+          -2
+        ],
+        "bra": [
+          1,
+          16
+        ],
+        "cay": [
+          -26,
+          5
+        ],
+        "ald": [
+          -8,
+          6
+        ]
+      },
+      "locations": {
+        "sen": "Southwest of Wells home",
+        "but": "West of Road to the fort",
+        "kin": "West of Road to the fort",
+        "bra": "South of Road to the fort",
+        "cay": "Northwest of Wells home",
+        "ald": "Road to the fort"
+      },
+      "mist": 0.16
+    },
+    {
+      "time": "Morning",
+      "title": "The garrison loses its commander",
+      "focus": "Road to the fort",
+      "caption": "Alden is killed on the way to the fort. Stacy is taken prisoner. Soldiers at the meetinghouse hold their position, but cannot protect the scattered homes.",
+      "why": "The account by the regimental quartermaster records the loss of both senior officers. Other sources disagree on some details of Alden’s death.",
+      "watch": {
+        "sta": "Taken prisoner",
+        "gar": "Holds the enclosure"
+      },
+      "exit": [
+        "ald"
+      ],
+      "move": {
+        "sta": [
+          -21,
+          19
+        ],
+        "but": [
+          2,
+          -5
+        ],
+        "kin": [
+          13,
+          3
+        ],
+        "bra": [
+          22,
+          14
+        ],
+        "cay": [
+          33,
+          -9
+        ],
+        "sen": [
+          -12,
+          13
+        ]
+      },
+      "locations": {
+        "sta": "Southwest of Wells home",
+        "but": "Northeast of Road to the fort",
+        "kin": "East of Road to the fort",
+        "bra": "Cherry Valley",
+        "cay": "North of Cherry Valley",
+        "sen": "Wells home"
+      },
+      "mist": 0.06
+    },
+    {
+      "time": "Later",
+      "title": "The fort survives the destruction",
+      "focus": "Cherry Valley",
+      "caption": "The attackers fail to take Fort Alden. Much of the village is destroyed. About thirty civilians, including members of the Wells family, are killed and many others taken captive.",
+      "why": "Individual actions varied. Stone records that the Mohawk leader Little Aaron protected the minister and one daughter. Reports of rescues coexist with accounts of killings.",
+      "watch": {
+        "gar": "Remains in the fort",
+        "but": "Draws the Rangers away"
+      },
+      "move": {
+        "but": [
+          -13,
+          -1
+        ],
+        "kin": [
+          3,
+          8
+        ],
+        "bra": [
+          24,
+          11
+        ],
+        "sen": [
+          -10,
+          24
+        ],
+        "cay": [
+          37,
+          5
+        ]
+      },
+      "locations": {
+        "but": "West of Road to the fort",
+        "kin": "Southeast of Road to the fort",
+        "bra": "Cherry Valley",
+        "sen": "Southeast of Wells home",
+        "cay": "Northeast of Cherry Valley"
+      }
+    },
+    {
+      "time": "12 Nov",
+      "title": "Captives and survivors",
+      "focus": "Road out of the valley",
+      "caption": "Some captives are allowed to return. Others are taken away, among them Stacy. A letter from Walter Butler to Philip Schuyler addresses the release of prisoners.",
+      "why": "Cherry Valley and Wyoming are cited in the case for a new American expedition. The next summer Sullivan and Clinton will destroy settlements and food stores on a much larger scale.",
+      "watch": {
+        "sta": "Carried toward Niagara",
+        "gar": "Left amid the ruined settlement"
+      },
+      "move": {
+        "sta": [
+          -38,
+          28
+        ],
+        "but": [
+          -49,
+          31
+        ],
+        "kin": [
+          -54,
+          21
+        ],
+        "bra": [
+          -32,
+          19
+        ],
+        "sen": [
+          -46,
+          39
+        ],
+        "cay": [
+          -22,
+          32
+        ]
+      },
+      "locations": {
+        "sta": "Road out of the valley",
+        "but": "West of Road out of the valley",
+        "kin": "Northwest of Road out of the valley",
+        "bra": "Southwest road",
+        "sen": "Southwest of Road out of the valley",
+        "cay": "Southeast of Southwest road"
+      }
+    }
+  ],
+  "related": [
+    "oriskany",
+    "wyoming-valley",
+    "onondaga",
+    "newtown"
+  ],
+  "fitScenes": true
+}

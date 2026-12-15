@@ -86,8 +86,18 @@ function parisActors(W,step,battle,t=1,geometry=true){
 }
 const uniforms={guard:'#254894',swiss:'#c7352b',veteran:'#244875',prussian:'#293853',officer:'#253b6a'};
 const people=['#e7c298','#c94026','#2056ad','#995335','#4e758e','#f8e5b8','#694649','#245f80'];
-function paintShip(pixel,side,selected=false){
+function paintShip(pixel,side,selected=false,icon='ship'){
   const ink='#392938',stripe=side?'#ce3224':'#234bac';
+  if(icon==='boat'){
+    // Open boats share the pennant of the ship or shore party they serve.
+    pixel(3,4,1,10,ink);pixel(4,4,6,3,stripe);pixel(4,7,5,1,'#fff3ce');
+    for(const x of [6,10,14]){
+      pixel(x-1,9,3,5,ink);pixel(x,10,1,2,'#f8d39e');pixel(x-1,12,3,2,'#fff3ce')
+    }
+    pixel(1,13,18,2,ink);pixel(2,15,16,2,ink);pixel(4,17,12,2,ink);
+    pixel(2,14,16,1,'#c4823c');pixel(4,15,12,2,stripe);pixel(6,17,8,1,'#ca945a');
+    pixel(1,19,18,1,selected?'#ffe34c':'#bce5db');return
+  }
   pixel(1,15,18,2,ink);pixel(3,17,14,2,ink);
   pixel(2,15,16,1,'#c4823c');pixel(4,17,12,1,stripe);
   for(const x of [5,11,16]){
@@ -98,6 +108,49 @@ function paintShip(pixel,side,selected=false){
   }
   pixel(11,1,6,2,stripe);pixel(0,13,3,1,ink);pixel(2,14,2,1,ink);
   pixel(1,19,18,1,selected?'#ffe34c':'#bce5db')
+}
+// Side-on miniature shared by the map and the roster. The coat follows the
+// atlas color key. Each pair of diagonal legs moves together at a trot.
+function paintRider(pixel,side,selected=false,stride=0){
+  const ink='#2d202b',coat=side?'#c83827':'#285aca',body='#a45c35',light='#db9154';
+  const step=round(stride),bob=round(abs(stride));
+  const block=(x,y,w,h,c)=>pixel(x,y-bob,w,h,c);
+  pixel(2,18,15,1,selected?'#ffe252':'#3e302a99');
+  for(const [x,d] of [[4,-1],[6,1],[12,1],[14,-1]]){
+    pixel(x,14-bob,2,3+bob,ink);
+    pixel(x+d*step,16,2,2,ink);
+    pixel(x+d*step,17,2,1,'#734331')
+  }
+  block(1,11,3,4,ink);block(0,13,2,4,ink);
+  block(3,9,11,7,ink);block(2,10,14,5,ink);
+  block(3,11,12,3,body);block(4,10,10,1,light);block(4,14,10,1,'#773c2a');
+  block(12,7,5,5,ink);block(13,5,4,4,ink);block(14,4,1,2,ink);block(16,4,1,2,ink);
+  block(16,7,3,4,ink);block(18,8,2,3,ink);
+  block(13,8,3,5,body);block(14,6,2,3,light);block(16,8,2,2,body);
+  block(15,7,1,1,ink);block(17,8,1,2,'#f6cf7c');
+  block(5,9,7,4,ink);block(6,10,5,2,coat);block(6,12,5,1,'#f5c66c');
+  block(6,2,5,8,ink);block(7,2,3,3,'#ffbd7e');block(6,5,4,1,'#f6e7c6');
+  block(6,6,4,3,coat);block(9,7,4,1,ink);block(9,7,2,1,coat);block(12,7,1,1,'#ffe0a0');
+  block(8,9,3,1,'#f6e7c6');block(9,10,2,4,ink);block(10,13,2,1,ink);
+  block(6,1,5,2,ink);block(5,2,7,1,ink);block(6,1,1,1,'#ffcf60')
+}
+// Use the most recent moving leg so a pause, a seek or a turn of the map
+// keeps the same bearing. Stationary units have no recorded bearing.
+function riderDirection(battle,step,id,t){
+  for(let i=step;i>=0;i--){
+    const path=battle.story[i].paths[id];
+    if(!path)continue;
+    for(let j=path.length-1;j>0;j--){
+      const [at,x,z]=path[j-1],[,u,v]=path[j];
+      if(i===step&&at>t||u===x&&v===z)continue;
+      return [u-x,v-z]
+    }
+  }
+}
+// Keep crowded anchorages legible, including fleets of individually selectable ships.
+function shipScale(scale,figure,actors){
+  const k=clamp(scale*.295*figure.scale,.42,3.5);
+  return figure.squadron||actors.shipCount>10?max(.51,k*1.13):max(.7,k*1.7)
 }
 function drawActors(ctx,base,cam,actors,time,active,hover,showTroops,showEffects,child=-1){
   const {w,h,depth}=base,S=cam.scale;
@@ -111,11 +164,21 @@ function drawActors(ctx,base,cam,actors,time,active,hover,showTroops,showEffects
       if(!f.visible)continue;
       let selected=(hover||active)===id&&(child===-1||child===f.sub);
       if(active&&!selected)ctx.globalAlpha=.46;
-      if(icon==='ship'){
+      if(icon==='rider'){
+        const bearing=f.direction?f.direction[0]*cam.c+f.direction[1]*cam.s:0;
+        const left=abs(bearing)<.01?!!f.side:bearing<0;
+        const trot=f.walking&&showEffects?sin(time*12+seed*6):0;
+        k=max(.58,k);
+        f.screen=[u,y-8*k];
+        paintRider((a,b,c,d,color)=>rect(u+(left?10-a-c:a-10)*k,y+(b-18)*k,c*k,d*k,color),f.side,selected,trot);
+        ctx.globalAlpha=1;
+        continue
+      }
+      if(BattleKit.isVessel(icon)){
         // Match the pixel miniature in the roster. Pennants indicate the atlas side.
-        k=max(.7,k*1.7);
+        k=shipScale(S,f,actors);
         f.screen=[u,y-7*k];
-        paintShip((a,b,c,d,color)=>rect(u+(a-10)*k,y+(b-19)*k,c*k,d*k,color),f.side,selected);
+        paintShip((a,b,c,d,color)=>rect(u+(a-10)*k,y+(b-19)*k,c*k,d*k,color),f.side,selected,icon);
         ctx.globalAlpha=1;
         continue
       }
@@ -166,26 +229,31 @@ function drawActors(ctx,base,cam,actors,time,active,hover,showTroops,showEffects
 function fieldActors(W,step,battle,t=1){
  const figures=[],flags=[],guns=[],clouds=[...W.smoke],r=randomSource(20);
  const scene=battle.story[step],points=new Map();
+ let shipCount=0;
  for(const [side,army] of battle.sides.entries())for(let u of army.units){
    const pos=positionAt(W,battle,step,u,t);if(!pos)continue;
    const [x,z,h]=pos,path=scene.paths[u.id];
    points.set(u.id,{side,x,z,h});
-   const walking=path&&t>=path[0][0]&&t<path.at(-1)[0];
+   const walking=path?.some(([at,x,z],i)=>i>0&&t>=path[i-1][0]&&t<at&&
+     (x!==path[i-1][1]||z!==path[i-1][2]));
    const scatter=scene.scatter?.[0]===u.id,trim=scene.trim?.[0]===u.id;
    const parts=u.children||[['','',0,0]];
+   const vessel=BattleKit.isVessel(u.icon),rider=u.icon==='rider';
+   const direction=rider?riderDirection(battle,step,u.id,t):undefined;
+   if(vessel)shipCount+=parts.length;
    for(let [sub,[,,i,j]] of parts.entries()){
      for(let row=0;row<u.rows;row++)for(let col=0;col<u.columns;col++){
        if(trim&&sub===scene.trim[1]&&col>=scene.trim[2])continue;
-       let X=x+i+(row-(u.rows-1)*.5)*2.2,Z=z+j+(col-(u.columns-1)*.5)*1.99;
+       let X=x+i+(row-(u.rows-1)*.5)*(rider?4.5:2.2),Z=z+j+(col-(u.columns-1)*.5)*(rider?3:1.99);
        if(scatter){
          const [a,b]=u.pos[step];
          if(sub===scene.scatter[1]){X-=x-a;Z-=z-b}
          else {X+=(x-a)*.66*(r()-.5);Z+=(x-a)*.7*(r()-.5)}
        }
-       figures.push({x:X,z:Z,h:W.terrain(X,Z)+.27+(h-W.terrain(x,z)),seed:r(),side,icon:u.icon,id:u.id,scale:.73,sub,walking})
+       figures.push({x:X,z:Z,h:W.terrain(X,Z)+.27+(h-W.terrain(x,z)),seed:r(),side,icon:u.icon,id:u.id,scale:.73,sub,walking,direction,squadron:vessel&&parts.length>1})
      }
    }
-   if(army.flag!=='none'&&u.icon!=='ship')flags.push({x,z,h,style:army.flag,size:.83});
+   if(army.flag!=='none'&&!vessel&&u.icon!=='citizen')flags.push({x,z,h,style:army.flag,size:.83});
  }
  for(const [x,z] of scene.smoke||[])clouds.push({x,z,h:W.terrain(x,z)+2,big:true});
  const quiet=scene.lull&&t>scene.lull[0]&&t<scene.lull[1];
@@ -208,5 +276,5 @@ function fieldActors(W,step,battle,t=1){
      }
    }
  }
- return {figures,flags,clouds,guns,blast:scene.blast?[...scene.blast,W.terrain(...scene.blast)+1]:null,weather:scene.mist??0}
+ return {figures,flags,clouds,guns,shipCount,blast:scene.blast?[...scene.blast,W.terrain(...scene.blast)+1]:null,weather:scene.mist??0}
 }

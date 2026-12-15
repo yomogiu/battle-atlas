@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "id": "dogger-bank",
+  "name": "Dogger Bank · Two Baltic convoys",
+  "campaign": "American Revolution",
+  "theater": "European waters",
+  "start": "1781-08-05",
+  "date": "5 August 1781",
+  "place": "Dogger Bank, North Sea",
+  "overview": [
+    "Why did seven ships on each side come to blows so far from America? The Fourth Anglo-Dutch War, which began in December 1780, extended the struggle over trade and supplies into the North Sea. The Baltic trade mattered to Britain’s shipyards.",
+    "Both admirals could point to a convoy saved. Only the British merchant ships completed their voyage. Compare the choices made by the two commanders at first light."
+  ],
+  "review": "Mahan places Parker fourth and Zoutman fifth, accounting for the uneven alignment. Check the effect of the reported switch between Dolphin and Bienfaisant. Mahan and the article text give 339 British wounded. The short summary appears to drop a digit. Holland sank after the fleets parted, with the date varying by account.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XI, Doggersbank. Convoy directions, fourth and fifth positions, separation of the leading ships, Parker’s report and losses."
+    ],
+    [
+      "Wikipedia · Battle of Dogger Bank (1781)",
+      "https://en.wikipedia.org/wiki/Battle_of_Dogger_Bank_(1781)",
+      "Both list seven in line. The named ships, officers and separate escorts follow the order of battle. The frigate Argo is counted in the Dutch line."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "Opposing convoy routes and disposition of the flagships. Fourth and fifth place explain the unequal match of the ships ahead and astern."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810805,
+    "sea": true,
+    "islands": []
+  },
+  "places": {
+    "Dogger Bank": [
+      0,
+      0
+    ],
+    "The flagships": [
+      -17,
+      0
+    ],
+    "Detached ships": [
+      33,
+      19
+    ],
+    "Buffalo": [
+      10,
+      2
+    ],
+    "Toward Texel": [
+      40,
+      26
+    ]
+  },
+  "sides": [
+    {
+      "name": "Johan Arnold Zoutman",
+      "label": "Dutch",
+      "units": [
+        {
+          "id": "kin",
+          "name": "Van Kinsbergen · Leading pair",
+          "short": "Van Kinsbergen",
+          "kind": "Dutch van",
+          "note": "Commodore Jan Hendrik van Kinsbergen commanded the larger of these two ships. The leading pair became separated during the action.",
+          "at": [
+            -20,
+            19
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Erfprins",
+              "A. Braak",
+              -4.0,
+              0.0
+            ],
+            [
+              "Admiraal Generaal",
+              "J. H. van Kinsbergen",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "South of The flagships"
+        },
+        {
+          "id": "ben",
+          "name": "Bentinck · Middle pair",
+          "short": "Bentinck",
+          "kind": "Dutch ships in line",
+          "note": "Jan Bentinck of Batavier was mortally wounded. The frigate Argo took a place among the larger ships.",
+          "at": [
+            -35,
+            9
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Argo",
+              "A. C. Staering",
+              -4.0,
+              0.0
+            ],
+            [
+              "Batavier",
+              "Jan Bentinck",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "Southwest of The flagships"
+        },
+        {
+          "id": "zou",
+          "name": "Zoutman · Fifth and sixth",
+          "short": "Zoutman",
+          "kind": "Dutch flagship group",
+          "note": "Rear Admiral Zoutman’s flag was in Admiraal de Ruijter. His was the fifth ship in a line of seven.",
+          "at": [
+            -49,
+            -1
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Admiraal de Ruijter",
+              "Staringh",
+              -4.0,
+              0.0
+            ],
+            [
+              "Admiraal Piet Hein",
+              "W. van Braam",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "West of The flagships"
+        },
+        {
+          "id": "hol",
+          "name": "Holland · S. Dedel",
+          "short": "Holland",
+          "kind": "Dutch rear",
+          "note": "The last ship in the published order. The crew abandoned Holland after the engagement.",
+          "at": [
+            -58,
+            -10
+          ],
+          "icon": "ship",
+          "location": "West of The flagships"
+        },
+        {
+          "id": "tex",
+          "name": "Texel merchants · Baltic bound",
+          "short": "Texel merchants",
+          "kind": "Dutch convoy with escorts",
+          "note": "Roughly seventy merchant ships are represented by their escort group. The Dutch Dolfijn was a separate vessel from Parker’s Dolphin.",
+          "at": [
+            -39,
+            35
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Medemblik",
+              "Van Rijneveld",
+              -12.0,
+              0.0
+            ],
+            [
+              "Venus",
+              "Van Regteren",
+              -4.0,
+              0.0
+            ],
+            [
+              "Spion",
+              "Stutzer",
+              4.0,
+              0.0
+            ],
+            [
+              "Zwaluw",
+              "Butger",
+              12.0,
+              0.0
+            ]
+          ],
+          "location": "Southwest of The flagships",
+          "separate": true
+        }
+      ],
+      "vessels": 7
+    },
+    {
+      "name": "Sir Hyde Parker",
+      "label": "British",
+      "units": [
+        {
+          "id": "fer",
+          "name": "Berwick · Two leading ships",
+          "short": "Berwick",
+          "kind": "British van",
+          "note": "John Ferguson led, followed in the published order by William Blair in the much smaller Dolphin.",
+          "at": [
+            53,
+            -11
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Berwick",
+              "John Ferguson",
+              -4.0,
+              0.0
+            ],
+            [
+              "Dolphin",
+              "William Blair",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Detached ships"
+        },
+        {
+          "id": "par",
+          "name": "Parker · Third and fourth",
+          "short": "Parker",
+          "kind": "British center",
+          "note": "Vice Admiral Sir Hyde Parker flew his flag aboard Fortitude. Buffalo was immediately ahead of him.",
+          "at": [
+            34,
+            -18
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Buffalo",
+              "William Truscott",
+              -4.0,
+              0.0
+            ],
+            [
+              "Fortitude",
+              "George Robertson",
+              4.0,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Buffalo"
+        },
+        {
+          "id": "pre",
+          "name": "Princess Amelia · Following ships",
+          "short": "Princess Amelia",
+          "kind": "British rear",
+          "note": "John Macartney was killed. Bienfaisant at the tail of the line initially had no opposite number.",
+          "at": [
+            13,
+            -26
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Princess Amelia",
+              "John Macartney",
+              -8.0,
+              0.0
+            ],
+            [
+              "Preston",
+              "Alexander Graeme",
+              0.0,
+              0.0
+            ],
+            [
+              "Bienfaisant",
+              "Richard Brathwaite",
+              8.0,
+              0.0
+            ]
+          ],
+          "location": "North of Buffalo"
+        },
+        {
+          "id": "mer",
+          "name": "Baltic merchants · Homeward bound",
+          "short": "Baltic merchants",
+          "kind": "British convoy with escorts",
+          "note": "The ships shown are examples of the escorts detached with the merchant vessels. Other frigates stayed with Parker.",
+          "at": [
+            -9,
+            -35
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Iphigenia",
+              "Charles Hope",
+              -12.0,
+              0.0
+            ],
+            [
+              "Tartar",
+              "Robert Sutton",
+              -4.0,
+              0.0
+            ],
+            [
+              "Cabot",
+              "Henry Cromwell",
+              4.0,
+              0.0
+            ],
+            [
+              "Alert",
+              "James Vashon",
+              12.0,
+              0.0
+            ]
+          ],
+          "location": "North of The flagships",
+          "separate": true
+        }
+      ],
+      "vessels": 7
+    }
+  ],
+  "scenes": [
+    {
+      "time": "4 am",
+      "title": "Two courses intersect",
+      "focus": "Dogger Bank",
+      "caption": "Parker sees a Dutch convoy to the southwest. He sends his own merchant vessels west toward England. Zoutman draws his escort out from among the merchantmen.",
+      "why": "Parker can now move independently. Zoutman keeps his merchants on the sheltered side of his line.",
+      "watch": {
+        "mer": "Departs for England",
+        "zou": "Assembles the escort"
+      },
+      "move": {
+        "mer": [
+          -48,
+          -33
+        ],
+        "kin": [
+          4,
+          20
+        ],
+        "ben": [
+          -14,
+          11
+        ],
+        "zou": [
+          -32,
+          2
+        ],
+        "hol": [
+          -46,
+          -5
+        ],
+        "tex": [
+          -20,
+          30
+        ],
+        "fer": [
+          40,
+          -7
+        ],
+        "par": [
+          21,
+          -17
+        ],
+        "pre": [
+          0,
+          -27
+        ]
+      },
+      "locations": {
+        "mer": "Northwest of The flagships",
+        "kin": "South of Buffalo",
+        "ben": "South of The flagships",
+        "zou": "West of The flagships",
+        "hol": "West of The flagships",
+        "tex": "South of The flagships",
+        "fer": "North of Detached ships",
+        "par": "Northeast of Buffalo",
+        "pre": "North of Dogger Bank"
+      }
+    },
+    {
+      "time": "6–8 am",
+      "title": "The flags meet off center",
+      "focus": "The flagships",
+      "caption": "Zoutman waits on a southeasterly heading. Parker closes from the northeast. The fourth ship in his line comes alongside the fifth Dutch ship.",
+      "why": "When Fortitude draws up opposite Admiraal de Ruijter, there are three British ships ahead of Parker and four Dutch ahead of Zoutman.",
+      "watch": {
+        "par": "Meets Zoutman",
+        "pre": "Overlaps the Dutch rear"
+      },
+      "exit": [
+        "mer"
+      ],
+      "move": {
+        "kin": [
+          23,
+          21
+        ],
+        "ben": [
+          4,
+          12
+        ],
+        "zou": [
+          -15,
+          3
+        ],
+        "hol": [
+          -29,
+          -4
+        ],
+        "fer": [
+          20,
+          7
+        ],
+        "par": [
+          -3,
+          -7
+        ],
+        "pre": [
+          -26,
+          -17
+        ],
+        "tex": [
+          2,
+          33
+        ]
+      },
+      "locations": {
+        "kin": "West of Detached ships",
+        "ben": "Southwest of Buffalo",
+        "zou": "The flagships",
+        "hol": "West of The flagships",
+        "fer": "Southeast of Buffalo",
+        "par": "Northwest of Dogger Bank",
+        "pre": "Northwest of The flagships",
+        "tex": "South of Buffalo"
+      }
+    },
+    {
+      "time": "Midmorning",
+      "title": "The leading ships draw away",
+      "focus": "Detached ships",
+      "caption": "The first two vessels of each squadron fall away from the rest. Farther back the Dutch merchants turn for the Texel.",
+      "why": "The Dutch still have their cargoes. Their outward voyage has ended, though neither battle line has given way.",
+      "watch": {
+        "kin": "Falls away with Berwick",
+        "tex": "Turns back"
+      },
+      "move": {
+        "kin": [
+          38,
+          28
+        ],
+        "fer": [
+          39,
+          15
+        ],
+        "ben": [
+          8,
+          11
+        ],
+        "par": [
+          2,
+          -3
+        ],
+        "zou": [
+          -11,
+          3
+        ],
+        "hol": [
+          -24,
+          -4
+        ],
+        "pre": [
+          -21,
+          -16
+        ],
+        "tex": [
+          26,
+          38
+        ]
+      },
+      "locations": {
+        "kin": "Toward Texel",
+        "fer": "Northeast of Detached ships",
+        "ben": "South of Buffalo",
+        "par": "Dogger Bank",
+        "zou": "Southeast of The flagships",
+        "hol": "Northwest of The flagships",
+        "pre": "North of The flagships",
+        "tex": "Southwest of Toward Texel"
+      }
+    },
+    {
+      "time": "11–11.35 am",
+      "title": "Parker cannot form again",
+      "focus": "Buffalo",
+      "caption": "Parker passes between Buffalo and the Dutch. His rear follows. The British try to assemble a fresh line, but several ships can no longer hold their places.",
+      "why": "The two fleets remain in sight after the fighting ends. Neither is fit for a pursuit.",
+      "watch": {
+        "par": "Fails to restore the line",
+        "hol": "Drops behind"
+      },
+      "paths": {
+        "fer": [
+          [
+            0.0,
+            39,
+            15
+          ],
+          [
+            0.47,
+            50,
+            4
+          ],
+          [
+            0.93,
+            43,
+            -9
+          ]
+        ],
+        "par": [
+          [
+            0.0,
+            2,
+            -3
+          ],
+          [
+            0.47,
+            12,
+            0
+          ],
+          [
+            0.93,
+            25,
+            -9
+          ]
+        ]
+      },
+      "move": {
+        "pre": [
+          2,
+          -11
+        ],
+        "kin": [
+          47,
+          19
+        ],
+        "ben": [
+          20,
+          13
+        ],
+        "zou": [
+          2,
+          4
+        ],
+        "hol": [
+          -16,
+          0
+        ],
+        "tex": [
+          53,
+          37
+        ]
+      },
+      "locations": {
+        "pre": "North of Dogger Bank",
+        "kin": "Northeast of Toward Texel",
+        "ben": "Northwest of Detached ships",
+        "zou": "Dogger Bank",
+        "hol": "The flagships",
+        "tex": "Southeast of Toward Texel",
+        "fer": "North of Detached ships",
+        "par": "Northeast of Buffalo"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "One voyage completed",
+      "focus": "Toward Texel",
+      "caption": "Parker returns to England. Zoutman takes his ships home. Holland goes down after her crew leaves, and the British frigate Belle Poule finds her colors.",
+      "why": "Both countries celebrate their sailors. The different fates of the convoys explain why historians distinguish the close engagement from its commercial result.",
+      "watch": {
+        "zou": "Returns to the Dutch coast",
+        "par": "Heads home"
+      },
+      "exit": [
+        "hol",
+        "tex"
+      ],
+      "move": {
+        "fer": [
+          -22,
+          -27
+        ],
+        "par": [
+          -38,
+          -17
+        ],
+        "pre": [
+          -54,
+          -8
+        ],
+        "kin": [
+          58,
+          33
+        ],
+        "ben": [
+          42,
+          25
+        ],
+        "zou": [
+          27,
+          18
+        ]
+      },
+      "locations": {
+        "fer": "North of The flagships",
+        "par": "Northwest of The flagships",
+        "pre": "West of The flagships",
+        "kin": "East of Toward Texel",
+        "ben": "Toward Texel",
+        "zou": "West of Detached ships"
+      }
+    }
+  ],
+  "fleetAt": "Ships in the two lines, excluding detached convoy escorts",
+  "related": [
+    "flamborough-head",
+    "sint-eustatius",
+    "sombrero",
+    "porto-praya",
+    "cape-spartel"
+  ],
+  "fitScenes": true
+}

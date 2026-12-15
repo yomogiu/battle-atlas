@@ -1,0 +1,987 @@
+{
+  "version": 1,
+  "id": "newtown",
+  "name": "Newtown · The Sullivan expedition",
+  "campaign": "American Revolution",
+  "theater": "Susquehanna and Mohawk",
+  "start": "1779-08-29",
+  "date": "29 August 1779",
+  "place": "Near Elmira, NY",
+  "overview": [
+    "George Washington ordered John Sullivan to destroy settlements and crops in Haudenosaunee country. James Clinton brought a brigade down the Susquehanna from Otsego Lake to join him at Tioga. The army advanced west along the Chemung River.",
+    "At Newtown, Seneca, Cayuga, Mohawk, Munsee and Loyalist parties made a stand. After the battle American troops destroyed dozens of towns and food stores. Families sought shelter near Fort Niagara before a severe winter. The expedition had a devastating civilian cost and did not end the frontier war."
+  ],
+  "review": "The Trust’s force comparison is used here. Stone reports much higher estimates in contemporary accounts. The Trust dates the junction August 25, Stone and the campaign article August 22. The Trust names Walter Butler in its comparison, other accounts give John overall command. Check their division of responsibility, artillery counts, reported losses and later deaths from wounds.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "W. L. Stone · Life of Joseph Brant, II",
+      "https://www.gutenberg.org/ebooks/53353",
+      "Campaign against the Seneca, opening chapter. Orders and brigade assignments, junction on August 22, Parr’s discovery, Poor’s climb and conflicting force estimates."
+    ],
+    [
+      "Wikipedia · Battle of Newtown",
+      "https://en.wikipedia.org/wiki/Battle_of_Newtown",
+      "Terrain, approximate force, participating nations, Ogden’s detachment and the action against the 2nd New Hampshire. The larger campaign article separates reports made at different dates."
+    ],
+    [
+      "Wikipedia · Sullivan Expedition",
+      "https://en.wikipedia.org/wiki/Sullivan_Expedition",
+      "The 8th Foot detachment, Clinton’s arrival at Tioga, the wider destruction and the winter aftermath."
+    ],
+    [
+      "American Battlefield Trust · Newtown · The Sullivan expedition",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/newtown",
+      "Strength comparison, movement through the marsh, Ogden’s regiment, three regiments supporting Reid, and displacement to Fort Niagara."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17790829,
+    "hills": [
+      [
+        -19,
+        -11,
+        29,
+        17,
+        7
+      ],
+      [
+        -5,
+        -29,
+        19,
+        9,
+        5
+      ],
+      [
+        10,
+        0,
+        8,
+        5,
+        2
+      ]
+    ],
+    "woods": [
+      [
+        -25,
+        -10,
+        23,
+        11,
+        30
+      ],
+      [
+        0,
+        -21,
+        12,
+        8,
+        22
+      ],
+      [
+        25,
+        -14,
+        13,
+        11,
+        15
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.5,
+          -48.8
+        ],
+        [
+          -26,
+          5
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          148.3,
+          46.8
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        9,
+        [
+          -148.6,
+          -18.4
+        ],
+        [
+          -54,
+          12
+        ],
+        [
+          -24,
+          24
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          42,
+          38
+        ],
+        [
+          148.6,
+          58.6
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -56,
+        -10,
+        3
+      ]
+    ],
+    "walls": [
+      [
+        -30,
+        2,
+        -13,
+        3
+      ],
+      [
+        -13,
+        3,
+        -6,
+        -4
+      ],
+      [
+        -6,
+        -4,
+        -7,
+        -12
+      ]
+    ]
+  },
+  "places": {
+    "Chemung River": [
+      0,
+      29
+    ],
+    "River road": [
+      22,
+      16
+    ],
+    "Occupied hillside": [
+      -12,
+      -1
+    ],
+    "Hoffman Hollow": [
+      22,
+      -12
+    ],
+    "The ridge": [
+      0,
+      -19
+    ],
+    "Reid’s position": [
+      3,
+      -14
+    ],
+    "Toward Newtown": [
+      -50,
+      -8
+    ]
+  },
+  "sides": [
+    {
+      "name": "John Sullivan’s expedition",
+      "label": "American",
+      "units": [
+        {
+          "id": "sul",
+          "name": "Sullivan · Expedition command",
+          "short": "Sullivan",
+          "kind": "Continental headquarters",
+          "note": "Major General John Sullivan led the combined expedition from Tioga. His original assignment, the army at the junction and the number here are different counts.",
+          "at": [
+            48,
+            17
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of River road"
+        },
+        {
+          "id": "par",
+          "name": "Parr · Three companies",
+          "short": "Parr",
+          "kind": "Advance riflemen",
+          "note": "Major James Parr commanded men who had served with Daniel Morgan’s rifle corps. They discovered the occupied hillside and sent word back.",
+          "at": [
+            3,
+            8
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Occupied hillside"
+        },
+        {
+          "id": "han",
+          "name": "Hand · Light brigade",
+          "short": "Hand",
+          "kind": "Advance brigade",
+          "note": "Brigadier General Edward Hand brought his light troops up behind Parr. Detached companies along the Susquehanna were assigned to this brigade.",
+          "at": [
+            19,
+            10
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Light infantry",
+              "Advance brigade",
+              -4.2,
+              0.0
+            ],
+            [
+              "Detached Continental troops",
+              "Advance brigade",
+              0.0,
+              0.0
+            ],
+            [
+              "Pennsylvania independent companies",
+              "Advance brigade",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "Northwest of River road"
+        },
+        {
+          "id": "pro",
+          "name": "Proctor · Artillery",
+          "short": "Proctor",
+          "kind": "Continental artillery",
+          "note": "Colonel Thomas Proctor came forward with the main body. The Trust counts ten pieces and the battle article nine. Their movement on the chart indicates the reported rise.",
+          "at": [
+            28,
+            18
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of River road"
+        },
+        {
+          "id": "max",
+          "name": "Maxwell · New Jersey brigade",
+          "short": "Maxwell",
+          "kind": "Continental reserve",
+          "note": "Brigadier General William Maxwell kept the bulk of his brigade back. Matthias Ogden’s 1st New Jersey is shown separately.",
+          "at": [
+            44,
+            27
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "2nd New Jersey",
+              "Continental reserve",
+              -4.2,
+              0.0
+            ],
+            [
+              "3rd New Jersey",
+              "Continental reserve",
+              0.0,
+              0.0
+            ],
+            [
+              "Other New Jersey detachments",
+              "Continental reserve",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "Southeast of River road"
+        },
+        {
+          "id": "ogd",
+          "name": "Ogden · 1st New Jersey",
+          "short": "Ogden",
+          "kind": "Detached regiment",
+          "note": "Colonel Matthias Ogden took the river road from Maxwell’s brigade.",
+          "at": [
+            24,
+            24
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of River road"
+        },
+        {
+          "id": "poo",
+          "name": "Poor · New Hampshire brigade",
+          "short": "Poor",
+          "kind": "Continental brigade",
+          "note": "Brigadier General Enoch Poor led the climb through Hoffman Hollow. His 2nd and 3rd New Hampshire regiments are shown separately.",
+          "at": [
+            43,
+            2
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "1st New Hampshire",
+              "Continental brigade",
+              -2.1,
+              0.0
+            ],
+            [
+              "2nd New York",
+              "Philip Van Cortlandt’s regiment",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Northeast of River road"
+        },
+        {
+          "id": "rei",
+          "name": "Reid · 2nd New Hampshire",
+          "short": "Reid",
+          "kind": "Continental infantry",
+          "note": "Lieutenant Colonel George Reid’s men had an especially steep ascent at the left of Poor’s formation.",
+          "at": [
+            33,
+            6
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of River road"
+        },
+        {
+          "id": "dea",
+          "name": "Dearborn · 3rd New Hampshire",
+          "short": "Dearborn",
+          "kind": "Continental infantry",
+          "note": "Lieutenant Colonel Henry Dearborn turned his men back to support Reid. Captain James Norris recorded the losses.",
+          "at": [
+            53,
+            10
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of River road"
+        },
+        {
+          "id": "cli",
+          "name": "James Clinton · New York brigade",
+          "short": "James Clinton",
+          "kind": "Continental brigade",
+          "note": "Brigadier General James Clinton brought troops from the Mohawk by way of Otsego Lake. The Trust identifies the 3rd and 5th New York in support of Reid.",
+          "at": [
+            58,
+            24
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "3rd New York",
+              "Peter Gansevoort’s regiment",
+              -4.2,
+              0.0
+            ],
+            [
+              "5th New York",
+              "Continental brigade",
+              0.0,
+              0.0
+            ],
+            [
+              "Other brigade detachments",
+              "Continental brigade",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "East of River road"
+        }
+      ],
+      "people": 3200,
+      "estimate": true
+    },
+    {
+      "name": "Rangers and allied communities",
+      "label": "Loyalists and allies",
+      "units": [
+        {
+          "id": "but",
+          "name": "John and Walter Butler · Rangers",
+          "short": "John and Walter Butler",
+          "kind": "Loyalist provincials",
+          "note": "John Butler headed the Rangers. Walter Butler is also named in accounts of the battle. Five companies were associated with this expedition. A small regular detachment is reported as well.",
+          "at": [
+            -16,
+            1
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Butler’s Rangers",
+              "John Butler",
+              -4.2,
+              0.0
+            ],
+            [
+              "Ranger companies",
+              "Walter Butler",
+              0.0,
+              0.0
+            ],
+            [
+              "8th Foot detachment",
+              "Reported",
+              4.2,
+              0.0
+            ]
+          ],
+          "location": "Occupied hillside"
+        },
+        {
+          "id": "bra",
+          "name": "Joseph Brant · Volunteers",
+          "short": "Joseph Brant",
+          "kind": "Mohawk and Loyalist volunteers",
+          "note": "Joseph Brant and his party came into contact with the New Hampshire troops on the slope. The chart follows his reported role in the counterattack.",
+          "at": [
+            -4,
+            -9
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Reid’s position"
+        },
+        {
+          "id": "sen",
+          "name": "Sayenqueraghta and Cornplanter · Seneca",
+          "short": "Sayenqueraghta and Cornplanter",
+          "kind": "Seneca warriors",
+          "note": "Accounts attribute the decision to stand here in part to Seneca leaders. They did not automatically follow a British officer’s wishes.",
+          "at": [
+            -20,
+            -12
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Sayenqueraghta",
+              "Seneca warriors",
+              -2.1,
+              0.0
+            ],
+            [
+              "Cornplanter",
+              "Seneca warriors",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Northwest of Occupied hillside"
+        },
+        {
+          "id": "cay",
+          "name": "Fish Carrier · Cayuga",
+          "short": "Fish Carrier",
+          "kind": "Cayuga warriors",
+          "note": "Fish Carrier is named in the published order. The group’s station relative to the Rangers is uncertain.",
+          "at": [
+            -33,
+            -6
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Toward Newtown"
+        },
+        {
+          "id": "mun",
+          "name": "Munsee · Delaware contingent",
+          "short": "Munsee",
+          "kind": "Munsee defenders",
+          "note": "The nearby Delaware communities and their fields lay directly in the expedition’s path. The party is distinct from the Seneca and Cayuga groups.",
+          "at": [
+            -31,
+            5
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Occupied hillside"
+        }
+      ],
+      "people": 600,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "26–29 Aug",
+      "title": "Up the Chemung",
+      "focus": "River road",
+      "caption": "The army leaves Fort Sullivan and follows the river upstream. The advanced companies approach the foot of a tall, wooded hill southeast of Newtown.",
+      "why": "The ridge narrows the space between the river and the marshy hollow. Clinton’s brigade has joined the main force after a separate march from the north.",
+      "watch": {
+        "par": "Scouts ahead",
+        "cli": "Now with Sullivan"
+      },
+      "move": {
+        "par": [
+          -3,
+          7
+        ],
+        "han": [
+          11,
+          12
+        ],
+        "pro": [
+          22,
+          16
+        ],
+        "sul": [
+          31,
+          15
+        ],
+        "ogd": [
+          17,
+          22
+        ],
+        "max": [
+          38,
+          25
+        ],
+        "cli": [
+          48,
+          18
+        ]
+      },
+      "locations": {
+        "par": "Southeast of Occupied hillside",
+        "han": "West of River road",
+        "pro": "River road",
+        "sul": "East of River road",
+        "ogd": "Southwest of River road",
+        "max": "Southeast of River road",
+        "cli": "East of River road"
+      }
+    },
+    {
+      "time": "Late morning",
+      "title": "Parr reports a position",
+      "focus": "Occupied hillside",
+      "caption": "Parr’s men discover the line along the slope. Hand forms his light troops nearby and waits for the rest of Sullivan’s army to reach the ground.",
+      "why": "The defenders belong to several communities. Accounts place a debate about whether to stand here among their leaders before the battle.",
+      "watch": {
+        "par": "Sends word to Hand",
+        "han": "Waits for the main body"
+      },
+      "move": {
+        "han": [
+          2,
+          5
+        ],
+        "par": [
+          -6,
+          10
+        ],
+        "sul": [
+          17,
+          11
+        ],
+        "pro": [
+          10,
+          0
+        ],
+        "max": [
+          30,
+          21
+        ],
+        "rei": [
+          23,
+          5
+        ],
+        "poo": [
+          35,
+          -5
+        ],
+        "dea": [
+          45,
+          4
+        ],
+        "cli": [
+          55,
+          9
+        ]
+      },
+      "locations": {
+        "han": "Southeast of Occupied hillside",
+        "par": "Southeast of Occupied hillside",
+        "sul": "Northwest of River road",
+        "pro": "Southeast of Reid’s position",
+        "max": "Southeast of River road",
+        "rei": "North of River road",
+        "poo": "Southeast of Hoffman Hollow",
+        "dea": "Northeast of River road",
+        "cli": "East of River road"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Two very different routes",
+      "focus": "Hoffman Hollow",
+      "caption": "Ogden follows the river west. Poor and James Clinton head through Hoffman Hollow to the northeast side of the height. Maxwell remains near the road behind Hand.",
+      "why": "The river party can move along the valley floor. The other two brigades have a marsh and a steep climb ahead. Their watches tell little about progress on the ground.",
+      "watch": {
+        "ogd": "Follows the river",
+        "poo": "Slowed in the hollow"
+      },
+      "paths": {
+        "ogd": [
+          [
+            0.0,
+            17,
+            22
+          ],
+          [
+            0.47,
+            0,
+            19
+          ],
+          [
+            0.93,
+            -23,
+            14
+          ]
+        ],
+        "poo": [
+          [
+            0.0,
+            35,
+            -5
+          ],
+          [
+            0.47,
+            22,
+            -12
+          ],
+          [
+            0.93,
+            13,
+            -26
+          ]
+        ],
+        "rei": [
+          [
+            0.0,
+            23,
+            5
+          ],
+          [
+            0.47,
+            19,
+            -9
+          ],
+          [
+            0.93,
+            10,
+            -16
+          ]
+        ],
+        "dea": [
+          [
+            0.0,
+            45,
+            4
+          ],
+          [
+            0.47,
+            27,
+            -14
+          ],
+          [
+            0.93,
+            24,
+            -24
+          ]
+        ],
+        "cli": [
+          [
+            0.0,
+            55,
+            9
+          ],
+          [
+            0.47,
+            40,
+            -4
+          ],
+          [
+            0.93,
+            33,
+            -18
+          ]
+        ]
+      },
+      "move": {
+        "max": [
+          21,
+          21
+        ]
+      },
+      "locations": {
+        "max": "River road",
+        "ogd": "Southwest of Occupied hillside",
+        "poo": "Northeast of The ridge",
+        "rei": "East of Reid’s position",
+        "dea": "North of Hoffman Hollow",
+        "cli": "Northeast of Hoffman Hollow"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The climb takes longer",
+      "focus": "The ridge",
+      "caption": "Proctor and Hand begin the central action before the flanking brigades reach their intended positions. Reid’s 2nd New Hampshire falls behind on the steepest ground.",
+      "why": "Gaps remain on the ridge. The defenders can leave the main line while the New Hampshire troops are still coming up.",
+      "watch": {
+        "rei": "Falls behind",
+        "but": "Leaves the main position"
+      },
+      "move": {
+        "par": [
+          -11,
+          6
+        ],
+        "han": [
+          -6,
+          0
+        ],
+        "rei": [
+          4,
+          -12
+        ],
+        "poo": [
+          1,
+          -32
+        ],
+        "dea": [
+          10,
+          -30
+        ],
+        "cli": [
+          19,
+          -22
+        ],
+        "but": [
+          -25,
+          -5
+        ],
+        "sen": [
+          -26,
+          -16
+        ],
+        "cay": [
+          -41,
+          -13
+        ],
+        "mun": [
+          -43,
+          -1
+        ]
+      },
+      "locations": {
+        "par": "South of Occupied hillside",
+        "han": "East of Occupied hillside",
+        "rei": "Reid’s position",
+        "poo": "North of The ridge",
+        "dea": "Northeast of The ridge",
+        "cli": "North of Hoffman Hollow",
+        "but": "West of Occupied hillside",
+        "sen": "Northwest of Occupied hillside",
+        "cay": "Northeast of Toward Newtown",
+        "mun": "Southeast of Toward Newtown"
+      }
+    },
+    {
+      "time": "Countermove",
+      "title": "Dearborn turns back",
+      "focus": "Reid’s position",
+      "caption": "Brant’s party turns on Reid. Dearborn’s 3rd New Hampshire comes back down the slope. Two New York regiments also help Reid while most of the defenders withdraw.",
+      "why": "The most costly fighting for Sullivan’s army takes place away from the original line. Brant’s action gives others time to leave.",
+      "watch": {
+        "bra": "Meets the 2nd New Hampshire",
+        "dea": "Returns to help Reid"
+      },
+      "move": {
+        "bra": [
+          -3,
+          -17
+        ],
+        "rei": [
+          4,
+          -15
+        ],
+        "dea": [
+          8,
+          -21
+        ],
+        "cli": [
+          13,
+          -11
+        ],
+        "poo": [
+          -11,
+          -31
+        ],
+        "but": [
+          -39,
+          -14
+        ],
+        "cay": [
+          -53,
+          -23
+        ],
+        "mun": [
+          -52,
+          -7
+        ],
+        "sen": [
+          -41,
+          -24
+        ]
+      },
+      "locations": {
+        "bra": "The ridge",
+        "rei": "Reid’s position",
+        "dea": "East of The ridge",
+        "cli": "West of Hoffman Hollow",
+        "poo": "Northwest of The ridge",
+        "but": "Northeast of Toward Newtown",
+        "cay": "North of Toward Newtown",
+        "mun": "Toward Newtown",
+        "sen": "Northeast of Toward Newtown"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "Newtown and the march north",
+      "focus": "Toward Newtown",
+      "caption": "The defenders leave the heights. The Americans destroy nearby Delaware towns and food stores, then march north through the Finger Lakes. More than forty communities are destroyed during the wider campaign.",
+      "why": "The military victory opens the route into the towns. Thousands face displacement, shortages and dependence on relief. Raids on the frontier continue in later years.",
+      "watch": {
+        "sul": "Continues the campaign",
+        "bra": "Withdraws across the ridge"
+      },
+      "exit": [
+        "sen",
+        "cay",
+        "mun",
+        "but"
+      ],
+      "paths": {
+        "bra": [
+          [
+            0.0,
+            -3,
+            -17
+          ],
+          [
+            0.47,
+            -20,
+            -31
+          ],
+          [
+            0.93,
+            -50,
+            -39
+          ]
+        ]
+      },
+      "move": {
+        "han": [
+          -36,
+          -4
+        ],
+        "sul": [
+          -16,
+          -10
+        ],
+        "max": [
+          -10,
+          5
+        ],
+        "ogd": [
+          -43,
+          4
+        ],
+        "pro": [
+          -11,
+          0
+        ],
+        "rei": [
+          -9,
+          -19
+        ],
+        "dea": [
+          -21,
+          -22
+        ],
+        "cli": [
+          -2,
+          -14
+        ],
+        "poo": [
+          -32,
+          -30
+        ]
+      },
+      "locations": {
+        "han": "East of Toward Newtown",
+        "sul": "Northwest of Occupied hillside",
+        "max": "South of Occupied hillside",
+        "ogd": "Southeast of Toward Newtown",
+        "pro": "Occupied hillside",
+        "rei": "West of The ridge",
+        "dea": "West of The ridge",
+        "cli": "Reid’s position",
+        "poo": "Northeast of Toward Newtown",
+        "bra": "North of Toward Newtown"
+      }
+    }
+  ],
+  "strengthAt": "Trust estimate at Newtown, excluding forces left along the route",
+  "related": [
+    "wyoming-valley",
+    "cherry-valley",
+    "minisink",
+    "klocks-field"
+  ],
+  "fitScenes": true
+}

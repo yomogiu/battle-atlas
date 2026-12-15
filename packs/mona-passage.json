@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "id": "mona-passage",
+  "name": "Mona Passage · The late pursuit",
+  "campaign": "American Revolution",
+  "theater": "Caribbean",
+  "start": "1782-04-19",
+  "date": "19 April 1782",
+  "place": "Between Puerto Rico and Hispaniola",
+  "overview": [
+    "The main French survivors from the Saintes were making for Cap Français when Sir Samuel Hood took ten ships of the line west in pursuit. Two smaller French groups had already left the fleet before the battle of April 12.",
+    "This is a lesson in counting losses across a campaign. Caton and Jason appear in the earlier story, but neither was among the five French ships captured in the main action."
+  ],
+  "review": "Mahan and Wikipedia count two ships of the line and two smaller vessels as prizes. Hannay counts three prizes in all. The battle article describes a brief encounter with Astrée and credits Valiant with both larger ships. Check the separate captures, the earlier collision involving Jason and the composition of the light escort. The chart combines sightings over a wide area.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XII, pursuit after the Saintes. Hood’s orders on April 17, the west end of Puerto Rico, all four prizes and Hood’s report that the main fleet had escaped."
+    ],
+    [
+      "Wikipedia · Battle of the Mona Passage",
+      "https://en.wikipedia.org/wiki/Battle_of_the_Mona_Passage",
+      "Order of battle for the ten British ships, light vessels and five French names. Astrée escaped. Compare its account of Jason with that of Magnanime in the Saintes narrative."
+    ],
+    [
+      "Wikipedia · Battle of the Saintes",
+      "https://en.wikipedia.org/wiki/Battle_of_the_Saintes",
+      "Position of the absent ships on April 12, earlier movements of Magnanime and Zélé."
+    ],
+    [
+      "A. T. Mahan · Types of Naval Officers",
+      "https://www.gutenberg.org/ebooks/18314",
+      "Hood’s orders to go ahead with ten ships, his report to Rodney that the main French fleet had passed on the 18th and the distinction between two ships of the line and two smaller vessels."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "Conclusion of the battle of the Saintes. Hannay gives Hood permission to follow on 18 April and reports only three prizes the following day."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17820419,
+    "sea": true,
+    "islands": [
+      [
+        -78,
+        2,
+        48,
+        34
+      ],
+      [
+        77,
+        0,
+        47,
+        30
+      ]
+    ]
+  },
+  "places": {
+    "Mona Passage": [
+      0,
+      5
+    ],
+    "West of Puerto Rico": [
+      27,
+      -8
+    ],
+    "Northern channel": [
+      -6,
+      -22
+    ],
+    "Toward Cap Français": [
+      -42,
+      -36
+    ]
+  },
+  "sides": [
+    {
+      "name": "Sir Samuel Hood’s pursuit",
+      "label": "British",
+      "units": [
+        {
+          "id": "hoo",
+          "name": "Hood · Barfleur group",
+          "short": "Hood",
+          "kind": "British ships of the line",
+          "note": "Hood’s flag captain was John Knight. The grouping of ships around the flag is for display.",
+          "at": [
+            25,
+            33
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Barfleur",
+              "John Knight",
+              -12.0,
+              0.0
+            ],
+            [
+              "Alfred",
+              "Thomas Dumaresq",
+              -4.0,
+              0.0
+            ],
+            [
+              "Belliqueux",
+              "Andrew Sutherland",
+              4.0,
+              0.0
+            ],
+            [
+              "Monarch",
+              "Francis Reynolds",
+              12.0,
+              0.0
+            ]
+          ],
+          "location": "Southeast of Mona Passage"
+        },
+        {
+          "id": "lin",
+          "name": "Following ships · Other members of the ten",
+          "short": "Following ships",
+          "kind": "British ships of the line",
+          "note": "Ships that had fought at the Saintes now sailed west with Hood. The division is grouped without assigning a place in the chase.",
+          "at": [
+            0,
+            38
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Montagu",
+              "George Bowen",
+              -12.0,
+              0.0
+            ],
+            [
+              "Prince William",
+              "George Wilkinson",
+              -4.0,
+              0.0
+            ],
+            [
+              "Warrior",
+              "James Wallace",
+              4.0,
+              0.0
+            ],
+            [
+              "Yarmouth",
+              "Anthony Parrey",
+              12.0,
+              0.0
+            ]
+          ],
+          "location": "South of Mona Passage"
+        },
+        {
+          "id": "val",
+          "name": "Valiant · Samuel Goodall",
+          "short": "Valiant",
+          "kind": "British ship of the line",
+          "note": "The battle account credits Goodall with taking both of the larger French vessels.",
+          "at": [
+            14,
+            22
+          ],
+          "icon": "ship",
+          "location": "Southeast of Mona Passage"
+        },
+        {
+          "id": "mag",
+          "name": "Magnificent · Robert Linzee",
+          "short": "Magnificent",
+          "kind": "British ship of the line",
+          "note": "Linzee caught Aimable.",
+          "at": [
+            -7,
+            21
+          ],
+          "icon": "ship",
+          "location": "Southwest of Mona Passage"
+        },
+        {
+          "id": "cha",
+          "name": "Champion · Thomas West",
+          "short": "Champion",
+          "kind": "British escort",
+          "note": "The lighter Champion is associated with the unsuccessful attempt to keep Astrée. Alecto was also listed with Hood.",
+          "at": [
+            0,
+            9
+          ],
+          "icon": "ship",
+          "location": "Mona Passage",
+          "separate": true
+        }
+      ],
+      "vessels": 10
+    },
+    {
+      "name": "Detached ships from de Grasse",
+      "label": "French",
+      "units": [
+        {
+          "id": "cat",
+          "name": "Caton · Georges-François de Framond",
+          "short": "Caton",
+          "kind": "French ship of the line",
+          "note": "Damaged in the April 9 encounter with Hood. Framond would face a court martial after his capture.",
+          "at": [
+            -10,
+            -15
+          ],
+          "icon": "ship",
+          "location": "Southwest of Northern channel"
+        },
+        {
+          "id": "jas",
+          "name": "Jason · De la Marthonie",
+          "short": "Jason",
+          "kind": "French ship of the line",
+          "note": "Sent away before April 12. In British service Jason became Argonaut.",
+          "at": [
+            4,
+            -8
+          ],
+          "icon": "ship",
+          "location": "North of Mona Passage"
+        },
+        {
+          "id": "aim",
+          "name": "Aimable · De Suzannet",
+          "short": "Aimable",
+          "kind": "French frigate",
+          "note": "One of the two lighter vessels among the four prizes.",
+          "at": [
+            -22,
+            -19
+          ],
+          "icon": "ship",
+          "location": "West of Northern channel",
+          "separate": true
+        },
+        {
+          "id": "cer",
+          "name": "Cérès · De Paroy",
+          "short": "Cérès",
+          "kind": "French sloop",
+          "note": "The smaller craft also appears as Ceres. Her loss is confirmed by Mahan.",
+          "at": [
+            14,
+            -19
+          ],
+          "icon": "ship",
+          "location": "Northwest of West of Puerto Rico",
+          "separate": true
+        },
+        {
+          "id": "ast",
+          "name": "Astrée · Escaping escort",
+          "short": "Astrée",
+          "kind": "French frigate",
+          "note": "Identified with the earlier tow of Zélé. The list distinguishes her escape from the loss of Aimable.",
+          "at": [
+            0,
+            -26
+          ],
+          "icon": "ship",
+          "location": "Northeast of Northern channel",
+          "separate": true
+        }
+      ],
+      "vessels": 2
+    }
+  ],
+  "scenes": [
+    {
+      "time": "17–18 Apr",
+      "title": "Hood heads west",
+      "focus": "Mona Passage",
+      "caption": "Rodney sends Hood after the French. Their main body is already passing through the channel between Hispaniola and Puerto Rico. Detached ships remain behind.",
+      "why": "The French are trying to reach Cap Français on the northern coast of Saint-Domingue. The two largest ships here have already sustained damage.",
+      "watch": {
+        "hoo": "Takes up the pursuit",
+        "cat": "Falls behind"
+      },
+      "move": {
+        "hoo": [
+          17,
+          23
+        ],
+        "lin": [
+          -7,
+          30
+        ],
+        "val": [
+          5,
+          9
+        ],
+        "mag": [
+          -17,
+          13
+        ],
+        "cha": [
+          0,
+          0
+        ]
+      },
+      "locations": {
+        "hoo": "Southeast of Mona Passage",
+        "lin": "South of Mona Passage",
+        "val": "Southeast of Mona Passage",
+        "mag": "Southwest of Mona Passage",
+        "cha": "Mona Passage"
+      }
+    },
+    {
+      "time": "19 Apr",
+      "title": "A sighting at dawn",
+      "focus": "West of Puerto Rico",
+      "caption": "Hood sights the west end of Puerto Rico and soon afterward a small French group. He lets his ships chase independently.",
+      "why": "Ships of a fleet can travel at different speeds. The scattered groups from the earlier battle face a very uneven pursuit.",
+      "watch": {
+        "val": "Closes on Caton and Jason",
+        "mag": "Follows Aimable"
+      },
+      "move": {
+        "cat": [
+          -6,
+          -21
+        ],
+        "jas": [
+          6,
+          -18
+        ],
+        "aim": [
+          -24,
+          -24
+        ],
+        "cer": [
+          13,
+          -28
+        ],
+        "ast": [
+          -8,
+          -33
+        ],
+        "hoo": [
+          10,
+          8
+        ],
+        "lin": [
+          -8,
+          18
+        ],
+        "val": [
+          3,
+          -6
+        ],
+        "mag": [
+          -20,
+          -5
+        ],
+        "cha": [
+          -9,
+          -11
+        ]
+      },
+      "locations": {
+        "cat": "Northern channel",
+        "jas": "East of Northern channel",
+        "aim": "West of Northern channel",
+        "cer": "East of Northern channel",
+        "ast": "North of Northern channel",
+        "hoo": "East of Mona Passage",
+        "lin": "Southwest of Mona Passage",
+        "val": "North of Mona Passage",
+        "mag": "Southwest of Northern channel",
+        "cha": "South of Northern channel"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Four prizes and an escape",
+      "focus": "Northern channel",
+      "caption": "Valiant overtakes the two ships of the line. Magnificent captures Aimable and Cérès is taken too. Astrée escapes.",
+      "why": "Four vessels are lost, only two of them ships of the line. A count of all prizes would double the strength lost from the line.",
+      "watch": {
+        "val": "Takes the larger ships",
+        "ast": "Gets clear"
+      },
+      "move": {
+        "val": [
+          -3,
+          -13
+        ],
+        "mag": [
+          -21,
+          -17
+        ],
+        "cha": [
+          -16,
+          -28
+        ],
+        "ast": [
+          -34,
+          -37
+        ],
+        "hoo": [
+          11,
+          -7
+        ],
+        "lin": [
+          -10,
+          6
+        ]
+      },
+      "locations": {
+        "val": "South of Northern channel",
+        "mag": "West of Northern channel",
+        "cha": "Northwest of Northern channel",
+        "ast": "East of Toward Cap Français",
+        "hoo": "West of West of Puerto Rico",
+        "lin": "West of Mona Passage"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "The main fleet is gone",
+      "focus": "Toward Cap Français",
+      "caption": "Hood reports that the main French fleet had passed through shortly before him. He rejoins Rodney at Port Royal in Jamaica on April 29.",
+      "why": "Hood’s report also belongs to a dispute over the pursuit after the Saintes. He had argued for a quicker follow-up on April 12.",
+      "watch": {
+        "hoo": "Heads for Jamaica",
+        "cat": "Taken into British service"
+      },
+      "exit": [
+        "ast"
+      ],
+      "move": {
+        "hoo": [
+          -15,
+          3
+        ],
+        "lin": [
+          -18,
+          24
+        ],
+        "val": [
+          -19,
+          -10
+        ],
+        "mag": [
+          -35,
+          -27
+        ],
+        "cha": [
+          -47,
+          -33
+        ],
+        "cat": [
+          -27,
+          -16
+        ],
+        "jas": [
+          -15,
+          -22
+        ],
+        "aim": [
+          -42,
+          -25
+        ],
+        "cer": [
+          -6,
+          -12
+        ]
+      },
+      "locations": {
+        "hoo": "West of Mona Passage",
+        "lin": "Southwest of Mona Passage",
+        "val": "Southwest of Northern channel",
+        "mag": "Southeast of Toward Cap Français",
+        "cha": "Toward Cap Français",
+        "cat": "West of Northern channel",
+        "jas": "West of Northern channel",
+        "aim": "South of Toward Cap Français",
+        "cer": "South of Northern channel"
+      }
+    }
+  ],
+  "fleetAt": "Ships of the line, excluding frigates and other small vessels",
+  "related": [
+    "saintes",
+    "hudson-bay"
+  ],
+  "fitScenes": true
+}

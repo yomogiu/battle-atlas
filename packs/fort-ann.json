@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "id": "fort-ann",
+  "name": "Fort Ann",
+  "campaign": "American Revolution",
+  "theater": "Northern campaign",
+  "start": "1777-07-07",
+  "date": "7–8 July 1777",
+  "place": "Fort Ann, NY",
+  "overview": [
+    "The survivors of the lake convoy reached Fort Ann, also spelled Fort Anne. They were on the road south to Philip Schuyler at Fort Edward. The British regiment following them soon needed help of its own."
+  ],
+  "review": "The Trust emphasizes Captain James Gray and calls Hill a captain. Marshall, Lossing and the Wikipedia narrative put Colonel Pierse Long and Lieutenant Colonel John Hill in command on July 8. Did John Money arrive alone or with others? The role of Lorimier, listed in the infobox, needs confirmation.",
+  "accuracy": "The two militia movements follow Forbes’s general description. Neither his testimony nor the roster identifies every man who crossed. No marker represents the late relief column. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, II",
+      "https://www.gutenberg.org/ebooks/18592",
+      "Colonel Long evacuates Fort Anne. Names Long, Hill, the 9th and Powell’s approaching support."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, I",
+      "https://www.gutenberg.org/ebooks/49351",
+      "Pages 141–142. Major Forbes’s testimony and Lossing’s alternative explanation for the American withdrawal."
+    ],
+    [
+      "National Park Service · Saratoga National Historical Park",
+      "https://www.gutenberg.org/ebooks/56428",
+      "Retreat of the Americans. Dates this engagement to July 8, a day after Hubbardton."
+    ],
+    [
+      "S. A. Drake · Burgoyne’s Invasion of 1777",
+      "https://www.gutenberg.org/ebooks/31206",
+      "The pursuit to Fort Anne. Describes the subsequent British withdrawal."
+    ],
+    [
+      "Wikipedia · Battle of Fort Anne",
+      "https://en.wikipedia.org/wiki/Battle_of_Fort_Anne",
+      "Gray’s earlier reconnaissance, the 400 militia, the July 8 action by Long and the reported presence of John Money. The infobox also lists Lorimier."
+    ],
+    [
+      "American Battlefield Trust · Fort Ann",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/fort-ann",
+      "Also names Gray, Van Rensselaer and Money, but describes a small group accompanying Money and gives a different rank for Hill."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17770708,
+    "hills": [
+      [
+        -26,
+        -12,
+        14,
+        20,
+        7
+      ]
+    ],
+    "woods": [
+      [
+        25,
+        -8,
+        21,
+        31,
+        80
+      ],
+      [
+        -38,
+        -32,
+        14,
+        24,
+        68
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -11.0,
+          -148.0
+        ],
+        [
+          -11,
+          -6
+        ],
+        [
+          -17,
+          25
+        ],
+        [
+          -87.8,
+          148.3
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        8,
+        [
+          3.9,
+          -148.0
+        ],
+        [
+          0,
+          -4
+        ],
+        [
+          1,
+          34
+        ],
+        [
+          -23.2,
+          148.6
+        ]
+      ]
+    ],
+    "walls": [
+      [
+        -25,
+        19,
+        -9,
+        19
+      ],
+      [
+        -9,
+        19,
+        -9,
+        31
+      ],
+      [
+        -9,
+        31,
+        -25,
+        31
+      ],
+      [
+        -25,
+        31,
+        -25,
+        19
+      ]
+    ]
+  },
+  "places": {
+    "Fort Ann": [
+      -17,
+      24
+    ],
+    "Wood Creek": [
+      0,
+      -4
+    ],
+    "Hill west of the creek": [
+      -24,
+      -12
+    ],
+    "Fort Edward road": [
+      -26,
+      40
+    ]
+  },
+  "sides": [
+    {
+      "name": "Fort Ann and reinforcements",
+      "label": "American",
+      "units": [
+        {
+          "id": "long",
+          "name": "Long · Fort Ann",
+          "short": "Long",
+          "kind": "New Hampshire Continentals",
+          "note": "Colonel Pierse Long had escorted the sick and stores from Ticonderoga by water. He now commanded the defense of the post.",
+          "at": [
+            -18,
+            24
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Long’s regiment",
+              "New Hampshire Continentals",
+              -2.1,
+              0.0
+            ],
+            [
+              "Convoy survivors",
+              "Mixed detachments",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Fort Ann"
+        },
+        {
+          "id": "van",
+          "name": "Van Rensselaer · Militia",
+          "short": "Van Rensselaer",
+          "kind": "Albany County contingent",
+          "note": "Colonel Henry K. Van Rensselaer served with the reinforcements and was wounded. The marker groups local men and does not assign him every party across Wood Creek.",
+          "at": [
+            -12,
+            37
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Fort Ann",
+          "people": 400,
+          "estimate": true
+        },
+        {
+          "id": "gray",
+          "name": "Gray · Reconnaissance",
+          "short": "Gray",
+          "kind": "Detachment from the convoy",
+          "note": "Captain James Gray helped collect troops after the loss of the convoy. Wikipedia gives about 170 on reconnaissance. The Trust describes 220 men regrouping. The party rejoins the defenders before the main action.",
+          "at": [
+            -16,
+            -2
+          ],
+          "location": "North of Fort Ann",
+          "rows": 2,
+          "columns": 3
+        }
+      ]
+    },
+    {
+      "name": "Advance from Skenesborough",
+      "label": "British",
+      "units": [
+        {
+          "id": "hill",
+          "name": "Hill · 9th Foot",
+          "short": "Hill",
+          "kind": "British regulars",
+          "note": "Lieutenant Colonel John Hill commanded the 9th. Major Forbes later described the move uphill. Elements of the 20th and 21st helped during the earlier pursuit. The main relief force arrived too late for the fight.",
+          "at": [
+            -12,
+            -40
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "9th Foot",
+              "Hill and Major Forbes",
+              -2.1,
+              0.0
+            ],
+            [
+              "Forward company",
+              "Captain Montgomery, wounded and captured",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Hill west of the creek"
+        },
+        {
+          "id": "lor",
+          "name": "Money · Approaching party",
+          "short": "Money",
+          "kind": "Deputy quartermaster general",
+          "note": "Captain John Money came forward from the north. The Trust and Wikipedia differ over who was with him. Accounts of a larger body’s arrival during the fight are unreliable.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "7 July",
+      "title": "Gray meets the pursuit",
+      "focus": "Wood Creek",
+      "caption": "James Gray’s small reconnaissance party meets the pursuit north of Fort Ann. The party falls back to the fort.",
+      "why": "The survivors of the convoy now have help. Schuyler has sent militia under Henry Van Rensselaer north from Fort Edward.",
+      "paths": {
+        "gray": [
+          [
+            0,
+            -16,
+            -2
+          ],
+          [
+            0.4,
+            -12,
+            -20
+          ],
+          [
+            0.96,
+            -15,
+            17
+          ]
+        ]
+      },
+      "move": {
+        "hill": [
+          -13,
+          -30
+        ]
+      },
+      "locations": {
+        "gray": "At the fort",
+        "hill": "North of the defile"
+      },
+      "watch": {
+        "gray": "Return to the garrison",
+        "hill": "Follow the survivors"
+      }
+    },
+    {
+      "time": "8 July, am",
+      "title": "Long leaves the post",
+      "focus": "Fort Ann",
+      "caption": "Long takes the men fit to march north from Fort Ann. Hill’s 9th Foot is coming down the road beside Wood Creek.",
+      "why": "Gray has rejoined the defenders. The 20th and 21st Foot are still some distance away.",
+      "watch": {
+        "long": "March north",
+        "hill": "Follow the creek"
+      },
+      "move": {
+        "long": [
+          -15,
+          8
+        ],
+        "van": [
+          -11,
+          18
+        ],
+        "hill": [
+          -11,
+          -21
+        ]
+      },
+      "locations": {
+        "long": "North of Fort Ann",
+        "van": "Northeast of Fort Ann",
+        "hill": "Northeast of Hill west of the creek"
+      },
+      "exit": [
+        "gray"
+      ]
+    },
+    {
+      "time": "Midmorning",
+      "title": "The narrow ground",
+      "focus": "Wood Creek",
+      "caption": "The two bodies meet north of the fort. Forbes recalls Americans crossing the creek and reappearing on the regiment’s side of it.",
+      "why": "The narrow strip of land beside the water leaves little space. Hill’s men move uphill as the fight spreads.",
+      "watch": {
+        "van": "Trace the crossing party",
+        "hill": "Move onto the hill"
+      },
+      "move": {
+        "long": [
+          -13,
+          -6
+        ],
+        "hill": [
+          -24,
+          -12
+        ]
+      },
+      "paths": {
+        "van": [
+          [
+            0.0,
+            -11,
+            18
+          ],
+          [
+            0.31,
+            11,
+            5
+          ],
+          [
+            0.62,
+            11,
+            -17
+          ],
+          [
+            0.93,
+            -7,
+            -23
+          ]
+        ]
+      },
+      "locations": {
+        "long": "Southeast of Hill west of the creek",
+        "hill": "Hill west of the creek",
+        "van": "North of Wood Creek"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "Support seems near",
+      "focus": "Hill west of the creek",
+      "caption": "Fighting continues on the slope. Calls from the woods and cheers from the 9th lead some Americans to think help has arrived for Hill.",
+      "why": "The reinforcements from the 20th and 21st have yet to arrive. The sounds reach the Americans as their supplies run low.",
+      "watch": {
+        "lor": "Approach from the north",
+        "long": "Hold below the hill"
+      },
+      "paths": {
+        "lor": [
+          [
+            0.0,
+            -17,
+            -43
+          ],
+          [
+            0.93,
+            -15,
+            -29
+          ]
+        ]
+      },
+      "move": {
+        "long": [
+          -21,
+          0
+        ],
+        "van": [
+          -9,
+          -13
+        ]
+      },
+      "locations": {
+        "long": "South of Hill west of the creek",
+        "van": "Northwest of Wood Creek",
+        "lor": "Northeast of Hill west of the creek"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Both sides leave",
+      "focus": "Fort Edward road",
+      "caption": "Long withdraws, burns the fort and heads for Fort Edward. Hill’s men later retire toward Skenesborough.",
+      "why": "The Americans have lost another post. Burgoyne still has to bring an army and its supplies down a difficult road.",
+      "watch": {
+        "long": "Rejoin Schuyler",
+        "hill": "Return north"
+      },
+      "paths": {
+        "long": [
+          [
+            0.0,
+            -21,
+            0
+          ],
+          [
+            0.47,
+            -16,
+            22
+          ],
+          [
+            0.93,
+            -27,
+            41
+          ]
+        ],
+        "van": [
+          [
+            0.0,
+            -9,
+            -13
+          ],
+          [
+            0.47,
+            -11,
+            8
+          ],
+          [
+            0.93,
+            -14,
+            30
+          ]
+        ],
+        "hill": [
+          [
+            0.0,
+            -24,
+            -12
+          ],
+          [
+            0.47,
+            -14,
+            -26
+          ],
+          [
+            0.93,
+            -12,
+            -42
+          ]
+        ]
+      },
+      "exit": [
+        "lor"
+      ],
+      "locations": {
+        "long": "Fort Edward road",
+        "van": "Southeast of Fort Ann",
+        "hill": "North of Hill west of the creek"
+      }
+    }
+  ],
+  "related": [
+    "hubbardton",
+    "bennington"
+  ],
+  "fitScenes": true
+}

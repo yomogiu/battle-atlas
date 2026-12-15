@@ -1,0 +1,540 @@
+{
+  "version": 1,
+  "id": "hucks-defeat",
+  "name": "Huck’s Defeat · The lane at Williamson’s",
+  "campaign": "American Revolution",
+  "theater": "Southern campaign",
+  "start": "1780-07-12",
+  "date": "12 July 1780",
+  "place": "Williamson’s Plantation, SC",
+  "overview": [
+    "In South Carolina’s New Acquisition District, Patriot militia continued to assemble after the fall of Charleston. Lieutenant Colonel George Turnbull sent Christian Huck out from Rocky Mount to look for their leaders. Raids on local families helped draw men to the militia.",
+    "On 11 July Huck’s party took prisoners at the McClure home on Fishing Creek and questioned Martha Bratton at her farm. That night the party stopped at the nearby plantation of James Williamson. Word of the camp reached the local militia."
+  ],
+  "review": "Lossing and two state encyclopedia entries support 133 militia. Wikipedia gives about 150 arriving in its narrative and 250 in its summary. Check the number of attacking parties, officer assignments and losses. Fore names James McClure in the command list, while the Bratton biography identifies John. Many details of civilian involvement rest on later family accounts.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Williamson’s plantation and the note on Martha Bratton. Gives 133 militia, two ends of a lane and a pursuit toward Rocky Mount."
+    ],
+    [
+      "Wikipedia · Huck's Defeat",
+      "https://en.wikipedia.org/wiki/Huck%27s_Defeat",
+      "Gives a component estimate for Huck’s force, describes the prisoners and names two messengers. Its troop totals and number of parties vary within the article."
+    ],
+    [
+      "South Carolina Encyclopedia · Williamson’s Plantation",
+      "https://www.scencyclopedia.org/sce/entries/williamson%c2%92s-plantation-battle-of/",
+      "Samuel K. Fore identifies the three Crown contingents, about 120 men, five militia officers and two approaches."
+    ],
+    [
+      "South Carolina Encyclopedia · William Bratton",
+      "https://www.scencyclopedia.org/sce/entries/bratton-william/",
+      "Names John McClure among the local officers and gives independent biographical context for Bratton’s rank and service."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800712,
+    "woods": [
+      [
+        -38,
+        -23,
+        15,
+        14,
+        21
+      ],
+      [
+        34,
+        -21,
+        24,
+        12,
+        31
+      ],
+      [
+        -14,
+        30,
+        32,
+        11,
+        30
+      ],
+      [
+        54,
+        9,
+        14,
+        12,
+        16
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.2,
+          46.2
+        ],
+        [
+          -9,
+          -10
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          58,
+          34
+        ]
+      ],
+      [
+        3,
+        [
+          -52,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          39,
+          26
+        ],
+        [
+          148.6,
+          88.6
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -9,
+        -10,
+        1
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        13,
+        10,
+        1
+      ]
+    ]
+  },
+  "places": {
+    "Fishing Creek approach": [
+      -32,
+      17
+    ],
+    "Bratton farm": [
+      -9,
+      -10
+    ],
+    "Williamson lane": [
+      11,
+      5
+    ],
+    "Williamson’s house": [
+      9,
+      0
+    ],
+    "Rocky Mount road": [
+      39,
+      28
+    ]
+  },
+  "sides": [
+    {
+      "name": "Bratton and fellow district officers",
+      "label": "Patriot militia",
+      "units": [
+        {
+          "id": "bra",
+          "name": "Bratton · District militia",
+          "short": "Bratton",
+          "kind": "South Carolina militia",
+          "note": "William Bratton was among several officers who agreed on the march. The roster groups officers by party for clarity. The surviving accounts differ on command.",
+          "at": [
+            -45,
+            -24
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "William Bratton",
+              "South Carolina militia",
+              -2.1,
+              0.0
+            ],
+            [
+              "William Hill",
+              "South Carolina militia",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "West of Bratton farm"
+        },
+        {
+          "id": "nee",
+          "name": "Neel · Second party",
+          "short": "Neel",
+          "kind": "South Carolina militia",
+          "note": "Andrew Neel appears as Neil in Lossing. Edward Lacey also took part. The two groups on the map represent men approaching opposite ends of the lane.",
+          "at": [
+            -42,
+            -12
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Andrew Neel",
+              "South Carolina militia",
+              -2.1,
+              0.0
+            ],
+            [
+              "Edward Lacey",
+              "South Carolina militia",
+              2.1,
+              0.0
+            ]
+          ],
+          "location": "North of Fishing Creek approach"
+        },
+        {
+          "id": "mcc",
+          "name": "McClure · Mounted party",
+          "short": "McClure",
+          "kind": "South Carolina militia",
+          "note": "John McClure’s men joined the attack. Lossing describes them following the fugitives toward Rocky Mount. They form part of the district total.",
+          "at": [
+            -55,
+            -18
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Fishing Creek approach"
+        }
+      ],
+      "people": 133,
+      "estimate": true
+    },
+    {
+      "name": "Huck’s detachment from Rocky Mount",
+      "label": "Provincials and Loyalist militia",
+      "units": [
+        {
+          "id": "huc",
+          "name": "Huck · British Legion",
+          "short": "Huck",
+          "kind": "Provincial dragoons",
+          "note": "Captain Christian Huck led the expedition. Wikipedia estimates that he brought about 35 dragoons, 20 New York Volunteers and 60 militia. The state accounts round this to 120.",
+          "at": [
+            -24,
+            11
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Fishing Creek approach"
+        },
+        {
+          "id": "ny",
+          "name": "New York Volunteers · Detachment",
+          "short": "New York Volunteers",
+          "kind": "Provincial infantry",
+          "note": "Turnbull sent a party of his provincial corps from Rocky Mount with Huck.",
+          "at": [
+            -32,
+            13
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fishing Creek approach"
+        },
+        {
+          "id": "mil",
+          "name": "Local Loyalists · Militia",
+          "short": "Local Loyalists",
+          "kind": "South Carolina militia",
+          "note": "Men from the same region also served on the Crown side. Separate camp positions are uncertain.",
+          "at": [
+            -30,
+            22
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fishing Creek approach"
+        }
+      ],
+      "people": 120,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "11 Jul",
+      "title": "A search for the militia leaders",
+      "focus": "Bratton farm",
+      "caption": "Huck’s party moves from Fishing Creek to William Bratton’s farm. Martha Bratton refuses to tell them where her husband is. The party takes more prisoners, then moves on to the Williamson place.",
+      "why": "Later accounts credit Mary McClure and Watt, a man enslaved by the Brattons, with carrying news to the militia.",
+      "watch": {
+        "huc": "Stops at Williamson’s",
+        "bra": "Receives word of the camp"
+      },
+      "paths": {
+        "huc": [
+          [
+            0.0,
+            -24,
+            11
+          ],
+          [
+            0.47,
+            -9,
+            -10
+          ],
+          [
+            0.93,
+            8,
+            4
+          ]
+        ],
+        "ny": [
+          [
+            0.0,
+            -32,
+            13
+          ],
+          [
+            0.47,
+            -11,
+            -6
+          ],
+          [
+            0.93,
+            17,
+            2
+          ]
+        ],
+        "mil": [
+          [
+            0.0,
+            -30,
+            22
+          ],
+          [
+            0.47,
+            -19,
+            -4
+          ],
+          [
+            0.93,
+            2,
+            10
+          ]
+        ]
+      },
+      "move": {
+        "bra": [
+          -30,
+          -21
+        ],
+        "nee": [
+          -25,
+          -9
+        ],
+        "mcc": [
+          -37,
+          -9
+        ]
+      },
+      "locations": {
+        "bra": "Northwest of Bratton farm",
+        "nee": "West of Bratton farm",
+        "mcc": "North of Fishing Creek approach",
+        "huc": "Williamson lane",
+        "ny": "Northeast of Williamson lane",
+        "mil": "Southwest of Williamson lane"
+      }
+    },
+    {
+      "time": "After dark",
+      "title": "Two approaches to the lane",
+      "focus": "Williamson lane",
+      "caption": "The militia approach after midnight. The account followed here places one party at each end of the lane. The division of officers between them is uncertain.",
+      "why": "Lossing and the state encyclopedia describe two parties. A third approach appears in other retellings.",
+      "watch": {
+        "bra": "Approaches from one end",
+        "nee": "Reaches the other end"
+      },
+      "paths": {
+        "bra": [
+          [
+            0.0,
+            -30,
+            -21
+          ],
+          [
+            0.47,
+            -14,
+            -15
+          ],
+          [
+            0.93,
+            -10,
+            3
+          ]
+        ],
+        "nee": [
+          [
+            0.0,
+            -25,
+            -9
+          ],
+          [
+            0.31,
+            3,
+            -22
+          ],
+          [
+            0.62,
+            34,
+            -8
+          ],
+          [
+            0.93,
+            35,
+            3
+          ]
+        ]
+      },
+      "move": {
+        "mcc": [
+          -22,
+          11
+        ]
+      },
+      "locations": {
+        "mcc": "Northeast of Fishing Creek approach",
+        "bra": "South of Bratton farm",
+        "nee": "East of Williamson lane"
+      }
+    },
+    {
+      "time": "12 Jul",
+      "title": "Surprise at daybreak",
+      "focus": "Williamson’s house",
+      "caption": "The parties converge as Huck’s men stir. Huck tries to rally his detachment and is killed. Some of his men surrender and others scatter. The prisoners regain their freedom.",
+      "why": "Most surviving descriptions come from the winning side. Accounts of the deaths, including men killed while trying to escape, are difficult to reconcile.",
+      "watch": {
+        "huc": "Killed as the force breaks up",
+        "nee": "Enters the lane"
+      },
+      "move": {
+        "bra": [
+          -4,
+          5
+        ],
+        "nee": [
+          23,
+          3
+        ],
+        "mcc": [
+          -8,
+          13
+        ],
+        "huc": [
+          9,
+          8
+        ],
+        "ny": [
+          15,
+          12
+        ],
+        "mil": [
+          8,
+          17
+        ]
+      },
+      "locations": {
+        "bra": "West of Williamson’s house",
+        "nee": "East of Williamson lane",
+        "mcc": "Southwest of Williamson lane",
+        "huc": "Williamson lane",
+        "ny": "Southeast of Williamson lane",
+        "mil": "South of Williamson lane"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "Fugitives make for Rocky Mount",
+      "focus": "Rocky Mount road",
+      "caption": "McClure’s mounted men pursue survivors toward Rocky Mount. The militia have broken up Turnbull’s detachment close to their own homes.",
+      "why": "The news encourages enlistment among the partisans gathering with Thomas Sumter. The British garrison at Rocky Mount remains in place.",
+      "watch": {
+        "mcc": "Follows the survivors",
+        "bra": "Holds the camp"
+      },
+      "exit": [
+        "huc"
+      ],
+      "move": {
+        "ny": [
+          56,
+          31
+        ],
+        "mil": [
+          45,
+          36
+        ],
+        "mcc": [
+          27,
+          23
+        ],
+        "bra": [
+          4,
+          3
+        ],
+        "nee": [
+          18,
+          4
+        ]
+      },
+      "locations": {
+        "ny": "East of Rocky Mount road",
+        "mil": "Southeast of Rocky Mount road",
+        "mcc": "Northwest of Rocky Mount road",
+        "bra": "Williamson’s house",
+        "nee": "East of Williamson lane"
+      }
+    }
+  ],
+  "strengthAt": "Estimated parties at Williamson’s, following the South Carolina Encyclopedia",
+  "related": [
+    "ramsours-mill",
+    "rocky-mount",
+    "hanging-rock"
+  ],
+  "fitScenes": true
+}
