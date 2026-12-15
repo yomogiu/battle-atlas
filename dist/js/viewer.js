@@ -185,6 +185,10 @@ function strengthLine(u){
  if(!u.separate&&headcount(army))return 'Part of '+headcount(army)+' · unit count unknown';
  return u.strength==='Disputed'?'Headcount disputed':'Headcount unknown'
 }
+function reviewNote(){
+ const note=battle.pack?.review;
+ return note?'<aside class="review"><strong>For review</strong> '+attr(note)+'</aside>':''
+}
 function renderRoster(){
  const summary=battle.strengthAt?'<div class="countScope">'+attr(battle.strengthAt)+' · People</div>':'';
  const row=u=>{
@@ -192,7 +196,7 @@ function renderRoster(){
    const state=u.pos[step]?'':u.pos.findIndex(Boolean)>step?'Enters '+battle.stages[u.pos.findIndex(Boolean)][0]:'Off map';
    const pooled=!u.separate&&headcount(army)&&army.units.filter(v=>!v.separate).every(v=>!headcount(v));
    const value=size||(pooled?'':u.strength==='Disputed'?'Disputed':'Unknown');
-   return '<button class="row" data-id="'+u.id+'">'+portrait(u.icon)+
+   return '<button class="row" data-id="'+u.id+'">'+portrait(u.icon,u.side)+
     '<span><b>'+u.name+'</b><small>'+formationType(u)+(state?' · '+state:'')+'</small></span>'+
     (value?'<strong class="rowCount'+(size?'':' uncertain')+'">'+value+'</strong>':'')+icon('right',16)+'</button>'
  };
@@ -207,14 +211,14 @@ function renderRoster(){
  const separate=units.filter(u=>u.separate).sort((a,b)=>Number(!!b.pos[step])-Number(!!a.pos[step]));
  const others=separate.length?'<div class="group apart"><div class="countScope">Outside the comparison</div>'+
    battle.sides.map((side,i)=>separate.some(u=>u.side===i)?sideTitle(i)+separate.filter(u=>u.side===i).map(row).join(''):'').join('')+'</div>':'';
- return summary+groups+others+'<div class="countNote">≈ means approximate. Figures on the map are symbolic.</div><button id="countSources" class="textBtn">'+icon('book',16)+'Sources and map notes</button>'
+ return summary+groups+others+reviewNote()+'<div class="countNote">≈ means approximate. Figures on the map are symbolic.</div><button id="countSources" class="textBtn">'+icon('book',16)+'Sources and map notes</button>'
 }
 function storyPanel(content){
  const s=lesson();
  if(!s||tab==='overview'){
-  content.innerHTML='<div class="copy">'+(s?'<button id="backStory" class="back">'+icon('back',15)+'Battle story</button>':'')+battle.overview.map(p=>'<p>'+p+'</p>').join('')+'<button class="textBtn">'+icon('book',17)+'Sources and map notes</button></div>';
+  content.innerHTML='<div class="copy">'+(s?'<button id="backStory" class="back">'+icon('back',15)+'Battle story</button>':'')+battle.overview.map(p=>'<p>'+p+'</p>').join('')+reviewNote()+'<button class="textBtn">'+icon('book',17)+'Sources and map notes</button></div>';
   if(s)$('#backStory').onclick=()=>switchTab('story');
-  $('.textBtn').onclick=()=>guide(true);return
+  content.querySelector('.textBtn').onclick=()=>guide(true);return
  }
  const rows=s.keys.map(([id,hint])=>{
   const u=units.find(v=>v.id===id);
@@ -244,7 +248,7 @@ function renderPanel(){
  let loc=u.locations[min(step,u.locations.length-1)];
  let label=loc||'Off map at this time';
  let kids=u.children||[];
- content.innerHTML='<div class="detail"><button class="back">'+icon('back',15)+'All forces</button>'+sideTitle(u.side)+'<div class="unitHead">'+portrait(u.icon)+'<div><h2>'+u.name+'</h2><small>'+formationType(u)+'</small><b class="detailCount">'+strengthLine(u)+'</b></div></div><div class="note">'+battle.stages[step][0]+' · '+label+'</div><p>'+u.note+'</p>'+
+ content.innerHTML='<div class="detail"><button class="back">'+icon('back',15)+'All forces</button>'+sideTitle(u.side)+'<div class="unitHead">'+portrait(u.icon,u.side)+'<div><h2>'+u.name+'</h2><small>'+formationType(u)+'</small><b class="detailCount">'+strengthLine(u)+'</b></div></div><div class="note">'+battle.stages[step][0]+' · '+label+'</div><p>'+u.note+'</p>'+
   (!loc?'<button id="arrival" class="textBtn">View at '+battle.stages[u.pos.findIndex(Boolean)][0]+'</button>':'<button id="locate" class="textBtn">'+icon('focus',16)+'Center on unit</button>')+
   (kids.length&&loc?'<h3>Selected formations</h3>'+kids.map(([n,d],i)=>'<button class="child '+(child===i?'chosen':'')+'"><span>'+n+'<small>'+d+'</small></span>'+icon('focus',16)+'</button>').join(''):'')+'</div>';
  $('.back').onclick=()=>switchTab('roster');
@@ -428,7 +432,7 @@ function loop(now){
 function guide(notes=false){
  pause();closeMenus();
  let modal=$('#manual');
- $('#guideText').innerHTML='<h3>Play the battle</h3><p>Press Play to follow the whole battle. Choose a time to watch one scene or drag the gold marker to move through it. Replay scene repeats the current chapter. The return button starts the battle again.</p><p>Blue and red arrows follow the groups named in Battle story. A gold ring marks the landmark or event in the caption. Flashes and smoke represent exchanges of fire. The speaker turns on sound effects. Read aloud uses a local English voice when one is available.</p><h3>Exploring the map</h3><dl><dt>Rotate and tilt</dt><dd>Drag the map</dd><dt>Pan</dt><dd>Shift + drag or two fingers</dd><dt>Zoom</dt><dd>Scroll, pinch or + / −</dd><dt>Face north</dt><dd>Select the compass</dd><dt>Reset view</dt><dd>Home</dd><dt>Play or pause</dt><dd>Space</dd><dt>Change event</dt><dd>Left / right arrow</dd></dl><p>Select a formation on the map or in the roster to see its position at each event. Battle story labels the groups in the scene. Order of battle restores the full set of unit labels. Use Map layers to switch to an overhead view or reveal place names.</p><h3>Reading troop strengths</h3><p>Counts refer to people. The ≈ sign marks estimates. Side totals include their listed formations. Separate detachments fall outside the comparison, even when they appear later on the map. A company or battalion can vary in size.</p><h3 id="notes">'+battle.name+'</h3><p>'+battle.accuracy+'</p><p>Times are approximate. Each marker is a representative position. A figure may stand for many people. The flags and side colors are visual keys. The paths, cannon symbols, smoke and rhythm of fire illustrate events. They do not establish exact positions, trajectories, gun counts or elapsed time.</p><h3>Sources</h3>'+(battle.sources.length?'':'<p>No references supplied. Treat this entry as a study draft.</p>')+battle.sources.map(([t,link,d])=>'<a href="'+link+'" target="_blank" rel="noopener noreferrer">'+t+icon('link',16)+'</a><small>'+d+'</small>').join('');
+ $('#guideText').innerHTML='<h3>Play the battle</h3><p>Press Play to follow the whole battle. Choose a time to watch one scene or drag the gold marker to move through it. Replay scene repeats the current chapter. The return button starts the battle again.</p><p>Blue and red arrows follow the groups named in Battle story. A gold ring marks the landmark or event in the caption. Flashes and smoke represent exchanges of fire. The speaker turns on sound effects. Read aloud uses a local English voice when one is available.</p><h3>Exploring the map</h3><dl><dt>Rotate and tilt</dt><dd>Drag the map</dd><dt>Pan</dt><dd>Shift + drag or two fingers</dd><dt>Zoom</dt><dd>Scroll, pinch or + / −</dd><dt>Face north</dt><dd>Select the compass</dd><dt>Reset view</dt><dd>Home</dd><dt>Play or pause</dt><dd>Space</dd><dt>Change event</dt><dd>Left / right arrow</dd></dl><p>Select a formation on the map or in the roster to see its position at each event. Battle story labels the groups in the scene. Order of battle restores the full set of unit labels. Use Map layers to switch to an overhead view or reveal place names.</p><h3>Reading troop strengths</h3><p>Counts refer to people. The ≈ sign marks estimates. Side totals include their listed formations. Separate detachments fall outside the comparison, even when they appear later on the map. A company or battalion can vary in size.</p><h3 id="notes">'+battle.name+'</h3><p>'+battle.accuracy+'</p>'+reviewNote()+'<p>Times are approximate. Each marker is a representative position. A figure may stand for many people. The flags and side colors are visual keys. The paths, cannon symbols, smoke and rhythm of fire illustrate events. They do not establish exact positions, trajectories, gun counts or elapsed time.</p><h3>Sources</h3>'+(battle.sources.length?'':'<p>No references supplied. Treat this entry as a study draft.</p>')+battle.sources.map(([t,link,d])=>'<a href="'+link+'" target="_blank" rel="noopener noreferrer">'+t+icon('link',16)+'</a><small>'+d+'</small>').join('');
  modal.showModal();modal.scrollTop=notes?$('#notes').offsetTop-15:0
 }
 function closeMenus(){

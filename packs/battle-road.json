@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "id": "battle-road",
+  "name": "Battle Road",
+  "campaign": "American Revolution",
+  "start": "1775-04-19",
+  "date": "19 April 1775",
+  "place": "Concord to Charlestown, MA",
+  "overview": [
+    "The bridge fight ended before noon. The return to Boston took most of the day as fresh town companies reached the road from every direction."
+  ],
+  "review": "Counts near 4,000 for the provincials are cumulative across the day. No single officer controlled every roadside company. The relief brigade appears only beyond the first stretch of the retreat.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust traces the retreat through Lexington and the relief. The brigade list and local sequence follow the longer Wikipedia narrative.",
+  "sources": [
+    [
+      "American Battlefield Trust · Battle Road",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/lexington-and-concord",
+      "The Trust traces the retreat through Lexington and the relief. The brigade list and local sequence follow the longer Wikipedia narrative."
+    ],
+    [
+      "Wikipedia · Battles of Lexington and Concord",
+      "https://en.wikipedia.org/wiki/Battles_of_Lexington_and_Concord",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17750419,
+    "woods": [
+      [
+        -25,
+        18,
+        12,
+        16,
+        55
+      ],
+      [
+        7,
+        -31,
+        19,
+        13,
+        60
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -90,
+          -32
+        ],
+        [
+          -42,
+          -9
+        ],
+        [
+          -5,
+          1
+        ],
+        [
+          28,
+          11
+        ],
+        [
+          62,
+          23
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        13,
+        [
+          85,
+          -70
+        ],
+        [
+          76,
+          15
+        ],
+        [
+          80,
+          32
+        ],
+        [
+          43,
+          53
+        ],
+        [
+          15,
+          80
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -52,
+        -2,
+        2
+      ],
+      [
+        -8,
+        -11,
+        2
+      ],
+      [
+        25,
+        23,
+        3
+      ],
+      [
+        50,
+        35,
+        2
+      ]
+    ]
+  },
+  "places": {
+    "Meriam’s Corner": [
+      -42,
+      -9
+    ],
+    "Lexington": [
+      -5,
+      1
+    ],
+    "Menotomy": [
+      28,
+      11
+    ],
+    "Charlestown": [
+      62,
+      23
+    ]
+  },
+  "sides": [
+    {
+      "name": "Massachusetts alarm companies",
+      "label": "Provincials",
+      "units": [
+        {
+          "id": "heath",
+          "name": "Heath · Eastern militia",
+          "short": "Heath",
+          "kind": "Militia gathering along the road",
+          "note": "Brigadier General William Heath helped coordinate the pursuit. Joseph Warren joined him. Neither directed the whole action.",
+          "at": [
+            17,
+            -32
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Lexington"
+        },
+        {
+          "id": "parker",
+          "name": "Parker · Lexington survivors",
+          "short": "Parker",
+          "kind": "Lexington militia",
+          "note": "John Parker rallied men from the morning action near Lexington. The marker shows the later encounter traditionally called Parker’s Revenge.",
+          "at": [
+            -12,
+            19
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Lexington"
+        },
+        {
+          "id": "meriam",
+          "name": "Minute companies",
+          "short": "Minute companies",
+          "kind": "Concord and neighboring towns",
+          "note": "Companies from Reading, Chelmsford, Billerica and elsewhere converged near Meriam’s Corner. The names identify contingents, not a common chain of command.",
+          "at": [
+            -44,
+            -26
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "North of Meriam’s Corner"
+        }
+      ]
+    },
+    {
+      "name": "British expedition and relief",
+      "label": "British",
+      "units": [
+        {
+          "id": "smith",
+          "name": "Smith · Expedition",
+          "short": "Smith",
+          "kind": "Original expedition strength",
+          "note": "Lieutenant Colonel Francis Smith and Major John Pitcairn both suffered wounds. The number describes the force sent from Boston, before losses.",
+          "people": 700,
+          "estimate": true,
+          "at": [
+            -63,
+            -19
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Light infantry",
+              "Flank and advance companies",
+              -2.5,
+              0.0
+            ],
+            [
+              "Grenadiers",
+              "Composite companies",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Northwest of Meriam’s Corner"
+        },
+        {
+          "id": "percy",
+          "name": "Percy · Relief brigade",
+          "short": "Percy",
+          "kind": "Boston relief column",
+          "note": "Brigadier General Hugh Earl Percy took charge of the combined withdrawal after reaching Lexington. Estimates include supporting personnel.",
+          "people": 1000,
+          "estimate": true,
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "4th Foot",
+              "Boston relief column",
+              -7.5,
+              0.0
+            ],
+            [
+              "23rd Foot",
+              "Boston relief column",
+              -2.5,
+              0.0
+            ],
+            [
+              "47th Foot",
+              "Boston relief column",
+              2.5,
+              0.0
+            ],
+            [
+              "1st Marines",
+              "Boston relief column",
+              7.5,
+              0.0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Noon",
+      "title": "The column leaves Concord",
+      "focus": "Meriam’s Corner",
+      "caption": "A crossing forces the flankers closer to the column. Provincial companies reach the road as the rear guard passes.",
+      "why": "Smith’s men have marched all night. Fresh provincial units now join the action faster than he can leave them behind.",
+      "watch": {
+        "smith": "Leave Concord",
+        "meriam": "Reach the crossing"
+      },
+      "move": {
+        "smith": [
+          -42,
+          -9
+        ],
+        "meriam": [
+          -38,
+          -17
+        ]
+      },
+      "locations": {
+        "smith": "Meriam’s Corner",
+        "meriam": "Northeast of Meriam’s Corner"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Back toward Lexington",
+      "focus": "Lexington",
+      "caption": "Parker’s men reappear west of Lexington. Smith’s exhausted column reaches Percy’s brigade just beyond the town.",
+      "why": "Percy has marched out from Boston. His arrival gives the expedition time to reform.",
+      "watch": {
+        "percy": "Bring relief west",
+        "smith": "Reach the brigade"
+      },
+      "paths": {
+        "smith": [
+          [
+            0.0,
+            -42,
+            -9
+          ],
+          [
+            0.47,
+            -22,
+            -3
+          ],
+          [
+            0.93,
+            -5,
+            1
+          ]
+        ],
+        "percy": [
+          [
+            0.0,
+            41,
+            16
+          ],
+          [
+            0.93,
+            6,
+            6
+          ]
+        ]
+      },
+      "move": {
+        "parker": [
+          -14,
+          6
+        ],
+        "meriam": [
+          -20,
+          -12
+        ]
+      },
+      "locations": {
+        "parker": "Southwest of Lexington",
+        "meriam": "Northwest of Lexington",
+        "smith": "Lexington",
+        "percy": "Southeast of Lexington"
+      }
+    },
+    {
+      "time": "Late day",
+      "title": "A different road home",
+      "focus": "Menotomy",
+      "caption": "Percy takes command. The combined column moves through Menotomy amid close fighting around homes. Civilians are among the dead.",
+      "why": "Heath and Warren try to maintain contact while local companies join and leave. This is a running fight.",
+      "watch": {
+        "heath": "Coordinate the pursuit",
+        "percy": "Lead the withdrawal"
+      },
+      "move": {
+        "smith": [
+          24,
+          9
+        ],
+        "percy": [
+          34,
+          13
+        ],
+        "heath": [
+          26,
+          1
+        ],
+        "meriam": [
+          12,
+          -3
+        ]
+      },
+      "exit": [
+        "parker"
+      ],
+      "locations": {
+        "smith": "Menotomy",
+        "percy": "East of Menotomy",
+        "heath": "North of Menotomy",
+        "meriam": "East of Lexington"
+      }
+    },
+    {
+      "time": "Dusk",
+      "title": "Shelter at the Neck",
+      "focus": "Charlestown",
+      "caption": "Percy turns toward Charlestown. The regulars reach the protection of British forces there. Militia begin to surround Boston.",
+      "why": "The expedition is over. The next problem for both armies is who will control the land approaches to Boston.",
+      "watch": {
+        "percy": "Reach Charlestown",
+        "heath": "End the chase"
+      },
+      "move": {
+        "smith": [
+          52,
+          19
+        ],
+        "percy": [
+          62,
+          23
+        ],
+        "heath": [
+          41,
+          8
+        ],
+        "meriam": [
+          28,
+          2
+        ]
+      },
+      "locations": {
+        "smith": "West of Charlestown",
+        "percy": "Charlestown",
+        "heath": "East of Menotomy",
+        "meriam": "North of Menotomy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "id": "great-bridge",
+  "name": "Great Bridge",
+  "campaign": "American Revolution",
+  "start": "1775-12-09",
+  "date": "9 December 1775",
+  "place": "Great Bridge, VA",
+  "overview": [
+    "Virginia’s royal governor Lord Dunmore held Norfolk. Colonel William Woodford’s Virginians blocked the road south across the Elizabeth River."
+  ],
+  "review": "The Trust includes light infantry with the grenadiers. Wikipedia singles out about 60 grenadiers. A planned diversion by men of Dunmore’s Ethiopian Regiment did not take place. Their wider service should not be counted as a crossing here.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. Both sources place Woodford opposite Leslie and Fordyce. The Trust spells the captain’s name Fordice in its narrative.",
+  "sources": [
+    [
+      "American Battlefield Trust · Great Bridge",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/great-bridge",
+      "Both sources place Woodford opposite Leslie and Fordyce. The Trust spells the captain’s name Fordice in its narrative."
+    ],
+    [
+      "Wikipedia · Battle of Great Bridge",
+      "https://en.wikipedia.org/wiki/Battle_of_Great_Bridge",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17751209,
+    "woods": [
+      [
+        -42,
+        -12,
+        22,
+        24,
+        85
+      ],
+      [
+        40,
+        27,
+        24,
+        29,
+        85
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          0,
+          -90
+        ],
+        [
+          0,
+          90
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        9,
+        [
+          -100,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          100,
+          -4
+        ]
+      ]
+    ],
+    "walls": [
+      [
+        -10,
+        -33,
+        10,
+        -33
+      ],
+      [
+        10,
+        -33,
+        10,
+        -19
+      ],
+      [
+        10,
+        -19,
+        -10,
+        -19
+      ],
+      [
+        -10,
+        -19,
+        -10,
+        -33
+      ],
+      [
+        -10,
+        11,
+        10,
+        11
+      ]
+    ],
+    "bridges": [
+      [
+        0,
+        -7,
+        0,
+        7,
+        5
+      ]
+    ]
+  },
+  "places": {
+    "Fort Murray": [
+      0,
+      -26
+    ],
+    "Causeway": [
+      0,
+      6
+    ],
+    "Virginia works": [
+      0,
+      14
+    ]
+  },
+  "sides": [
+    {
+      "name": "Virginia forces",
+      "label": "Virginia",
+      "units": [
+        {
+          "id": "wood",
+          "name": "Woodford · Virginia line",
+          "short": "Woodford",
+          "kind": "2nd Virginia Regiment and militia",
+          "note": "Colonel William Woodford brought the camp into action as the forward guard held. The 2nd was then a Virginia provincial regiment.",
+          "at": [
+            -11,
+            30
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Virginia works"
+        },
+        {
+          "id": "guard",
+          "name": "Advance guard",
+          "short": "Advance guard",
+          "kind": "Militia at the works",
+          "note": "A small body of militia met the first advance. The figure follows the narrative estimate for the men ready at the parapet.",
+          "people": 60,
+          "estimate": true,
+          "at": [
+            0,
+            13
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Virginia works"
+        },
+        {
+          "id": "culp",
+          "name": "Culpeper Minutemen",
+          "short": "Culpeper Minutemen",
+          "kind": "Virginia volunteers",
+          "note": "Woodford moved Culpeper men out to the left of his line as the regulars fell back.",
+          "at": [
+            -23,
+            25
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Virginia works"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore’s forces",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "les",
+          "name": "Leslie · Fort Murray",
+          "short": "Leslie",
+          "kind": "Regulars and Loyalist reserve",
+          "note": "Captain Samuel Leslie brought reinforcements from Norfolk and ordered the crossing. The governor’s force included formerly enslaved Black men seeking freedom through British service.",
+          "at": [
+            0,
+            -28
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fort Murray"
+        },
+        {
+          "id": "ford",
+          "name": "Fordyce · 14th Foot",
+          "short": "Fordyce",
+          "kind": "Grenadiers and light infantry",
+          "note": "Captain Charles Fordyce led the advance. The Trust also names Lieutenant John Batut. Naval personnel supported the crossing.",
+          "at": [
+            0,
+            -13
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Fort Murray"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Before dawn",
+      "title": "The bridge reopens",
+      "focus": "Fort Murray",
+      "caption": "Leslie arrives from Norfolk. His men replace planks on the bridge. Woodford’s camp lies to the south.",
+      "why": "The marsh confines movement to a long narrow causeway.",
+      "watch": {
+        "les": "Control the north bank",
+        "ford": "Reach the bridge"
+      },
+      "move": {
+        "ford": [
+          0,
+          -6
+        ]
+      },
+      "locations": {
+        "ford": "North of Causeway"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "Alarm at the works",
+      "focus": "Causeway",
+      "caption": "The pickets fall back. Fordyce leads the regulars toward the small guard as Woodford assembles the camp.",
+      "why": "Fordyce is killed close to the Virginia position. The leading company loses cohesion.",
+      "watch": {
+        "ford": "Cross the causeway",
+        "guard": "Hold the works"
+      },
+      "move": {
+        "ford": [
+          0,
+          8
+        ],
+        "wood": [
+          -8,
+          19
+        ]
+      },
+      "locations": {
+        "ford": "Causeway",
+        "wood": "Southwest of Virginia works"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The road opens",
+      "focus": "Virginia works",
+      "caption": "The survivors retire north. Woodford sends the Culpeper men to his left. Leslie withdraws into the fort and abandons it that night.",
+      "why": "Dunmore can no longer keep the Virginia forces away from Norfolk by holding the bridge.",
+      "watch": {
+        "culp": "Move to the left",
+        "les": "Fall back toward Norfolk"
+      },
+      "move": {
+        "ford": [
+          0,
+          -16
+        ],
+        "culp": [
+          -17,
+          7
+        ],
+        "wood": [
+          2,
+          12
+        ],
+        "les": [
+          0,
+          -40
+        ]
+      },
+      "locations": {
+        "ford": "South of Fort Murray",
+        "culp": "West of Causeway",
+        "wood": "Virginia works",
+        "les": "North of Fort Murray"
+      }
+    }
+  ]
+}

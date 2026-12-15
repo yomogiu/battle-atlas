@@ -1,0 +1,526 @@
+{
+  "version": 1,
+  "id": "trenton",
+  "name": "Trenton",
+  "campaign": "American Revolution",
+  "start": "1776-12-26",
+  "date": "26 December 1776",
+  "place": "Trenton, NJ",
+  "overview": [
+    "After crossing the Delaware upstream, Washington divided his force between two roads. Ice prevented the supporting crossings by James Ewing and John Cadwalader. Neither appears in the town."
+  ],
+  "review": "The figures describe Washington’s crossing force and Rall’s approximate garrison. Regimental effective strengths and the distribution of detached pickets are uncertain. The map begins after the crossing.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust gives the crossing strength and garrison. Wikipedia identifies the three Hessian regiments and their separate attempts to withdraw.",
+  "sources": [
+    [
+      "American Battlefield Trust · Trenton",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/trenton",
+      "The Trust gives the crossing strength and garrison. Wikipedia identifies the three Hessian regiments and their separate attempts to withdraw."
+    ],
+    [
+      "Wikipedia · Battle of Trenton",
+      "https://en.wikipedia.org/wiki/Battle_of_Trenton",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17761226,
+    "hills": [
+      [
+        -4,
+        -21,
+        29,
+        16,
+        4
+      ]
+    ],
+    "woods": [
+      [
+        43,
+        -6,
+        9,
+        12,
+        17
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -41,
+          -60
+        ],
+        [
+          0,
+          -16
+        ],
+        [
+          18,
+          24
+        ],
+        [
+          24,
+          58
+        ]
+      ],
+      [
+        3,
+        [
+          -77,
+          -20
+        ],
+        [
+          -11,
+          8
+        ],
+        [
+          18,
+          24
+        ]
+      ],
+      [
+        3,
+        [
+          12,
+          -18
+        ],
+        [
+          26,
+          16
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        22,
+        [
+          -91,
+          -40
+        ],
+        [
+          -44,
+          7
+        ],
+        [
+          -11,
+          42
+        ],
+        [
+          21,
+          79
+        ]
+      ],
+      [
+        6,
+        [
+          -14,
+          40
+        ],
+        [
+          18,
+          24
+        ],
+        [
+          77,
+          20
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        0,
+        2
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        20,
+        -10
+      ],
+      [
+        29,
+        9
+      ]
+    ],
+    "bridges": [
+      [
+        16,
+        19,
+        20,
+        29,
+        5
+      ]
+    ]
+  },
+  "places": {
+    "Pennington Road": [
+      -14,
+      -21
+    ],
+    "King Street": [
+      5,
+      1
+    ],
+    "Assunpink bridge": [
+      18,
+      24
+    ],
+    "Orchard": [
+      38,
+      -4
+    ]
+  },
+  "sides": [
+    {
+      "name": "Washington’s crossing force",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "gre",
+          "name": "Greene · Upper road",
+          "short": "Greene",
+          "kind": "Continental division",
+          "note": "Major General Nathanael Greene took the inland road with General George Washington. The leading troops reached the Pennington Road outpost.",
+          "at": [
+            -27,
+            -39
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Stephen’s brigade",
+              "Virginia",
+              -7.5,
+              0.0
+            ],
+            [
+              "Mercer’s brigade",
+              "Continental infantry",
+              -2.5,
+              0.0
+            ],
+            [
+              "Stirling’s brigade",
+              "Continental infantry",
+              2.5,
+              0.0
+            ],
+            [
+              "Fermoy’s brigade",
+              "Continental infantry",
+              7.5,
+              0.0
+            ]
+          ],
+          "location": "Northwest of Pennington Road"
+        },
+        {
+          "id": "sul",
+          "name": "Sullivan · River road",
+          "short": "Sullivan",
+          "kind": "Continental division",
+          "note": "Major General John Sullivan advanced along the lower road. John Glover’s men had helped ferry the army across.",
+          "at": [
+            -56,
+            -14
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Glover’s brigade",
+              "Continental division",
+              -5.0,
+              0.0
+            ],
+            [
+              "St. Clair’s brigade",
+              "Continental division",
+              0.0,
+              0.0
+            ],
+            [
+              "Sargent’s brigade",
+              "Continental division",
+              5.0,
+              0.0
+            ]
+          ],
+          "location": "West of Pennington Road"
+        },
+        {
+          "id": "knox",
+          "name": "Knox · Artillery parties",
+          "short": "Knox",
+          "kind": "Continental artillery",
+          "note": "Colonel Henry Knox supervised the crossing and the artillery. The marker represents the contingent on the heights above the town.",
+          "at": [
+            -38,
+            -34
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Pennington Road"
+        }
+      ],
+      "people": 2400,
+      "estimate": true
+    },
+    {
+      "name": "Hessian brigade",
+      "label": "Hessians",
+      "units": [
+        {
+          "id": "pick",
+          "name": "Wiederhold · Outpost",
+          "short": "Wiederhold",
+          "kind": "Hessian pickets",
+          "note": "Lieutenant Andreas Wiederhold commanded an outpost on the northern approach. His party is already included in the brigade.",
+          "at": [
+            -14,
+            -21
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Pennington Road"
+        },
+        {
+          "id": "rall",
+          "name": "Rall · King Street",
+          "short": "Rall",
+          "kind": "Rall Regiment",
+          "note": "Colonel Johann Rall commanded both the brigade and his own regiment. He was mortally wounded trying to restore the situation.",
+          "at": [
+            5,
+            1
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "King Street"
+        },
+        {
+          "id": "loss",
+          "name": "Lossberg Regiment",
+          "short": "Lossberg Regiment",
+          "kind": "Hessian infantry",
+          "note": "The regiment formed near King Street and operated with Rall’s men east of town.",
+          "at": [
+            16,
+            4
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of King Street"
+        },
+        {
+          "id": "kny",
+          "name": "Knyphausen Regiment",
+          "short": "Knyphausen Regiment",
+          "kind": "Hessian infantry",
+          "note": "This regiment assembled near Queen Street. Its name does not mean General Knyphausen was present. The bridge was lost before its withdrawal.",
+          "at": [
+            23,
+            14
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Assunpink bridge"
+        }
+      ],
+      "people": 1500,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Before 8 am",
+      "title": "Two roads into town",
+      "focus": "Pennington Road",
+      "caption": "Greene comes down from the northwest. Sullivan follows the river road. Both divisions are late after a difficult crossing.",
+      "why": "The Hessian outposts are still outside town when the two columns appear.",
+      "watch": {
+        "gre": "Follow the upper road",
+        "sul": "Follow the river"
+      },
+      "move": {
+        "gre": [
+          -21,
+          -27
+        ],
+        "sul": [
+          -33,
+          -3
+        ],
+        "knox": [
+          -28,
+          -30
+        ]
+      },
+      "locations": {
+        "gre": "Northwest of Pennington Road",
+        "sul": "Southwest of Pennington Road",
+        "knox": "Northwest of Pennington Road"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "Alarm in Trenton",
+      "focus": "King Street",
+      "caption": "Wiederhold falls back. Greene reaches the high end of town as Rall and Lossberg assemble below. Sullivan enters from the west.",
+      "why": "The Hessians have little time to form their scattered companies. The southern crossing becomes critical.",
+      "watch": {
+        "pick": "Warn the brigade",
+        "gre": "Reach the head of town"
+      },
+      "move": {
+        "pick": [
+          -5,
+          -9
+        ],
+        "gre": [
+          0,
+          -16
+        ],
+        "knox": [
+          -12,
+          -14
+        ],
+        "sul": [
+          -11,
+          8
+        ],
+        "rall": [
+          10,
+          9
+        ],
+        "loss": [
+          21,
+          6
+        ]
+      },
+      "locations": {
+        "pick": "Northwest of King Street",
+        "gre": "East of Pennington Road",
+        "knox": "South of Pennington Road",
+        "sul": "Southwest of King Street",
+        "rall": "Southeast of King Street",
+        "loss": "East of King Street"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The bridge changes hands",
+      "focus": "Assunpink bridge",
+      "caption": "Sullivan’s men reach the bridge. Rall and Lossberg push into an orchard east of the streets and try to regain the town.",
+      "why": "The Knyphausen Regiment moves separately and finds the escape route blocked.",
+      "watch": {
+        "sul": "Secure the crossing",
+        "rall": "Attempt to return"
+      },
+      "move": {
+        "sul": [
+          16,
+          23
+        ],
+        "kny": [
+          24,
+          19
+        ]
+      },
+      "paths": {
+        "rall": [
+          [
+            0.0,
+            10,
+            9
+          ],
+          [
+            0.47,
+            36,
+            -3
+          ],
+          [
+            0.93,
+            22,
+            -4
+          ]
+        ],
+        "loss": [
+          [
+            0.0,
+            21,
+            6
+          ],
+          [
+            0.47,
+            42,
+            6
+          ],
+          [
+            0.93,
+            32,
+            1
+          ]
+        ]
+      },
+      "exit": [
+        "pick"
+      ],
+      "locations": {
+        "sul": "Assunpink bridge",
+        "kny": "Northeast of Assunpink bridge",
+        "rall": "West of Orchard",
+        "loss": "Southwest of Orchard"
+      }
+    },
+    {
+      "time": "Late morning",
+      "title": "A divided surrender",
+      "focus": "Orchard",
+      "caption": "Rall is mortally wounded. The two regiments near him surrender. The isolated Knyphausen men also give up.",
+      "why": "Washington takes the prisoners back across the Delaware. He soon returns to face Cornwallis on the Assunpink.",
+      "watch": {
+        "gre": "Receive prisoners",
+        "kny": "Surrender separately"
+      },
+      "move": {
+        "gre": [
+          12,
+          -11
+        ],
+        "rall": [
+          33,
+          -9
+        ],
+        "loss": [
+          40,
+          0
+        ],
+        "kny": [
+          33,
+          16
+        ]
+      },
+      "locations": {
+        "gre": "Northeast of King Street",
+        "rall": "Northwest of Orchard",
+        "loss": "Orchard",
+        "kny": "Northeast of Assunpink bridge"
+      }
+    }
+  ],
+  "strengthAt": "Main crossing force and Trenton garrison"
+}

@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "pells-point",
+  "name": "Pell’s Point",
+  "campaign": "American Revolution",
+  "start": "1776-10-18",
+  "date": "18 October 1776",
+  "place": "Pelham, NY",
+  "overview": [
+    "William Howe landed troops on the mainland to get around Washington’s position on Manhattan. Colonel John Glover saw the landing and sent word to Charles Lee."
+  ],
+  "review": "The 4,000 figure describes the leading British force ashore. It should not be used for Howe’s entire expedition. The number of men engaged at each wall is unknown.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust traces the successive regiments and river withdrawal. Wikipedia names Read, Shepard and Baldwin.",
+  "sources": [
+    [
+      "American Battlefield Trust · Pell’s Point",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/pells-point",
+      "The Trust traces the successive regiments and river withdrawal. Wikipedia names Read, Shepard and Baldwin."
+    ],
+    [
+      "Wikipedia · Battle of Pell's Point",
+      "https://en.wikipedia.org/wiki/Battle_of_Pell%27s_Point",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17761018,
+    "woods": [
+      [
+        3,
+        -30,
+        26,
+        13,
+        55
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          51,
+          35
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          -27,
+          -16
+        ],
+        [
+          -68,
+          -31
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        9,
+        [
+          -62,
+          75
+        ],
+        [
+          -49,
+          -23
+        ],
+        [
+          -35,
+          -70
+        ]
+      ],
+      [
+        24,
+        [
+          -10,
+          100
+        ],
+        [
+          62,
+          50
+        ],
+        [
+          103,
+          -4
+        ]
+      ]
+    ],
+    "walls": [
+      [
+        5,
+        9,
+        14,
+        2
+      ],
+      [
+        -12,
+        -2,
+        -4,
+        -12
+      ],
+      [
+        -30,
+        -9,
+        -19,
+        -20
+      ]
+    ]
+  },
+  "places": {
+    "Landing": [
+      45,
+      34
+    ],
+    "First wall": [
+      10,
+      6
+    ],
+    "Hutchinson River": [
+      -49,
+      -23
+    ]
+  },
+  "sides": [
+    {
+      "name": "Glover’s brigade",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "guard",
+          "name": "Advance party",
+          "short": "Advance party",
+          "kind": "Brigade detachment",
+          "note": "Glover sent about 40 men down the road to meet the leading troops. They are part of the brigade estimate.",
+          "people": 40,
+          "estimate": true,
+          "at": [
+            19,
+            19
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of First wall"
+        },
+        {
+          "id": "read",
+          "name": "Read · 13th Continental",
+          "short": "Read",
+          "kind": "Massachusetts",
+          "note": "Colonel Joseph Read’s regiment occupied the first wall.",
+          "at": [
+            10,
+            5
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "First wall"
+        },
+        {
+          "id": "shep",
+          "name": "Shepard · 3rd Continental",
+          "short": "Shepard",
+          "kind": "Massachusetts",
+          "note": "Colonel William Shepard was wounded during the prolonged second stand.",
+          "at": [
+            -7,
+            -7
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of First wall"
+        },
+        {
+          "id": "bald",
+          "name": "Baldwin · 26th Continental",
+          "short": "Baldwin",
+          "kind": "Massachusetts",
+          "note": "Colonel Loammi Baldwin’s regiment stood farther back on the road.",
+          "at": [
+            -24,
+            -14
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Hutchinson River"
+        },
+        {
+          "id": "glov",
+          "name": "Glover · 14th Continental",
+          "short": "Glover",
+          "kind": "Marblehead regiment",
+          "note": "Glover kept his own regiment, about 150 men, back to cover the retreat.",
+          "at": [
+            -38,
+            -18
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Hutchinson River"
+        }
+      ],
+      "people": 750,
+      "estimate": true
+    },
+    {
+      "name": "Howe’s landing force",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "clint",
+          "name": "Clinton · Advance troops",
+          "short": "Clinton",
+          "kind": "Light infantry and German jägers",
+          "note": "Lieutenant General Henry Clinton directed the leading landing force. The marker covers the first troops inland.",
+          "at": [
+            44,
+            36
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "British light infantry",
+              "Light infantry and German jägers",
+              -2.5,
+              0.0
+            ],
+            [
+              "Hessian jägers",
+              "Light infantry and German jägers",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Landing"
+        },
+        {
+          "id": "main",
+          "name": "Following troops",
+          "short": "Following troops",
+          "kind": "British and Hessian supports",
+          "note": "Reinforcements from the landing rejoined the advance. The 4,000 figure includes the leading troops.",
+          "at": [
+            61,
+            40
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Landing"
+        }
+      ],
+      "people": 4000,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "Inland from the Sound",
+      "focus": "Landing",
+      "caption": "Glover’s small advance party makes contact and returns along the road. Read waits farther inland.",
+      "why": "Howe’s leading troops have to move away from their landing place before they can reach the American line of march.",
+      "watch": {
+        "clint": "March inland",
+        "guard": "Report back"
+      },
+      "move": {
+        "clint": [
+          25,
+          20
+        ],
+        "main": [
+          42,
+          30
+        ],
+        "guard": [
+          4,
+          2
+        ]
+      },
+      "locations": {
+        "clint": "Southeast of First wall",
+        "main": "Landing",
+        "guard": "Northwest of First wall"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "From wall to wall",
+      "focus": "First wall",
+      "caption": "Read’s 13th stops the first advance. It falls back as more troops come up. Shepard’s 3rd takes over the fight farther up the road.",
+      "why": "The brigade gives ground in stages. The British lose time reforming after each encounter.",
+      "watch": {
+        "read": "Retire past Shepard",
+        "shep": "Take up the fight"
+      },
+      "move": {
+        "read": [
+          -17,
+          -10
+        ],
+        "main": [
+          20,
+          14
+        ],
+        "guard": [
+          -27,
+          -19
+        ]
+      },
+      "paths": {
+        "clint": [
+          [
+            0.0,
+            25,
+            20
+          ],
+          [
+            0.47,
+            14,
+            10
+          ],
+          [
+            0.93,
+            0,
+            0
+          ]
+        ]
+      },
+      "locations": {
+        "read": "Northwest of First wall",
+        "main": "Southeast of First wall",
+        "guard": "East of Hutchinson River",
+        "clint": "Northwest of First wall"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The brigade gets away",
+      "focus": "Hutchinson River",
+      "caption": "Baldwin’s men give way in turn. Glover’s Marbleheaders cover the withdrawal across the river.",
+      "why": "The landing succeeds but the delay helps the Continental Army move toward White Plains.",
+      "watch": {
+        "glov": "Cover the river crossing",
+        "bald": "Withdraw behind the 14th"
+      },
+      "exit": [
+        "guard"
+      ],
+      "move": {
+        "read": [
+          -65,
+          -32
+        ],
+        "shep": [
+          -59,
+          -27
+        ],
+        "bald": [
+          -55,
+          -20
+        ],
+        "glov": [
+          -42,
+          -22
+        ],
+        "clint": [
+          -28,
+          -13
+        ],
+        "main": [
+          -12,
+          -4
+        ]
+      },
+      "locations": {
+        "read": "Northwest of Hutchinson River",
+        "shep": "West of Hutchinson River",
+        "bald": "Southwest of Hutchinson River",
+        "glov": "East of Hutchinson River",
+        "clint": "Southeast of Hutchinson River",
+        "main": "Northwest of First wall"
+      }
+    }
+  ],
+  "strengthAt": "Brigade and leading landing force"
+}

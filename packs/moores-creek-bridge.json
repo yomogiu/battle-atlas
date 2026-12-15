@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "id": "moores-creek-bridge",
+  "name": "Moores Creek Bridge",
+  "campaign": "American Revolution",
+  "start": "1776-02-27",
+  "date": "27 February 1776",
+  "place": "Near Wilmington, NC",
+  "overview": [
+    "Loyalists marched from Cross Creek to join British forces on the coast. Colonel James Moore blocked their first route. Other provincial commands converged on a crossing near Wilmington."
+  ],
+  "review": "The Trust puts Donald MacDonald in charge of the attack. Wikipedia describes him as ill and assigns field direction to Donald MacLeod. The latter interpretation is shown. Estimates of Loyalists reaching the creek vary by several hundred.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. Both accounts identify Caswell, Campbell and the crossing. Lillington and Ashe are separated in the Wikipedia discussion of returns.",
+  "sources": [
+    [
+      "American Battlefield Trust · Moores Creek Bridge",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/moores-creek-bridge",
+      "Both accounts identify Caswell, Campbell and the crossing. Lillington and Ashe are separated in the Wikipedia discussion of returns."
+    ],
+    [
+      "Wikipedia · Battle of Moore's Creek Bridge",
+      "https://en.wikipedia.org/wiki/Battle_of_Moore%27s_Creek_Bridge",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760227,
+    "woods": [
+      [
+        -33,
+        -29,
+        22,
+        14,
+        90
+      ],
+      [
+        38,
+        28,
+        19,
+        15,
+        64
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -85,
+          4
+        ],
+        [
+          -20,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          85,
+          20
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        9,
+        [
+          4,
+          -100
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -4,
+          100
+        ]
+      ]
+    ],
+    "walls": [
+      [
+        13,
+        -16,
+        13,
+        12
+      ]
+    ],
+    "bridges": [
+      [
+        -7,
+        0,
+        7,
+        0,
+        2
+      ]
+    ]
+  },
+  "places": {
+    "West camp": [
+      -16,
+      0
+    ],
+    "Moores Creek": [
+      0,
+      0
+    ],
+    "East works": [
+      14,
+      0
+    ]
+  },
+  "sides": [
+    {
+      "name": "North Carolina provincials",
+      "label": "Provincials",
+      "units": [
+        {
+          "id": "cas",
+          "name": "Caswell · Militia",
+          "short": "Caswell",
+          "kind": "New Bern District militia",
+          "note": "Colonel Richard Caswell moved his force from the west side during the night. James Moore directed the wider pursuit and was absent from this opening fight.",
+          "at": [
+            -17,
+            -8
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "North of West camp"
+        },
+        {
+          "id": "lil",
+          "name": "Lillington · Advance detachment",
+          "short": "Lillington",
+          "kind": "Wilmington District",
+          "note": "Alexander Lillington arrived before Caswell. John Ashe’s rangers are sometimes folded into the same strength return.",
+          "at": [
+            20,
+            12
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Lillington’s men",
+              "Minute companies",
+              -2.5,
+              0.0
+            ],
+            [
+              "Ashe’s men",
+              "Rangers",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Southeast of East works"
+        }
+      ]
+    },
+    {
+      "name": "North Carolina Loyalists",
+      "label": "Loyalists",
+      "units": [
+        {
+          "id": "mac",
+          "name": "MacLeod · Main body",
+          "short": "MacLeod",
+          "kind": "Highland emigrants and other Loyalists",
+          "note": "Brigadier Donald MacDonald was the senior officer. Lieutenant Colonel Donald MacLeod appears as the acting leader in accounts that stress MacDonald’s illness.",
+          "at": [
+            -57,
+            7
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of West camp"
+        },
+        {
+          "id": "camp",
+          "name": "Campbell · Leading party",
+          "short": "Campbell",
+          "kind": "Highland volunteers",
+          "note": "Captain John Campbell led men across the partially dismantled bridge. Both he and MacLeod were killed.",
+          "at": [
+            -41,
+            0
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of West camp"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Night",
+      "title": "An empty camp",
+      "focus": "West camp",
+      "caption": "Caswell pulls across the creek to join Lillington. The Loyalists follow the road to an abandoned camp.",
+      "why": "The apparent absence of the defenders makes it difficult to judge who is still nearby.",
+      "watch": {
+        "cas": "Cross to the east bank",
+        "camp": "Find the camp empty"
+      },
+      "paths": {
+        "cas": [
+          [
+            0.0,
+            -17,
+            -8
+          ],
+          [
+            0.31,
+            -8,
+            0
+          ],
+          [
+            0.62,
+            8,
+            0
+          ],
+          [
+            0.93,
+            17,
+            -7
+          ]
+        ]
+      },
+      "move": {
+        "camp": [
+          -20,
+          0
+        ],
+        "mac": [
+          -34,
+          5
+        ]
+      },
+      "locations": {
+        "camp": "West camp",
+        "mac": "West of West camp",
+        "cas": "Northeast of East works"
+      }
+    },
+    {
+      "time": "Daybreak",
+      "title": "A broken crossing",
+      "focus": "Moores Creek",
+      "caption": "Campbell’s men cross on what remains of the bridge. The main body approaches behind them.",
+      "why": "The two provincial commands now face the same crossing. Both leading Loyalist officers fall in the fighting.",
+      "watch": {
+        "camp": "Cross the creek",
+        "cas": "Hold the east bank"
+      },
+      "move": {
+        "camp": [
+          8,
+          0
+        ],
+        "mac": [
+          -6,
+          0
+        ]
+      },
+      "locations": {
+        "camp": "West of East works",
+        "mac": "West of Moores Creek"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "The march dissolves",
+      "focus": "East works",
+      "caption": "The survivors scatter west. Caswell’s men cross back in pursuit and take prisoners, including MacDonald soon afterward.",
+      "why": "The expected junction with the British expedition fails. North Carolina’s provincial congress moves closer to independence.",
+      "watch": {
+        "mac": "Scatter westward",
+        "cas": "Begin the pursuit"
+      },
+      "exit": [
+        "camp"
+      ],
+      "move": {
+        "mac": [
+          -52,
+          8
+        ]
+      },
+      "paths": {
+        "cas": [
+          [
+            0.0,
+            17,
+            -7
+          ],
+          [
+            0.31,
+            8,
+            0
+          ],
+          [
+            0.62,
+            -8,
+            0
+          ],
+          [
+            0.93,
+            -29,
+            1
+          ]
+        ]
+      },
+      "locations": {
+        "mac": "West of West camp",
+        "cas": "West of West camp"
+      }
+    }
+  ]
+}

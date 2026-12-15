@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "id": "bunker-hill",
+  "name": "Bunker Hill",
+  "campaign": "American Revolution",
+  "start": "1775-06-17",
+  "date": "17 June 1775",
+  "place": "Charlestown, MA",
+  "overview": [
+    "Most of the fighting took place on Breed’s Hill. William Prescott’s overnight party built a redoubt there, southeast of the higher Bunker Hill. The Mystic River bounded the open flank."
+  ],
+  "review": "Prescott’s local command is clear. Israel Putnam’s authority across the peninsula is disputed. Joseph Warren fought as a volunteer. No individual is credited here with killing Major Pitcairn.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust anchors the redoubt, Stark’s line and the repeated assaults. Wikipedia supplies the two British wings and the New Hampshire contingents.",
+  "sources": [
+    [
+      "American Battlefield Trust · Bunker Hill",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/bunker-hill",
+      "The Trust anchors the redoubt, Stark’s line and the repeated assaults. Wikipedia supplies the two British wings and the New Hampshire contingents."
+    ],
+    [
+      "Wikipedia · Battle of Bunker Hill",
+      "https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17750617,
+    "hills": [
+      [
+        -6,
+        8,
+        23,
+        18,
+        8
+      ],
+      [
+        -39,
+        -14,
+        22,
+        17,
+        10
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -74,
+          -20
+        ],
+        [
+          -38,
+          -14
+        ],
+        [
+          -15,
+          8
+        ],
+        [
+          -14,
+          30
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        17,
+        [
+          -100,
+          -40
+        ],
+        [
+          0,
+          -39
+        ],
+        [
+          69,
+          -33
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          75,
+          49
+        ],
+        [
+          -3,
+          52
+        ],
+        [
+          -60,
+          31
+        ],
+        [
+          -99,
+          10
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -23,
+        25,
+        3
+      ],
+      [
+        -8,
+        35,
+        2
+      ]
+    ],
+    "walls": [
+      [
+        -15,
+        2,
+        3,
+        2
+      ],
+      [
+        3,
+        2,
+        3,
+        14
+      ],
+      [
+        3,
+        14,
+        -15,
+        14
+      ],
+      [
+        -15,
+        14,
+        -15,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        -26
+      ]
+    ]
+  },
+  "places": {
+    "Breed’s Hill": [
+      -6,
+      8
+    ],
+    "Moulton’s Point": [
+      51,
+      10
+    ],
+    "Rail fence": [
+      1,
+      -13
+    ],
+    "Charlestown": [
+      -10,
+      31
+    ],
+    "Bunker Hill": [
+      -38,
+      -14
+    ]
+  },
+  "sides": [
+    {
+      "name": "New England provincials",
+      "label": "Provincials",
+      "units": [
+        {
+          "id": "pres",
+          "name": "Prescott · Redoubt",
+          "short": "Prescott",
+          "kind": "Massachusetts and Connecticut detachments",
+          "note": "Colonel William Prescott directed the work on Breed’s Hill. The initial party numbered about 1,000 before subsequent reinforcements. Joseph Warren died in the retreat.",
+          "at": [
+            -24,
+            -9
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Prescott’s regiment",
+              "Massachusetts",
+              -5.0,
+              0.0
+            ],
+            [
+              "Frye’s regiment",
+              "Massachusetts",
+              0.0,
+              0.0
+            ],
+            [
+              "Bridge’s regiment",
+              "Massachusetts",
+              5.0,
+              0.0
+            ]
+          ],
+          "location": "East of Bunker Hill"
+        },
+        {
+          "id": "know",
+          "name": "Knowlton · Rail fence",
+          "short": "Knowlton",
+          "kind": "Connecticut detachment",
+          "note": "Captain Thomas Knowlton extended the position toward the Mystic. The fence line became a rallying point for arrivals from New Hampshire.",
+          "at": [
+            0,
+            -8
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Rail fence"
+        },
+        {
+          "id": "stark",
+          "name": "Stark · Mystic shore",
+          "short": "Stark",
+          "kind": "New Hampshire regiments",
+          "note": "Colonels John Stark and James Reed brought reinforcements. Stark covered the shore beyond the fence.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Stark’s regiment",
+              "New Hampshire regiments",
+              -2.5,
+              0.0
+            ],
+            [
+              "Reed’s regiment",
+              "New Hampshire regiments",
+              2.5,
+              0.0
+            ]
+          ]
+        },
+        {
+          "id": "put",
+          "name": "Putnam · Bunker Hill",
+          "short": "Putnam",
+          "kind": "Provincial support parties",
+          "note": "Israel Putnam moved between positions trying to bring men forward. His marker represents that effort rather than a distinct reserve regiment.",
+          "at": [
+            -39,
+            -16
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Bunker Hill"
+        }
+      ]
+    },
+    {
+      "name": "British landing force",
+      "label": "British",
+      "units": [
+        {
+          "id": "howe",
+          "name": "Howe · Right wing",
+          "short": "Howe",
+          "kind": "Flank companies",
+          "note": "Major General William Howe directed the landing and led the movement toward the Mystic. The light companies reached the narrow shore.",
+          "at": [
+            55,
+            6
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Light infantry",
+              "Shore column",
+              -2.5,
+              0.0
+            ],
+            [
+              "Grenadiers",
+              "Fence front",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Moulton’s Point"
+        },
+        {
+          "id": "pig",
+          "name": "Pigot · Left wing",
+          "short": "Pigot",
+          "kind": "Line infantry",
+          "note": "Brigadier General Robert Pigot advanced toward Charlestown and the redoubt. The 38th and 43rd Foot were among his troops.",
+          "at": [
+            42,
+            23
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "38th Foot",
+              "Line infantry",
+              -2.5,
+              0.0
+            ],
+            [
+              "43rd Foot",
+              "Line infantry",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Southwest of Moulton’s Point"
+        },
+        {
+          "id": "marine",
+          "name": "Marines · Reinforcements",
+          "short": "Marines",
+          "kind": "Marine battalions and support",
+          "note": "Major John Pitcairn accompanied the Marines and was mortally wounded. Henry Clinton crossed from Boston during the fighting to help rally the assault.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Overnight",
+      "title": "Two different hills",
+      "focus": "Breed’s Hill",
+      "caption": "Prescott’s party passes Bunker Hill and works through the night on Breed’s Hill. Putnam tries to bring more men forward.",
+      "why": "The redoubt faces Boston. Open ground still separates it from the Mystic River to the north.",
+      "watch": {
+        "pres": "Occupy Breed’s Hill",
+        "put": "Rally support"
+      },
+      "move": {
+        "pres": [
+          -6,
+          8
+        ],
+        "know": [
+          0,
+          -11
+        ]
+      },
+      "locations": {
+        "pres": "Breed’s Hill",
+        "know": "Rail fence"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "The landing",
+      "focus": "Moulton’s Point",
+      "caption": "Howe lands east of the works. Stark and Reed come down from the northwest to reinforce Knowlton’s fence line.",
+      "why": "The New Hampshire men extend the provincial left to the riverbank.",
+      "watch": {
+        "stark": "Cover the shore",
+        "howe": "Assemble the right"
+      },
+      "move": {
+        "howe": [
+          39,
+          -13
+        ],
+        "pig": [
+          31,
+          19
+        ]
+      },
+      "paths": {
+        "stark": [
+          [
+            0.0,
+            -50,
+            -26
+          ],
+          [
+            0.93,
+            0,
+            -26
+          ]
+        ]
+      },
+      "locations": {
+        "howe": "Northwest of Moulton’s Point",
+        "pig": "Southwest of Moulton’s Point",
+        "stark": "North of Rail fence"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Two fronts",
+      "focus": "Rail fence",
+      "caption": "Howe moves against the fence and shore. Pigot climbs toward the redoubt. Both attacks fail and a renewed advance also stalls.",
+      "why": "The fence line and redoubt hold separately. The fires in Charlestown and the attacks on the hill overlap in time.",
+      "watch": {
+        "howe": "Recoil from the fence",
+        "pig": "Fall back down the slope"
+      },
+      "paths": {
+        "howe": [
+          [
+            0.0,
+            39,
+            -13
+          ],
+          [
+            0.23,
+            12,
+            -20
+          ],
+          [
+            0.47,
+            32,
+            -14
+          ],
+          [
+            0.7,
+            12,
+            -16
+          ],
+          [
+            0.93,
+            28,
+            -9
+          ]
+        ],
+        "pig": [
+          [
+            0.0,
+            31,
+            19
+          ],
+          [
+            0.23,
+            8,
+            13
+          ],
+          [
+            0.47,
+            26,
+            18
+          ],
+          [
+            0.7,
+            9,
+            11
+          ],
+          [
+            0.93,
+            24,
+            13
+          ]
+        ]
+      },
+      "locations": {
+        "howe": "East of Rail fence",
+        "pig": "West of Moulton’s Point"
+      }
+    },
+    {
+      "time": "Late day",
+      "title": "The redoubt falls",
+      "focus": "Charlestown",
+      "caption": "Reinforced British troops concentrate on the redoubt. Prescott’s men give way and the fence defenders cover the withdrawal.",
+      "why": "The British gain the ground at the cost of more than a thousand casualties. The siege of Boston continues.",
+      "watch": {
+        "pig": "Enter the works",
+        "pres": "Leave Breed’s Hill"
+      },
+      "paths": {
+        "marine": [
+          [
+            0.0,
+            48,
+            17
+          ],
+          [
+            0.93,
+            10,
+            14
+          ]
+        ]
+      },
+      "move": {
+        "pig": [
+          -4,
+          8
+        ],
+        "howe": [
+          12,
+          -5
+        ],
+        "pres": [
+          -27,
+          -8
+        ],
+        "know": [
+          -13,
+          -15
+        ]
+      },
+      "locations": {
+        "pig": "Breed’s Hill",
+        "howe": "Southeast of Rail fence",
+        "pres": "Southeast of Bunker Hill",
+        "know": "West of Rail fence",
+        "marine": "East of Breed’s Hill"
+      }
+    },
+    {
+      "time": "Evening",
+      "title": "Back across the Neck",
+      "focus": "Bunker Hill",
+      "caption": "The provincials pass Bunker Hill and retire toward the mainland. The British stop on the peninsula.",
+      "why": "The cost of this advance weighs on British decisions for the rest of the siege.",
+      "watch": {
+        "stark": "Withdraw along the Mystic",
+        "pres": "Reach the Neck"
+      },
+      "move": {
+        "stark": [
+          -43,
+          -25
+        ],
+        "know": [
+          -46,
+          -17
+        ],
+        "pres": [
+          -61,
+          -17
+        ],
+        "put": [
+          -61,
+          -28
+        ],
+        "howe": [
+          0,
+          -12
+        ]
+      },
+      "locations": {
+        "stark": "Northwest of Bunker Hill",
+        "know": "West of Bunker Hill",
+        "pres": "West of Bunker Hill",
+        "put": "Northwest of Bunker Hill",
+        "howe": "Rail fence"
+      }
+    }
+  ]
+}

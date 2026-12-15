@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "id": "assunpink",
+  "name": "Second Trenton",
+  "campaign": "American Revolution",
+  "start": "1777-01-02",
+  "date": "2 January 1777",
+  "place": "Trenton, NJ",
+  "overview": [
+    "Washington crossed back into New Jersey and waited south of Assunpink Creek. Cornwallis advanced from Princeton, leaving Charles Mawhood there with a smaller force."
+  ],
+  "review": "Mount Vernon describes three attacks at about five. Their separation and timing are schematic. The army estimates and forward commands come from Wikipedia. The two forces did not all fight at the bridge.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. Mount Vernon confirms the creek position, Cornwallis’s attacks and approximate hour. Wikipedia describes Hand’s delaying action and the night march.",
+  "sources": [
+    [
+      "Mount Vernon · Second Trenton",
+      "https://www.mountvernon.org/preservation/maps/map-battle-of-second-trenton",
+      "Mount Vernon confirms the creek position, Cornwallis’s attacks and approximate hour. Wikipedia describes Hand’s delaying action and the night march."
+    ],
+    [
+      "Wikipedia · Battle of the Assunpink Creek",
+      "https://en.wikipedia.org/wiki/Battle_of_the_Assunpink_Creek",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17770102,
+    "hills": [
+      [
+        2,
+        20,
+        27,
+        9,
+        4
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          70,
+          -60
+        ],
+        [
+          0,
+          -8
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          17,
+          32
+        ],
+        [
+          48,
+          27
+        ],
+        [
+          65,
+          8
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        6,
+        [
+          -60,
+          25
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          87,
+          -1
+        ]
+      ],
+      [
+        19,
+        [
+          -62,
+          -80
+        ],
+        [
+          -50,
+          25
+        ],
+        [
+          -23,
+          79
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -23,
+        -13,
+        2
+      ],
+      [
+        12,
+        -8
+      ]
+    ],
+    "bridges": [
+      [
+        0,
+        -3,
+        0,
+        9,
+        6
+      ]
+    ]
+  },
+  "places": {
+    "Princeton road": [
+      24,
+      -26
+    ],
+    "Assunpink bridge": [
+      0,
+      3
+    ],
+    "Back road": [
+      48,
+      27
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Army and militia",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "hand",
+          "name": "Hand · Forward detachment",
+          "short": "Hand",
+          "kind": "Pennsylvania riflemen and supports",
+          "note": "Colonel Edward Hand took over the forward resistance after Matthias de Fermoy returned to Trenton.",
+          "at": [
+            38,
+            -39
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Princeton road"
+        },
+        {
+          "id": "wash",
+          "name": "Washington · Creek line",
+          "short": "Washington",
+          "kind": "Continental infantry and militia",
+          "note": "Washington concentrated the main body south of town. Many men had agreed to extend their expiring enlistments.",
+          "at": [
+            -7,
+            16
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Assunpink bridge"
+        },
+        {
+          "id": "rear",
+          "name": "Camp guards",
+          "short": "Camp guards",
+          "kind": "Temporary rear party",
+          "note": "A small party kept up camp activity when the army moved. This marker stays with the camp and is included in the American strength.",
+          "at": [
+            19,
+            23
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Assunpink bridge"
+        }
+      ],
+      "people": 6000,
+      "estimate": true
+    },
+    {
+      "name": "Cornwallis’s field force",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "light",
+          "name": "Light troops",
+          "short": "Light troops",
+          "kind": "Advance screen",
+          "note": "British light infantry and Hessian jägers preceded Cornwallis on the Princeton road.",
+          "at": [
+            51,
+            -42
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Light companies",
+              "Advance screen",
+              -2.5,
+              0.0
+            ],
+            [
+              "Hessian jägers",
+              "Advance screen",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Princeton road"
+        },
+        {
+          "id": "corn",
+          "name": "Cornwallis · Main column",
+          "short": "Cornwallis",
+          "kind": "British and Hessian infantry",
+          "note": "Lieutenant General Charles Cornwallis marched southwest. The force left with Mawhood is excluded.",
+          "at": [
+            65,
+            -43
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Princeton road"
+        }
+      ],
+      "people": 5000,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Afternoon",
+      "title": "A slow approach",
+      "focus": "Princeton road",
+      "caption": "Hand gives ground in stages as Cornwallis advances on Trenton. The column loses much of the afternoon on the road.",
+      "why": "Washington needs time to bring the last detachments back across the creek.",
+      "watch": {
+        "hand": "Delay the column",
+        "corn": "Approach Trenton"
+      },
+      "paths": {
+        "hand": [
+          [
+            0.0,
+            38,
+            -39
+          ],
+          [
+            0.47,
+            20,
+            -24
+          ],
+          [
+            0.93,
+            0,
+            -7
+          ]
+        ]
+      },
+      "move": {
+        "light": [
+          14,
+          -17
+        ],
+        "corn": [
+          29,
+          -25
+        ]
+      },
+      "locations": {
+        "light": "Southwest of Princeton road",
+        "corn": "Princeton road",
+        "hand": "North of Assunpink bridge"
+      }
+    },
+    {
+      "time": "About 5 pm",
+      "title": "Across before dusk",
+      "focus": "Assunpink bridge",
+      "caption": "Hand’s men pass over the bridge. The British assaults fail to establish a crossing before darkness.",
+      "why": "The armies stop on opposite sides of the creek. Cornwallis expects to renew the action in daylight.",
+      "watch": {
+        "hand": "Cross to safety",
+        "light": "Recoil from the bridge"
+      },
+      "paths": {
+        "hand": [
+          [
+            0.0,
+            0,
+            -7
+          ],
+          [
+            0.47,
+            0,
+            4
+          ],
+          [
+            0.93,
+            7,
+            14
+          ]
+        ],
+        "light": [
+          [
+            0.0,
+            14,
+            -17
+          ],
+          [
+            0.31,
+            0,
+            -3
+          ],
+          [
+            0.62,
+            0,
+            2
+          ],
+          [
+            0.93,
+            0,
+            -5
+          ]
+        ]
+      },
+      "move": {
+        "corn": [
+          5,
+          -14
+        ]
+      },
+      "locations": {
+        "corn": "North of Assunpink bridge",
+        "hand": "Southeast of Assunpink bridge",
+        "light": "North of Assunpink bridge"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "An army leaves camp",
+      "focus": "Back road",
+      "caption": "Washington leaves fires burning and heads east before turning north toward Princeton. The main British force remains at Trenton.",
+      "why": "Mawhood’s isolated command now lies ahead of Washington. The armies will meet near Stony Brook.",
+      "watch": {
+        "wash": "Begin the night march",
+        "rear": "Maintain the appearance of camp"
+      },
+      "paths": {
+        "wash": [
+          [
+            0.0,
+            -7,
+            16
+          ],
+          [
+            0.31,
+            17,
+            32
+          ],
+          [
+            0.62,
+            48,
+            27
+          ],
+          [
+            0.93,
+            62,
+            12
+          ]
+        ],
+        "hand": [
+          [
+            0.0,
+            7,
+            14
+          ],
+          [
+            0.47,
+            33,
+            31
+          ],
+          [
+            0.93,
+            54,
+            21
+          ]
+        ]
+      },
+      "locations": {
+        "wash": "Northeast of Back road",
+        "hand": "Northeast of Back road"
+      }
+    }
+  ],
+  "strengthAt": "Armies near Trenton"
+}

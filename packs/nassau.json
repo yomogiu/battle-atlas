@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "id": "nassau",
+  "name": "Raid on Nassau",
+  "campaign": "American Revolution",
+  "start": "1776-03-03",
+  "date": "3–4 March 1776",
+  "place": "New Providence, Bahamas",
+  "overview": [
+    "Commodore Esek Hopkins took the Continental fleet to the Bahamas in search of military stores. Captain Samuel Nicholas led a landing east of Nassau."
+  ],
+  "review": "The Journal gives about 230 Marines and 50 sailors. Wikipedia gives 200 Marines and 50 sailors. Fly and Hornet separated on passage and are excluded from the landing group.",
+  "accuracy": "The chart compresses sea room. Ships stand for the vessels or divisions named in the roster. Tracks show relative movement, without exact bearings or wind. The Journal identifies the ships and quotes John Paul Jones on the landing. Both accounts distinguish Fort Montagu from Nassau itself.",
+  "sources": [
+    [
+      "Journal of the American Revolution · Gunpowder and the Bahamas",
+      "https://allthingsliberty.com/2019/05/gunpowder-the-bahamas-and-the-first-marine-killed-in-action/",
+      "The Journal identifies the ships and quotes John Paul Jones on the landing. Both accounts distinguish Fort Montagu from Nassau itself."
+    ],
+    [
+      "Wikipedia · Raid of Nassau",
+      "https://en.wikipedia.org/wiki/Raid_of_Nassau",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760303,
+    "farms": [
+      [
+        -9,
+        24,
+        3
+      ]
+    ],
+    "walls": [
+      [
+        -28,
+        11,
+        -14,
+        11
+      ],
+      [
+        -14,
+        11,
+        -14,
+        21
+      ],
+      [
+        -14,
+        21,
+        -28,
+        21
+      ],
+      [
+        -28,
+        21,
+        -28,
+        11
+      ],
+      [
+        21,
+        12,
+        33,
+        12
+      ],
+      [
+        33,
+        12,
+        33,
+        20
+      ],
+      [
+        33,
+        20,
+        21,
+        20
+      ],
+      [
+        21,
+        20,
+        21,
+        12
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        0,
+        66,
+        108,
+        61
+      ],
+      [
+        -9,
+        -12,
+        26,
+        4
+      ]
+    ]
+  },
+  "places": {
+    "Eastern anchorage": [
+      38,
+      -5
+    ],
+    "Fort Montagu": [
+      27,
+      14
+    ],
+    "West channel": [
+      -48,
+      -9
+    ],
+    "Fort Nassau": [
+      -21,
+      13
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Navy and Marines",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "hop",
+          "name": "Hopkins · Main squadron",
+          "short": "Hopkins",
+          "kind": "Continental Navy",
+          "note": "Commodore Esek Hopkins sailed in Alfred. John Paul Jones was then a subordinate officer aboard her. These are the other vessels present besides the covering pair.",
+          "at": [
+            -18,
+            -34
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Alfred",
+              "Flagship",
+              -13.5,
+              0.0
+            ],
+            [
+              "Columbus",
+              "Ship",
+              -4.5,
+              0.0
+            ],
+            [
+              "Andrew Doria",
+              "Brig",
+              4.5,
+              0.0
+            ],
+            [
+              "Cabot",
+              "Brig",
+              13.5,
+              0.0
+            ]
+          ],
+          "location": "Northeast of West channel"
+        },
+        {
+          "id": "cover",
+          "name": "Landing escort",
+          "short": "Landing escort",
+          "kind": "Continental Navy",
+          "note": "Two local sloops carried the landing force with local pilots. The two named Continental vessels covered their passage.",
+          "at": [
+            40,
+            -29
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Providence",
+              "Sloop",
+              -4.5,
+              0.0
+            ],
+            [
+              "Wasp",
+              "Schooner",
+              4.5,
+              0.0
+            ]
+          ],
+          "location": "North of Eastern anchorage"
+        },
+        {
+          "id": "nic",
+          "name": "Nicholas · Landing party",
+          "short": "Nicholas",
+          "kind": "Continental Marines and sailors",
+          "note": "Captain Samuel Nicholas led both components ashore. Estimates differ on the number of Marines.",
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Marine companies",
+              "Continental Marines",
+              -2.5,
+              0.0
+            ],
+            [
+              "Sailor detachment",
+              "About 50 sailors",
+              2.5,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bahamas colonial government",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "gov",
+          "name": "Browne · Fort Nassau",
+          "short": "Browne",
+          "kind": "Colonial administration and militia",
+          "note": "Governor Montfort Browne directed the response in town. The marker includes those responsible for removing the stores.",
+          "at": [
+            -21,
+            13
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fort Nassau"
+        },
+        {
+          "id": "mont",
+          "name": "Fort Montagu guard",
+          "short": "Fort Montagu guard",
+          "kind": "Local garrison",
+          "note": "The eastern fort was evacuated before Nicholas occupied it.",
+          "at": [
+            27,
+            14
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fort Montagu"
+        },
+        {
+          "id": "escape",
+          "name": "Outbound vessels",
+          "short": "Outbound vessels",
+          "kind": "Government stores",
+          "note": "The vessels carrying most of the powder left by the western passage for St. Augustine.",
+          "icon": "ship"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "3 March",
+      "title": "An eastern landing",
+      "focus": "Eastern anchorage",
+      "caption": "Hopkins sends Providence and Wasp with the landing party. Nicholas comes ashore east of the town.",
+      "why": "The fleet covers the eastern approach while the western passage remains open.",
+      "watch": {
+        "cover": "Escort the landing",
+        "nic": "Come ashore"
+      },
+      "move": {
+        "cover": [
+          38,
+          -5
+        ]
+      },
+      "enter": {
+        "nic": [
+          49,
+          10
+        ]
+      },
+      "locations": {
+        "cover": "Eastern anchorage",
+        "nic": "Southeast of Eastern anchorage"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Fort Montagu",
+      "focus": "Fort Montagu",
+      "caption": "The guard withdraws. Nicholas takes the empty fort and pauses. Browne still controls the town.",
+      "why": "The two forts are separate posts. Holding one does not give Nicholas control of Nassau’s storehouses.",
+      "watch": {
+        "mont": "Leave the post",
+        "nic": "Occupy the fort"
+      },
+      "move": {
+        "mont": [
+          -8,
+          15
+        ],
+        "nic": [
+          27,
+          14
+        ]
+      },
+      "locations": {
+        "mont": "East of Fort Nassau",
+        "nic": "Fort Montagu"
+      }
+    },
+    {
+      "time": "Overnight",
+      "title": "The western passage",
+      "focus": "West channel",
+      "caption": "Browne sends most of the powder out by water. The ships clear the harbor while the landing force stays east of town.",
+      "why": "The fleet will find much less of the cargo it came to collect.",
+      "watch": {
+        "escape": "Sail toward Florida",
+        "gov": "Arrange the departure"
+      },
+      "paths": {
+        "escape": [
+          [
+            0.0,
+            -21,
+            -2
+          ],
+          [
+            0.47,
+            -48,
+            -9
+          ],
+          [
+            0.93,
+            -65,
+            -25
+          ]
+        ]
+      },
+      "locations": {
+        "escape": "Northwest of West channel"
+      }
+    },
+    {
+      "time": "4 March",
+      "title": "Nassau yields",
+      "focus": "Fort Nassau",
+      "caption": "Nicholas enters Nassau without further resistance. The Americans remove the remaining stores over the next two weeks.",
+      "why": "The new fleet returns with supplies and prisoners, including Browne, after its first major expedition.",
+      "watch": {
+        "nic": "Enter Nassau",
+        "gov": "Yield the town"
+      },
+      "move": {
+        "nic": [
+          -14,
+          19
+        ]
+      },
+      "exit": [
+        "escape"
+      ],
+      "locations": {
+        "nic": "Southeast of Fort Nassau"
+      }
+    }
+  ]
+}

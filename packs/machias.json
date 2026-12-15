@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "id": "machias",
+  "name": "Machias",
+  "campaign": "American Revolution",
+  "start": "1775-06-11",
+  "date": "11–12 June 1775",
+  "place": "Machias Bay, Maine",
+  "overview": [
+    "Two merchant sloops brought provisions to a community short of food. Their proposed return cargo of lumber for British Boston split the town. Residents seized the traders and chased their escort."
+  ],
+  "review": "The Machias committee described about 40 and 20 pursuers. Wikipedia gives 55 in total. Vessel names and rigs differ in later retellings, particularly for Foster’s craft.",
+  "accuracy": "The chart compresses sea room. Ships stand for the vessels or divisions named in the roster. Tracks show relative movement, without exact bearings or wind. The Journal reproduces the committee’s June 14 account. It supports two local commands and Moore’s fatal wound. Vessel names follow Wikipedia.",
+  "sources": [
+    [
+      "Journal of the American Revolution · The Village of Machias",
+      "https://allthingsliberty.com/2015/07/the-village-of-machias-confronts-the-royal-navy-june-1775/",
+      "The Journal reproduces the committee’s June 14 account. It supports two local commands and Moore’s fatal wound. Vessel names follow Wikipedia."
+    ],
+    [
+      "Wikipedia · Battle of Machias",
+      "https://en.wikipedia.org/wiki/Battle_of_Machias",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17750611,
+    "sea": true,
+    "islands": [
+      [
+        -75,
+        34,
+        55,
+        40
+      ],
+      [
+        26,
+        -55,
+        54,
+        43
+      ],
+      [
+        80,
+        -24,
+        34,
+        24
+      ],
+      [
+        -18,
+        43,
+        10,
+        5
+      ]
+    ]
+  },
+  "places": {
+    "Machias River": [
+      -25,
+      -9
+    ],
+    "Machias Bay": [
+      12,
+      11
+    ],
+    "Outer bay": [
+      41,
+      24
+    ]
+  },
+  "sides": [
+    {
+      "name": "Machias volunteers",
+      "label": "Machias",
+      "units": [
+        {
+          "id": "unity",
+          "name": "Unity · Jeremiah O’Brien",
+          "short": "Unity",
+          "kind": "Seized merchant sloop",
+          "note": "O’Brien commanded the larger pursuing party aboard one of Ichabod Jones’s vessels. The committee’s figures are estimates.",
+          "people": 40,
+          "estimate": true,
+          "at": [
+            -39,
+            -28
+          ],
+          "icon": "ship",
+          "location": "Northwest of Machias River"
+        },
+        {
+          "id": "foster",
+          "name": "Foster · Second vessel",
+          "short": "Foster",
+          "kind": "Local volunteers",
+          "note": "Benjamin Foster’s smaller party joined the chase. Often called Falmouth Packet, this vessel is described as a schooner in the local report.",
+          "people": 20,
+          "estimate": true,
+          "at": [
+            -53,
+            -19
+          ],
+          "icon": "ship",
+          "location": "West of Machias River"
+        }
+      ]
+    },
+    {
+      "name": "Royal Navy escort",
+      "label": "British",
+      "units": [
+        {
+          "id": "moore",
+          "name": "Margaretta · James Moore",
+          "short": "Margaretta",
+          "kind": "Armed schooner",
+          "note": "Midshipman James Moore escorted the two traders. The spelling Margueritta also occurs. He died after being wounded during the capture.",
+          "at": [
+            -24,
+            -8
+          ],
+          "icon": "ship",
+          "location": "Machias River"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "11 June",
+      "title": "The escort leaves town",
+      "focus": "Machias River",
+      "caption": "An attempt to detain the officers ashore fails. Moore moves his schooner downriver while residents take the merchant vessels.",
+      "why": "The dispute over trade has turned into a confrontation with the Royal Navy.",
+      "watch": {
+        "moore": "Leave the town",
+        "unity": "Take a trading sloop"
+      },
+      "move": {
+        "moore": [
+          -9,
+          1
+        ],
+        "unity": [
+          -30,
+          -22
+        ]
+      },
+      "locations": {
+        "moore": "Southeast of Machias River",
+        "unity": "North of Machias River"
+      }
+    },
+    {
+      "time": "12 June",
+      "title": "Two parties follow",
+      "focus": "Machias Bay",
+      "caption": "Moore heads out toward open water. O’Brien and Foster follow in separate vessels.",
+      "why": "The two local crews did not form a Continental Navy squadron. Congress had yet to establish that navy.",
+      "watch": {
+        "unity": "Close with the schooner",
+        "foster": "Follow into the bay"
+      },
+      "move": {
+        "moore": [
+          29,
+          18
+        ],
+        "unity": [
+          13,
+          8
+        ]
+      },
+      "paths": {
+        "foster": [
+          [
+            0.0,
+            -53,
+            -19
+          ],
+          [
+            0.47,
+            -19,
+            -4
+          ],
+          [
+            0.93,
+            1,
+            15
+          ]
+        ]
+      },
+      "locations": {
+        "moore": "Northwest of Outer bay",
+        "unity": "Machias Bay",
+        "foster": "West of Machias Bay"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The escort is taken",
+      "focus": "Outer bay",
+      "caption": "O’Brien’s party comes alongside. Moore is mortally wounded and the schooner surrenders.",
+      "why": "The capture gives the community a vessel, but the shortage of supplies remains. The committee appeals to Massachusetts for help.",
+      "watch": {
+        "unity": "Board the escort",
+        "moore": "Surrender the vessel"
+      },
+      "move": {
+        "moore": [
+          46,
+          24
+        ],
+        "unity": [
+          35,
+          23
+        ],
+        "foster": [
+          22,
+          32
+        ]
+      },
+      "locations": {
+        "moore": "Outer bay",
+        "unity": "West of Outer bay",
+        "foster": "Southwest of Outer bay"
+      }
+    }
+  ]
+}

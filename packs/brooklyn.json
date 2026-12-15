@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "id": "brooklyn",
+  "name": "Long Island",
+  "campaign": "American Revolution",
+  "start": "1776-08-27",
+  "date": "27–30 August 1776",
+  "place": "Brooklyn, NY",
+  "overview": [
+    "Israel Putnam held the Brooklyn lines for George Washington. Beyond them separate American commands guarded the roads across the wooded ridge. William Howe sent his largest column around their eastern end."
+  ],
+  "review": "Figures for troops on Long Island include men who never left the Brooklyn lines. The Maryland stand involved detachments. The traditional name Maryland 400 is not a verified roll of those at the house.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust anchors Jamaica Pass, the Maryland stand and the evacuation. The separate order supplies unit and brigade identities.",
+  "sources": [
+    [
+      "American Battlefield Trust · Long Island",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/brooklyn",
+      "The Trust anchors Jamaica Pass, the Maryland stand and the evacuation. The separate order supplies unit and brigade identities."
+    ],
+    [
+      "Wikipedia · Battle of Long Island",
+      "https://en.wikipedia.org/wiki/Battle_of_Long_Island",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ],
+    [
+      "Wikipedia · Long Island order of battle",
+      "https://en.wikipedia.org/wiki/Long_Island_order_of_battle",
+      "Command assignments and composition of the marching columns."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760827,
+    "hills": [
+      [
+        1,
+        3,
+        52,
+        9,
+        7
+      ]
+    ],
+    "woods": [
+      [
+        -14,
+        6,
+        10,
+        7,
+        32
+      ],
+      [
+        25,
+        5,
+        18,
+        7,
+        48
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -37,
+          48
+        ],
+        [
+          -33,
+          1
+        ],
+        [
+          -41,
+          -25
+        ]
+      ],
+      [
+        3,
+        [
+          0,
+          53
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -16,
+          -18
+        ],
+        [
+          -40,
+          -21
+        ]
+      ],
+      [
+        3,
+        [
+          21,
+          38
+        ],
+        [
+          57,
+          22
+        ],
+        [
+          56,
+          -7
+        ],
+        [
+          39,
+          -17
+        ],
+        [
+          -25,
+          -14
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        15,
+        [
+          -100,
+          5
+        ],
+        [
+          -58,
+          -33
+        ],
+        [
+          -19,
+          -71
+        ]
+      ],
+      [
+        6,
+        [
+          -65,
+          36
+        ],
+        [
+          -43,
+          13
+        ],
+        [
+          -35,
+          -5
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -24,
+        3
+      ]
+    ],
+    "walls": [
+      [
+        -49,
+        -12,
+        -32,
+        -12
+      ],
+      [
+        -32,
+        -12,
+        -19,
+        -26
+      ]
+    ]
+  },
+  "places": {
+    "Jamaica Pass": [
+      56,
+      -4
+    ],
+    "Flatbush Pass": [
+      0,
+      1
+    ],
+    "Gowanus": [
+      -28,
+      0
+    ],
+    "Ferry": [
+      -52,
+      -29
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Army",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "put",
+          "name": "Putnam · Brooklyn lines",
+          "short": "Putnam",
+          "kind": "Fortified camp",
+          "note": "Major General Israel Putnam commanded on Long Island. Washington came from Manhattan. Thomas Mifflin helped cover the subsequent evacuation.",
+          "at": [
+            -39,
+            -23
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Ferry"
+        },
+        {
+          "id": "stir",
+          "name": "Stirling · American right",
+          "short": "Stirling",
+          "kind": "Road to the Narrows",
+          "note": "William Alexander, Lord Stirling, opposed Grant. Colonel John Haslet’s Delaware troops and the Marylanders formed an important part of his command.",
+          "at": [
+            -36,
+            12
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Delaware Regiment",
+              "John Haslet",
+              -2.5,
+              0.0
+            ],
+            [
+              "Atlee’s battalion",
+              "Pennsylvania",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Southwest of Gowanus"
+        },
+        {
+          "id": "gist",
+          "name": "Gist · Marylanders",
+          "short": "Gist",
+          "kind": "Smallwood’s Maryland Regiment",
+          "note": "Major Mordecai Gist led Marylanders under Stirling. Colonel William Smallwood was away. A portion stayed behind at the stone house.",
+          "at": [
+            -28,
+            9
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Gowanus"
+        },
+        {
+          "id": "sull",
+          "name": "Sullivan · Center",
+          "short": "Sullivan",
+          "kind": "Flatbush road detachments",
+          "note": "Major General John Sullivan directed the forward center. A small patrol watched the far eastern pass.",
+          "at": [
+            0,
+            2
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Hand’s riflemen",
+              "Pennsylvania",
+              -2.5,
+              0.0
+            ],
+            [
+              "Other forward detachments",
+              "Central passes",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Flatbush Pass"
+        },
+        {
+          "id": "glo",
+          "name": "Glover · Boat crews",
+          "short": "Glover",
+          "kind": "14th Continental and other boatmen",
+          "note": "Colonel John Glover’s Marblehead men helped carry troops across the East River. They appear here only for the evacuation.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    },
+    {
+      "name": "British and Hessian army",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "grant",
+          "name": "Grant · Western column",
+          "short": "Grant",
+          "kind": "British brigades",
+          "note": "Major General James Grant kept Stirling engaged near the coast.",
+          "at": [
+            -40,
+            39
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "4th Brigade",
+              "Grant’s column",
+              -2.5,
+              0.0
+            ],
+            [
+              "6th Brigade",
+              "Grant’s column",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "South of Gowanus"
+        },
+        {
+          "id": "heis",
+          "name": "Heister · Center",
+          "short": "Heister",
+          "kind": "Hesse-Cassel division",
+          "note": "Lieutenant General Leopold von Heister advanced from Flatbush. Carl von Donop commanded the Hessian advance troops.",
+          "at": [
+            1,
+            33
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Flatbush Pass"
+        },
+        {
+          "id": "clin",
+          "name": "Clinton · Turning column",
+          "short": "Clinton",
+          "kind": "British right",
+          "note": "Lieutenant General Henry Clinton led the night march with Cornwallis and William Howe. Guides helped the column find the eastern pass.",
+          "at": [
+            23,
+            35
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Light infantry",
+              "Advance guard",
+              -5.0,
+              0.0
+            ],
+            [
+              "Grenadiers",
+              "Composite battalions",
+              0.0,
+              0.0
+            ],
+            [
+              "Highlanders",
+              "42nd Foot",
+              5.0,
+              0.0
+            ]
+          ],
+          "location": "Southeast of Flatbush Pass"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Night march",
+      "title": "Around the ridge",
+      "focus": "Jamaica Pass",
+      "caption": "Clinton leads a long march east and north. Grant makes contact with Stirling near the coast before daylight.",
+      "why": "The American posts cover the main roads. The eastern patrol is too small to give effective warning.",
+      "watch": {
+        "clin": "Reach Jamaica Pass",
+        "grant": "Engage Stirling"
+      },
+      "paths": {
+        "clin": [
+          [
+            0.0,
+            23,
+            35
+          ],
+          [
+            0.47,
+            56,
+            20
+          ],
+          [
+            0.93,
+            56,
+            -4
+          ]
+        ]
+      },
+      "move": {
+        "grant": [
+          -39,
+          22
+        ]
+      },
+      "locations": {
+        "grant": "Southwest of Gowanus",
+        "clin": "Jamaica Pass"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "Behind Sullivan",
+      "focus": "Flatbush Pass",
+      "caption": "Clinton turns west behind the ridge. Heister advances from the south. Sullivan’s men find British troops on the road back.",
+      "why": "The center disintegrates. Sullivan is captured while some men escape toward the camp.",
+      "watch": {
+        "clin": "Turn west",
+        "heis": "Cross the ridge"
+      },
+      "paths": {
+        "clin": [
+          [
+            0.0,
+            56,
+            -4
+          ],
+          [
+            0.47,
+            43,
+            -18
+          ],
+          [
+            0.93,
+            7,
+            -13
+          ]
+        ]
+      },
+      "move": {
+        "heis": [
+          0,
+          9
+        ],
+        "sull": [
+          -8,
+          -8
+        ]
+      },
+      "locations": {
+        "heis": "South of Flatbush Pass",
+        "sull": "Northwest of Flatbush Pass",
+        "clin": "Northeast of Flatbush Pass"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "The stone house",
+      "focus": "Gowanus",
+      "caption": "Stirling turns toward the creek. Gist and a group of Marylanders contest the stone house as others struggle through the marsh.",
+      "why": "The stand buys time for part of the right wing to escape. Stirling becomes a prisoner.",
+      "watch": {
+        "gist": "Cover the crossing",
+        "stir": "Fall back toward the creek"
+      },
+      "exit": [
+        "sull"
+      ],
+      "move": {
+        "gist": [
+          -23,
+          0
+        ],
+        "stir": [
+          -32,
+          1
+        ],
+        "grant": [
+          -34,
+          12
+        ],
+        "clin": [
+          -13,
+          -6
+        ]
+      },
+      "locations": {
+        "gist": "Gowanus",
+        "stir": "Gowanus",
+        "grant": "Southwest of Gowanus",
+        "clin": "Northwest of Flatbush Pass"
+      }
+    },
+    {
+      "time": "29–30 Aug",
+      "title": "Across the East River",
+      "focus": "Ferry",
+      "caption": "After two days behind the works, Washington withdraws the army by boat under cover of darkness and morning fog.",
+      "why": "Howe gains Brooklyn. Washington preserves the army to contest Manhattan.",
+      "watch": {
+        "glo": "Ferry men to Manhattan",
+        "put": "Evacuate the lines"
+      },
+      "exit": [
+        "stir",
+        "gist"
+      ],
+      "paths": {
+        "put": [
+          [
+            0.0,
+            -39,
+            -23
+          ],
+          [
+            0.47,
+            -52,
+            -29
+          ],
+          [
+            0.93,
+            -69,
+            -40
+          ]
+        ],
+        "glo": [
+          [
+            0.0,
+            -50,
+            -21
+          ],
+          [
+            0.93,
+            -63,
+            -33
+          ]
+        ]
+      },
+      "move": {
+        "heis": [
+          -17,
+          -14
+        ]
+      },
+      "locations": {
+        "heis": "Northeast of Gowanus",
+        "put": "Northwest of Ferry",
+        "glo": "West of Ferry"
+      }
+    }
+  ]
+}

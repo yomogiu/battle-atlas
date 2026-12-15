@@ -33,7 +33,12 @@ function flagIcon(side='logo'){
   }
   return art(22,21,f)
 }
-function portrait(type){
+function portrait(type,side=0){
+  if(type==='ship'){
+    let svg='';
+    paintShip((...args)=>svg+=box(...args),side);
+    return art(20,20,svg)
+  }
   let citizen=type==='citizen',red=type==='swiss',brass=red||type==='officer',elder=type==='veteran',dark=type==='prussian'||type==='officer';
   let P={x:'#242037',h:citizen?'#be3325':dark?'#222036':'#252439',t:citizen?'#f2552e':'#39384a',g:brass?'#ebb341':citizen?'#8b1f1d':'#d4ac65',s:'#ba613c',f:'#ef985a',l:'#ffca85',b:elder?'#dad3be':'#74402e',a:elder?'#a39581':'#43273a',w:'#ffebbf',o:'#cca069',r:'#bf3329',c:red?'#c3312a':citizen?'#804429':dark?'#263751':'#234b9c',u:red?'#fb5640':citizen?'#bd723e':dark?'#41526a':'#376cc5'};
   let p=citizen?[

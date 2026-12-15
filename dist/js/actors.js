@@ -86,6 +86,19 @@ function parisActors(W,step,battle,t=1,geometry=true){
 }
 const uniforms={guard:'#254894',swiss:'#c7352b',veteran:'#244875',prussian:'#293853',officer:'#253b6a'};
 const people=['#e7c298','#c94026','#2056ad','#995335','#4e758e','#f8e5b8','#694649','#245f80'];
+function paintShip(pixel,side,selected=false){
+  const ink='#392938',stripe=side?'#ce3224':'#234bac';
+  pixel(1,15,18,2,ink);pixel(3,17,14,2,ink);
+  pixel(2,15,16,1,'#c4823c');pixel(4,17,12,1,stripe);
+  for(const x of [5,11,16]){
+    const y=x===11?1:4;
+    pixel(x,y,1,14-y,ink);pixel(x-3,y+3,6,1,ink);
+    pixel(x-2,y+4,4,9-y,'#fff3ce');pixel(x-3,10,1,3,'#e1be85');
+    pixel(x-2,13,4,1,'#bb864b')
+  }
+  pixel(11,1,6,2,stripe);pixel(0,13,3,1,ink);pixel(2,14,2,1,ink);
+  pixel(1,19,18,1,selected?'#ffe34c':'#bce5db')
+}
 function drawActors(ctx,base,cam,actors,time,active,hover,showTroops,showEffects,child=-1){
   const {w,h,depth}=base,S=cam.scale;
   const rect=(x,y,a,b,col)=>{ctx.fillStyle=col;ctx.fillRect(round(x),round(y),max(1,round(a)),max(1,round(b)))};
@@ -98,6 +111,14 @@ function drawActors(ctx,base,cam,actors,time,active,hover,showTroops,showEffects
       if(!f.visible)continue;
       let selected=(hover||active)===id&&(child===-1||child===f.sub);
       if(active&&!selected)ctx.globalAlpha=.46;
+      if(icon==='ship'){
+        // Match the pixel miniature in the roster. Pennants indicate the atlas side.
+        k=max(.7,k*1.7);
+        f.screen=[u,y-7*k];
+        paintShip((a,b,c,d,color)=>rect(u+(a-10)*k,y+(b-19)*k,c*k,d*k,color),f.side,selected);
+        ctx.globalAlpha=1;
+        continue
+      }
       rect(u-k*3,y-k,7*k,2*k,selected?'#ffda62':'#3e302aa6');
       let civilian=icon==='citizen',jacket=uniforms[icon]||people[floor(seed*people.length)];
       let hat=civilian?(seed<.45?'#ad281c':seed>.87?'#ebc292':'#422831'):'#211f32';
@@ -161,10 +182,10 @@ function fieldActors(W,step,battle,t=1){
          if(sub===scene.scatter[1]){X-=x-a;Z-=z-b}
          else {X+=(x-a)*.66*(r()-.5);Z+=(x-a)*.7*(r()-.5)}
        }
-       figures.push({x:X,z:Z,h:W.terrain(X,Z)+.27+(h-W.terrain(x,z)),seed:r(),icon:u.icon,id:u.id,scale:.73,sub,walking})
+       figures.push({x:X,z:Z,h:W.terrain(X,Z)+.27+(h-W.terrain(x,z)),seed:r(),side,icon:u.icon,id:u.id,scale:.73,sub,walking})
      }
    }
-   if(army.flag!=='none')flags.push({x,z,h,style:army.flag,size:.83});
+   if(army.flag!=='none'&&u.icon!=='ship')flags.push({x,z,h,style:army.flag,size:.83});
  }
  for(const [x,z] of scene.smoke||[])clouds.push({x,z,h:W.terrain(x,z)+2,big:true});
  const quiet=scene.lull&&t>scene.lull[0]&&t<scene.lull[1];

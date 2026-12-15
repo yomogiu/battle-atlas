@@ -61,3 +61,19 @@ const after=kit.compile(json(conc.pack));
 assert.equal(kit.headcount(after.sides[1].units.find(u=>u.id==='search')),'≈120');
 assert.equal(kit.headcount(after.sides[1]),'≈96');
 console.log('Strength normalization, shared totals and separate detachments passed.');
+const naval=require('./packs/valcour-island.json');
+const fleet=kit.compile(naval);
+const afloat=fleet.actors(fleet.build(),0,fleet,0.5);
+assert(afloat.figures.length>0&&afloat.figures.every(f=>f.icon==='ship'));
+assert.deepEqual([...new Set(afloat.figures.map(f=>f.side))],[0,1]);
+assert.equal(afloat.flags.length,0);
+for(const [edit,match] of [
+ [p=>p.start='1776-02-31',/YYYY/],
+ [p=>p.review='<bad>',/plain text/],
+ [p=>p.terrain.sea=false,/Islands/],
+ [p=>p.terrain.islands=[[0,0,-1,5]],/radius/],
+ [p=>p.sides[0].units[0].rows=2,/one ship/]
+]){
+ const bad=json(naval);edit(bad);assert.throws(()=>kit.compile(bad),match);
+}
+console.log('Naval markers, chart validation, chronology and review fields passed.');

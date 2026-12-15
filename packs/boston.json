@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "id": "boston",
+  "name": "Dorchester Heights",
+  "campaign": "American Revolution",
+  "start": "1776-03-04",
+  "date": "4–17 March 1776",
+  "place": "Boston, MA",
+  "overview": [
+    "After eleven months of siege, Washington’s army occupied the heights south of Boston. Henry Knox had brought heavy stores from the Lake Champlain region during winter."
+  ],
+  "review": "The scene covers the end of the siege. The 2,500 figure follows the Dorchester account for the working column and escort together. July 1775 returns would misstate the forces available in March.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust dates the overnight occupation and the evacuation. The Park Service confirms the March 4 move. The separate Dorchester article identifies Thomas and Goddard.",
+  "sources": [
+    [
+      "American Battlefield Trust · Dorchester Heights",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/boston",
+      "The Trust dates the overnight occupation and the evacuation. The Park Service confirms the March 4 move. The separate Dorchester article identifies Thomas and Goddard."
+    ],
+    [
+      "Wikipedia · Siege of Boston",
+      "https://en.wikipedia.org/wiki/Siege_of_Boston",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ],
+    [
+      "National Park Service · Dorchester Heights",
+      "https://www.nps.gov/bost/learn/historyculture/dohe.htm",
+      "The occupation and its commemoration."
+    ],
+    [
+      "Wikipedia · Fortification of Dorchester Heights",
+      "https://en.wikipedia.org/wiki/Fortification_of_Dorchester_Heights",
+      "Working party, transport and projected British response."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760304,
+    "hills": [
+      [
+        11,
+        29,
+        15,
+        11,
+        10
+      ],
+      [
+        -48,
+        -23,
+        20,
+        17,
+        5
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -51,
+          32
+        ],
+        [
+          -28,
+          22
+        ],
+        [
+          2,
+          -5
+        ]
+      ],
+      [
+        3,
+        [
+          -40,
+          29
+        ],
+        [
+          -10,
+          36
+        ],
+        [
+          11,
+          29
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        29,
+        [
+          29,
+          -95
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          42,
+          6
+        ],
+        [
+          91,
+          -13
+        ]
+      ],
+      [
+        12,
+        [
+          -70,
+          -7
+        ],
+        [
+          -14,
+          -26
+        ],
+        [
+          29,
+          -22
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -9,
+        -14,
+        2
+      ],
+      [
+        -4,
+        3,
+        2
+      ]
+    ]
+  },
+  "places": {
+    "Roxbury": [
+      -31,
+      24
+    ],
+    "Dorchester Heights": [
+      11,
+      29
+    ],
+    "Boston Harbor": [
+      36,
+      -7
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Army",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "wash",
+          "name": "Washington · Cambridge",
+          "short": "Washington",
+          "kind": "Continental headquarters",
+          "note": "General George Washington coordinated the siege from Cambridge. Israel Putnam prepared a separate crossing in case Howe moved against Dorchester.",
+          "at": [
+            -46,
+            -22
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "North of Roxbury"
+        },
+        {
+          "id": "thom",
+          "name": "Thomas · Dorchester column",
+          "short": "Thomas",
+          "kind": "Working parties and escort",
+          "note": "Brigadier General John Thomas led the night movement. John Goddard organized transport. Henry Knox’s artillerymen supported the operation.",
+          "people": 2500,
+          "estimate": true,
+          "at": [
+            -32,
+            31
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Roxbury"
+        },
+        {
+          "id": "ward",
+          "name": "Ward · Roxbury",
+          "short": "Ward",
+          "kind": "Continental right wing",
+          "note": "Major General Artemas Ward oversaw the southern siege lines. Thomas’s party came from this sector and should not be added to a separate wing total.",
+          "at": [
+            -39,
+            17
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Roxbury"
+        }
+      ]
+    },
+    {
+      "name": "British army and transports",
+      "label": "British",
+      "units": [
+        {
+          "id": "howe",
+          "name": "Howe · Boston garrison",
+          "short": "Howe",
+          "kind": "British army",
+          "note": "General William Howe had succeeded Thomas Gage. He considered an assault before weather and the strengthening position changed his plans.",
+          "at": [
+            1,
+            -6
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Boston Harbor"
+        },
+        {
+          "id": "perc",
+          "name": "Percy · Proposed landing",
+          "short": "Percy",
+          "kind": "Selected British battalions",
+          "note": "Lord Percy was assigned to lead a projected counterattack. No landing on Dorchester Heights took place.",
+          "at": [
+            8,
+            -17
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Boston Harbor"
+        },
+        {
+          "id": "fleet",
+          "name": "Evacuation transports",
+          "short": "Evacuation transports",
+          "kind": "Royal Navy and merchant shipping",
+          "note": "Ships took out troops and Loyalist civilians. The final destination of the main body was Halifax.",
+          "at": [
+            36,
+            -16
+          ],
+          "icon": "ship",
+          "location": "North of Boston Harbor"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "4 March",
+      "title": "The night march",
+      "focus": "Roxbury",
+      "caption": "While the old siege lines draw attention, Thomas moves from Roxbury to Dorchester under cover of darkness.",
+      "why": "Prefabricated works and transport allow the column to establish a position before daylight.",
+      "watch": {
+        "thom": "Move onto the heights",
+        "ward": "Hold the siege line"
+      },
+      "paths": {
+        "thom": [
+          [
+            0.0,
+            -32,
+            31
+          ],
+          [
+            0.47,
+            -12,
+            36
+          ],
+          [
+            0.93,
+            11,
+            29
+          ]
+        ]
+      },
+      "locations": {
+        "thom": "Dorchester Heights"
+      }
+    },
+    {
+      "time": "5 March",
+      "title": "A changed harbor",
+      "focus": "Dorchester Heights",
+      "caption": "Howe sees the new works above Boston Harbor. Percy prepares to cross, but severe weather interrupts the plan.",
+      "why": "Howe faces an increasingly costly prospect as the Americans strengthen the heights.",
+      "watch": {
+        "perc": "Assemble without landing",
+        "thom": "Consolidate the position"
+      },
+      "move": {
+        "perc": [
+          12,
+          0
+        ]
+      },
+      "locations": {
+        "perc": "West of Boston Harbor"
+      }
+    },
+    {
+      "time": "17 March",
+      "title": "Evacuation Day",
+      "focus": "Boston Harbor",
+      "caption": "The garrison and many Loyalist residents embark. Continental troops enter Boston as the transports clear the town.",
+      "why": "The siege ends. The main British army will return by sea to the New York area.",
+      "watch": {
+        "fleet": "Depart toward the outer harbor",
+        "ward": "Enter Boston"
+      },
+      "exit": [
+        "perc",
+        "howe"
+      ],
+      "move": {
+        "fleet": [
+          61,
+          -20
+        ]
+      },
+      "paths": {
+        "ward": [
+          [
+            0.0,
+            -39,
+            17
+          ],
+          [
+            0.47,
+            -19,
+            9
+          ],
+          [
+            0.93,
+            0,
+            -4
+          ]
+        ]
+      },
+      "locations": {
+        "fleet": "Northeast of Boston Harbor",
+        "ward": "North of Dorchester Heights"
+      }
+    }
+  ]
+}

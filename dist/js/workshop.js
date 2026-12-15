@@ -104,18 +104,26 @@ function reviewBatch(batch){
 function renderLibrary(){
  const menu=$('#battleMenu');
  menu.innerHTML='<div class="shelfTop"><h2>Battles</h2><button id="newStudy">'+icon('plus',17)+'Workshop</button></div>'+
-   '<input type="search" id="filterBattles" aria-label="Search battles" placeholder="Find a battle, war or year"><div id="libraryList"></div>'+(atlas.some(b=>b.local)?'<button id="backup" class="textBtn">Export saved studies</button>':'');
+   '<input type="search" id="filterBattles" aria-label="Search battles" placeholder="Battle, year, commander, unit or ship"><div id="libraryList"></div>'+(atlas.some(b=>b.local)?'<button id="backup" class="textBtn">Export saved studies</button>':'');
  if($('#backup'))$('#backup').onclick=()=>download('My-Battle-Atlas.json',JSON.stringify(atlas.filter(b=>b.local).map(b=>b.pack),null,2),'application/json');
  function filter(){
    const q=$('#filterBattles').value.trim().toLowerCase();
    const groups=new Map();
    for(const [i,b] of atlas.entries()){
-     if(![b.name,b.place,b.date,b.campaign,b.id].join(' ').toLowerCase().includes(q))continue;
+     const roster=b.sides.flatMap(s=>[s.name,...s.units.flatMap(u=>[u.name,u.kind,u.note,...(u.children||[]).flatMap(c=>c.slice(0,2))])]);
+     const terms=[b.name,b.place,b.date,b.campaign,b.id,...roster, ...b.overview,
+       b.pack?.terrain?.sea?'naval sea fleet':'',b.pack?.review?'review':''].join(' ').toLowerCase();
+     if(!q.split(/\s+/).every(word=>terms.includes(word)))continue;
      if(!groups.has(b.campaign))groups.set(b.campaign,[]);
      groups.get(b.campaign).push([b,i])
    }
+   for(const entries of groups.values())entries.sort(([a],[b])=>{
+     const byDate=(a.pack?.start||'9999').localeCompare(b.pack?.start||'9999');
+     const april19=['lexington','concord','battle-road'];
+     return byDate||april19.indexOf(a.id)-april19.indexOf(b.id)
+   });
    $('#libraryList').innerHTML=[...groups].map(([campaign,entries])=>
-    '<h3>'+attr(campaign)+'</h3>'+entries.map(([b,i])=>'<div class="shelfRow"><button class="menuRow" data-i="'+i+'"><span>'+attr(b.name)+'<small>'+attr(b.date)+' · '+attr(b.place)+(b.local?' · Local':b===previewEntry?' · Preview':'')+'</small></span>'+(battle===b?icon('check',18):'')+'</button>'+
+    '<h3>'+attr(campaign)+' · '+entries.length+'</h3>'+entries.map(([b,i])=>'<div class="shelfRow"><button class="menuRow" data-i="'+i+'"><span>'+attr(b.name)+(b.pack?.terrain?.sea?' <em class="seaTag">Naval</em>':'')+'<small>'+attr(b.date)+' · '+attr(b.place)+(b.local?' · Local':b===previewEntry?' · Preview':'')+'</small></span>'+(battle===b?icon('check',18):'')+'</button>'+
       (b.local?'<button class="editLocal" data-i="'+i+'">Edit</button>':'')+'</div>').join('')).join('')||'<p>No matching battles.</p>';
    for(const e of $$('.menuRow'))e.onclick=()=>{closeMenus();if(battle!==atlas[e.dataset.i])setBattle(atlas[e.dataset.i]);chime()};
    for(const e of $$('.editLocal'))e.onclick=()=>openWorkshop(atlas[e.dataset.i])

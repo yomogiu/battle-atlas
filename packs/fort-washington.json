@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "id": "fort-washington",
+  "name": "Fort Washington",
+  "campaign": "American Revolution",
+  "start": "1776-11-16",
+  "date": "16 November 1776",
+  "place": "Upper Manhattan, NY",
+  "overview": [
+    "The last major Continental post on Manhattan stood opposite Fort Lee. Colonel Robert Magaw held the fort and a much longer perimeter of outer defenses."
+  ],
+  "review": "The Trust describes three main approaches. Accounts counting the separate Highland landing give four. Unit headcounts refer to selected sectors only. The totals are rounded.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. Both sources give about 8,000 against 3,000. The Trust confirms Percy, Mathew and Cornwallis. Rawlings and the separate landing follow Wikipedia.",
+  "sources": [
+    [
+      "American Battlefield Trust · Fort Washington",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/fort-washington",
+      "Both sources give about 8,000 against 3,000. The Trust confirms Percy, Mathew and Cornwallis. Rawlings and the separate landing follow Wikipedia."
+    ],
+    [
+      "Wikipedia · Battle of Fort Washington",
+      "https://en.wikipedia.org/wiki/Battle_of_Fort_Washington",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17761116,
+    "hills": [
+      [
+        -12,
+        -9,
+        17,
+        40,
+        8
+      ]
+    ],
+    "woods": [
+      [
+        -17,
+        -28,
+        13,
+        9,
+        37
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -14,
+          -60
+        ],
+        [
+          -9,
+          0
+        ],
+        [
+          -3,
+          55
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        20,
+        [
+          -39,
+          -90
+        ],
+        [
+          -36,
+          0
+        ],
+        [
+          -36,
+          90
+        ]
+      ],
+      [
+        15,
+        [
+          18,
+          -85
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          34,
+          90
+        ]
+      ]
+    ],
+    "walls": [
+      [
+        -22,
+        -7,
+        -2,
+        -7
+      ],
+      [
+        -2,
+        -7,
+        -2,
+        7
+      ],
+      [
+        -2,
+        7,
+        -22,
+        7
+      ],
+      [
+        -22,
+        7,
+        -22,
+        -7
+      ],
+      [
+        -21,
+        21,
+        11,
+        21
+      ],
+      [
+        -23,
+        31,
+        10,
+        31
+      ]
+    ]
+  },
+  "places": {
+    "Northern ridge": [
+      -14,
+      -25
+    ],
+    "Harlem River": [
+      32,
+      2
+    ],
+    "Fort Washington": [
+      -12,
+      0
+    ]
+  },
+  "sides": [
+    {
+      "name": "Magaw’s garrison",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "mag",
+          "name": "Magaw · Fort Washington",
+          "short": "Magaw",
+          "kind": "5th Pennsylvania and other defenders",
+          "note": "Colonel Robert Magaw commanded the post. Washington and Nathanael Greene returned to the New Jersey shore during the fighting.",
+          "at": [
+            -12,
+            0
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fort Washington"
+        },
+        {
+          "id": "raw",
+          "name": "Rawlings · Northern heights",
+          "short": "Rawlings",
+          "kind": "Maryland and Virginia Rifle Regiment",
+          "note": "Lieutenant Colonel Moses Rawlings commanded the northern riflemen. The figure applies to the men resisting Knyphausen.",
+          "people": 250,
+          "estimate": true,
+          "at": [
+            -14,
+            -25
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northern ridge"
+        },
+        {
+          "id": "cad",
+          "name": "Cadwalader · Southern lines",
+          "short": "Cadwalader",
+          "kind": "Pennsylvania troops",
+          "note": "Colonel Lambert Cadwalader directed the southern defense. Captain Alexander Graydon was among the forward company officers.",
+          "at": [
+            -5,
+            26
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Fort Washington"
+        },
+        {
+          "id": "east",
+          "name": "Eastern detachments",
+          "short": "Eastern detachments",
+          "kind": "Militia and Continental troops",
+          "note": "The Harlem River side included separate positions. The marker combines parties forced back from the landings.",
+          "at": [
+            17,
+            0
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Harlem River"
+        }
+      ],
+      "people": 3000,
+      "estimate": true
+    },
+    {
+      "name": "Howe’s army",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "kny",
+          "name": "Knyphausen · Northern force",
+          "short": "Knyphausen",
+          "kind": "Hessian division",
+          "note": "Lieutenant General Wilhelm von Knyphausen approached from the north. Colonel Johann Rall led a separate part of this attack.",
+          "at": [
+            -11,
+            -43
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Rall’s brigade",
+              "Hessian division",
+              -2.5,
+              0.0
+            ],
+            [
+              "Main Hessian column",
+              "Hessian division",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "North of Northern ridge"
+        },
+        {
+          "id": "per",
+          "name": "Percy · Southern force",
+          "short": "Percy",
+          "kind": "British and Hessian infantry",
+          "note": "Lord Percy advanced in two columns. The estimate includes his German contingent.",
+          "people": 3000,
+          "estimate": true,
+          "at": [
+            -3,
+            44
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Fort Washington"
+        },
+        {
+          "id": "mat",
+          "name": "Mathew · Eastern landing",
+          "short": "Mathew",
+          "kind": "Guards and supports",
+          "note": "Edward Mathew led the Guards across the Harlem River. Lord Cornwallis followed with reinforcements.",
+          "at": [
+            49,
+            -17
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Harlem River"
+        },
+        {
+          "id": "stir",
+          "name": "Stirling · Additional landing",
+          "short": "Stirling",
+          "kind": "42nd Foot",
+          "note": "Lieutenant Colonel Thomas Stirling led the Highlanders. He was a British officer, distinct from the American Lord Stirling.",
+          "at": [
+            47,
+            22
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Harlem River"
+        }
+      ],
+      "people": 8000,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "On the northern heights",
+      "focus": "Northern ridge",
+      "caption": "Rawlings checks the first Hessian advances. Percy approaches the southern works and waits for movement across the Harlem.",
+      "why": "Magaw’s command is distributed over a perimeter far beyond the fort itself.",
+      "watch": {
+        "kny": "Approach from the north",
+        "raw": "Hold the wooded ridge"
+      },
+      "move": {
+        "kny": [
+          -13,
+          -32
+        ],
+        "per": [
+          -3,
+          35
+        ]
+      },
+      "locations": {
+        "kny": "North of Northern ridge",
+        "per": "South of Fort Washington"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "The eastern landings",
+      "focus": "Harlem River",
+      "caption": "Mathew and Cornwallis cross from the east. Stirling lands farther south. Percy resumes his advance.",
+      "why": "Cadwalader’s route back to the fort is now threatened. Magaw orders him to retire.",
+      "watch": {
+        "mat": "Reach Manhattan",
+        "cad": "Leave the southern lines"
+      },
+      "move": {
+        "mat": [
+          16,
+          -13
+        ],
+        "stir": [
+          16,
+          16
+        ],
+        "per": [
+          -3,
+          23
+        ],
+        "cad": [
+          -8,
+          10
+        ],
+        "east": [
+          3,
+          -2
+        ]
+      },
+      "locations": {
+        "mat": "Northwest of Harlem River",
+        "stir": "Southwest of Harlem River",
+        "per": "South of Fort Washington",
+        "cad": "South of Fort Washington",
+        "east": "East of Fort Washington"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The perimeter collapses",
+      "focus": "Fort Washington",
+      "caption": "Rawlings’s survivors also fall back. The Hessians reach the ground between the fort and the Hudson. Magaw surrenders.",
+      "why": "Thousands enter captivity. The remaining American force across the Hudson must soon evacuate Fort Lee.",
+      "watch": {
+        "raw": "Withdraw to the fort",
+        "mag": "Surrender the garrison"
+      },
+      "move": {
+        "raw": [
+          -14,
+          -8
+        ],
+        "kny": [
+          -23,
+          -7
+        ],
+        "per": [
+          -6,
+          16
+        ],
+        "mat": [
+          6,
+          -10
+        ],
+        "east": [
+          -3,
+          1
+        ]
+      },
+      "locations": {
+        "raw": "North of Fort Washington",
+        "kny": "Northwest of Fort Washington",
+        "per": "South of Fort Washington",
+        "mat": "Northeast of Fort Washington",
+        "east": "East of Fort Washington"
+      }
+    }
+  ],
+  "strengthAt": "Fort and outer works · 16 November"
+}

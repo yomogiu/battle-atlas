@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "id": "quebec",
+  "name": "Assault on Québec",
+  "campaign": "American Revolution",
+  "start": "1775-12-31",
+  "date": "31 December 1775",
+  "place": "Québec City, Canada",
+  "overview": [
+    "Richard Montgomery came downriver from Montréal. Benedict Arnold reached Québec by a difficult route through Maine. The two forces attempted to meet in the Lower Town during a snowstorm."
+  ],
+  "review": "The published order includes units from the wider campaign. Only selected local detachments are shown. The 1,200 and 1,800 estimates cover opposing forces, not the number at either barricade.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust confirms the split assault, Montgomery’s death and Arnold’s wound. The barrier commands and Palace Gate sortie follow Wikipedia.",
+  "sources": [
+    [
+      "American Battlefield Trust · Assault on Québec",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/quebec",
+      "The Trust confirms the split assault, Montgomery’s death and Arnold’s wound. The barrier commands and Palace Gate sortie follow Wikipedia."
+    ],
+    [
+      "Wikipedia · Battle of Quebec (1775)",
+      "https://en.wikipedia.org/wiki/Battle_of_Quebec_(1775)",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17751231,
+    "hills": [
+      [
+        -10,
+        -2,
+        25,
+        19,
+        11
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -56,
+          40
+        ],
+        [
+          -8,
+          26
+        ],
+        [
+          27,
+          16
+        ],
+        [
+          27,
+          -13
+        ],
+        [
+          0,
+          -32
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        22,
+        [
+          -85,
+          62
+        ],
+        [
+          0,
+          45
+        ],
+        [
+          46,
+          25
+        ],
+        [
+          51,
+          -16
+        ],
+        [
+          26,
+          -70
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        7,
+        -9
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "walls": [
+      [
+        -33,
+        16,
+        -33,
+        -16
+      ],
+      [
+        -33,
+        -16,
+        3,
+        -19
+      ],
+      [
+        20,
+        -10,
+        33,
+        -10
+      ],
+      [
+        22,
+        10,
+        34,
+        10
+      ],
+      [
+        -10,
+        18,
+        -7,
+        30
+      ]
+    ]
+  },
+  "places": {
+    "Upper Town": [
+      -19,
+      1
+    ],
+    "Près-de-Ville": [
+      -9,
+      24
+    ],
+    "Sault-au-Matelot": [
+      26,
+      -6
+    ],
+    "Palace Gate": [
+      0,
+      -19
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental expedition",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "mont",
+          "name": "Montgomery · Southern column",
+          "short": "Montgomery",
+          "kind": "New York troops",
+          "note": "Brigadier General Richard Montgomery led the column under the cliff. Lieutenant Colonel Donald Campbell took over the survivors after Montgomery fell.",
+          "at": [
+            -36,
+            33
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Près-de-Ville"
+        },
+        {
+          "id": "arn",
+          "name": "Arnold and Morgan · Northern column",
+          "short": "Arnold and Morgan",
+          "kind": "New England infantry and rifle companies",
+          "note": "Colonel Benedict Arnold was wounded before reaching the planned junction. Captain Daniel Morgan assumed the lead.",
+          "at": [
+            0,
+            -35
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Morgan’s company",
+              "Virginia",
+              -5.0,
+              0.0
+            ],
+            [
+              "Smith’s company",
+              "Pennsylvania",
+              0.0,
+              0.0
+            ],
+            [
+              "Hendricks’s company",
+              "Pennsylvania",
+              5.0,
+              0.0
+            ]
+          ],
+          "location": "North of Palace Gate"
+        },
+        {
+          "id": "liv",
+          "name": "Livingston · Diversion",
+          "short": "Livingston",
+          "kind": "Canadian volunteers",
+          "note": "Colonel James Livingston’s Canadians demonstrated against the upper defenses. Another diversion involved Jacob Brown.",
+          "at": [
+            -53,
+            4
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "West of Upper Town"
+        }
+      ],
+      "people": 1200,
+      "estimate": true
+    },
+    {
+      "name": "Québec garrison",
+      "label": "Garrison",
+      "units": [
+        {
+          "id": "car",
+          "name": "Carleton · Upper Town",
+          "short": "Carleton",
+          "kind": "Headquarters and garrison",
+          "note": "Governor Guy Carleton directed a mixed defense. Lieutenant Colonel Allan Maclean commanded the Royal Highland Emigrants.",
+          "at": [
+            -15,
+            -6
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Upper Town"
+        },
+        {
+          "id": "south",
+          "name": "Près-de-Ville guard",
+          "short": "Près-de-Ville guard",
+          "kind": "Canadien militia and sailors",
+          "note": "A small guard held the narrow southern entrance beneath the cliff. Its resistance ended Montgomery’s advance.",
+          "at": [
+            -9,
+            24
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Près-de-Ville"
+        },
+        {
+          "id": "bar",
+          "name": "Lower Town barricades",
+          "short": "Lower Town barricades",
+          "kind": "Canadien militia and regulars",
+          "note": "Henry Caldwell reinforced the defenders. The second barrier included militia under Voyer and men of the 7th Foot.",
+          "at": [
+            26,
+            -6
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "Canadien militia",
+              "Lower Town",
+              -2.5,
+              0.0
+            ],
+            [
+              "7th Foot",
+              "Royal Fusiliers detachment",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Sault-au-Matelot"
+        },
+        {
+          "id": "laws",
+          "name": "Laws · Sortie",
+          "short": "Laws",
+          "kind": "Highland troops and sailors",
+          "note": "Captain George Laws left the Palace Gate and blocked Morgan’s way back.",
+          "rows": 3,
+          "columns": 4
+        }
+      ],
+      "people": 1800,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Before dawn",
+      "title": "Separate approaches",
+      "focus": "Upper Town",
+      "caption": "Livingston draws attention to the walls. Montgomery follows the river from the southwest while Arnold approaches from the north.",
+      "why": "The two columns expect to join in the Lower Town. Neither can see what happens on the far side of the city.",
+      "watch": {
+        "mont": "Follow the cliff",
+        "arn": "Approach from the north"
+      },
+      "move": {
+        "liv": [
+          -36,
+          4
+        ],
+        "mont": [
+          -18,
+          28
+        ],
+        "arn": [
+          15,
+          -24
+        ]
+      },
+      "locations": {
+        "liv": "West of Upper Town",
+        "mont": "Southwest of Près-de-Ville",
+        "arn": "East of Palace Gate"
+      }
+    },
+    {
+      "time": "Snowstorm",
+      "title": "The southern column stops",
+      "focus": "Près-de-Ville",
+      "caption": "Montgomery falls with several of his leading men. The survivors start back. Arnold is wounded on the other approach.",
+      "why": "Command changes on both sides of the planned junction. Only the northern column continues.",
+      "watch": {
+        "mont": "Retire under Campbell",
+        "arn": "Pass command to Morgan"
+      },
+      "paths": {
+        "mont": [
+          [
+            0.0,
+            -18,
+            28
+          ],
+          [
+            0.47,
+            -11,
+            28
+          ],
+          [
+            0.93,
+            -30,
+            34
+          ]
+        ]
+      },
+      "move": {
+        "arn": [
+          24,
+          -16
+        ]
+      },
+      "locations": {
+        "arn": "North of Sault-au-Matelot",
+        "mont": "Southwest of Près-de-Ville"
+      }
+    },
+    {
+      "time": "Dawn",
+      "title": "Morgan presses on",
+      "focus": "Sault-au-Matelot",
+      "caption": "Morgan’s men pass the first barricade and stop before a second. Caldwell and reinforcements reach the defenders.",
+      "why": "Narrow streets delay the column. No one comes from the south to join it.",
+      "watch": {
+        "arn": "Enter the Lower Town",
+        "bar": "Hold the second barrier"
+      },
+      "move": {
+        "arn": [
+          27,
+          3
+        ],
+        "bar": [
+          28,
+          13
+        ]
+      },
+      "exit": [
+        "mont"
+      ],
+      "locations": {
+        "arn": "South of Sault-au-Matelot",
+        "bar": "South of Sault-au-Matelot"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "The retreat closes",
+      "focus": "Palace Gate",
+      "caption": "Laws comes out through the Palace Gate and retakes the first barrier. Morgan and hundreds of others surrender.",
+      "why": "The remaining Americans continue a blockade until British reinforcements arrive in the spring.",
+      "watch": {
+        "laws": "Return to the first barrier",
+        "arn": "Surrender in the Lower Town"
+      },
+      "paths": {
+        "laws": [
+          [
+            0.0,
+            0,
+            -19
+          ],
+          [
+            0.47,
+            17,
+            -23
+          ],
+          [
+            0.93,
+            25,
+            -10
+          ]
+        ]
+      },
+      "move": {
+        "liv": [
+          -58,
+          11
+        ]
+      },
+      "locations": {
+        "liv": "West of Upper Town",
+        "laws": "Sault-au-Matelot"
+      }
+    }
+  ],
+  "strengthAt": "Québec · opposing forces"
+}

@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "id": "princeton",
+  "name": "Princeton",
+  "campaign": "American Revolution",
+  "start": "1777-01-03",
+  "date": "3 January 1777",
+  "place": "Princeton, NJ",
+  "overview": [
+    "Cornwallis expected Washington to be south of Trenton. Instead the Continental Army approached Princeton from the southeast just as Charles Mawhood began his own march toward Trenton."
+  ],
+  "review": "The assignment given to Hugh Mercer and the exact point where he separated from the main column are disputed. A 1,200-man British estimate here differs from 1,400 often given for troops left at Princeton.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust establishes the meeting, Mercer’s fall and Washington’s rally. Wikipedia describes the divided movements of the 17th, 40th and 55th.",
+  "sources": [
+    [
+      "American Battlefield Trust · Princeton",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/princeton",
+      "The Trust establishes the meeting, Mercer’s fall and Washington’s rally. Wikipedia describes the divided movements of the 17th, 40th and 55th."
+    ],
+    [
+      "Wikipedia · Battle of Princeton",
+      "https://en.wikipedia.org/wiki/Battle_of_Princeton",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17770103,
+    "woods": [
+      [
+        -10,
+        12,
+        10,
+        8,
+        13
+      ],
+      [
+        50,
+        9,
+        17,
+        17,
+        45
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -70,
+          54
+        ],
+        [
+          -31,
+          11
+        ],
+        [
+          28,
+          -29
+        ]
+      ],
+      [
+        3,
+        [
+          42,
+          55
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          28,
+          -29
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        6,
+        [
+          -79,
+          -14
+        ],
+        [
+          -31,
+          11
+        ],
+        [
+          -9,
+          49
+        ],
+        [
+          37,
+          78
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        30,
+        -28,
+        2
+      ],
+      [
+        -17,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        -35,
+        16,
+        -26,
+        6,
+        5
+      ]
+    ]
+  },
+  "places": {
+    "Stony Brook": [
+      -31,
+      11
+    ],
+    "Clarke orchard": [
+      -12,
+      10
+    ],
+    "Princeton road": [
+      10,
+      -10
+    ],
+    "Nassau Hall": [
+      29,
+      -28
+    ]
+  },
+  "sides": [
+    {
+      "name": "Washington’s army",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "merc",
+          "name": "Mercer · Detached brigade",
+          "short": "Mercer",
+          "kind": "Continental infantry",
+          "note": "Brigadier General Hugh Mercer led a mixed detachment toward the western road. He was mortally wounded and died on January 12.",
+          "people": 350,
+          "estimate": true,
+          "at": [
+            -6,
+            33
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Clarke orchard"
+        },
+        {
+          "id": "cad",
+          "name": "Cadwalader · Associators",
+          "short": "Cadwalader",
+          "kind": "Philadelphia militia",
+          "note": "Brigadier General John Cadwalader’s militia arrived as Mercer’s brigade broke. They rallied with Washington’s help.",
+          "at": [
+            18,
+            38
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Clarke orchard"
+        },
+        {
+          "id": "sul",
+          "name": "Sullivan · Head of column",
+          "short": "Sullivan",
+          "kind": "Continental division",
+          "note": "Major General John Sullivan continued toward Princeton. His column included Arthur St. Clair’s brigade.",
+          "at": [
+            31,
+            27
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Princeton road"
+        },
+        {
+          "id": "wash",
+          "name": "Washington · Reinforcements",
+          "short": "Washington",
+          "kind": "Following brigades",
+          "note": "Washington rode forward to restore the line. Colonel Daniel Hitchcock’s New England brigade helped turn the fight.",
+          "at": [
+            40,
+            41
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Princeton road"
+        }
+      ],
+      "people": 4500,
+      "estimate": true
+    },
+    {
+      "name": "Princeton detachment",
+      "label": "British",
+      "units": [
+        {
+          "id": "maw",
+          "name": "Mawhood · 17th Foot",
+          "short": "Mawhood",
+          "kind": "Marching detachment",
+          "note": "Lieutenant Colonel Charles Mawhood turned back after spotting Americans. Much of the 17th eventually escaped toward Trenton.",
+          "at": [
+            -35,
+            19
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Stony Brook"
+        },
+        {
+          "id": "fifty",
+          "name": "55th Foot",
+          "short": "55th Foot",
+          "kind": "Marching detachment",
+          "note": "Parts of the regiment turned toward Princeton, where they met Sullivan’s column.",
+          "at": [
+            -19,
+            0
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Clarke orchard"
+        },
+        {
+          "id": "fort",
+          "name": "40th Foot",
+          "short": "40th Foot",
+          "kind": "Town garrison",
+          "note": "The 40th was left in Princeton. Some defenders eventually took refuge in Nassau Hall.",
+          "at": [
+            27,
+            -27
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Nassau Hall"
+        }
+      ],
+      "people": 1200,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "Columns meet",
+      "focus": "Stony Brook",
+      "caption": "Mawhood spots the Americans and turns back. Mercer heads toward the western road. Sullivan continues north.",
+      "why": "Neither commander expected a meeting on the fields southwest of Princeton.",
+      "watch": {
+        "maw": "Reverse the march",
+        "merc": "Approach the orchard"
+      },
+      "paths": {
+        "maw": [
+          [
+            0.0,
+            -35,
+            19
+          ],
+          [
+            0.47,
+            -31,
+            7
+          ],
+          [
+            0.93,
+            -19,
+            8
+          ]
+        ]
+      },
+      "move": {
+        "merc": [
+          -14,
+          19
+        ],
+        "sul": [
+          20,
+          6
+        ],
+        "fifty": [
+          5,
+          -11
+        ]
+      },
+      "locations": {
+        "merc": "South of Clarke orchard",
+        "sul": "Southeast of Princeton road",
+        "fifty": "Princeton road",
+        "maw": "West of Clarke orchard"
+      }
+    },
+    {
+      "time": "Soon after",
+      "title": "Mercer falls",
+      "focus": "Clarke orchard",
+      "caption": "The 17th drives back Mercer’s men. Mercer is mortally wounded. Cadwalader’s arriving militia also waver.",
+      "why": "Washington comes forward with reinforcements while Sullivan continues a separate fight on the town road.",
+      "watch": {
+        "cad": "Try to restore the line",
+        "wash": "Bring up support"
+      },
+      "move": {
+        "merc": [
+          -9,
+          25
+        ],
+        "cad": [
+          1,
+          20
+        ],
+        "maw": [
+          -11,
+          15
+        ],
+        "wash": [
+          11,
+          24
+        ],
+        "sul": [
+          13,
+          -6
+        ]
+      },
+      "locations": {
+        "merc": "South of Clarke orchard",
+        "cad": "Southeast of Clarke orchard",
+        "maw": "Clarke orchard",
+        "wash": "Southeast of Clarke orchard",
+        "sul": "Princeton road"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The line rallies",
+      "focus": "Princeton road",
+      "caption": "Washington leads the rallied line forward. Mawhood’s men escape toward Trenton. Sullivan pushes the British back into town.",
+      "why": "The British detachments can no longer reunite on the field.",
+      "watch": {
+        "wash": "Rally the advance",
+        "maw": "Break away southwest"
+      },
+      "move": {
+        "wash": [
+          -5,
+          8
+        ],
+        "cad": [
+          -16,
+          12
+        ],
+        "fifty": [
+          18,
+          -18
+        ],
+        "sul": [
+          15,
+          -13
+        ]
+      },
+      "paths": {
+        "maw": [
+          [
+            0.0,
+            -11,
+            15
+          ],
+          [
+            0.47,
+            -31,
+            12
+          ],
+          [
+            0.93,
+            -47,
+            30
+          ]
+        ]
+      },
+      "locations": {
+        "wash": "East of Clarke orchard",
+        "cad": "Clarke orchard",
+        "fifty": "Northeast of Princeton road",
+        "sul": "Princeton road",
+        "maw": "Southwest of Stony Brook"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "The college surrenders",
+      "focus": "Nassau Hall",
+      "caption": "Some British soldiers surrender at Nassau Hall. Washington moves on before Cornwallis can return in strength.",
+      "why": "The campaign that began with the Delaware crossing ends with the Americans heading for winter quarters at Morristown.",
+      "watch": {
+        "sul": "Enter Princeton",
+        "wash": "Continue north"
+      },
+      "exit": [
+        "maw",
+        "merc",
+        "fifty"
+      ],
+      "move": {
+        "sul": [
+          23,
+          -24
+        ]
+      },
+      "paths": {
+        "wash": [
+          [
+            0.0,
+            -5,
+            8
+          ],
+          [
+            0.47,
+            8,
+            -21
+          ],
+          [
+            0.93,
+            1,
+            -40
+          ]
+        ]
+      },
+      "locations": {
+        "sul": "Southwest of Nassau Hall",
+        "wash": "Northwest of Nassau Hall"
+      }
+    }
+  ],
+  "strengthAt": "Forces near Princeton"
+}

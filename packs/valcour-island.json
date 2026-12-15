@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "id": "valcour-island",
+  "name": "Valcour Island",
+  "campaign": "American Revolution",
+  "start": "1776-10-11",
+  "date": "11–13 October 1776",
+  "place": "Lake Champlain, NY",
+  "overview": [
+    "Benedict Arnold gathered his small inland fleet between Valcour Island and the western shore. Captain Thomas Pringle sailed south with Governor Guy Carleton aboard Maria."
+  ],
+  "review": "Lists differ on whether Liberty, away on other duties, counts toward Arnold’s fleet. The chart excludes her. Grouped craft follow a common marker only through the initial escape. Their individual fates varied.",
+  "accuracy": "The chart compresses sea room. Ships stand for the vessels or divisions named in the roster. Tracks show relative movement, without exact bearings or wind. The Trust identifies the fleets. Mahan describes the wind, delayed British ships and escape. Individual masters and losses follow the Wikipedia vessel table.",
+  "sources": [
+    [
+      "American Battlefield Trust · Valcour Island",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/valcour-island",
+      "The Trust identifies the fleets. Mahan describes the wind, delayed British ships and escape. Individual masters and losses follow the Wikipedia vessel table."
+    ],
+    [
+      "Wikipedia · Battle of Valcour Island",
+      "https://en.wikipedia.org/wiki/Battle_of_Valcour_Island",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ],
+    [
+      "A. T. Mahan · Major Operations of the Navies",
+      "https://www.gutenberg.org/files/16602/16602-h/16602-h.htm",
+      "Chapter I, especially pages 19–23. Wind and sequence on Lake Champlain."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17761011,
+    "sea": true,
+    "islands": [
+      [
+        -93,
+        0,
+        40,
+        105
+      ],
+      [
+        11,
+        -9,
+        15,
+        29
+      ],
+      [
+        83,
+        18,
+        16,
+        89
+      ]
+    ]
+  },
+  "places": {
+    "Valcour Island": [
+      11,
+      -7
+    ],
+    "Valcour Bay": [
+      -21,
+      8
+    ],
+    "West shore": [
+      -47,
+      27
+    ],
+    "Southward chase": [
+      -31,
+      39
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental lake fleet",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "arn",
+          "name": "Congress · Arnold",
+          "short": "Congress",
+          "kind": "Galley and command vessel",
+          "note": "Brigadier General Benedict Arnold directed the defense from Congress. He later took her ashore and burned her to prevent capture.",
+          "at": [
+            -21,
+            -6
+          ],
+          "icon": "ship",
+          "location": "North of Valcour Bay"
+        },
+        {
+          "id": "wash",
+          "name": "Washington · Waterbury",
+          "short": "Washington",
+          "kind": "Row galley",
+          "note": "Brigadier General David Waterbury flew his flag here. Captain John Thatcher commanded the vessel. Captured on October 13.",
+          "at": [
+            -11,
+            7
+          ],
+          "icon": "ship",
+          "location": "East of Valcour Bay"
+        },
+        {
+          "id": "wing",
+          "name": "Other galleys and schooner",
+          "short": "Other galleys and schooner",
+          "kind": "Lake squadron",
+          "note": "Edward Wigglesworth flew his flag in Trumbull. These ships did not all meet the same fate.",
+          "at": [
+            -29,
+            -25
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Trumbull",
+              "Seth Warner",
+              -9.0,
+              0.0
+            ],
+            [
+              "Lee",
+              "Captain Daviss",
+              0.0,
+              0.0
+            ],
+            [
+              "Revenge",
+              "Isaac Seamon",
+              9.0,
+              0.0
+            ]
+          ],
+          "location": "North of Valcour Bay"
+        },
+        {
+          "id": "sav",
+          "name": "Royal Savage · Hawley",
+          "short": "Royal Savage",
+          "kind": "Schooner",
+          "note": "David Hawley’s schooner grounded near the southern end of the island and burned on October 11.",
+          "at": [
+            13,
+            31
+          ],
+          "icon": "ship",
+          "location": "South of Valcour Island"
+        },
+        {
+          "id": "phil",
+          "name": "Philadelphia · Rue",
+          "short": "Philadelphia",
+          "kind": "Gondola",
+          "note": "Benjamin Rue’s boat sank on the evening of the 11th. Its hull was raised in 1935.",
+          "at": [
+            -32,
+            8
+          ],
+          "icon": "ship",
+          "location": "West of Valcour Bay"
+        },
+        {
+          "id": "boats",
+          "name": "Gondolas · Western group",
+          "short": "Gondolas",
+          "kind": "Flat-bottomed lake craft",
+          "note": "Administrative grouping for the chart. Spitfire sank during the escape. Some of the others were destroyed on October 13.",
+          "at": [
+            -39,
+            -7
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Boston",
+              "Sumner",
+              -13.5,
+              0.0
+            ],
+            [
+              "Connecticut",
+              "Joshua Grant",
+              -4.5,
+              0.0
+            ],
+            [
+              "Jersey",
+              "Grimes",
+              4.5,
+              0.0
+            ],
+            [
+              "Spitfire",
+              "Philip Ulmer",
+              13.5,
+              0.0
+            ]
+          ],
+          "location": "Northwest of Valcour Bay"
+        },
+        {
+          "id": "boatsb",
+          "name": "Gondolas · Northern group",
+          "short": "Gondolas",
+          "kind": "Flat-bottomed lake craft",
+          "note": "New York escaped. New Haven burned and Providence sank. Their exact line positions are uncertain.",
+          "at": [
+            -19,
+            -37
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "New Haven",
+              "Samuel Mansfield",
+              -9.0,
+              0.0
+            ],
+            [
+              "New York",
+              "Captain Lee",
+              0.0,
+              0.0
+            ],
+            [
+              "Providence",
+              "Isaiah Simonds",
+              9.0,
+              0.0
+            ]
+          ],
+          "location": "Northwest of Valcour Island"
+        }
+      ]
+    },
+    {
+      "name": "British lake fleet",
+      "label": "British",
+      "units": [
+        {
+          "id": "maria",
+          "name": "Maria · Pringle",
+          "short": "Maria",
+          "kind": "Command schooner",
+          "note": "Captain Thomas Pringle commanded the fleet. Governor Guy Carleton was aboard. The schooner stayed outside the principal action.",
+          "at": [
+            49,
+            -18
+          ],
+          "icon": "ship",
+          "location": "East of Valcour Island"
+        },
+        {
+          "id": "car",
+          "name": "Carleton · Dacres",
+          "short": "Carleton",
+          "kind": "Schooner",
+          "note": "James Dacres brought the schooner into the confined water. The vessel suffered heavily. Distinguish her from the governor.",
+          "at": [
+            39,
+            3
+          ],
+          "icon": "ship",
+          "location": "East of Valcour Island"
+        },
+        {
+          "id": "inf",
+          "name": "Inflexible · Schank",
+          "short": "Inflexible",
+          "kind": "Ship sloop",
+          "note": "John Schank brought Inflexible into the action late in the day.",
+          "at": [
+            52,
+            -2
+          ],
+          "icon": "ship",
+          "location": "East of Valcour Island"
+        },
+        {
+          "id": "gun",
+          "name": "Gunboat flotilla",
+          "short": "Gunboat flotilla",
+          "kind": "Small rowing craft",
+          "note": "The Wikipedia table lists 28 boats. Their shallow draft and oars allowed them to engage before the larger sailing vessels.",
+          "at": [
+            33,
+            20
+          ],
+          "icon": "ship",
+          "location": "Southeast of Valcour Island"
+        },
+        {
+          "id": "support",
+          "name": "Other British vessels",
+          "short": "Other British vessels",
+          "kind": "Lake squadron",
+          "note": "Thunderer failed to enter the main action. The second vessel is also called Royal Convert.",
+          "at": [
+            52,
+            -35
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Thunderer",
+              "George Scott",
+              -4.5,
+              0.0
+            ],
+            [
+              "Loyal Convert",
+              "Edward Longcroft",
+              4.5,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Valcour Island"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "11 Oct",
+      "title": "Past the island",
+      "focus": "Valcour Island",
+      "caption": "The British pass east of the island. Arnold’s ships lie to its west. Royal Savage heads back toward the line but grounds off the southern tip.",
+      "why": "Getting back north against the wind proves difficult for the larger British vessels.",
+      "watch": {
+        "sav": "Ground near the tip",
+        "gun": "Enter the channel"
+      },
+      "move": {
+        "sav": [
+          7,
+          21
+        ],
+        "maria": [
+          43,
+          19
+        ],
+        "inf": [
+          46,
+          24
+        ]
+      },
+      "paths": {
+        "car": [
+          [
+            0.0,
+            39,
+            3
+          ],
+          [
+            0.47,
+            28,
+            32
+          ],
+          [
+            0.93,
+            0,
+            34
+          ]
+        ],
+        "gun": [
+          [
+            0.0,
+            33,
+            20
+          ],
+          [
+            0.47,
+            8,
+            30
+          ],
+          [
+            0.93,
+            -15,
+            23
+          ]
+        ]
+      },
+      "locations": {
+        "sav": "South of Valcour Island",
+        "maria": "Southeast of Valcour Island",
+        "inf": "Southeast of Valcour Island",
+        "car": "East of Southward chase",
+        "gun": "South of Valcour Bay"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "A confined encounter",
+      "focus": "Valcour Bay",
+      "caption": "Carleton and the gunboats come closest. Inflexible joins late. Royal Savage burns and Philadelphia sinks by evening.",
+      "why": "The rest of Pringle’s squadron cannot all come into action in the narrow channel.",
+      "watch": {
+        "car": "Close on the line",
+        "inf": "Arrive late"
+      },
+      "move": {
+        "car": [
+          -2,
+          14
+        ]
+      },
+      "paths": {
+        "inf": [
+          [
+            0.0,
+            46,
+            24
+          ],
+          [
+            0.47,
+            17,
+            38
+          ],
+          [
+            0.93,
+            -5,
+            32
+          ]
+        ]
+      },
+      "exit": [
+        "sav"
+      ],
+      "locations": {
+        "car": "East of Valcour Bay",
+        "inf": "East of Southward chase"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "Through the gap",
+      "focus": "West shore",
+      "caption": "Arnold slips south in darkness close to the western shore. The British discover his departure in the morning.",
+      "why": "A damaged squadron has escaped for the moment. Pringle resumes the chase south toward Crown Point.",
+      "watch": {
+        "arn": "Lead the escape",
+        "wash": "Pass the British line"
+      },
+      "exit": [
+        "phil"
+      ],
+      "paths": {
+        "arn": [
+          [
+            0.0,
+            -21,
+            -6
+          ],
+          [
+            0.47,
+            -39,
+            13
+          ],
+          [
+            0.93,
+            -43,
+            35
+          ]
+        ],
+        "wash": [
+          [
+            0.0,
+            -11,
+            7
+          ],
+          [
+            0.47,
+            -34,
+            19
+          ],
+          [
+            0.93,
+            -33,
+            39
+          ]
+        ],
+        "wing": [
+          [
+            0.0,
+            -29,
+            -25
+          ],
+          [
+            0.47,
+            -39,
+            0
+          ],
+          [
+            0.93,
+            -46,
+            22
+          ]
+        ]
+      },
+      "move": {
+        "boats": [
+          -45,
+          10
+        ],
+        "boatsb": [
+          -24,
+          -8
+        ],
+        "car": [
+          1,
+          27
+        ]
+      },
+      "locations": {
+        "boats": "North of West shore",
+        "boatsb": "North of Valcour Bay",
+        "car": "Southeast of Valcour Bay",
+        "arn": "Southeast of West shore",
+        "wash": "Southward chase",
+        "wing": "West shore"
+      }
+    },
+    {
+      "time": "13 Oct",
+      "title": "A scattered fleet",
+      "focus": "Southward chase",
+      "caption": "The British overtake Washington. Farther south Arnold runs Congress and several smaller vessels ashore and escapes overland.",
+      "why": "The flotilla is largely lost. Carleton reaches Crown Point but does not press on to Ticonderoga before winter. The final pursuit extends beyond this chart.",
+      "watch": {
+        "wash": "Fall into British hands",
+        "arn": "Continue south"
+      },
+      "exit": [
+        "boats",
+        "boatsb",
+        "wing",
+        "support",
+        "maria"
+      ],
+      "move": {
+        "arn": [
+          -40,
+          46
+        ],
+        "inf": [
+          -19,
+          37
+        ],
+        "car": [
+          -15,
+          26
+        ]
+      },
+      "locations": {
+        "arn": "Southwest of Southward chase",
+        "inf": "East of Southward chase",
+        "car": "South of Valcour Bay"
+      }
+    }
+  ]
+}

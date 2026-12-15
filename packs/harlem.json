@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "id": "harlem",
+  "name": "Harlem Heights",
+  "campaign": "American Revolution",
+  "start": "1776-09-16",
+  "date": "16 September 1776",
+  "place": "Manhattan, NY",
+  "overview": [
+    "The day after the British landing at Kip’s Bay, Washington’s army held northern Manhattan. A reconnaissance south of the heights brought the armies back into contact."
+  ],
+  "review": "The Trust identifies the field and both fallen American officers. Estimates and the British reinforcement sequence rely mainly on Wikipedia. Leitch died of his wounds later.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust locates the buckwheat field near today’s Columbia and Barnard campuses. The movement through the Hollow Way follows Wikipedia.",
+  "sources": [
+    [
+      "American Battlefield Trust · Harlem Heights",
+      "https://www.battlefields.org/visit/battlefields/harlem-heights",
+      "The Trust locates the buckwheat field near today’s Columbia and Barnard campuses. The movement through the Hollow Way follows Wikipedia."
+    ],
+    [
+      "Wikipedia · Battle of Harlem Heights",
+      "https://en.wikipedia.org/wiki/Battle_of_Harlem_Heights",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760916,
+    "hills": [
+      [
+        0,
+        -29,
+        48,
+        14,
+        9
+      ],
+      [
+        -8,
+        23,
+        28,
+        14,
+        5
+      ]
+    ],
+    "woods": [
+      [
+        22,
+        0,
+        9,
+        12,
+        22
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -23,
+          65
+        ],
+        [
+          -9,
+          13
+        ],
+        [
+          -10,
+          -40
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        22,
+        [
+          -44,
+          80
+        ],
+        [
+          -49,
+          0
+        ],
+        [
+          -62,
+          -75
+        ]
+      ]
+    ]
+  },
+  "places": {
+    "Hollow Way": [
+      -10,
+      -5
+    ],
+    "Flank road": [
+      15,
+      8
+    ],
+    "Buckwheat field": [
+      -11,
+      23
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Army",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "know",
+          "name": "Knowlton · Rangers",
+          "short": "Knowlton",
+          "kind": "New England volunteers",
+          "note": "Lieutenant Colonel Thomas Knowlton led the reconnaissance and returned to the fight with Leitch. He was mortally wounded.",
+          "at": [
+            -16,
+            18
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northwest of Buckwheat field"
+        },
+        {
+          "id": "leit",
+          "name": "Leitch · Virginians",
+          "short": "Leitch",
+          "kind": "Virginia detachment",
+          "note": "Major Andrew Leitch accompanied Knowlton around the British flank and was wounded in the movement.",
+          "at": [
+            11,
+            -24
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Hollow Way"
+        },
+        {
+          "id": "wash",
+          "name": "Washington · Volunteers",
+          "short": "Washington",
+          "kind": "Diversion and reinforcements",
+          "note": "Washington sent volunteers into the low ground and reinforced them as the action grew. The marker follows those men rather than Washington himself.",
+          "at": [
+            -9,
+            -32
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "North of Hollow Way"
+        }
+      ]
+    },
+    {
+      "name": "British field force",
+      "label": "British",
+      "units": [
+        {
+          "id": "light",
+          "name": "Leslie · Light infantry",
+          "short": "Leslie",
+          "kind": "British light companies",
+          "note": "Brigadier General Alexander Leslie directed the light troops. The pursuit carried them toward the American position.",
+          "at": [
+            -18,
+            35
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southwest of Buckwheat field"
+        },
+        {
+          "id": "high",
+          "name": "Highlanders and support",
+          "short": "Highlanders and support",
+          "kind": "42nd Foot and reinforcements",
+          "note": "Highlanders and other British troops joined the light companies. Hessian jägers also came up.",
+          "rows": 3,
+          "columns": 4
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "A pursuit north",
+      "focus": "Hollow Way",
+      "caption": "Knowlton’s patrol encounters British light infantry and withdraws north. The pursuers come close to the heights.",
+      "why": "Washington sees an opportunity to bring part of the British advance into a larger encounter.",
+      "watch": {
+        "know": "Return to the heights",
+        "light": "Follow the patrol"
+      },
+      "move": {
+        "know": [
+          -12,
+          -16
+        ],
+        "light": [
+          -14,
+          3
+        ]
+      },
+      "locations": {
+        "know": "North of Hollow Way",
+        "light": "Southwest of Hollow Way"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Two officers fall",
+      "focus": "Flank road",
+      "caption": "Volunteers descend into the valley. Knowlton and Leitch circle east but meet the British side before reaching the rear. Both are hit.",
+      "why": "The fight spreads as reinforcements arrive. The two officers’ men continue without them.",
+      "watch": {
+        "leit": "Swing around the flank",
+        "wash": "Enter the valley"
+      },
+      "move": {
+        "wash": [
+          -10,
+          -7
+        ]
+      },
+      "paths": {
+        "know": [
+          [
+            0.0,
+            -12,
+            -16
+          ],
+          [
+            0.47,
+            9,
+            -11
+          ],
+          [
+            0.93,
+            9,
+            6
+          ]
+        ],
+        "leit": [
+          [
+            0.0,
+            11,
+            -24
+          ],
+          [
+            0.47,
+            21,
+            -7
+          ],
+          [
+            0.93,
+            17,
+            11
+          ]
+        ],
+        "high": [
+          [
+            0.0,
+            -21,
+            39
+          ],
+          [
+            0.93,
+            -19,
+            23
+          ]
+        ]
+      },
+      "locations": {
+        "wash": "Hollow Way",
+        "know": "West of Flank road",
+        "leit": "Flank road",
+        "high": "West of Buckwheat field"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The buckwheat field",
+      "focus": "Buckwheat field",
+      "caption": "The British fall back through a buckwheat field. Washington recalls his men before the pursuit can carry them too far south.",
+      "why": "The limited success restores some confidence to soldiers who have just lost New York City.",
+      "watch": {
+        "light": "Retire south",
+        "wash": "Break off the pursuit"
+      },
+      "move": {
+        "light": [
+          -10,
+          31
+        ],
+        "high": [
+          -19,
+          40
+        ],
+        "know": [
+          3,
+          17
+        ],
+        "leit": [
+          10,
+          20
+        ]
+      },
+      "paths": {
+        "wash": [
+          [
+            0.0,
+            -10,
+            -7
+          ],
+          [
+            0.47,
+            -13,
+            17
+          ],
+          [
+            0.93,
+            -9,
+            1
+          ]
+        ]
+      },
+      "locations": {
+        "light": "South of Buckwheat field",
+        "high": "Southwest of Buckwheat field",
+        "know": "Southwest of Flank road",
+        "leit": "Southwest of Flank road",
+        "wash": "South of Hollow Way"
+      }
+    }
+  ]
+}

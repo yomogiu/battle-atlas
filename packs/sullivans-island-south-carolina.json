@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "id": "sullivans-island-south-carolina",
+  "name": "Sullivan’s Island",
+  "campaign": "American Revolution",
+  "start": "1776-06-28",
+  "date": "28 June 1776",
+  "place": "Charleston, SC",
+  "overview": [
+    "British ships approached the harbor from the south while Henry Clinton’s army waited across Breach Inlet. Major General Charles Lee supervised the wider American defense."
+  ],
+  "review": "The fort garrison and the entire island command are different totals. Wikipedia lists 413 in the 2nd South Carolina but 435 at the fort. The Trust puts about 800 at the inlet. Do not add broader departmental returns.",
+  "accuracy": "The chart compresses sea room. Ships stand for the vessels or divisions named in the roster. Tracks show relative movement, without exact bearings or wind. The Trust identifies the ships that grounded, Thomson’s defense and Clinton’s failed crossing. Regimental labels follow the Wikipedia order.",
+  "sources": [
+    [
+      "American Battlefield Trust · Sullivan’s Island",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/sullivans-island-south-carolina",
+      "The Trust identifies the ships that grounded, Thomson’s defense and Clinton’s failed crossing. Regimental labels follow the Wikipedia order."
+    ],
+    [
+      "Wikipedia · Battle of Sullivan's Island",
+      "https://en.wikipedia.org/wiki/Battle_of_Sullivan%27s_Island",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760628,
+    "walls": [
+      [
+        -41,
+        -6,
+        -25,
+        -6
+      ],
+      [
+        -25,
+        -6,
+        -25,
+        6
+      ],
+      [
+        -25,
+        6,
+        -41,
+        6
+      ],
+      [
+        -41,
+        6,
+        -41,
+        -6
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        -30,
+        -6,
+        18,
+        16
+      ],
+      [
+        -8,
+        -13,
+        25,
+        13
+      ],
+      [
+        15,
+        -18,
+        16,
+        10
+      ],
+      [
+        63,
+        -36,
+        24,
+        15
+      ],
+      [
+        -62,
+        -49,
+        56,
+        19
+      ]
+    ]
+  },
+  "places": {
+    "Breach Inlet": [
+      36,
+      -23
+    ],
+    "Fort Sullivan": [
+      -33,
+      0
+    ],
+    "Middle Ground": [
+      -54,
+      22
+    ],
+    "Outer harbor": [
+      3,
+      40
+    ]
+  },
+  "sides": [
+    {
+      "name": "South Carolina and reinforcements",
+      "label": "Defenders",
+      "units": [
+        {
+          "id": "moul",
+          "name": "Moultrie · Fort Sullivan",
+          "short": "Moultrie",
+          "kind": "2nd South Carolina",
+          "note": "Colonel William Moultrie commanded the unfinished fort. Major Francis Marion served under him. Sergeant William Jasper recovered the fallen colors.",
+          "at": [
+            -33,
+            0
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Fort Sullivan"
+        },
+        {
+          "id": "thom",
+          "name": "Thomson · Inlet guard",
+          "short": "Thomson",
+          "kind": "Rangers and attached troops",
+          "note": "Colonel William Thomson guarded the northeastern end. The figure covers several contingents, not the Rangers alone.",
+          "people": 800,
+          "estimate": true,
+          "at": [
+            22,
+            -17
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "3rd South Carolina",
+              "Rangers",
+              -2.5,
+              0.0
+            ],
+            [
+              "North Carolina detachment",
+              "Continental troops",
+              2.5,
+              0.0
+            ]
+          ],
+          "location": "Southwest of Breach Inlet"
+        }
+      ]
+    },
+    {
+      "name": "British joint expedition",
+      "label": "British",
+      "units": [
+        {
+          "id": "park",
+          "name": "Parker · Main division",
+          "short": "Parker",
+          "kind": "Royal Navy",
+          "note": "Commodore Sir Peter Parker directed the squadron from Bristol. He was wounded. These four ships formed the main line.",
+          "at": [
+            -14,
+            37
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Bristol",
+              "Flagship",
+              -13.5,
+              0.0
+            ],
+            [
+              "Experiment",
+              "Ship of the line",
+              -4.5,
+              0.0
+            ],
+            [
+              "Active",
+              "Frigate",
+              4.5,
+              0.0
+            ],
+            [
+              "Solebay",
+              "Frigate",
+              13.5,
+              0.0
+            ]
+          ],
+          "location": "West of Outer harbor"
+        },
+        {
+          "id": "flank",
+          "name": "Detached frigates",
+          "short": "Detached frigates",
+          "kind": "Royal Navy",
+          "note": "All three grounded. Two freed themselves. Actaeon remained stranded and was abandoned.",
+          "at": [
+            15,
+            32
+          ],
+          "icon": "ship",
+          "children": [
+            [
+              "Sphinx",
+              "Royal Navy",
+              -9.0,
+              0.0
+            ],
+            [
+              "Syren",
+              "Royal Navy",
+              0.0,
+              0.0
+            ],
+            [
+              "Actaeon",
+              "Royal Navy",
+              9.0,
+              0.0
+            ]
+          ],
+          "location": "Northeast of Outer harbor"
+        },
+        {
+          "id": "clint",
+          "name": "Clinton · Landing force",
+          "short": "Clinton",
+          "kind": "British army",
+          "note": "Major General Henry Clinton and Lord Cornwallis were on Long Island, now Isle of Palms. Their troops never joined Parker at the fort.",
+          "at": [
+            56,
+            -35
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Breach Inlet"
+        },
+        {
+          "id": "thunder",
+          "name": "Thunder · Support",
+          "short": "Thunder",
+          "kind": "Royal Navy",
+          "note": "Thunder took a separate station in support of Parker’s line.",
+          "at": [
+            47,
+            36
+          ],
+          "icon": "ship",
+          "location": "East of Outer harbor"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "Two separate approaches",
+      "focus": "Breach Inlet",
+      "caption": "Clinton approaches the inlet from Long Island. The channel is much deeper than expected. Thomson’s men hold the opposite shore.",
+      "why": "The channel separates the British army from the fort throughout the action.",
+      "watch": {
+        "clint": "Stop at the inlet",
+        "thom": "Hold the island end"
+      },
+      "move": {
+        "clint": [
+          43,
+          -29
+        ],
+        "park": [
+          -23,
+          23
+        ]
+      },
+      "locations": {
+        "clint": "Northeast of Breach Inlet",
+        "park": "Southeast of Fort Sullivan"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "Parker engages",
+      "focus": "Fort Sullivan",
+      "caption": "Parker’s ships face the unfinished fort. Moultrie’s garrison remains in place. The detached frigates move west.",
+      "why": "The land and sea operations have diverged. Moultrie can concentrate on the harbor.",
+      "watch": {
+        "park": "Remain offshore",
+        "flank": "Move toward the shoal"
+      },
+      "paths": {
+        "flank": [
+          [
+            0.0,
+            15,
+            32
+          ],
+          [
+            0.47,
+            8,
+            40
+          ],
+          [
+            0.93,
+            -45,
+            38
+          ]
+        ]
+      },
+      "move": {
+        "thunder": [
+          15,
+          27
+        ]
+      },
+      "locations": {
+        "thunder": "Northeast of Outer harbor",
+        "flank": "Southeast of Middle Ground"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Three frigates aground",
+      "focus": "Middle Ground",
+      "caption": "Sphinx, Syren and Actaeon run aground on a shoal. Clinton abandons the crossing. Two frigates later float free.",
+      "why": "The three ships never reach their intended station together.",
+      "watch": {
+        "flank": "Ground in the harbor",
+        "clint": "Give up the crossing"
+      },
+      "move": {
+        "flank": [
+          -54,
+          22
+        ],
+        "clint": [
+          62,
+          -33
+        ]
+      },
+      "locations": {
+        "flank": "Middle Ground",
+        "clint": "East of Breach Inlet"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "The squadron retires",
+      "focus": "Outer harbor",
+      "caption": "Parker withdraws his battered ships. Actaeon is left behind and destroyed the following morning.",
+      "why": "Charleston remains in American hands until a different British expedition captures it in 1780.",
+      "watch": {
+        "park": "Leave the fort",
+        "thunder": "Follow the withdrawal"
+      },
+      "move": {
+        "park": [
+          0,
+          41
+        ],
+        "thunder": [
+          41,
+          40
+        ]
+      },
+      "exit": [
+        "flank"
+      ],
+      "locations": {
+        "park": "Outer harbor",
+        "thunder": "East of Outer harbor"
+      }
+    }
+  ]
+}

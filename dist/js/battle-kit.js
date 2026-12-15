@@ -26,8 +26,14 @@ const BattleKit=(()=>{
    list(v,p,shot?6:7).forEach((x,i)=>num(x,p,i===4?.28:i>=5?(shot?.58:60):-150,i===4?1.56:i>=5?(shot?3.5:250):150))
  }
  function terrainCheck(spec){
-   obj(spec,'terrain','seed preset hills rivers roads woods farms bridges walls');
+   obj(spec,'terrain','seed preset sea islands hills rivers roads woods farms bridges walls');
    if(spec.preset!==undefined){check(spec.preset==='valmy'&&Object.keys(spec).length===1,'Use the valmy preset by itself or define field features.');return}
+   if('sea' in spec)check(typeof spec.sea==='boolean','sea must be true or false.');
+   for(const island of list(spec.islands??[],'islands',0,24)){
+     check(spec.sea,'Islands need a sea.');
+     tuple(island,'island',4);
+     for(let r of island.slice(2))num(r,'island radius',2,150)
+   }
    if(spec.seed!==undefined)count(spec.seed,'seed',0,2147483647);
    for(let kind of ['hills','rivers','roads','woods','farms','bridges','walls']){
      let total=0;
@@ -77,7 +83,9 @@ const BattleKit=(()=>{
    const data=typeof input==='string'?input:JSON.stringify(input);
    check(data?.length<=limit&&new TextEncoder().encode(data).length<=limit,'Choose a JSON file under 512 KB.');
    const pack=JSON.parse(data);
-   obj(pack,'Battle','version id name campaign date place overview accuracy sources terrain places sides scenes view bounds phoneSpan symbols strengthAt');
+   obj(pack,'Battle','version id name campaign date place overview accuracy sources terrain places sides scenes view bounds phoneSpan symbols strengthAt review start');
+   if('review' in pack)str(pack.review,'review');
+   if('start' in pack)check(/^\d{4}-\d{2}-\d{2}$/.test(str(pack.start,'start',10))&&Number.isFinite(Date.parse(pack.start))&&new Date(pack.start).toISOString().startsWith(pack.start),'Use YYYY-MM-DD for start.');
    if('strengthAt' in pack)str(pack.strengthAt,'Strength reference',90);
    check(pack.version===1,'Expected Battle Atlas version 1.');slug(pack.id);
    for(const k of ['name','campaign','date','place'])str(pack[k],k,90);
@@ -117,12 +125,13 @@ const BattleKit=(()=>{
        for(const f of ['short','kind','strength','location','label'])if(f in u)str(u[f],id+' '+f,100);
        if('note' in u)str(u.note,id+' note');
        const icon=u.icon??(index?'swiss':'guard');
-       check(['citizen','swiss','guard','prussian','veteran','officer'].includes(icon),id+' has an unknown icon.');
+       check(['citizen','swiss','guard','prussian','veteran','officer','ship'].includes(icon),id+' has an unknown icon.');
        if('lift' in u)num(u.lift,id+' lift',0,22);
        if(u.children!==undefined)for(let c of list(u.children,id+' children',1,18)){
          list(c,id+' child',4);str(c[0],id+' child name',80);str(c[1],id+' child type',90);point(c.slice(2),id+' child offset')
        }
-       const columns=count(u.columns??8,id+' columns',1,20),rows=count(u.rows??3,id+' rows',1,12);
+       const columns=count(u.columns??(icon==='ship'?1:8),id+' columns',1,20),rows=count(u.rows??(icon==='ship'?1:3),id+' rows',1,12);
+       if(icon==='ship')check(rows===1&&columns===1,'Use one ship per marker or child.');
        figureCount+=rows*columns*(u.children?.length||1);
        if(u.at!=null)current.set(id,resolve(u.at,id+' start'));
        location.set(id,u.location??(typeof u.at==='string'?u.at:null));

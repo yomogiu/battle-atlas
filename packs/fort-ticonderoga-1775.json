@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "id": "fort-ticonderoga-1775",
+  "name": "Capture of Fort Ticonderoga",
+  "campaign": "American Revolution",
+  "start": "1775-05-10",
+  "date": "10 May 1775",
+  "place": "Lake Champlain, NY",
+  "overview": [
+    "Massachusetts commissioned Benedict Arnold to seize the post. Ethan Allen’s Green Mountain Boys were already on their way. Neither man wanted to yield command."
+  ],
+  "review": "No agreement establishing precedence survives. The 83 is the conventional first crossing figure. Accounts vary on whether it includes the two leaders. Families living at the post are excluded.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust reports 83 crossing and about 50 in the garrison. Wikipedia breaks the latter down as two officers and 46 men.",
+  "sources": [
+    [
+      "American Battlefield Trust · Capture of Fort Ticonderoga",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/fort-ticonderoga-1775",
+      "The Trust reports 83 crossing and about 50 in the garrison. Wikipedia breaks the latter down as two officers and 46 men."
+    ],
+    [
+      "Wikipedia · Capture of Fort Ticonderoga",
+      "https://en.wikipedia.org/wiki/Capture_of_Fort_Ticonderoga",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17750510,
+    "roads": [
+      [
+        3,
+        [
+          -20,
+          12
+        ],
+        [
+          -15,
+          22
+        ],
+        [
+          -40,
+          57
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        24,
+        [
+          13,
+          -100
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          1,
+          100
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -32,
+        -10
+      ],
+      [
+        -34,
+        5
+      ]
+    ],
+    "walls": [
+      [
+        -39,
+        -16,
+        -9,
+        -16
+      ],
+      [
+        -9,
+        -16,
+        -9,
+        12
+      ],
+      [
+        -9,
+        12,
+        -39,
+        12
+      ],
+      [
+        -39,
+        12,
+        -39,
+        -16
+      ]
+    ]
+  },
+  "places": {
+    "Lake Champlain": [
+      6,
+      18
+    ],
+    "South gate": [
+      -21,
+      12
+    ],
+    "Officers’ quarters": [
+      -28,
+      -9
+    ]
+  },
+  "sides": [
+    {
+      "name": "Green Mountain Boys and volunteers",
+      "label": "Volunteers",
+      "units": [
+        {
+          "id": "allen",
+          "name": "Allen and Arnold · First crossing",
+          "short": "Allen and Arnold",
+          "kind": "Green Mountain Boys and associates",
+          "note": "Ethan Allen was the volunteers’ elected leader. Colonel Benedict Arnold held a Massachusetts commission. James Easton helped assemble the expedition. Men still waiting across the lake are excluded.",
+          "at": [
+            32,
+            20
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Lake Champlain"
+        }
+      ],
+      "people": 83,
+      "estimate": true
+    },
+    {
+      "name": "British garrison",
+      "label": "British",
+      "units": [
+        {
+          "id": "gate",
+          "name": "South gate sentry",
+          "short": "South gate sentry",
+          "kind": "26th Foot detachment",
+          "note": "The sentry retreated into the post. He is included in the garrison total.",
+          "at": [
+            -21,
+            12
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South gate"
+        },
+        {
+          "id": "post",
+          "name": "Delaplace · Fort guard",
+          "short": "Delaplace",
+          "kind": "26th Regiment of Foot",
+          "note": "Captain William Delaplace commanded the post. Lieutenant Jocelyn Feltham confronted the intruders near the officers’ quarters. Many enlisted men had limited duties.",
+          "at": [
+            -24,
+            -6
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Officers’ quarters"
+        }
+      ],
+      "people": 48,
+      "estimate": true
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Night",
+      "title": "One load across the lake",
+      "focus": "Lake Champlain",
+      "caption": "Small boats shuttle men west from Hand’s Cove. Daylight approaches before the entire party can cross.",
+      "why": "Allen and Arnold decide to enter with those already ashore.",
+      "watch": {
+        "allen": "Cross from the east",
+        "gate": "Watch the entrance"
+      },
+      "move": {
+        "allen": [
+          -7,
+          21
+        ]
+      },
+      "locations": {
+        "allen": "West of Lake Champlain"
+      }
+    },
+    {
+      "time": "Dawn",
+      "title": "Through the south gate",
+      "focus": "South gate",
+      "caption": "The sentry falls back. Allen and Arnold enter together. Men spread through the parade before the garrison can assemble.",
+      "why": "The reduced garrison is scattered in quarters inside a much larger fort.",
+      "watch": {
+        "gate": "Retreat inside",
+        "allen": "Enter the fort"
+      },
+      "move": {
+        "gate": [
+          -12,
+          1
+        ]
+      },
+      "paths": {
+        "allen": [
+          [
+            0.0,
+            -7,
+            21
+          ],
+          [
+            0.47,
+            -21,
+            16
+          ],
+          [
+            0.93,
+            -21,
+            6
+          ]
+        ]
+      },
+      "locations": {
+        "gate": "Northeast of South gate",
+        "allen": "North of South gate"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "The garrison yields",
+      "focus": "Officers’ quarters",
+      "caption": "The officers surrender the post. Other volunteers cross later. Crown Point falls soon afterward.",
+      "why": "Control of this part of the lake passes to the insurgents. That winter Henry Knox moves stores from the lake to the Boston lines.",
+      "watch": {
+        "allen": "Receive the surrender",
+        "post": "Give up the post"
+      },
+      "move": {
+        "allen": [
+          -29,
+          -1
+        ]
+      },
+      "locations": {
+        "allen": "South of Officers’ quarters"
+      }
+    }
+  ],
+  "strengthAt": "First crossing and fort garrison"
+}

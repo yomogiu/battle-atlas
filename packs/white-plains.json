@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "id": "white-plains",
+  "name": "White Plains",
+  "campaign": "American Revolution",
+  "start": "1776-10-28",
+  "date": "28 October 1776",
+  "place": "White Plains, NY",
+  "overview": [
+    "Washington’s main line lay near White Plains. West of the Bronx River, Chatterton Hill formed a detached position. Howe concentrated the action there."
+  ],
+  "review": "Published totals mix the armies near White Plains with those on Chatterton Hill. McDougall’s listed regiments identify his brigade. Their effective strengths and order along the crest need review.",
+  "accuracy": "Selected formations and detachments are grouped by role. The field compresses distances. Roads, relief and positions are schematic. The Trust identifies the Delaware Regiment and Rall on the hill. The brigade breakdown and supporting columns follow Wikipedia.",
+  "sources": [
+    [
+      "American Battlefield Trust · White Plains",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/white-plains",
+      "The Trust identifies the Delaware Regiment and Rall on the hill. The brigade breakdown and supporting columns follow Wikipedia."
+    ],
+    [
+      "Wikipedia · Battle of White Plains",
+      "https://en.wikipedia.org/wiki/Battle_of_White_Plains",
+      "Compare the command list, sequence and strength estimates with the historical account. See the review note for limits."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17761028,
+    "hills": [
+      [
+        -24,
+        -5,
+        21,
+        22,
+        9
+      ],
+      [
+        34,
+        -30,
+        30,
+        11,
+        6
+      ]
+    ],
+    "woods": [
+      [
+        -54,
+        -27,
+        14,
+        22,
+        36
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -45,
+          12
+        ],
+        [
+          -19,
+          -12
+        ],
+        [
+          26,
+          -20
+        ],
+        [
+          43,
+          -25
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        9,
+        [
+          5,
+          -80
+        ],
+        [
+          0,
+          -15
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          -15,
+          80
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        41,
+        -13,
+        2
+      ]
+    ],
+    "bridges": [
+      [
+        -7,
+        -14,
+        8,
+        -17,
+        5
+      ]
+    ]
+  },
+  "places": {
+    "Bronx River": [
+      1,
+      -16
+    ],
+    "Chatterton Hill": [
+      -24,
+      -5
+    ],
+    "Main position": [
+      30,
+      -25
+    ]
+  },
+  "sides": [
+    {
+      "name": "Continental Army",
+      "label": "Continental",
+      "units": [
+        {
+          "id": "spen",
+          "name": "Spencer · Forward troops",
+          "short": "Spencer",
+          "kind": "Connecticut troops",
+          "note": "Major General Joseph Spencer directed the advance resistance south of the main line.",
+          "at": [
+            19,
+            21
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Bronx River"
+        },
+        {
+          "id": "mac",
+          "name": "McDougall · Brigade",
+          "short": "McDougall",
+          "kind": "Continental infantry",
+          "note": "Brigadier General Alexander McDougall crossed to support the hill. These are brigade affiliations.",
+          "at": [
+            17,
+            -24
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "1st New York",
+              "Continental infantry",
+              -7.5,
+              -2.5
+            ],
+            [
+              "2nd New York",
+              "Continental infantry",
+              -2.5,
+              -2.5
+            ],
+            [
+              "3rd New York",
+              "Rudolphus Ritzema",
+              2.5,
+              -2.5
+            ],
+            [
+              "19th Continental",
+              "Charles Webb",
+              7.5,
+              -2.5
+            ],
+            [
+              "Maryland Regiment",
+              "William Smallwood",
+              0.0,
+              2.5
+            ]
+          ],
+          "location": "West of Main position"
+        },
+        {
+          "id": "has",
+          "name": "Haslet · Delaware",
+          "short": "Haslet",
+          "kind": "Delaware Regiment",
+          "note": "Colonel John Haslet’s men fought with the reinforcements on the hill. Militia already occupied parts of the position.",
+          "at": [
+            -17,
+            -12
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Northeast of Chatterton Hill"
+        },
+        {
+          "id": "wash",
+          "name": "Washington · Main line",
+          "short": "Washington",
+          "kind": "Continental and militia positions",
+          "note": "General George Washington retained the main army east of the river and later retired north.",
+          "at": [
+            43,
+            -29
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "East of Main position"
+        }
+      ]
+    },
+    {
+      "name": "British and German troops",
+      "label": "Crown",
+      "units": [
+        {
+          "id": "rall",
+          "name": "Rall · Hessian right-flank attack",
+          "short": "Rall",
+          "kind": "Hessian brigade",
+          "note": "Colonel Johann Rall moved against the American right on the western part of the hill.",
+          "at": [
+            -6,
+            36
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "Southeast of Chatterton Hill"
+        },
+        {
+          "id": "don",
+          "name": "Donop · Center",
+          "short": "Donop",
+          "kind": "Hessian grenadiers and light troops",
+          "note": "Colonel Carl von Donop’s men advanced toward the center of the position.",
+          "at": [
+            17,
+            34
+          ],
+          "rows": 3,
+          "columns": 4,
+          "location": "South of Bronx River"
+        },
+        {
+          "id": "les",
+          "name": "Leslie · British column",
+          "short": "Leslie",
+          "kind": "British infantry",
+          "note": "Major General Alexander Leslie’s column supported the attack near the river.",
+          "at": [
+            39,
+            31
+          ],
+          "rows": 2,
+          "columns": 2,
+          "children": [
+            [
+              "5th Foot",
+              "British infantry",
+              -7.5,
+              0.0
+            ],
+            [
+              "28th Foot",
+              "British infantry",
+              -2.5,
+              0.0
+            ],
+            [
+              "35th Foot",
+              "British infantry",
+              2.5,
+              0.0
+            ],
+            [
+              "49th Foot",
+              "British infantry",
+              7.5,
+              0.0
+            ]
+          ],
+          "location": "South of Main position"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "A separate hill",
+      "focus": "Bronx River",
+      "caption": "Spencer falls back. Washington sends McDougall across the river to reinforce Chatterton Hill.",
+      "why": "A river now divides the reinforced hill from the main Continental position.",
+      "watch": {
+        "mac": "Cross to the hill",
+        "spen": "Return to the main line"
+      },
+      "move": {
+        "spen": [
+          29,
+          -16
+        ],
+        "les": [
+          14,
+          14
+        ],
+        "don": [
+          4,
+          20
+        ]
+      },
+      "paths": {
+        "mac": [
+          [
+            0.0,
+            17,
+            -24
+          ],
+          [
+            0.47,
+            1,
+            -16
+          ],
+          [
+            0.93,
+            -25,
+            -9
+          ]
+        ]
+      },
+      "locations": {
+        "spen": "South of Main position",
+        "les": "Southeast of Bronx River",
+        "don": "South of Bronx River",
+        "mac": "Chatterton Hill"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "A widening front",
+      "focus": "Chatterton Hill",
+      "caption": "Rall moves around the American right. Donop’s troops climb toward the center while Leslie approaches closer to the river.",
+      "why": "Haslet’s Delaware troops hold for a time, but the position starts to give way on the west.",
+      "watch": {
+        "rall": "Reach the western flank",
+        "has": "Defend the hill"
+      },
+      "move": {
+        "rall": [
+          -39,
+          3
+        ],
+        "don": [
+          -25,
+          5
+        ],
+        "les": [
+          -7,
+          4
+        ]
+      },
+      "locations": {
+        "rall": "Southwest of Chatterton Hill",
+        "don": "South of Chatterton Hill",
+        "les": "Southeast of Chatterton Hill"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Back over the river",
+      "focus": "Main position",
+      "caption": "McDougall and Haslet withdraw across the Bronx. The British occupy the hill but do not immediately storm the main line.",
+      "why": "Washington moves farther north in the following days. Howe turns back toward the remaining American posts on the Hudson.",
+      "watch": {
+        "mac": "Withdraw east",
+        "don": "Occupy the hill"
+      },
+      "paths": {
+        "mac": [
+          [
+            0.0,
+            -25,
+            -9
+          ],
+          [
+            0.47,
+            -10,
+            -19
+          ],
+          [
+            0.93,
+            12,
+            -23
+          ]
+        ],
+        "has": [
+          [
+            0.0,
+            -17,
+            -12
+          ],
+          [
+            0.47,
+            -4,
+            -12
+          ],
+          [
+            0.93,
+            18,
+            -13
+          ]
+        ]
+      },
+      "move": {
+        "rall": [
+          -30,
+          -9
+        ],
+        "don": [
+          -19,
+          -6
+        ]
+      },
+      "locations": {
+        "rall": "Northwest of Chatterton Hill",
+        "don": "Chatterton Hill",
+        "mac": "Northeast of Bronx River",
+        "has": "Southwest of Main position"
+      }
+    }
+  ]
+}
