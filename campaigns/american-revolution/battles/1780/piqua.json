@@ -1,0 +1,600 @@
+{
+  "version": 2,
+  "id": "piqua",
+  "name": "Piqua · The Shawnee towns on the Mad River",
+  "campaign": "American Revolution",
+  "start": "1780-08-08",
+  "theater": "Western frontier",
+  "date": "8 August 1780",
+  "place": "Mad River, near Springfield, OH",
+  "overview": [
+    "After Henry Bird’s expedition into Kentucky, George Rogers Clark gathered men at the mouth of the Licking. They crossed the Ohio and moved toward the Shawnee settlements. At Old Chillicothe they found the inhabitants gone and burned the town.",
+    "At Piqua, also known as Peckuwe, people were still present. A delayed crossing divided the Kentucky force for most of the battle. The destruction of homes and food in the following days forced survivors to find a new place to live."
+  ],
+  "review": "The Journal and Wikipedia place Piqua on the Mad River. The name Black Hoof comes from the latter. Roosevelt uses the Little Miami and acknowledges uncertainty about the site, Logan’s direction and the number fighting. Check the leadership and roles of the allied contingents. Reported American losses range widely, from Clark’s 27 casualties to much higher estimates.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "Theodore Roosevelt · The Winning of the West, II",
+      "https://www.gutenberg.org/ebooks/11942",
+      "“His Campaign against Piqua” and “The Fight at Piqua.” Checks the 970 assembled, guard of forty, four divisions, Logan’s delayed passage, Girty and conflicting loss reports."
+    ],
+    [
+      "Wikipedia · Battle of Piqua",
+      "https://en.wikipedia.org/wiki/Battle_of_Piqua",
+      "Identifies the Mad River site, Black Hoof, participating nations, loss estimates and the subsequent move toward the Great Miami."
+    ],
+    [
+      "Journal of the American Revolution · Virginia Looking Westward: From Lord Dunmore’s War through the Revolution",
+      "https://allthingsliberty.com/2016/02/virginia-looking-westward-from-lord-dunmores-war-through-the-revolution/",
+      "Clark’s description of Piqua, the Mad River, two days spent destroying fields and the loss of homes and food for families. Notes 34–38."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800808,
+    "hills": [
+      [
+        32,
+        13,
+        28,
+        10,
+        3
+      ],
+      [
+        -38,
+        -17,
+        17,
+        13,
+        4
+      ]
+    ],
+    "woods": [
+      [
+        -34,
+        -16,
+        16,
+        18,
+        34
+      ],
+      [
+        12,
+        -32,
+        26,
+        12,
+        36
+      ],
+      [
+        49,
+        17,
+        16,
+        17,
+        24
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -43,
+          39
+        ],
+        [
+          -29,
+          22
+        ],
+        [
+          -20,
+          7
+        ],
+        [
+          -1,
+          -13
+        ],
+        [
+          32,
+          -17
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        8,
+        [
+          -148.7,
+          34.1
+        ],
+        [
+          -28,
+          11
+        ],
+        [
+          -13,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          46,
+          -1
+        ],
+        [
+          148.9,
+          -18.2
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -19,
+        -12,
+        3
+      ],
+      [
+        10,
+        -14,
+        4
+      ],
+      [
+        23,
+        -11,
+        3
+      ]
+    ],
+    "walls": [
+      [
+        -7,
+        -18,
+        5,
+        -18
+      ],
+      [
+        5,
+        -18,
+        5,
+        -8
+      ],
+      [
+        5,
+        -8,
+        -7,
+        -8
+      ],
+      [
+        -7,
+        -8,
+        -7,
+        -18
+      ]
+    ]
+  },
+  "places": {
+    "Road from Old Chillicothe": [
+      -29,
+      28
+    ],
+    "Mad River": [
+      -13,
+      7
+    ],
+    "Piqua": [
+      -1,
+      -13
+    ],
+    "Upper crossing": [
+      46,
+      -1
+    ],
+    "Cornfields": [
+      16,
+      -10
+    ]
+  },
+  "related": [
+    "birds-expedition",
+    "bryan-station",
+    "blue-licks"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Clark’s Kentucky expedition",
+        "label": "Virginia",
+        "commanders": [
+          "George Rogers Clark"
+        ],
+        "units": [
+          {
+            "id": "cla",
+            "name": "Clark · First division",
+            "short": "Clark",
+            "kind": "Kentucky County militia",
+            "commanders": [
+              "George Rogers Clark"
+            ],
+            "note": "George Rogers Clark commanded two divisions in person. The 970 assembled included men who stayed behind with the boats.",
+            "at": [
+              -34,
+              31
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Road from Old Chillicothe"
+          },
+          {
+            "id": "sec",
+            "name": "Second division · With Clark",
+            "short": "Second division",
+            "kind": "Kentucky County militia",
+            "note": "The second body in Clark’s wing was delayed at the crossing. The sources consulted do not identify its separate field commander with confidence.",
+            "at": [
+              -44,
+              38
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southwest of Road from Old Chillicothe"
+          },
+          {
+            "id": "log",
+            "name": "Logan · Two divisions",
+            "short": "Logan",
+            "kind": "Kentucky County militia",
+            "commanders": [
+              "Benjamin Logan"
+            ],
+            "note": "Benjamin Logan led the other two divisions. The account used here has him moving upstream for a crossing. Both divisions are shown together.",
+            "at": [
+              -22,
+              35
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Logan’s first division",
+                "role": "Kentucky County militia",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Logan’s second division",
+                "role": "Kentucky County militia",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "location": "Southeast of Road from Old Chillicothe"
+          }
+        ]
+      },
+      {
+        "name": "Piqua and allied parties",
+        "label": "Shawnee and allies",
+        "units": [
+          {
+            "id": "bla",
+            "name": "Black Hoof · Shawnee",
+            "short": "Black Hoof",
+            "kind": "Shawnee warriors",
+            "note": "The modern account identifies Black Hoof with the defense. The exact number fighting is unclear. The residents included families who withdrew during the fighting.",
+            "at": [
+              -2,
+              -11
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Piqua"
+          },
+          {
+            "id": "all",
+            "name": "Allied parties · At Piqua",
+            "short": "Allied parties",
+            "kind": "Warriors from neighboring communities",
+            "note": "The modern article lists Lenape, Wyandot and Mingo participants. Their individual positions and strengths remain uncertain.",
+            "at": [
+              15,
+              -14
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Lenape",
+                "role": "Warriors from neighboring communities",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "Wyandot",
+                "role": "Warriors from neighboring communities",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Mingo",
+                "role": "Warriors from neighboring communities",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "Cornfields"
+          },
+          {
+            "id": "gir",
+            "name": "Girty · British associates",
+            "short": "Girty",
+            "kind": "British Indian Department",
+            "note": "Roosevelt places Simon Girty and a brother in the village. Their exact position is unknown.",
+            "at": [
+              -11,
+              -20
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Northwest of Piqua"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "2–7 Aug",
+      "title": "From the Ohio to Old Chillicothe",
+      "focus": "Road from Old Chillicothe",
+      "caption": "Clark leaves a guard with the boats on the Ohio and leads the rest north. After burning the deserted town of Old Chillicothe, the column comes to the Mad River.",
+      "why": "The road represents the final part of the march. The modern city of Piqua lies on a different river.",
+      "watch": {
+        "cla": "Comes up from the south",
+        "log": "Leads the other wing"
+      },
+      "move": {
+        "cla": [
+          -27,
+          18
+        ],
+        "sec": [
+          -38,
+          26
+        ],
+        "log": [
+          -5,
+          23
+        ]
+      },
+      "locations": {
+        "cla": "North of Road from Old Chillicothe",
+        "sec": "West of Road from Old Chillicothe",
+        "log": "Southeast of Mad River"
+      }
+    },
+    {
+      "time": "8 Aug",
+      "title": "Two crossings",
+      "focus": "Mad River",
+      "caption": "Clark and one division cross below Piqua. His second division takes longer. Logan’s two divisions follow the bank in search of another crossing.",
+      "why": "The diagram follows Roosevelt’s upstream reading of Logan’s march. Allied parties in the village are shown together for lack of separate returns.",
+      "watch": {
+        "cla": "Reaches the far bank",
+        "log": "Moves upstream"
+      },
+      "move": {
+        "cla": [
+          -22,
+          2
+        ],
+        "sec": [
+          -30,
+          16
+        ],
+        "log": [
+          15,
+          16
+        ],
+        "bla": [
+          -11,
+          -6
+        ],
+        "all": [
+          9,
+          -9
+        ],
+        "gir": [
+          -20,
+          -15
+        ]
+      },
+      "locations": {
+        "cla": "Northwest of Mad River",
+        "sec": "North of Road from Old Chillicothe",
+        "log": "South of Cornfields",
+        "bla": "Southwest of Piqua",
+        "all": "West of Cornfields",
+        "gir": "West of Piqua"
+      }
+    },
+    {
+      "time": "Late morning",
+      "title": "Fighting at the village",
+      "focus": "Piqua",
+      "caption": "The second division comes up. Fighting extends among the houses, woods and cultivated plots. Logan is still beyond the village on the opposite bank.",
+      "why": "Only Clark’s wing is present for most of the fighting. A comparison using the entire expedition would overstate the number on the field at this point.",
+      "watch": {
+        "sec": "Joins Clark",
+        "log": "Continues along the river"
+      },
+      "move": {
+        "cla": [
+          -11,
+          -4
+        ],
+        "sec": [
+          -24,
+          -7
+        ],
+        "log": [
+          38,
+          10
+        ],
+        "bla": [
+          0,
+          -14
+        ],
+        "all": [
+          12,
+          -19
+        ],
+        "gir": [
+          -11,
+          -18
+        ]
+      },
+      "locations": {
+        "cla": "North of Mad River",
+        "sec": "Northwest of Mad River",
+        "log": "Southwest of Upper crossing",
+        "bla": "Piqua",
+        "all": "Northwest of Cornfields",
+        "gir": "Northwest of Piqua"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Logan arrives as the fighting ends",
+      "focus": "Upper crossing",
+      "caption": "The defenders leave the settlement. Logan’s advance finally crosses and makes brief contact with men withdrawing from the village. Reports of the losses on both sides conflict.",
+      "why": "The absence of a reliable return for the village makes it especially hard to separate those who fought from those who escaped with their families.",
+      "watch": {
+        "log": "Reaches the village late",
+        "bla": "Leaves the settlement"
+      },
+      "paths": {
+        "log": [
+          [
+            0,
+            38,
+            10
+          ],
+          [
+            0.31,
+            49,
+            8
+          ],
+          [
+            0.62,
+            51,
+            -11
+          ],
+          [
+            0.93,
+            32,
+            -18
+          ]
+        ]
+      },
+      "move": {
+        "cla": [
+          1,
+          -9
+        ],
+        "sec": [
+          -14,
+          -15
+        ],
+        "bla": [
+          14,
+          -31
+        ],
+        "all": [
+          35,
+          -30
+        ],
+        "gir": [
+          -2,
+          -33
+        ]
+      },
+      "locations": {
+        "cla": "Piqua",
+        "sec": "West of Piqua",
+        "bla": "North of Cornfields",
+        "all": "Northeast of Cornfields",
+        "gir": "North of Piqua",
+        "log": "Northeast of Cornfields"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "A second town is destroyed",
+      "focus": "Cornfields",
+      "caption": "Clark’s men burn homes and spend two days destroying the cornfields. Shawnee families must find shelter and food elsewhere. Survivors establish a settlement on the Great Miami.",
+      "why": "Clark described cabins, each with a strip of corn. His account records a community whose livelihood depended on the fields. Repeated moves help explain why different places appear under the same name.",
+      "watch": {
+        "cla": "Turns back to the Ohio",
+        "log": "Returns with the army"
+      },
+      "exit": [
+        "bla",
+        "all",
+        "gir"
+      ],
+      "move": {
+        "cla": [
+          -21,
+          15
+        ],
+        "sec": [
+          -34,
+          22
+        ]
+      },
+      "paths": {
+        "log": [
+          [
+            0,
+            32,
+            -18
+          ],
+          [
+            0.47,
+            21,
+            -12
+          ],
+          [
+            0.93,
+            10,
+            20
+          ]
+        ]
+      },
+      "locations": {
+        "cla": "Southwest of Mad River",
+        "sec": "Northwest of Road from Old Chillicothe",
+        "log": "Southeast of Mad River"
+      }
+    }
+  ]
+}

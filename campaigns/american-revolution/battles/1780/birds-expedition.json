@@ -1,0 +1,708 @@
+{
+  "version": 2,
+  "id": "birds-expedition",
+  "name": "Bird’s expedition · Ruddle’s and Martin’s stations",
+  "campaign": "American Revolution",
+  "start": "1780-05-25",
+  "theater": "Western frontier",
+  "date": "25 May – 4 August 1780",
+  "place": "Licking River, KY",
+  "overview": [
+    "As British expeditions approached Spanish St. Louis and the Illinois country, Major Arent DePeyster sent Captain Henry Bird south from Detroit. At the Ohio the expedition joined a much larger force assembled with Alexander McKee. Its leaders changed the destination from the Falls of the Ohio to the settlements on the Licking.",
+    "The two surrenders that followed had different consequences. Isaac Ruddle sought British protection for everyone at his station. Families were separated almost immediately. Many people from Martin’s Station remained together in British custody. Enslaved people were taken from both settlements and some passed into the hands of expedition leaders."
+  ],
+  "review": "Compare the estimated 600 in Roosevelt with the article’s 700 warriors and 150 troops. The parties changed en route. Verify Blue Jacket’s role and which units reached each settlement. Accounts differ over resistance at Ruddle’s, the deaths after surrender and the handling of prisoners. The estimates of 150 and 200–250 count captives in the two escorted groups.",
+  "accuracy": "The field represents the inland part of the campaign along the South Fork. The march from Detroit and the return are condensed to the northern edge. Markers for settlements follow their people after surrender. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "Theodore Roosevelt · The Winning of the West, II",
+      "https://www.gutenberg.org/ebooks/11942",
+      "Bird’s Inroad traces the route up the Licking, both surrenders and the ordeal of captives. Its note explains the changing strength and cites William Homan’s August letter. Compare the account of little resistance with the fighting reported at Ruddle’s."
+    ],
+    [
+      "Wikipedia · Bird's invasion of Kentucky",
+      "https://en.wikipedia.org/wiki/Bird%27s_invasion_of_Kentucky",
+      "Dates, DePeyster’s original plan, the meeting with McKee, negotiations at the two stations, dispute over deaths, and separate journeys into captivity."
+    ],
+    [
+      "Journal of the American Revolution · Virginia Looking Westward: From Lord Dunmore’s War through the Revolution",
+      "https://allthingsliberty.com/2016/02/virginia-looking-westward-from-lord-dunmores-war-through-the-revolution/",
+      "The loss of Martin’s and Ruddle’s stations on the Licking River as the context of Clark’s next campaign. This passage does not supply a muster for Bird’s party."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800525,
+    "hills": [
+      [
+        24,
+        26,
+        19,
+        10,
+        3
+      ],
+      [
+        21,
+        -20,
+        14,
+        9,
+        2
+      ]
+    ],
+    "woods": [
+      [
+        38,
+        7,
+        20,
+        18,
+        32
+      ],
+      [
+        -41,
+        6,
+        13,
+        17,
+        20
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          6.4,
+          -76
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          -7,
+          22
+        ],
+        [
+          -13.2,
+          148.9
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        6,
+        [
+          20.7,
+          -148.9
+        ],
+        [
+          -8,
+          -39
+        ],
+        [
+          -16,
+          -9
+        ],
+        [
+          -23,
+          22
+        ],
+        [
+          -63,
+          148.6
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        19,
+        8,
+        1
+      ],
+      [
+        -4,
+        31,
+        1
+      ],
+      [
+        19,
+        0,
+        1
+      ]
+    ],
+    "walls": [
+      [
+        1,
+        -5,
+        15,
+        -5
+      ],
+      [
+        15,
+        -5,
+        15,
+        9
+      ],
+      [
+        15,
+        9,
+        1,
+        9
+      ],
+      [
+        1,
+        9,
+        1,
+        -5
+      ],
+      [
+        -13,
+        17,
+        -1,
+        17
+      ],
+      [
+        -1,
+        17,
+        -1,
+        29
+      ],
+      [
+        -1,
+        29,
+        -13,
+        29
+      ],
+      [
+        -13,
+        29,
+        -13,
+        17
+      ]
+    ]
+  },
+  "places": {
+    "Route from the Ohio": [
+      14,
+      -25
+    ],
+    "Ruddle’s Station": [
+      8,
+      2
+    ],
+    "Ruddle’s enclosure": [
+      9,
+      4
+    ],
+    "Martin’s Station": [
+      -7,
+      23
+    ],
+    "Return to the Ohio": [
+      15,
+      -29
+    ]
+  },
+  "related": [
+    "boonesborough",
+    "piqua",
+    "fort-jefferson"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Isaac Ruddle and local households",
+        "label": "Kentucky settlements",
+        "commanders": [
+          "Isaac Ruddle"
+        ],
+        "units": [
+          {
+            "id": "rud",
+            "name": "Ruddle · Ruddle’s Station",
+            "short": "Ruddle",
+            "kind": "Local militia and families",
+            "commanders": [
+              "Isaac Ruddle"
+            ],
+            "note": "Isaac Ruddle negotiated on behalf of the people inside the post. Reports of deaths there range widely. Ruddle’s own later figure was three.",
+            "at": [
+              8,
+              2
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Ruddle’s Station"
+          },
+          {
+            "id": "mar",
+            "name": "Martin’s Station · Residents",
+            "short": "Martin’s Station",
+            "kind": "Local militia and families",
+            "note": "The second settlement lay close enough for residents to hear fighting at Ruddle’s. They surrendered on a promise of British custody. No reliable military roster has been identified here.",
+            "at": [
+              -7,
+              23
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Martin’s Station"
+          }
+        ]
+      },
+      {
+        "name": "Henry Bird, McKee and allied leaders",
+        "label": "Detroit expedition",
+        "commanders": [
+          "Henry Bird",
+          "Alexander McKee"
+        ],
+        "units": [
+          {
+            "id": "bir",
+            "name": "Bird · Detroit column",
+            "short": "Bird",
+            "kind": "British regulars and militia",
+            "commanders": [
+              "Henry Bird"
+            ],
+            "note": "Captain Henry Bird of the 8th Foot led about 150 regulars and militia out of Detroit. They crossed Lake Erie and traveled by the Maumee, Auglaize and Great Miami to the Ohio.",
+            "at": [
+              8,
+              -37
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "8th Foot detachment",
+                "role": "King’s Regiment",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "Detroit militia",
+                "role": "Provincial contingent",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Royal Artillery",
+                "role": "Attached detachment",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "Northwest of Return to the Ohio",
+            "roster": [
+              {
+                "name": "William Homan",
+                "role": "Bombardier, later report from the Miami country"
+              }
+            ]
+          },
+          {
+            "id": "oda",
+            "name": "Odawa and Ojibwe · Lake parties",
+            "short": "Odawa and Ojibwe",
+            "kind": "Great Lakes allies",
+            "note": "About one hundred Odawa and Ojibwe are reported at departure. These parties already accompanied Bird when he met the force assembled on the Ohio.",
+            "at": [
+              18,
+              -37
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "North of Return to the Ohio"
+          },
+          {
+            "id": "mck",
+            "name": "McKee · British Indian Department",
+            "short": "McKee",
+            "kind": "Liaison and negotiations",
+            "commanders": [
+              "Alexander McKee"
+            ],
+            "note": "Alexander McKee helped gather the Ohio country parties and joined Bird in the negotiation with Ruddle. Simon Girty carried a message to the settlement.",
+            "at": [
+              36,
+              -32
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "East of Return to the Ohio",
+            "roster": [
+              {
+                "name": "Simon Girty",
+                "role": "Emissary to Ruddle’s Station"
+              }
+            ]
+          },
+          {
+            "id": "blu",
+            "name": "Blue Jacket · Shawnee and associates",
+            "short": "Blue Jacket",
+            "kind": "Ohio country parties",
+            "note": "The article identifies Blue Jacket with the group of about 600, mainly Shawnee. The participating leaders argued for moving against the settlements along the Licking.",
+            "at": [
+              48,
+              -28
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "East of Return to the Ohio"
+          },
+          {
+            "id": "gra",
+            "name": "Grant’s Station party · Detached",
+            "short": "Detached party",
+            "kind": "Independent party",
+            "note": "About sixty continued toward Grant’s Station without Bird. The post was empty. Three people caught on the way out were reported killed.",
+            "rows": 3,
+            "columns": 4,
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "May–June",
+      "title": "From Detroit to the Licking",
+      "focus": "Route from the Ohio",
+      "caption": "Bird leaves Detroit on 25 May. On the Ohio the expedition joins McKee and the Shawnee parties. The combined force changes course from the Falls and heads up the Licking.",
+      "why": "A report that George Rogers Clark was at the Falls helped change the destination. Bird’s commission gave him authority over his soldiers. The allied leaders had a say in where the expedition went.",
+      "watch": {
+        "bir": "Comes down the Great Miami",
+        "mck": "Meets the Detroit column",
+        "blu": "Argues for the Licking route"
+      },
+      "move": {
+        "bir": [
+          11,
+          -27
+        ],
+        "oda": [
+          21,
+          -27
+        ],
+        "blu": [
+          28,
+          -20
+        ],
+        "mck": [
+          22,
+          -18
+        ]
+      },
+      "locations": {
+        "bir": "Route from the Ohio",
+        "oda": "East of Return to the Ohio",
+        "blu": "East of Route from the Ohio",
+        "mck": "Southeast of Route from the Ohio"
+      }
+    },
+    {
+      "time": "21–22 June",
+      "title": "The first station",
+      "focus": "Ruddle’s Station",
+      "caption": "An advance party reaches Ruddle’s Station at night. There is a brief exchange next morning. At midday Bird arrives with his main body. The people inside show a white flag. Simon Girty carries a message.",
+      "why": "Ruddle asks that the British take responsibility for his people. The question is who can enforce that undertaking after the fort opens.",
+      "watch": {
+        "rud": "Seeks protection",
+        "bir": "Arrives at midday",
+        "mck": "Helps settle the terms"
+      },
+      "move": {
+        "blu": [
+          20,
+          -5
+        ],
+        "oda": [
+          12,
+          -10
+        ],
+        "bir": [
+          5,
+          -9
+        ],
+        "mck": [
+          13,
+          -3
+        ]
+      },
+      "locations": {
+        "blu": "Northeast of Ruddle’s Station",
+        "oda": "North of Ruddle’s Station",
+        "bir": "North of Ruddle’s Station",
+        "mck": "Northeast of Ruddle’s Station"
+      }
+    },
+    {
+      "time": "22 June",
+      "title": "A promise breaks down",
+      "focus": "Ruddle’s enclosure",
+      "caption": "Bird and McKee agree to Ruddle’s request. People entering the post seize captives and separate families. A portion of the prisoners eventually reaches the British party. Most remain with other groups.",
+      "why": "The accounts disagree sharply on the number killed. The surrender divided the residents among groups with different destinations. The experience of enslaved inhabitants is particularly difficult to trace.",
+      "watch": {
+        "rud": "Taken prisoner",
+        "bir": "Loses control of the handover"
+      },
+      "move": {
+        "blu": [
+          13,
+          6
+        ],
+        "oda": [
+          16,
+          0
+        ],
+        "mck": [
+          5,
+          -3
+        ],
+        "bir": [
+          2,
+          3
+        ],
+        "rud": [
+          9,
+          -5
+        ]
+      },
+      "locations": {
+        "blu": "Ruddle’s enclosure",
+        "oda": "Northeast of Ruddle’s enclosure",
+        "mck": "Ruddle’s Station",
+        "bir": "West of Ruddle’s Station",
+        "rud": "North of Ruddle’s Station"
+      }
+    },
+    {
+      "time": "Next post",
+      "title": "Martin’s Station surrenders",
+      "focus": "Martin’s Station",
+      "caption": "The expedition’s leaders agree on new conditions before moving on. The residents of Martin’s Station surrender without a fight and enter British custody. The post is burned.",
+      "why": "Some leaders want to continue toward Bryan Station and Lexington. Bird points to diminishing food and the number of prisoners. A smaller party continues toward Grant’s Station on its own.",
+      "watch": {
+        "mar": "Accepts terms",
+        "bir": "Declines to go farther",
+        "gra": "Separates from the main body"
+      },
+      "paths": {
+        "bir": [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0.47,
+            -3,
+            12
+          ],
+          [
+            0.93,
+            -2,
+            19
+          ]
+        ],
+        "mck": [
+          [
+            0,
+            5,
+            -3
+          ],
+          [
+            0.47,
+            2,
+            12
+          ],
+          [
+            0.93,
+            -7,
+            17
+          ]
+        ],
+        "blu": [
+          [
+            0,
+            13,
+            6
+          ],
+          [
+            0.47,
+            11,
+            16
+          ],
+          [
+            0.93,
+            4,
+            25
+          ]
+        ],
+        "gra": [
+          [
+            0,
+            -2,
+            28
+          ],
+          [
+            0.93,
+            -16,
+            35
+          ]
+        ]
+      },
+      "move": {
+        "oda": [
+          10,
+          18
+        ],
+        "rud": [
+          16,
+          8
+        ]
+      },
+      "locations": {
+        "oda": "South of Ruddle’s enclosure",
+        "rud": "Southeast of Ruddle’s enclosure",
+        "bir": "Northeast of Martin’s Station",
+        "mck": "North of Martin’s Station",
+        "blu": "East of Martin’s Station",
+        "gra": "Southwest of Martin’s Station"
+      }
+    },
+    {
+      "time": "July–Aug",
+      "title": "Different roads to captivity",
+      "focus": "Return to the Ohio",
+      "caption": "Bird’s column and the allied parties head back toward the Ohio. About 150 prisoners travel with the British. Other parties take perhaps 200 to 250 more. Some captives die on the journey, and many survivors spend years away from home.",
+      "why": "In Kentucky the loss of the two settlements accelerates Clark’s preparations for an expedition into Shawnee country. His force moves up the Ohio in August and reaches Piqua.",
+      "watch": {
+        "mar": "Taken toward Detroit",
+        "blu": "Leaves with other parties",
+        "bir": "Returns north"
+      },
+      "exit": [
+        "gra"
+      ],
+      "paths": {
+        "bir": [
+          [
+            0,
+            -2,
+            19
+          ],
+          [
+            0.47,
+            1,
+            7
+          ],
+          [
+            0.93,
+            7,
+            -26
+          ]
+        ],
+        "mck": [
+          [
+            0,
+            -7,
+            17
+          ],
+          [
+            0.47,
+            0,
+            4
+          ],
+          [
+            0.93,
+            14,
+            -31
+          ]
+        ],
+        "blu": [
+          [
+            0,
+            4,
+            25
+          ],
+          [
+            0.47,
+            17,
+            2
+          ],
+          [
+            0.93,
+            31,
+            -22
+          ]
+        ],
+        "oda": [
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            0.47,
+            23,
+            -7
+          ],
+          [
+            0.93,
+            23,
+            -34
+          ]
+        ],
+        "mar": [
+          [
+            0,
+            -7,
+            23
+          ],
+          [
+            0.47,
+            -5,
+            0
+          ],
+          [
+            0.93,
+            1,
+            -19
+          ]
+        ]
+      },
+      "move": {
+        "rud": [
+          11,
+          -15
+        ]
+      },
+      "locations": {
+        "rud": "South of Route from the Ohio",
+        "bir": "West of Route from the Ohio",
+        "mck": "Return to the Ohio",
+        "blu": "East of Route from the Ohio",
+        "oda": "Northeast of Return to the Ohio",
+        "mar": "Southwest of Route from the Ohio"
+      }
+    }
+  ]
+}

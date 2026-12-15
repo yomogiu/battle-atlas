@@ -1,0 +1,917 @@
+{
+  "version": 2,
+  "id": "the-village",
+  "name": "The Village · The eastern shore of Mobile Bay",
+  "campaign": "American Revolution",
+  "start": "1781-01-07",
+  "theater": "Gulf Coast",
+  "date": "7 January 1781",
+  "place": "Daphne, AL",
+  "overview": [
+    "Spain had taken Mobile in March 1780. Across the bay, a Spanish post guarded the settlement known as La Aldea, or The Village, on the ferry road to Pensacola. A hurricane had scattered the first Spanish expedition against Pensacola. General John Campbell saw an opportunity to recover the eastern shore.",
+    "A column under Johann von Hanxleden approached by land. Robert Deans brought ships from Pensacola. Many of the people on both sides knew this ground from earlier encounters. The New Orleans militia included Black veterans of Spain’s river campaigns. Choctaw parties had their own reasons for returning to the settlement."
+  ],
+  "review": "The article gives 180 regulars and provincials plus 420 Indigenous participants. The detailed Journal article allows 180–200 plus 300–500 and describes a predominantly Choctaw force. A second account gives 160 regulars, 200 provincials and over 400 Choctaws. Review the allocation of the Foresters, Castro’s authority, the competing accounts of Key’s approach and the fleet list. The second article’s June date conflicts with Campbell’s 11 January return.",
+  "accuracy": "Mobile and Dauphin Island lie beyond this detail. The bay is shortened to include the ships. Key’s route follows the account from his side. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "Wikipedia · Battle of Mobile (1781)",
+      "https://en.wikipedia.org/wiki/Battle_of_Mobile_(1781)",
+      "The infobox supplies the paired land estimates. Its narrative says more than 700 attackers and describes the garrison as Príncipe troops. The Journal’s detailed study adds other Spanish regiments and the New Orleans militia."
+    ],
+    [
+      "Journal of the American Revolution · The Battle at the Village",
+      "https://allthingsliberty.com/2024/05/the-battle-at-the-village-alabamas-miniature-bunker-hill/",
+      "Draws on returns, correspondence and Baynton’s letter. Names officers, four Spanish regiments and two ships. Distinguishes the militia’s movement to the wharf and back. Includes the later history of Juan Gros."
+    ],
+    [
+      "Journal of the American Revolution · Unappreciated Allies",
+      "https://allthingsliberty.com/2017/05/unappreciated-allies-choctaws-creeks-defense-british-west-florida-1781/",
+      "The Choctaw role, the dispute over a signal, the larger estimate for the column and the British debate about responsibility."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810107,
+    "hills": [
+      [
+        6,
+        -5,
+        15,
+        12,
+        2
+      ]
+    ],
+    "woods": [
+      [
+        42,
+        -17,
+        16,
+        8,
+        21
+      ],
+      [
+        31,
+        26,
+        16,
+        8,
+        18
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -10,
+          0
+        ],
+        [
+          13,
+          -6
+        ],
+        [
+          34,
+          3
+        ],
+        [
+          57,
+          10
+        ],
+        [
+          148.5,
+          32.3
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        30,
+        [
+          -27,
+          -148
+        ],
+        [
+          -24,
+          -8
+        ],
+        [
+          -26,
+          21
+        ],
+        [
+          -24,
+          148
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        1,
+        -19,
+        2
+      ],
+      [
+        19,
+        -22,
+        1
+      ]
+    ],
+    "walls": [
+      [
+        -3,
+        -15,
+        17,
+        -15
+      ],
+      [
+        17,
+        -15,
+        17,
+        3
+      ],
+      [
+        17,
+        3,
+        -3,
+        3
+      ],
+      [
+        -3,
+        3,
+        -3,
+        -15
+      ],
+      [
+        20,
+        -18,
+        24,
+        -5
+      ],
+      [
+        24,
+        -5,
+        24,
+        5
+      ],
+      [
+        -11,
+        1,
+        -6,
+        1
+      ]
+    ]
+  },
+  "places": {
+    "Mobile Bay": [
+      -25,
+      26
+    ],
+    "Ferry road": [
+      34,
+      3
+    ],
+    "Outer line": [
+      21,
+      -6
+    ],
+    "Wharf": [
+      -8,
+      0
+    ],
+    "Spanish post": [
+      7,
+      -6
+    ]
+  },
+  "related": [
+    "fort-charlotte",
+    "siege-pensacola"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "strengthAt": "Land estimates at La Aldea, including approximately 420 Native allies",
+    "sides": [
+      {
+        "name": "Spanish post",
+        "label": "Spanish and Louisianan",
+        "commanders": [
+          "Ramón de Castro"
+        ],
+        "people": 190,
+        "estimate": true,
+        "units": [
+          {
+            "id": "cas",
+            "name": "De Castro · La Aldea",
+            "short": "De Castro",
+            "kind": "Spanish garrison",
+            "commanders": [
+              "Ramón de Castro"
+            ],
+            "note": "The summary credits Ramón de Castro y Gutiérrez with the post. José de Ezpeleta, governor at Mobile across the bay, reported the action. The regiments below contributed detachments. The company boundaries are unknown. Ezpeleta is not plotted at the eastern post.",
+            "at": [
+              8,
+              -7
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Príncipe",
+                "role": "Spanish regulars",
+                "offset": [
+                  -6.3,
+                  0
+                ]
+              },
+              {
+                "name": "España",
+                "role": "Spanish regulars",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Navarra",
+                "role": "Spanish regulars",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Havana",
+                "role": "Colonial troops",
+                "offset": [
+                  6.3,
+                  0
+                ]
+              }
+            ],
+            "location": "Spanish post"
+          },
+          {
+            "id": "mil",
+            "name": "New Orleans · Militia",
+            "short": "New Orleans",
+            "kind": "Free Black and mixed-race militia",
+            "note": "The New Orleans militia held the outer line. Isolated from the post in the first rush, some made for the wharf and then fought their way back. The source records losses on both journeys.",
+            "at": [
+              25,
+              -5
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Outer line",
+            "roster": [
+              {
+                "name": "Simón Calfá",
+                "role": "Militia officer, killed returning toward the post"
+              },
+              {
+                "name": "Juan Gros",
+                "role": "Free Black militiaman captured and enslaved"
+              }
+            ]
+          },
+          {
+            "id": "cor",
+            "name": "Córdova · Outlying watch",
+            "short": "Córdova",
+            "kind": "Spanish detachment",
+            "note": "Sublieutenant Manuel de Córdova mistook approaching figures for returning militia in the dim light. He was killed at the opening of the encounter.",
+            "at": [
+              30,
+              -13
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Northeast of Outer line"
+          },
+          {
+            "id": "sup",
+            "name": "Supply boat · Off the wharf",
+            "short": "Supply boat",
+            "kind": "Spanish support",
+            "note": "The boat arrived the day before the engagement. When the militia reached the wharf, it had moved farther from the shore. The number of people aboard is uncertain.",
+            "at": [
+              -27,
+              -11
+            ],
+            "icon": "boat",
+            "location": "Northwest of Wharf",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Pensacola column",
+        "label": "British, German and Indigenous",
+        "commanders": [
+          "Johann Ludwig Wilhelm von Hanxleden",
+          "Philip Barton Key"
+        ],
+        "commandNote": "Johann Ludwig Wilhelm von Hanxleden, then Philip Barton Key",
+        "people": 600,
+        "estimate": true,
+        "units": [
+          {
+            "id": "han",
+            "name": "Waldeck · Von Hanxleden’s column",
+            "short": "Waldeck",
+            "kind": "3rd Waldeck Regiment",
+            "commanders": [
+              "Johann Ludwig Wilhelm von Hanxleden"
+            ],
+            "note": "Colonel Johann Ludwig Wilhelm von Hanxleden led the expedition in person. About 60 Waldeckers formed the head of his regular column. He and his adjutant, Lieutenant Johann Heinrich Stierlin, died at the post.",
+            "people": 60,
+            "estimate": true,
+            "at": [
+              54,
+              10
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "East of Ferry road"
+          },
+          {
+            "id": "roy",
+            "name": "60th Foot · British regulars",
+            "short": "60th Foot",
+            "kind": "3rd Battalion",
+            "note": "About 40 men from the Royal Americans followed the Waldeck detachment. The account associates the British regulars with the movement led by Key to one side of the works.",
+            "people": 40,
+            "estimate": true,
+            "at": [
+              62,
+              6
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "East of Ferry road"
+          },
+          {
+            "id": "key",
+            "name": "Key · Loyalist corps",
+            "short": "Key",
+            "kind": "Provincial troops",
+            "commanders": [
+              "Philip Barton Key"
+            ],
+            "note": "Captain Philip Barton Key commanded about 80 Pennsylvania and Maryland Loyalists. He assumed command after the death of Hanxleden. Lieutenant Benjamin Baynton’s letter to his brother describes the loss of men around him.",
+            "people": 80,
+            "estimate": true,
+            "at": [
+              59,
+              18
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Pennsylvania Loyalists",
+                "role": "Lt. Benjamin Baynton among the wounded",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Maryland Loyalists",
+                "role": "Capt. Philip Barton Key",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "location": "Southeast of Ferry road"
+          },
+          {
+            "id": "for",
+            "name": "Pinhorn · Royal Foresters",
+            "short": "Pinhorn",
+            "kind": "Provincial mounted rangers",
+            "commanders": [
+              "Joseph Pinhorn"
+            ],
+            "note": "Lieutenant Joseph Pinhorn led perhaps ten to twenty West Florida Royal Foresters. Their place in the reported totals is uncertain. They operated near the water with the Indigenous parties.",
+            "at": [
+              53,
+              23
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "Southeast of Ferry road",
+            "icon": "rider"
+          },
+          {
+            "id": "cho",
+            "name": "Choctaw parties · Shore",
+            "short": "Choctaw parties",
+            "kind": "Independent allied parties",
+            "note": "Most of the Indigenous participants were Choctaw. William McIntosh and Farquhar Bethune acted as interpreters and intermediaries. The number 420 is reported for the wider body of Native allies. It is not a roll by nation.",
+            "at": [
+              44,
+              13
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southeast of Ferry road",
+            "roster": [
+              {
+                "name": "William McIntosh",
+                "role": "Interpreter and intermediary"
+              },
+              {
+                "name": "Farquhar Bethune",
+                "role": "Interpreter and intermediary"
+              }
+            ]
+          },
+          {
+            "id": "dea",
+            "name": "Mentor · Robert Deans",
+            "short": "Mentor",
+            "kind": "British naval support",
+            "commanders": [
+              "Robert Deans"
+            ],
+            "note": "Captain Robert Deans led the operation from Pensacola. His ships entered the bay and took prisoners near Dauphin Island. Shoals prevented them from reaching the settlement.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "Lieutenant Martín Galvano",
+                "role": "Spanish officer taken with his boat near Dauphin Island"
+              }
+            ],
+            "separate": true
+          },
+          {
+            "id": "hou",
+            "name": "Hound · Second vessel",
+            "short": "Hound",
+            "kind": "British naval support",
+            "note": "The detailed study names Hound as the smaller vessel. The abbreviated online table instead lists two frigates and a bilander. No additional ship is placed here without a name or position.",
+            "icon": "ship",
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "3–6 Jan",
+      "title": "Two routes from Pensacola",
+      "focus": "Mobile Bay",
+      "caption": "Hanxleden marches west. Deans sails a day later, enters Mobile Bay and sends a party ashore at Dauphin Island. The ships are unable to reach the upper bay. A Spanish supply boat has reached the village.",
+      "why": "From the post, the road runs east to Pensacola and the ferry runs west toward Mobile. Deans can reach neither the ferry nor the Spanish troops across the bay.",
+      "watch": {
+        "dea": "Stopped in the lower bay",
+        "han": "Approaches by road",
+        "sup": "Arrives with supplies"
+      },
+      "move": {
+        "han": [
+          45,
+          3
+        ],
+        "roy": [
+          54,
+          8
+        ],
+        "key": [
+          55,
+          14
+        ],
+        "for": [
+          44,
+          20
+        ],
+        "cho": [
+          35,
+          14
+        ],
+        "sup": [
+          -20,
+          -8
+        ]
+      },
+      "paths": {
+        "dea": [
+          [
+            0,
+            -24,
+            41
+          ],
+          [
+            0.93,
+            -22,
+            32
+          ]
+        ],
+        "hou": [
+          [
+            0,
+            -32,
+            40
+          ],
+          [
+            0.93,
+            -31,
+            24
+          ]
+        ]
+      },
+      "locations": {
+        "han": "East of Ferry road",
+        "roy": "East of Ferry road",
+        "key": "Southeast of Ferry road",
+        "for": "Southeast of Ferry road",
+        "cho": "South of Ferry road",
+        "sup": "Northwest of Wharf",
+        "dea": "Southeast of Mobile Bay",
+        "hou": "West of Mobile Bay"
+      }
+    },
+    {
+      "time": "Before dawn",
+      "title": "The shore party separates",
+      "focus": "Ferry road",
+      "caption": "Rain gives way to a dark, misty morning. The Waldeckers approach the Spanish post with the British regulars and provincials. The Choctaw parties and Foresters move toward the waterfront.",
+      "why": "The two British accounts disagree about the number of participants. They agree that the men by the shore had a separate role and that communication later broke down.",
+      "watch": {
+        "cho": "Goes toward the shore",
+        "han": "Leads the column",
+        "cor": "Watches the road"
+      },
+      "paths": {
+        "cho": [
+          [
+            0,
+            35,
+            14
+          ],
+          [
+            0.47,
+            26,
+            23
+          ],
+          [
+            0.93,
+            1,
+            19
+          ]
+        ],
+        "for": [
+          [
+            0,
+            44,
+            20
+          ],
+          [
+            0.47,
+            31,
+            25
+          ],
+          [
+            0.93,
+            12,
+            21
+          ]
+        ]
+      },
+      "move": {
+        "han": [
+          37,
+          -2
+        ],
+        "roy": [
+          44,
+          3
+        ],
+        "key": [
+          49,
+          8
+        ],
+        "cor": [
+          28,
+          -9
+        ],
+        "mil": [
+          23,
+          -1
+        ],
+        "sup": [
+          -29,
+          -9
+        ]
+      },
+      "locations": {
+        "han": "Ferry road",
+        "roy": "East of Ferry road",
+        "key": "East of Ferry road",
+        "cor": "Northeast of Outer line",
+        "mil": "Outer line",
+        "sup": "Northwest of Wharf",
+        "cho": "Southeast of Wharf",
+        "for": "South of Spanish post"
+      },
+      "mist": 0.32
+    },
+    {
+      "time": "About 6 am",
+      "title": "Hanxleden is killed",
+      "focus": "Outer line",
+      "caption": "The column passes the militia in the gloom. Córdova is killed. Hanxleden and Stierlin fall near the stockade. Key’s men gain a foothold in the works while the Spanish regulars pull back toward the plaza.",
+      "why": "The leading units have lost two of their officers. The force under Key is in the works, but the Waldeckers cannot maintain their advance. Smoke from the post becomes visible to the ships far down the bay.",
+      "watch": {
+        "han": "Loses its commander",
+        "key": "Enters the outer works",
+        "cas": "Holds the plaza"
+      },
+      "exit": [
+        "cor"
+      ],
+      "move": {
+        "han": [
+          17,
+          -8
+        ],
+        "cas": [
+          4,
+          -7
+        ],
+        "mil": [
+          20,
+          13
+        ],
+        "cho": [
+          -4,
+          11
+        ],
+        "for": [
+          8,
+          18
+        ]
+      },
+      "paths": {
+        "roy": [
+          [
+            0,
+            44,
+            3
+          ],
+          [
+            0.47,
+            23,
+            7
+          ],
+          [
+            0.93,
+            13,
+            5
+          ]
+        ],
+        "key": [
+          [
+            0,
+            49,
+            8
+          ],
+          [
+            0.47,
+            30,
+            11
+          ],
+          [
+            0.93,
+            5,
+            4
+          ]
+        ]
+      },
+      "locations": {
+        "han": "Outer line",
+        "cas": "Spanish post",
+        "mil": "Southwest of Ferry road",
+        "cho": "South of Wharf",
+        "for": "South of Spanish post",
+        "roy": "Southeast of Spanish post",
+        "key": "South of Spanish post"
+      },
+      "mist": 0.26
+    },
+    {
+      "time": "Morning",
+      "title": "The wharf is empty",
+      "focus": "Wharf",
+      "caption": "Cut off from the regulars, militiamen run to the shore. The boat has moved out. Men who reach the wharf encounter the Choctaw parties and Foresters. Survivors turn back through the fighting toward the post.",
+      "why": "The militia have suffered heavily. In the confusion Spanish troops also mistake some returning men for attackers. One militia officer, Simón Calfá, dies in the return.",
+      "watch": {
+        "mil": "Returns from the wharf",
+        "sup": "Lies out in the bay",
+        "cho": "Fights near the water"
+      },
+      "paths": {
+        "mil": [
+          [
+            0,
+            20,
+            13
+          ],
+          [
+            0.31,
+            5,
+            13
+          ],
+          [
+            0.62,
+            -7,
+            0
+          ],
+          [
+            0.93,
+            0,
+            0
+          ]
+        ]
+      },
+      "move": {
+        "for": [
+          0,
+          12
+        ],
+        "cho": [
+          -4,
+          6
+        ],
+        "key": [
+          7,
+          0
+        ],
+        "roy": [
+          14,
+          3
+        ],
+        "han": [
+          24,
+          -11
+        ],
+        "cas": [
+          6,
+          -7
+        ]
+      },
+      "locations": {
+        "for": "Southeast of Wharf",
+        "cho": "Southeast of Wharf",
+        "key": "South of Spanish post",
+        "roy": "Southwest of Outer line",
+        "han": "Outer line",
+        "cas": "Spanish post",
+        "mil": "East of Wharf"
+      },
+      "mist": 0.12
+    },
+    {
+      "time": "By noon",
+      "title": "Key orders a withdrawal",
+      "focus": "Spanish post",
+      "caption": "Spanish regulars and surviving militia regain ground. Key orders the retreat toward Pensacola. Indigenous parties cover the withdrawal. Deans leaves the bay later in the day without reaching the troops ashore.",
+      "why": "Some British officers later blamed their allies. The correspondence records a missed signal and Choctaw leaders urging a renewed effort. Juan Gros, a free Black militiaman taken prisoner, was sold into slavery. He regained his freedom after eight years.",
+      "watch": {
+        "key": "Assumes command and retires",
+        "cho": "Covers the retreat",
+        "mil": "Helps recover the post"
+      },
+      "move": {
+        "cas": [
+          10,
+          -3
+        ],
+        "mil": [
+          3,
+          -8
+        ],
+        "dea": [
+          -22,
+          39
+        ],
+        "hou": [
+          -32,
+          35
+        ]
+      },
+      "paths": {
+        "key": [
+          [
+            0,
+            7,
+            0
+          ],
+          [
+            0.47,
+            19,
+            5
+          ],
+          [
+            0.93,
+            44,
+            9
+          ]
+        ],
+        "roy": [
+          [
+            0,
+            14,
+            3
+          ],
+          [
+            0.47,
+            35,
+            3
+          ],
+          [
+            0.93,
+            54,
+            12
+          ]
+        ],
+        "han": [
+          [
+            0,
+            24,
+            -11
+          ],
+          [
+            0.47,
+            41,
+            -6
+          ],
+          [
+            0.93,
+            58,
+            4
+          ]
+        ],
+        "for": [
+          [
+            0,
+            0,
+            12
+          ],
+          [
+            0.47,
+            20,
+            17
+          ],
+          [
+            0.93,
+            36,
+            16
+          ]
+        ],
+        "cho": [
+          [
+            0,
+            -4,
+            6
+          ],
+          [
+            0.47,
+            12,
+            12
+          ],
+          [
+            0.93,
+            29,
+            10
+          ]
+        ]
+      },
+      "locations": {
+        "cas": "Spanish post",
+        "mil": "Spanish post",
+        "dea": "South of Mobile Bay",
+        "hou": "Southwest of Mobile Bay",
+        "key": "Southeast of Ferry road",
+        "roy": "Southeast of Ferry road",
+        "han": "East of Ferry road",
+        "for": "South of Ferry road",
+        "cho": "Southwest of Ferry road"
+      }
+    }
+  ]
+}

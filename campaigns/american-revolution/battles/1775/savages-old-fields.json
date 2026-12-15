@@ -1,0 +1,592 @@
+{
+  "version": 2,
+  "id": "savages-old-fields",
+  "name": "Savage’s Old Fields and the Snow Campaign",
+  "campaign": "American Revolution",
+  "start": "1775-11-19",
+  "theater": "Southern campaign",
+  "date": "November – December 1775",
+  "place": "Ninety Six and the South Carolina backcountry",
+  "overview": [
+    "In 1775 the struggle for South Carolina already divided the backcountry. In July a dispute near Ninety Six had ended without bloodshed. A September truce broke down after Loyalists seized a shipment that the Council of Safety intended for the Cherokee.",
+    "Two Patriot forces responded. Major Andrew Williamson moved to Ninety Six with a local following. Colonel Richard Richardson was still assembling a much larger force when the fighting began on John Savage’s plantation. These were early encounters between neighbors, years before the siege of Cruger’s Star Fort."
+  ],
+  "review": "The state history has Williamson gathering his force on 18 November. Wikipedia dates his arrival to the 19th and the investment to the next day. Lossing reports Patrick Cunningham captured before the siege. Wikipedia lists him as a commander. His presence, the exact truce date, the disposition of the shipment and the North Carolina commanders need checking.",
+  "accuracy": "The last two scenes expand from the plantation to a regional diagram. The stockade was to be dismantled under the truce. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "South Carolina backcountry, pp. 649–650. Checks the seizure, truce and expedition under Richardson and Thomson. Its account of Cunningham differs from the online narrative."
+    ],
+    [
+      "Wikipedia · Siege of Savage's Old Fields",
+      "https://en.wikipedia.org/wiki/Siege_of_Savage%27s_Old_Fields",
+      "Gives John Savage’s plantation, approximate siege forces, the capture of two men, the evening parley and the terms agreed afterward."
+    ],
+    [
+      "Wikipedia · Snow Campaign",
+      "https://en.wikipedia.org/wiki/Snow_Campaign",
+      "Describes Richardson’s route, reinforcements, prisoners and Thomson’s December operation."
+    ],
+    [
+      "South Carolina Encyclopedia · Ninety Six",
+      "https://www.scencyclopedia.org/sce/entries/ninety-six-battles-of/",
+      "Distinguishes the July incident, the September truce, the November encounter and the later siege."
+    ],
+    [
+      "South Carolina Encyclopedia · American Revolution",
+      "https://www.scencyclopedia.org/sce/entries/revolutionary-war/",
+      "Provides context for the first bloodshed in the state and an expedition of over 4,000."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17751119,
+    "woods": [
+      [
+        -48,
+        -23,
+        14,
+        17,
+        35
+      ],
+      [
+        -20,
+        28,
+        16,
+        11,
+        21
+      ],
+      [
+        30,
+        10,
+        19,
+        12,
+        19
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.6,
+          -111.1
+        ],
+        [
+          -38,
+          -30
+        ],
+        [
+          12,
+          -14
+        ],
+        [
+          44,
+          4
+        ],
+        [
+          148.9,
+          144.8
+        ]
+      ],
+      [
+        3,
+        [
+          13,
+          -17
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          64,
+          32
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        19,
+        22,
+        2
+      ]
+    ],
+    "walls": [
+      [
+        -10,
+        5,
+        10,
+        5
+      ],
+      [
+        10,
+        5,
+        10,
+        21
+      ],
+      [
+        10,
+        21,
+        -10,
+        21
+      ],
+      [
+        -10,
+        21,
+        -10,
+        5
+      ]
+    ]
+  },
+  "places": {
+    "Savage’s plantation": [
+      0,
+      13
+    ],
+    "Outside the stockade": [
+      -12,
+      17
+    ],
+    "Stockade gate": [
+      9,
+      12
+    ],
+    "Route to the Enoree": [
+      12,
+      -15
+    ],
+    "Reedy River camp": [
+      -37,
+      -31
+    ]
+  },
+  "related": [
+    "moores-creek-bridge",
+    "island-flats",
+    "ninety-six"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "strengthAt": "Approximate November siege forces only, before Richardson’s campaign",
+    "sides": [
+      {
+        "name": "Stockade",
+        "label": "Patriot force",
+        "commanders": [
+          "Andrew Williamson"
+        ],
+        "people": 560,
+        "estimate": true,
+        "units": [
+          {
+            "id": "wil",
+            "name": "Williamson · Main body",
+            "short": "Williamson",
+            "kind": "South Carolina Patriots",
+            "commanders": [
+              "Andrew Williamson"
+            ],
+            "note": "Major Andrew Williamson raised men in the backcountry. The siege strength represents his whole force at Ninety Six. In December he joined Richardson on the Enoree.",
+            "at": [
+              18,
+              17
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southeast of Stockade gate"
+          },
+          {
+            "id": "mil",
+            "name": "Outlying men · Two seized",
+            "short": "Outlying men",
+            "kind": "Patriot militia",
+            "note": "The siege account says the capture of two militiamen outside camp ended a round of negotiation. Their identities and location are uncertain.",
+            "at": [
+              8,
+              24
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "South of Stockade gate"
+          },
+          {
+            "id": "ric",
+            "name": "Richardson · Later expedition",
+            "short": "Richardson",
+            "kind": "Camden and reinforcing troops",
+            "commanders": [
+              "Richard Richardson"
+            ],
+            "note": "Colonel Richard Richardson gathered the larger force while Williamson was already in the field. By December the expedition involved over 4,000 men. The local siege total excludes it.",
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Camden militia",
+                "role": "Richard Richardson",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "South Carolina reinforcements",
+                "role": "Additional militia and regulars",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "separate": true
+          },
+          {
+            "id": "car",
+            "name": "Rutherford · North Carolina arrivals",
+            "short": "Rutherford",
+            "kind": "Reinforcing militia",
+            "note": "Griffith Rutherford appears in both accounts. The Snow Campaign article also lists William Graham. Lossing names Thomas Polk, with regulars under James Martin. These are not matched company returns.",
+            "rows": 3,
+            "columns": 4,
+            "separate": true
+          },
+          {
+            "id": "tho",
+            "name": "Thomson · Reedy River expedition",
+            "short": "Thomson",
+            "kind": "Detached volunteers",
+            "commanders": [
+              "William Thomson"
+            ],
+            "note": "Colonel William Thomson took a detachment from Richardson’s enlarged force to the Loyalist camp. The estimate of 1,300 comes from the online campaign history.",
+            "rows": 3,
+            "columns": 4,
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Backcountry Loyalists",
+        "label": "Backcountry Loyalists",
+        "commanders": [
+          "Joseph Robinson",
+          "Patrick Cunningham"
+        ],
+        "people": 1800,
+        "estimate": true,
+        "units": [
+          {
+            "id": "rob",
+            "name": "Robinson · Loyalist militia",
+            "short": "Robinson",
+            "kind": "Backcountry militia",
+            "commanders": [
+              "Joseph Robinson"
+            ],
+            "note": "Major Joseph Robinson helped lead the force around the plantation. The state history estimates about 1,800 Loyalists. Their individual strengths and stations are unknown.",
+            "at": [
+              -36,
+              -11
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "South of Reedy River camp"
+          },
+          {
+            "id": "cun",
+            "name": "Cunningham · Reported command",
+            "short": "Cunningham",
+            "kind": "Backcountry militia",
+            "commanders": [
+              "Patrick Cunningham"
+            ],
+            "note": "Captain Patrick Cunningham, also spelled Cuningham, appears in the online account. The marker represents his following. Lossing’s account raises a question about his personal presence.",
+            "at": [
+              36,
+              -11
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "East of Route to the Enoree"
+          },
+          {
+            "id": "fle",
+            "name": "Fletchall · District leadership",
+            "short": "Fletchall",
+            "kind": "Loyalist organization",
+            "commanders": [
+              "Thomas Fletchall"
+            ],
+            "note": "Colonel Thomas Fletchall was one of the local leaders taken during Richardson’s campaign. His marker traces the pursuit of the leaders.",
+            "rows": 3,
+            "columns": 4,
+            "separate": true
+          },
+          {
+            "id": "ree",
+            "name": "Reedy River · Later camp",
+            "short": "Reedy River",
+            "kind": "Loyalist remnant",
+            "note": "The campaign history estimates roughly 200 in the camp near the Reedy River. It does not trace them all to the November siege.",
+            "rows": 3,
+            "columns": 4,
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "18–19 Nov",
+      "title": "Williamson leaves the village",
+      "focus": "Savage’s plantation",
+      "caption": "Williamson chooses a plantation outside the village for his camp. A much larger gathering of Loyalists is approaching. Richardson is still assembling men elsewhere.",
+      "why": "This stockade belongs to 1775. The Star Fort that dominates accounts of Greene’s 1781 siege came later.",
+      "watch": {
+        "wil": "Concentrates at Savage’s",
+        "rob": "Approaches the plantation"
+      },
+      "move": {
+        "wil": [
+          0,
+          13
+        ],
+        "mil": [
+          -13,
+          22
+        ],
+        "rob": [
+          -27,
+          2
+        ],
+        "cun": [
+          27,
+          8
+        ]
+      },
+      "locations": {
+        "wil": "Savage’s plantation",
+        "mil": "Outside the stockade",
+        "rob": "Northwest of Outside the stockade",
+        "cun": "East of Stockade gate"
+      }
+    },
+    {
+      "time": "19–21 Nov",
+      "title": "Negotiations break down",
+      "focus": "Outside the stockade",
+      "caption": "The Loyalists surround the camp. Two militiamen are seized as the parties negotiate. Fighting follows, then resumes the next day without forcing a surrender.",
+      "why": "Neither side has an uncontested account of the shipment. The immediate issue becomes whether Williamson’s force can leave the stockade.",
+      "watch": {
+        "mil": "Two men seized",
+        "wil": "Remains inside"
+      },
+      "move": {
+        "mil": [
+          -17,
+          18
+        ],
+        "rob": [
+          -17,
+          9
+        ],
+        "cun": [
+          18,
+          15
+        ]
+      },
+      "locations": {
+        "mil": "Outside the stockade",
+        "rob": "Northwest of Outside the stockade",
+        "cun": "East of Stockade gate"
+      }
+    },
+    {
+      "time": "21–22 Nov",
+      "title": "An agreement at dusk",
+      "focus": "Stockade gate",
+      "caption": "Williamson’s council considers a sortie. A flag of truce arrives. In the account of the siege, talks resume the next morning and the sides agree to exchange prisoners, dismantle the stockade and withdraw.",
+      "why": "The Council of Safety disputes whether Richardson’s approaching force is bound by the agreement. The local settlement does not halt the wider mobilization.",
+      "watch": {
+        "cun": "Loyalists withdraw",
+        "wil": "Accepts terms"
+      },
+      "exit": [
+        "mil"
+      ],
+      "move": {
+        "rob": [
+          -35,
+          -5
+        ],
+        "wil": [
+          7,
+          18
+        ]
+      },
+      "paths": {
+        "cun": [
+          [
+            0,
+            18,
+            15
+          ],
+          [
+            0.47,
+            12,
+            15
+          ],
+          [
+            0.93,
+            34,
+            -4
+          ]
+        ]
+      },
+      "locations": {
+        "rob": "South of Reedy River camp",
+        "wil": "South of Stockade gate",
+        "cun": "Southeast of Route to the Enoree"
+      }
+    },
+    {
+      "time": "December",
+      "title": "Richardson enters the backcountry",
+      "focus": "Route to the Enoree",
+      "caption": "The map now follows the wider campaign. Richardson advances from the Congaree through Dutch Fork. Fletchall and other Loyalist leaders are taken. Williamson and North Carolina militia join Richardson in the Enoree area.",
+      "why": "The march spans many miles. The stockade outline remains as a landmark for the November action. The later column is several times as large as Williamson’s original force.",
+      "watch": {
+        "ric": "Collects reinforcements",
+        "car": "Joins the expedition",
+        "fle": "Captured in the district"
+      },
+      "exit": [
+        "rob",
+        "cun"
+      ],
+      "paths": {
+        "ric": [
+          [
+            0,
+            58,
+            32
+          ],
+          [
+            0.47,
+            41,
+            2
+          ],
+          [
+            0.93,
+            18,
+            -12
+          ]
+        ],
+        "car": [
+          [
+            0,
+            40,
+            -36
+          ],
+          [
+            0.93,
+            10,
+            -23
+          ]
+        ]
+      },
+      "enter": {
+        "fle": [
+          27,
+          -19
+        ],
+        "ree": [
+          -37,
+          -31
+        ]
+      },
+      "move": {
+        "wil": [
+          3,
+          -10
+        ]
+      },
+      "locations": {
+        "wil": "Southwest of Route to the Enoree",
+        "fle": "East of Route to the Enoree",
+        "ree": "Reedy River camp",
+        "ric": "Southeast of Route to the Enoree",
+        "car": "North of Route to the Enoree"
+      }
+    },
+    {
+      "time": "22–23 Dec",
+      "title": "Great Cane Brake and the snow",
+      "focus": "Reedy River camp",
+      "caption": "Thomson reaches a Loyalist camp near the Reedy River and takes prisoners. The following day snow overtakes the returning Patriot columns. Richardson’s expedition breaks up as the men go home.",
+      "why": "The November engagement ended by agreement. The much larger December expedition dispersed organized Loyalist opposition for a time. The fighting in the backcountry would resume.",
+      "watch": {
+        "tho": "Reaches Great Cane Brake",
+        "ric": "Begins the march home"
+      },
+      "exit": [
+        "fle"
+      ],
+      "paths": {
+        "tho": [
+          [
+            0,
+            9,
+            -16
+          ],
+          [
+            0.93,
+            -30,
+            -28
+          ]
+        ]
+      },
+      "move": {
+        "ree": [
+          -45,
+          -36
+        ],
+        "ric": [
+          27,
+          1
+        ],
+        "car": [
+          25,
+          -25
+        ],
+        "wil": [
+          1,
+          1
+        ]
+      },
+      "locations": {
+        "ree": "Northwest of Reedy River camp",
+        "ric": "Northeast of Stockade gate",
+        "car": "Northeast of Route to the Enoree",
+        "wil": "North of Savage’s plantation",
+        "tho": "Southeast of Reedy River camp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1173 @@
+{
+  "version": 2,
+  "id": "rhode-island",
+  "name": "Rhode Island · Two roads from Newport",
+  "campaign": "American Revolution",
+  "start": "1778-08-29",
+  "theater": "New England",
+  "date": "29 August 1778",
+  "place": "Portsmouth, Aquidneck Island, RI",
+  "overview": [
+    "John Sullivan and the French admiral d’Estaing hoped to recover Newport together. Their first joint operation took them into Narragansett Bay. A storm scattered the fleets, and the French left for Boston. Militia began going home as the prospect of a successful siege faded.",
+    "Follow the two roads north. The east road leads to Quaker Hill. The west road leads toward Turkey Hill and the shore where British ships could reach the American right. Both columns threaten the approaches to the ferry crossings."
+  ],
+  "review": "The Trust reports 181 American casualties, while Sullivan’s return in Marshall and the detailed article give 211 including 30 killed. Confirm Livingston’s given names and rank, Ward’s effective rank and the detached regiments. The article’s troop list lacks citations. Accounts differ on whether the western withdrawal ended at Turkey or Quaker Hill.",
+  "accuracy": "Aquidneck is widened to separate the two roads. Maritime movements beyond the bay and the mainland crossings are summarized at the map edge. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "Chapter II, Sullivan’s retreat, covering parties on both roads, relief of the right and figures from Sullivan and Pigot."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, I",
+      "https://www.gutenberg.org/ebooks/49351",
+      "pp. 651–652, Butts Hill, Henry B. Livingston, Laurens, Glover and vessels off the right."
+    ],
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter IV, Suffren’s detached pair, the entry into the bay, Howe’s changes of flagship and the storm offshore."
+    ],
+    [
+      "Wikipedia · Battle of Rhode Island",
+      "https://en.wikipedia.org/wiki/Battle_of_Rhode_Island",
+      "Separate approaches by Smith and Lossberg, the defenders on the two hills, Angell and Lovell, and crossings to Bristol and Tiverton. The unit list is a basis for review."
+    ],
+    [
+      "Wikipedia · 1st Rhode Island Regiment",
+      "https://en.wikipedia.org/wiki/1st_Rhode_Island_Regiment",
+      "Recruitment in 1778, Christopher Greene’s brigade command, Samuel Ward Jr. in the field and the relationship between promotion and date of rank."
+    ],
+    [
+      "American Battlefield Trust · Rhode Island · Two roads from Newport",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/rhode-island",
+      "Checks the local navy, commanders on both roads, regiment composition and western counterattack. Its casualty total differs from the return in Marshall."
+    ],
+    [
+      "Museum of the American Revolution · From Slaves to Soldiers",
+      "https://www.amrevmuseum.org/read-the-revolution/from-slaves-to-soldiers",
+      "Geake and Spears on the regiment’s Black, Indigenous and white members, service and Samuel Ward’s connection with the battle."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17780829,
+    "sea": true,
+    "islands": [
+      [
+        11,
+        -1,
+        30,
+        44
+      ],
+      [
+        16,
+        -23,
+        27,
+        19
+      ],
+      [
+        -60,
+        -9,
+        10,
+        19
+      ],
+      [
+        -51,
+        5,
+        9,
+        17
+      ],
+      [
+        80,
+        -4,
+        25,
+        47
+      ]
+    ]
+  },
+  "places": {
+    "Prudence Island": [
+      -60,
+      -11
+    ],
+    "Conanicut": [
+      -50,
+      7
+    ],
+    "Newport": [
+      6,
+      27
+    ],
+    "Offshore": [
+      -42,
+      35
+    ],
+    "Butts Hill": [
+      15,
+      -25
+    ],
+    "Quaker Hill": [
+      24,
+      -1
+    ],
+    "Western redoubt": [
+      -8,
+      -10
+    ],
+    "Turkey Hill": [
+      -4,
+      0
+    ],
+    "Northern ferries": [
+      19,
+      -37
+    ]
+  },
+  "related": [
+    "turtle-gut-inlet",
+    "hancock-and-fox",
+    "monmouth",
+    "penobscot-expedition",
+    "savannah"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Sullivan and the French fleet",
+        "label": "American and French",
+        "commanders": [
+          "John Sullivan",
+          "D’Estaing"
+        ],
+        "units": [
+          {
+            "id": "est",
+            "name": "D’Estaing · French expedition",
+            "short": "D’Estaing",
+            "kind": "French fleet",
+            "commanders": [
+              "D’Estaing"
+            ],
+            "note": "Charles Henri Hector, Comte d’Estaing, came to America with twelve ships of the line. The roster shows selected vessels. His soldiers and seamen were not in the August 29 ground fight.",
+            "at": [
+              -36,
+              28
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Languedoc",
+                "role": "D’Estaing’s flagship",
+                "offset": [
+                  -8,
+                  0
+                ]
+              },
+              {
+                "name": "Marseillais",
+                "role": "French fleet",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "César",
+                "role": "French fleet",
+                "offset": [
+                  8,
+                  0
+                ]
+              }
+            ],
+            "location": "Northeast of Offshore"
+          },
+          {
+            "id": "suf",
+            "name": "Suffren · Detached division",
+            "short": "Suffren",
+            "kind": "French ships",
+            "commanders": [
+              "Pierre André de Suffren"
+            ],
+            "note": "Pierre André de Suffren led two ships up the western passage in July. They rejoined d’Estaing near Newport.",
+            "at": [
+              -61,
+              18
+            ],
+            "icon": "ship",
+            "location": "Southwest of Conanicut"
+          },
+          {
+            "id": "sul",
+            "name": "Sullivan · Army headquarters",
+            "short": "Sullivan",
+            "kind": "Continental command",
+            "commanders": [
+              "John Sullivan"
+            ],
+            "note": "Major General John Sullivan commanded the army. The Marquis de Lafayette went to Boston to appeal for French support and returned in time to assist the evacuation.",
+            "at": [
+              14,
+              -27
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Butts Hill"
+          },
+          {
+            "id": "gre",
+            "name": "Greene · Right wing",
+            "short": "Greene",
+            "kind": "Western division",
+            "commanders": [
+              "Nathanael Greene"
+            ],
+            "note": "Major General Nathanael Greene of Rhode Island commanded the western wing. Colonel Christopher Greene of the 1st Rhode Island also had a brigade assignment.",
+            "at": [
+              3,
+              -22
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "West of Butts Hill"
+          },
+          {
+            "id": "war",
+            "name": "Ward · 1st Rhode Island",
+            "short": "Ward",
+            "kind": "Continental infantry",
+            "commanders": [
+              "Samuel Ward Jr."
+            ],
+            "note": "Samuel Ward Jr. led the regiment in the field. The regiment included Black, Indigenous and white soldiers. Under a 1778 Rhode Island law some enslaved recruits gained freedom through enlistment. The exact make-up on this day is uncertain.",
+            "at": [
+              -7,
+              -16
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "North of Western redoubt"
+          },
+          {
+            "id": "ang",
+            "name": "Angell · 2nd Rhode Island",
+            "short": "Angell",
+            "kind": "Continental infantry",
+            "commanders": [
+              "Israel Angell"
+            ],
+            "note": "Colonel Israel Angell’s men took part in the western counterattack. Brigadier General James Mitchell Varnum is associated with the Rhode Island troops.",
+            "at": [
+              10,
+              -17
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southwest of Butts Hill"
+          },
+          {
+            "id": "lov",
+            "name": "Lovell · Massachusetts militia",
+            "short": "Lovell",
+            "kind": "State militia",
+            "commanders": [
+              "Solomon Lovell"
+            ],
+            "note": "Brigadier General Solomon Lovell’s troops are identified in the counterattack near the western road.",
+            "at": [
+              4,
+              -30
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Northwest of Butts Hill"
+          },
+          {
+            "id": "glo",
+            "name": "Glover · Eastern line",
+            "short": "Glover",
+            "kind": "Continental brigade",
+            "commanders": [
+              "John Glover"
+            ],
+            "note": "Brigadier General John Glover’s troops held near a wall facing Quaker Hill. The listed Massachusetts regiments were present in the wider operation. Their exact placement is uncertain.",
+            "at": [
+              28,
+              -18
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "4th Massachusetts",
+                "role": "Continental brigade",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "13th Massachusetts",
+                "role": "Continental brigade",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "location": "Southeast of Butts Hill"
+          },
+          {
+            "id": "liv",
+            "name": "Livingston · Eastern covering party",
+            "short": "Livingston",
+            "kind": "Light troops",
+            "note": "Henry B. Livingston covered the East Road. The Trust and battle article expand this as Brockholst. Lossing calls him Colonel Henry B. Livingston. Check against Henry Beekman Livingston’s service.",
+            "at": [
+              21,
+              -6
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Quaker Hill"
+          },
+          {
+            "id": "lau",
+            "name": "Laurens · Western covering party",
+            "short": "Laurens",
+            "kind": "Continental light troops",
+            "note": "John Laurens delayed Lossberg at the stone walls on the West Road. His men fell back toward Turkey Hill.",
+            "at": [
+              -3,
+              -6
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "North of Turkey Hill"
+          },
+          {
+            "id": "mil",
+            "name": "New England militia · Other formations",
+            "short": "New England militia",
+            "kind": "Militia and state troops",
+            "note": "A selection of additional units listed for the campaign. The field marker indicates the northern camp only. Some volunteers left before the battle.",
+            "at": [
+              24,
+              -31
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Rhode Island militia",
+                "role": "Militia and state troops",
+                "offset": [
+                  -6.3,
+                  -2
+                ]
+              },
+              {
+                "name": "Connecticut militia",
+                "role": "Militia and state troops",
+                "offset": [
+                  -2.1,
+                  -2
+                ]
+              },
+              {
+                "name": "Langdon’s light horse",
+                "role": "Militia and state troops",
+                "offset": [
+                  2.1,
+                  -2
+                ]
+              },
+              {
+                "name": "Peabody’s New Hampshire troops",
+                "role": "Militia and state troops",
+                "offset": [
+                  6.3,
+                  -2
+                ]
+              },
+              {
+                "name": "Hale’s militia",
+                "role": "Militia and state troops",
+                "offset": [
+                  -4.2,
+                  2
+                ]
+              },
+              {
+                "name": "Nichols’s militia",
+                "role": "Militia and state troops",
+                "offset": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "name": "Evans’s militia",
+                "role": "Militia and state troops",
+                "offset": [
+                  4.2,
+                  2
+                ]
+              }
+            ],
+            "location": "Southeast of Northern ferries"
+          }
+        ]
+      },
+      {
+        "name": "Pigot and the naval relief",
+        "label": "British, German and Loyalist",
+        "commanders": [
+          "Robert Pigot"
+        ],
+        "units": [
+          {
+            "id": "pig",
+            "name": "Pigot · Newport garrison",
+            "short": "Pigot",
+            "kind": "British command",
+            "commanders": [
+              "Robert Pigot"
+            ],
+            "note": "Major General Sir Robert Pigot pulled back into Newport when threatened by the allies. These are reported garrison units whose action on the 29th is uncertain.",
+            "at": [
+              7,
+              33
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Landgraf Regiment",
+                "role": "British command",
+                "offset": [
+                  -4.2,
+                  -2
+                ]
+              },
+              {
+                "name": "Ditfurth Regiment",
+                "role": "British command",
+                "offset": [
+                  0,
+                  -2
+                ]
+              },
+              {
+                "name": "Bünau Regiment",
+                "role": "British command",
+                "offset": [
+                  4.2,
+                  -2
+                ]
+              },
+              {
+                "name": "Ansbach regiments",
+                "role": "British command",
+                "offset": [
+                  -2.1,
+                  2
+                ]
+              },
+              {
+                "name": "Loyal New Englanders",
+                "role": "George Wightman",
+                "offset": [
+                  2.1,
+                  2
+                ]
+              }
+            ],
+            "location": "South of Newport"
+          },
+          {
+            "id": "how",
+            "name": "Howe · Relief fleet",
+            "short": "Howe",
+            "kind": "Royal Navy",
+            "commanders": [
+              "Richard Howe"
+            ],
+            "note": "Richard Howe’s arrival from New York brought the French back out of the bay. His flag shifted from Eagle to Apollo and later to other ships.",
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Eagle",
+                "role": "Royal Navy",
+                "offset": [
+                  -8,
+                  0
+                ]
+              },
+              {
+                "name": "Apollo",
+                "role": "Royal Navy",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Phoenix",
+                "role": "Royal Navy",
+                "offset": [
+                  8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "smi",
+            "name": "Smith · East Road",
+            "short": "Smith",
+            "kind": "British infantry",
+            "commanders": [
+              "Francis Smith"
+            ],
+            "note": "Francis Smith’s column advanced past the windmill toward Quaker Hill. He stopped before Glover’s position.",
+            "at": [
+              19,
+              22
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "22nd Foot",
+                "role": "British infantry",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "43rd Foot",
+                "role": "British infantry",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Flank companies, 38th Foot",
+                "role": "British infantry",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "East of Newport"
+          },
+          {
+            "id": "pre",
+            "name": "Prescott · Reinforcements",
+            "short": "Prescott",
+            "kind": "British and Loyalist troops",
+            "commanders": [
+              "Richard Prescott"
+            ],
+            "note": "Major General Richard Prescott sent help to Smith. Montfort Browne commanded the Loyalist Prince of Wales’ American Regiment.",
+            "at": [
+              24,
+              30
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "54th Foot",
+                "role": "British and Loyalist troops",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Prince of Wales’ American Regiment",
+                "role": "Montfort Browne",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "location": "East of Newport"
+          },
+          {
+            "id": "los",
+            "name": "Lossberg · West Road",
+            "short": "Lossberg",
+            "kind": "Hessian and Loyalist troops",
+            "commanders": [
+              "Friedrich Wilhelm von Lossberg"
+            ],
+            "note": "Friedrich Wilhelm von Lossberg led the western advance. Edmund Fanning commanded the King’s American Regiment.",
+            "at": [
+              1,
+              20
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Hessian chasseurs",
+                "role": "Hessian and Loyalist troops",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "Huyn Regiment",
+                "role": "Hessian and Loyalist troops",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "King’s American Regiment",
+                "role": "Edmund Fanning",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "Northwest of Newport"
+          },
+          {
+            "id": "bay",
+            "name": "Sphynx group · Western passage",
+            "short": "Sphynx group",
+            "kind": "British naval support",
+            "note": "Three vessels came up between Prudence Island and the main island. These were local vessels supporting Lossberg, distinct from Howe’s earlier fleet.",
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Sphynx",
+                "role": "British naval support",
+                "offset": [
+                  -8,
+                  0
+                ]
+              },
+              {
+                "name": "Vigilant",
+                "role": "British naval support",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Spitfire Galley",
+                "role": "British naval support",
+                "offset": [
+                  8,
+                  0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "8–10 Aug",
+      "title": "The French enter the bay",
+      "focus": "Newport",
+      "caption": "D’Estaing’s scattered divisions join near Newport. Sullivan’s army occupies the north of Aquidneck Island and starts south. Howe appears offshore. D’Estaing puts to sea to meet him.",
+      "why": "The American army expected a landing in support of the siege. For now the French soldiers remain with the fleet.",
+      "watch": {
+        "est": "Goes out to meet Howe",
+        "sul": "Approaches Newport"
+      },
+      "paths": {
+        "est": [
+          [
+            0,
+            -36,
+            28
+          ],
+          [
+            0.47,
+            -29,
+            8
+          ],
+          [
+            0.93,
+            -33,
+            25
+          ]
+        ],
+        "suf": [
+          [
+            0,
+            -61,
+            18
+          ],
+          [
+            0.31,
+            -65,
+            35
+          ],
+          [
+            0.62,
+            -47,
+            39
+          ],
+          [
+            0.93,
+            -29,
+            16
+          ]
+        ]
+      },
+      "enter": {
+        "how": [
+          -59,
+          40
+        ]
+      },
+      "move": {
+        "sul": [
+          11,
+          9
+        ],
+        "gre": [
+          3,
+          6
+        ],
+        "war": [
+          -3,
+          11
+        ],
+        "ang": [
+          11,
+          17
+        ],
+        "glo": [
+          21,
+          10
+        ],
+        "liv": [
+          22,
+          18
+        ],
+        "lau": [
+          0,
+          15
+        ],
+        "smi": [
+          18,
+          29
+        ],
+        "los": [
+          1,
+          25
+        ]
+      },
+      "locations": {
+        "sul": "Southwest of Quaker Hill",
+        "gre": "Southeast of Turkey Hill",
+        "war": "South of Turkey Hill",
+        "ang": "Northeast of Newport",
+        "glo": "South of Quaker Hill",
+        "liv": "Northeast of Newport",
+        "lau": "Northwest of Newport",
+        "smi": "East of Newport",
+        "los": "Newport",
+        "how": "West of Offshore",
+        "est": "Northeast of Offshore",
+        "suf": "Southeast of Conanicut"
+      }
+    },
+    {
+      "time": "August",
+      "title": "A storm interrupts the siege",
+      "focus": "Offshore",
+      "caption": "A storm disperses both fleets. D’Estaing returns briefly before taking his damaged ships to Boston. Volunteer units begin leaving. Sullivan abandons the siege.",
+      "why": "The ships are shown only near the entrance. The storm and pursuit took place well out at sea. Sullivan has to save his army without French help.",
+      "watch": {
+        "est": "Announces the departure",
+        "mil": "Loses volunteers"
+      },
+      "paths": {
+        "est": [
+          [
+            0,
+            -33,
+            25
+          ],
+          [
+            0.31,
+            -37,
+            39
+          ],
+          [
+            0.62,
+            -30,
+            30
+          ],
+          [
+            0.93,
+            -51,
+            38
+          ]
+        ]
+      },
+      "move": {
+        "how": [
+          -62,
+          33
+        ],
+        "suf": [
+          -42,
+          39
+        ],
+        "sul": [
+          11,
+          2
+        ],
+        "gre": [
+          2,
+          1
+        ],
+        "glo": [
+          24,
+          5
+        ],
+        "lov": [
+          6,
+          -11
+        ]
+      },
+      "locations": {
+        "how": "West of Offshore",
+        "suf": "Offshore",
+        "sul": "West of Quaker Hill",
+        "gre": "East of Turkey Hill",
+        "glo": "South of Quaker Hill",
+        "lov": "East of Western redoubt",
+        "est": "West of Offshore"
+      }
+    },
+    {
+      "time": "28–29 Aug",
+      "title": "Two roads north",
+      "focus": "Butts Hill",
+      "caption": "Sullivan pulls back under cover of darkness. Laurens stays behind on the west road and Livingston on the east. Pigot sends Lossberg and Smith in pursuit.",
+      "why": "Sullivan needs time to move his supplies back to the crossing points. The two covering parties keep the pursuers away from his main line.",
+      "watch": {
+        "lau": "Covers the west road",
+        "liv": "Covers the east"
+      },
+      "exit": [
+        "est",
+        "suf",
+        "how"
+      ],
+      "move": {
+        "sul": [
+          12,
+          -24
+        ],
+        "gre": [
+          1,
+          -19
+        ],
+        "glo": [
+          27,
+          -16
+        ],
+        "war": [
+          -7,
+          -11
+        ],
+        "ang": [
+          9,
+          -15
+        ],
+        "lov": [
+          0,
+          -29
+        ],
+        "liv": [
+          23,
+          9
+        ],
+        "lau": [
+          -3,
+          10
+        ],
+        "los": [
+          -1,
+          20
+        ],
+        "smi": [
+          22,
+          19
+        ],
+        "pre": [
+          21,
+          28
+        ]
+      },
+      "locations": {
+        "sul": "Butts Hill",
+        "gre": "Northeast of Western redoubt",
+        "glo": "Southeast of Butts Hill",
+        "war": "Western redoubt",
+        "ang": "Southwest of Butts Hill",
+        "lov": "West of Butts Hill",
+        "liv": "South of Quaker Hill",
+        "lau": "South of Turkey Hill",
+        "los": "Northwest of Newport",
+        "smi": "Northeast of Newport",
+        "pre": "East of Newport"
+      }
+    },
+    {
+      "time": "Morning",
+      "title": "Smith reaches Quaker Hill",
+      "focus": "Quaker Hill",
+      "caption": "Smith’s column meets Livingston near the windmill. Prescott sends reinforcements. Livingston falls back behind Glover. To the west, Lossberg drives Laurens from the walls toward Turkey Hill.",
+      "why": "Smith halts in front of Glover’s line. The focus shifts to the west, where the channel runs close to the American right.",
+      "watch": {
+        "smi": "Stops at the hill",
+        "glo": "Holds the east road",
+        "lau": "Falls back to Turkey Hill"
+      },
+      "paths": {
+        "liv": [
+          [
+            0,
+            23,
+            9
+          ],
+          [
+            0.47,
+            23,
+            0
+          ],
+          [
+            0.93,
+            22,
+            -19
+          ]
+        ]
+      },
+      "move": {
+        "smi": [
+          24,
+          0
+        ],
+        "pre": [
+          24,
+          11
+        ],
+        "glo": [
+          26,
+          -11
+        ],
+        "lau": [
+          -4,
+          -1
+        ],
+        "los": [
+          -3,
+          8
+        ]
+      },
+      "locations": {
+        "smi": "Quaker Hill",
+        "pre": "South of Quaker Hill",
+        "glo": "North of Quaker Hill",
+        "lau": "Turkey Hill",
+        "los": "South of Turkey Hill",
+        "liv": "Southeast of Butts Hill"
+      }
+    },
+    {
+      "time": "About 10 am",
+      "title": "Ships appear off the right",
+      "focus": "Western redoubt",
+      "caption": "Sphynx, Vigilant and Spitfire Galley reach the passage west of Aquidneck. Laurens rejoins Greene. Ward’s 1st Rhode Island resists repeated advances.",
+      "why": "The ships and the ground column arrive from different directions. The western line must hold while Sullivan keeps the routes to the ferries open.",
+      "watch": {
+        "bay": "Comes up the channel",
+        "war": "Defends the right"
+      },
+      "paths": {
+        "bay": [
+          [
+            0,
+            -32,
+            28
+          ],
+          [
+            0.47,
+            -31,
+            4
+          ],
+          [
+            0.93,
+            -31,
+            -11
+          ]
+        ]
+      },
+      "move": {
+        "lau": [
+          1,
+          -15
+        ],
+        "los": [
+          -5,
+          0
+        ],
+        "war": [
+          -8,
+          -9
+        ],
+        "gre": [
+          1,
+          -12
+        ]
+      },
+      "locations": {
+        "lau": "Northeast of Western redoubt",
+        "los": "Turkey Hill",
+        "war": "Western redoubt",
+        "gre": "East of Western redoubt",
+        "bay": "West of Western redoubt"
+      }
+    },
+    {
+      "time": "About 2 pm",
+      "title": "Greene brings up support",
+      "focus": "Turkey Hill",
+      "caption": "Another advance by Lossberg meets a counterattack by Angell, Lovell and other troops. The western column gives ground toward Turkey Hill. The Americans cannot cut it off.",
+      "why": "Fighting subsides with both armies still on the island. The British have not prevented Sullivan from reaching the northern crossings.",
+      "watch": {
+        "ang": "Moves forward",
+        "los": "Returns toward the hill"
+      },
+      "move": {
+        "gre": [
+          2,
+          -7
+        ],
+        "ang": [
+          4,
+          -1
+        ],
+        "lov": [
+          10,
+          -6
+        ],
+        "liv": [
+          15,
+          -13
+        ],
+        "los": [
+          -3,
+          5
+        ],
+        "bay": [
+          -31,
+          3
+        ],
+        "war": [
+          -9,
+          -6
+        ]
+      },
+      "locations": {
+        "gre": "Northeast of Turkey Hill",
+        "ang": "East of Turkey Hill",
+        "lov": "West of Quaker Hill",
+        "liv": "South of Butts Hill",
+        "los": "Turkey Hill",
+        "bay": "East of Conanicut",
+        "war": "Western redoubt"
+      }
+    },
+    {
+      "time": "30–31 Aug",
+      "title": "Off the island",
+      "focus": "Northern ferries",
+      "caption": "After a day facing the British, Sullivan gets the army and its stores across to the mainland at Bristol and Tiverton. British reinforcements reach Newport too late.",
+      "why": "The American army has escaped but Newport remains in British hands. Both sides of the alliance must now explain the failure of the joint operation.",
+      "watch": {
+        "sul": "Organizes the evacuation",
+        "gre": "Withdraws from the right"
+      },
+      "exit": [
+        "mil",
+        "liv",
+        "lau",
+        "lov",
+        "ang",
+        "bay"
+      ],
+      "move": {
+        "sul": [
+          16,
+          -38
+        ],
+        "gre": [
+          4,
+          -32
+        ],
+        "war": [
+          -1,
+          -23
+        ],
+        "glo": [
+          29,
+          -27
+        ],
+        "los": [
+          0,
+          1
+        ],
+        "smi": [
+          25,
+          1
+        ]
+      },
+      "locations": {
+        "sul": "Northern ferries",
+        "gre": "Northwest of Butts Hill",
+        "war": "Northeast of Western redoubt",
+        "glo": "East of Butts Hill",
+        "los": "Turkey Hill",
+        "smi": "Quaker Hill"
+      }
+    }
+  ]
+}

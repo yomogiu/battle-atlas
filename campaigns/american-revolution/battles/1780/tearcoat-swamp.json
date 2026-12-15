@@ -1,0 +1,549 @@
+{
+  "version": 2,
+  "id": "tearcoat-swamp",
+  "name": "Tearcoat Swamp · Loyalties in the Salem district",
+  "campaign": "American Revolution",
+  "start": "1780-10-25",
+  "theater": "Southern campaign",
+  "date": "25–26 October 1780",
+  "place": "Tearcoat Swamp, Black River, South Carolina",
+  "overview": [
+    "The men Francis Marion sent home after Black Mingo were slow to return. He considered leaving South Carolina. Hugh Horry persuaded him to wait, and volunteers began to gather again.",
+    "In the fork of Black River, Samuel Tynes was calling out men for the Crown. Some had only recently accepted British authority. The contest over who could keep a local force together would continue after the fighting stopped."
+  ],
+  "review": "Check the night of 25–26 October, Marion’s 150 versus 152, Tynes’s estimated 200, losses, and the three groups described by Wikipedia. Simms reports Tynes captured with two officers. The battle article says he escaped and was captured later. James describes the rout but does not resolve the question. Verify the passage at Nelson’s plantation and the spelling of Gaskens.",
+  "accuracy": "The fork and the journey from Kingstree are compressed. The two wings are inferred from a secondary account. The party in the swamp does not establish where Tynes himself went. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "William Dobein James · A Sketch of the Life of Brig. Gen. Francis Marion and a History of His Brigade",
+      "https://www.gutenberg.org/ebooks/923",
+      "After Black Mingo. Horry’s advice, Harrison as the original destination, crossing at Nelson’s plantation, death of Amos Gaskens, Tarcote and the transfer of loyalties."
+    ],
+    [
+      "William Gilmore Simms · The Life of Francis Marion",
+      "https://www.gutenberg.org/ebooks/843",
+      "Chapter 9, Tarcote. The intended movement toward Harrison, the fork of Black River, the midnight encounter and a claim that Tynes and two officers were taken."
+    ],
+    [
+      "Wikipedia · Battle of Tearcoat Swamp",
+      "https://en.wikipedia.org/wiki/Battle_of_Tearcoat_Swamp",
+      "25 October, estimated strengths, Kingstree, three groups, loss figures and later capture of Tynes. Check against the brigade history and Simms, particularly the fate of the commander."
+    ],
+    [
+      "South Carolina Encyclopedia · Francis Marion",
+      "https://www.scencyclopedia.org/sce/entries/marion-francis/",
+      "Tearcoat on 26 October and the sequence from Black Mingo to Georgetown."
+    ],
+    [
+      "Wikipedia · Francis Marion",
+      "https://en.wikipedia.org/wiki/Francis_Marion",
+      "The list on the marker at Marion’s burial place includes the 25 October date."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17801025,
+    "woods": [
+      [
+        -28,
+        -10,
+        14,
+        6,
+        25
+      ],
+      [
+        -40,
+        -24,
+        13,
+        7,
+        16
+      ],
+      [
+        25,
+        -18,
+        11,
+        9,
+        15
+      ],
+      [
+        2,
+        24,
+        12,
+        8,
+        10
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -34,
+          -23
+        ],
+        [
+          -17,
+          -16
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          25,
+          14
+        ],
+        [
+          45,
+          28
+        ],
+        [
+          148.8,
+          35.7
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        5,
+        [
+          21,
+          -148.8
+        ],
+        [
+          12,
+          -23
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          148.5,
+          110.6
+        ]
+      ],
+      [
+        5,
+        [
+          -148.4,
+          -33.4
+        ],
+        [
+          -38,
+          -3
+        ],
+        [
+          -19,
+          5
+        ],
+        [
+          7,
+          2
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        41,
+        22,
+        2
+      ],
+      [
+        2,
+        6,
+        1
+      ],
+      [
+        -24,
+        -19,
+        1
+      ]
+    ]
+  },
+  "places": {
+    "Kingstree": [
+      45,
+      26
+    ],
+    "Black River": [
+      14,
+      7
+    ],
+    "Tearcoat Swamp": [
+      -21,
+      -10
+    ],
+    "Salem district": [
+      -23,
+      -17
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "great-savannah",
+    "black-mingo",
+    "fishdam-ford",
+    "fort-watson",
+    "videaus-bridge"
+  ],
+  "orderOfBattle": {
+    "strengthAt": "Estimates for the two militia forces, including scouts and newly assembled men",
+    "sides": [
+      {
+        "name": "South Carolina militia",
+        "label": "South Carolina militia",
+        "commanders": [
+          "Francis Marion"
+        ],
+        "people": 152,
+        "estimate": true,
+        "units": [
+          {
+            "id": "mar",
+            "name": "Marion · Militia column",
+            "short": "Marion",
+            "kind": "Lieutenant colonel",
+            "commanders": [
+              "Francis Marion"
+            ],
+            "note": "The battle article gives 152 in the narrative and rounds to 150 in the table. The center represents the main body after the division. Its precise strength is unknown.",
+            "at": [
+              47,
+              28
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Kingstree",
+            "roster": [
+              {
+                "name": "Hugh Horry",
+                "role": "Counseled Marion to remain in the district"
+              }
+            ]
+          },
+          {
+            "id": "sco",
+            "name": "Scouts · Local volunteers",
+            "short": "Scouts",
+            "kind": "Detached from the column",
+            "note": "Simms attributes the news of Tynes’s gathering to scouts. The number and identity of these men and the reported second visit to the camp are uncertain.",
+            "rows": 2,
+            "columns": 2,
+            "separate": true
+          },
+          {
+            "id": "lef",
+            "name": "Left · Detached militia",
+            "short": "Left",
+            "kind": "Reported wing",
+            "note": "One of two parties in the battle article. Neither commander nor company strength has been established.",
+            "rows": 2,
+            "columns": 2,
+            "separate": true
+          },
+          {
+            "id": "rig",
+            "name": "Right · Detached militia",
+            "short": "Right",
+            "kind": "Reported wing",
+            "note": "The battle article describes three groups with Marion in the center. Neither James nor Simms gives a comparable order of battle.",
+            "rows": 2,
+            "columns": 2,
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Loyalist militia",
+        "label": "Loyalist militia",
+        "commanders": [
+          "Samuel Tynes"
+        ],
+        "people": 200,
+        "estimate": true,
+        "units": [
+          {
+            "id": "tyn",
+            "name": "Tynes · Salem district",
+            "short": "Tynes",
+            "kind": "Lieutenant colonel",
+            "commanders": [
+              "Samuel Tynes"
+            ],
+            "note": "Samuel Tynes called out local men in the Salem district and near the fork of the river. The reported strength may include men still gathering. The marker follows his party collectively.",
+            "at": [
+              -17,
+              -17
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "East of Salem district",
+            "roster": [
+              {
+                "name": "Amos Gaskens",
+                "role": "Captain, reported killed by James"
+              }
+            ]
+          },
+          {
+            "id": "cam",
+            "name": "Recruits · District levy",
+            "short": "Recruits",
+            "kind": "Local Loyalists",
+            "note": "Some men who had recently entered Crown service subsequently joined Marion’s militia. The evidence does not give a reliable fraction. The recruits form part of Tynes’s estimated two hundred.",
+            "at": [
+              -33,
+              -18
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "West of Salem district",
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "October",
+      "title": "Men return from leave",
+      "focus": "Kingstree",
+      "caption": "Marion’s scattered force gathers again. He starts toward Harrison on Lynch’s Creek. Word reaches him of a new Loyalist gathering near Salem. Tynes has called out men from the fork of Black River.",
+      "why": "The estimate of 152 belongs to the renewed gathering. Men had gone home for varying lengths of time. A list of everyone who served in the brigade during the year would include many absent from this march.",
+      "watch": {
+        "mar": "Starts northwest",
+        "cam": "Joins Tynes"
+      },
+      "move": {
+        "mar": [
+          30,
+          16
+        ],
+        "cam": [
+          -23,
+          -15
+        ]
+      },
+      "locations": {
+        "mar": "Northwest of Kingstree",
+        "cam": "Salem district"
+      }
+    },
+    {
+      "time": "25 Oct",
+      "title": "A change of destination",
+      "focus": "Black River",
+      "caption": "The militia turns toward Tynes. James and Simms identify a crossing of the northern branch at Nelson’s plantation. In their accounts, the Loyalist camp lies in the fork near Tarcote, now spelled Tearcoat.",
+      "why": "The sources connect this action to the struggle for recruits. Tynes is still trying to organize the militia of the district. Marion hopes to prevent that new force from becoming permanent.",
+      "watch": {
+        "sco": "Reports the gathering",
+        "mar": "Crosses the branch",
+        "tyn": "Camp near the swamp"
+      },
+      "paths": {
+        "sco": [
+          [
+            0,
+            16,
+            10
+          ],
+          [
+            0.47,
+            12,
+            -3
+          ],
+          [
+            0.93,
+            3,
+            -11
+          ]
+        ],
+        "mar": [
+          [
+            0,
+            30,
+            16
+          ],
+          [
+            0.31,
+            13,
+            10
+          ],
+          [
+            0.62,
+            8,
+            -2
+          ],
+          [
+            0.93,
+            3,
+            -5
+          ]
+        ]
+      },
+      "locations": {
+        "sco": "Northwest of Black River",
+        "mar": "Northwest of Black River"
+      }
+    },
+    {
+      "time": "Late night",
+      "title": "The camp by the fork",
+      "focus": "Tearcoat Swamp",
+      "caption": "The militia reaches the neighborhood of the camp. The battle article divides Marion’s force into three groups. The brigade history describes one nighttime encounter without naming subordinate commands.",
+      "why": "The two wings are shown as reported in the battle article. There is no basis here for assigning them equal numbers, identifying company commanders or assuming the same men held the same places as at Black Mingo.",
+      "watch": {
+        "mar": "Reported center",
+        "rig": "Right",
+        "lef": "Left"
+      },
+      "exit": [
+        "sco"
+      ],
+      "paths": {
+        "mar": [
+          [
+            0,
+            3,
+            -5
+          ],
+          [
+            0.47,
+            1,
+            -7
+          ],
+          [
+            0.93,
+            -5,
+            -13
+          ]
+        ],
+        "lef": [
+          [
+            0,
+            2,
+            -4
+          ],
+          [
+            0.93,
+            -7,
+            -7
+          ]
+        ],
+        "rig": [
+          [
+            0,
+            5,
+            -12
+          ],
+          [
+            0.93,
+            -6,
+            -21
+          ]
+        ]
+      },
+      "locations": {
+        "mar": "East of Tearcoat Swamp",
+        "lef": "East of Tearcoat Swamp",
+        "rig": "East of Salem district"
+      }
+    },
+    {
+      "time": "25–26 Oct",
+      "title": "The Loyalists scatter",
+      "focus": "Salem district",
+      "caption": "Tynes’s camp breaks up and men take refuge in the swamp. James names Captain Amos Gaskens among the dead and says Marion lost no men. Wikipedia reports six Loyalists dead, fourteen wounded and twenty-three taken.",
+      "why": "Those precise totals need a return. The South Carolina Encyclopedia places the action on the 26th. The marker described in Marion’s biography and the battle article use the 25th. The accounts agree on a nighttime encounter.",
+      "watch": {
+        "tyn": "Party scatters",
+        "mar": "Reaches the camp"
+      },
+      "move": {
+        "mar": [
+          -15,
+          -14
+        ],
+        "lef": [
+          -17,
+          -8
+        ],
+        "rig": [
+          -15,
+          -20
+        ],
+        "tyn": [
+          -28,
+          -11
+        ],
+        "cam": [
+          -26,
+          -23
+        ]
+      },
+      "locations": {
+        "mar": "Northeast of Tearcoat Swamp",
+        "lef": "Tearcoat Swamp",
+        "rig": "East of Salem district",
+        "tyn": "West of Tearcoat Swamp",
+        "cam": "Northwest of Salem district"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "Did Tynes get away?",
+      "focus": "Tearcoat Swamp",
+      "caption": "Simms counts the commander among the prisoners. The battle article says Tynes escapes and is taken later. James records that men from the defeated militia subsequently joined Marion.",
+      "why": "The commander’s fate remains open here. The dispersal track follows the militia as a body. Neither an estimate of prisoners nor the reported changes of side can supply a new strength for Marion without names and dates.",
+      "watch": {
+        "mar": "Returns with supplies"
+      },
+      "exit": [
+        "tyn",
+        "cam",
+        "lef",
+        "rig"
+      ],
+      "paths": {
+        "mar": [
+          [
+            0,
+            -15,
+            -14
+          ],
+          [
+            0.47,
+            -9,
+            -9
+          ],
+          [
+            0.93,
+            1,
+            -4
+          ]
+        ]
+      },
+      "locations": {
+        "mar": "Northwest of Black River"
+      }
+    }
+  ]
+}

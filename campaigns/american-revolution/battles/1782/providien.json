@@ -1,0 +1,799 @@
+{
+  "version": 2,
+  "id": "providien",
+  "name": "Providien · Monmouth leaves the line",
+  "campaign": "American Revolution",
+  "start": "1782-04-12",
+  "theater": "Indian Ocean",
+  "date": "12 April 1782",
+  "place": "Off the east coast of Sri Lanka",
+  "overview": [
+    "Between Sadras and Providien, Sultan and Magnanime had joined Sir Edward Hughes. He was sailing toward Trincomalee with reinforcements and stores when Suffren found the British at sea again.",
+    "Follow Monmouth, the ship just ahead of the British flagship. What happens to her explains both the movement of the fleets near the coast and the long pause after the battle."
+  ],
+  "review": "The article’s table still lists Stevens for Superb, though Mahan records his death at Sadras. Leave that captain open pending the ship’s log. The article emphasizes a storm. Mahan gives the coast as the reason for Hughes’s turn and records different anchoring times. The outer ships follow the listed order.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIV, April 9–22. British reinforcements, positions of the central ships, James Hawker’s tow, coastward movement and pause at anchor."
+    ],
+    [
+      "Wikipedia · Battle of Providien",
+      "https://en.wikipedia.org/wiki/Battle_of_Providien",
+      "Both give twelve French and eleven British. The roster follows the two tables with the disputed British flagship captain omitted. Check its reported transfer of Suffren’s flag to Ajax."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "The battle of 12 April. A reinforcement of two ships for Hughes, the damage to Monmouth and Superb, the anchorage, departure on 17 April and renewed contact on the 19th."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17820412,
+    "sea": true,
+    "islands": [
+      [
+        -94,
+        5,
+        34,
+        85
+      ]
+    ]
+  },
+  "places": {
+    "Off Ceylon": [
+      -45,
+      4
+    ],
+    "The two centers": [
+      -7,
+      -4
+    ],
+    "Monmouth": [
+      -24,
+      8
+    ],
+    "Tow to seaward": [
+      -10,
+      20
+    ],
+    "Offshore anchorage": [
+      13,
+      16
+    ]
+  },
+  "related": [
+    "sadras",
+    "negapatam"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Ships of the line on April 12",
+    "sides": [
+      {
+        "name": "Suffren’s squadron",
+        "label": "French",
+        "commanders": [
+          "Suffren"
+        ],
+        "vessels": 12,
+        "units": [
+          {
+            "id": "van",
+            "name": "Vengeur group · Leading ships",
+            "short": "Vengeur group",
+            "kind": "French van",
+            "note": "The lead reached the British first. Petit Annibal was the captured British Hannibal in the earlier study.",
+            "at": [
+              -13,
+              -25
+            ],
+            "icon": "ship",
+            "location": "North of The two centers",
+            "children": [
+              {
+                "name": "Vengeur",
+                "role": "de Forbin",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Artésien",
+                "role": "de Bidé de Maurville",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Petit Annibal",
+                "role": "Morard de Galles",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sph",
+            "name": "Sphinx · Du Chilleau",
+            "short": "Sphinx",
+            "kind": "French fourth ship",
+            "commanders": [
+              "Du Chilleau"
+            ],
+            "note": "The first close opponent of Monmouth. Sphinx also suffered heavy losses.",
+            "at": [
+              3,
+              -25
+            ],
+            "icon": "ship",
+            "location": "Northeast of The two centers"
+          },
+          {
+            "id": "her",
+            "name": "Héros · Suffren and Moissac",
+            "short": "Héros",
+            "kind": "French flagship",
+            "note": "Suffren initially faced Hughes in Superb. Unable to reduce speed, Héros moved ahead toward Monmouth.",
+            "at": [
+              15,
+              -26
+            ],
+            "icon": "ship",
+            "location": "Northeast of The two centers"
+          },
+          {
+            "id": "ori",
+            "name": "Orient and Brillant · Next in line",
+            "short": "Orient and Brillant",
+            "kind": "French center",
+            "note": "Orient took the place of Héros alongside Superb, with Brillant close by.",
+            "at": [
+              28,
+              -25
+            ],
+            "icon": "ship",
+            "location": "Northeast of The two centers",
+            "children": [
+              {
+                "name": "Orient",
+                "role": "de la Pallière",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Brillant",
+                "role": "Armand de Saint-Félix",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rea",
+            "name": "Sévère group · After division",
+            "short": "Sévère group",
+            "kind": "French rear",
+            "note": "The aft ships did not get as close as the center. Suffren had twelve in his line after landing troops on the Indian coast.",
+            "at": [
+              48,
+              -26
+            ],
+            "icon": "ship",
+            "location": "Northeast of Offshore anchorage",
+            "children": [
+              {
+                "name": "Sévère",
+                "role": "Chevalier de Villeneuve-Cillart",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Ajax",
+                "role": "Bouvet de Précourt",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Annibal",
+                "role": "Bernard Boudin de Tromelin",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Flamand",
+                "role": "de Cuverville",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Bizarre",
+                "role": "la Landelle-Roscanvec",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hughes and the reinforcement",
+        "label": "British",
+        "commanders": [
+          "Edward Hughes"
+        ],
+        "vessels": 11,
+        "units": [
+          {
+            "id": "eng",
+            "name": "Exeter group · Leading four",
+            "short": "Exeter group",
+            "kind": "British van",
+            "note": "Commodore Richard King is again aboard Exeter. Sultan joined Hughes on March 30.",
+            "at": [
+              -20,
+              3
+            ],
+            "icon": "ship",
+            "location": "Northeast of Monmouth",
+            "children": [
+              {
+                "name": "Exeter",
+                "role": "King",
+                "offset": [
+                  -8.4,
+                  0
+                ]
+              },
+              {
+                "name": "Sultan",
+                "role": "Watt",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Eagle",
+                "role": "Reddal",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Burford",
+                "role": "Peter Rainier",
+                "offset": [
+                  8.4,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mon",
+            "name": "Monmouth · James Alms",
+            "short": "Monmouth",
+            "kind": "British fifth ship",
+            "commanders": [
+              "James Alms"
+            ],
+            "note": "Monmouth lay between Burford and Superb. Damage forced Alms out of the line.",
+            "at": [
+              -4,
+              5
+            ],
+            "icon": "ship",
+            "location": "South of The two centers"
+          },
+          {
+            "id": "sup",
+            "name": "Superb · Sir Edward Hughes",
+            "short": "Superb",
+            "kind": "British flagship",
+            "commanders": [
+              "Edward Hughes"
+            ],
+            "note": "Hughes now had five ships ahead of his flag. Superb and Monmouth were both badly damaged.",
+            "at": [
+              8,
+              6
+            ],
+            "icon": "ship",
+            "location": "Northwest of Offshore anchorage"
+          },
+          {
+            "id": "end",
+            "name": "Monarca group · Following ships",
+            "short": "Monarca group",
+            "kind": "British ships in line",
+            "note": "Magnanime was the other arrival on March 30. Her presence helped narrow the numerical gap since Sadras.",
+            "at": [
+              24,
+              8
+            ],
+            "icon": "ship",
+            "location": "Northeast of Offshore anchorage",
+            "children": [
+              {
+                "name": "Monarca",
+                "role": "John Gell",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Magnanime",
+                "role": "Wolsely · spelling disputed",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Isis",
+                "role": "Lumley · spelling disputed",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "haw",
+            "name": "Hero · James Hawker",
+            "short": "Hero",
+            "kind": "British tenth ship",
+            "commanders": [
+              "James Hawker"
+            ],
+            "note": "Hawker brought Hero across to tow Monmouth out of danger.",
+            "at": [
+              41,
+              9
+            ],
+            "icon": "ship",
+            "location": "East of Offshore anchorage"
+          },
+          {
+            "id": "woo",
+            "name": "Worcester · Captain Wood",
+            "short": "Worcester",
+            "kind": "British rear",
+            "commanders": [
+              "Wood"
+            ],
+            "note": "The last vessel listed. Her station near Hero is more secure than the changing captain assignments between the two battles.",
+            "at": [
+              53,
+              11
+            ],
+            "icon": "ship",
+            "location": "East of Offshore anchorage"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "Hughes heads toward the coast",
+      "focus": "Off Ceylon",
+      "caption": "With the French catching his rear, Hughes forms a westward line toward the coast. Suffren is north of the British and sets his twelve ships on the same course.",
+      "why": "Hughes needs to get his reinforcements to Trincomalee. He cannot simply leave the slower ships behind.",
+      "watch": {
+        "sup": "Turns west",
+        "her": "Forms a parallel line"
+      },
+      "move": {
+        "eng": [
+          -29,
+          4
+        ],
+        "mon": [
+          -11,
+          4
+        ],
+        "sup": [
+          0,
+          4
+        ],
+        "end": [
+          16,
+          4
+        ],
+        "haw": [
+          32,
+          4
+        ],
+        "woo": [
+          45,
+          4
+        ],
+        "van": [
+          -18,
+          -30
+        ],
+        "sph": [
+          -2,
+          -30
+        ],
+        "her": [
+          9,
+          -30
+        ],
+        "ori": [
+          21,
+          -30
+        ],
+        "rea": [
+          43,
+          -30
+        ]
+      },
+      "locations": {
+        "eng": "Northwest of Monmouth",
+        "mon": "Southwest of The two centers",
+        "sup": "Southeast of The two centers",
+        "end": "North of Offshore anchorage",
+        "haw": "Northeast of Offshore anchorage",
+        "woo": "East of Offshore anchorage",
+        "van": "Northwest of The two centers",
+        "sph": "North of The two centers",
+        "her": "Northeast of The two centers",
+        "ori": "Northeast of The two centers",
+        "rea": "Northeast of Offshore anchorage"
+      }
+    },
+    {
+      "time": "Noon",
+      "title": "The middle comes closest",
+      "focus": "The two centers",
+      "caption": "The French approach at an angle. The head of their line slows and the rear hangs back. Sphinx is alongside Monmouth. Héros closes with Superb.",
+      "why": "The lines now resemble a straight edge and a curve. The point where they nearly touch marks the hardest fighting.",
+      "watch": {
+        "sph": "Opposite Monmouth",
+        "her": "Engages Hughes"
+      },
+      "move": {
+        "eng": [
+          -36,
+          7
+        ],
+        "mon": [
+          -18,
+          7
+        ],
+        "sup": [
+          -6,
+          7
+        ],
+        "end": [
+          10,
+          7
+        ],
+        "haw": [
+          26,
+          7
+        ],
+        "woo": [
+          39,
+          7
+        ],
+        "van": [
+          -40,
+          -13
+        ],
+        "sph": [
+          -25,
+          -5
+        ],
+        "her": [
+          -10,
+          -4
+        ],
+        "ori": [
+          4,
+          -6
+        ],
+        "rea": [
+          28,
+          -21
+        ]
+      },
+      "locations": {
+        "eng": "East of Off Ceylon",
+        "mon": "East of Monmouth",
+        "sup": "South of The two centers",
+        "end": "North of Offshore anchorage",
+        "haw": "Northeast of Offshore anchorage",
+        "woo": "East of Offshore anchorage",
+        "van": "North of Off Ceylon",
+        "sph": "North of Monmouth",
+        "her": "The two centers",
+        "ori": "East of The two centers",
+        "rea": "Northeast of The two centers"
+      }
+    },
+    {
+      "time": "About 3 pm",
+      "title": "Héros runs ahead",
+      "focus": "Monmouth",
+      "caption": "Héros moves past Superb and joins Sphinx. Monmouth loses two masts and drops out. Orient and Brillant close with Hughes in her place.",
+      "why": "There is now a gap just ahead of the British commander. A single ship’s loss of control has altered the positions of five others.",
+      "watch": {
+        "mon": "Falls out of line",
+        "ori": "Replaces Héros"
+      },
+      "move": {
+        "eng": [
+          -46,
+          7
+        ],
+        "mon": [
+          -24,
+          19
+        ],
+        "sup": [
+          -13,
+          7
+        ],
+        "end": [
+          3,
+          7
+        ],
+        "haw": [
+          19,
+          7
+        ],
+        "woo": [
+          32,
+          7
+        ],
+        "sph": [
+          -36,
+          -4
+        ],
+        "her": [
+          -25,
+          -2
+        ],
+        "ori": [
+          -9,
+          -5
+        ],
+        "rea": [
+          18,
+          -19
+        ]
+      },
+      "locations": {
+        "eng": "Off Ceylon",
+        "mon": "South of Monmouth",
+        "sup": "East of Monmouth",
+        "end": "Northwest of Offshore anchorage",
+        "haw": "Northeast of Offshore anchorage",
+        "woo": "Northeast of Offshore anchorage",
+        "sph": "Northeast of Off Ceylon",
+        "her": "North of Monmouth",
+        "ori": "The two centers",
+        "rea": "Northeast of The two centers"
+      }
+    },
+    {
+      "time": "3.40 pm",
+      "title": "The fleet turns away from land",
+      "focus": "Tow to seaward",
+      "caption": "Hughes turns east to avoid the coast. The French turn too. For a time Monmouth lies between them. Hawker comes up in Hero and takes the damaged vessel in tow.",
+      "why": "With the fleets heading back out, Monmouth can no longer rely on the ships formerly ahead of her to stay nearby.",
+      "watch": {
+        "haw": "Takes Monmouth in tow",
+        "mon": "Moves out of danger"
+      },
+      "paths": {
+        "eng": [
+          [
+            0,
+            -46,
+            7
+          ],
+          [
+            0.47,
+            -47,
+            29
+          ],
+          [
+            0.93,
+            -27,
+            34
+          ]
+        ],
+        "sup": [
+          [
+            0,
+            -13,
+            7
+          ],
+          [
+            0.47,
+            -18,
+            27
+          ],
+          [
+            0.93,
+            -3,
+            33
+          ]
+        ],
+        "end": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0.47,
+            6,
+            31
+          ],
+          [
+            0.93,
+            17,
+            33
+          ]
+        ]
+      },
+      "move": {
+        "mon": [
+          -16,
+          17
+        ],
+        "haw": [
+          -6,
+          16
+        ],
+        "woo": [
+          33,
+          34
+        ],
+        "van": [
+          -43,
+          -16
+        ],
+        "sph": [
+          -31,
+          -6
+        ],
+        "her": [
+          -18,
+          3
+        ],
+        "ori": [
+          -2,
+          3
+        ],
+        "rea": [
+          21,
+          -8
+        ]
+      },
+      "locations": {
+        "mon": "Northwest of Tow to seaward",
+        "haw": "Tow to seaward",
+        "woo": "Southeast of Offshore anchorage",
+        "van": "North of Off Ceylon",
+        "sph": "Northwest of Monmouth",
+        "her": "Northeast of Monmouth",
+        "ori": "Southeast of The two centers",
+        "rea": "North of Offshore anchorage",
+        "eng": "Southwest of Tow to seaward",
+        "sup": "Southeast of Tow to seaward",
+        "end": "South of Offshore anchorage"
+      }
+    },
+    {
+      "time": "12–22 Apr",
+      "title": "At anchor and under way again",
+      "focus": "Offshore anchorage",
+      "caption": "The fleets anchor near one another off Ceylon. Monmouth cannot immediately resume her voyage. Suffren gets under way on the 17th. Hughes declines another engagement on the 19th and reaches Trincomalee on 22 April.",
+      "why": "Hannay places the French at sea on the 17th. A week off the coast included another meeting. Neither commander lost a ship on the 12th. Securing a port for each fleet remains vital.",
+      "watch": {
+        "mon": "Delays the British departure",
+        "her": "Prepares for Batticaloa"
+      },
+      "move": {
+        "mon": [
+          -3,
+          24
+        ],
+        "haw": [
+          7,
+          24
+        ],
+        "eng": [
+          -22,
+          35
+        ],
+        "sup": [
+          3,
+          37
+        ],
+        "end": [
+          26,
+          33
+        ],
+        "woo": [
+          42,
+          32
+        ],
+        "van": [
+          -34,
+          -6
+        ],
+        "sph": [
+          -18,
+          5
+        ],
+        "her": [
+          -6,
+          7
+        ],
+        "ori": [
+          8,
+          6
+        ],
+        "rea": [
+          32,
+          -2
+        ]
+      },
+      "locations": {
+        "mon": "Southeast of Tow to seaward",
+        "haw": "Southwest of Offshore anchorage",
+        "eng": "Southwest of Tow to seaward",
+        "sup": "Southeast of Tow to seaward",
+        "end": "Southeast of Offshore anchorage",
+        "woo": "Southeast of Offshore anchorage",
+        "van": "Northeast of Off Ceylon",
+        "sph": "Northeast of Monmouth",
+        "her": "South of The two centers",
+        "ori": "Northwest of Offshore anchorage",
+        "rea": "Northeast of Offshore anchorage"
+      }
+    }
+  ]
+}

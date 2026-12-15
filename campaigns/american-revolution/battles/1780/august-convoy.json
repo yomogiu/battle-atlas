@@ -1,0 +1,691 @@
+{
+  "version": 2,
+  "id": "august-convoy",
+  "name": "The August convoy · Fifty-five ships taken",
+  "campaign": "American Revolution",
+  "start": "1780-08-08",
+  "theater": "Atlantic",
+  "date": "8–9 August 1780",
+  "place": "Atlantic, west of Cape St Vincent",
+  "overview": [
+    "The British had gathered ships for two oceans into one convoy. Five East Indiamen and dozens of vessels bound for the Caribbean sailed from southern England in late July. Part of the Channel Fleet accompanied them out into the Atlantic before leaving John Moutray with just three escorts.",
+    "A combined Spanish and French force had put out from Cádiz under Luis de Córdova. When sails appeared ahead of the British merchantmen on the evening of 8 August, neither side was sure at first what it was seeing."
+  ],
+  "review": "Use 55 captured of 63 merchant ships with Mahan and the battle article. Hannay appears to say all. Compare 31 and 32 allied ships of the line, 16 and 18 transports, the lantern story and the conflicting prisoner totals of 2,805 and 3,144. Check the 90th Foot identification against its January arrival in the Leeward Islands. Ship accounts give a Portsmouth departure on 27 July, Hannay says Spithead on the 29th.",
+  "accuracy": "The chart separates the two routes taken overnight and groups the captures. The French division is one marker. Accounts disagree on the size of the combined fleet. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "The close of the 1780 campaign, paragraph beginning “The most notable maritime event”. Eight escapes, sixteen ships with troops or supplies and the court martial."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "Home waters in 1780. Geary’s departure, five East Indiamen, eighteen transports, forty other merchantmen, and signals interpreted differently. Calls the French commander Bausset."
+    ],
+    [
+      "Wikipedia · Action of 9 August 1780",
+      "https://en.wikipedia.org/wiki/Action_of_9_August_1780",
+      "Commanders, comparison of ships of the line, five East Indiamen, two named escapes, conflicting accounts of Hillsborough’s capture and the lantern story."
+    ],
+    [
+      "Wikipedia · John Moutray",
+      "https://en.wikipedia.org/wiki/John_Moutray",
+      "July date, three escorts, eight merchant vessels escaping and a count of 2,805 prisoners."
+    ],
+    [
+      "Wikipedia · José de Mazarredo y Salazar",
+      "https://en.wikipedia.org/wiki/Jose_de_Mazarredo_y_Salazar",
+      "Córdova’s chief of staff. This account gives 31 ships of the line and six frigates."
+    ],
+    [
+      "Wikipedia · Antoine Hilarion de Beausset",
+      "https://en.wikipedia.org/wiki/Antoine_Hilarion_de_Beausset",
+      "The French division and its pursuit of the three British escorts."
+    ],
+    [
+      "Wikipedia · Hillsborough (1774 ship)",
+      "https://en.wikipedia.org/wiki/Hillsborough_(1774_ship)",
+      "Pitt Collett, Portsmouth departure, destination and account by an officer aboard."
+    ],
+    [
+      "Wikipedia · Royal George (1777 ship)",
+      "https://en.wikipedia.org/wiki/Royal_George_(1777_ship)",
+      "Thomas Foxall and first officer Nathaniel Dance."
+    ],
+    [
+      "Wikipedia · 90th Foot · Yorkshire Volunteers",
+      "https://en.wikipedia.org/wiki/90th_Regiment_of_Foot_(Yorkshire_Volunteers)",
+      "Reports arrival in January 1780, casting doubt on the attribution of the August transports."
+    ],
+    [
+      "Wikipedia · HMS Thetis (1773)",
+      "https://en.wikipedia.org/wiki/HMS_Thetis_(1773)",
+      "Escape with the other escort vessels."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800809,
+    "sea": true,
+    "islands": []
+  },
+  "places": {
+    "Atlantic passage": [
+      0,
+      -29
+    ],
+    "First sighting": [
+      0,
+      1
+    ],
+    "Separating groups": [
+      -12,
+      -6
+    ],
+    "Convoy": [
+      20,
+      8
+    ],
+    "Toward Cádiz": [
+      46,
+      -16
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "armada-1779",
+    "great-siege-gibraltar",
+    "cape-st-vincent",
+    "martinique",
+    "sint-eustatius",
+    "ushant-1781",
+    "cape-spartel"
+  ],
+  "orderOfBattle": {
+    "fleetAt": "Ships of the line in the action article, excluding frigates and convoy",
+    "sides": [
+      {
+        "name": "Spanish and French fleets",
+        "label": "Spanish and French fleets",
+        "commanders": [
+          "Luis de Córdova"
+        ],
+        "vessels": 32,
+        "units": [
+          {
+            "id": "cor",
+            "name": "Córdova · Santísima Trinidad",
+            "short": "Córdova",
+            "kind": "Spanish flagship",
+            "commanders": [
+              "Luis de Córdova y Córdova"
+            ],
+            "note": "Admiral Luis de Córdova y Córdova commanded the combined fleet. His chief of staff José de Mazarredo argued that the distant sails belonged to an escorted convoy.",
+            "at": [
+              11,
+              34
+            ],
+            "icon": "ship",
+            "location": "South of Convoy",
+            "roster": [
+              {
+                "name": "Luis de Córdova y Córdova",
+                "role": "Commander of the combined fleet"
+              },
+              {
+                "name": "José de Mazarredo y Salazar",
+                "role": "Chief of staff"
+              }
+            ]
+          },
+          {
+            "id": "bau",
+            "name": "Beausset · French division",
+            "short": "Beausset",
+            "kind": "French ships of the line",
+            "note": "Antoine Hilarion de Beausset is credited with pursuing the British escort. His biography gives a division of four earlier in the year. Hannay mentions seven French ships sent to join Córdova.",
+            "at": [
+              -36,
+              34
+            ],
+            "icon": "ship",
+            "location": "Southwest of Separating groups"
+          },
+          {
+            "id": "sco",
+            "name": "Spanish frigates · Sighting",
+            "short": "Spanish frigates",
+            "kind": "Scouting division",
+            "note": "The action article credits a frigate with the first sighting. The source does not establish which ship reported first.",
+            "at": [
+              -4,
+              20
+            ],
+            "icon": "ship",
+            "location": "South of First sighting"
+          },
+          {
+            "id": "con",
+            "name": "Purísima Concepción · Spanish division",
+            "short": "Purísima Concepción",
+            "kind": "Ship of the line",
+            "note": "The article links this division to the capture of Gatton and to a group of frigates under Santiago de Liniers. The fate of Hillsborough is described differently by an officer aboard her.",
+            "at": [
+              40,
+              29
+            ],
+            "icon": "ship",
+            "location": "Southeast of Convoy",
+            "roster": [
+              {
+                "name": "Santiago de Liniers",
+                "role": "Associated with the capture of Hillsborough in the article, role disputed"
+              }
+            ]
+          },
+          {
+            "id": "fir",
+            "name": "Firme · Spanish ship",
+            "short": "Firme",
+            "kind": "Ship of the line",
+            "note": "An officer from Hillsborough described surrender to a ship he called Ferme, identified in the article as Firme. His letter is dated 25 August at Cádiz.",
+            "at": [
+              26,
+              37
+            ],
+            "icon": "ship",
+            "location": "South of Convoy"
+          }
+        ]
+      },
+      {
+        "name": "British convoy",
+        "label": "British convoy",
+        "commanders": [
+          "John Moutray"
+        ],
+        "vessels": 1,
+        "units": [
+          {
+            "id": "ram",
+            "name": "Ramillies · John Moutray",
+            "short": "Ramillies",
+            "kind": "Escort flagship",
+            "commanders": [
+              "John Moutray"
+            ],
+            "note": "Captain John Moutray held command of the convoy once Admiral Francis Geary parted company. He lost his command after a court martial. Some contemporaries blamed the Admiralty.",
+            "at": [
+              -15,
+              -29
+            ],
+            "icon": "ship",
+            "location": "West of Atlantic passage"
+          },
+          {
+            "id": "the",
+            "name": "Thetis · Escort frigate",
+            "short": "Thetis",
+            "kind": "Royal Navy",
+            "note": "Thetis remained with Moutray in the night. Her own history confirms that she escaped with the other escorts.",
+            "at": [
+              -28,
+              -23
+            ],
+            "icon": "ship",
+            "location": "Northwest of Separating groups"
+          },
+          {
+            "id": "sou",
+            "name": "Southampton · Escort frigate",
+            "short": "Southampton",
+            "kind": "Royal Navy",
+            "note": "The third member of the escort. Southampton escaped with Thetis and Ramillies.",
+            "at": [
+              -1,
+              -25
+            ],
+            "icon": "ship",
+            "location": "Atlantic passage"
+          },
+          {
+            "id": "eic",
+            "name": "East Indiamen · Five ships",
+            "short": "East Indiamen",
+            "kind": "East India Company",
+            "note": "Each ship is named in the article. Hillsborough was bound for Madras and Bengal. On Royal George the first officer was Nathaniel Dance. All five were captured.",
+            "at": [
+              20,
+              -27
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Gatton",
+                "role": "East Indiaman",
+                "offset": [
+                  -8,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Godfrey",
+                "role": "East Indiaman",
+                "offset": [
+                  0,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Hillsborough",
+                "role": "Pitt Collett",
+                "offset": [
+                  8,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Mountstuart",
+                "role": "East Indiaman",
+                "offset": [
+                  -4,
+                  4.5
+                ]
+              },
+              {
+                "name": "Royal George",
+                "role": "Thomas Foxall",
+                "offset": [
+                  4,
+                  4.5
+                ]
+              }
+            ],
+            "location": "East of Atlantic passage",
+            "roster": [
+              {
+                "name": "Nathaniel Dance",
+                "role": "First officer of Royal George"
+              }
+            ]
+          },
+          {
+            "id": "tro",
+            "name": "Transports · West Indies",
+            "short": "Transports",
+            "kind": "Troops and supplies",
+            "note": "Hannay gives eighteen transports carrying a regiment. Mahan identifies sixteen ships among the losses as carrying troops and supplies. The article names the 90th Foot, an attribution needing further work.",
+            "at": [
+              39,
+              -19
+            ],
+            "icon": "ship",
+            "location": "Northwest of Toward Cádiz",
+            "roster": [
+              {
+                "name": "90th Foot, Yorkshire Volunteers",
+                "role": "Reported in the convoy, but compare regimental dates"
+              }
+            ]
+          },
+          {
+            "id": "mer",
+            "name": "West India trade · Merchantmen",
+            "short": "West India trade",
+            "kind": "Merchant shipping",
+            "note": "Hannay counts forty West Indian merchantmen besides the eighteen transports. The vessels shown escaping come from the same overall convoy of sixty-three.",
+            "at": [
+              9,
+              -35
+            ],
+            "icon": "ship",
+            "location": "Northeast of Atlantic passage"
+          },
+          {
+            "id": "esc",
+            "name": "Eight escapes · Merchantmen",
+            "short": "Eight escapes",
+            "kind": "Ships that followed the escort",
+            "note": "The article identifies two of the eight. The other six are unplaced. The escorting warships are counted separately.",
+            "at": [
+              -40,
+              -33
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "British Queen",
+                "role": "Named escape",
+                "offset": [
+                  -4,
+                  0
+                ]
+              },
+              {
+                "name": "Fanny",
+                "role": "Named escape",
+                "offset": [
+                  4,
+                  0
+                ]
+              }
+            ],
+            "location": "Northwest of Separating groups"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Late July",
+      "title": "One sailing for two oceans",
+      "focus": "Atlantic passage",
+      "caption": "The convoy leaves southern England under the protection of the Channel Fleet for part of the passage. Admiral Francis Geary turns back. One ship of the line and two frigates remain with John Moutray.",
+      "why": "The comparison counts ships of the line only. The British captain also has two frigates, and sixty-three other ships look to him for protection. The Spanish and French fleet has sailed from Cádiz.",
+      "watch": {
+        "ram": "Leads the convoy",
+        "eic": "Five bound for the East Indies",
+        "tro": "Bound for the Caribbean"
+      },
+      "move": {
+        "ram": [
+          -19,
+          -19
+        ],
+        "the": [
+          -29,
+          -12
+        ],
+        "sou": [
+          -4,
+          -17
+        ],
+        "mer": [
+          6,
+          -25
+        ],
+        "eic": [
+          20,
+          -20
+        ],
+        "tro": [
+          41,
+          -11
+        ],
+        "esc": [
+          -39,
+          -26
+        ]
+      },
+      "locations": {
+        "ram": "Northwest of Separating groups",
+        "the": "West of Separating groups",
+        "sou": "South of Atlantic passage",
+        "mer": "Southeast of Atlantic passage",
+        "eic": "Southeast of Atlantic passage",
+        "tro": "Southwest of Toward Cádiz",
+        "esc": "Northwest of Separating groups"
+      }
+    },
+    {
+      "time": "8 Aug",
+      "title": "Unfamiliar sails at sunset",
+      "focus": "First sighting",
+      "caption": "Sails appear ahead. Moutray initially thinks they may be neutral. On the other side the officers debate whether they have found the powerful Channel Fleet. José de Mazarredo argues it is a merchant convoy.",
+      "why": "Hannay describes a sighting from a British advance ship while the action article places a Spanish frigate in the first encounter. Each witnessed only part of a long approach.",
+      "watch": {
+        "sco": "Reports sails",
+        "cor": "Córdova weighs the report",
+        "ram": "Sees ships ahead"
+      },
+      "move": {
+        "sco": [
+          0,
+          4
+        ],
+        "cor": [
+          13,
+          23
+        ],
+        "con": [
+          40,
+          17
+        ],
+        "fir": [
+          30,
+          29
+        ],
+        "bau": [
+          -27,
+          22
+        ],
+        "ram": [
+          -16,
+          -10
+        ],
+        "eic": [
+          20,
+          -12
+        ]
+      },
+      "locations": {
+        "sco": "First sighting",
+        "cor": "Southwest of Convoy",
+        "con": "Southeast of Convoy",
+        "fir": "Southeast of Convoy",
+        "bau": "Southwest of Separating groups",
+        "ram": "Separating groups",
+        "eic": "North of Convoy"
+      },
+      "mist": 0.06
+    },
+    {
+      "time": "Night",
+      "title": "The escort turns west",
+      "focus": "Separating groups",
+      "caption": "Moutray turns west. The frigates and a few merchant ships stay with him. Much of the convoy continues south through the night. By morning the escorts and most of the merchant ships will be far apart.",
+      "why": "Hannay describes a disagreement about which course to resume. The article tells of lanterns on Santísima Trinidad mistaken for the British flagship’s lights. The two explanations remain open.",
+      "watch": {
+        "ram": "Heads west",
+        "esc": "Eight merchant ships escape",
+        "eic": "Continues south"
+      },
+      "move": {
+        "ram": [
+          -37,
+          -10
+        ],
+        "the": [
+          -48,
+          -6
+        ],
+        "sou": [
+          -34,
+          -19
+        ],
+        "esc": [
+          -52,
+          -18
+        ],
+        "mer": [
+          1,
+          -9
+        ],
+        "eic": [
+          20,
+          3
+        ],
+        "tro": [
+          44,
+          4
+        ],
+        "sco": [
+          -9,
+          6
+        ]
+      },
+      "locations": {
+        "ram": "West of Separating groups",
+        "the": "West of Separating groups",
+        "sou": "Northwest of Separating groups",
+        "esc": "West of Separating groups",
+        "mer": "North of First sighting",
+        "eic": "Convoy",
+        "tro": "South of Toward Cádiz",
+        "sco": "Southwest of First sighting"
+      },
+      "mist": 0.28
+    },
+    {
+      "time": "9 Aug",
+      "title": "Daylight reveals the fleets",
+      "focus": "Convoy",
+      "caption": "Most merchant captains find themselves among Spanish and French ships. Beausset pursues the distant escorts. Córdova’s flagship is close to Mountstuart and Godfrey. Purísima Concepción encounters Gatton.",
+      "why": "An officer of Hillsborough reported surrender to Firme. The action article also credits a group under Santiago de Liniers. Neither claim is used to add a second capture.",
+      "watch": {
+        "bau": "Pursues the escort",
+        "con": "Near the East Indiamen",
+        "fir": "Named in an officer’s letter"
+      },
+      "move": {
+        "bau": [
+          -39,
+          6
+        ],
+        "ram": [
+          -55,
+          -9
+        ],
+        "the": [
+          -63,
+          -3
+        ],
+        "sou": [
+          -50,
+          -21
+        ],
+        "esc": [
+          -59,
+          -29
+        ],
+        "sco": [
+          -6,
+          11
+        ],
+        "cor": [
+          12,
+          21
+        ],
+        "con": [
+          31,
+          20
+        ],
+        "fir": [
+          41,
+          13
+        ],
+        "eic": [
+          20,
+          8
+        ],
+        "tro": [
+          53,
+          3
+        ],
+        "mer": [
+          0,
+          -1
+        ]
+      },
+      "locations": {
+        "bau": "Southwest of Separating groups",
+        "ram": "West of Separating groups",
+        "the": "West of Separating groups",
+        "sou": "West of Separating groups",
+        "esc": "Northwest of Separating groups",
+        "sco": "Southwest of First sighting",
+        "cor": "Southwest of Convoy",
+        "con": "Southeast of Convoy",
+        "fir": "East of Convoy",
+        "eic": "Convoy",
+        "tro": "South of Toward Cádiz",
+        "mer": "First sighting"
+      },
+      "mist": 0.06
+    },
+    {
+      "time": "Afterward",
+      "title": "Fifty-five ships go to Cádiz",
+      "focus": "Toward Cádiz",
+      "caption": "All five East Indiamen and fifty vessels bound for the West Indies fall into allied hands. The three escorts escape. Moutray faces a court martial and loses his command. He later returns to naval employment.",
+      "why": "Mahan underlines the consequences for the Caribbean garrisons. Ships carrying supplies and troops were among the prizes. The loss affected campaigns far from the place where the fleets met.",
+      "watch": {
+        "eic": "Five captured",
+        "tro": "Supplies lost to the garrisons",
+        "cor": "Takes the prizes east"
+      },
+      "exit": [
+        "the",
+        "sou",
+        "ram",
+        "esc"
+      ],
+      "move": {
+        "bau": [
+          -16,
+          7
+        ],
+        "cor": [
+          25,
+          -3
+        ],
+        "con": [
+          42,
+          0
+        ],
+        "fir": [
+          50,
+          -8
+        ],
+        "sco": [
+          9,
+          -10
+        ],
+        "eic": [
+          38,
+          -17
+        ],
+        "mer": [
+          15,
+          -22
+        ],
+        "tro": [
+          60,
+          -17
+        ]
+      },
+      "locations": {
+        "bau": "South of Separating groups",
+        "cor": "Northeast of Convoy",
+        "con": "South of Toward Cádiz",
+        "fir": "Southeast of Toward Cádiz",
+        "sco": "Northeast of First sighting",
+        "eic": "West of Toward Cádiz",
+        "mer": "Southeast of Atlantic passage",
+        "tro": "East of Toward Cádiz"
+      }
+    }
+  ]
+}

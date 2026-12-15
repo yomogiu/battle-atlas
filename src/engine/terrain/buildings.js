@@ -1,0 +1,67 @@
+import { min, round } from '../math.js';
+import { door, plaster, slate, towerSlot } from '../rendering/materials.js';
+
+function house(W, x, z, w, d, floors = 3, base = 0, roofStyle = -1, low = false) {
+  const r = W.r,
+    top = base + floors * 3.25 + 0.65;
+  const walls = W.pick(plaster),
+    roof = roofStyle < 0 ? W.pick(slate) : slate[roofStyle];
+  const wood = '#675044',
+    eave = '#e3c596';
+  W.wall(x, z, x + w, z, base, top, walls, round(w / 3), floors);
+  W.wall(x + w, z, x + w, z + d, base, top, walls, round(d / 3), floors);
+  W.wall(x + w, z + d, x, z + d, base, top, walls, round(w / 3), floors);
+  W.wall(x, z + d, x, z, base, top, walls, round(d / 3), floors);
+  let mid = x + w * 0.5,
+    zz = z + d * 0.5;
+  W.wall(mid - 1.1, z - 0.08, mid + 1.1, z - 0.08, base, base + 3.8, door);
+  W.wall(mid + 1.1, z + d + 0.08, mid - 1.1, z + d + 0.08, base, base + 3.8, door);
+  W.wall(x - 0.08, zz + 1, x - 0.08, zz - 1, base, base + 3.8, door);
+  W.wall(x + w + 0.08, zz - 1, x + w + 0.08, zz + 1, base, base + 3.8, door);
+  W.block(x - 0.24, z - 0.24, w + 0.48, d + 0.48, top - 0.4, top, eave);
+  W.block(x - 0.36, z - 0.36, w + 0.72, d + 0.72, top, top + 0.37, wood);
+  let y = top + 0.38,
+    high = y + min(w, d) * (low ? 0.25 : 0.42);
+  let a = min(w, d) * 0.36,
+    b = min(w, d) * 0.36;
+  if (w > d) a *= 0.72;
+  else b *= 0.72;
+  let p = [
+    [x - 0.38, z - 0.38, y],
+    [x + w + 0.38, z - 0.38, y],
+    [x + w + 0.38, z + d + 0.38, y],
+    [x - 0.38, z + d + 0.38, y],
+  ];
+  let q = [
+    [x + a, z + b, high],
+    [x + w - a, z + b, high],
+    [x + w - a, z + d - b, high],
+    [x + a, z + d - b, high],
+  ];
+  for (let i = 0; i < 4; i++) {
+    let j = (i + 1) % 4,
+      t = i % 2 ? d : w,
+      k = i % 2 ? b : a;
+    W.face([q[i], q[j], p[j], p[i]], roof, [k / 8, 0, (t - k) / 8, 0, t / 8, 0.93, 0, 0.93]);
+  }
+  W.ground(x + a, z + b, w - 2 * a, d - 2 * b, high, roof);
+  if (!low) {
+    let cx = x + w * (r() > 0.5 ? 0.28 : 0.72),
+      cz = z + d * (0.34 + r() * 0.35),
+      ch = high + 0.75 + r() * 1.4;
+    W.block(cx - 0.65, cz - 0.45, 1.3, 0.9, high - 2.7, ch, '#ae7053');
+    W.block(cx - 0.77, cz - 0.56, 1.54, 1.12, ch - 0.36, ch, '#e1b086', '#554037');
+    if (r() < 0.21) W.chimney(cx, cz, ch);
+    if (w * d > 92) {
+      for (let n = 0; n < 2; n++) {
+        let X = x + w * (0.3 + 0.4 * n),
+          Z = z + 0.46;
+        W.block(X - 0.83, Z, 1.66, 1.8, y, y + 1.8, '#e6c59c');
+        W.wall(X - 0.41, Z - 0.05, X + 0.41, Z - 0.05, y + 0.11, y + 1.6, towerSlot);
+        W.block(X - 1, Z - 0.2, 2, 2, y + 1.8, y + 2.13, '#4e4540', roof);
+      }
+    }
+  }
+}
+
+export { house };

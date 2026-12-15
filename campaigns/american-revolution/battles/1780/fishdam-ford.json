@@ -1,0 +1,465 @@
+{
+  "version": 2,
+  "id": "fishdam-ford",
+  "name": "Fishdam Ford · Wemyss loses command",
+  "campaign": "American Revolution",
+  "start": "1780-11-09",
+  "theater": "Southern campaign",
+  "date": "9 November 1780",
+  "place": "Broad River, SC",
+  "overview": [
+    "After Kings Mountain the British fell back from Charlotte. Thomas Sumter had rebuilt his militia following the rout at Fishing Creek. He was now moving near the Broad River and threatening British communications with Ninety Six.",
+    "Cornwallis sent Major James Wemyss from Winnsboro to find him. On 8 November Wemyss learned that Sumter had halted at Fishdam Ford. The camp stood on the east side of the river."
+  ],
+  "review": "Wikipedia gives 525 militia, 210 regulars and 40 mounted Loyalists. Marshall supports the forty dragoons and one regiment but supplies no comparable muster. Verify the composition of the mounted party, the timing and extent of Taylor’s preparations, Sumter’s personal role and the conflicting loss figures.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "The night approach, about forty dragoons, Wemyss’s wounds at the outpost and the subsequent crossing of the Broad."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Fish Dam Ford on the east bank, Colonel Taylor’s advance guard and Wemyss’s capture and parole."
+    ],
+    [
+      "Wikipedia · Battle of Fishdam Ford",
+      "https://en.wikipedia.org/wiki/Battle_of_Fishdam_Ford",
+      "Identifies the 63rd Foot. Places Sumter personally near the river after his escape, differing from Lossing’s version of his part in the action."
+    ],
+    [
+      "South Carolina Encyclopedia · Thomas Sumter",
+      "https://www.scencyclopedia.org/sce/entries/sumter-thomas/",
+      "Checks Sumter’s return after Fishing Creek, his militia appointment and the dates of Fishdam Ford and Blackstock’s."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17801109,
+    "woods": [
+      [
+        0,
+        -18,
+        13,
+        11,
+        28
+      ],
+      [
+        -2,
+        13,
+        11,
+        12,
+        33
+      ],
+      [
+        39,
+        -12,
+        17,
+        20,
+        29
+      ],
+      [
+        -45,
+        12,
+        13,
+        22,
+        34
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148,
+          -24.1
+        ],
+        [
+          -19,
+          -4
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          31,
+          6
+        ],
+        [
+          148.5,
+          113.1
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        9,
+        [
+          -38.1,
+          -148.4
+        ],
+        [
+          -13,
+          -28
+        ],
+        [
+          -19,
+          -4
+        ],
+        [
+          -15,
+          23
+        ],
+        [
+          -54.7,
+          148.7
+        ]
+      ]
+    ],
+    "walls": [
+      [
+        9,
+        -1,
+        13,
+        9
+      ]
+    ]
+  },
+  "places": {
+    "Fishdam Ford": [
+      -20,
+      -5
+    ],
+    "Outpost": [
+      20,
+      2
+    ],
+    "Camp clearing": [
+      2,
+      0
+    ],
+    "Winnsboro road": [
+      39,
+      15
+    ]
+  },
+  "related": [
+    "kings-mountain",
+    "tearcoat-swamp",
+    "blackstocks-plantation"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "strengthAt": "Estimates for the two parties from the battle article",
+    "sides": [
+      {
+        "name": "Thomas Sumter’s camp",
+        "label": "Patriot militia",
+        "commanders": [
+          "Thomas Sumter"
+        ],
+        "people": 525,
+        "estimate": true,
+        "units": [
+          {
+            "id": "sum",
+            "name": "Sumter · Headquarters",
+            "short": "Sumter",
+            "kind": "South Carolina militia",
+            "commanders": [
+              "Thomas Sumter"
+            ],
+            "note": "Brigadier General Thomas Sumter was in camp. Accounts conflict on whether he directed the response or left its conduct to his officers.",
+            "at": [
+              3,
+              -9
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "North of Camp clearing"
+          },
+          {
+            "id": "tay",
+            "name": "Taylor · Advance guard",
+            "short": "Taylor",
+            "kind": "South Carolina militia",
+            "note": "Lossing credits Colonel Thomas Taylor with preparations in advance of the main body. The exact distribution of men at the outposts is unknown.",
+            "at": [
+              22,
+              -2
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Outpost"
+          },
+          {
+            "id": "mil",
+            "name": "Camp parties · Main body",
+            "short": "Camp parties",
+            "kind": "Mounted militia",
+            "note": "Sumter’s men operated across the Broad, Enoree and Tyger country. The marker groups the companies near the river.",
+            "at": [
+              -7,
+              2
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "West of Camp clearing"
+          }
+        ]
+      },
+      {
+        "name": "James Wemyss’s column",
+        "label": "British and Loyalists",
+        "commanders": [
+          "James Wemyss"
+        ],
+        "people": 250,
+        "estimate": true,
+        "units": [
+          {
+            "id": "wem",
+            "name": "Wemyss · Column command",
+            "short": "Wemyss",
+            "kind": "British officer",
+            "commanders": [
+              "James Wemyss"
+            ],
+            "note": "Major James Wemyss approached at the head of his men. His wounds immediately deprived the column of its commander.",
+            "at": [
+              51,
+              20
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southeast of Winnsboro road"
+          },
+          {
+            "id": "dra",
+            "name": "Mounted party · Dragoons",
+            "short": "Mounted party",
+            "kind": "Loyalist horse",
+            "note": "About forty dragoons accompanied the regiment from Winnsboro, according to Marshall.",
+            "people": 40,
+            "estimate": true,
+            "at": [
+              45,
+              16
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "East of Winnsboro road",
+            "icon": "rider"
+          },
+          {
+            "id": "inf",
+            "name": "63rd Foot · Infantry",
+            "short": "63rd Foot",
+            "kind": "British regulars",
+            "note": "The battle article attributes the following party to the 63rd Regiment and estimates 210 regulars. The strength is provisional.",
+            "people": 210,
+            "estimate": true,
+            "at": [
+              56,
+              29
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southeast of Winnsboro road"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "8 Nov",
+      "title": "A camp on the east bank",
+      "focus": "Fishdam Ford",
+      "caption": "Wemyss learns where the militia have stopped. He approaches before dawn. Taylor has men out ahead of the camp, with the main body nearer the river.",
+      "why": "This is Sumter’s second encounter with a fast-moving British detachment at a riverside camp. Three months have passed since Fishing Creek.",
+      "watch": {
+        "wem": "Comes up from Winnsboro",
+        "tay": "Holds the advanced post"
+      },
+      "move": {
+        "wem": [
+          34,
+          8
+        ],
+        "dra": [
+          29,
+          5
+        ],
+        "inf": [
+          43,
+          14
+        ],
+        "tay": [
+          20,
+          2
+        ]
+      },
+      "locations": {
+        "wem": "Northwest of Winnsboro road",
+        "dra": "East of Outpost",
+        "inf": "Winnsboro road",
+        "tay": "Outpost"
+      },
+      "mist": 0.12
+    },
+    {
+      "time": "About 1 am",
+      "title": "Wemyss falls at the outpost",
+      "focus": "Outpost",
+      "caption": "The mounted party hits the outpost. Wemyss is wounded almost immediately. His men keep moving toward the camp as the militia gather among the trees.",
+      "why": "The participants could see little of each other in the dark. The accounts agree that the major lost command very early.",
+      "watch": {
+        "wem": "Wounded and left behind",
+        "dra": "Enters the camp"
+      },
+      "move": {
+        "wem": [
+          19,
+          3
+        ],
+        "dra": [
+          10,
+          -2
+        ],
+        "inf": [
+          27,
+          6
+        ],
+        "tay": [
+          6,
+          7
+        ],
+        "sum": [
+          -11,
+          -8
+        ],
+        "mil": [
+          0,
+          2
+        ]
+      },
+      "locations": {
+        "wem": "Outpost",
+        "dra": "East of Camp clearing",
+        "inf": "Southeast of Outpost",
+        "tay": "Southeast of Camp clearing",
+        "sum": "East of Fishdam Ford",
+        "mil": "Camp clearing"
+      },
+      "mist": 0.17
+    },
+    {
+      "time": "Night",
+      "title": "The infantry follows",
+      "focus": "Camp clearing",
+      "caption": "The horsemen recoil. The infantry reaches the clearing, encounters resistance near a fence and falls back. Sumter’s officers retain control of most of their companies.",
+      "why": "Guards and companies could act without waiting for Sumter. His own position in these minutes is disputed.",
+      "watch": {
+        "inf": "Withdraws from the clearing",
+        "tay": "Stays with the main body"
+      },
+      "move": {
+        "dra": [
+          29,
+          12
+        ],
+        "tay": [
+          10,
+          5
+        ],
+        "mil": [
+          1,
+          -4
+        ]
+      },
+      "paths": {
+        "inf": [
+          [
+            0,
+            27,
+            6
+          ],
+          [
+            0.47,
+            9,
+            3
+          ],
+          [
+            0.93,
+            24,
+            10
+          ]
+        ]
+      },
+      "locations": {
+        "dra": "West of Winnsboro road",
+        "tay": "Southeast of Camp clearing",
+        "mil": "Camp clearing",
+        "inf": "Southeast of Outpost"
+      },
+      "mist": 0.14
+    },
+    {
+      "time": "Dawn",
+      "title": "A prisoner and a new pursuit",
+      "focus": "Winnsboro road",
+      "caption": "Wemyss is a prisoner. The rest of his column has retired. Sumter crosses the Broad to join men coming from Georgia. Cornwallis calls Tarleton away from the pursuit of Francis Marion.",
+      "why": "The change in British assignments brings Sumter and Tarleton together again eleven days later at Blackstock’s Plantation.",
+      "watch": {
+        "sum": "Crosses the Broad",
+        "wem": "In militia custody"
+      },
+      "move": {
+        "dra": [
+          52,
+          29
+        ],
+        "inf": [
+          47,
+          22
+        ],
+        "wem": [
+          8,
+          -2
+        ],
+        "sum": [
+          -37,
+          -8
+        ],
+        "mil": [
+          -35,
+          5
+        ],
+        "tay": [
+          -26,
+          -4
+        ]
+      },
+      "locations": {
+        "dra": "Southeast of Winnsboro road",
+        "inf": "Southeast of Winnsboro road",
+        "wem": "East of Camp clearing",
+        "sum": "West of Fishdam Ford",
+        "mil": "Southwest of Fishdam Ford",
+        "tay": "West of Fishdam Ford"
+      }
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "version": 2,
+  "id": "capture-of-trumbull",
+  "name": "The capture of Trumbull · The first and the last",
+  "campaign": "American Revolution",
+  "start": "1781-08-08",
+  "theater": "Atlantic",
+  "date": "8–11 August 1781",
+  "place": "Off the Delaware Capes",
+  "overview": [
+    "Robert Morris wanted James Nicholson to take flour and dispatches to Havana. A convoy headed out from the Delaware under his protection. A sudden squall separated Trumbull from the merchants and disabled her as British vessels closed in.",
+    "The two principal ships had both begun life in Continental service. Iris had been Hancock, taken off Nova Scotia in 1777. She was the first of the original thirteen frigates captured by the British. Trumbull was the last of the thirteen still serving the Americans."
+  ],
+  "review": "Use 8 August after Paullin and Chadwick. The Trumbull and Hancock articles say 28 August, incompatible with a New York arrival letter dated the 11th quoted by Paullin. Check whether the surrender fell after midnight. Compare two casualty totals in Trumbull’s history. Confirm the unnamed escorts, third pursuer, crew refusals and Rogers’s presence aboard General Monk. The 28 merchantmen are a reported convoy count.",
+  "accuracy": "New York is beyond the northern edge. The positions of the other escorts and the third sighted ship are conjectural. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Robert Morris’s July orders, the 8 August chase, Dawson, the former Hancock and the 11 August arrival letter in the discussion of note 296."
+    ],
+    [
+      "French Ensor Chadwick · The American Navy",
+      "https://www.gutenberg.org/ebooks/67270",
+      "The 8 August date and the pairing of Iris and General Monk. The description of this as Trumbull’s first cruise overlooks the 1780 encounter with Watt."
+    ],
+    [
+      "Willis J. Abbot · The Naval History of the United States, I",
+      "https://www.gutenberg.org/ebooks/22305",
+      "The storm, convoy separation and difficulty mustering a crew in the final engagement under Nicholson."
+    ],
+    [
+      "Wikipedia · USS Trumbull (1776)",
+      "https://en.wikipedia.org/wiki/USS_Trumbull_(1776)",
+      "Convoy of 28 merchantmen, two other escorts, delay in the storm, number of men refusing duty and tow to New York. Its 28 August date conflicts with the record of arrival."
+    ],
+    [
+      "Wikipedia · USS Hancock as HMS Iris",
+      "https://en.wikipedia.org/wiki/USS_Hancock_(1776)",
+      "Earlier capture of Hancock and the later transfer of Iris to France. Its date for Trumbull’s capture also needs correction."
+    ],
+    [
+      "Wikipedia · Richard Dale",
+      "https://en.wikipedia.org/wiki/Richard_Dale",
+      "His service list identifies him as first lieutenant, and the biography describes his wound, capture and transfer to New York."
+    ],
+    [
+      "Wikipedia · Josias Rogers",
+      "https://en.wikipedia.org/wiki/Josias_Rogers",
+      "Command of General Monk from December 1780 to April 1782. Provides the basis for a probable command assignment."
+    ],
+    [
+      "Wikipedia · James Nicholson",
+      "https://en.wikipedia.org/wiki/James_Nicholson_(naval_officer)",
+      "Confirms the loss of his command to Iris, though its description of the crew is too sweeping."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810808,
+    "sea": true,
+    "islands": [
+      [
+        -77,
+        -26,
+        38,
+        25
+      ],
+      [
+        -80,
+        43,
+        42,
+        33
+      ]
+    ]
+  },
+  "places": {
+    "Delaware Capes": [
+      -37,
+      2
+    ],
+    "Storm": [
+      8,
+      9
+    ],
+    "Isolated frigate": [
+      6,
+      6
+    ],
+    "Surrender": [
+      -5,
+      -2
+    ],
+    "Northward passage": [
+      2,
+      -26
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "hancock-and-fox",
+    "flamborough-head",
+    "trumbull-watt",
+    "battle-capes",
+    "delaware-bay",
+    "hague",
+    "alliance-havana"
+  ],
+  "orderOfBattle": {
+    "fleetAt": "Vessels in the final action, after separation from the convoy",
+    "sides": [
+      {
+        "name": "Continental convoy",
+        "label": "Continental Navy and civilian shipping",
+        "commanders": [
+          "James Nicholson"
+        ],
+        "vessels": 1,
+        "units": [
+          {
+            "id": "tru",
+            "name": "Trumbull · Capt. James Nicholson",
+            "short": "Trumbull",
+            "kind": "Continental frigate",
+            "commanders": [
+              "James Nicholson"
+            ],
+            "note": "The captain and his officers remained with a small part of the crew in the final action. The number refusing duty is uncertain. Reports blame the shortage of willing, experienced sailors.",
+            "at": [
+              -31,
+              1
+            ],
+            "icon": "ship",
+            "location": "East of Delaware Capes",
+            "roster": [
+              {
+                "name": "Richard Dale",
+                "role": "First lieutenant, wounded and captured"
+              },
+              {
+                "name": "Second wounded lieutenant",
+                "role": "Paullin reports two wounded lieutenants, other name unverified"
+              }
+            ]
+          },
+          {
+            "id": "pri",
+            "name": "Privateer · Unnamed escort",
+            "short": "Privateer",
+            "kind": "Convoy escort",
+            "note": "One privateer is listed with the frigate and a second, smaller armed merchantman. Both were separated from Trumbull in the storm.",
+            "at": [
+              -17,
+              13
+            ],
+            "icon": "ship",
+            "location": "Southwest of Surrender",
+            "separate": true
+          },
+          {
+            "id": "let",
+            "name": "Letter of marque · Unnamed escort",
+            "short": "Letter of marque",
+            "kind": "Convoy escort",
+            "note": "This escort stayed with the merchant shipping in the reconstruction. Its name and subsequent course have not been established.",
+            "at": [
+              -10,
+              -11
+            ],
+            "icon": "ship",
+            "location": "Northwest of Surrender",
+            "separate": true
+          },
+          {
+            "id": "con",
+            "name": "Merchant convoy · From the Delaware",
+            "short": "Merchant convoy",
+            "kind": "Reported 28 trading vessels",
+            "note": "A collective marker. The mission to deliver dispatches to Havana applied to Nicholson. The individual merchant destinations are unknown.",
+            "at": [
+              -23,
+              -9
+            ],
+            "icon": "ship",
+            "location": "Northeast of Delaware Capes",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "British pursuers",
+        "label": "Royal Navy",
+        "vessels": 2,
+        "units": [
+          {
+            "id": "iri",
+            "name": "Iris · Capt. George Dawson",
+            "short": "Iris",
+            "kind": "Former Continental frigate Hancock",
+            "commanders": [
+              "George Dawson"
+            ],
+            "note": "Taken by Rainbow in July 1777. Paullin identifies George Dawson as her commander at Trumbull’s capture. Iris herself would be taken by the French in September.",
+            "at": [
+              56,
+              -19
+            ],
+            "icon": "ship",
+            "location": "East of Northward passage"
+          },
+          {
+            "id": "mon",
+            "name": "General Monk · Josias Rogers, probable",
+            "short": "General Monk",
+            "kind": "Former American private vessel",
+            "note": "Rogers’s service dates bracket this encounter. The biography does not put him personally on deck here. The sloop was captured in Delaware Bay the following spring.",
+            "at": [
+              48,
+              8
+            ],
+            "icon": "ship",
+            "location": "East of Storm"
+          },
+          {
+            "id": "thi",
+            "name": "Third sail · Identity unknown",
+            "short": "Third sail",
+            "kind": "Sighted with the pursuers",
+            "note": "One of three reported sails. Only two are placed in the final encounter.",
+            "at": [
+              64,
+              22
+            ],
+            "icon": "ship",
+            "location": "East of Storm",
+            "separate": true
+          },
+          {
+            "id": "prz",
+            "name": "Trumbull · In British custody",
+            "short": "Trumbull",
+            "kind": "Captured frigate under tow",
+            "note": "The captured hull went to New York, where its arrival was reported on 11 August. It did not enter active service as a British frigate.",
+            "icon": "ship",
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "8 August",
+      "title": "The convoy clears the capes",
+      "focus": "Delaware Capes",
+      "caption": "Nicholson takes the convoy offshore. Lookouts report three sails to the east. Two British ships come after the merchant group and its escorts.",
+      "why": "Morris has also entrusted Nicholson with letters and flour for Havana. He has very few ships left to carry out the work of the Continental Navy.",
+      "watch": {
+        "tru": "Leads the convoy",
+        "iri": "Begins the pursuit",
+        "mon": "Follows"
+      },
+      "move": {
+        "tru": [
+          -3,
+          0
+        ],
+        "pri": [
+          1,
+          17
+        ],
+        "let": [
+          4,
+          -13
+        ],
+        "con": [
+          -10,
+          8
+        ],
+        "iri": [
+          34,
+          -8
+        ],
+        "mon": [
+          42,
+          5
+        ],
+        "thi": [
+          54,
+          19
+        ]
+      },
+      "locations": {
+        "tru": "Surrender",
+        "pri": "Southwest of Storm",
+        "let": "South of Northward passage",
+        "con": "Southwest of Surrender",
+        "iri": "Northeast of Storm",
+        "mon": "East of Storm",
+        "thi": "East of Storm"
+      },
+      "mist": 0.05
+    },
+    {
+      "time": "Evening",
+      "title": "A squall divides the convoy",
+      "focus": "Storm",
+      "caption": "Heavy rain and wind strike the ships. Trumbull loses spars and falls away from the merchants. The other escorts go on while Iris gains on Nicholson.",
+      "why": "The line on the chart shows the ships parting. It cannot establish the eventual destinations of the other vessels or which merchantmen stayed together.",
+      "watch": {
+        "tru": "Cannot keep up",
+        "con": "Moves away",
+        "iri": "Gains on the frigate"
+      },
+      "move": {
+        "tru": [
+          8,
+          11
+        ],
+        "pri": [
+          24,
+          39
+        ],
+        "iri": [
+          21,
+          0
+        ],
+        "mon": [
+          40,
+          12
+        ],
+        "thi": [
+          60,
+          27
+        ]
+      },
+      "paths": {
+        "con": [
+          [
+            0,
+            -10,
+            8
+          ],
+          [
+            0.47,
+            -1,
+            25
+          ],
+          [
+            0.93,
+            13,
+            33
+          ]
+        ],
+        "let": [
+          [
+            0,
+            4,
+            -13
+          ],
+          [
+            0.47,
+            20,
+            9
+          ],
+          [
+            0.93,
+            29,
+            27
+          ]
+        ]
+      },
+      "locations": {
+        "tru": "Storm",
+        "pri": "Southeast of Storm",
+        "iri": "Northeast of Storm",
+        "mon": "East of Storm",
+        "thi": "East of Storm",
+        "con": "South of Storm",
+        "let": "Southeast of Storm"
+      },
+      "mist": 0.26
+    },
+    {
+      "time": "Night",
+      "title": "Two former American ships close",
+      "focus": "Isolated frigate",
+      "caption": "Dawson brings Iris alongside. Many of Trumbull’s crew do not answer the call to duty. Nicholson, Richard Dale and a smaller group remain on deck. General Monk is still approaching.",
+      "why": "Paullin describes two wounded lieutenants. Dale’s biography records his return to British captivity. Neither report establishes precisely how many of the crew refused to serve.",
+      "watch": {
+        "iri": "Draws alongside",
+        "tru": "Loses the help of much of the crew"
+      },
+      "exit": [
+        "con",
+        "pri",
+        "let",
+        "thi"
+      ],
+      "move": {
+        "tru": [
+          -2,
+          8
+        ],
+        "iri": [
+          10,
+          4
+        ],
+        "mon": [
+          28,
+          16
+        ]
+      },
+      "locations": {
+        "tru": "West of Isolated frigate",
+        "iri": "Isolated frigate",
+        "mon": "East of Storm"
+      },
+      "mist": 0.22
+    },
+    {
+      "time": "Later",
+      "title": "Nicholson gives up Trumbull",
+      "focus": "Surrender",
+      "caption": "General Monk comes up. After more than an hour of resistance, Nicholson surrenders. The first of the thirteen American frigates lost to the Royal Navy has taken the last of the group.",
+      "why": "The dates matter. A report from New York on 11 August already describes the captured frigate arriving. This rules out a 28 August surrender unless the letter itself has been misdated.",
+      "watch": {
+        "mon": "Joins the encounter",
+        "tru": "Surrenders to Iris"
+      },
+      "move": {
+        "tru": [
+          -12,
+          -3
+        ],
+        "iri": [
+          0,
+          -10
+        ],
+        "mon": [
+          7,
+          8
+        ]
+      },
+      "locations": {
+        "tru": "West of Surrender",
+        "iri": "Northeast of Surrender",
+        "mon": "Storm"
+      },
+      "mist": 0.15
+    },
+    {
+      "time": "By 11 Aug",
+      "title": "A tow toward New York",
+      "focus": "Northward passage",
+      "caption": "Iris tows the former Continental frigate to New York. The surviving officers and sailors become prisoners. The damaged Trumbull does not return to active service.",
+      "why": "This ends the service of the original thirteen frigates. Other Continental ships, including Alliance and Deane, remain at sea. General Monk will change hands again in April 1782.",
+      "watch": {
+        "prz": "Under tow",
+        "iri": "Takes the prize north"
+      },
+      "exit": [
+        "tru"
+      ],
+      "paths": {
+        "prz": [
+          [
+            0,
+            -12,
+            -3
+          ],
+          [
+            0.93,
+            -2,
+            -20
+          ]
+        ]
+      },
+      "move": {
+        "iri": [
+          9,
+          -31
+        ],
+        "mon": [
+          23,
+          -13
+        ]
+      },
+      "locations": {
+        "iri": "Northeast of Northward passage",
+        "mon": "Southeast of Northward passage",
+        "prz": "Southwest of Northward passage"
+      },
+      "mist": 0.03
+    }
+  ]
+}

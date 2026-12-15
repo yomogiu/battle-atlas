@@ -1,0 +1,479 @@
+{
+  "version": 2,
+  "id": "st-ouen",
+  "name": "St Ouen’s Bay · The first attempt on Jersey",
+  "campaign": "American Revolution",
+  "start": "1779-05-01",
+  "theater": "European waters",
+  "date": "1–2 May 1779",
+  "place": "St Ouen’s Bay, Jersey, Channel Islands",
+  "overview": [
+    "In 1778 the British prepared to send Seaforth’s Highlanders to India. The fall of Pondicherry changed their orders. Five companies went to Jersey and five to Guernsey. In May 1779 the five on Jersey hurried to the west coast when a French expedition appeared in St Ouen’s Bay.",
+    "The British naval response reached beyond the island. Ships bound for North America interrupted their voyage to investigate the alarm."
+  ],
+  "review": "Cannon confirms five companies and credits Major Humberston. Check his exact role alongside Lieutenant Governor Corbet. The five large vessels, the fate of one landing boat and the numbers drowned or captured depend on the article’s account of Corbet’s letter. Verify Rullecourt’s assignment, the ships with Ford and the length of the delay to Arbuthnot’s convoy.",
+  "accuracy": "Only Jersey and the adjacent water are shown. Torbay, Guernsey and the convoy lie outside this view. The last scene combines the message and subsequent arrival of the relief squadron. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Richard Cannon · Historical Record of the Seventy-Second Regiment",
+      "https://www.gutenberg.org/ebooks/66993",
+      "See the 1778–79 record under the original number 78. Division between the islands, five companies at St Ouen’s Bay and Humberston’s promotion and role."
+    ],
+    [
+      "Alexander Mackenzie · History of the Mackenzies",
+      "https://www.gutenberg.org/ebooks/3652",
+      "Section on Colonel Thomas Frederick Mackenzie-Humberston. His part on Jersey and his departure for the 100th in 1780, before the second attack."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "End of 1779 campaign narrative. The attack on the Channel Islands was repulsed before Hardy’s fleet sailed."
+    ],
+    [
+      "Wikipedia · Invasion of Jersey (1779)",
+      "https://en.wikipedia.org/wiki/Invasion_of_Jersey_(1779)",
+      "Summarizes Corbet’s report, the alarm on 1 May, an unsuccessful attempt to put men ashore and the diversion of Arbuthnot on 2 May."
+    ],
+    [
+      "Wikipedia · Karl Heinrich von Nassau-Siegen",
+      "https://en.wikipedia.org/wiki/Karl_Heinrich_von_Nassau-Siegen",
+      "Names the prince in the unsuccessful 1779 expedition."
+    ],
+    [
+      "Wikipedia · HMS Unicorn",
+      "https://en.wikipedia.org/wiki/HMS_Unicorn_(1776)",
+      "John Ford and earlier service against Raleigh. The ship article gives no Jersey itinerary."
+    ],
+    [
+      "Wikipedia · Mariot Arbuthnot",
+      "https://en.wikipedia.org/wiki/Mariot_Arbuthnot",
+      "Vice admiral from March 1779. His North American command and later role at Charleston."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17790501,
+    "woods": [
+      [
+        16,
+        -9,
+        9,
+        9,
+        11
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -10,
+          -6
+        ],
+        [
+          6,
+          -10
+        ],
+        [
+          25,
+          10
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        21,
+        7,
+        2
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        24,
+        -1,
+        37,
+        29
+      ]
+    ]
+  },
+  "places": {
+    "St Ouen’s Bay": [
+      -15,
+      -1
+    ],
+    "West shore": [
+      -10,
+      1
+    ],
+    "Beach": [
+      -10,
+      0
+    ],
+    "Western approaches": [
+      -39,
+      -19
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "pondicherry",
+    "raleigh",
+    "armada-1779",
+    "great-siege-gibraltar",
+    "charleston",
+    "jersey",
+    "cuddalore-siege"
+  ],
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Jersey garrison and relief",
+        "label": "Jersey garrison and relief",
+        "commanders": [
+          "Moses Corbet"
+        ],
+        "units": [
+          {
+            "id": "cor",
+            "name": "Corbet · Island command",
+            "short": "Corbet",
+            "kind": "Lieutenant governor",
+            "note": "Major Moses Corbet reported the approach to the island. His location here represents the seat of government. His own route on the day is uncertain.",
+            "at": [
+              26,
+              10
+            ],
+            "rows": 1,
+            "columns": 1,
+            "location": "East of West shore",
+            "icon": "officer"
+          },
+          {
+            "id": "sea",
+            "name": "Humberston · Seaforth’s",
+            "short": "Humberston",
+            "kind": "78th Foot, five companies",
+            "commanders": [
+              "Thomas Frederick Mackenzie Humberston"
+            ],
+            "note": "Major Thomas Frederick Mackenzie Humberston had become second major in March. Cannon singles him out for his efforts here. The regiment later became the 72nd.",
+            "at": [
+              9,
+              -14
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "Northeast of Beach",
+            "roster": [
+              {
+                "name": "Thomas Frederick Mackenzie Humberston",
+                "role": "Second major since 22 March"
+              },
+              {
+                "name": "Five companies",
+                "role": "Jersey contingent of the 78th, later 72nd Foot"
+              }
+            ]
+          },
+          {
+            "id": "mil",
+            "name": "Jersey · Militia",
+            "short": "Jersey",
+            "kind": "Island companies",
+            "note": "The militia turned out alongside the Highlanders. The individual companies and their order of arrival are uncertain.",
+            "at": [
+              -1,
+              6
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "Southeast of West shore",
+            "roster": [
+              {
+                "name": "Le Sire du Parcq",
+                "role": "Rector of St Ouen, associated with the defence of the bay"
+              }
+            ]
+          },
+          {
+            "id": "uni",
+            "name": "Unicorn · Ford",
+            "short": "Unicorn",
+            "kind": "Royal Navy",
+            "note": "The invasion account credits Captain Ford with attending to the situation before the arrival of the relief squadron. His precise movements off the island need checking.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "John Ford",
+                "role": "Captain of Unicorn"
+              }
+            ]
+          },
+          {
+            "id": "arb",
+            "name": "Arbuthnot · Relief",
+            "short": "Arbuthnot",
+            "kind": "Royal Navy",
+            "commanders": [
+              "Mariot Arbuthnot"
+            ],
+            "note": "Admiral Mariot Arbuthnot, also Marriot, was taking a convoy out of the Channel to North America. He turned aside when a vessel from the island brought news of the attack.",
+            "icon": "ship"
+          }
+        ]
+      },
+      {
+        "name": "French expedition",
+        "label": "French expedition",
+        "commanders": [
+          "Prince of Nassau-Siegen"
+        ],
+        "units": [
+          {
+            "id": "nas",
+            "name": "Nassau · Large vessels",
+            "short": "Nassau",
+            "kind": "French expedition",
+            "commanders": [
+              "Prince of Nassau-Siegen"
+            ],
+            "note": "The Prince of Nassau-Siegen led the expedition. Corbet’s account reports five large vessels with many smaller ones. The ships remain grouped pending identification.",
+            "at": [
+              -51,
+              -13
+            ],
+            "icon": "ship",
+            "location": "Southwest of Western approaches",
+            "roster": [
+              {
+                "name": "Prince of Nassau-Siegen",
+                "role": "Expedition commander"
+              },
+              {
+                "name": "Philippe de Rullecourt",
+                "role": "Listed in the invasion summary, assignment uncertain"
+              }
+            ]
+          },
+          {
+            "id": "tra",
+            "name": "Transports · Crossing",
+            "short": "Transports",
+            "kind": "Transports",
+            "note": "Most of the transports remained offshore. Accounts of the falling tide and how many vessels tried to land deserve comparison with French journals.",
+            "at": [
+              -58,
+              6
+            ],
+            "icon": "ship",
+            "location": "Southwest of Western approaches"
+          },
+          {
+            "id": "boa",
+            "name": "Boats · St Ouen’s Bay",
+            "short": "Boats",
+            "kind": "Small craft",
+            "note": "A reported twenty men reached land and surrendered after one of the craft was lost. The article gives two possible causes of the loss.",
+            "icon": "boat"
+          },
+          {
+            "id": "lan",
+            "name": "Survivors · On the beach",
+            "short": "Survivors",
+            "kind": "Landing party",
+            "note": "The men who made it ashore are represented together. Their original units are not identified.",
+            "people": 20,
+            "estimate": true,
+            "rows": 2,
+            "columns": 2
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Early 1 May",
+      "title": "Sails to the west",
+      "focus": "St Ouen’s Bay",
+      "caption": "Island lookouts report five large vessels and a great many boats. The French come in from the west. The five companies of Seaforth’s on Jersey head for the coast.",
+      "why": "The island had only half the 78th. The other five companies stayed on Guernsey. Cannon traces this division back to a change of orders after the capture of Pondicherry.",
+      "watch": {
+        "nas": "Approaches from the west",
+        "sea": "March to the bay",
+        "mil": "Join the Highlanders"
+      },
+      "move": {
+        "nas": [
+          -38,
+          -8
+        ],
+        "tra": [
+          -43,
+          9
+        ],
+        "sea": [
+          -2,
+          -10
+        ],
+        "mil": [
+          -5,
+          1
+        ]
+      },
+      "locations": {
+        "nas": "South of Western approaches",
+        "tra": "South of Western approaches",
+        "sea": "Northeast of Beach",
+        "mil": "West shore"
+      }
+    },
+    {
+      "time": "1 May",
+      "title": "The march across the sand",
+      "focus": "West shore",
+      "caption": "The Highlanders and militia reach the beach. Most of the French transports stay off the coast as the tide falls. Small craft come closer.",
+      "why": "Corbet’s account and the regimental history agree on the hurried movement along the beach. Cannon identifies Major Humberston, an officer promoted only weeks before the landing.",
+      "watch": {
+        "sea": "Five companies",
+        "boa": "Near the beach",
+        "tra": "Remain offshore"
+      },
+      "move": {
+        "sea": [
+          -10,
+          -5
+        ],
+        "mil": [
+          -9,
+          5
+        ],
+        "nas": [
+          -32,
+          -6
+        ],
+        "tra": [
+          -38,
+          12
+        ]
+      },
+      "paths": {
+        "boa": [
+          [
+            0,
+            -30,
+            3
+          ],
+          [
+            0.93,
+            -20,
+            0
+          ]
+        ]
+      },
+      "locations": {
+        "sea": "Beach",
+        "mil": "West shore",
+        "nas": "Southeast of Western approaches",
+        "tra": "Southwest of St Ouen’s Bay",
+        "boa": "St Ouen’s Bay"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "One boat is lost",
+      "focus": "Beach",
+      "caption": "One of the French craft is lost close to the shore. About twenty survivors surrender. The other boats draw off and the expedition leaves the bay.",
+      "why": "The invasion narrative records two versions of what happened to the boat. The regimental history describes the French withdrawal without supplying a count of the men lost.",
+      "watch": {
+        "lan": "Prisoners on shore",
+        "nas": "Withdraws"
+      },
+      "exit": [
+        "boa"
+      ],
+      "enter": {
+        "lan": [
+          -11,
+          0
+        ]
+      },
+      "move": {
+        "nas": [
+          -49,
+          -10
+        ],
+        "tra": [
+          -54,
+          14
+        ]
+      },
+      "locations": {
+        "nas": "Southwest of Western approaches",
+        "tra": "Southwest of Western approaches",
+        "lan": "Beach"
+      }
+    },
+    {
+      "time": "2 May",
+      "title": "A convoy changes course",
+      "focus": "Western approaches",
+      "caption": "A vessel from Jersey reaches Vice Admiral Arbuthnot on his way to North America. He sends his convoy toward Torbay and turns aside. He finds that Captain Ford of Unicorn already has the situation in hand.",
+      "why": "The relief ships arrive after the landing attempt has failed. The interruption ties a local alarm in the Channel Islands to the schedule of a reinforcement convoy crossing the Atlantic.",
+      "watch": {
+        "arb": "Responds to news",
+        "uni": "Already off the island"
+      },
+      "exit": [
+        "lan",
+        "nas",
+        "tra"
+      ],
+      "enter": {
+        "uni": [
+          -25,
+          -15
+        ]
+      },
+      "paths": {
+        "arb": [
+          [
+            0,
+            -55,
+            -30
+          ],
+          [
+            0.93,
+            -37,
+            -20
+          ]
+        ]
+      },
+      "move": {
+        "sea": [
+          1,
+          -11
+        ],
+        "mil": [
+          6,
+          3
+        ]
+      },
+      "locations": {
+        "sea": "Northeast of Beach",
+        "mil": "East of West shore",
+        "uni": "East of Western approaches",
+        "arb": "Western approaches"
+      }
+    }
+  ]
+}

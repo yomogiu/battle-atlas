@@ -1,7 +1,12 @@
-// Node entry point. Only static, local engine code runs in this context.
-// Packs are passed as JSON strings, never interpolated as source code.
-const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
-const read=name=>fs.readFileSync(path.join(__dirname,'dist',name),'utf8');
-const scripts=['js/engine.js','js/art.js','battles/valmy.js','js/actors.js','js/field.js','js/battle-kit.js','js/action.js'];
-const core=vm.runInNewContext(scripts.map(read).join('\n;\n')+'\n;({ ...BattleKit, shadowMap, renderMap, camera, positionAt, drawActors, drawBattle, drawRoutes })',{URL,TextEncoder});
-module.exports=core;
+// Compatibility entry point for Node consumers. The engine itself is pure
+// ESM and accepts any explicit set of trusted campaign presets.
+const engine = require('./src/engine/index.js');
+const { legacyHeadcount } = require('./src/engine/legacy.js');
+const { loadExtensions, extensionFiles, readManifests } = require('./scripts/catalog.js');
+module.exports = {
+  ...engine,
+  headcount(entry) {
+    return engine.headcount(entry) ?? engine.headcount(legacyHeadcount(entry.strength) ?? {});
+  },
+  compile: engine.createCompiler(loadExtensions(extensionFiles(readManifests()))),
+};

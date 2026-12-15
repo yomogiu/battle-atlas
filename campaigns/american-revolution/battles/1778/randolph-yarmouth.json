@@ -1,0 +1,350 @@
+{
+  "version": 2,
+  "id": "randolph-yarmouth",
+  "name": "Randolph and Yarmouth",
+  "campaign": "American Revolution",
+  "start": "1778-03-07",
+  "theater": "Caribbean",
+  "date": "7 March 1778",
+  "place": "East of Barbados",
+  "overview": [
+    "Nicholas Biddle, who had commanded Andrew Doria off Block Island, now sailed in Randolph with four vessels furnished by South Carolina. An expedition intended to reopen Charleston’s trade became a Caribbean cruise when the squadron found no British ships outside the harbor.",
+    "A large stranger appeared east of Barbados. Two ships stayed behind while the others continued. Within a short time Biddle’s frigate had vanished. Four men survived on wreckage until Yarmouth found them five days later."
+  ],
+  "review": "Paullin’s South Carolina chapter prints 1779 for the departure. Abbot puts the five vessels together in early 1778, consistent with the loss on 7 March. Check the departure day, the captured tender and General Moultrie’s involvement. Compare Abbot’s four days before rescue with the 12 March date. The cause of the explosion remains uncertain.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "South Carolina Navy chapter, the five captains, state marines, four men rescued and the separate voyages after Randolph’s loss. The year of departure is problematic."
+    ],
+    [
+      "Wikipedia · Battle off Barbados",
+      "https://en.wikipedia.org/wiki/Battle_off_Barbados",
+      "Compare the March 7 action, Vincent’s command, the two American ships in contact and the rescue date with the squadron narrative."
+    ],
+    [
+      "Wikipedia · USS Randolph (1776)",
+      "https://en.wikipedia.org/wiki/USS_Randolph_(1776)",
+      "February departure, South Carolina companions, loss and survivor count."
+    ],
+    [
+      "Wikipedia · HMS Yarmouth (1745)",
+      "https://en.wikipedia.org/wiki/HMS_Yarmouth_(1745)",
+      "British ship’s history, encounter date and the participation of General Moultrie."
+    ],
+    [
+      "Willis J. Abbot · The Naval History of the United States, I",
+      "https://www.gutenberg.org/ebooks/22305",
+      "Nicholas Biddle chapter. The 1778 cruise of Randolph with General Moultrie, Polly, Notre Dame and Fair American, the four surviving men and the pursuit. His four-day rescue interval differs from the dates shown here."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17780307,
+    "sea": true,
+    "islands": [
+      [
+        -63,
+        -6,
+        9,
+        17
+      ]
+    ]
+  },
+  "places": {
+    "East of Barbados": [
+      -9,
+      0
+    ],
+    "Meeting point": [
+      14,
+      -3
+    ],
+    "Loss of Randolph": [
+      11,
+      -6
+    ],
+    "Rescue area": [
+      0,
+      -10
+    ]
+  },
+  "related": [
+    "block-island",
+    "nassau-1778",
+    "ranger-drake"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Vessels in the encounter, excluding the departing group",
+    "sides": [
+      {
+        "name": "Nicholas Biddle’s American squadron",
+        "label": "American",
+        "commanders": [
+          "Nicholas Biddle"
+        ],
+        "vessels": 2,
+        "units": [
+          {
+            "id": "ran",
+            "name": "Randolph · Nicholas Biddle",
+            "short": "Randolph",
+            "kind": "Continental frigate",
+            "commanders": [
+              "Nicholas Biddle"
+            ],
+            "note": "Captain Biddle held temporary command of the expedition. Captain Joseph Ioor and South Carolina marines were aboard his flagship.",
+            "at": [
+              -10,
+              -6
+            ],
+            "icon": "ship",
+            "location": "North of East of Barbados"
+          },
+          {
+            "id": "mou",
+            "name": "General Moultrie · Captain Sullivan",
+            "short": "General Moultrie",
+            "kind": "South Carolina service",
+            "commanders": [
+              "Sullivan"
+            ],
+            "note": "This vessel remained with Randolph when most of the squadron went on, then escaped after the loss of the frigate.",
+            "at": [
+              4,
+              6
+            ],
+            "icon": "ship",
+            "location": "Southwest of Meeting point"
+          },
+          {
+            "id": "sca",
+            "name": "State vessels · Remainder of the squadron",
+            "short": "State vessels",
+            "kind": "South Carolina service",
+            "note": "Paullin distinguishes Notre Dame from three privateers temporarily in public service. He lists the captains by surname.",
+            "at": [
+              -27,
+              14
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Notre Dame · Hall",
+                "role": "South Carolina service",
+                "offset": [
+                  -8,
+                  0
+                ]
+              },
+              {
+                "name": "Polly · Anthony",
+                "role": "South Carolina service",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Fair American · Morgan",
+                "role": "South Carolina service",
+                "offset": [
+                  8,
+                  0
+                ]
+              }
+            ],
+            "location": "Southwest of East of Barbados",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Nicholas Vincent’s ship",
+        "label": "Royal Navy",
+        "commanders": [
+          "Nicholas Vincent"
+        ],
+        "vessels": 1,
+        "units": [
+          {
+            "id": "yar",
+            "name": "Yarmouth · Nicholas Vincent",
+            "short": "Yarmouth",
+            "kind": "Royal Navy ship of the line",
+            "commanders": [
+              "Nicholas Vincent"
+            ],
+            "note": "HMS Yarmouth met the South Carolina expedition alone. Vincent’s crew rescued the four known survivors on March 12.",
+            "at": [
+              54,
+              -29
+            ],
+            "icon": "ship",
+            "location": "Northeast of Meeting point"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "About 5 pm",
+      "title": "A sail to the east",
+      "focus": "East of Barbados",
+      "caption": "The American squadron sights an unfamiliar ship. Biddle lets the other vessels go on while he remains with General Moultrie.",
+      "why": "The expedition included five named ships, but only Randolph and General Moultrie stayed to meet the stranger.",
+      "watch": {
+        "ran": "Waits with Moultrie",
+        "sca": "Continues on"
+      },
+      "move": {
+        "yar": [
+          34,
+          -20
+        ],
+        "ran": [
+          1,
+          -6
+        ],
+        "mou": [
+          6,
+          9
+        ],
+        "sca": [
+          -33,
+          26
+        ]
+      },
+      "locations": {
+        "yar": "Northeast of Meeting point",
+        "ran": "Rescue area",
+        "mou": "Southwest of Meeting point",
+        "sca": "Southwest of East of Barbados"
+      }
+    },
+    {
+      "time": "About 9 pm",
+      "title": "The ships meet in darkness",
+      "focus": "Meeting point",
+      "caption": "The stranger is HMS Yarmouth, commanded by Nicholas Vincent. Biddle is wounded early in the encounter.",
+      "why": "Conflicting reports make it hard to reconstruct the movements of General Moultrie. Her presence alongside Randolph is better supported than her exact station.",
+      "watch": {
+        "yar": "Closes with Randolph",
+        "mou": "Stays nearby"
+      },
+      "move": {
+        "ran": [
+          10,
+          -5
+        ],
+        "yar": [
+          18,
+          -10
+        ],
+        "mou": [
+          13,
+          7
+        ],
+        "sca": [
+          -42,
+          36
+        ]
+      },
+      "locations": {
+        "ran": "Loss of Randolph",
+        "yar": "Northeast of Meeting point",
+        "mou": "South of Meeting point",
+        "sca": "Southwest of East of Barbados"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The frigate disappears",
+      "focus": "Loss of Randolph",
+      "caption": "An explosion destroys Randolph. Biddle and almost the entire crew are lost. Yarmouth is damaged and fails to catch the ships scattering in the dark.",
+      "why": "Two of the surviving vessels eventually return toward Charleston. Notre Dame and Polly continue cruising in the Caribbean.",
+      "watch": {
+        "mou": "Escapes the encounter",
+        "yar": "Breaks off"
+      },
+      "exit": [
+        "ran",
+        "sca"
+      ],
+      "paths": {
+        "mou": [
+          [
+            0,
+            13,
+            7
+          ],
+          [
+            0.47,
+            -11,
+            14
+          ],
+          [
+            0.93,
+            -31,
+            21
+          ]
+        ]
+      },
+      "move": {
+        "yar": [
+          4,
+          2
+        ]
+      },
+      "locations": {
+        "yar": "Southwest of Loss of Randolph",
+        "mou": "Southwest of East of Barbados"
+      }
+    },
+    {
+      "time": "12 Mar",
+      "title": "Four men on wreckage",
+      "focus": "Rescue area",
+      "caption": "Five days later Yarmouth comes upon four survivors still clinging to wreckage. The British crew takes them aboard.",
+      "why": "A rescue report supplies evidence that the commander’s own ship could never bring home. The exact rescue point remains uncertain.",
+      "watch": {
+        "yar": "Picks up four men"
+      },
+      "paths": {
+        "yar": [
+          [
+            0,
+            4,
+            2
+          ],
+          [
+            0.47,
+            18,
+            0
+          ],
+          [
+            0.93,
+            0,
+            -10
+          ]
+        ]
+      },
+      "locations": {
+        "yar": "Rescue area"
+      }
+    }
+  ]
+}

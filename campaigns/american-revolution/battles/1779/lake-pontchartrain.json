@@ -1,0 +1,345 @@
+{
+  "version": 2,
+  "id": "lake-pontchartrain",
+  "name": "Lake Pontchartrain · The capture of West Florida",
+  "campaign": "American Revolution",
+  "start": "1779-09-10",
+  "theater": "Gulf Coast",
+  "date": "10 September 1779",
+  "place": "Lake Pontchartrain, LA",
+  "overview": [
+    "While Gálvez marched upriver, another contest was taking place on the lake north of New Orleans. Oliver Pollock, Congress’s commercial agent, had put William Pickles in command of Morris, formerly Rebecca. The August hurricane wrecked her and eleven crewmen drowned.",
+    "Gálvez lent Pollock a schooner. Pickles took the replacement out with a mixed crew of Americans and Spaniards. The British patrol vessel West Florida, under Lieutenant John Payne, had already lost touch with a boat sent to the British post at Manchac."
+  ],
+  "review": "Confirm the name of the replacement schooner. Some accounts call her Morris, others the tender of Morris. Paullin distinguishes the wreck and the loan. The British complement appears as 15 or about 30. Check Payne’s losses and the different dates for a later north-shore capitulation. Do not assign the 58 in Pollock’s January orders to the September action.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Chapter X, pp. 308–311. The original Morris, the replacement from Gálvez, the capture on 10 September, subsequent cruise and orders to support the Mobile campaign."
+    ],
+    [
+      "Wikipedia · Battle of Lake Pontchartrain",
+      "https://en.wikipedia.org/wiki/Battle_of_Lake_Pontchartrain",
+      "The article identifies Payne and Rousseau, 57 aboard the schooner and competing British counts. It uses the name Morris for two different hulls in the course of the account."
+    ],
+    [
+      "Journal of the American Revolution · The Americans Who Reached Mobile Too Late",
+      "https://allthingsliberty.com/2026/11/the-americans-who-reached-mobile-too-late/",
+      "The Spanish report on Pickles, the loss of Rebecca and Pollock’s later directions to West Florida."
+    ],
+    [
+      "Wikipedia · Capture of Fort Bute",
+      "https://en.wikipedia.org/wiki/Capture_of_Fort_Bute",
+      "The simultaneous expedition up the Mississippi and the loss of the British post."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17790910,
+    "sea": true,
+    "islands": [
+      [
+        -46,
+        -63,
+        67,
+        30
+      ],
+      [
+        32,
+        -64,
+        65,
+        37
+      ],
+      [
+        4,
+        67,
+        81,
+        33
+      ],
+      [
+        -90,
+        9,
+        29,
+        71
+      ],
+      [
+        93,
+        10,
+        32,
+        45
+      ]
+    ]
+  },
+  "places": {
+    "South shore": [
+      13,
+      31
+    ],
+    "Lake Pontchartrain": [
+      -5,
+      1
+    ],
+    "Encounter": [
+      -6,
+      3
+    ],
+    "Return toward New Orleans": [
+      11,
+      29
+    ]
+  },
+  "related": [
+    "fort-bute",
+    "baton-rouge"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "strengthAt": "Reported crews on 10 September, using the lower British estimate",
+    "fleetAt": "Vessels at the encounter",
+    "sides": [
+      {
+        "name": "New Orleans schooner",
+        "label": "American and Spanish",
+        "commanders": [
+          "William Pickles"
+        ],
+        "people": 57,
+        "estimate": true,
+        "vessels": 1,
+        "units": [
+          {
+            "id": "pic",
+            "name": "Pickles · Loaned schooner",
+            "short": "Pickles",
+            "kind": "Continental commission",
+            "commanders": [
+              "William Pickles"
+            ],
+            "note": "Captain William Pickles commanded a vessel supplied by Gálvez after Morris was lost. Pollock held authority from Congress. The mixed crew served together under Pickles.",
+            "at": [
+              18,
+              28
+            ],
+            "icon": "ship",
+            "location": "South shore",
+            "roster": [
+              {
+                "name": "William Pickles",
+                "role": "Captain, Continental Navy"
+              },
+              {
+                "name": "Peter George Rousseau",
+                "role": "Lieutenant and second in command"
+              },
+              {
+                "name": "Oliver Pollock",
+                "role": "Congressional agent ashore in New Orleans"
+              }
+            ]
+          },
+          {
+            "id": "pri",
+            "name": "West Florida · Captured vessel",
+            "short": "West Florida",
+            "kind": "Prize under American control",
+            "note": "The same ship that began the encounter under Payne. Pickles brought her back to New Orleans. Pollock later gave him command of West Florida for the expedition to Mobile.",
+            "icon": "ship"
+          }
+        ]
+      },
+      {
+        "name": "Lake patrol",
+        "label": "British",
+        "commanders": [
+          "John Payne"
+        ],
+        "people": 15,
+        "estimate": true,
+        "vessels": 1,
+        "units": [
+          {
+            "id": "pay",
+            "name": "West Florida · British patrol",
+            "short": "West Florida",
+            "kind": "Royal Navy sloop",
+            "note": "Lieutenant John Payne had replaced George Burdon early in 1779. A boat sent toward Manchac in August did not return. The low crew figure follows the British count cited in the article. Other estimates are nearly twice as high.",
+            "at": [
+              -43,
+              -12
+            ],
+            "icon": "ship",
+            "location": "West of Encounter",
+            "roster": [
+              {
+                "name": "John Payne",
+                "role": "Royal Navy lieutenant, wounded during the action"
+              },
+              {
+                "name": "George Burdon",
+                "role": "Former commander, replaced before the action"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Early Sept",
+      "title": "A different vessel",
+      "focus": "South shore",
+      "caption": "A borrowed schooner leaves the New Orleans side of the lake with Pickles and his new crew. West Florida is already on patrol. She has heard nothing from the boat sent to Manchac.",
+      "why": "The August hurricane affected operations on land and water. While the Spanish column proceeds on foot, a vessel from the governor allows Pollock to put an American officer back on the lake.",
+      "watch": {
+        "pic": "Enters the lake",
+        "pay": "Continues the patrol"
+      },
+      "move": {
+        "pic": [
+          9,
+          20
+        ],
+        "pay": [
+          -36,
+          -6
+        ]
+      },
+      "locations": {
+        "pic": "North of Return toward New Orleans",
+        "pay": "West of Encounter"
+      },
+      "camera": [
+        -5,
+        4,
+        1,
+        0,
+        0.92,
+        1.2
+      ]
+    },
+    {
+      "time": "10 Sept",
+      "title": "Two vessels meet",
+      "focus": "Lake Pontchartrain",
+      "caption": "Payne sights the schooner and hails her. The article places the encounter at close quarters. Lieutenant Peter George Rousseau is second in command under Pickles.",
+      "why": "Neither crew has left a course that can be plotted with confidence. The evidence places both vessels on the lake that day and identifies the opposing commanders.",
+      "watch": {
+        "pic": "Closes with West Florida",
+        "pay": "Hails the schooner"
+      },
+      "move": {
+        "pic": [
+          1,
+          9
+        ],
+        "pay": [
+          -14,
+          -1
+        ]
+      },
+      "locations": {
+        "pic": "Southeast of Encounter",
+        "pay": "Northwest of Encounter"
+      },
+      "camera": [
+        -5,
+        4,
+        1,
+        0,
+        0.92,
+        1.56
+      ]
+    },
+    {
+      "time": "The action",
+      "title": "Payne falls",
+      "focus": "Encounter",
+      "caption": "The crews fight at close quarters. Payne is mortally wounded. After a sharp struggle the British surrender West Florida. Pickles now has two vessels to bring back.",
+      "why": "The losses in Paullin’s account and the article are difficult to compare. Some reports count men killed, others combine killed and wounded. The loss of the patrol vessel is certain.",
+      "watch": {
+        "pay": "British vessel taken",
+        "pic": "Takes possession"
+      },
+      "move": {
+        "pic": [
+          -2,
+          5
+        ],
+        "pay": [
+          -9,
+          3
+        ]
+      },
+      "locations": {
+        "pic": "Encounter",
+        "pay": "Encounter"
+      },
+      "camera": [
+        -5,
+        4,
+        1,
+        0,
+        0.92,
+        2.05
+      ]
+    },
+    {
+      "time": "Afterward",
+      "title": "A change of command",
+      "focus": "Return toward New Orleans",
+      "caption": "Pickles takes West Florida to New Orleans. Pollock sends her back on patrol later in the year. In January 1780 he orders Pickles to cooperate with Gálvez at Mobile before sailing on to Philadelphia.",
+      "why": "The new marker tracks ownership of the same sloop. Her next assignment connects this small lake action with a much larger campaign in the Gulf. The flotilla at Mobile would include another group of Americans who arrived too late for the siege.",
+      "watch": {
+        "pri": "Now a prize",
+        "pic": "Returns south"
+      },
+      "exit": [
+        "pay"
+      ],
+      "paths": {
+        "pri": [
+          [
+            0,
+            -9,
+            3
+          ],
+          [
+            0.93,
+            3,
+            24
+          ]
+        ]
+      },
+      "move": {
+        "pic": [
+          13,
+          25
+        ]
+      },
+      "locations": {
+        "pic": "Return toward New Orleans",
+        "pri": "Northwest of Return toward New Orleans"
+      },
+      "camera": [
+        -5,
+        4,
+        1,
+        0,
+        0.92,
+        1.44
+      ]
+    }
+  ]
+}

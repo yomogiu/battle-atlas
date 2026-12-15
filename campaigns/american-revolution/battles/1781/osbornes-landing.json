@@ -1,0 +1,607 @@
+{
+  "version": 2,
+  "id": "osbornes-landing",
+  "name": "Osborne’s · The Virginia fleet on the James",
+  "campaign": "American Revolution",
+  "start": "1781-04-27",
+  "theater": "Virginia",
+  "date": "27 April 1781",
+  "place": "Osborne’s Landing, VA",
+  "overview": [
+    "After Petersburg, William Phillips went to Chesterfield Court House while Benedict Arnold took a separate column to Osborne’s on the south bank of the James. Across from him lay Virginia vessels gathered for a projected operation with the French against Portsmouth.",
+    "A return cited by Charles Paullin counted just 78 men on seven state vessels on 26 April, against an intended complement of 520. That return concerned only part of the shipping. The concentration on the James also included vessels loaded with tobacco and provisions."
+  ],
+  "review": "The Virginia commodore is unnamed in these accounts. Do not infer a name from Maxwell’s return. Paullin and the article agree on the three principal ships and twelve captures, but differ on some ship ratings and who destroyed the rest. The British claim no losses. American casualties are unrecorded in the narrative, despite a firmer line in the summary.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "The Virginia navy in 1781, notes 535–536. Cites Maxwell’s April return and Arnold’s dispatch of 12 May. Lists the three principal vessels, overall composition and twelve captures."
+    ],
+    [
+      "John Marshall · The Life of George Washington, III",
+      "https://www.gutenberg.org/ebooks/18593",
+      "Phillips at Petersburg and Arnold at Osbornes. Checks the bank held by militia, the escape and the separate route through Chesterfield."
+    ],
+    [
+      "Wikipedia · Action at Osborne's",
+      "https://en.wikipedia.org/wiki/Action_at_Osborne%27s",
+      "Names the British regiments and detachments, describes Tempest’s movement, and gives the breakdown of the twelve captures. Individual officers below the command level still need independent checks."
+    ],
+    [
+      "Journal of the American Revolution · The Revolutionary Battle of Petersburg",
+      "https://allthingsliberty.com/2023/06/the-revolutionary-battle-of-petersburg/",
+      "Aftermath of the battle. Checks the split on 27 April and the attack on Virginia shipping."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810427,
+    "woods": [
+      [
+        -10,
+        -35,
+        30,
+        8,
+        32
+      ],
+      [
+        49,
+        28,
+        22,
+        15,
+        27
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          142.7,
+          148.4
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          -45,
+          22
+        ],
+        [
+          -148.6,
+          -7
+        ]
+      ],
+      [
+        3,
+        [
+          45.2,
+          148.8
+        ],
+        [
+          -14,
+          37
+        ],
+        [
+          -44,
+          29
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        20,
+        [
+          -135,
+          -40
+        ],
+        [
+          -64,
+          -8
+        ],
+        [
+          -22,
+          -3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          54,
+          6
+        ],
+        [
+          138,
+          40
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        4,
+        20,
+        1
+      ],
+      [
+        -53,
+        20,
+        1
+      ]
+    ]
+  },
+  "places": {
+    "Road from Petersburg": [
+      25,
+      32
+    ],
+    "Osborne’s Landing": [
+      3,
+      15
+    ],
+    "The anchorage": [
+      -14,
+      -2
+    ],
+    "North shore": [
+      1,
+      -19
+    ]
+  },
+  "related": [
+    "petersburg",
+    "point-of-fork"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Virginia State Navy and militia",
+        "label": "Virginia",
+        "units": [
+          {
+            "id": "tem",
+            "name": "Tempest · Virginia ship",
+            "short": "Tempest",
+            "kind": "State navy",
+            "note": "Tempest was one of three principal vessels named by both accounts. She swung out of position and her crew took to boats. The commander of the whole flotilla is not securely identified.",
+            "at": [
+              -19,
+              -3
+            ],
+            "icon": "ship",
+            "location": "The anchorage"
+          },
+          {
+            "id": "ren",
+            "name": "Renown · Virginia vessel",
+            "short": "Renown",
+            "kind": "State service",
+            "note": "Renown appears beside Tempest and Jefferson in both lists. The accounts do not provide a reliable order at anchor or a secure identification of her commanding officer.",
+            "at": [
+              0,
+              -1
+            ],
+            "icon": "ship",
+            "location": "East of The anchorage"
+          },
+          {
+            "id": "jef",
+            "name": "Jefferson · Virginia vessel",
+            "short": "Jefferson",
+            "kind": "State service",
+            "note": "Jefferson took part in the brief engagement. The name here refers to the ship.",
+            "at": [
+              17,
+              1
+            ],
+            "icon": "ship",
+            "location": "Northeast of Osborne’s Landing"
+          },
+          {
+            "id": "oth",
+            "name": "Shipping · Other craft present",
+            "short": "Shipping",
+            "kind": "State and merchant vessels",
+            "note": "Paullin lists six ships, eight brigs, five sloops, two schooners and smaller craft for the whole gathering, including the named vessels. These markers stand for the remainder. They do not add another fleet.",
+            "at": [
+              -39,
+              -5
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Other ships and brigs",
+                "role": "Cargo and state service",
+                "offset": [
+                  -8,
+                  0
+                ]
+              },
+              {
+                "name": "Sloops and schooners",
+                "role": "Mixed shipping",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Small craft",
+                "role": "Count uncertain",
+                "offset": [
+                  8,
+                  0
+                ]
+              }
+            ],
+            "location": "West of The anchorage"
+          },
+          {
+            "id": "mil",
+            "name": "North bank · Virginia militia",
+            "short": "North bank",
+            "kind": "Virginia militia",
+            "note": "Paullin puts two or three hundred militia opposite Arnold. Marshall also places militia on this bank but gives no comparable figure.",
+            "at": [
+              -7,
+              -24
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Northwest of North shore"
+          },
+          {
+            "id": "cre",
+            "name": "Escaping crews · North shore",
+            "short": "Escaping crews",
+            "kind": "Seamen",
+            "note": "When the ships were lost, many sailors made for the bank occupied by the militia. These men came from the fleet and are already included there.",
+            "rows": 3,
+            "columns": 4
+          }
+        ]
+      },
+      {
+        "name": "Detached column",
+        "label": "British, German and Provincial",
+        "commanders": [
+          "Benedict Arnold"
+        ],
+        "units": [
+          {
+            "id": "arn",
+            "name": "Arnold · South bank",
+            "short": "Arnold",
+            "kind": "British command",
+            "commanders": [
+              "Benedict Arnold"
+            ],
+            "note": "Brigadier General Benedict Arnold took the column to Osborne’s. Lieutenant Rogers and an officer called Captain Page appear in the online account. Check the latter against Fage at Petersburg.",
+            "at": [
+              46,
+              32
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "East of Road from Petersburg"
+          },
+          {
+            "id": "reg",
+            "name": "76th and 80th · Main body",
+            "short": "76th and 80th",
+            "kind": "British regulars",
+            "note": "The same two regiments appear in the better supported accounts of the Petersburg battle two days earlier. The number actually detached here is unclear.",
+            "at": [
+              34,
+              35
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "76th Foot",
+                "role": "MacDonald’s Highlanders",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "80th Foot",
+                "role": "Edinburgh",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "location": "East of Road from Petersburg"
+          },
+          {
+            "id": "det",
+            "name": "Mixed detachments · River party",
+            "short": "Mixed detachments",
+            "kind": "German and Provincial troops",
+            "note": "The account divides the jägers and Queen’s Rangers between Arnold and Phillips. Arnold’s own corps is also named.",
+            "at": [
+              26,
+              25
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Jägers",
+                "role": "Lieutenant Spencer reported",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "Queen’s Rangers",
+                "role": "Detached party",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "American Legion",
+                "role": "Arnold’s corps",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "North of Road from Petersburg"
+          },
+          {
+            "id": "phi",
+            "name": "Phillips · Chesterfield column",
+            "short": "Phillips",
+            "kind": "Separate British force",
+            "commanders": [
+              "William Phillips"
+            ],
+            "note": "Major General William Phillips marched against the recruit depot at Chesterfield Court House before rejoining Arnold near Warwick. His column was not in the river engagement.",
+            "at": [
+              -12,
+              38
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "British light infantry",
+                "role": "With Phillips",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "Jägers",
+                "role": "Remaining detachment",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Queen’s Rangers horse",
+                "role": "Partial detachment",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "Southwest of Osborne’s Landing",
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "Two columns after Petersburg",
+      "focus": "Road from Petersburg",
+      "caption": "Phillips and Arnold separate after the crossing of the Appomattox. Phillips goes toward Chesterfield Court House. Arnold approaches the James. Militia hold the bank opposite the landing.",
+      "why": "Phillips’s route lies inland. Arnold’s force reaches Virginia’s ships before any French squadron is present to cooperate with them.",
+      "watch": {
+        "phi": "Heads for the depot",
+        "arn": "Approaches the landing"
+      },
+      "move": {
+        "phi": [
+          -36,
+          34
+        ],
+        "arn": [
+          23,
+          23
+        ],
+        "reg": [
+          13,
+          32
+        ],
+        "det": [
+          5,
+          21
+        ]
+      },
+      "locations": {
+        "phi": "Southwest of The anchorage",
+        "arn": "North of Road from Petersburg",
+        "reg": "West of Road from Petersburg",
+        "det": "South of Osborne’s Landing"
+      }
+    },
+    {
+      "time": "27 April",
+      "title": "A demand from the south bank",
+      "focus": "Osborne’s Landing",
+      "caption": "Arnold’s men appear along the river. A message goes to the commander of the Virginia vessels, who declines to surrender. The militia on the opposite shore join the engagement.",
+      "why": "Tempest, Renown and Jefferson are named in both accounts. The arrangement of ships across this reach is illustrative. The record of the exchange gives no name for the commodore.",
+      "watch": {
+        "tem": "At anchor with the fleet",
+        "arn": "Receives the reply"
+      },
+      "move": {
+        "arn": [
+          5,
+          17
+        ],
+        "det": [
+          -16,
+          14
+        ],
+        "reg": [
+          15,
+          23
+        ],
+        "mil": [
+          -13,
+          -20
+        ],
+        "phi": [
+          -48,
+          29
+        ]
+      },
+      "locations": {
+        "arn": "Osborne’s Landing",
+        "det": "South of The anchorage",
+        "reg": "Northwest of Road from Petersburg",
+        "mil": "West of North shore",
+        "phi": "Southwest of The anchorage"
+      }
+    },
+    {
+      "time": "During fight",
+      "title": "Tempest swings away",
+      "focus": "The anchorage",
+      "caption": "Tempest swings from her position. Men take to the boats. With the crews leaving and some ships burning or sinking, the Virginia line breaks up.",
+      "why": "The movement shows loss of position. The final fate of each named vessel is less clear than the fleet’s aggregate loss. The British are operating from the bank.",
+      "watch": {
+        "tem": "Crew abandons ship",
+        "mil": "Covers the escaping sailors"
+      },
+      "move": {
+        "tem": [
+          -12,
+          3
+        ],
+        "ren": [
+          4,
+          1
+        ],
+        "jef": [
+          22,
+          3
+        ],
+        "oth": [
+          -46,
+          -5
+        ],
+        "det": [
+          -19,
+          12
+        ],
+        "reg": [
+          11,
+          18
+        ]
+      },
+      "locations": {
+        "tem": "The anchorage",
+        "ren": "North of Osborne’s Landing",
+        "jef": "Northeast of Osborne’s Landing",
+        "oth": "West of The anchorage",
+        "det": "South of The anchorage",
+        "reg": "East of Osborne’s Landing"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "No organized fleet remains",
+      "focus": "North shore",
+      "caption": "Sailors land on the north side and disperse with the militia. Arnold’s force takes twelve vessels. The rest are lost. The British columns reunite near Warwick before reaching Manchester opposite Richmond.",
+      "why": "The twelve prizes comprise two ships, three brigs, two schooners and five sloops in the online account. They are part of the original fleet. Vessel icons leave the chart when crewed resistance ends.",
+      "watch": {
+        "cre": "Disperses with the militia",
+        "phi": "Rejoins Arnold"
+      },
+      "exit": [
+        "tem",
+        "oth",
+        "ren",
+        "jef"
+      ],
+      "paths": {
+        "cre": [
+          [
+            0,
+            -11,
+            -17
+          ],
+          [
+            0.93,
+            -25,
+            -29
+          ]
+        ]
+      },
+      "move": {
+        "mil": [
+          -5,
+          -36
+        ],
+        "arn": [
+          -28,
+          21
+        ],
+        "det": [
+          -46,
+          16
+        ],
+        "reg": [
+          -31,
+          32
+        ],
+        "phi": [
+          -48,
+          23
+        ]
+      },
+      "locations": {
+        "mil": "North of North shore",
+        "arn": "Southwest of The anchorage",
+        "det": "Southwest of The anchorage",
+        "reg": "Southwest of Osborne’s Landing",
+        "phi": "Southwest of The anchorage",
+        "cre": "West of North shore"
+      }
+    }
+  ]
+}

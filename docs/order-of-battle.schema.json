@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Battle Atlas order of battle, version 2",
+  "description": "Apply to the orderOfBattle property of a study or roster report. The compiler also checks references, unique unit IDs and non-overlapping totals.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sides"],
+  "properties": {
+    "strengthAt": { "$ref": "#/$defs/text", "maxLength": 90 },
+    "fleetAt": { "$ref": "#/$defs/text", "maxLength": 90 },
+    "sides": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/side" }
+    }
+  },
+  "if": { "required": ["fleetAt"] },
+  "then": { "properties": { "sides": { "items": { "required": ["vessels"] } } } },
+  "else": { "properties": { "sides": { "items": { "not": { "required": ["vessels"] } } } } },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "maxLength": 800,
+      "pattern": "\\S",
+      "not": { "pattern": "[<\\u0000]" }
+    },
+    "shortText": { "$ref": "#/$defs/text", "maxLength": 100 },
+    "point": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number", "minimum": -150, "maximum": 150 }
+    },
+    "force": {
+      "type": "object",
+      "required": ["name"],
+      "dependentRequired": { "estimate": ["people"] },
+      "properties": {
+        "name": { "$ref": "#/$defs/text", "maxLength": 80 },
+        "people": { "type": "integer", "minimum": 1, "maximum": 99999999 },
+        "estimate": { "type": "boolean" },
+        "commanders": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 25,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/shortText" }
+        },
+        "commandNote": { "$ref": "#/$defs/text", "maxLength": 320 }
+      }
+    },
+    "side": {
+      "$ref": "#/$defs/force",
+      "unevaluatedProperties": false,
+      "required": ["units"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text", "maxLength": 60 },
+        "label": { "$ref": "#/$defs/text", "maxLength": 60 },
+        "flag": { "enum": ["blue", "red", "france", "eagle", "paris", "king", "guards", "none"] },
+        "vessels": { "type": "integer", "minimum": 1, "maximum": 99999 },
+        "units": { "type": "array", "minItems": 1, "maxItems": 50, "items": { "$ref": "#/$defs/unit" } }
+      }
+    },
+    "unit": {
+      "$ref": "#/$defs/force",
+      "unevaluatedProperties": false,
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]{0,47}$", "not": { "enum": ["constructor"] } },
+        "short": { "$ref": "#/$defs/shortText" },
+        "kind": { "$ref": "#/$defs/shortText" },
+        "note": { "$ref": "#/$defs/text" },
+        "strengthNote": { "$ref": "#/$defs/shortText" },
+        "separate": { "type": "boolean" },
+        "at": { "oneOf": [{ "$ref": "#/$defs/text", "maxLength": 70 }, { "$ref": "#/$defs/point" }] },
+        "location": { "$ref": "#/$defs/shortText" },
+        "label": { "$ref": "#/$defs/shortText" },
+        "icon": {
+          "enum": ["citizen", "swiss", "guard", "prussian", "veteran", "officer", "rider", "ship", "boat"]
+        },
+        "columns": { "type": "integer", "minimum": 1, "maximum": 20 },
+        "rows": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "lift": { "type": "number", "minimum": 0, "maximum": 22 },
+        "children": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 18,
+          "items": { "$ref": "#/$defs/mapped" }
+        },
+        "roster": { "type": "array", "minItems": 1, "maxItems": 100, "items": { "$ref": "#/$defs/entry" } }
+      },
+      "if": { "required": ["icon"], "properties": { "icon": { "enum": ["ship", "boat"] } } },
+      "then": { "properties": { "rows": { "const": 1 }, "columns": { "const": 1 } } }
+    },
+    "mapped": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "role", "offset"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text", "maxLength": 80 },
+        "role": { "$ref": "#/$defs/text", "maxLength": 90 },
+        "offset": { "$ref": "#/$defs/point" }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "role"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text", "maxLength": 90 },
+        "role": { "$ref": "#/$defs/text", "maxLength": 120 }
+      }
+    }
+  }
+}

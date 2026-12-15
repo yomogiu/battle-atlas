@@ -1,0 +1,389 @@
+{
+  "version": 2,
+  "id": "machias",
+  "name": "Machias",
+  "campaign": "American Revolution",
+  "start": "1775-06-11",
+  "theater": "New England",
+  "date": "11–12 June 1775",
+  "place": "Machias Bay, Maine",
+  "overview": [
+    "In June 1775 Machias, then part of Massachusetts, badly needed food. Merchant Ichabod Jones offered provisions if he could take lumber back to British-held Boston. Admiral Samuel Graves had provided an escort from the Royal Navy.",
+    "A vote allowed the trade to go forward. Jones sold only to those who had voted in favor. Opponents moved to take the two merchant vessels, Unity and Polly. A dispute about the boycott was about to become a chase down the Machias River."
+  ],
+  "review": "The local committee estimated 40 and 20 pursuers. Wikipedia gives 55 in its table but about 30 on Unity in its narrative. It also calls both pursuers sloops in the table, while both contemporary accounts mention a schooner. Check the individual names and timing of Foster’s arrival. Paullin calls Moore a lieutenant, the Journal and Wikipedia a midshipman.",
+  "accuracy": "The chart follows the two pursuers and the escort. Polly remained behind and is outside the comparison. The shore confrontation and the grounding near the wharf are described in the text. Positions in the bay are schematic. The return shows the same schooner under new control.",
+  "sources": [
+    [
+      "Journal of the American Revolution · The Village of Machias",
+      "https://allthingsliberty.com/2015/07/the-village-of-machias-confronts-the-royal-navy-june-1775/",
+      "The Journal reproduces the committee’s June 14 account. It supports two local commands and Moore’s fatal wound. Vessel names follow Wikipedia."
+    ],
+    [
+      "Wikipedia · Battle of Machias",
+      "https://en.wikipedia.org/wiki/Battle_of_Machias",
+      "The two merchant vessels, the pursuers’ names, officers from Preston and the article’s account of Getchell, the O’Brien brothers and Stillingfleet. Its summary differs from both its text and the committee’s figures."
+    ],
+    [
+      "C. O. Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Massachusetts Navy chapter. The June seizure and the later, separate entry of Machias Liberty and Diligent into state service. The author uses a different rank for Moore."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17750611,
+    "sea": true,
+    "islands": [
+      [
+        -75,
+        34,
+        55,
+        40
+      ],
+      [
+        26,
+        -55,
+        54,
+        43
+      ],
+      [
+        80,
+        -24,
+        34,
+        24
+      ],
+      [
+        -18,
+        43,
+        10,
+        5
+      ]
+    ]
+  },
+  "places": {
+    "Machias River": [
+      -25,
+      -9
+    ],
+    "Machias Bay": [
+      12,
+      11
+    ],
+    "Outer bay": [
+      41,
+      24
+    ]
+  },
+  "related": [
+    "fairhaven",
+    "chelsea-creek",
+    "gloucester-harbor",
+    "fort-frederick",
+    "hannah",
+    "nassau",
+    "fort-cumberland",
+    "saint-john-river",
+    "machias-1777",
+    "penobscot-expedition"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Two vessels in pursuit and the single British escort on 12 June",
+    "sides": [
+      {
+        "name": "Machias volunteers",
+        "label": "Machias",
+        "commanders": [
+          "Jeremiah O’Brien",
+          "Benjamin Foster"
+        ],
+        "vessels": 2,
+        "units": [
+          {
+            "id": "unity",
+            "name": "Unity · Jeremiah O’Brien",
+            "short": "Unity",
+            "kind": "Seized merchant sloop",
+            "commanders": [
+              "Jeremiah O’Brien"
+            ],
+            "note": "The volunteers elected Jeremiah O’Brien to lead the larger pursuing party aboard Unity, one of Jones’s two sloops. The estimate comes from the committee’s report. The individual names below follow the article’s account.",
+            "people": 40,
+            "estimate": true,
+            "at": [
+              -39,
+              -28
+            ],
+            "icon": "ship",
+            "location": "Northwest of Machias River",
+            "roster": [
+              {
+                "name": "Jeremiah O’Brien",
+                "role": "Elected captain"
+              },
+              {
+                "name": "John O’Brien",
+                "role": "Volunteer · brother of Jeremiah"
+              },
+              {
+                "name": "Joseph Getchell",
+                "role": "Volunteer · at the boarding"
+              }
+            ]
+          },
+          {
+            "id": "foster",
+            "name": "Falmouth Packet · Benjamin Foster",
+            "short": "Falmouth Packet",
+            "kind": "Local schooner",
+            "commanders": [
+              "Benjamin Foster"
+            ],
+            "note": "Benjamin Foster organized the first attempt to seize the officers. The committee credits him with the smaller command. It does not supply the vessel’s name, which follows Wikipedia.",
+            "people": 20,
+            "estimate": true,
+            "at": [
+              -53,
+              -19
+            ],
+            "icon": "ship",
+            "location": "West of Machias River"
+          },
+          {
+            "id": "prize",
+            "icon": "ship",
+            "name": "Margaretta · Captured escort",
+            "short": "Prize",
+            "kind": "British schooner under local control",
+            "note": "The captured schooner returned to Machias. Its change of hands does not add a third pursuer.",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Royal Navy escort",
+        "label": "British",
+        "commanders": [
+          "James Moore"
+        ],
+        "vessels": 1,
+        "units": [
+          {
+            "id": "moore",
+            "name": "Margaretta · James Moore",
+            "short": "Margaretta",
+            "kind": "Armed schooner",
+            "commanders": [
+              "James Moore"
+            ],
+            "note": "Admiral Graves sent Midshipman James Moore from his flagship Preston to command the escort. Nathaniel Godfrey, a pilot compelled to serve aboard Margaretta, described the chase from the British deck.",
+            "at": [
+              -24,
+              -8
+            ],
+            "icon": "ship",
+            "location": "Machias River",
+            "roster": [
+              {
+                "name": "James Moore",
+                "role": "Midshipman · mortally wounded"
+              },
+              {
+                "name": "Richard Stillingfleet",
+                "role": "Midshipman · reported to have surrendered the vessel"
+              },
+              {
+                "name": "Nathaniel Godfrey",
+                "role": "Pilot · eyewitness"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "11 June",
+      "title": "The escort leaves town",
+      "focus": "Machias River",
+      "caption": "Benjamin Foster plans to detain the officers ashore on Sunday. They escape. Residents seize Jones’s merchantmen while Moore tries to protect them. One of the traders runs aground near the wharf.",
+      "why": "Pilot Nathaniel Godfrey describes a failed first attempt to take Margaretta in boats and canoes. The schooner can still leave the river.",
+      "watch": {
+        "moore": "Leave the town",
+        "unity": "Take a trading sloop"
+      },
+      "move": {
+        "moore": [
+          -9,
+          1
+        ],
+        "unity": [
+          -30,
+          -22
+        ]
+      },
+      "locations": {
+        "moore": "Southeast of Machias River",
+        "unity": "North of Machias River"
+      }
+    },
+    {
+      "time": "12 June",
+      "title": "Two parties follow",
+      "focus": "Machias Bay",
+      "caption": "At daybreak Margaretta makes for open water. O’Brien takes Jones’s sloop Unity. Foster commands a smaller schooner. Both follow the escort into the bay.",
+      "why": "Committee chairman James Lyons and Godfrey agree that two vessels came after Moore. Their accounts survive on opposite sides of the encounter.",
+      "watch": {
+        "unity": "Close with the schooner",
+        "foster": "Follow into the bay"
+      },
+      "move": {
+        "moore": [
+          29,
+          18
+        ],
+        "unity": [
+          13,
+          8
+        ]
+      },
+      "paths": {
+        "foster": [
+          [
+            0,
+            -53,
+            -19
+          ],
+          [
+            0.47,
+            -19,
+            -4
+          ],
+          [
+            0.93,
+            1,
+            15
+          ]
+        ]
+      },
+      "locations": {
+        "moore": "Northwest of Outer bay",
+        "unity": "Machias Bay",
+        "foster": "West of Machias Bay"
+      }
+    },
+    {
+      "time": "12 June",
+      "title": "The escort is taken",
+      "focus": "Outer bay",
+      "caption": "Unity overtakes Margaretta. Foster’s vessel closes from behind. The pursuers come alongside, Moore is mortally wounded and the schooner surrenders.",
+      "why": "Lyons puts the encounter at the harbor entrance and says it lasted more than an hour. Godfrey remembers the return upriver as a triumph for the victors.",
+      "watch": {
+        "unity": "Board the escort",
+        "moore": "Surrender the vessel"
+      },
+      "move": {
+        "moore": [
+          46,
+          24
+        ],
+        "unity": [
+          35,
+          23
+        ],
+        "foster": [
+          47,
+          34
+        ]
+      },
+      "locations": {
+        "moore": "Outer bay",
+        "unity": "West of Outer bay",
+        "foster": "Southeast of Outer bay"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "Back to Machias",
+      "focus": "Machias Bay",
+      "caption": "The victors bring the captured vessel back upriver. Moore dies the following morning. With supplies short and a British response expected, the community asks Massachusetts for help.",
+      "why": "These were locally gathered crews. In August Massachusetts would take Machias Liberty and Diligent into its own service. Congress had yet to create the Continental Navy.",
+      "watch": {
+        "prize": "Return under new control",
+        "unity": "Sail back to Machias"
+      },
+      "exit": [
+        "moore"
+      ],
+      "paths": {
+        "prize": [
+          [
+            0,
+            46,
+            24
+          ],
+          [
+            0.55,
+            17,
+            12
+          ],
+          [
+            0.93,
+            -16,
+            -4
+          ]
+        ],
+        "unity": [
+          [
+            0,
+            35,
+            23
+          ],
+          [
+            0.56,
+            8,
+            3
+          ],
+          [
+            0.95,
+            -26,
+            -13
+          ]
+        ],
+        "foster": [
+          [
+            0,
+            47,
+            34
+          ],
+          [
+            0.52,
+            16,
+            22
+          ],
+          [
+            0.95,
+            -6,
+            6
+          ]
+        ]
+      },
+      "locations": {
+        "prize": "Machias River",
+        "unity": "Machias River",
+        "foster": "Head of Machias Bay"
+      }
+    }
+  ]
+}

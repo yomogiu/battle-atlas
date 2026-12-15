@@ -1,0 +1,643 @@
+{
+  "version": 2,
+  "id": "norfolk",
+  "name": "The burning of Norfolk",
+  "campaign": "American Revolution",
+  "start": "1775-12-14",
+  "theater": "Virginia",
+  "date": "14 December 1775 – 6 February 1776",
+  "place": "Norfolk, VA",
+  "overview": [
+    "After Great Bridge, Lord Dunmore gave up Norfolk. Ships in the Elizabeth River became a refuge for Loyalists and their families. Many Black Virginians who had sought freedom with the British now faced hunger and abandonment. Virginia and North Carolina troops entered the town.",
+    "Who destroyed Norfolk depends on which part of the story one follows. British landing parties set the waterfront alight. Some Patriot troops looted and burned property, and Virginia authorities later ordered the remaining buildings destroyed. Residents on both sides lost homes and livelihoods."
+  ],
+  "review": "The Journal article dates Howe’s combined command to 14 December. Lossing has him joining Woodford the following morning. The display follows the Journal and Wikipedia on an afternoon bombardment. Lossing says 4 a.m. and Marshall describes the night. The commission’s valuations and the categories of property counted merit review alongside the house totals.",
+  "accuracy": "Buildings stand for the original street plan throughout the fire. The view covers only the Norfolk bank. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "John Marshall · The Life of George Washington, II",
+      "https://www.gutenberg.org/ebooks/18592",
+      "Norfolk evacuated and burnt. Separates Dunmore’s initial landings from the Virginia authorities’ later decision to destroy the remaining houses."
+    ],
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Norfolk, pp. 536–537. Identifies ships, the landing parties, civilians and Stevens’s role. Its time of day conflicts with the online article."
+    ],
+    [
+      "Wikipedia · Burning of Norfolk",
+      "https://en.wikipedia.org/wiki/Burning_of_Norfolk",
+      "Checks the four ships, Bellew’s demands, the successive burnings and the February demolition. The damage assessment extends beyond the waterfront fire."
+    ],
+    [
+      "Journal of the American Revolution · Norfolk, Virginia, Sacked",
+      "https://allthingsliberty.com/2017/11/norfolk-virginia-sacked-north-carolina-virginia-troops/",
+      "Table 1 gives five American strength entries. Tables 2 and 3 separate British damage, state troops’ actions and the convention’s order. Includes the Otter journal and Bellew’s warning."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17760101,
+    "woods": [
+      [
+        63,
+        -24,
+        16,
+        17,
+        27
+      ],
+      [
+        -50,
+        32,
+        15,
+        27,
+        26
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          8,
+          -14
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          32,
+          6
+        ],
+        [
+          148.4,
+          83.6
+        ]
+      ],
+      [
+        3,
+        [
+          32,
+          -148
+        ],
+        [
+          32,
+          15
+        ],
+        [
+          55.6,
+          148.7
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        30,
+        [
+          -84,
+          -148
+        ],
+        [
+          -38,
+          -45
+        ],
+        [
+          -23,
+          -19
+        ],
+        [
+          -11,
+          9
+        ],
+        [
+          -6,
+          32
+        ],
+        [
+          -24,
+          94
+        ],
+        [
+          -22,
+          137
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        12,
+        -19,
+        3
+      ],
+      [
+        19,
+        -8,
+        3
+      ],
+      [
+        23,
+        3,
+        3
+      ],
+      [
+        20,
+        13,
+        3
+      ],
+      [
+        34,
+        24,
+        2
+      ]
+    ]
+  },
+  "places": {
+    "Norfolk": [
+      25,
+      4
+    ],
+    "Elizabeth River": [
+      -12,
+      -4
+    ],
+    "Wharves": [
+      12,
+      0
+    ],
+    "Town center": [
+      32,
+      -2
+    ],
+    "Road out of Norfolk": [
+      54,
+      17
+    ]
+  },
+  "related": [
+    "great-bridge",
+    "gwynns-island"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "strengthAt": "Combined force on 17 December, before the Christmas reinforcements",
+    "sides": [
+      {
+        "name": "Virginia and North Carolina",
+        "label": "Virginia and North Carolina",
+        "commanders": [
+          "Robert Howe",
+          "William Woodford"
+        ],
+        "people": 1275,
+        "estimate": true,
+        "units": [
+          {
+            "id": "woo",
+            "name": "Woodford · Virginia troops",
+            "short": "Woodford",
+            "kind": "Virginia provincial forces",
+            "commanders": [
+              "William Woodford"
+            ],
+            "note": "Colonel William Woodford led Virginian troops north from Great Bridge. He answered to the more senior Robert Howe once Howe was present.",
+            "at": [
+              41,
+              31
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "2nd Virginia · 350",
+                "role": "William Woodford",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "1st Virginia · 172",
+                "role": "Detachment",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Virginia minute battalion · 165",
+                "role": "Minutemen",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "Southwest of Road out of Norfolk"
+          },
+          {
+            "id": "how",
+            "name": "Howe · North Carolina troops",
+            "short": "Howe",
+            "kind": "Continental command",
+            "commanders": [
+              "Robert Howe"
+            ],
+            "note": "Colonel Robert Howe of the 2nd North Carolina took combined command. The figures below are drawn from the 17 December table, before later reinforcements. Howe refused to supply the vessels and urged the convention to destroy the town.",
+            "at": [
+              58,
+              26
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "Southeast of Road out of Norfolk",
+            "children": [
+              {
+                "name": "2nd North Carolina · 438",
+                "role": "Robert Howe",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "North Carolina volunteers · 150",
+                "role": "Volunteers",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ste",
+            "name": "Stevens · Detached Virginians",
+            "short": "Stevens",
+            "kind": "Waterfront guard",
+            "note": "Lossing credits Stevens with helping turn back the landing parties. He remained in Norfolk until February. The number and exact composition of his party are unclear. The guard drew on the larger Virginia force. A further 180 minutemen arrived on Christmas Day.",
+            "at": [
+              32,
+              37
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southwest of Road out of Norfolk"
+          }
+        ]
+      },
+      {
+        "name": "Elizabeth River",
+        "label": "Royal Navy and Loyalists",
+        "commanders": [
+          "Lord Dunmore"
+        ],
+        "units": [
+          {
+            "id": "dun",
+            "name": "Dunmore · Governor’s vessel",
+            "short": "Dunmore",
+            "kind": "Governor’s flotilla",
+            "commanders": [
+              "John Murray"
+            ],
+            "note": "John Murray, Earl of Dunmore, directed operations from the river. The vessel Dunmore was one of four named in the line off Norfolk.",
+            "at": [
+              -26,
+              -21
+            ],
+            "icon": "ship",
+            "location": "Northwest of Elizabeth River"
+          },
+          {
+            "id": "liv",
+            "name": "Liverpool · Arrival from sea",
+            "short": "Liverpool",
+            "kind": "Royal Navy frigate",
+            "note": "Captain Henry Bellew arrived with a supply vessel in December. He demanded provisions and protested the guard parades ashore.",
+            "icon": "ship"
+          },
+          {
+            "id": "ott",
+            "name": "Otter · Harbor squadron",
+            "short": "Otter",
+            "kind": "Royal Navy sloop",
+            "commanders": [
+              "Matthew Squires"
+            ],
+            "note": "Captain Matthew Squires commanded Otter. The ship’s journal describes shots from shore by 14 December.",
+            "at": [
+              -19,
+              -6
+            ],
+            "icon": "ship",
+            "location": "West of Elizabeth River"
+          },
+          {
+            "id": "kin",
+            "name": "Kingfisher · Harbor squadron",
+            "short": "Kingfisher",
+            "kind": "Royal Navy sloop",
+            "note": "Kingfisher joined the vessels facing the Norfolk waterfront. Lossing groups the two sloops together without assigning positions.",
+            "at": [
+              -15,
+              10
+            ],
+            "icon": "ship",
+            "location": "South of Elizabeth River"
+          },
+          {
+            "id": "lan",
+            "name": "Landing parties · Waterfront",
+            "short": "Landing parties",
+            "kind": "Detached sailors and marines",
+            "note": "Parties came ashore from the ships, some seeking supplies and others setting fires. The two groups show each task. Crew assignments by ship remain uncertain.",
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Sailors",
+                "role": "Landing detachment",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Marines",
+                "role": "Landing detachment",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "14–17 Dec",
+      "title": "An occupied town and a crowded fleet",
+      "focus": "Norfolk",
+      "caption": "Woodford and Howe move into Norfolk. Howe takes overall command. Dunmore and many of the people who fled the town are living aboard ships in the Elizabeth River.",
+      "why": "The 17 December return lists 1,275 men. Woodford’s three Virginia contingents account for 687 and Howe’s North Carolinians for 588. Refugees on the river are not included.",
+      "watch": {
+        "how": "Takes command",
+        "dun": "Remains afloat"
+      },
+      "move": {
+        "woo": [
+          25,
+          11
+        ],
+        "how": [
+          43,
+          0
+        ],
+        "ste": [
+          14,
+          15
+        ],
+        "dun": [
+          -15,
+          -19
+        ],
+        "ott": [
+          -9,
+          -4
+        ],
+        "kin": [
+          -7,
+          13
+        ]
+      },
+      "locations": {
+        "woo": "South of Norfolk",
+        "how": "East of Town center",
+        "ste": "South of Wharves",
+        "dun": "North of Elizabeth River",
+        "ott": "Elizabeth River",
+        "kin": "South of Elizabeth River"
+      }
+    },
+    {
+      "time": "20–31 Dec",
+      "title": "A demand for provisions",
+      "focus": "Elizabeth River",
+      "caption": "Liverpool arrives. Bellew demands supplies and later warns that women and children should leave. About 180 more minutemen join the guard on Christmas Day. Townspeople leave with what they can carry.",
+      "why": "Howe and Woodford have already questioned whether they can hold the town if the ships move around them. The number of people aboard the fleet is much larger than its naval crews.",
+      "watch": {
+        "liv": "Bellew sends demands",
+        "ste": "Maintains a guard"
+      },
+      "paths": {
+        "liv": [
+          [
+            0,
+            -41,
+            -43
+          ],
+          [
+            0.93,
+            -19,
+            -30
+          ]
+        ]
+      },
+      "move": {
+        "dun": [
+          -12,
+          -16
+        ],
+        "ott": [
+          -7,
+          0
+        ],
+        "kin": [
+          -5,
+          16
+        ],
+        "ste": [
+          9,
+          5
+        ],
+        "woo": [
+          27,
+          -6
+        ],
+        "how": [
+          30,
+          15
+        ]
+      },
+      "locations": {
+        "dun": "North of Elizabeth River",
+        "ott": "Southeast of Elizabeth River",
+        "kin": "South of Elizabeth River",
+        "ste": "Wharves",
+        "woo": "Northwest of Town center",
+        "how": "Southeast of Norfolk",
+        "liv": "North of Elizabeth River"
+      }
+    },
+    {
+      "time": "1 January",
+      "title": "Fire on the waterfront",
+      "focus": "Wharves",
+      "caption": "At about 3 p.m. the ships bombard Norfolk. Sailors and marines come ashore. Warehouses burn and the wind carries the flames inland. Patriots resist the landing parties while some begin to loot and burn Loyalist properties.",
+      "why": "The Journal’s account has the bombardment continue into the early hours of 2 January. It separates the British landing and the acts of looting by troops already in the town.",
+      "watch": {
+        "lan": "Parties land",
+        "ste": "Opposes the landings"
+      },
+      "paths": {
+        "lan": [
+          [
+            0,
+            11,
+            -8
+          ],
+          [
+            0.93,
+            18,
+            -4
+          ]
+        ]
+      },
+      "move": {
+        "ste": [
+          14,
+          5
+        ],
+        "woo": [
+          24,
+          -11
+        ],
+        "how": [
+          28,
+          8
+        ]
+      },
+      "locations": {
+        "ste": "Wharves",
+        "woo": "Northwest of Town center",
+        "how": "Norfolk",
+        "lan": "Northeast of Wharves"
+      }
+    },
+    {
+      "time": "2–3 January",
+      "title": "The fires continue ashore",
+      "focus": "Town center",
+      "caption": "The British parties are back aboard. The fires spread and looting continues ashore. Families forced out of the town face winter without shelter.",
+      "why": "Virginia’s 1777 commissioners attributed 19 buildings lost on 1 January to the British and 863 destroyed before 15 January to state troops. The totals cover different periods.",
+      "watch": {
+        "woo": "Moves away from the wharves",
+        "ste": "Remains in town"
+      },
+      "exit": [
+        "lan"
+      ],
+      "move": {
+        "dun": [
+          -26,
+          -18
+        ],
+        "liv": [
+          -32,
+          -34
+        ],
+        "ott": [
+          -17,
+          -3
+        ],
+        "kin": [
+          -15,
+          17
+        ],
+        "woo": [
+          39,
+          -7
+        ],
+        "how": [
+          43,
+          11
+        ],
+        "ste": [
+          23,
+          5
+        ]
+      },
+      "locations": {
+        "dun": "Northwest of Elizabeth River",
+        "liv": "Northwest of Elizabeth River",
+        "ott": "Elizabeth River",
+        "kin": "South of Elizabeth River",
+        "woo": "Northeast of Town center",
+        "how": "Northwest of Road out of Norfolk",
+        "ste": "Norfolk"
+      }
+    },
+    {
+      "time": "By 6 Feb",
+      "title": "The convention’s decision",
+      "focus": "Road out of Norfolk",
+      "caption": "After Howe presses for the remaining buildings to be destroyed, Virginia’s convention approves the plan. Families are removed and the remaining houses are razed. The troops disperse to nearby posts.",
+      "why": "The 1777 inquiry lists 416 more buildings destroyed by order of the convention in February. Dunmore’s fleet remains in Virginia waters for months before moving to Gwynn’s Island in May.",
+      "watch": {
+        "ste": "Leaves the ruins",
+        "how": "Withdraws the garrison"
+      },
+      "move": {
+        "woo": [
+          58,
+          0
+        ],
+        "how": [
+          60,
+          22
+        ],
+        "kin": [
+          -18,
+          25
+        ]
+      },
+      "paths": {
+        "ste": [
+          [
+            0,
+            23,
+            5
+          ],
+          [
+            0.47,
+            43,
+            13
+          ],
+          [
+            0.93,
+            51,
+            31
+          ]
+        ]
+      },
+      "locations": {
+        "woo": "North of Road out of Norfolk",
+        "how": "Southeast of Road out of Norfolk",
+        "kin": "South of Elizabeth River",
+        "ste": "South of Road out of Norfolk"
+      }
+    }
+  ]
+}

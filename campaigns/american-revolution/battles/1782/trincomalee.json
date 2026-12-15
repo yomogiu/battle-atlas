@@ -1,0 +1,882 @@
+{
+  "version": 2,
+  "id": "trincomalee",
+  "name": "Trincomalee · A harbor changes hands",
+  "campaign": "American Revolution",
+  "start": "1782-08-25",
+  "theater": "Indian Ocean",
+  "date": "25 August – 3 September 1782",
+  "place": "Trincomalee, Sri Lanka",
+  "overview": [
+    "The British had captured Trincomalee from the Dutch in January. When Illustre and Saint-Michel reinforced Suffren in August, he crossed from Batticaloa to seize the important east coast anchorage. Edward Hughes was coming from Madras to relieve it.",
+    "Distinguish the capitulation ashore from the encounter offshore on September 3. The approaching change of monsoon added urgency for a fleet with damaged ships and no safe harbor nearby."
+  ],
+  "review": "Mahan and Hannay give August 31 for capitulation. Wikipedia separates the summons on August 30 and occupation on September 1. Mahan and Wikipedia count fourteen French ships of the line. The frigate Consolante also fought in line. Check the British damage claims and the captain assignments for Exeter and Sultan.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIV, August 21–September 17. Reinforcements, capture, special place of Consolante, close French trio and loss of Orient on the return."
+    ],
+    [
+      "Wikipedia · Battle of Trincomalee",
+      "https://en.wikipedia.org/wiki/Battle_of_Trincomalee",
+      "Tables identify the divisions and flag captains. The narrative’s reference to Hero losing masts may confuse it with Héros. Mahan puts the worst mast losses on two French ships."
+    ],
+    [
+      "Wikipedia · HMS Sultan (1775)",
+      "https://en.wikipedia.org/wiki/HMS_Sultan_(1775)",
+      "Ship history gives James Watt where the battle table prints Walt. His replacement date merits checking."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "After Negapatam, reinforcements at Batticaloa, the landing on 25 August, capitulation on the 31st, contact with Hughes on 3 September, loss of Orient and winter quarters at Achin."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17820825,
+    "sea": true,
+    "islands": [
+      [
+        -80,
+        -45,
+        38,
+        41
+      ],
+      [
+        -80,
+        38,
+        32,
+        38
+      ],
+      [
+        -74,
+        1,
+        23,
+        22
+      ]
+    ]
+  },
+  "places": {
+    "Trincomalee": [
+      -38,
+      -7
+    ],
+    "Harbor entrance": [
+      -25,
+      -4
+    ],
+    "Offshore": [
+      14,
+      4
+    ],
+    "The French center": [
+      22,
+      13
+    ]
+  },
+  "related": [
+    "negapatam",
+    "cuddalore"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Ships of the line on September 3, excluding the frigate Consolante",
+    "sides": [
+      {
+        "name": "Suffren with the reinforcements",
+        "label": "French",
+        "commanders": [
+          "Suffren"
+        ],
+        "vessels": 14,
+        "units": [
+          {
+            "id": "van",
+            "name": "Artésien group · Leading division",
+            "short": "Artésien group",
+            "kind": "French van",
+            "note": "Armand de Saint-Félix was now in Artésien. Saint-Michel arrived with Illustre. Orient is shown separately.",
+            "at": [
+              -16,
+              25
+            ],
+            "icon": "ship",
+            "location": "South of Harbor entrance",
+            "children": [
+              {
+                "name": "Artésien",
+                "role": "Armand de Saint-Félix",
+                "offset": [
+                  -8.4,
+                  0
+                ]
+              },
+              {
+                "name": "Sévère",
+                "role": "Lieutenant de Maurville de Langle",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Saint-Michel",
+                "role": "d'Aymar",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Brillant",
+                "role": "Lieutenant de Kersauson",
+                "offset": [
+                  8.4,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ori",
+            "name": "Orient · Christy de La Pallière",
+            "short": "Orient",
+            "kind": "French van",
+            "commanders": [
+              "Christy de La Pallière"
+            ],
+            "note": "Fourth in the published order. Orient survived the encounter only to go aground on the return to port.",
+            "at": [
+              -4,
+              32
+            ],
+            "icon": "ship",
+            "location": "Southwest of The French center"
+          },
+          {
+            "id": "cen",
+            "name": "Petit Annibal group · Central ships",
+            "short": "Petit Annibal group",
+            "kind": "French center",
+            "note": "Three of the central five. Petit Annibal and Sphinx are listed before the flagship, Flamand after Illustre.",
+            "at": [
+              10,
+              24
+            ],
+            "icon": "ship",
+            "location": "Southwest of The French center",
+            "children": [
+              {
+                "name": "Petit Annibal",
+                "role": "Morard de Galles",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Sphinx",
+                "role": "du Chilleau",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Flamand",
+                "role": "Lieutenant Périer de Salvert",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "her",
+            "name": "Héros and Illustre · Suffren’s pair",
+            "short": "Héros and Illustre",
+            "kind": "French flagship group",
+            "note": "Héros and the newly arrived Illustre bore much of the fighting at the center. Both lost masts.",
+            "at": [
+              23,
+              31
+            ],
+            "icon": "ship",
+            "location": "South of The French center",
+            "children": [
+              {
+                "name": "Héros",
+                "role": "Félix d’Hesmivy de Moissac",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Illustre",
+                "role": "Bruyères de Chalabre",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aja",
+            "name": "Ajax · Beaumont le Maître",
+            "short": "Ajax",
+            "kind": "French rear",
+            "commanders": [
+              "Beaumont le Maître"
+            ],
+            "note": "Unlike at Negapatam, Ajax did take part. She moved up from the rear to join the flagship and Illustre.",
+            "at": [
+              38,
+              27
+            ],
+            "icon": "ship",
+            "location": "Southeast of The French center"
+          },
+          {
+            "id": "ven",
+            "name": "Vengeur and Consolante · Outer ships",
+            "short": "Vengeur and Consolante",
+            "kind": "French ship and frigate",
+            "note": "Consolante was a frigate employed in the line. This pair came close to Worcester at the British rear. Vengeur had to withdraw.",
+            "at": [
+              51,
+              33
+            ],
+            "icon": "ship",
+            "location": "Southeast of The French center",
+            "children": [
+              {
+                "name": "Vengeur",
+                "role": "de Cuverville",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Consolante",
+                "role": "Lieutenant Péan de la Villehunault",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rea",
+            "name": "Annibal and Bizarre · Following ships",
+            "short": "Annibal and Bizarre",
+            "kind": "French rear",
+            "note": "The larger Annibal under Tromelin is a different vessel from Petit Annibal in the center.",
+            "at": [
+              59,
+              22
+            ],
+            "icon": "ship",
+            "location": "East of The French center",
+            "children": [
+              {
+                "name": "Annibal",
+                "role": "de Tromelin",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Bizarre",
+                "role": "la Landelle-Roscanvec",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hughes from Madras",
+        "label": "British",
+        "commanders": [
+          "Sir Edward Hughes"
+        ],
+        "vessels": 12,
+        "units": [
+          {
+            "id": "exe",
+            "name": "Exeter and Isis · Leading pair",
+            "short": "Exeter and Isis",
+            "kind": "British van",
+            "note": "Richard King’s Exeter suffered at the head of the British line and eventually had to leave it.",
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Exeter",
+                "role": "King",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Isis",
+                "role": "Lumley",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sce",
+            "name": "Hero group · Toward the middle",
+            "short": "Hero group",
+            "kind": "British ships in line",
+            "note": "Sceptre had joined since July, bringing Hughes up to twelve ships.",
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Hero",
+                "role": "Hawker",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Sceptre",
+                "role": "Graves",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Burford",
+                "role": "Peter Rainier",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sup",
+            "name": "Superb group · Hughes’s flag",
+            "short": "Superb group",
+            "kind": "British center",
+            "commanders": [
+              "Sir Edward Hughes"
+            ],
+            "note": "Vice Admiral Sir Edward Hughes commanded from Superb. Several British ships near the center engaged the small group around Suffren.",
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Sultan",
+                "role": "James Watt · verify date",
+                "offset": [
+                  -8.4,
+                  0
+                ]
+              },
+              {
+                "name": "Superb",
+                "role": "Henry Newcome",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Monarca",
+                "role": "John Gell",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Eagle",
+                "role": "Reddal",
+                "offset": [
+                  8.4,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mon",
+            "name": "Magnanime and Monmouth · After pair",
+            "short": "Magnanime and Monmouth",
+            "kind": "British rear",
+            "note": "James Alms brought Monmouth down to support the last ship in the line.",
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Magnanime",
+                "role": "Mackensie",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Monmouth",
+                "role": "James Alms",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "woo",
+            "name": "Worcester · Captain Hughes",
+            "short": "Worcester",
+            "kind": "British rear",
+            "commanders": [
+              "Hughes"
+            ],
+            "note": "Last in the British order. Worcester lost a topmast as Vengeur and Consolante came up.",
+            "icon": "ship"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "25–31 Aug",
+      "title": "The garrison capitulates",
+      "focus": "Trincomalee",
+      "caption": "Suffren lands troops. After several days the garrison under MacDowall agrees to surrender. French troops occupy the port by September 1.",
+      "why": "The harbor has already changed hands by the time the British relief fleet gets within sight.",
+      "watch": {
+        "her": "Supports the landing",
+        "van": "Moves into the bay"
+      },
+      "move": {
+        "van": [
+          -29,
+          -7
+        ],
+        "ori": [
+          -16,
+          -4
+        ],
+        "cen": [
+          -24,
+          9
+        ],
+        "her": [
+          -8,
+          10
+        ],
+        "aja": [
+          5,
+          5
+        ],
+        "ven": [
+          11,
+          16
+        ],
+        "rea": [
+          24,
+          9
+        ]
+      },
+      "locations": {
+        "van": "Harbor entrance",
+        "ori": "East of Harbor entrance",
+        "cen": "South of Harbor entrance",
+        "her": "Southeast of Harbor entrance",
+        "aja": "West of Offshore",
+        "ven": "West of The French center",
+        "rea": "The French center"
+      }
+    },
+    {
+      "time": "2–3 Sep",
+      "title": "Flags on the shore",
+      "focus": "Harbor entrance",
+      "caption": "Hughes finds the French in possession. He heads east-southeast. Suffren brings his ships out of the harbor and follows him offshore.",
+      "why": "The British line has time to draw together. The French have trouble forming their order while overtaking it.",
+      "watch": {
+        "sup": "Draws away from the port",
+        "her": "Leads the pursuit"
+      },
+      "paths": {
+        "exe": [
+          [
+            0,
+            14,
+            -12
+          ],
+          [
+            0.93,
+            49,
+            4
+          ]
+        ],
+        "sce": [
+          [
+            0,
+            -3,
+            -18
+          ],
+          [
+            0.93,
+            32,
+            -3
+          ]
+        ],
+        "sup": [
+          [
+            0,
+            -16,
+            -24
+          ],
+          [
+            0.93,
+            12,
+            -12
+          ]
+        ],
+        "mon": [
+          [
+            0,
+            -34,
+            -30
+          ],
+          [
+            0.93,
+            -8,
+            -21
+          ]
+        ],
+        "woo": [
+          [
+            0,
+            -39,
+            -35
+          ],
+          [
+            0.93,
+            -22,
+            -27
+          ]
+        ]
+      },
+      "move": {
+        "van": [
+          21,
+          14
+        ],
+        "ori": [
+          10,
+          8
+        ],
+        "cen": [
+          0,
+          17
+        ],
+        "her": [
+          -13,
+          10
+        ],
+        "aja": [
+          -23,
+          5
+        ],
+        "ven": [
+          -30,
+          -7
+        ],
+        "rea": [
+          -18,
+          -10
+        ]
+      },
+      "locations": {
+        "van": "The French center",
+        "ori": "Offshore",
+        "cen": "Southwest of Offshore",
+        "her": "Southeast of Harbor entrance",
+        "aja": "South of Harbor entrance",
+        "ven": "Harbor entrance",
+        "rea": "Northeast of Harbor entrance",
+        "exe": "East of The French center",
+        "sce": "Northeast of The French center",
+        "sup": "North of Offshore",
+        "mon": "Northeast of Harbor entrance",
+        "woo": "North of Harbor entrance"
+      }
+    },
+    {
+      "time": "2–4 pm",
+      "title": "Three ships near the middle",
+      "focus": "Offshore",
+      "caption": "The head of Suffren’s fleet bunches up. Héros and Illustre reach the British center almost alone. Ajax joins them. Vengeur and Consolante meet Worcester farther back.",
+      "why": "The largest French force in this series so far cannot act as one. The advantages of numbers are hard to see at the two flagships.",
+      "watch": {
+        "aja": "Joins Héros and Illustre",
+        "mon": "Supports Worcester"
+      },
+      "move": {
+        "exe": [
+          54,
+          13
+        ],
+        "sce": [
+          40,
+          5
+        ],
+        "sup": [
+          19,
+          -3
+        ],
+        "mon": [
+          0,
+          -11
+        ],
+        "woo": [
+          -14,
+          -17
+        ],
+        "van": [
+          48,
+          32
+        ],
+        "ori": [
+          33,
+          34
+        ],
+        "cen": [
+          24,
+          26
+        ],
+        "her": [
+          14,
+          9
+        ],
+        "aja": [
+          25,
+          13
+        ],
+        "ven": [
+          -16,
+          -4
+        ],
+        "rea": [
+          -8,
+          13
+        ]
+      },
+      "locations": {
+        "exe": "East of The French center",
+        "sce": "Northeast of The French center",
+        "sup": "Northeast of Offshore",
+        "mon": "Northwest of Offshore",
+        "woo": "Northeast of Harbor entrance",
+        "van": "Southeast of The French center",
+        "ori": "Southeast of The French center",
+        "cen": "South of The French center",
+        "her": "Offshore",
+        "aja": "The French center",
+        "ven": "East of Harbor entrance",
+        "rea": "West of Offshore"
+      }
+    },
+    {
+      "time": "5.30 pm",
+      "title": "The wind changes",
+      "focus": "The French center",
+      "caption": "A change of wind brings the leading French ships back across the front of Suffren’s battered center. Exeter has to leave the British line. The light is fading.",
+      "why": "The end of the action leaves the British with a longer journey to safety. The harbor below the fleet flies French colors.",
+      "watch": {
+        "van": "Passes between the fleets",
+        "exe": "Cannot stay in line"
+      },
+      "move": {
+        "exe": [
+          60,
+          -7
+        ],
+        "sce": [
+          43,
+          -10
+        ],
+        "sup": [
+          23,
+          -14
+        ],
+        "mon": [
+          3,
+          -21
+        ],
+        "woo": [
+          -12,
+          -26
+        ],
+        "ori": [
+          32,
+          7
+        ],
+        "cen": [
+          3,
+          6
+        ],
+        "her": [
+          17,
+          19
+        ],
+        "aja": [
+          30,
+          21
+        ],
+        "ven": [
+          -19,
+          8
+        ],
+        "rea": [
+          -5,
+          23
+        ]
+      },
+      "paths": {
+        "van": [
+          [
+            0,
+            48,
+            32
+          ],
+          [
+            0.47,
+            40,
+            14
+          ],
+          [
+            0.93,
+            20,
+            2
+          ]
+        ]
+      },
+      "locations": {
+        "exe": "Northeast of The French center",
+        "sce": "Northeast of The French center",
+        "sup": "Northeast of Offshore",
+        "mon": "Northwest of Offshore",
+        "woo": "Northeast of Harbor entrance",
+        "ori": "Northeast of The French center",
+        "cen": "West of Offshore",
+        "her": "Southwest of The French center",
+        "aja": "Southeast of The French center",
+        "ven": "Southeast of Harbor entrance",
+        "rea": "Southwest of Offshore",
+        "van": "East of Offshore"
+      }
+    },
+    {
+      "time": "7–17 Sep",
+      "title": "Two different passages home",
+      "focus": "Trincomalee",
+      "caption": "Hughes returns to Madras. On the way back into Trincomalee the French lose Orient at the entrance. Suffren remains off the wreck while material is recovered.",
+      "why": "The French have recovered a harbor yet still lack supplies. For the winter Suffren eventually takes his ships east to Aceh in Sumatra.",
+      "watch": {
+        "ori": "Runs ashore at the entrance",
+        "sup": "Returns north"
+      },
+      "move": {
+        "exe": [
+          58,
+          -32
+        ],
+        "sce": [
+          41,
+          -36
+        ],
+        "sup": [
+          20,
+          -35
+        ],
+        "mon": [
+          0,
+          -35
+        ],
+        "woo": [
+          -12,
+          -37
+        ],
+        "van": [
+          -22,
+          -11
+        ],
+        "ori": [
+          -40,
+          -3
+        ],
+        "cen": [
+          -16,
+          2
+        ],
+        "her": [
+          -27,
+          12
+        ],
+        "aja": [
+          -3,
+          14
+        ],
+        "ven": [
+          -43,
+          13
+        ],
+        "rea": [
+          -12,
+          24
+        ]
+      },
+      "locations": {
+        "exe": "Northeast of Offshore",
+        "sce": "Northeast of Offshore",
+        "sup": "North of Offshore",
+        "mon": "Northeast of Harbor entrance",
+        "woo": "North of Harbor entrance",
+        "van": "Northeast of Harbor entrance",
+        "ori": "Trincomalee",
+        "cen": "Southeast of Harbor entrance",
+        "her": "South of Harbor entrance",
+        "aja": "Southwest of Offshore",
+        "ven": "South of Trincomalee",
+        "rea": "Southeast of Harbor entrance"
+      }
+    }
+  ]
+}

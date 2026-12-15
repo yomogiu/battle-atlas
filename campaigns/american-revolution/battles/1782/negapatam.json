@@ -1,0 +1,758 @@
+{
+  "version": 2,
+  "id": "negapatam",
+  "name": "Negapatam · Six ships between the lines",
+  "campaign": "American Revolution",
+  "start": "1782-07-06",
+  "theater": "Indian Ocean",
+  "date": "6 July 1782",
+  "place": "Off Nagapattinam, India",
+  "overview": [
+    "The third meeting of Hughes and Suffren took place off the former Dutch port of Negapatam, now Nagapattinam. The British held the town. Hyder Ali wanted French help in recovering it.",
+    "A squall cost Suffren one of his twelve ships before the battle. A second change in the weather produced an unusual separation. Trace the four British and two French vessels which turned differently from their neighbors."
+  ],
+  "review": "Wikipedia starts the exchange at 9.30 and puts the wind shift near 1. Mahan gives shortly before 11 and 12.30. Hannay credits Cillart’s subordinates with raising Sévère’s flag again. The defense quoted by Mahan attributes the order to resume action to Cillart. Compare the testimony. The April and July tables appear to retain a captain of Superb killed at Sadras.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIV, July 6. Eleven ships apiece after Ajax dropped out. Six isolated ships named, including the account attributed to Cillart."
+    ],
+    [
+      "Wikipedia · Battle of Negapatam (1782)",
+      "https://en.wikipedia.org/wiki/Battle_of_Negapatam_(1782)",
+      "Table includes Ajax but marks the vessel absent from combat. The narrative agrees on the six ships and the survival of Sévère."
+    ],
+    [
+      "Wikipedia · Pierre André de Suffren",
+      "https://en.wikipedia.org/wiki/Pierre_André_de_Suffren",
+      "Hyder Ali’s request, the exchange with James Watt and changes of command following the inquiry."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "July action following Providien. Hannay identifies the shift of wind and Cillart’s suspension. He credits the officers under Cillart with raising Sévère’s colors again."
+    ],
+    [
+      "A. T. Mahan · The Influence of Sea Power upon History, 1660–1783",
+      "https://www.gutenberg.org/ebooks/13529",
+      "The Indian Ocean, discussion of Sévère and note 186. Cillart’s account of the renewal of action differs from Hannay’s. Compare the subsequent removal of three captains."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17820706,
+    "sea": true,
+    "islands": [
+      [
+        -87,
+        4,
+        27,
+        88
+      ]
+    ]
+  },
+  "places": {
+    "Off Negapatam": [
+      -20,
+      4
+    ],
+    "The leading ships": [
+      9,
+      23
+    ],
+    "Separated ships": [
+      10,
+      7
+    ],
+    "Sévère": [
+      9,
+      14
+    ],
+    "North to Cuddalore": [
+      12,
+      -30
+    ]
+  },
+  "related": [
+    "providien",
+    "trincomalee"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Ships in the two lines on July 6, excluding Ajax",
+    "sides": [
+      {
+        "name": "Suffren off the Coromandel Coast",
+        "label": "French",
+        "commanders": [
+          "Suffren"
+        ],
+        "vessels": 11,
+        "units": [
+          {
+            "id": "fle",
+            "name": "Flamand and Annibal · Leading pair",
+            "short": "Flamand and Annibal",
+            "kind": "French van",
+            "note": "These two opened the French line with Sévère following.",
+            "at": [
+              19,
+              20
+            ],
+            "icon": "ship",
+            "location": "East of The leading ships",
+            "children": [
+              {
+                "name": "Flamand",
+                "role": "Cavelier de Cuverville",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Annibal",
+                "role": "Boudin de Tromelin",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sev",
+            "name": "Sévère · Cillart de Villeneuve",
+            "short": "Sévère",
+            "kind": "French third ship",
+            "commanders": [
+              "Cillart de Villeneuve"
+            ],
+            "note": "Cillart had the flag lowered. British and French reports differ over what followed. The British demand for delivery of the ship was unsuccessful.",
+            "at": [
+              13,
+              9
+            ],
+            "icon": "ship",
+            "location": "Separated ships"
+          },
+          {
+            "id": "bri",
+            "name": "Brillant · Armand de Saint-Félix",
+            "short": "Brillant",
+            "kind": "French fourth ship",
+            "commanders": [
+              "Armand de Saint-Félix"
+            ],
+            "note": "Loss of a mast separated Saint-Félix from his original place. He was later given command of Artésien.",
+            "at": [
+              11,
+              -1
+            ],
+            "icon": "ship",
+            "location": "North of Separated ships"
+          },
+          {
+            "id": "her",
+            "name": "Héros group · Suffren’s center",
+            "short": "Héros group",
+            "kind": "French center",
+            "note": "Suffren turned back toward his two exposed vessels. His flagship had Félix d’Hesmivy de Moissac as flag captain.",
+            "at": [
+              6,
+              -12
+            ],
+            "icon": "ship",
+            "location": "South of North to Cuddalore",
+            "children": [
+              {
+                "name": "Héros",
+                "role": "Félix d’Hesmivy de Moissac",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Sphinx",
+                "role": "Chilleau de La Roche",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Petit Annibal",
+                "role": "Morard de Galles",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ori",
+            "name": "Orient group · After ships",
+            "short": "Orient group",
+            "kind": "French rear",
+            "note": "Three ships at the back of the effective line. Petit Annibal immediately ahead of this group had previously been in British service.",
+            "at": [
+              -3,
+              -26
+            ],
+            "icon": "ship",
+            "location": "West of North to Cuddalore",
+            "children": [
+              {
+                "name": "Artésien",
+                "role": "Bidé de Maurville",
+                "offset": [
+                  -8.4,
+                  0
+                ]
+              },
+              {
+                "name": "Vengeur",
+                "role": "Forbin La Barben",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Bizarre",
+                "role": "La Landelle de Roscanvec",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Orient",
+                "role": "Christy de La Pallière",
+                "offset": [
+                  8.4,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aja",
+            "name": "Ajax · Bouvet de Précourt",
+            "short": "Ajax",
+            "kind": "Out of the line",
+            "commanders": [
+              "Bouvet de Précourt"
+            ],
+            "note": "Ajax suffered damage in a squall on July 5. The ship is present on the chart but excluded from the comparison.",
+            "at": [
+              23,
+              -37
+            ],
+            "icon": "ship",
+            "location": "Northeast of North to Cuddalore",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Hughes off Negapatam",
+        "label": "British",
+        "commanders": [
+          "Hughes"
+        ],
+        "vessels": 11,
+        "units": [
+          {
+            "id": "van",
+            "name": "Hero group · Leading ships",
+            "short": "Hero group",
+            "kind": "British van",
+            "note": "James Hawker’s Hero led the published order. Exeter and Isis follow her.",
+            "at": [
+              -27,
+              29
+            ],
+            "icon": "ship",
+            "location": "South of Off Negapatam",
+            "children": [
+              {
+                "name": "Hero",
+                "role": "Hawker",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Exeter",
+                "role": "King",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Isis",
+                "role": "Lumley · spelling disputed",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sul",
+            "name": "Sultan and Burford · Fourth and fifth",
+            "short": "Sultan and Burford",
+            "kind": "British detached pair",
+            "note": "Peter Rainier commanded Burford. James Watt of Sultan was later involved in the claim to Sévère.",
+            "at": [
+              -34,
+              16
+            ],
+            "icon": "ship",
+            "location": "Southwest of Off Negapatam",
+            "children": [
+              {
+                "name": "Burford",
+                "role": "Peter Rainier",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Sultan",
+                "role": "James Watt",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sup",
+            "name": "Superb and Monarca · Hughes’s group",
+            "short": "Superb and Monarca",
+            "kind": "British center",
+            "note": "Sir Edward Hughes flew his flag on Superb. John Gell followed him in Monarca.",
+            "at": [
+              -39,
+              3
+            ],
+            "icon": "ship",
+            "location": "West of Off Negapatam",
+            "children": [
+              {
+                "name": "Superb",
+                "role": "Hughes’s flag · captain to verify",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Monarca",
+                "role": "John Gell",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "woo",
+            "name": "Worcester and Eagle · Separated ships",
+            "short": "Worcester and Eagle",
+            "kind": "British detached ships",
+            "note": "Eighth and tenth in the original line. These two eventually met the disabled Brillant. Monmouth started between them.",
+            "at": [
+              -46,
+              -8
+            ],
+            "icon": "ship",
+            "location": "Northwest of Off Negapatam",
+            "children": [
+              {
+                "name": "Worcester",
+                "role": "Wood",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Eagle",
+                "role": "Reddal",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "end",
+            "name": "Monmouth and Magnanime · Rear group",
+            "short": "Monmouth and Magnanime",
+            "kind": "British after ships",
+            "note": "The ninth and eleventh ships. Their shared marker leaves a gap in the original order for Eagle.",
+            "at": [
+              -53,
+              -21
+            ],
+            "icon": "ship",
+            "location": "Northwest of Off Negapatam",
+            "children": [
+              {
+                "name": "Monmouth",
+                "role": "James Alms",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Magnanime",
+                "role": "Wolsely · spelling disputed",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "5 July",
+      "title": "A squall changes the count",
+      "focus": "Off Negapatam",
+      "caption": "Suffren approaches the British anchorage. A squall damages Ajax. Hughes comes out, and both fleets spend the night at anchor.",
+      "why": "Hughes’s eleven ships will now meet eleven. Ajax is still counted in some summaries of French strength.",
+      "watch": {
+        "aja": "Leaves the line",
+        "sup": "Comes out of the anchorage"
+      },
+      "move": {
+        "aja": [
+          39,
+          -37
+        ],
+        "van": [
+          -14,
+          27
+        ],
+        "sul": [
+          -22,
+          15
+        ],
+        "sup": [
+          -27,
+          3
+        ],
+        "woo": [
+          -34,
+          -10
+        ],
+        "end": [
+          -40,
+          -23
+        ]
+      },
+      "locations": {
+        "aja": "East of North to Cuddalore",
+        "van": "West of The leading ships",
+        "sul": "South of Off Negapatam",
+        "sup": "West of Off Negapatam",
+        "woo": "Northwest of Off Negapatam",
+        "end": "Northwest of Off Negapatam"
+      }
+    },
+    {
+      "time": "6 July",
+      "title": "The two lines turn south",
+      "focus": "The leading ships",
+      "caption": "With the wind from the southwest, Hughes brings the British closer. The fleets head south-southeast. Brillant loses a mast and falls behind the French leaders.",
+      "why": "Follow the distance between Sévère, third in line, and Brillant, originally fourth. The wind is about to change again.",
+      "watch": {
+        "bri": "Loses her place",
+        "sul": "Approaches the French van"
+      },
+      "move": {
+        "van": [
+          4,
+          32
+        ],
+        "sul": [
+          -4,
+          18
+        ],
+        "sup": [
+          -10,
+          4
+        ],
+        "woo": [
+          -17,
+          -9
+        ],
+        "end": [
+          -25,
+          -22
+        ],
+        "fle": [
+          28,
+          29
+        ],
+        "sev": [
+          21,
+          14
+        ],
+        "bri": [
+          27,
+          -6
+        ],
+        "her": [
+          13,
+          0
+        ],
+        "ori": [
+          4,
+          -17
+        ],
+        "aja": [
+          47,
+          -31
+        ]
+      },
+      "locations": {
+        "van": "Southwest of The leading ships",
+        "sul": "West of Sévère",
+        "sup": "East of Off Negapatam",
+        "woo": "North of Off Negapatam",
+        "end": "North of Off Negapatam",
+        "fle": "East of The leading ships",
+        "sev": "East of Sévère",
+        "bri": "Northeast of Separated ships",
+        "her": "Northeast of Separated ships",
+        "ori": "Southwest of North to Cuddalore",
+        "aja": "East of North to Cuddalore"
+      }
+    },
+    {
+      "time": "Midday",
+      "title": "Six ships turn inward",
+      "focus": "Separated ships",
+      "caption": "The wind shifts. Most ships turn away from each other. Burford, Sultan, Worcester and Eagle find themselves between the main bodies with Sévère and Brillant.",
+      "why": "The two French ships now face separate crises. The pairs on the chart follow the contacts named by Mahan.",
+      "watch": {
+        "sul": "Near Sévère",
+        "woo": "Faces Brillant"
+      },
+      "move": {
+        "van": [
+          -24,
+          32
+        ],
+        "sul": [
+          1,
+          13
+        ],
+        "sup": [
+          -23,
+          9
+        ],
+        "woo": [
+          3,
+          -7
+        ],
+        "end": [
+          -31,
+          -13
+        ],
+        "fle": [
+          50,
+          26
+        ],
+        "sev": [
+          14,
+          13
+        ],
+        "bri": [
+          17,
+          -10
+        ],
+        "her": [
+          37,
+          3
+        ],
+        "ori": [
+          29,
+          -21
+        ]
+      },
+      "locations": {
+        "van": "South of Off Negapatam",
+        "sul": "West of Sévère",
+        "sup": "Off Negapatam",
+        "woo": "Northwest of Separated ships",
+        "end": "Northwest of Off Negapatam",
+        "fle": "East of The leading ships",
+        "sev": "Sévère",
+        "bri": "North of Separated ships",
+        "her": "East of Separated ships",
+        "ori": "Southeast of North to Cuddalore"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "A disputed surrender",
+      "focus": "Sévère",
+      "caption": "Sévère’s flag comes down. Sultan turns back toward Hughes and the exchange resumes. Héros approaches and also helps the badly damaged Brillant return.",
+      "why": "The incident leads to an exchange of letters and an inquiry into Cillart’s conduct. Sévère ends the day with the French.",
+      "watch": {
+        "sev": "Rejoins the French",
+        "her": "Comes to the aid of Brillant"
+      },
+      "move": {
+        "sul": [
+          -11,
+          15
+        ],
+        "sev": [
+          22,
+          18
+        ],
+        "bri": [
+          24,
+          -12
+        ],
+        "woo": [
+          -10,
+          -8
+        ],
+        "end": [
+          -35,
+          -19
+        ]
+      },
+      "paths": {
+        "her": [
+          [
+            0,
+            37,
+            3
+          ],
+          [
+            0.47,
+            28,
+            6
+          ],
+          [
+            0.93,
+            22,
+            1
+          ]
+        ]
+      },
+      "locations": {
+        "sul": "Southeast of Off Negapatam",
+        "sev": "East of Sévère",
+        "bri": "Southeast of North to Cuddalore",
+        "woo": "Northeast of Off Negapatam",
+        "end": "Northwest of Off Negapatam",
+        "her": "Northeast of Separated ships"
+      }
+    },
+    {
+      "time": "7 July",
+      "title": "A port still in British hands",
+      "focus": "North to Cuddalore",
+      "caption": "The fleets have separated. Suffren sails north to Cuddalore. Hughes remains at sea before returning to Madras. Negapatam stays British.",
+      "why": "The next race will be for a port across the water in Ceylon. Look for new French commanders after the inquiry into this battle.",
+      "watch": {
+        "her": "Heads for Cuddalore",
+        "sup": "Retains the port"
+      },
+      "move": {
+        "van": [
+          -30,
+          18
+        ],
+        "sup": [
+          -36,
+          -4
+        ],
+        "end": [
+          -38,
+          -31
+        ],
+        "woo": [
+          -19,
+          -20
+        ],
+        "sul": [
+          -16,
+          1
+        ],
+        "fle": [
+          44,
+          -18
+        ],
+        "sev": [
+          26,
+          -16
+        ],
+        "bri": [
+          15,
+          -27
+        ],
+        "her": [
+          3,
+          -14
+        ],
+        "ori": [
+          -5,
+          -32
+        ],
+        "aja": [
+          58,
+          -32
+        ]
+      },
+      "locations": {
+        "van": "Southwest of Off Negapatam",
+        "sup": "Northwest of Off Negapatam",
+        "end": "Northwest of Off Negapatam",
+        "woo": "North of Off Negapatam",
+        "sul": "Off Negapatam",
+        "fle": "East of North to Cuddalore",
+        "sev": "Southeast of North to Cuddalore",
+        "bri": "North to Cuddalore",
+        "her": "Southwest of North to Cuddalore",
+        "ori": "West of North to Cuddalore",
+        "aja": "East of North to Cuddalore"
+      }
+    }
+  ]
+}

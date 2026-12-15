@@ -1,0 +1,626 @@
+{
+  "version": 2,
+  "id": "boston-light",
+  "name": "Boston Light · Two raids in the outer harbor",
+  "campaign": "American Revolution",
+  "start": "1775-07-18",
+  "theater": "New England",
+  "date": "18–31 July 1775",
+  "place": "Little Brewster Island, MA",
+  "overview": [
+    "The siege of Boston extended far down the harbor. The army gathered crops on Nantasket and used whaleboats to reach the islands. A short distance from the Royal Navy anchorage stood Boston Light, the lighthouse that marked the entrance for ships approaching from the Atlantic.",
+    "Two different majors led the July landings. William Heath’s report and the log of HMS Lively describe Joseph Vose’s visit. Benjamin Tupper came later, after the British had sent a work party and Marines. Midshipman Christopher Hele left an account from the island."
+  ],
+  "review": "Heath calls the first commander Vose, printed as Voss on Wikipedia. The 400 include the Nantasket expedition. The men in the six or seven boats were a subset. Compare Washington’s 2 am with Hele’s account of daylight. Use the 4 August date in the journal article’s note 23 for Washington’s report, since its text gives an impossible date before the raid. The count of prisoners varies by stage and includes civilians.",
+  "accuracy": "The island is enlarged. The building marks the lighthouse site. One boat stands for a party and the matching figures represent the same men ashore. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Wikipedia · Boston Light",
+      "https://en.wikipedia.org/wiki/Boston_Light",
+      "First visit on 20 July, repair effort, Tupper with about 300 on the 31st and the interruption of his return. The tower was destroyed the following June."
+    ],
+    [
+      "Journal of the American Revolution · Struggle for a Lighthouse: The Raids to Destroy the Boston Light",
+      "https://allthingsliberty.com/2018/07/struggle-for-a-lighthouse-the-raids-to-destroy-the-boston-light/",
+      "Quotes Heath, Bishop’s ship log, Tupper’s 3 August report, Hele and Abigail Adams. Separates the two expeditions, the guards and the successive counts of prisoners."
+    ],
+    [
+      "National Park Service · Little Brewster Island",
+      "https://www.nps.gov/places/little-brewster-island.htm",
+      "Names Vose, separates the two raids and gives 300 for the return expedition. The new light followed in 1783."
+    ],
+    [
+      "National Park Service · Boston Light",
+      "https://www.nps.gov/places/boston-light.htm",
+      "First raid by whaleboat, eyewitness report of the fire and distinction between the July raids and the June 1776 destruction."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17750718,
+    "roads": [
+      [
+        3,
+        [
+          -44,
+          39
+        ],
+        [
+          -13,
+          33
+        ],
+        [
+          7,
+          35
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        25,
+        -10,
+        1
+      ],
+      [
+        -18,
+        34,
+        2
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        25,
+        -8,
+        14,
+        11
+      ],
+      [
+        -23,
+        58,
+        68,
+        34
+      ],
+      [
+        -63,
+        -45,
+        21,
+        14
+      ],
+      [
+        12,
+        -37,
+        18,
+        8
+      ]
+    ]
+  },
+  "places": {
+    "Nantasket": [
+      -13,
+      33
+    ],
+    "Little Brewster": [
+      24,
+      -7
+    ],
+    "Nantasket Road": [
+      -25,
+      -11
+    ],
+    "Boston Light": [
+      25,
+      -10
+    ],
+    "Island landing": [
+      15,
+      -3
+    ],
+    "Channel": [
+      2,
+      10
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "siege-boston",
+    "chelsea-creek",
+    "gloucester-harbor",
+    "hannah",
+    "boston"
+  ],
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Massachusetts detachments",
+        "label": "Continental Army and boat crews",
+        "commanders": [
+          "Vose",
+          "Tupper"
+        ],
+        "units": [
+          {
+            "id": "vos",
+            "name": "Vose · Maj. Joseph Vose",
+            "short": "Vose",
+            "kind": "Heath’s Massachusetts regiment and boatmen",
+            "commanders": [
+              "Vose"
+            ],
+            "note": "About 400 went to Nantasket for forage. Only part of this force went to the lighthouse in whaleboats. The Park Service and Heath give the commander’s surname as Vose.",
+            "people": 400,
+            "estimate": true,
+            "at": [
+              -34,
+              33
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "West of Nantasket"
+          },
+          {
+            "id": "vbo",
+            "name": "Vose’s boats · First crossing",
+            "short": "Vose’s boats",
+            "kind": "Six or seven whaleboats",
+            "note": "Heath describes six or seven boats carrying the party across. They brought back stores including three casks of oil.",
+            "icon": "boat"
+          },
+          {
+            "id": "tup",
+            "name": "Tupper · Maj. Benjamin Tupper",
+            "short": "Tupper",
+            "kind": "Second landing detachment",
+            "commanders": [
+              "Tupper"
+            ],
+            "note": "An officer of John Fellows’s Massachusetts regiment. He reported the second expedition’s losses to Horatio Gates on 3 August. The figure covers the landing force, including the men in the boats.",
+            "people": 300,
+            "estimate": true,
+            "rows": 3,
+            "columns": 4
+          },
+          {
+            "id": "tbo",
+            "name": "Tupper’s boats · Second crossing",
+            "short": "Tupper’s boats",
+            "kind": "Whaleboat flotilla",
+            "note": "The boats land men at several places on the small island. One boat was damaged and left behind. The return group includes prisoners.",
+            "icon": "boat"
+          },
+          {
+            "id": "cra",
+            "name": "Crane · Maj. John Crane",
+            "short": "Crane",
+            "kind": "Nantasket shore detachment",
+            "note": "Tupper credits aid from Crane on Nantasket Beach with helping the party return through the British boats.",
+            "rows": 3,
+            "columns": 4
+          }
+        ]
+      },
+      {
+        "name": "British harbor command",
+        "label": "Royal Navy, Marines and work party",
+        "units": [
+          {
+            "id": "liv",
+            "name": "Lively · Capt. Thomas Bishop",
+            "short": "Lively",
+            "kind": "Royal Navy ship at Nantasket Road",
+            "commanders": [
+              "Thomas Bishop"
+            ],
+            "note": "Bishop recorded the first crossing in his log. Lively later received the midshipman who escaped the second landing.",
+            "at": [
+              -25,
+              -11
+            ],
+            "icon": "ship",
+            "location": "Nantasket Road"
+          },
+          {
+            "id": "gib",
+            "name": "Gibbons · Lt. Gibbons and the ship’s boats",
+            "short": "Gibbons",
+            "kind": "Boats from the anchorage",
+            "note": "Bishop’s log names three ships furnishing five boats in July, with other craft arriving afterward. The precise course of the boats is unknown.",
+            "icon": "boat",
+            "roster": [
+              {
+                "name": "HMS Preston",
+                "role": "Boats for Lively"
+              },
+              {
+                "name": "HMS Boyne",
+                "role": "Boats for Lively"
+              },
+              {
+                "name": "HMS Somerset",
+                "role": "Boats and launch"
+              },
+              {
+                "name": "Admiral’s longboat",
+                "role": "Reported separately in Bishop’s log"
+              }
+            ]
+          },
+          {
+            "id": "mar",
+            "name": "Colthurst · Marine guard",
+            "short": "Colthurst",
+            "kind": "Royal Marines on Little Brewster",
+            "note": "Washington gives 32 Marines and an officer. Lieutenant Colthurst was killed. Midshipman Hele describes the confusion when men tried to return to the schooner.",
+            "people": 32,
+            "estimate": true,
+            "rows": 3,
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Two sergeants and two corporals",
+                "role": "Included in a list of prisoners"
+              },
+              {
+                "name": "Twenty privates",
+                "role": "Listed with the four noncommissioned officers"
+              }
+            ]
+          },
+          {
+            "id": "wor",
+            "name": "Loyalist work party",
+            "short": "Loyalist work party",
+            "kind": "About a dozen workers",
+            "note": "Sent to restore the light after Vose’s first raid. The accounts give different totals for the workers taken prisoner.",
+            "rows": 2,
+            "columns": 3,
+            "icon": "citizen"
+          },
+          {
+            "id": "sch",
+            "name": "Schooner · At the landing",
+            "short": "Schooner",
+            "kind": "Vessel at the island",
+            "note": "The Marines tried to reassemble here. Hele reported that the vessel was aground.",
+            "icon": "ship"
+          },
+          {
+            "id": "hel",
+            "name": "Hele · Midshipman Christopher Hele",
+            "short": "Hele",
+            "kind": "Escape from the island",
+            "note": "Hele used a canoe to reach a longboat and made his way to Lively. This marker follows him across his changes of craft.",
+            "icon": "boat"
+          },
+          {
+            "id": "rel",
+            "name": "Relief boats · From the harbor",
+            "short": "Relief boats",
+            "kind": "Royal Navy boats",
+            "note": "Several boats met the departing flotilla. One was reported lost. The identities and losses of these crews are uncertain.",
+            "icon": "boat"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "18–19 July",
+      "title": "Vose gathers forage",
+      "focus": "Nantasket",
+      "caption": "Joseph Vose reaches the peninsula south of the harbor. His party collects barley and hay. The British fleet lies only a short distance from Boston Light on Little Brewster Island.",
+      "why": "The 400 men in accounts of the expedition include soldiers and rowers on Nantasket. Only a small part of them will make the crossing.",
+      "watch": {
+        "vos": "Reaches Nantasket",
+        "liv": "Lies in Nantasket Road"
+      },
+      "move": {
+        "vos": [
+          -12,
+          33
+        ]
+      },
+      "locations": {
+        "vos": "Nantasket"
+      },
+      "mist": 0.02
+    },
+    {
+      "time": "20 July",
+      "title": "Whaleboats cross from the peninsula",
+      "focus": "Little Brewster",
+      "caption": "At about eight, Thomas Bishop of Lively sees whaleboats crossing. Vose lands a party which burns the woodwork of the lighthouse. Bishop calls for support from the other ships.",
+      "why": "Bishop’s log and Heath’s report describe the same morning from opposite sides of the harbor. Only Heath estimates the number of American boats.",
+      "watch": {
+        "vbo": "Reaches the island",
+        "liv": "Reports the crossing",
+        "gib": "Collects boats at Lively"
+      },
+      "exit": [
+        "vos"
+      ],
+      "paths": {
+        "vbo": [
+          [
+            0,
+            -8,
+            20
+          ],
+          [
+            0.47,
+            3,
+            8
+          ],
+          [
+            0.93,
+            14,
+            2
+          ]
+        ],
+        "gib": [
+          [
+            0,
+            -57,
+            -21
+          ],
+          [
+            0.93,
+            -33,
+            -13
+          ]
+        ]
+      },
+      "locations": {
+        "vbo": "Island landing",
+        "gib": "West of Nantasket Road"
+      },
+      "mist": 0.03
+    },
+    {
+      "time": "Afternoon",
+      "title": "A first return to Nantasket",
+      "focus": "Nantasket Road",
+      "caption": "The landing party collects supplies and returns to Nantasket. Bishop records Lieutenant Gibbons leaving with the boats in the afternoon. By seven the boats are back.",
+      "why": "The light can be repaired. A new party will have to contend with a guard on the island.",
+      "watch": {
+        "vbo": "Returns with supplies",
+        "gib": "Returns to the ships"
+      },
+      "paths": {
+        "vbo": [
+          [
+            0,
+            14,
+            2
+          ],
+          [
+            0.47,
+            5,
+            10
+          ],
+          [
+            0.93,
+            -8,
+            20
+          ]
+        ],
+        "gib": [
+          [
+            0,
+            -33,
+            -13
+          ],
+          [
+            0.47,
+            -2,
+            4
+          ],
+          [
+            0.93,
+            -31,
+            -13
+          ]
+        ]
+      },
+      "locations": {
+        "vbo": "North of Nantasket",
+        "gib": "West of Nantasket Road"
+      }
+    },
+    {
+      "time": "Late July",
+      "title": "A repair crew and a guard",
+      "focus": "Boston Light",
+      "caption": "Loyalist workmen begin repairs. Lieutenant Colthurst and a party of Marines stand guard. Washington gives Benjamin Tupper command of another expedition. John Crane is stationed on the peninsula.",
+      "why": "The first party has gone. Tupper’s roughly 300 men and Vose’s larger Nantasket detachment belong to different operations.",
+      "watch": {
+        "mar": "Guards the work party",
+        "wor": "Rebuilds at the light",
+        "tbo": "Assembles off Nantasket"
+      },
+      "exit": [
+        "vbo",
+        "gib"
+      ],
+      "enter": {
+        "mar": [
+          18,
+          -8
+        ],
+        "wor": [
+          32,
+          -9
+        ],
+        "sch": [
+          8,
+          -5
+        ],
+        "tbo": [
+          -10,
+          18
+        ],
+        "cra": [
+          1,
+          31
+        ]
+      },
+      "locations": {
+        "mar": "Island landing",
+        "wor": "East of Boston Light",
+        "sch": "West of Island landing",
+        "tbo": "Southwest of Channel",
+        "cra": "East of Nantasket"
+      },
+      "mist": 0.07
+    },
+    {
+      "time": "31 July",
+      "title": "Tupper lands at several points",
+      "focus": "Island landing",
+      "caption": "The boats arrive. Tupper’s men get ashore and interrupt the repairs. The Marines head for the schooner. Colthurst is killed and the schooner is aground. Some of the party surrender.",
+      "why": "Washington put the landing about two in the morning. Hele’s description suggests that the guard had been awake through dawn. Their accounts agree on the confusion at the landing.",
+      "watch": {
+        "tup": "Takes the works",
+        "mar": "Attempts to reach the schooner"
+      },
+      "paths": {
+        "tbo": [
+          [
+            0,
+            -10,
+            18
+          ],
+          [
+            0.47,
+            4,
+            11
+          ],
+          [
+            0.93,
+            22,
+            5
+          ]
+        ]
+      },
+      "enter": {
+        "tup": [
+          27,
+          -3
+        ]
+      },
+      "move": {
+        "mar": [
+          14,
+          -6
+        ],
+        "wor": [
+          25,
+          -12
+        ]
+      },
+      "locations": {
+        "mar": "Island landing",
+        "wor": "Boston Light",
+        "tup": "Little Brewster",
+        "tbo": "Southeast of Island landing"
+      },
+      "mist": 0.16
+    },
+    {
+      "time": "Return",
+      "title": "The tide delays the boats",
+      "focus": "Channel",
+      "caption": "Midshipman Hele escapes to Lively. Tupper’s flotilla leaves with prisoners. Delayed by the tide, the boats meet British relief craft before reaching Nantasket. Crane’s shore party helps them return.",
+      "why": "The prisoners included wounded men and civilians. Some were sent through Worcester toward Springfield. The British finally destroyed the lighthouse in June 1776, after the evacuation of Boston.",
+      "watch": {
+        "hel": "Reaches Lively",
+        "tbo": "Returns with prisoners",
+        "cra": "Assists from Nantasket"
+      },
+      "exit": [
+        "tup",
+        "mar",
+        "wor"
+      ],
+      "paths": {
+        "hel": [
+          [
+            0,
+            7,
+            -3
+          ],
+          [
+            0.47,
+            -7,
+            -7
+          ],
+          [
+            0.93,
+            -22,
+            -11
+          ]
+        ],
+        "rel": [
+          [
+            0,
+            -39,
+            -6
+          ],
+          [
+            0.31,
+            -8,
+            4
+          ],
+          [
+            0.62,
+            0,
+            9
+          ],
+          [
+            0.93,
+            -22,
+            1
+          ]
+        ],
+        "tbo": [
+          [
+            0,
+            22,
+            5
+          ],
+          [
+            0.31,
+            13,
+            9
+          ],
+          [
+            0.62,
+            4,
+            17
+          ],
+          [
+            0.93,
+            -8,
+            20
+          ]
+        ]
+      },
+      "locations": {
+        "hel": "Nantasket Road",
+        "rel": "South of Nantasket Road",
+        "tbo": "North of Nantasket"
+      },
+      "mist": 0.03
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "id": "training-field",
+  "name": "Training field",
+  "campaign": "Example",
+  "date": "Day one",
+  "place": "Example valley",
+  "view": [0, 0, 2, 0.61, 0.66, 140, 100],
+  "bounds": [-80, 80, -80, 80],
+  "overview": ["Two example formations show how to add a new field."],
+  "accuracy": "This is a fictional demonstration, with no historical claims.",
+  "sources": [],
+  "terrain": { "seed": 123, "roads": [[4, [-140, 0], [140, 0]]], "woods": [[0, -25, 20, 3, 7]] },
+  "places": { "Orchard": [0, -25, 7] },
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Blue",
+        "label": "Blue",
+        "flag": "france",
+        "units": [
+          {
+            "id": "west",
+            "name": "Western division",
+            "kind": "Division",
+            "at": [-40, 4],
+            "location": "West meadow",
+            "note": "Select a battalion to inspect its location.",
+            "children": [
+              { "name": "First", "role": "Battalion", "offset": [0, -6] },
+              { "name": "Second", "role": "Battalion", "offset": [0, 6] }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Red",
+        "label": "Red",
+        "flag": "eagle",
+        "units": [
+          {
+            "id": "east",
+            "name": "Eastern company",
+            "kind": "Company",
+            "note": "The company enters during the second phase."
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "08:00",
+      "title": "Arrival",
+      "caption": "The first formation arrives.",
+      "why": "The western division is the first to reach the valley."
+    },
+    {
+      "time": "10:00",
+      "title": "Assembly",
+      "caption": "Both formations are now present.",
+      "why": "Follow the western battalions while the eastern company arrives.",
+      "move": { "west": [-23, 13] },
+      "enter": { "east": [25, -1] },
+      "locations": { "west": "South meadow", "east": "East meadow" }
+    }
+  ]
+}

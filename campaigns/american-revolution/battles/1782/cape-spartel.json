@@ -1,0 +1,1331 @@
+{
+  "version": 2,
+  "id": "cape-spartel",
+  "name": "Cape Spartel · After the relief",
+  "campaign": "American Revolution",
+  "start": "1782-10-20",
+  "theater": "European waters",
+  "date": "20 October 1782",
+  "place": "West of the Strait of Gibraltar",
+  "overview": [
+    "Howe sailed from Spithead with a mixed convoy in September. Only thirty-one of the supply vessels were bound for Gibraltar. Other merchants detached along the route. In the strait even those thirty-one failed to stay together.",
+    "By the time the fleets exchanged fire on October 20, Howe had put the British garrison in a position to outlast the siege. His next responsibility was to return the Channel Fleet to Britain."
+  ],
+  "review": "The British table names 34, agreeing with Mahan, though the article says 35 sailed. Its allied list names 46 and sets 12 apart as unable to participate, leaving 34. These are roster counts. Check the two similar San Isidro entries, the number actually engaged and Mahan’s higher British casualty figures.",
+  "accuracy": "The first scenes compress the Mediterranean approach onto the eastern half of the chart. The western half represents the open Atlantic. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIII. Numbers from Spithead, four supplies arriving at first, fleet movements from October 13 to 20, partial engagement and return to England."
+    ],
+    [
+      "Wikipedia · Battle of Cape Spartel",
+      "https://en.wikipedia.org/wiki/Battle_of_Cape_Spartel",
+      "British officers by division and allied ships listed apart from the twelve unable to participate. The strength summary and table use different scopes."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "The last relief of Gibraltar. The departure from Spithead, 34 ships of the line, eight frigates, the two embarked regiments, gale, current and reunion of the transports. The final encounter is dated 20 October."
+    ],
+    [
+      "Journal of the American Revolution · Our Man in Minorca: Lewis Littlepage, American Volunteer with the Spanish Armed Forces",
+      "https://allthingsliberty.com/2018/09/our-man-in-minorca-lewis-littlepage-american-volunteer-with-the-spanish-armed-forces/",
+      "Littlepage on San Rafael and his report to Crillon. Compare the timing of the exchange with Mahan and the fleet article."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17821020,
+    "sea": true,
+    "islands": [
+      [
+        12,
+        -64,
+        68,
+        39
+      ],
+      [
+        0,
+        72,
+        51,
+        32
+      ]
+    ]
+  },
+  "places": {
+    "Gibraltar": [
+      14,
+      -18
+    ],
+    "East of the Rock": [
+      44,
+      6
+    ],
+    "Western entrance": [
+      -27,
+      5
+    ],
+    "Cape Spartel": [
+      -35,
+      23
+    ],
+    "Open Atlantic": [
+      -50,
+      -12
+    ]
+  },
+  "related": [
+    "great-siege-gibraltar",
+    "cape-st-vincent",
+    "august-convoy",
+    "dogger-bank",
+    "minorca"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Listed ships of the line after excluding the twelve set apart in the allied list",
+    "sides": [
+      {
+        "name": "Richard Howe’s Channel Fleet",
+        "label": "British",
+        "commanders": [
+          "Richard Howe"
+        ],
+        "vessels": 34,
+        "units": [
+          {
+            "id": "bar",
+            "name": "Barrington · First division of the van",
+            "short": "Barrington",
+            "kind": "British van",
+            "commanders": [
+              "Samuel Barrington"
+            ],
+            "note": "Vice Admiral Samuel Barrington’s flagship was Britannia. The display keeps the published divisions together as the ships change order entering and leaving the strait.",
+            "at": [
+              -54,
+              -10
+            ],
+            "icon": "ship",
+            "location": "Open Atlantic",
+            "children": [
+              {
+                "name": "Goliath",
+                "role": "Hyde Parker",
+                "offset": [
+                  -5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Ganges",
+                "role": "Charles Fielding",
+                "offset": [
+                  0,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Prince",
+                "role": "John Carter Allen",
+                "offset": [
+                  5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Britannia",
+                "role": "Benjamin Hill",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Atlas",
+                "role": "George Vandeput",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Ruby",
+                "role": "John Collins",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hot",
+            "name": "Hotham · Second division of the van",
+            "short": "Hotham",
+            "kind": "British van",
+            "commanders": [
+              "William Hotham"
+            ],
+            "note": "Commodore William Hotham’s broad pennant flew in Edgar.",
+            "at": [
+              -34,
+              -7
+            ],
+            "icon": "ship",
+            "location": "Northwest of Western entrance",
+            "children": [
+              {
+                "name": "Panther",
+                "role": "Henry Hervey",
+                "offset": [
+                  -5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Foudroyant",
+                "role": "John Jervis",
+                "offset": [
+                  0,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Edgar",
+                "role": "William Cayley",
+                "offset": [
+                  5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Polyphemus",
+                "role": "William Finch",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Suffolk",
+                "role": "Sir George Home",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Vigilant",
+                "role": "John Douglas",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "how",
+            "name": "Howe · First division of the center",
+            "short": "Howe",
+            "kind": "British center",
+            "commanders": [
+              "Richard Howe"
+            ],
+            "note": "Richard Howe commanded from Victory. John Leveson-Gower and Henry Duncan are both listed with the flagship.",
+            "at": [
+              -54,
+              6
+            ],
+            "icon": "ship",
+            "location": "South of Open Atlantic",
+            "children": [
+              {
+                "name": "Courageux",
+                "role": "Lord Mulgrave",
+                "offset": [
+                  -5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Crown",
+                "role": "Samuel Reeve",
+                "offset": [
+                  0,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Alexander",
+                "role": "Lord Longford",
+                "offset": [
+                  5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Sampson",
+                "role": "John Harvey",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Princess Royal",
+                "role": "Jonathan Faulknor",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Victory",
+                "role": "John Leveson-Gower and Henry Duncan",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hoo",
+            "name": "Hood · Second division of the center",
+            "short": "Hood",
+            "kind": "British center",
+            "commanders": [
+              "Alexander Hood"
+            ],
+            "note": "Rear Admiral Alexander Hood was in Queen. His brother Samuel was serving in the West Indies.",
+            "at": [
+              -34,
+              9
+            ],
+            "icon": "ship",
+            "location": "Southwest of Western entrance",
+            "children": [
+              {
+                "name": "Blenheim",
+                "role": "Adam Duncan",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Asia",
+                "role": "Richard Rodney Bligh",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Egmont",
+                "role": "James Fergusson",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Queen",
+                "role": "William Domett",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Bellona",
+                "role": "Richard Onslow",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hug",
+            "name": "Hughes · Second division of the rear",
+            "short": "Hughes",
+            "kind": "British rear",
+            "commanders": [
+              "Richard Hughes"
+            ],
+            "note": "Rear Admiral Sir Richard Hughes was in Princess Amelia. This is a different officer from Edward Hughes in the Indian Ocean.",
+            "at": [
+              -51,
+              23
+            ],
+            "icon": "ship",
+            "location": "West of Cape Spartel",
+            "children": [
+              {
+                "name": "Raisonnable",
+                "role": "Lord Hervey",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Fortitude",
+                "role": "George Keppel",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Princess Amelia",
+                "role": "John Reynolds",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Berwick",
+                "role": "Hon. Charles Phipps",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Bienfaisant",
+                "role": "John Howarth",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mil",
+            "name": "Milbanke · First division of the rear",
+            "short": "Milbanke",
+            "kind": "British rear",
+            "commanders": [
+              "Mark Milbanke"
+            ],
+            "note": "Vice Admiral Mark Milbanke’s flag was in Ocean.",
+            "at": [
+              -30,
+              26
+            ],
+            "icon": "ship",
+            "location": "Cape Spartel",
+            "children": [
+              {
+                "name": "Dublin",
+                "role": "Archibald Dickson",
+                "offset": [
+                  -5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Cambridge",
+                "role": "Hon. Keith Stewart",
+                "offset": [
+                  0,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Ocean",
+                "role": "Richard Boger",
+                "offset": [
+                  5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Union",
+                "role": "John Dalrymple",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Captain",
+                "role": "John Holloway",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Vengeance",
+                "role": "John Moutray",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sto",
+            "name": "Supply ships · For Gibraltar",
+            "short": "Supply ships",
+            "kind": "Convoy",
+            "note": "Only four anchored successfully at first. This marker follows only the vessels carried past the bay.",
+            "at": [
+              -13,
+              5
+            ],
+            "icon": "ship",
+            "location": "East of Western entrance",
+            "separate": true,
+            "roster": [
+              {
+                "name": "25th Foot",
+                "role": "Reinforcement in the relief convoy, individual transports uncertain"
+              },
+              {
+                "name": "59th Foot",
+                "role": "Reinforcement in the relief convoy, individual transports uncertain"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Luis de Córdova’s combined fleet",
+        "label": "Spanish and French",
+        "commanders": [
+          "Luis de Córdova"
+        ],
+        "vessels": 34,
+        "units": [
+          {
+            "id": "cor",
+            "name": "Córdova · Santísima Trinidad group",
+            "short": "Córdova",
+            "kind": "Spanish ships",
+            "commanders": [
+              "Luis de Córdova y Córdova"
+            ],
+            "note": "Admiral Luis de Córdova y Córdova commanded the combined fleet. Antonio Posada was in Rayo and Ignacio Ponce de León in San Vicente Ferrer.",
+            "at": [
+              8,
+              -13
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Santísima Trinidad",
+                "role": "Luis de Córdova",
+                "offset": [
+                  -12,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Rayo",
+                "role": "Antonio Posada",
+                "offset": [
+                  -4,
+                  -4.5
+                ]
+              },
+              {
+                "name": "San Vicente Ferrer",
+                "role": "Ignacio Ponce de León",
+                "offset": [
+                  4,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Terrible",
+                "role": "Spanish ships",
+                "offset": [
+                  12,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Arrogante",
+                "role": "Spanish ships",
+                "offset": [
+                  -12,
+                  4.5
+                ]
+              },
+              {
+                "name": "Brillante",
+                "role": "Spanish ships",
+                "offset": [
+                  -4,
+                  4.5
+                ]
+              },
+              {
+                "name": "Firme",
+                "role": "Spanish ships",
+                "offset": [
+                  4,
+                  4.5
+                ]
+              },
+              {
+                "name": "Galicia",
+                "role": "Spanish ships",
+                "offset": [
+                  12,
+                  4.5
+                ]
+              }
+            ],
+            "location": "Southwest of Gibraltar"
+          },
+          {
+            "id": "gue",
+            "name": "Guerrero group · Spanish ships",
+            "short": "Guerrero group",
+            "kind": "Spanish ships",
+            "note": "The two very similar names San Isidoro and San Isidro are printed separately in the allied list. This part of the roster merits particular checking.",
+            "at": [
+              27,
+              -16
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Guerrero",
+                "role": "Spanish ships",
+                "offset": [
+                  -12,
+                  -4.5
+                ]
+              },
+              {
+                "name": "San Isidoro",
+                "role": "Spanish ships",
+                "offset": [
+                  -4,
+                  -4.5
+                ]
+              },
+              {
+                "name": "San Isidro",
+                "role": "Spanish ships",
+                "offset": [
+                  4,
+                  -4.5
+                ]
+              },
+              {
+                "name": "San Joaquín",
+                "role": "Spanish ships",
+                "offset": [
+                  12,
+                  -4.5
+                ]
+              },
+              {
+                "name": "San Juan Bautista",
+                "role": "Spanish ships",
+                "offset": [
+                  -12,
+                  4.5
+                ]
+              },
+              {
+                "name": "San Justo",
+                "role": "Spanish ships",
+                "offset": [
+                  -4,
+                  4.5
+                ]
+              },
+              {
+                "name": "San Lorenzo",
+                "role": "Spanish ships",
+                "offset": [
+                  4,
+                  4.5
+                ]
+              },
+              {
+                "name": "San Rafael",
+                "role": "Spanish ships",
+                "offset": [
+                  12,
+                  4.5
+                ]
+              }
+            ],
+            "location": "East of Gibraltar",
+            "roster": [
+              {
+                "name": "Lewis Littlepage",
+                "role": "Volunteer aboard San Rafael, observed and sketched the action"
+              }
+            ]
+          },
+          {
+            "id": "cas",
+            "name": "Castilla group · Spanish ships",
+            "short": "Castilla group",
+            "kind": "Spanish ships",
+            "note": "The list is divided into groups for legibility. Twelve other allied ships are placed outside the action in the source and omitted from the comparison.",
+            "at": [
+              48,
+              -9
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Santa Isabel",
+                "role": "Spanish ships",
+                "offset": [
+                  -12,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Serio",
+                "role": "Spanish ships",
+                "offset": [
+                  -4,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Triunfante",
+                "role": "Spanish ships",
+                "offset": [
+                  4,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Vencedor",
+                "role": "Spanish ships",
+                "offset": [
+                  12,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Castilla",
+                "role": "Spanish ships",
+                "offset": [
+                  -8,
+                  4.5
+                ]
+              },
+              {
+                "name": "España",
+                "role": "Spanish ships",
+                "offset": [
+                  0,
+                  4.5
+                ]
+              },
+              {
+                "name": "Septentrión",
+                "role": "Spanish ships",
+                "offset": [
+                  8,
+                  4.5
+                ]
+              }
+            ],
+            "location": "North of East of the Rock"
+          },
+          {
+            "id": "pic",
+            "name": "La Motte-Picquet · French contingent",
+            "short": "La Motte-Picquet",
+            "kind": "French ships",
+            "note": "The French flag officers included La Motte-Picquet, Rochechouart and Beausset. The chart separates these ships from the Spanish entries without implying their precise stations.",
+            "at": [
+              34,
+              0
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Bretagne",
+                "role": "French ships",
+                "offset": [
+                  -8,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Invincible",
+                "role": "La Motte-Picquet",
+                "offset": [
+                  0,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Majestueux",
+                "role": "Rochechouart",
+                "offset": [
+                  8,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Royal Louis",
+                "role": "Beausset",
+                "offset": [
+                  -8,
+                  4.5
+                ]
+              },
+              {
+                "name": "Actif",
+                "role": "Cillart de Surville",
+                "offset": [
+                  0,
+                  4.5
+                ]
+              },
+              {
+                "name": "Dictateur",
+                "role": "French ships",
+                "offset": [
+                  8,
+                  4.5
+                ]
+              }
+            ],
+            "location": "Northwest of East of the Rock"
+          },
+          {
+            "id": "rob",
+            "name": "Robuste group · French contingent",
+            "short": "Robuste group",
+            "kind": "French ships",
+            "note": "These complete the eleven French ships in the article’s participating list. The French Terrible appears in the other list and is distinct from the Spanish Terrible.",
+            "at": [
+              54,
+              8
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Guerrier",
+                "role": "French ships",
+                "offset": [
+                  -8,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Robuste",
+                "role": "Marquez de Nieuil",
+                "offset": [
+                  0,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Suffisant",
+                "role": "French ships",
+                "offset": [
+                  8,
+                  -4.5
+                ]
+              },
+              {
+                "name": "Zodiaque",
+                "role": "French ships",
+                "offset": [
+                  -4,
+                  4.5
+                ]
+              },
+              {
+                "name": "Indien",
+                "role": "French ships",
+                "offset": [
+                  4,
+                  4.5
+                ]
+              }
+            ],
+            "location": "East of East of the Rock"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "11 Oct",
+      "title": "Four ships make the bay",
+      "focus": "Gibraltar",
+      "caption": "Howe sends the supply ships ahead of his escort. Only four get into Gibraltar. A strong current carries the others east. Howe follows into the Mediterranean.",
+      "why": "Howe has brought supplies and reinforcements, including the 25th and 59th Foot. Hannay lists eight frigates in addition to the 34 ships of the line. Transports and frigates are outside that comparison.",
+      "watch": {
+        "sto": "Swept past the bay",
+        "how": "Follows the stragglers"
+      },
+      "paths": {
+        "sto": [
+          [
+            0,
+            -13,
+            5
+          ],
+          [
+            0.47,
+            15,
+            10
+          ],
+          [
+            0.93,
+            53,
+            23
+          ]
+        ]
+      },
+      "move": {
+        "bar": [
+          -14,
+          3
+        ],
+        "hot": [
+          7,
+          6
+        ],
+        "how": [
+          -14,
+          16
+        ],
+        "hoo": [
+          7,
+          19
+        ],
+        "hug": [
+          -13,
+          30
+        ],
+        "mil": [
+          17,
+          32
+        ]
+      },
+      "locations": {
+        "bar": "East of Western entrance",
+        "hot": "South of Gibraltar",
+        "how": "Southeast of Western entrance",
+        "hoo": "East of Western entrance",
+        "hug": "East of Cape Spartel",
+        "mil": "Southwest of East of the Rock",
+        "sto": "Southeast of East of the Rock"
+      }
+    },
+    {
+      "time": "13–15 Oct",
+      "title": "The combined fleet leaves the bay",
+      "focus": "East of the Rock",
+      "caption": "Córdova comes east in search of separated ships. Howe sends the supply vessels toward the African coast. A change to an easterly wind opens the way back.",
+      "why": "The two fleets have passed beyond Gibraltar. The position of the supply ships has become more important than the position of either flagship.",
+      "watch": {
+        "cor": "Heads out of the bay",
+        "sto": "Waits off the African coast"
+      },
+      "move": {
+        "cor": [
+          23,
+          -7
+        ],
+        "gue": [
+          44,
+          -15
+        ],
+        "cas": [
+          59,
+          -4
+        ],
+        "pic": [
+          38,
+          0
+        ],
+        "rob": [
+          52,
+          10
+        ],
+        "bar": [
+          12,
+          6
+        ],
+        "hot": [
+          32,
+          13
+        ],
+        "how": [
+          9,
+          20
+        ],
+        "hoo": [
+          27,
+          27
+        ],
+        "hug": [
+          7,
+          33
+        ],
+        "mil": [
+          48,
+          24
+        ],
+        "sto": [
+          58,
+          34
+        ]
+      },
+      "locations": {
+        "cor": "Southeast of Gibraltar",
+        "gue": "North of East of the Rock",
+        "cas": "Northeast of East of the Rock",
+        "pic": "Northwest of East of the Rock",
+        "rob": "Southeast of East of the Rock",
+        "bar": "South of Gibraltar",
+        "hot": "Southwest of East of the Rock",
+        "how": "West of East of the Rock",
+        "hoo": "Southwest of East of the Rock",
+        "hug": "East of Cape Spartel",
+        "mil": "South of East of the Rock",
+        "sto": "Southeast of East of the Rock"
+      }
+    },
+    {
+      "time": "16–18 Oct",
+      "title": "All the supplies get through",
+      "focus": "Gibraltar",
+      "caption": "Eighteen of the convoy have arrived by the evening of the 16th. Two days later the rest reach Gibraltar. The allied fleet remains away to the east.",
+      "why": "The garrison has its supplies. The battle that follows cannot undo the arrival of the convoy.",
+      "watch": {
+        "sto": "Reaches the garrison",
+        "how": "Covers the delivery"
+      },
+      "paths": {
+        "sto": [
+          [
+            0,
+            58,
+            34
+          ],
+          [
+            0.31,
+            4,
+            23
+          ],
+          [
+            0.62,
+            -2,
+            5
+          ],
+          [
+            0.93,
+            13,
+            -13
+          ]
+        ]
+      },
+      "move": {
+        "bar": [
+          -9,
+          -9
+        ],
+        "hot": [
+          8,
+          1
+        ],
+        "how": [
+          -14,
+          6
+        ],
+        "hoo": [
+          7,
+          14
+        ],
+        "hug": [
+          -7,
+          25
+        ],
+        "mil": [
+          13,
+          30
+        ],
+        "cor": [
+          38,
+          -11
+        ],
+        "gue": [
+          57,
+          -17
+        ],
+        "cas": [
+          57,
+          -4
+        ],
+        "pic": [
+          35,
+          3
+        ],
+        "rob": [
+          53,
+          10
+        ]
+      },
+      "locations": {
+        "bar": "Northeast of Western entrance",
+        "hot": "South of Gibraltar",
+        "how": "East of Western entrance",
+        "hoo": "South of Gibraltar",
+        "hug": "East of Cape Spartel",
+        "mil": "Southwest of East of the Rock",
+        "cor": "North of East of the Rock",
+        "gue": "Northeast of East of the Rock",
+        "cas": "Northeast of East of the Rock",
+        "pic": "West of East of the Rock",
+        "rob": "Southeast of East of the Rock",
+        "sto": "Gibraltar"
+      }
+    },
+    {
+      "time": "19 Oct",
+      "title": "Howe sails out",
+      "focus": "Western entrance",
+      "caption": "The allied fleet reappears to the northeast. Howe moves west to clear the current and confined waters. Córdova follows him through the strait.",
+      "why": "The chart expands the Atlantic side of the passage. The British are on the northern side as the fleets move west.",
+      "watch": {
+        "how": "Clears the narrows",
+        "cor": "Follows into the Atlantic"
+      },
+      "exit": [
+        "sto"
+      ],
+      "move": {
+        "bar": [
+          -47,
+          -13
+        ],
+        "hot": [
+          -26,
+          -13
+        ],
+        "how": [
+          -6,
+          -9
+        ],
+        "hoo": [
+          12,
+          -7
+        ],
+        "hug": [
+          29,
+          -4
+        ],
+        "mil": [
+          49,
+          -7
+        ],
+        "cor": [
+          20,
+          13
+        ],
+        "gue": [
+          40,
+          12
+        ],
+        "cas": [
+          56,
+          20
+        ],
+        "pic": [
+          3,
+          16
+        ],
+        "rob": [
+          24,
+          28
+        ]
+      },
+      "locations": {
+        "bar": "Open Atlantic",
+        "hot": "North of Western entrance",
+        "how": "Southwest of Gibraltar",
+        "hoo": "South of Gibraltar",
+        "hug": "Northwest of East of the Rock",
+        "mil": "North of East of the Rock",
+        "cor": "West of East of the Rock",
+        "gue": "Southwest of East of the Rock",
+        "cas": "Southeast of East of the Rock",
+        "pic": "East of Western entrance",
+        "rob": "Southwest of East of the Rock"
+      }
+    },
+    {
+      "time": "20 Oct",
+      "title": "A short engagement near sunset",
+      "focus": "Cape Spartel",
+      "caption": "The leading allied ships catch up. The fleets exchange fire as darkness approaches. Only part of Córdova’s larger force gets close to the British.",
+      "why": "The two fleets draw apart overnight. Neither has taken a ship, and the action is not renewed the next day.",
+      "watch": {
+        "pic": "Reaches the British line",
+        "how": "Continues west"
+      },
+      "move": {
+        "bar": [
+          -58,
+          -14
+        ],
+        "hot": [
+          -38,
+          -14
+        ],
+        "how": [
+          -17,
+          -13
+        ],
+        "hoo": [
+          4,
+          -10
+        ],
+        "hug": [
+          24,
+          -8
+        ],
+        "mil": [
+          44,
+          -7
+        ],
+        "cor": [
+          -11,
+          4
+        ],
+        "gue": [
+          11,
+          9
+        ],
+        "cas": [
+          36,
+          10
+        ],
+        "pic": [
+          -34,
+          5
+        ],
+        "rob": [
+          53,
+          15
+        ]
+      },
+      "locations": {
+        "bar": "West of Open Atlantic",
+        "hot": "East of Open Atlantic",
+        "how": "Northeast of Western entrance",
+        "hoo": "Southwest of Gibraltar",
+        "hug": "Southeast of Gibraltar",
+        "mil": "North of East of the Rock",
+        "cor": "East of Western entrance",
+        "gue": "South of Gibraltar",
+        "cas": "Southwest of East of the Rock",
+        "pic": "West of Western entrance",
+        "rob": "Southeast of East of the Rock"
+      }
+    },
+    {
+      "time": "21 Oct",
+      "title": "The fleets separate",
+      "focus": "Open Atlantic",
+      "caption": "The British continue toward home, reaching Spithead on November 14. Córdova’s ships turn back. Gibraltar will hold until the news of peace.",
+      "why": "The three British relief efforts can be traced from the Moonlight Battle through the siege study to this final encounter.",
+      "watch": {
+        "how": "Completes the relief",
+        "cor": "Breaks contact"
+      },
+      "move": {
+        "bar": [
+          -58,
+          -32
+        ],
+        "hot": [
+          -37,
+          -27
+        ],
+        "how": [
+          -56,
+          -16
+        ],
+        "hoo": [
+          -34,
+          -13
+        ],
+        "hug": [
+          -51,
+          3
+        ],
+        "mil": [
+          -30,
+          6
+        ],
+        "cor": [
+          13,
+          10
+        ],
+        "gue": [
+          33,
+          14
+        ],
+        "cas": [
+          53,
+          6
+        ],
+        "pic": [
+          -6,
+          17
+        ],
+        "rob": [
+          51,
+          25
+        ]
+      },
+      "locations": {
+        "bar": "North of Open Atlantic",
+        "hot": "Northeast of Open Atlantic",
+        "how": "Northwest of Open Atlantic",
+        "hoo": "East of Open Atlantic",
+        "hug": "South of Open Atlantic",
+        "mil": "Western entrance",
+        "cor": "South of Gibraltar",
+        "gue": "Southwest of East of the Rock",
+        "cas": "East of East of the Rock",
+        "pic": "Southeast of Western entrance",
+        "rob": "South of East of the Rock"
+      }
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "version": 2,
+  "id": "sadras",
+  "name": "Sadras · An isolated rear ship",
+  "campaign": "American Revolution",
+  "start": "1782-02-17",
+  "theater": "Indian Ocean",
+  "date": "17 February 1782",
+  "place": "Off Sadras, Coromandel Coast, India",
+  "overview": [
+    "This was the first of five fleet encounters between Pierre André de Suffren and Sir Edward Hughes in the Indian Ocean. French participation in the American war overlapped here with the Second Anglo-Mysore War. Hyder Ali of Mysore had his own struggle with the East India Company. No American ships fought in these lines.",
+    "Suffren had inherited command when the Comte d’Orves died at sea. His transports were carrying troops to the Indian coast. Hughes, based at Madras, was also concerned for the recently captured Dutch harbor of Trincomalee."
+  ],
+  "review": "Wikipedia’s summary says eleven French ships. Its table lists twelve, matching Mahan and his note 144 distinguishing Hannibal from Annibal. Hughes says eight opposed five, whereas the article describes five then two. Check the actual participants and the captains of Hero and Worcester.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIV, Sadras. Capture and commissioning of Hannibal, the transports, King’s isolated Exeter, Hughes’s estimate, wind shift and deaths of two captains."
+    ],
+    [
+      "Wikipedia · Battle of Sadras",
+      "https://en.wikipedia.org/wiki/Battle_of_Sadras",
+      "The detailed table supplies the names. The summary and narrative count fewer ships than Mahan. Exact French sequences away from the flag remain uncertain."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "The chapter on Suffren and Hughes in the East Indies. Six captures including a transport with 300 soldiers, Superb fifth in line, Exeter last, the death of Reynolds and the withdrawal toward Trincomalee."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17820217,
+    "sea": true,
+    "islands": [
+      [
+        -89,
+        1,
+        27,
+        93
+      ]
+    ]
+  },
+  "places": {
+    "South of Madras": [
+      -42,
+      1
+    ],
+    "Sadras roads": [
+      -26,
+      16
+    ],
+    "Exeter": [
+      -30,
+      13
+    ],
+    "The van": [
+      29,
+      8
+    ],
+    "Coromandel coast": [
+      -45,
+      -7
+    ]
+  },
+  "related": [
+    "pondicherry",
+    "porto-praya",
+    "ushant-1781",
+    "providien"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Ships available, including the captured Hannibal in French service",
+    "sides": [
+      {
+        "name": "French",
+        "label": "French",
+        "commanders": [
+          "Pierre André de Suffren"
+        ],
+        "vessels": 12,
+        "units": [
+          {
+            "id": "her",
+            "name": "Héros · Suffren and the front group",
+            "short": "Héros",
+            "kind": "French command",
+            "note": "Suffren passed Exeter and reached Superb. The ships grouped with Héros are those listed ahead of her. Their markers give the published order, with no claim that all came equally close.",
+            "at": [
+              32,
+              -23
+            ],
+            "icon": "ship",
+            "location": "North of The van",
+            "children": [
+              {
+                "name": "Bizarre",
+                "role": "Chevalier de la Landelle-Roscanvec",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Orient",
+                "role": "Jean Baptiste Christy de La Pallière",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Sphinx",
+                "role": "Charles Louis du Chilleau de La Roche",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Vengeur",
+                "role": "Charles Gaspard Hyacinthe de Forbin La Barben",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Héros",
+                "role": "Félix d'Hesmivy de Moissac",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "two",
+            "name": "Hannibal and Annibal · Two separate ships",
+            "short": "Hannibal and Annibal",
+            "kind": "French ships in line",
+            "note": "Morard de Galles commanded Hannibal, captured from the British that January and later known as Petit Annibal. Tromelin’s Annibal was a larger ship which had fought at Porto Praya.",
+            "at": [
+              15,
+              -31
+            ],
+            "icon": "ship",
+            "location": "North of The van",
+            "children": [
+              {
+                "name": "Hannibal",
+                "role": "Justin Bonaventure Morard de Galles",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Annibal",
+                "role": "Bernard Boudin de Tromelin",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lag",
+            "name": "Sévère group · Following ships",
+            "short": "Sévère group",
+            "kind": "French rear",
+            "note": "Much of the second part of the fleet did not reach the expected position. This group represents the delay without attributing it to each captain.",
+            "at": [
+              0,
+              -39
+            ],
+            "icon": "ship",
+            "location": "Northeast of Coromandel coast",
+            "children": [
+              {
+                "name": "Sévère",
+                "role": "Chevalier de Villeneuve-Cillart",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Artésien",
+                "role": "François-Joseph-Hippolyte Bidé de Maurville",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Ajax",
+                "role": "René Joseph Bouvet de Précourt",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lee",
+            "name": "Brillant and Flamand · Outer pair",
+            "short": "Brillant and Flamand",
+            "kind": "French rear",
+            "note": "Two French ships got around Exeter. This grouping follows the last two names in the table. Their individual stations require confirmation.",
+            "at": [
+              -17,
+              -33
+            ],
+            "icon": "ship",
+            "location": "Northeast of Coromandel coast",
+            "children": [
+              {
+                "name": "Brillant",
+                "role": "Armand de Saint-Félix",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Flamand",
+                "role": "Louis-Hyacinte de Cavelier de Cuverville",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tro",
+            "name": "Troop transports · Bound for the coast",
+            "short": "Troop transports",
+            "kind": "Convoy",
+            "note": "Six vessels were captured from the separated convoy. Hannay reports that one carried 300 soldiers. Other transports carried troops on to the coast. Those aboard the transports are outside the line-of-battle count.",
+            "at": [
+              -43,
+              24
+            ],
+            "icon": "ship",
+            "location": "Southwest of Exeter",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "British",
+        "label": "British",
+        "commanders": [
+          "Sir Edward Hughes"
+        ],
+        "vessels": 9,
+        "units": [
+          {
+            "id": "van",
+            "name": "Eagle · Four leading ships",
+            "short": "Eagle",
+            "kind": "British van",
+            "note": "These four ships, ahead of the commander in chief, had difficulty returning to the assistance of the other five.",
+            "at": [
+              -6,
+              -8
+            ],
+            "icon": "ship",
+            "location": "Northeast of Sadras roads",
+            "children": [
+              {
+                "name": "Eagle",
+                "role": "Ambrose Reddall",
+                "offset": [
+                  -8.4,
+                  0
+                ]
+              },
+              {
+                "name": "Monmouth",
+                "role": "James Alms",
+                "offset": [
+                  -2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Worcester",
+                "role": "Captain to verify",
+                "offset": [
+                  2.8,
+                  0
+                ]
+              },
+              {
+                "name": "Burford",
+                "role": "Peter Rainier",
+                "offset": [
+                  8.4,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sup",
+            "name": "Superb · Edward Hughes",
+            "short": "Superb",
+            "kind": "British flagship",
+            "commanders": [
+              "Edward Hughes"
+            ],
+            "note": "Vice Admiral Sir Edward Hughes flew his flag in the fifth ship. Captain William Stevens was killed in the battle.",
+            "at": [
+              -19,
+              -10
+            ],
+            "icon": "ship",
+            "location": "Northeast of South of Madras"
+          },
+          {
+            "id": "mid",
+            "name": "Hero · After division",
+            "short": "Hero",
+            "kind": "British ships in line",
+            "note": "Three vessels separated the flagship from Exeter. Check the captain of Hero against the April roster at Providien.",
+            "at": [
+              -32,
+              -13
+            ],
+            "icon": "ship",
+            "location": "Northeast of Coromandel coast",
+            "children": [
+              {
+                "name": "Hero",
+                "role": "Captain disputed",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Isis",
+                "role": "Thomas Charles Lumley",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Monarca",
+                "role": "John Gell",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "exe",
+            "name": "Exeter · Richard King and Henry Reynolds",
+            "short": "Exeter",
+            "kind": "British rear",
+            "note": "Commodore Richard King’s vessel was last in line. Captain Henry Reynolds was killed. King remained with the ship and brought her through.",
+            "at": [
+              -48,
+              -14
+            ],
+            "icon": "ship",
+            "location": "Northwest of Coromandel coast"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "16 Feb",
+      "title": "The convoy is separated",
+      "focus": "South of Madras",
+      "caption": "Hughes has passed between the French and their transports in the night. He takes six vessels. According to Hannay, 300 soldiers are aboard just one of them. Suffren pursues but does not overtake before dark.",
+      "why": "Protecting the troops ashore and the convoy at sea made different demands on the French commander.",
+      "watch": {
+        "tro": "Loses several transports",
+        "sup": "Turns after the convoy"
+      },
+      "move": {
+        "van": [
+          -18,
+          17
+        ],
+        "sup": [
+          -31,
+          10
+        ],
+        "mid": [
+          -42,
+          3
+        ],
+        "exe": [
+          -51,
+          -6
+        ],
+        "tro": [
+          -50,
+          30
+        ],
+        "her": [
+          12,
+          -7
+        ],
+        "two": [
+          25,
+          -15
+        ],
+        "lag": [
+          38,
+          -23
+        ],
+        "lee": [
+          51,
+          -31
+        ]
+      },
+      "locations": {
+        "van": "East of Sadras roads",
+        "sup": "Exeter",
+        "mid": "South of Madras",
+        "exe": "West of Coromandel coast",
+        "tro": "Southwest of Exeter",
+        "her": "Northwest of The van",
+        "two": "North of The van",
+        "lag": "North of The van",
+        "lee": "Northeast of The van"
+      }
+    },
+    {
+      "time": "17 Feb",
+      "title": "A gap opens astern",
+      "focus": "Sadras roads",
+      "caption": "Hughes tries to close the gaps in his fleet while waiting for a sea breeze. The wind favors the approaching French. When he forms an eastward line, Exeter is well astern.",
+      "why": "Count the four ships ahead of Hughes. As the fleets meet, these are too far forward to help King at once.",
+      "watch": {
+        "exe": "Falls behind",
+        "van": "Heads seaward"
+      },
+      "exit": [
+        "tro"
+      ],
+      "move": {
+        "van": [
+          25,
+          10
+        ],
+        "sup": [
+          5,
+          11
+        ],
+        "mid": [
+          -9,
+          11
+        ],
+        "exe": [
+          -39,
+          14
+        ],
+        "her": [
+          -20,
+          -11
+        ],
+        "two": [
+          -31,
+          -17
+        ],
+        "lag": [
+          -39,
+          -27
+        ],
+        "lee": [
+          -52,
+          -18
+        ]
+      },
+      "locations": {
+        "van": "The van",
+        "sup": "West of The van",
+        "mid": "East of Sadras roads",
+        "exe": "West of Exeter",
+        "her": "Northeast of South of Madras",
+        "two": "Northeast of Coromandel coast",
+        "lag": "North of Coromandel coast",
+        "lee": "Northwest of Coromandel coast"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "Five ships bear the strain",
+      "focus": "Exeter",
+      "caption": "Héros passes Exeter and draws level with Superb. A few French ships reach the far side of the British rear, but many stay much farther out.",
+      "why": "The British report puts eight French ships against five. The small group around Exeter had a very different battle from the distant British van.",
+      "watch": {
+        "exe": "Separated on both sides",
+        "her": "Reaches Superb"
+      },
+      "move": {
+        "van": [
+          45,
+          11
+        ],
+        "sup": [
+          17,
+          11
+        ],
+        "mid": [
+          2,
+          11
+        ],
+        "exe": [
+          -26,
+          13
+        ],
+        "her": [
+          16,
+          -4
+        ],
+        "two": [
+          -10,
+          -3
+        ],
+        "lag": [
+          -27,
+          -18
+        ]
+      },
+      "paths": {
+        "lee": [
+          [
+            0,
+            -52,
+            -18
+          ],
+          [
+            0.31,
+            -47,
+            7
+          ],
+          [
+            0.62,
+            -43,
+            24
+          ],
+          [
+            0.93,
+            -26,
+            26
+          ]
+        ]
+      },
+      "locations": {
+        "van": "East of The van",
+        "sup": "West of The van",
+        "mid": "West of The van",
+        "exe": "Sadras roads",
+        "her": "Northwest of The van",
+        "two": "Northeast of Sadras roads",
+        "lag": "Northeast of Coromandel coast",
+        "lee": "South of Sadras roads"
+      }
+    },
+    {
+      "time": "About 6 pm",
+      "title": "A change in the breeze",
+      "focus": "The van",
+      "caption": "A shift to a southeasterly wind lets the leading British ships return toward their squadron. Exeter is still afloat. Both commanders have lost officers and men.",
+      "why": "The fleeting local advantage has passed. No ship of the battle line changes hands.",
+      "watch": {
+        "van": "Returns toward the fleet",
+        "exe": "Remains with Hughes"
+      },
+      "paths": {
+        "van": [
+          [
+            0,
+            45,
+            11
+          ],
+          [
+            0.47,
+            44,
+            -3
+          ],
+          [
+            0.93,
+            31,
+            -9
+          ]
+        ]
+      },
+      "move": {
+        "sup": [
+          18,
+          7
+        ],
+        "mid": [
+          0,
+          8
+        ],
+        "exe": [
+          -19,
+          12
+        ],
+        "her": [
+          6,
+          -10
+        ],
+        "two": [
+          -14,
+          -8
+        ],
+        "lag": [
+          -36,
+          -22
+        ],
+        "lee": [
+          -39,
+          24
+        ]
+      },
+      "locations": {
+        "sup": "West of The van",
+        "mid": "East of Sadras roads",
+        "exe": "Northeast of Sadras roads",
+        "her": "Northwest of The van",
+        "two": "Northeast of Exeter",
+        "lag": "Northeast of Coromandel coast",
+        "lee": "Southwest of Exeter",
+        "van": "North of The van"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "Different destinations",
+      "focus": "Coromandel coast",
+      "caption": "Suffren stands toward Pondicherry. Hughes continues toward Trincomalee, the port on Ceylon’s east coast. French troops ashore later join the campaign for Cuddalore.",
+      "why": "Two new British ships will join Hughes before the fleets meet again off Ceylon in April.",
+      "watch": {
+        "her": "Anchors off the coast",
+        "sup": "Goes south"
+      },
+      "move": {
+        "her": [
+          -36,
+          -12
+        ],
+        "two": [
+          -40,
+          -1
+        ],
+        "lag": [
+          -48,
+          -24
+        ],
+        "lee": [
+          -52,
+          11
+        ],
+        "van": [
+          32,
+          24
+        ],
+        "sup": [
+          15,
+          28
+        ],
+        "mid": [
+          -3,
+          31
+        ],
+        "exe": [
+          -20,
+          37
+        ]
+      },
+      "locations": {
+        "her": "Northeast of Coromandel coast",
+        "two": "South of Madras",
+        "lag": "North of Coromandel coast",
+        "lee": "Southwest of South of Madras",
+        "van": "South of The van",
+        "sup": "Southwest of The van",
+        "mid": "Southeast of Sadras roads",
+        "exe": "South of Sadras roads"
+      }
+    }
+  ]
+}

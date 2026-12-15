@@ -1,0 +1,559 @@
+{
+  "version": 2,
+  "id": "fort-slongo",
+  "name": "Fort Slongo · A return across the Sound",
+  "campaign": "American Revolution",
+  "start": "1781-10-01",
+  "theater": "New York and New Jersey",
+  "date": "1–3 October 1781",
+  "place": "Fort Salonga, Long Island, New York",
+  "overview": [
+    "While the allied armies were at Yorktown, Continental troops were still crossing Long Island Sound. The small post called Fort Slongo, also Salonga, stood east of the larger Loyalist base at Lloyd Harbor. Benjamin Tallmadge organized an expedition from Norwalk. Major Lemuel Trescott led the party ashore.",
+    "The record of this crossing extends beyond the infantry and dragoons. Joseph Lyon, a veteran of Caleb Brewster’s boats, described taking part in the capture in his 1832 pension deposition."
+  ],
+  "review": "Check Tallmadge’s position during the expedition and Trescott’s report, the spelling of Captain Richard’s name, the Skidmore guide and the post commander recorded as Valanstine. Verify 80–140 on the establishment against the 21 prisoners. The battle account names Elijah Churchill as the only American wounded. Compare Lyon’s deposition with Potter’s account, which may join separate events.",
+  "accuracy": "The chart compresses the crossing. The advance party’s landing point also stands for the later assembly. Local paths are illustrative. The command marker and the separately shown advance party do not increase the total. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Wikipedia · Battle of Fort Slongo",
+      "https://en.wikipedia.org/wiki/Battle_of_Fort_Slongo",
+      "Route from Norwalk, two parties of fifty, officers on the ground, absent commander, 3 October action and the prisoner breakdown. These company details still need military returns."
+    ],
+    [
+      "Journal of the American Revolution · Fort Franklin: Tory Bastion on Long Island Sound",
+      "https://allthingsliberty.com/2015/03/fort-franklin-tory-bastion-on-long-island-sound/",
+      "The relationship between Fort Slongo and Fort Franklin and Tallmadge’s role in overseeing the capture."
+    ],
+    [
+      "Journal of the American Revolution · Caleb Brewster's Spy Boat Boys",
+      "https://allthingsliberty.com/2023/11/caleb-brewsters-spy-boat-boys/",
+      "Joseph Lyon’s pension deposition of 1832 and a letter from Emery D. Potter in 1835, notes 34 and 35. Compare what each man says about the wound."
+    ],
+    [
+      "Wikipedia · Elijah Churchill",
+      "https://en.wikipedia.org/wiki/Elijah_Churchill",
+      "Promotion, citation for several actions and the 2 October date. The battle narrative places the capture early on the 3rd."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17811003,
+    "woods": [
+      [
+        -17,
+        27,
+        12,
+        9,
+        13
+      ],
+      [
+        39,
+        23,
+        12,
+        8,
+        13
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -23,
+          20
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          17,
+          24
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          45,
+          31
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        4,
+        25,
+        1
+      ],
+      [
+        -18,
+        -34,
+        2
+      ]
+    ],
+    "walls": [
+      [
+        21,
+        22,
+        33,
+        22
+      ],
+      [
+        33,
+        22,
+        33,
+        32
+      ],
+      [
+        33,
+        32,
+        21,
+        32
+      ],
+      [
+        21,
+        32,
+        21,
+        22
+      ]
+    ],
+    "sea": true,
+    "islands": [
+      [
+        0,
+        -54,
+        86,
+        26
+      ],
+      [
+        0,
+        55,
+        98,
+        44
+      ]
+    ]
+  },
+  "places": {
+    "Crab Meadow": [
+      -7,
+      16
+    ],
+    "Norwalk": [
+      -15,
+      -34
+    ],
+    "Long Island shore": [
+      6,
+      14
+    ],
+    "Fort Slongo": [
+      27,
+      27
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "setauket",
+    "setauket-december",
+    "fort-st-george",
+    "groton-heights",
+    "yorktown"
+  ],
+  "orderOfBattle": {
+    "strengthAt": "Reported infantry and dismounted dragoons departing Norwalk",
+    "sides": [
+      {
+        "name": "Continental expedition",
+        "label": "Continental expedition",
+        "commanders": [
+          "Tallmadge",
+          "Trescott"
+        ],
+        "people": 100,
+        "estimate": true,
+        "units": [
+          {
+            "id": "boa",
+            "name": "Whaleboats · Norwalk",
+            "short": "Whaleboats",
+            "kind": "Connecticut crossing",
+            "note": "The expedition crossed at night. Joseph Lyon recalled being at the taking of Fort Slongo while serving with Caleb Brewster. His precise boat and role are uncertain.",
+            "at": [
+              -14,
+              -23
+            ],
+            "icon": "boat",
+            "location": "South of Norwalk",
+            "roster": [
+              {
+                "name": "Joseph Lyon",
+                "role": "Reports service at Slongo in his 1832 deposition"
+              },
+              {
+                "name": "Caleb Brewster",
+                "role": "Lyon’s company commander, position at Slongo unverified"
+              }
+            ],
+            "separate": true
+          },
+          {
+            "id": "sco",
+            "name": "Churchill · Advance party",
+            "short": "Churchill",
+            "kind": "Sergeant, 2nd Light Dragoons",
+            "commanders": [
+              "Elijah Churchill"
+            ],
+            "note": "Elijah Churchill was sent ahead according to the battle article. It names Nathaniel Skidmore as guide. Churchill later received the Badge of Military Merit for service in several actions.",
+            "rows": 2,
+            "columns": 2,
+            "separate": true
+          },
+          {
+            "id": "tre",
+            "name": "Trescott · Expedition ashore",
+            "short": "Trescott",
+            "kind": "Major",
+            "commanders": [
+              "Trescott"
+            ],
+            "note": "The battle article names Lemuel Trescott as leader of the force that left Norwalk under Tallmadge’s authority. This marker identifies the commander of the men already shown.",
+            "rows": 1,
+            "columns": 1,
+            "roster": [
+              {
+                "name": "Benjamin Tallmadge",
+                "role": "Organized the expedition"
+              },
+              {
+                "name": "Lemuel Trescott",
+                "role": "Major, leading the party ashore"
+              }
+            ],
+            "icon": "officer",
+            "separate": true
+          },
+          {
+            "id": "dra",
+            "name": "Edgar · Dismounted dragoons",
+            "short": "Edgar",
+            "kind": "2nd Continental Light Dragoons",
+            "commanders": [
+              "Edgar"
+            ],
+            "note": "Captain Edgar’s contingent included Lieutenant Rogers’s advance. The exact size of that smaller party is not established.",
+            "people": 50,
+            "estimate": true,
+            "rows": 3,
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Captain Edgar",
+                "role": "Dismounted dragoons"
+              },
+              {
+                "name": "Lieutenant Rogers",
+                "role": "Advance"
+              },
+              {
+                "name": "Elijah Churchill",
+                "role": "Sergeant, wounded according to the article"
+              }
+            ]
+          },
+          {
+            "id": "inf",
+            "name": "Connecticut · Infantry",
+            "short": "Connecticut",
+            "kind": "Connecticut Line",
+            "note": "The article assigns fifty men to Captain Richard’s company. The parent regiment and the officer’s full name need confirmation.",
+            "people": 50,
+            "estimate": true,
+            "rows": 3,
+            "columns": 4
+          }
+        ]
+      },
+      {
+        "name": "Crown garrison",
+        "label": "Fort Slongo",
+        "units": [
+          {
+            "id": "gar",
+            "name": "Garrison · Fort Slongo",
+            "short": "Garrison",
+            "kind": "Local post",
+            "note": "The article places the post commander in New York during the action. The range of eighty to a hundred and forty in the summary is difficult to reconcile with the number accounted for afterward.",
+            "at": [
+              27,
+              27
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Fort Slongo",
+            "roster": [
+              {
+                "name": "Major Valanstine",
+                "role": "Reported absent, spelling to check"
+              },
+              {
+                "name": "Two captains",
+                "role": "Prisoners"
+              },
+              {
+                "name": "One lieutenant",
+                "role": "Prisoner"
+              },
+              {
+                "name": "Eighteen privates",
+                "role": "Prisoners"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "1 Oct",
+      "title": "An advance party",
+      "focus": "Crab Meadow",
+      "caption": "An advance party reaches the north shore of Long Island. The battle account credits Sergeant Elijah Churchill with leading the party and Nathaniel Skidmore with helping locally.",
+      "why": "The importance of this small post is easier to understand alongside Fort Franklin, farther west on Lloyd Harbor. The British and Loyalist posts connected local garrisons to ships in the Sound.",
+      "watch": {
+        "sco": "Visits the area",
+        "gar": "At the post"
+      },
+      "paths": {
+        "sco": [
+          [
+            0,
+            -8,
+            16
+          ],
+          [
+            0.93,
+            7,
+            24
+          ]
+        ]
+      },
+      "locations": {
+        "sco": "South of Long Island shore"
+      },
+      "mist": 0.21
+    },
+    {
+      "time": "2 Oct",
+      "title": "Two companies set out",
+      "focus": "Norwalk",
+      "caption": "A hundred men set out from Norwalk in whaleboats. Half are Connecticut infantry and half are dragoons making the trip without horses. Their immediate commander is Major Trescott.",
+      "why": "The totals apply to the troops carried. The surviving accounts do not establish whether boat crews were on the same return. The advance party is absorbed into the expedition for this scene.",
+      "watch": {
+        "boa": "Transports two companies"
+      },
+      "exit": [
+        "sco"
+      ],
+      "paths": {
+        "boa": [
+          [
+            0,
+            -14,
+            -23
+          ],
+          [
+            0.47,
+            -17,
+            -7
+          ],
+          [
+            0.93,
+            -9,
+            7
+          ]
+        ]
+      },
+      "locations": {
+        "boa": "North of Crab Meadow"
+      },
+      "mist": 0.24
+    },
+    {
+      "time": "3 Oct",
+      "title": "The force comes ashore",
+      "focus": "Long Island shore",
+      "caption": "The men land and move toward the post. Lieutenant Rogers is with the leading dragoons. The infantry approach on a separate route. Tallmadge’s exact position on the night is uncertain.",
+      "why": "The available evidence supports a division of command. The Journal describes Tallmadge as overseeing the operation. The battle account identifies Trescott, Edgar and Rogers on the ground.",
+      "watch": {
+        "tre": "Leads ashore",
+        "dra": "Rogers in front",
+        "inf": "Moves separately"
+      },
+      "paths": {
+        "tre": [
+          [
+            0,
+            -6,
+            16
+          ],
+          [
+            0.93,
+            7,
+            21
+          ]
+        ],
+        "dra": [
+          [
+            0,
+            1,
+            15
+          ],
+          [
+            0.93,
+            17,
+            22
+          ]
+        ],
+        "inf": [
+          [
+            0,
+            -4,
+            19
+          ],
+          [
+            0.93,
+            10,
+            32
+          ]
+        ]
+      },
+      "locations": {
+        "tre": "South of Long Island shore",
+        "dra": "Northwest of Fort Slongo",
+        "inf": "West of Fort Slongo"
+      },
+      "mist": 0.18
+    },
+    {
+      "time": "About 3 am",
+      "title": "The post falls",
+      "focus": "Fort Slongo",
+      "caption": "The dragoons enter the fort with Trescott’s party close behind. The Connecticut company remains outside. The garrison loses the post. The reported prisoners include three officers.",
+      "why": "The account lists two captains, one lieutenant and eighteen privates. Even with the reported dead and wounded, that list explains only part of the estimated garrison.",
+      "watch": {
+        "dra": "Enter the post",
+        "gar": "Prisoners taken",
+        "inf": "Remains outside"
+      },
+      "move": {
+        "tre": [
+          22,
+          27
+        ],
+        "dra": [
+          26,
+          24
+        ],
+        "inf": [
+          27,
+          34
+        ],
+        "gar": [
+          31,
+          29
+        ]
+      },
+      "locations": {
+        "tre": "Fort Slongo",
+        "dra": "Fort Slongo",
+        "inf": "South of Fort Slongo",
+        "gar": "Fort Slongo"
+      },
+      "mist": 0.15
+    },
+    {
+      "time": "Return",
+      "title": "A question in the pension file",
+      "focus": "Crab Meadow",
+      "caption": "The expedition destroys the buildings and stores and heads back to Connecticut. The battle account reports one American wounded, Elijah Churchill. Decades later a pension file raises another question.",
+      "why": "Lyon records serving at the fort and describes a wound in a boat capture. Emery Potter links the wound to Slongo but appears to have heard the story from others. A second casualty cannot be counted with confidence.",
+      "watch": {
+        "boa": "Waiting on the coast",
+        "tre": "Leads the return"
+      },
+      "exit": [
+        "gar"
+      ],
+      "paths": {
+        "tre": [
+          [
+            0,
+            22,
+            27
+          ],
+          [
+            0.47,
+            4,
+            20
+          ],
+          [
+            0.93,
+            -5,
+            17
+          ]
+        ],
+        "dra": [
+          [
+            0,
+            26,
+            24
+          ],
+          [
+            0.47,
+            12,
+            21
+          ],
+          [
+            0.93,
+            2,
+            15
+          ]
+        ],
+        "inf": [
+          [
+            0,
+            27,
+            34
+          ],
+          [
+            0.47,
+            5,
+            30
+          ],
+          [
+            0.93,
+            -9,
+            21
+          ]
+        ]
+      },
+      "locations": {
+        "tre": "Crab Meadow",
+        "dra": "Long Island shore",
+        "inf": "Crab Meadow"
+      },
+      "mist": 0.04
+    }
+  ]
+}

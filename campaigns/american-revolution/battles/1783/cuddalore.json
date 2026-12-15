@@ -1,0 +1,816 @@
+{
+  "version": 2,
+  "id": "cuddalore",
+  "name": "Cuddalore · News of peace at sea",
+  "campaign": "American Revolution",
+  "start": "1783-06-20",
+  "theater": "Indian Ocean",
+  "date": "20 June 1783",
+  "place": "Off Cuddalore, India",
+  "overview": [
+    "The last encounter between Suffren and Hughes came after preliminary peace agreements in Europe. News had yet to reach India. The British were besieging Cuddalore, where French and Mysorean troops held the port. Hyder Ali had died in December and his son Tipu Sultan continued Mysore’s war.",
+    "The British fleet had grown larger over the winter. Compare the ships here with those at Sadras. After the battle the decisive question for the besieging army was which fleet could stay off the town."
+  ],
+  "review": "Mahan and the battle account agree on the 15 and 18 ships. Suffren’s flag is shown separately in Cléopâtre following the ship and battle articles. Check his transfers, the strength landed after the action and the distinction between the June 29 news and the July 2 suspension.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIV, June 10–29, 1783. Sortie from Trincomalee, 1,200 soldiers embarked, northward engagement, Hughes’s report of sickness and the arrival of Medea."
+    ],
+    [
+      "Wikipedia · Battle of Cuddalore (1783)",
+      "https://en.wikipedia.org/wiki/Battle_of_Cuddalore_(1783)",
+      "Division lists and commanders. Distinguishes the action of June 20 from the later arrival of news and suspension of hostilities."
+    ],
+    [
+      "Wikipedia · French frigate Cléopâtre (1781)",
+      "https://en.wikipedia.org/wiki/French_frigate_Cléopâtre_(1781)",
+      "Identifies this ship as Suffren’s flagship during the June action."
+    ],
+    [
+      "Wikipedia · Treaty of Mangalore",
+      "https://en.wikipedia.org/wiki/Treaty_of_Mangalore",
+      "Separate date and parties to the 1784 settlement between Tipu Sultan and the East India Company."
+    ],
+    [
+      "Journal of the American Revolution · India: The Last Battle of the American Revolutionary War",
+      "https://allthingsliberty.com/2015/07/india-the-last-battle-of-the-american-revolutionary-war/",
+      "Hughes on sending Medea on 27 June, the June 29 truce mission and the distinction between returning and newly landed troops."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17830620,
+    "sea": true,
+    "islands": [
+      [
+        -87,
+        10,
+        34,
+        101
+      ]
+    ]
+  },
+  "places": {
+    "Porto Novo": [
+      -44,
+      21
+    ],
+    "Cuddalore": [
+      -42,
+      -8
+    ],
+    "Between the fleets": [
+      -3,
+      0
+    ],
+    "The centers": [
+      26,
+      0
+    ],
+    "North of town": [
+      -2,
+      -27
+    ]
+  },
+  "related": [
+    "pondicherry",
+    "trincomalee",
+    "cuddalore-siege"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Ships of the line on June 20, excluding frigates and transports",
+    "sides": [
+      {
+        "name": "Suffren and the relief fleet",
+        "label": "French",
+        "commanders": [
+          "Pierre André de Suffren"
+        ],
+        "vessels": 15,
+        "units": [
+          {
+            "id": "pey",
+            "name": "Peynier · Leading division",
+            "short": "Peynier",
+            "kind": "French van",
+            "note": "Antoine de Thomassin de Peynier and his flag captain Armand de Saint-Félix were in Fendant. Flamand and Ajax lost their commanders.",
+            "at": [
+              -5,
+              13
+            ],
+            "icon": "ship",
+            "location": "South of Between the fleets",
+            "children": [
+              {
+                "name": "Sphinx",
+                "role": "du Chilleau",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Brillant",
+                "role": "Lieutenant de Kersauson",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Fendant",
+                "role": "Armand de Saint-Félix",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Flamand",
+                "role": "Lieutenant Perier de Salvert",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Ajax",
+                "role": "Dupas de la Mancelière",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cen",
+            "name": "Héros group · Center division",
+            "short": "Héros group",
+            "kind": "French center",
+            "note": "Héros remained with the center, with Moissac commanding. Suffren used a separate frigate.",
+            "at": [
+              7,
+              24
+            ],
+            "icon": "ship",
+            "location": "Southeast of Between the fleets",
+            "children": [
+              {
+                "name": "Petit Annibal",
+                "role": "Jean André de Pas de Beaulieu",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Argonaute",
+                "role": "de Clavières",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Héros",
+                "role": "Félix d’Hesmivy de Moissac",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Illustre",
+                "role": "Bruyères de Chalabre",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Saint Michel",
+                "role": "de Beaumont-Lemaître",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rea",
+            "name": "Annibal group · After division",
+            "short": "Annibal group",
+            "kind": "French rear",
+            "commanders": [
+              "D’Aymar"
+            ],
+            "note": "D’Aymar now commanded Annibal. This group was less closely engaged than the van and center.",
+            "at": [
+              19,
+              34
+            ],
+            "icon": "ship",
+            "location": "South of The centers",
+            "children": [
+              {
+                "name": "Vengeur",
+                "role": "de Cuverville",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Sévère",
+                "role": "Lieutenant de Maurville de Langle",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Annibal",
+                "role": "d'Aymar",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Hardi",
+                "role": "Cramezel de Kerhué",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Artésien",
+                "role": "de Vignes d'Arrac",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cle",
+            "name": "Cléopâtre · Suffren’s flag",
+            "short": "Cléopâtre",
+            "kind": "French frigate",
+            "commanders": [
+              "Pierre André de Suffren"
+            ],
+            "note": "Pierre André de Suffren directed the fleet from this frigate according to the published lists. Her position relative to the center is approximate.",
+            "at": [
+              -12,
+              28
+            ],
+            "icon": "ship",
+            "location": "South of Between the fleets",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Hughes and the covering fleet",
+        "label": "British",
+        "commanders": [
+          "Hughes"
+        ],
+        "vessels": 18,
+        "units": [
+          {
+            "id": "bic",
+            "name": "Bickerton · Leading division",
+            "short": "Bickerton",
+            "kind": "British van",
+            "commanders": [
+              "Richard Bickerton"
+            ],
+            "note": "Commodore Sir Richard Bickerton was in Gibraltar with Thomas Hicks. Exeter, so isolated at Sadras, is now fifth in the leading division.",
+            "at": [
+              -25,
+              -15
+            ],
+            "icon": "ship",
+            "location": "East of Cuddalore",
+            "children": [
+              {
+                "name": "Defence",
+                "role": "Thomas Newnham",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Isis",
+                "role": "Christopher Halliday",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Gibraltar",
+                "role": "Thomas Hicks",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Inflexible",
+                "role": "John Whitmore Chetwynd",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Exeter",
+                "role": "John Smith",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hug",
+            "name": "Superb · Hughes and his center",
+            "short": "Superb",
+            "kind": "British center",
+            "note": "Sir Edward Hughes and flag captain Henry Newcome were in Superb. The British had gained three ships over their opponents in aggregate strength.",
+            "at": [
+              -17,
+              0
+            ],
+            "icon": "ship",
+            "location": "West of Between the fleets",
+            "children": [
+              {
+                "name": "Worcester",
+                "role": "Charles Hughes",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Africa",
+                "role": "Robert McDougall",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Sultan",
+                "role": "Andrew Mitchell",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Superb",
+                "role": "Henry Newcome",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Monarca",
+                "role": "John Gell",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Burford",
+                "role": "Peter Rainier",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Sceptre",
+                "role": "Samuel Graves",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kin",
+            "name": "King · After division",
+            "short": "King",
+            "kind": "British rear",
+            "commanders": [
+              "Richard King"
+            ],
+            "note": "Commodore Richard King was now in Hero with Theophilus Jones. James Alms still commanded Monmouth.",
+            "at": [
+              7,
+              1
+            ],
+            "icon": "ship",
+            "location": "East of Between the fleets",
+            "children": [
+              {
+                "name": "Magnanime",
+                "role": "Thomas Mackenzie",
+                "offset": [
+                  -5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Eagle",
+                "role": "William Clark",
+                "offset": [
+                  0,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Hero",
+                "role": "Theophilus Jones",
+                "offset": [
+                  5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Bristol",
+                "role": "James Burney",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Monmouth",
+                "role": "James Alms",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Cumberland",
+                "role": "William Allen",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sto",
+            "name": "Porto Novo transports · Army supplies",
+            "short": "Porto Novo transports",
+            "kind": "British supply fleet",
+            "note": "The British army ashore depended on stores coming through this anchorage. The transports are outside the line counts.",
+            "at": [
+              -39,
+              7
+            ],
+            "icon": "ship",
+            "location": "North of Porto Novo",
+            "separate": true
+          },
+          {
+            "id": "med",
+            "name": "Medea · Truce message",
+            "short": "Medea",
+            "kind": "British frigate",
+            "note": "This frigate brought news of the preliminary peace. She appears once, apart from the battle line.",
+            "icon": "ship",
+            "separate": true,
+            "roster": [
+              {
+                "name": "Erasmus Gower",
+                "role": "Captain of Medea, named in the fleet list"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "10–17 Jun",
+      "title": "A fleet arrives from the south",
+      "focus": "Cuddalore",
+      "caption": "Suffren sails from Trincomalee and finds Hughes near Porto Novo, south of Cuddalore. The British move out. Variable winds delay the French before they can reach the town.",
+      "why": "Moving the British fleet away already interrupts the army’s supply by sea. The French now have a chance to communicate with the garrison.",
+      "watch": {
+        "cle": "Reaches the town",
+        "sto": "Withdraws from the coast"
+      },
+      "move": {
+        "bic": [
+          17,
+          -20
+        ],
+        "hug": [
+          26,
+          2
+        ],
+        "kin": [
+          34,
+          24
+        ],
+        "sto": [
+          -24,
+          34
+        ],
+        "pey": [
+          -37,
+          -17
+        ],
+        "cen": [
+          -28,
+          0
+        ],
+        "rea": [
+          -16,
+          19
+        ],
+        "cle": [
+          -44,
+          1
+        ]
+      },
+      "locations": {
+        "bic": "East of North of town",
+        "hug": "The centers",
+        "kin": "South of The centers",
+        "sto": "Southeast of Porto Novo",
+        "pey": "Northeast of Cuddalore",
+        "cen": "Southeast of Cuddalore",
+        "rea": "Southwest of Between the fleets",
+        "cle": "South of Cuddalore"
+      }
+    },
+    {
+      "time": "18–20 Jun",
+      "title": "The garrison lends men",
+      "focus": "Between the fleets",
+      "caption": "Twelve hundred soldiers come aboard the French ships. The two fleets spend two days at sea before a westerly wind holds. Hughes forms a line heading north.",
+      "why": "The British fleet sits farther offshore. The French need enough time near Cuddalore to relieve the siege from the sea.",
+      "watch": {
+        "hug": "Forms the eastern line",
+        "cle": "Directs the relief fleet"
+      },
+      "exit": [
+        "sto"
+      ],
+      "move": {
+        "bic": [
+          40,
+          -14
+        ],
+        "hug": [
+          39,
+          11
+        ],
+        "kin": [
+          44,
+          34
+        ],
+        "pey": [
+          -6,
+          -10
+        ],
+        "cen": [
+          -5,
+          12
+        ],
+        "rea": [
+          -3,
+          34
+        ],
+        "cle": [
+          -25,
+          12
+        ]
+      },
+      "locations": {
+        "bic": "Northeast of The centers",
+        "hug": "Southeast of The centers",
+        "kin": "Southeast of The centers",
+        "pey": "North of Between the fleets",
+        "cen": "South of Between the fleets",
+        "rea": "South of Between the fleets",
+        "cle": "Northeast of Porto Novo"
+      }
+    },
+    {
+      "time": "4–7 pm",
+      "title": "The fleets move north",
+      "focus": "The centers",
+      "caption": "Suffren’s ships come forward together. The two lines head up the coast. The front and middle see more fighting than the rear. Both fleets suffer heavy casualties, but neither loses a ship.",
+      "why": "The French line holds together more successfully than it did at Trincomalee. Survival of the fleets leaves open the question of who will return.",
+      "watch": {
+        "pey": "Advances beside Bickerton",
+        "hug": "Stays off the coast"
+      },
+      "move": {
+        "pey": [
+          13,
+          -22
+        ],
+        "cen": [
+          15,
+          0
+        ],
+        "rea": [
+          11,
+          24
+        ],
+        "cle": [
+          -5,
+          0
+        ],
+        "bic": [
+          37,
+          -24
+        ],
+        "hug": [
+          39,
+          -2
+        ],
+        "kin": [
+          42,
+          24
+        ]
+      },
+      "locations": {
+        "pey": "East of North of town",
+        "cen": "West of The centers",
+        "rea": "Southeast of Between the fleets",
+        "cle": "Between the fleets",
+        "bic": "Northeast of The centers",
+        "hug": "East of The centers",
+        "kin": "Southeast of The centers"
+      }
+    },
+    {
+      "time": "21–25 Jun",
+      "title": "Hughes leaves for Madras",
+      "focus": "North of town",
+      "caption": "The French anchor north of Cuddalore. Hughes reports damaged ships, little water and more than a thousand men ill with scurvy. He goes on to Madras. Suffren returns to the town on June 23.",
+      "why": "The besiegers have lost contact with their supply ships. The soldiers on board the French fleet can rejoin the defenders.",
+      "watch": {
+        "hug": "Continues north",
+        "cle": "Regains the anchorage"
+      },
+      "move": {
+        "bic": [
+          41,
+          -37
+        ],
+        "hug": [
+          39,
+          -17
+        ],
+        "kin": [
+          46,
+          5
+        ],
+        "cle": [
+          -45,
+          -7
+        ]
+      },
+      "paths": {
+        "pey": [
+          [
+            0,
+            13,
+            -22
+          ],
+          [
+            0.47,
+            -13,
+            -35
+          ],
+          [
+            0.93,
+            -36,
+            -23
+          ]
+        ],
+        "cen": [
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            0.47,
+            -7,
+            -20
+          ],
+          [
+            0.93,
+            -30,
+            -3
+          ]
+        ],
+        "rea": [
+          [
+            0,
+            11,
+            24
+          ],
+          [
+            0.47,
+            -9,
+            -2
+          ],
+          [
+            0.93,
+            -21,
+            18
+          ]
+        ]
+      },
+      "locations": {
+        "bic": "North of The centers",
+        "hug": "Northeast of The centers",
+        "kin": "East of The centers",
+        "cle": "Cuddalore",
+        "pey": "North of Cuddalore",
+        "cen": "Southeast of Cuddalore",
+        "rea": "East of Porto Novo"
+      }
+    },
+    {
+      "time": "29 Jun",
+      "title": "Peace news arrives",
+      "focus": "Cuddalore",
+      "caption": "Medea arrives under a flag of truce. News of the preliminary settlement brings a halt to the fighting here. The Anglo-Mysore conflict continues until the Treaty of Mangalore in 1784.",
+      "why": "The time it takes for news to cross oceans explains the late date of the action. The separate peace with Mysore also shows the limits of a single timeline for these wars.",
+      "watch": {
+        "med": "Brings news of peace",
+        "cle": "Receives the message"
+      },
+      "exit": [
+        "bic",
+        "hug",
+        "kin"
+      ],
+      "paths": {
+        "med": [
+          [
+            0,
+            31,
+            -36
+          ],
+          [
+            0.47,
+            -4,
+            -28
+          ],
+          [
+            0.93,
+            -13,
+            -9
+          ]
+        ]
+      },
+      "locations": {
+        "med": "Northwest of Between the fleets"
+      }
+    }
+  ]
+}

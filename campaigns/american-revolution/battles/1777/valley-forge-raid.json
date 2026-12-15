@@ -1,0 +1,730 @@
+{
+  "version": 2,
+  "id": "valley-forge-raid",
+  "name": "Valley Forge · The September raid",
+  "campaign": "American Revolution",
+  "start": "1777-09-18",
+  "theater": "Philadelphia campaign",
+  "date": "18 September 1777",
+  "place": "Valley Forge, Pennsylvania",
+  "overview": [
+    "Three months before the winter encampment, Valley Forge was a supply depot. The commissary and quartermaster had stored flour, grain, tools and camp equipment near the mills. Ironmaster William Dewees had warned against concentrating stores here.",
+    "After the Battle of the Clouds the Schuylkill ran high. The men who normally moved the stores were away on militia duty. Could Washington’s officers save the supplies before a British column arrived?"
+  ],
+  "review": "Wikipedia attributes the raid to Hessians under Knyphausen. The Journal identifies Harcourt and Craig, and Lossing describes British dragoons. Check the orders and returns before adding a separate Hessian detachment. Verify the dismounted contingent, exact date of the burning, allocation of Lee’s riders, Hamilton’s swim and quantities saved or lost.",
+  "accuracy": "The September episode precedes the later camp. The route of the barge and the positions of the British supports illustrate sequence only. Lee’s marker follows the men who leave on horseback. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "Valley Forge, old flour mill at headquarters, pp. 332–333. Hamilton by boat, Lee by bridge and the exchange of news. Lossing’s numbers for Lee’s party and statement that no one was hurt conflict with other testimony."
+    ],
+    [
+      "Wikipedia · Valley Forge",
+      "https://en.wikipedia.org/wiki/Valley_Forge",
+      "Site, Dewees’s objections, date and two American officers. The identification of Knyphausen’s men and the total loss of supplies require comparison with the Journal."
+    ],
+    [
+      "Journal of the American Revolution · The Battle of Valley Forge",
+      "https://allthingsliberty.com/2018/01/battle-valley-forge/",
+      "Biddle’s 16 September letter, British ordnance report and orders, Lee’s memoirs, Hamilton’s letter to Hancock on 18 September and Sarah Stephens’s later recollection. See notes 6–14."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17770918,
+    "hills": [
+      [
+        18,
+        16,
+        24,
+        14,
+        5
+      ],
+      [
+        -43,
+        21,
+        13,
+        11,
+        4
+      ]
+    ],
+    "woods": [
+      [
+        -43,
+        24,
+        16,
+        9,
+        13
+      ],
+      [
+        15,
+        28,
+        20,
+        9,
+        14
+      ],
+      [
+        42,
+        -28,
+        15,
+        8,
+        15
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -148.1,
+          46.4
+        ],
+        [
+          -37,
+          7
+        ],
+        [
+          -21,
+          5
+        ],
+        [
+          -10,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          34,
+          30
+        ],
+        [
+          148.4,
+          119.5
+        ]
+      ],
+      [
+        3,
+        [
+          -12,
+          2
+        ],
+        [
+          -7,
+          -11
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        14,
+        [
+          -148,
+          -23.6
+        ],
+        [
+          -43,
+          -22
+        ],
+        [
+          -21,
+          -20
+        ],
+        [
+          4,
+          -17
+        ],
+        [
+          57,
+          -14
+        ],
+        [
+          148,
+          6.6
+        ]
+      ],
+      [
+        5,
+        [
+          -58.5,
+          148.3
+        ],
+        [
+          -18,
+          33
+        ],
+        [
+          -21,
+          6
+        ],
+        [
+          -19,
+          -19
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        -15,
+        9,
+        2
+      ],
+      [
+        -14,
+        -6,
+        1
+      ]
+    ],
+    "bridges": [
+      [
+        -27,
+        5,
+        -15,
+        5,
+        4
+      ]
+    ]
+  },
+  "places": {
+    "Storehouses": [
+      -12,
+      4
+    ],
+    "Valley Creek": [
+      -20,
+      0
+    ],
+    "Mount Joy": [
+      15,
+      15
+    ],
+    "River landing": [
+      -7,
+      -11
+    ],
+    "Schuylkill River": [
+      3,
+      -18
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "brandywine",
+    "battle-of-the-clouds",
+    "paoli",
+    "valley-forge"
+  ],
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Continental and local parties",
+        "label": "Continental and local parties",
+        "commanders": [
+          "Hamilton",
+          "Lee"
+        ],
+        "units": [
+          {
+            "id": "bid",
+            "name": "Biddle · Forage master general",
+            "short": "Biddle",
+            "kind": "Colonel",
+            "note": "Clement Biddle examined the stores on 16 September and reported to Washington. His letter describes the shortage of workers and cautions that the inventory might be inaccurate.",
+            "at": [
+              -14,
+              2
+            ],
+            "rows": 1,
+            "columns": 1,
+            "location": "Storehouses",
+            "icon": "officer"
+          },
+          {
+            "id": "ham",
+            "name": "Hamilton · Headquarters staff",
+            "short": "Hamilton",
+            "kind": "Lieutenant colonel",
+            "commanders": [
+              "Hamilton"
+            ],
+            "note": "Alexander Hamilton was one of Washington’s aides. He reported the loss of his horse and casualties in a letter to John Hancock that same day.",
+            "rows": 1,
+            "columns": 1,
+            "icon": "officer"
+          },
+          {
+            "id": "lee",
+            "name": "Lee · Virginia dragoons",
+            "short": "Lee",
+            "kind": "Captain",
+            "commanders": [
+              "Lee"
+            ],
+            "note": "Henry Lee III had eight riders by the Journal account. Two went up Mount Joy. Four later joined Hamilton and the others left with Lee. The party splits during the action.",
+            "rows": 1,
+            "columns": 2,
+            "icon": "rider"
+          },
+          {
+            "id": "dew",
+            "name": "Dewees · Local party",
+            "short": "Dewees",
+            "kind": "Pennsylvania militia",
+            "note": "Colonel William Dewees Jr. owned the works. The Journal places eight militiamen with him. Their individual movements and destination after the encounter are uncertain.",
+            "people": 8,
+            "estimate": true,
+            "at": [
+              -11,
+              6
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "Storehouses"
+          },
+          {
+            "id": "rid",
+            "name": "Riders · Mount Joy",
+            "short": "Riders",
+            "kind": "Detached dragoons",
+            "note": "Part of Lee’s eight in the Journal reconstruction. Lossing credits Hamilton with sending the two uphill. The Journal names Lee.",
+            "people": 2,
+            "estimate": true,
+            "rows": 1,
+            "columns": 2,
+            "icon": "rider"
+          },
+          {
+            "id": "bar",
+            "name": "Barge · Hamilton’s crossing",
+            "short": "Barge",
+            "kind": "Flat-bottomed boat",
+            "note": "Four of the dragoons joined Hamilton in the boat, according to Lee. Hamilton mentioned two boats at the landing. Only one crossing is shown.",
+            "icon": "boat",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "British detachment",
+        "label": "British detachment",
+        "commanders": [
+          "William Harcourt",
+          "Craig"
+        ],
+        "units": [
+          {
+            "id": "har",
+            "name": "Harcourt · Mounted party",
+            "short": "Harcourt",
+            "kind": "16th Light Dragoons",
+            "commanders": [
+              "William Harcourt"
+            ],
+            "note": "Lieutenant Colonel William Harcourt commanded the dragoons. The Journal describes two mounted troops. Their strength is uncertain.",
+            "at": [
+              44,
+              30
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "Southeast of Mount Joy",
+            "icon": "rider"
+          },
+          {
+            "id": "dis",
+            "name": "Dismounted · Dragoons",
+            "short": "Dismounted",
+            "kind": "Dismounted contingent",
+            "note": "The Journal reports two hundred accompanying the mounted troops. Regimental allocation and timing are less certain than the presence of cavalry.",
+            "people": 200,
+            "estimate": true,
+            "at": [
+              51,
+              35
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southeast of Mount Joy"
+          },
+          {
+            "id": "cra",
+            "name": "Craig · Light infantry",
+            "short": "Craig",
+            "kind": "Three companies",
+            "commanders": [
+              "Craig"
+            ],
+            "note": "Major Peter Craig of the 57th Foot led three companies in the expedition. His own regiment does not identify the parent regiments of all three companies.",
+            "at": [
+              35,
+              35
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Southeast of Mount Joy"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "16 Sept",
+      "title": "Flour without haulers",
+      "focus": "Storehouses",
+      "caption": "Colonel Biddle stops to examine the magazine. The river landing is within four hundred yards, but laborers have been called away. He promises exemption from militia duty to anyone who helps move the supplies.",
+      "why": "A British informant reports 3,800 barrels of flour. An estimate of about 4,000 barrels of grain and flour describes a slightly different inventory. Neither is a tally of what the British captured.",
+      "watch": {
+        "bid": "Reports to Washington",
+        "dew": "Local owner"
+      },
+      "move": {
+        "bid": [
+          -15,
+          -3
+        ]
+      },
+      "locations": {
+        "bid": "Valley Creek"
+      }
+    },
+    {
+      "time": "18 Sept",
+      "title": "An assignment on the river",
+      "focus": "Valley Creek",
+      "caption": "Alexander Hamilton and Henry Lee arrive in the afternoon. General William Maxwell has been asked to help, but they must work with a handful of militia and dragoons. A British detachment approaches from the south.",
+      "why": "The British order described in the Journal assumes a deserted magazine. The article names two troops of the 16th Light Dragoons, dismounted dragoons and three companies of light infantry.",
+      "watch": {
+        "ham": "At the storehouses",
+        "lee": "With the dragoons",
+        "har": "Leads the detachment"
+      },
+      "exit": [
+        "bid"
+      ],
+      "paths": {
+        "ham": [
+          [
+            0,
+            -35,
+            7
+          ],
+          [
+            0.93,
+            -10,
+            1
+          ]
+        ],
+        "lee": [
+          [
+            0,
+            -31,
+            9
+          ],
+          [
+            0.93,
+            -5,
+            6
+          ]
+        ]
+      },
+      "move": {
+        "har": [
+          30,
+          24
+        ],
+        "dis": [
+          39,
+          28
+        ],
+        "cra": [
+          30,
+          32
+        ]
+      },
+      "locations": {
+        "har": "Southeast of Mount Joy",
+        "dis": "Southeast of Mount Joy",
+        "cra": "Southeast of Mount Joy",
+        "ham": "Storehouses",
+        "lee": "East of Storehouses"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "The party separates",
+      "focus": "Mount Joy",
+      "caption": "Two riders go up Mount Joy. Hamilton takes possession of a boat by the landing. As the British come over the hill, the riders turn back with British horsemen close behind.",
+      "why": "Lee’s later account describes how his men split. The returns for the entire British division would be a poor estimate of how many men actually came down to the landing.",
+      "watch": {
+        "rid": "On Mount Joy",
+        "ham": "Reaches the boat",
+        "har": "Comes over the hill"
+      },
+      "move": {
+        "lee": [
+          -6,
+          -2
+        ],
+        "ham": [
+          -9,
+          -8
+        ],
+        "har": [
+          22,
+          18
+        ],
+        "cra": [
+          19,
+          26
+        ],
+        "dis": [
+          31,
+          21
+        ]
+      },
+      "enter": {
+        "bar": [
+          -8,
+          -13
+        ]
+      },
+      "paths": {
+        "rid": [
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0.93,
+            15,
+            15
+          ]
+        ]
+      },
+      "locations": {
+        "lee": "Northeast of Storehouses",
+        "ham": "River landing",
+        "har": "Southeast of Mount Joy",
+        "cra": "South of Mount Joy",
+        "dis": "East of Mount Joy",
+        "bar": "River landing",
+        "rid": "Mount Joy"
+      }
+    },
+    {
+      "time": "Encounter",
+      "title": "A bridge and a boat",
+      "focus": "River landing",
+      "caption": "Four dragoons join Hamilton in the boat. The two riders reach the bridge ahead of Lee, who crosses Valley Creek with his remaining men. Hamilton faces the flooded Schuylkill.",
+      "why": "Lossing appears to count two more riders than the Journal. This scene follows the latter’s reading of Lee. The bridge and boat led to different banks of different streams.",
+      "watch": {
+        "bar": "Carries Hamilton",
+        "rid": "Cross first",
+        "lee": "Escapes west",
+        "har": "Reaches the mills"
+      },
+      "exit": [
+        "ham",
+        "dew"
+      ],
+      "paths": {
+        "rid": [
+          [
+            0,
+            15,
+            15
+          ],
+          [
+            0.31,
+            1,
+            0
+          ],
+          [
+            0.62,
+            -22,
+            5
+          ],
+          [
+            0.93,
+            -35,
+            8
+          ]
+        ],
+        "lee": [
+          [
+            0,
+            -6,
+            -2
+          ],
+          [
+            0.31,
+            -13,
+            4
+          ],
+          [
+            0.62,
+            -23,
+            5
+          ],
+          [
+            0.93,
+            -30,
+            5
+          ]
+        ],
+        "har": [
+          [
+            0,
+            22,
+            18
+          ],
+          [
+            0.47,
+            9,
+            6
+          ],
+          [
+            0.93,
+            -3,
+            0
+          ]
+        ]
+      },
+      "move": {
+        "cra": [
+          11,
+          11
+        ],
+        "dis": [
+          16,
+          7
+        ],
+        "bar": [
+          -5,
+          -17
+        ]
+      },
+      "locations": {
+        "cra": "Mount Joy",
+        "dis": "North of Mount Joy",
+        "bar": "North of River landing",
+        "rid": "Southwest of Valley Creek",
+        "lee": "Southwest of Valley Creek",
+        "har": "Northeast of Storehouses"
+      }
+    },
+    {
+      "time": "18 Sept",
+      "title": "Hamilton reports to Hancock",
+      "focus": "Schuylkill River",
+      "caption": "The boat makes slow progress. Hamilton reaches the far bank. His report to John Hancock says one man was killed and another wounded. He warns that the British are close enough to threaten Philadelphia.",
+      "why": "The Journal describes a swim. The letter it quotes confirms the crossing and casualties without giving this detail. Lossing’s account of an unharmed party is difficult to square with the letter.",
+      "watch": {
+        "ham": "Across the Schuylkill",
+        "lee": "Separated from Hamilton",
+        "bar": "Crossing disputed"
+      },
+      "move": {
+        "bar": [
+          2,
+          -21
+        ],
+        "lee": [
+          -45,
+          10
+        ],
+        "rid": [
+          -52,
+          14
+        ],
+        "har": [
+          -7,
+          -6
+        ],
+        "dis": [
+          5,
+          3
+        ],
+        "cra": [
+          0,
+          9
+        ]
+      },
+      "paths": {
+        "ham": [
+          [
+            0,
+            4,
+            -28
+          ],
+          [
+            0.93,
+            13,
+            -34
+          ]
+        ]
+      },
+      "locations": {
+        "bar": "Schuylkill River",
+        "lee": "West of Valley Creek",
+        "rid": "Southwest of Valley Creek",
+        "har": "River landing",
+        "dis": "Northwest of Mount Joy",
+        "cra": "Southeast of Storehouses",
+        "ham": "Northeast of Schuylkill River"
+      }
+    },
+    {
+      "time": "Afterward",
+      "title": "The depot is lost",
+      "focus": "Storehouses",
+      "caption": "British troops take the stores left behind. Sarah Stephens later remembers the burning of the forge and buildings. Lee sends word that Hamilton may have been lost. Washington can reassure Hamilton in turn that Lee is safe.",
+      "why": "The surviving accounts tell us more about the two officers than the fate of Dewees’s militia or the inventory. When the army returns in December, it must build a camp and arrange a new system of supply.",
+      "watch": {
+        "har": "Secures the depot",
+        "cra": "Near the works"
+      },
+      "exit": [
+        "bar",
+        "rid",
+        "ham",
+        "lee"
+      ],
+      "move": {
+        "har": [
+          -12,
+          2
+        ],
+        "dis": [
+          -6,
+          5
+        ],
+        "cra": [
+          -1,
+          1
+        ]
+      },
+      "locations": {
+        "har": "Storehouses",
+        "dis": "East of Storehouses",
+        "cra": "East of Storehouses"
+      }
+    }
+  ]
+}

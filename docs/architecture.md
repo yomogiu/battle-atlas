@@ -1,0 +1,106 @@
+# How Battle Atlas fits together
+
+A campaign owns its studies, evidence, regression tests and any custom scene code. An ordinary study is a single editable JSON file. It travels between the source tree, Workshop and saved library with its order of battle and references intact.
+
+## Source layout
+
+```text
+campaigns/
+  american-revolution/
+    campaign.json
+    battles/1775/concord.json
+    research/
+    tests/
+  french-revolution/
+    campaign.json
+    battles/1789/bastille.json
+    battles/1792/valmy.json
+    extensions/bastille/
+    extensions/valmy/
+    tests/
+src/
+  engine/
+    index.js
+    compile.js
+    legacy.js
+    order-of-battle.js
+    scenes.js
+    actors/
+    movement/
+    rendering/
+    terrain/
+    validation/
+  library/
+  viewer/
+  workshop/
+  ui/
+  assets/
+  index.html
+  main.js
+scripts/
+tests/
+examples/
+docs/
+```
+
+* [Engine](../src/engine/index.js) exposes the shared compiler and renderer. It works without a DOM, file access, a campaign catalog or a particular study. A compile call validates a private copy, resolves the order of battle, builds per-scene positions and returns a playable object. `battle.pack` retains portable source data. `battle.sides` contains the compiled units, including positions and locations. A call to `battle.build()` creates a fresh world.
+* [Library](../src/library/catalog.js) applies trusted campaign extensions to built-in studies, sorts by date and chooses the opening study. The same functions run in the browser and Node. A [roster report](../src/library/order-of-battle.js) uses only normalized study data.
+* [Viewer](../src/viewer/player.js) owns playback state, input and rendering. It delegates labels, story panels, the order of battle, search, audio and map gestures to separate modules. The [Workshop](../src/workshop/editor.js) works on a draft and sends it through the same compiler before saving or previewing it. Both use shared [UI helpers](../src/ui).
+* [Node tooling](../scripts) reads and checks the repository, runs render verification and bundles the app. The browser never scans directories or loads modules named by an imported study.
+* [Tests](../tests) cover general behavior and integration. Campaign-specific expectations stay with the [American](../campaigns/american-revolution/tests) and [French](../campaigns/french-revolution/tests) studies.
+
+## Add a campaign
+
+1. Create `campaigns/<campaign-id>/campaign.json`. Match `id` to the directory name. The display `name` must be unique across campaigns.
+2. Put each [version 2 study](study-format.md) in `battles/<year>/<study-id>.json` under that directory. Use the manifest’s display name for `campaign` and an ISO calendar date for `start`. Optional nested folders after the year are supported. All study IDs must be unique across campaigns because URLs and saved files use them.
+3. Keep citations with each study. Store supporting files in a sibling `research/` directory and put focused regression tests in `tests/*.test.js`. Discovery visits only published JSON in the battles tree. Hidden directories are skipped.
+4. Run `node atlas.cjs check campaigns/<campaign-id>`, then `npm test` and `npm run build`. For a single draft use `node atlas.cjs check drafts/my-study.json`. The complete build checks links and IDs across the library.
+
+A minimal manifest needs only its ID and name.
+
+```json
+{
+  "id": "practice",
+  "name": "Practice"
+}
+```
+
+The optional `description` explains coverage. Use `sequence` to give an array of study IDs for a date with more than one event, as in the [April 19 sequence](../campaigns/american-revolution/campaign.json). Other ties use study ID. One manifest may set `opening` to a local ID. The offline command can override that default.
+
+## Campaign extensions
+
+Place trusted code in `extensions/<study-id>/index.js`. Add that ID to the owning manifest’s `extensions` list and use `"terrain": {"preset": "<study-id>"}` in the corresponding study. Only declared presets are loaded. An imported JSON file cannot supply an executable path.
+
+The default export supplies `build()` to create the terrain and optionally `prepare(battle)` for built-in choreography or labels. Keep generated geometry, per-visit state and random generators local to the preset. The [Valmy module](../campaigns/french-revolution/extensions/valmy/index.js) builds relief around the mill. The [Bastille module](../campaigns/french-revolution/extensions/bastille/index.js) also supplies custom crowd movement, garrison heights and bridge timing. Its narrative, sources, forces and scene references are in [bastille.json](../campaigns/french-revolution/battles/1789/bastille.json).
+
+The built-in Bastille has custom choreography and is excluded from the Workshop template menu. A JSON copy using its terrain gets the ordinary formation sampler. Only the registered catalog entry receives the special behavior.
+
+## Use the engine directly
+
+Run this example from the repository root as a Node ES module.
+
+```js
+import { readFileSync } from 'node:fs';
+import { compile } from './src/engine/index.js';
+
+const file = 'campaigns/american-revolution/battles/1775/concord.json';
+const battle = compile(readFileSync(file, 'utf8'));
+const world = battle.build();
+const halfway = battle.actors(world, 2, battle, 0.5);
+console.log(battle.stages, halfway.figures.length);
+```
+
+Use `createCompiler(new Map([[id, preset]]))` to provide terrain presets explicitly. The [training field](../examples/training-field.js) shows an example paired with [ordinary JSON](../examples/training-field.json). For built-in behavior, `loadCatalog()` in [scripts/catalog.js](../scripts/catalog.js) returns the compiled `atlas`, its `opening`, source `files` and the registered `compile` function. Pass a campaign directory to work with just that campaign.
+
+## Upgrading an existing checkout
+
+| Earlier location or command | Current equivalent |
+| --- | --- |
+| `packs/<id>.json` | `campaigns/<campaign-id>/battles/<year>/<id>.json` |
+| `research/revolution/` | [campaigns/american-revolution/research](../campaigns/american-revolution/research) |
+| Shared globals and concatenated scripts in `dist/js/` | ES modules in [src](../src) |
+| `node catalog.cjs` | `node atlas.cjs list` to inspect the catalog. Builds discover studies automatically. |
+| `node test-kit.cjs` and `node verify.cjs` | `npm test` and `npm run verify` |
+| `node build.cjs` and `out/` | `npm ci` followed by `npm run build` writes `dist/` |
+
+The root `atlas.cjs`, `kit.cjs` and `offline.cjs` entry points remain available. The build uses esbuild to bundle the module graph, manifests and studies for direct use from disk. The offline edition inlines both fonts and their license texts. Rebuild before publishing the contents of `dist/`. Existing URLs use the same study IDs and scene numbers.

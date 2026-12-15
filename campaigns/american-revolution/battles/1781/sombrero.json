@@ -1,0 +1,480 @@
+{
+  "version": 2,
+  "id": "sombrero",
+  "name": "Sombrero · Willem Krul’s convoy",
+  "campaign": "American Revolution",
+  "start": "1781-02-04",
+  "theater": "Caribbean",
+  "date": "4 February 1781",
+  "place": "Off Sombrero, north of Sint Eustatius",
+  "overview": [
+    "One group of merchantmen had already escaped the harbour when the British took Sint Eustatius. Rear Admiral Willem Krul was escorting them north toward Europe in a Dutch ship of the line called Mars. A frigate with the same name remained behind.",
+    "On learning about the sailing, George Rodney sent three ships after the convoy. Captain Francis Reynolds overtook Krul near Sombrero. The news that their two countries were at war had reached the British first."
+  ],
+  "review": "The operation histories and most vessel accounts put about thirty merchantmen in this convoy. Hannay gives 130. Do not combine it with the ships taken in the roadstead. Check the duration, casualties, reports of Krul’s last order and whether all the merchantmen were brought back. Sibyl appears as Sybil in some narratives. Reynolds also appears under the later name Reynolds-Moreton.",
+  "accuracy": "Sombrero is a point of reference. The interception is placed west of it for illustration. The voyage back to Sint Eustatius runs beyond the frame. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Opening of the chapter on the 1781 campaign in the West Indies. Thirty ships sailed two days before Rodney’s arrival and were brought back."
+    ],
+    [
+      "David Hannay · Rodney",
+      "https://www.gutenberg.org/ebooks/52155",
+      "The St. Eustatius operation. Gives two ships of the line and a frigate against one escort, names Krull and reports his death, but gives a much larger convoy."
+    ],
+    [
+      "Wikipedia · Action of 4 February 1781",
+      "https://en.wikipedia.org/wiki/Action_of_4_February_1781",
+      "The ship and captain table, off Sombrero on 4 February, thirty minutes, reported casualties, return to the island and later name Prince Edward."
+    ],
+    [
+      "Wikipedia · Willem Krul",
+      "https://en.wikipedia.org/wiki/Willem_Krul_(Dutch_Navy_officer)",
+      "The convoy’s departure, the state of Krul’s information, refusal, outcome and burial."
+    ],
+    [
+      "Wikipedia · Francis Reynolds-Moreton",
+      "https://en.wikipedia.org/wiki/Francis_Reynolds-Moreton,_3rd_Baron_Ducie",
+      "Monarch from September 1780, service with Hood, pursuit of Krul and later command at the Chesapeake."
+    ],
+    [
+      "Wikipedia · HMS Sibyl (1779)",
+      "https://en.wikipedia.org/wiki/HMS_Sibyl_(1779)",
+      "Command transfer to FitzGerald and the February pursuit."
+    ],
+    [
+      "Wikipedia · Dutch frigate Mars (1769)",
+      "https://en.wikipedia.org/wiki/Dutch_frigate_Mars_(1769)",
+      "Identifies the smaller Mars at the island under Van Bijland and dates her surrender to 3 February."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810204,
+    "sea": true,
+    "islands": [
+      [
+        50,
+        -29,
+        6,
+        12
+      ]
+    ]
+  },
+  "places": {
+    "Northward route": [
+      1,
+      0
+    ],
+    "Off Sombrero": [
+      -6,
+      -10
+    ],
+    "The two squadrons": [
+      -6,
+      -6
+    ],
+    "Back toward Sint Eustatius": [
+      10,
+      22
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "sint-eustatius",
+    "fort-royal",
+    "dogger-bank",
+    "battle-capes"
+  ],
+  "orderOfBattle": {
+    "fleetAt": "Naval vessels at the encounter, excluding merchantmen",
+    "sides": [
+      {
+        "name": "Dutch convoy",
+        "label": "Dutch convoy",
+        "commanders": [
+          "Rear Adm. Willem Krul"
+        ],
+        "vessels": 1,
+        "units": [
+          {
+            "id": "mar",
+            "name": "Mars · Rear Adm. Willem Krul",
+            "short": "Mars",
+            "kind": "Dutch ship of the line",
+            "commanders": [
+              "Rear Adm. Willem Krul"
+            ],
+            "note": "Krul, a schout-bij-nacht in the Dutch Navy, commanded the only escort. The account mentions his flag captain without establishing his name here. This Mars later served the British as Prince Edward.",
+            "at": [
+              6,
+              -3
+            ],
+            "icon": "ship",
+            "location": "Northward route"
+          },
+          {
+            "id": "con",
+            "name": "Convoy · For the Netherlands",
+            "short": "Convoy",
+            "kind": "Homeward merchantmen",
+            "note": "About thirty vessels, some carrying sugar. Three markers follow the reported dispersal. Their relative places and individual names are unknown.",
+            "at": [
+              -10,
+              -17
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Merchant group A",
+                "role": "Illustrative grouping",
+                "offset": [
+                  -8,
+                  0
+                ]
+              },
+              {
+                "name": "Merchant group B",
+                "role": "Illustrative grouping",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Merchant group C",
+                "role": "Illustrative grouping",
+                "offset": [
+                  8,
+                  0
+                ]
+              }
+            ],
+            "location": "Northwest of Off Sombrero"
+          }
+        ]
+      },
+      {
+        "name": "Royal Navy",
+        "label": "Royal Navy",
+        "commanders": [
+          "Francis Reynolds"
+        ],
+        "vessels": 3,
+        "units": [
+          {
+            "id": "mon",
+            "name": "Monarch · Francis Reynolds",
+            "short": "Monarch",
+            "kind": "Ship of the line",
+            "commanders": [
+              "Francis Reynolds"
+            ],
+            "note": "Captain Francis Reynolds commanded the pursuit. He had joined Hood’s reinforcement and would later serve with Graves at the Chesapeake. His later surname was Reynolds-Moreton.",
+            "at": [
+              18,
+              32
+            ],
+            "icon": "ship",
+            "location": "Southeast of Back toward Sint Eustatius"
+          },
+          {
+            "id": "pan",
+            "name": "Panther · John Harvey",
+            "short": "Panther",
+            "kind": "Ship of the line",
+            "commanders": [
+              "John Harvey"
+            ],
+            "note": "Captain John Harvey commanded Panther in the West Indies. The action table records one wounded in his ship.",
+            "at": [
+              38,
+              25
+            ],
+            "icon": "ship",
+            "location": "East of Back toward Sint Eustatius"
+          },
+          {
+            "id": "sib",
+            "name": "Sibyl · Lord Charles FitzGerald",
+            "short": "Sibyl",
+            "kind": "Frigate",
+            "commanders": [
+              "Lord Charles FitzGerald"
+            ],
+            "note": "FitzGerald had succeeded Thomas Pasley in September 1780. The vessel appears under two spellings in her own history. Her account also identifies Reynolds and Krul.",
+            "at": [
+              -4,
+              34
+            ],
+            "icon": "ship",
+            "location": "Southwest of Back toward Sint Eustatius"
+          },
+          {
+            "id": "prz",
+            "name": "Mars · Taken by Reynolds",
+            "short": "Mars",
+            "kind": "Captured Dutch escort",
+            "note": "The British took Mars to Sint Eustatius. She entered British service under a different name. This marker replaces Krul’s ship after the surrender.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "George Pulteney",
+                "role": "Later command as Prince Edward"
+              },
+              {
+                "name": "James Macnamara",
+                "role": "Subsequent command in British service"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "3 Feb",
+      "title": "A convoy outside the harbour",
+      "focus": "Northward route",
+      "caption": "At Sint Eustatius the British hear that a convoy has left for Europe. Reynolds sails with Monarch, Panther and Sibyl. The Dutch merchantmen are already well north of the captured port.",
+      "why": "The comparison covers naval vessels. Krul also had responsibility for some thirty merchantmen. They had sailed before the British seized the vessels in the harbour.",
+      "watch": {
+        "mar": "Escorts the convoy",
+        "mon": "Leads the pursuit",
+        "con": "Heads north"
+      },
+      "move": {
+        "mar": [
+          0,
+          -6
+        ],
+        "con": [
+          -22,
+          -24
+        ],
+        "mon": [
+          14,
+          20
+        ],
+        "pan": [
+          27,
+          14
+        ],
+        "sib": [
+          -9,
+          23
+        ]
+      },
+      "locations": {
+        "mar": "East of The two squadrons",
+        "con": "Northwest of Off Sombrero",
+        "mon": "Back toward Sint Eustatius",
+        "pan": "Northeast of Back toward Sint Eustatius",
+        "sib": "West of Back toward Sint Eustatius"
+      }
+    },
+    {
+      "time": "4 Feb",
+      "title": "An unexpected demand",
+      "focus": "Off Sombrero",
+      "caption": "The British overtake the Dutch near Sombrero. Reynolds demands surrender. According to Krul’s biography the Dutch admiral has yet to learn of the declaration of war. He refuses.",
+      "why": "Britain declared war in December. On this route the naval orders sent out from London had travelled more quickly than the news reaching some of the people at sea.",
+      "watch": {
+        "mon": "Calls for surrender",
+        "mar": "Krul refuses",
+        "pan": "Comes up with Monarch"
+      },
+      "move": {
+        "mar": [
+          -5,
+          -11
+        ],
+        "mon": [
+          4,
+          2
+        ],
+        "pan": [
+          13,
+          -7
+        ],
+        "sib": [
+          -17,
+          7
+        ],
+        "con": [
+          -31,
+          -26
+        ]
+      },
+      "locations": {
+        "mar": "Off Sombrero",
+        "mon": "Northward route",
+        "pan": "Northeast of Northward route",
+        "sib": "Southwest of The two squadrons",
+        "con": "Northwest of Off Sombrero"
+      }
+    },
+    {
+      "time": "Half an hour",
+      "title": "The escort surrenders",
+      "focus": "The two squadrons",
+      "caption": "While the merchantmen try to get away, the three British ships engage Mars. Krul is mortally wounded. The flag of Mars comes down after about half an hour.",
+      "why": "The action table gives eight Dutch dead, seven wounded and three British wounded. The more general accounts confirm Krul’s death but give little detail about the rest of the crews.",
+      "watch": {
+        "mar": "Krul mortally wounded",
+        "con": "Merchant vessels scatter",
+        "mon": "Takes the surrender"
+      },
+      "move": {
+        "mar": [
+          -10,
+          -13
+        ],
+        "mon": [
+          -7,
+          -1
+        ],
+        "pan": [
+          4,
+          -12
+        ],
+        "sib": [
+          -22,
+          -8
+        ],
+        "con": [
+          -41,
+          -32
+        ]
+      },
+      "locations": {
+        "mar": "Off Sombrero",
+        "mon": "The two squadrons",
+        "pan": "East of Off Sombrero",
+        "sib": "West of Off Sombrero",
+        "con": "Northwest of Off Sombrero"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The prizes go back to the island",
+      "focus": "Back toward Sint Eustatius",
+      "caption": "Reynolds brings the prizes back to Sint Eustatius. Krul is buried on the island with military honours. The captured Dutch ship of the line later serves in the Royal Navy under the name Prince Edward.",
+      "why": "The Dutch frigate Mars captured in port had a different captain, Van Bijland. The two captures occurred a day apart. The repeated name can easily hide the loss of a second ship.",
+      "watch": {
+        "prz": "The captured escort",
+        "con": "Brought back to port",
+        "mon": "Returns to the island"
+      },
+      "exit": [
+        "mar"
+      ],
+      "paths": {
+        "prz": [
+          [
+            0,
+            -10,
+            -13
+          ],
+          [
+            0.47,
+            8,
+            13
+          ],
+          [
+            0.93,
+            21,
+            26
+          ]
+        ],
+        "mon": [
+          [
+            0,
+            -7,
+            -1
+          ],
+          [
+            0.47,
+            7,
+            20
+          ],
+          [
+            0.93,
+            8,
+            34
+          ]
+        ],
+        "pan": [
+          [
+            0,
+            4,
+            -12
+          ],
+          [
+            0.47,
+            22,
+            1
+          ],
+          [
+            0.93,
+            39,
+            19
+          ]
+        ],
+        "sib": [
+          [
+            0,
+            -22,
+            -8
+          ],
+          [
+            0.47,
+            -28,
+            -21
+          ],
+          [
+            0.93,
+            -15,
+            30
+          ]
+        ],
+        "con": [
+          [
+            0,
+            -41,
+            -32
+          ],
+          [
+            0.47,
+            -30,
+            -10
+          ],
+          [
+            0.93,
+            -8,
+            12
+          ]
+        ]
+      },
+      "locations": {
+        "prz": "East of Back toward Sint Eustatius",
+        "mon": "South of Back toward Sint Eustatius",
+        "pan": "East of Back toward Sint Eustatius",
+        "sib": "West of Back toward Sint Eustatius",
+        "con": "Southwest of Northward route"
+      }
+    }
+  ]
+}

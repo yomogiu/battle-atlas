@@ -1,0 +1,738 @@
+{
+  "version": 2,
+  "id": "musgrove-mill",
+  "name": "Musgrove Mill · The ford on the Enoree",
+  "campaign": "American Revolution",
+  "start": "1780-08-19",
+  "theater": "Southern campaign",
+  "date": "19 August 1780",
+  "place": "Enoree River, SC",
+  "overview": [
+    "The mill on the Enoree River supplied grain and stood near a crossing. James Williams, Isaac Shelby and Elijah Clarke rode toward the Loyalist post expecting to meet a force about their own size. A patrol encountered their scouts, and a local farmer told them provincial reinforcements had arrived.",
+    "The parties included Georgians, South Carolinians and men from the western settlements of North Carolina, some in what is now Tennessee. Their separate paths through the war converged here for about an hour."
+  ],
+  "review": "The Trust and the battle article give 19 August and about 200 against 500. Lossing and the NPS handbook give the 18th. Lossing credits Williams with the movement at the ford and counts about 300 opponents. Verify Inman’s role, the listed detachments, the casualty figures and whether Ferguson immediately pursued the victors.",
+  "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
+  "sources": [
+    [
+      "B. J. Lossing · Pictorial Field-Book of the Revolution, II",
+      "https://www.gutenberg.org/ebooks/49352",
+      "End of the account of Ninety-Six and the Enoree. Places the sides north and south of the river and names Innis, Fraser and Clary. The date and strengths differ."
+    ],
+    [
+      "National Park Service · Kings Mountain National Military Park",
+      "https://www.gutenberg.org/ebooks/59192",
+      "The approach to Kings Mountain connects Musgrove’s Mill with Ferguson’s orders and pauses in his movements."
+    ],
+    [
+      "Wikipedia · Battle of Musgrove Mill",
+      "https://en.wikipedia.org/wiki/Battle_of_Musgrove_Mill",
+      "The participant list identifies district regiments and provincial contingents. Their strength, presence in separate bodies and attachment to each wing remain uncertain."
+    ],
+    [
+      "New Georgia Encyclopedia · Elijah Clarke",
+      "https://www.georgiaencyclopedia.org/articles/history-archaeology/elijah-clarke-1742-1799/",
+      "Confirms Clarke’s move into the Carolinas and his part in the fighting at Musgrove’s Mill."
+    ],
+    [
+      "American Battlefield Trust · Musgrove Mill · The ford on the Enoree",
+      "https://www.battlefields.org/learn/revolutionary-war/battles/musgrove-mill",
+      "Checks the three militia commands, the warning, Inman’s crossing, the critical movement of Clarke and news from Camden."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17800819,
+    "hills": [
+      [
+        -6,
+        -17,
+        32,
+        9,
+        5
+      ]
+    ],
+    "woods": [
+      [
+        -25,
+        -5,
+        12,
+        9,
+        17
+      ],
+      [
+        19,
+        -18,
+        23,
+        10,
+        27
+      ],
+      [
+        -37,
+        24,
+        20,
+        17,
+        29
+      ],
+      [
+        46,
+        23,
+        14,
+        8,
+        13
+      ]
+    ],
+    "roads": [
+      [
+        3,
+        [
+          -90.8,
+          -148.7
+        ],
+        [
+          -7,
+          -17
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          124,
+          148.7
+        ]
+      ]
+    ],
+    "rivers": [
+      [
+        5,
+        [
+          -148,
+          24.6
+        ],
+        [
+          -46,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          31,
+          12
+        ],
+        [
+          148.9,
+          5.1
+        ]
+      ]
+    ],
+    "farms": [
+      [
+        10,
+        15,
+        1
+      ]
+    ]
+  },
+  "places": {
+    "Road north of the mill": [
+      -9,
+      -9
+    ],
+    "Enoree ford": [
+      0,
+      5
+    ],
+    "Western end of the ridge": [
+      -19,
+      -15
+    ],
+    "Musgrove Mill": [
+      10,
+      15
+    ]
+  },
+  "related": [
+    "fishing-creek",
+    "augusta-1780",
+    "kings-mountain"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "strengthAt": "Estimated force at the ford, using the American Battlefield Trust",
+    "sides": [
+      {
+        "name": "Patriot militia",
+        "label": "Patriot militia",
+        "commanders": [
+          "Williams",
+          "Isaac Shelby",
+          "Elijah Clarke"
+        ],
+        "people": 200,
+        "estimate": true,
+        "units": [
+          {
+            "id": "she",
+            "name": "Shelby · Right wing",
+            "short": "Shelby",
+            "kind": "North Carolina militia",
+            "commanders": [
+              "Isaac Shelby"
+            ],
+            "note": "Isaac Shelby brought men from the western settlements. The Trust puts him on the Patriot right. The county names are drawn from the article’s participant list.",
+            "at": [
+              -48,
+              -29
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Sullivan County",
+                "role": "North Carolina militia",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "Burke County",
+                "role": "North Carolina militia",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Washington County",
+                "role": "North Carolina militia",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "Northwest of Western end of the ridge"
+          },
+          {
+            "id": "wil",
+            "name": "Williams · South Carolinians",
+            "short": "Williams",
+            "kind": "South Carolina militia",
+            "commanders": [
+              "Williams"
+            ],
+            "note": "Lossing gives James Williams overall command. The Trust describes three cooperating colonels. Samuel Hammond also appears in the roster. The district labels represent parties of men from those commands.",
+            "at": [
+              -29,
+              -35
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "1st Spartan",
+                "role": "South Carolina militia",
+                "offset": [
+                  -4.2,
+                  -2
+                ]
+              },
+              {
+                "name": "2nd Spartan",
+                "role": "South Carolina militia",
+                "offset": [
+                  0,
+                  -2
+                ]
+              },
+              {
+                "name": "Roebuck’s battalion",
+                "role": "South Carolina militia",
+                "offset": [
+                  4.2,
+                  -2
+                ]
+              },
+              {
+                "name": "Lower District",
+                "role": "South Carolina militia",
+                "offset": [
+                  -2.1,
+                  2
+                ]
+              },
+              {
+                "name": "Little River District",
+                "role": "South Carolina militia",
+                "offset": [
+                  2.1,
+                  2
+                ]
+              }
+            ],
+            "location": "Northwest of Western end of the ridge"
+          },
+          {
+            "id": "cla",
+            "name": "Clarke · Georgians",
+            "short": "Clarke",
+            "kind": "Georgia militia",
+            "commanders": [
+              "Elijah Clarke"
+            ],
+            "note": "Colonel Elijah Clarke had left Georgia with a small party to keep fighting in the Carolinas. His men moved against the Loyalist right.",
+            "at": [
+              -12,
+              -34
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Wilkes County",
+                "role": "Georgia",
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ],
+            "location": "North of Western end of the ridge"
+          },
+          {
+            "id": "inm",
+            "name": "Inman · Advance party",
+            "short": "Inman",
+            "kind": "Mounted militia",
+            "commanders": [
+              "Shadrach Inman"
+            ],
+            "note": "Captain Shadrach Inman led a small party across the ford in the Trust account. He was killed during the action. The men are included in the larger force.",
+            "at": [
+              -26,
+              -22
+            ],
+            "rows": 2,
+            "columns": 2,
+            "location": "Northwest of Western end of the ridge",
+            "icon": "rider"
+          }
+        ]
+      },
+      {
+        "name": "Alexander Innes and local Loyalists",
+        "label": "Provincials and militia",
+        "commanders": [
+          "Alexander Innes"
+        ],
+        "people": 500,
+        "estimate": true,
+        "units": [
+          {
+            "id": "inn",
+            "name": "Innes · Provincial detachments",
+            "short": "Innes",
+            "kind": "Provincial infantry",
+            "commanders": [
+              "Alexander Innes"
+            ],
+            "note": "Alexander Innes commanded the reinforced force. Wikipedia names Abraham de Peyster among his officers, while Lossing also names a Major Fraser. The list identifies the parent regiments of the reported detachments.",
+            "at": [
+              12,
+              24
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "South Carolina Royalists",
+                "role": "Provincial infantry",
+                "offset": [
+                  -4.2,
+                  0
+                ]
+              },
+              {
+                "name": "New Jersey Volunteers",
+                "role": "Provincial infantry",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "DeLancey’s Brigade",
+                "role": "1st Battalion detachment",
+                "offset": [
+                  4.2,
+                  0
+                ]
+              }
+            ],
+            "location": "South of Musgrove Mill"
+          },
+          {
+            "id": "clr",
+            "name": "Clary · Loyalist contingent",
+            "short": "Clary",
+            "kind": "South Carolina militia",
+            "commanders": [
+              "Daniel Clary"
+            ],
+            "note": "Daniel Clary was among the militia leaders on the south bank. Which companies joined the advance across the river is uncertain.",
+            "at": [
+              -6,
+              25
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Dutch Fork militia",
+                "role": "South Carolina militia",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Fanning’s militia",
+                "role": "South Carolina militia",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "location": "Southwest of Musgrove Mill"
+          },
+          {
+            "id": "pat",
+            "name": "Patrol · Men at the ford",
+            "short": "Patrol",
+            "kind": "Loyalist pickets",
+            "note": "A small party met the approaching scouts. This marker stands for men detached from the post.",
+            "at": [
+              -3,
+              10
+            ],
+            "rows": 3,
+            "columns": 4,
+            "location": "Enoree ford"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "News of reinforcements",
+      "focus": "Road north of the mill",
+      "caption": "The scouts encounter a Loyalist patrol. The three Patriot parties learn of the new arrivals at the mill and gather on a ridge on the north side of the river.",
+      "why": "The ride has exhausted the horses. The men who expected to surprise the camp now have to decide whether to stay together or disperse.",
+      "watch": {
+        "inm": "Returns toward the ridge",
+        "wil": "Gathers the district parties"
+      },
+      "paths": {
+        "pat": [
+          [
+            0,
+            -3,
+            10
+          ],
+          [
+            0.47,
+            -4,
+            0
+          ],
+          [
+            0.93,
+            -2,
+            11
+          ]
+        ],
+        "inm": [
+          [
+            0,
+            -26,
+            -22
+          ],
+          [
+            0.47,
+            -5,
+            -3
+          ],
+          [
+            0.93,
+            -8,
+            -11
+          ]
+        ]
+      },
+      "move": {
+        "she": [
+          -24,
+          -17
+        ],
+        "wil": [
+          -4,
+          -19
+        ],
+        "cla": [
+          14,
+          -15
+        ]
+      },
+      "locations": {
+        "she": "Western end of the ridge",
+        "wil": "Northeast of Road north of the mill",
+        "cla": "East of Road north of the mill",
+        "pat": "South of Enoree ford",
+        "inm": "Road north of the mill"
+      }
+    },
+    {
+      "time": "19 Aug",
+      "title": "A party crosses the ford",
+      "focus": "Enoree ford",
+      "caption": "Inman’s men cross to the south bank and then turn back. Innes follows across the river. The provincial infantry and militia move up the road toward the ridge.",
+      "why": "The order of the crossings is better documented than the arrangement of each provincial detachment. The mill and camp remain behind the advancing men.",
+      "watch": {
+        "inm": "Returns from the south bank",
+        "inn": "Leads men across the Enoree"
+      },
+      "paths": {
+        "inm": [
+          [
+            0,
+            -8,
+            -11
+          ],
+          [
+            0.23,
+            0,
+            5
+          ],
+          [
+            0.47,
+            3,
+            13
+          ],
+          [
+            0.7,
+            0,
+            4
+          ],
+          [
+            0.93,
+            -9,
+            -13
+          ]
+        ],
+        "pat": [
+          [
+            0,
+            -2,
+            11
+          ],
+          [
+            0.47,
+            0,
+            5
+          ],
+          [
+            0.93,
+            -3,
+            -4
+          ]
+        ],
+        "inn": [
+          [
+            0,
+            12,
+            24
+          ],
+          [
+            0.47,
+            0,
+            5
+          ],
+          [
+            0.93,
+            1,
+            -1
+          ]
+        ]
+      },
+      "move": {
+        "clr": [
+          1,
+          11
+        ]
+      },
+      "locations": {
+        "clr": "South of Enoree ford",
+        "inm": "Road north of the mill",
+        "pat": "Southeast of Road north of the mill",
+        "inn": "North of Enoree ford"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "Shelby gives ground",
+      "focus": "Western end of the ridge",
+      "caption": "The provincial advance bears hard on Shelby. Some of his men give way. Clarke presses forward against the other end of Innes’s line. Innes falls wounded and Inman is killed.",
+      "why": "The strength of the local parties and the precise position of the reserve are uncertain. The Trust emphasizes Clarke’s movement and Shelby’s rally.",
+      "watch": {
+        "she": "Gives way on the right",
+        "cla": "Advances on the opposite flank",
+        "inn": "Wounded in the fighting"
+      },
+      "move": {
+        "she": [
+          -28,
+          -25
+        ],
+        "cla": [
+          17,
+          -6
+        ],
+        "inn": [
+          -16,
+          -11
+        ],
+        "pat": [
+          -13,
+          -14
+        ],
+        "wil": [
+          -3,
+          -13
+        ],
+        "inm": [
+          -18,
+          -16
+        ]
+      },
+      "paths": {
+        "clr": [
+          [
+            0,
+            1,
+            11
+          ],
+          [
+            0.47,
+            0,
+            3
+          ],
+          [
+            0.93,
+            6,
+            -5
+          ]
+        ]
+      },
+      "locations": {
+        "she": "Northwest of Western end of the ridge",
+        "cla": "Northeast of Enoree ford",
+        "inn": "Western end of the ridge",
+        "pat": "East of Western end of the ridge",
+        "wil": "Northeast of Road north of the mill",
+        "inm": "Western end of the ridge",
+        "clr": "Northeast of Enoree ford"
+      }
+    },
+    {
+      "time": "Withdrawal",
+      "title": "A victory interrupted by news",
+      "focus": "Musgrove Mill",
+      "caption": "Shelby rallies. The Loyalists fall back to the ford and many become prisoners. Word of Gates’s defeat at Camden ends plans for another operation. The Patriot parties separate.",
+      "why": "The victory leaves local resistance intact. Within weeks, Shelby and Williams will again be on the same field at Kings Mountain.",
+      "watch": {
+        "she": "Rallies his men",
+        "inn": "Withdraws across the river"
+      },
+      "exit": [
+        "inm",
+        "pat"
+      ],
+      "move": {
+        "she": [
+          -17,
+          -9
+        ],
+        "wil": [
+          -2,
+          -4
+        ],
+        "cla": [
+          12,
+          0
+        ]
+      },
+      "paths": {
+        "inn": [
+          [
+            0,
+            -16,
+            -11
+          ],
+          [
+            0.47,
+            0,
+            5
+          ],
+          [
+            0.93,
+            13,
+            28
+          ]
+        ],
+        "clr": [
+          [
+            0,
+            6,
+            -5
+          ],
+          [
+            0.47,
+            0,
+            5
+          ],
+          [
+            0.93,
+            -4,
+            19
+          ]
+        ]
+      },
+      "locations": {
+        "she": "South of Western end of the ridge",
+        "wil": "Southeast of Road north of the mill",
+        "cla": "Northeast of Enoree ford",
+        "inn": "South of Musgrove Mill",
+        "clr": "South of Enoree ford"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1403 @@
+{
+  "version": 2,
+  "id": "saint-kitts",
+  "name": "St Kitts · Holding the anchorage",
+  "campaign": "American Revolution",
+  "start": "1782-01-24",
+  "theater": "Caribbean",
+  "date": "24 January – 14 February 1782",
+  "place": "Basseterre and Brimstone Hill, St Kitts",
+  "overview": [
+    "After the Chesapeake, Samuel Hood and François Joseph Paul de Grasse met again in the West Indies. Contrary winds had frustrated a French move on Barbados. On St Kitts the Marquis de Bouillé had troops ashore before Hood could arrive from Antigua.",
+    "A successful British fleet movement and the fall of a British island belong to the same story. Compare Hood’s position in Basseterre Roads on January 26 with the isolation of the garrison at Brimstone Hill."
+  ],
+  "review": "The French table names 26, consistent with Mahan’s initial 24 plus two smaller vessels. The battle article and Hannay give 29 on the 25th. Mahan counts 32 after more arrivals. The comparison covers only named ships. Compare the 12 February negotiations with Shirley’s offer on the 13th. Check the exact ground detachments, Prescott’s reembarkation on 29 January and Hood’s departure on 14 February.",
+  "accuracy": "The chart enlarges the coastal strip for the garrison and landing parties. Offshore groups follow the fleet lists, with selected vessels tracked separately. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XII, January 23–February 14. Initial strength, delay off Nevis, eyewitness accounts from Canada and the changing numbers offshore."
+    ],
+    [
+      "Wikipedia · Battle of Saint Kitts",
+      "https://en.wikipedia.org/wiki/Battle_of_Saint_Kitts",
+      "Published ship lists, de Grasse’s larger reported strength on January 25 and the January 26 attacks. The separate siege article gives the ground commanders and units."
+    ],
+    [
+      "Wikipedia · Siege of Brimstone Hill",
+      "https://en.wikipedia.org/wiki/Siege_of_Brimstone_Hill",
+      "Garrison detachments, de Bouillé’s troops, Prescott and Fléchin on January 28, negotiations on February 12."
+    ],
+    [
+      "David Hannay · A Short History of the Royal Navy, II",
+      "https://www.gutenberg.org/ebooks/58814",
+      "Account of Hood at Basseterre. The collision of Alfred and Nymphe, 29 French ships, Prescott’s failed relief, the 29 January reembarkation, Shirley’s offer of 13 February and the night departure on the 14th."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17820124,
+    "sea": true,
+    "islands": [
+      [
+        -12,
+        -31,
+        30,
+        16
+      ],
+      [
+        26,
+        -2,
+        11,
+        13
+      ]
+    ]
+  },
+  "places": {
+    "Nevis": [
+      24,
+      -2
+    ],
+    "Basseterre Roads": [
+      -12,
+      -9
+    ],
+    "Barfleur": [
+      -8,
+      -6
+    ],
+    "Basseterre": [
+      -2,
+      -23
+    ],
+    "Brimstone Hill": [
+      -29,
+      -33
+    ],
+    "Around St Kitts": [
+      -50,
+      -27
+    ]
+  },
+  "related": [
+    "sint-eustatius",
+    "tobago",
+    "battle-capes",
+    "ushant-1781",
+    "saintes"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Named principal ships, before all French reinforcements",
+    "sides": [
+      {
+        "name": "Hood and the island defenders",
+        "label": "British",
+        "commanders": [
+          "Samuel Hood"
+        ],
+        "vessels": 22,
+        "units": [
+          {
+            "id": "dra",
+            "name": "Drake · First division",
+            "short": "Drake",
+            "kind": "British van",
+            "commanders": [
+              "Francis Samuel Drake"
+            ],
+            "note": "Rear Admiral Francis Samuel Drake flew his flag in Princessa. His division was the first to reach the anchorage.",
+            "at": [
+              43,
+              13
+            ],
+            "icon": "ship",
+            "location": "Southeast of Nevis",
+            "children": [
+              {
+                "name": "St Albans",
+                "role": "Charles Inglis",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Alcide",
+                "role": "Charles Thompson",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Intrepid",
+                "role": "Anthony James Pye Molloy",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Torbay",
+                "role": "John Lewis Gidoin",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Princessa",
+                "role": "Charles Knatchbull",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Prince George",
+                "role": "James Williams",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Ajax",
+                "role": "Nicholas Charrington",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hoo",
+            "name": "Hood · Middle division",
+            "short": "Hood",
+            "kind": "British center",
+            "commanders": [
+              "Samuel Hood"
+            ],
+            "note": "Rear Admiral Sir Samuel Hood in Barfleur led the relief fleet. Alfred’s collision with the frigate Nymphe had spoiled the earlier approach.",
+            "at": [
+              51,
+              -4
+            ],
+            "icon": "ship",
+            "location": "East of Nevis",
+            "children": [
+              {
+                "name": "Prince William",
+                "role": "George Wilkinson",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Shrewsbury",
+                "role": "John Knight",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Invincible",
+                "role": "Charles Saxton",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Barfleur",
+                "role": "Alexander Hood",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Monarch",
+                "role": "Francis Reynolds",
+                "offset": [
+                  -8.4,
+                  3.8
+                ]
+              },
+              {
+                "name": "Belliqueux",
+                "role": "Lord Cranstoun",
+                "offset": [
+                  -2.8,
+                  3.8
+                ]
+              },
+              {
+                "name": "Centaur",
+                "role": "John Nicholson Inglefield",
+                "offset": [
+                  2.8,
+                  3.8
+                ]
+              },
+              {
+                "name": "Alfred",
+                "role": "William Bayne",
+                "offset": [
+                  8.4,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aff",
+            "name": "Affleck · After division",
+            "short": "Affleck",
+            "kind": "British rear",
+            "commanders": [
+              "Edmund Affleck"
+            ],
+            "note": "Commodore Edmund Affleck flew his broad pennant in Bedford. The after ships remained at sea while the head of the column anchored.",
+            "at": [
+              50,
+              -21
+            ],
+            "icon": "ship",
+            "location": "Northeast of Nevis",
+            "children": [
+              {
+                "name": "Russell",
+                "role": "Henry Edwyn Stanhope",
+                "offset": [
+                  -5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Resolution",
+                "role": "Lord Robert Manners",
+                "offset": [
+                  0,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Bedford",
+                "role": "Thomas Graves",
+                "offset": [
+                  5.6,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Prudent",
+                "role": "Andrew Barclay",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Montagu",
+                "role": "George Bowen",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "America",
+                "role": "Samuel Thompson",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "can",
+            "name": "Canada · William Cornwallis",
+            "short": "Canada",
+            "kind": "British rear",
+            "commanders": [
+              "William Cornwallis"
+            ],
+            "note": "Fourth from the rear on January 25 according to her log. Canada had to move while most of the fleet stayed at anchor the next morning.",
+            "at": [
+              57,
+              -34
+            ],
+            "icon": "ship",
+            "location": "Northeast of Nevis"
+          },
+          {
+            "id": "sol",
+            "name": "Solebay · Lost off Nevis",
+            "short": "Solebay",
+            "kind": "British frigate",
+            "note": "One of the lighter vessels near the shore of Nevis. She ran aground and was lost.",
+            "at": [
+              39,
+              3
+            ],
+            "icon": "ship",
+            "location": "East of Nevis",
+            "separate": true
+          },
+          {
+            "id": "fra",
+            "name": "Fraser · Brimstone Hill",
+            "short": "Fraser",
+            "kind": "British garrison",
+            "commanders": [
+              "Thomas Fraser"
+            ],
+            "note": "Thomas Fraser commanded the isolated post. Governor Thomas Shirley had alerted Hood. Other regiments listed for the expedition cannot all be assigned to the fort.",
+            "at": [
+              -29,
+              -33
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "1st Battalion, 1st Foot",
+                "role": "British garrison",
+                "offset": [
+                  -6.3,
+                  0
+                ]
+              },
+              {
+                "name": "15th Foot flank companies",
+                "role": "British garrison",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Royal Artillery detachment",
+                "role": "British garrison",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Island militia",
+                "role": "British garrison",
+                "offset": [
+                  6.3,
+                  0
+                ]
+              }
+            ],
+            "location": "Brimstone Hill",
+            "separate": true
+          },
+          {
+            "id": "pre",
+            "name": "Prescott · Landing party",
+            "short": "Prescott",
+            "kind": "Relief troops",
+            "commanders": [
+              "Robert Prescott"
+            ],
+            "note": "Robert Prescott’s advance around Basseterre did not lift the siege. The force available to land was larger than his reported vanguard. Hannay puts the reembarkation on 29 January and the destination at Antigua.",
+            "rows": 3,
+            "columns": 4,
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "French",
+        "label": "French",
+        "commanders": [
+          "De Grasse",
+          "François Claude Amour de Bouillé"
+        ],
+        "vessels": 26,
+        "units": [
+          {
+            "id": "bar",
+            "name": "Barras group · First named ships",
+            "short": "Barras group",
+            "kind": "French ships in the anchorage",
+            "note": "The published table places Barras de Saint-Laurent in Duc de Bourgogne. Each group covers a section of the list. The exact sailing order remains uncertain.",
+            "at": [
+              -40,
+              -4
+            ],
+            "icon": "ship",
+            "location": "Southeast of Around St Kitts",
+            "children": [
+              {
+                "name": "Souverain",
+                "role": "Glandevès du Castellet",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Hercule",
+                "role": "Chadeau de la Clocheterie",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Languedoc",
+                "role": "Arros d'Argelos",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Duc de Bourgogne",
+                "role": "Champmartin · Barras’s flag",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Marseillais",
+                "role": "Castellane Majastre",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "Jason",
+                "role": "Couète de Villages",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Magnanime",
+                "role": "Le Bègue de Germiny",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gra",
+            "name": "De Grasse · Ville de Paris group",
+            "short": "De Grasse",
+            "kind": "French command",
+            "commanders": [
+              "De Grasse"
+            ],
+            "note": "The Comte de Grasse directed the fleet. His flagship remained conspicuous in the action past Barfleur.",
+            "at": [
+              -16,
+              -4
+            ],
+            "icon": "ship",
+            "location": "Southwest of Basseterre Roads",
+            "children": [
+              {
+                "name": "Zélé",
+                "role": "Gras-Préville",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Éveillé",
+                "role": "Le Gardeur de Tilly",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Saint-Esprit",
+                "role": "Chabert-Cogolin",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Sceptre",
+                "role": "Vaudreuil",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Ville de Paris",
+                "role": "Cresp de Saint-Césaire",
+                "offset": [
+                  -5.6,
+                  3.8
+                ]
+              },
+              {
+                "name": "César",
+                "role": "Coriolis d'Espinouse",
+                "offset": [
+                  0,
+                  3.8
+                ]
+              },
+              {
+                "name": "Northumberland",
+                "role": "Bricqueville",
+                "offset": [
+                  5.6,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bou",
+            "name": "Bougainville group · Auguste and consorts",
+            "short": "Bougainville group",
+            "kind": "French ships of the line",
+            "note": "Louis Antoine de Bougainville was in Auguste. Pluton is detached from this part of the list to follow her passage on January 26.",
+            "at": [
+              6,
+              -3
+            ],
+            "icon": "ship",
+            "location": "East of Barfleur",
+            "children": [
+              {
+                "name": "Diadème",
+                "role": "Monteclerc",
+                "offset": [
+                  -8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Glorieux",
+                "role": "Pérusse des Cars",
+                "offset": [
+                  -2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Citoyen",
+                "role": "De Thy",
+                "offset": [
+                  2.8,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Scipion",
+                "role": "Dassas",
+                "offset": [
+                  8.4,
+                  -3.8
+                ]
+              },
+              {
+                "name": "Ardent",
+                "role": "Bernard de Marigny",
+                "offset": [
+                  -8.4,
+                  3.8
+                ]
+              },
+              {
+                "name": "Neptune",
+                "role": "Renaud d'Aleins",
+                "offset": [
+                  -2.8,
+                  3.8
+                ]
+              },
+              {
+                "name": "Auguste",
+                "role": "Castellan · Bougainville’s flag",
+                "offset": [
+                  2.8,
+                  3.8
+                ]
+              },
+              {
+                "name": "Bourgogne",
+                "role": "Charritte",
+                "offset": [
+                  8.4,
+                  3.8
+                ]
+              }
+            ]
+          },
+          {
+            "id": "plu",
+            "name": "Pluton · Albert de Rions",
+            "short": "Pluton",
+            "kind": "French leading ship on January 26",
+            "commanders": [
+              "Albert de Rions"
+            ],
+            "note": "Pluton is identified as leading the approach to the anchored British line.",
+            "at": [
+              -10,
+              10
+            ],
+            "icon": "ship",
+            "location": "South of Barfleur"
+          },
+          {
+            "id": "cat",
+            "name": "Caton group · Additional ships",
+            "short": "Caton group",
+            "kind": "French ships",
+            "note": "The list includes two smaller ships, Sagittaire and Experiment. Later arrivals increased the strength of this fleet.",
+            "at": [
+              -32,
+              12
+            ],
+            "icon": "ship",
+            "location": "Southwest of Basseterre Roads",
+            "children": [
+              {
+                "name": "Caton",
+                "role": "Framond",
+                "offset": [
+                  -5.6,
+                  0
+                ]
+              },
+              {
+                "name": "Sagittaire",
+                "role": "Montluc de la Bourdonnaye",
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "Experiment",
+                "role": "Médine",
+                "offset": [
+                  5.6,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bouil",
+            "name": "De Bouillé · Siege force",
+            "short": "De Bouillé",
+            "kind": "French landing force",
+            "commanders": [
+              "François Claude Amour de Bouillé"
+            ],
+            "note": "François Claude Amour de Bouillé commanded ashore. The roster is a sample of the detachments listed for the siege. Separate parties were left at Basseterre.",
+            "at": [
+              -12,
+              -34
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Armagnac",
+                "role": "French landing force",
+                "offset": [
+                  -4.2,
+                  -2
+                ]
+              },
+              {
+                "name": "Royal Comtois",
+                "role": "French landing force",
+                "offset": [
+                  0,
+                  -2
+                ]
+              },
+              {
+                "name": "Viennois detachment",
+                "role": "French landing force",
+                "offset": [
+                  4.2,
+                  -2
+                ]
+              },
+              {
+                "name": "Brie detachment",
+                "role": "French landing force",
+                "offset": [
+                  -4.2,
+                  2
+                ]
+              },
+              {
+                "name": "Dillon detachment",
+                "role": "French landing force",
+                "offset": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "name": "Volontaires étrangers de la Marine",
+                "role": "French landing force",
+                "offset": [
+                  4.2,
+                  2
+                ]
+              }
+            ],
+            "location": "Northwest of Basseterre",
+            "separate": true
+          },
+          {
+            "id": "fle",
+            "name": "Fléchin · Basseterre",
+            "short": "Fléchin",
+            "kind": "French town detachment",
+            "commanders": [
+              "de Fléchin"
+            ],
+            "note": "Colonel de Fléchin delayed Prescott until reinforcements could come across the island.",
+            "at": [
+              -3,
+              -23
+            ],
+            "rows": 2,
+            "columns": 2,
+            "children": [
+              {
+                "name": "Agénois detachment",
+                "role": "French town detachment",
+                "offset": [
+                  -2.1,
+                  0
+                ]
+              },
+              {
+                "name": "Touraine detachment",
+                "role": "French town detachment",
+                "offset": [
+                  2.1,
+                  0
+                ]
+              }
+            ],
+            "location": "Basseterre",
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "24 Jan",
+      "title": "A collision costs time",
+      "focus": "Nevis",
+      "caption": "Hood approaches around Nevis. An overnight collision has delayed him. De Grasse sees the danger and brings his ships out from Basseterre. The British capture the French cutter Espion.",
+      "why": "The French expected a direct attempt to help Brimstone Hill. In leaving the roadstead they have opened a different possibility for Hood.",
+      "watch": {
+        "gra": "Leaves the roadstead",
+        "dra": "Rounds Nevis"
+      },
+      "paths": {
+        "dra": [
+          [
+            0,
+            43,
+            13
+          ],
+          [
+            0.47,
+            33,
+            23
+          ],
+          [
+            0.93,
+            10,
+            28
+          ]
+        ],
+        "hoo": [
+          [
+            0,
+            51,
+            -4
+          ],
+          [
+            0.47,
+            48,
+            19
+          ],
+          [
+            0.93,
+            33,
+            35
+          ]
+        ],
+        "aff": [
+          [
+            0,
+            50,
+            -21
+          ],
+          [
+            0.47,
+            57,
+            4
+          ],
+          [
+            0.93,
+            54,
+            28
+          ]
+        ],
+        "sol": [
+          [
+            0,
+            39,
+            3
+          ],
+          [
+            0.47,
+            37,
+            15
+          ],
+          [
+            0.93,
+            22,
+            19
+          ]
+        ]
+      },
+      "move": {
+        "can": [
+          61,
+          16
+        ],
+        "bar": [
+          -52,
+          22
+        ],
+        "gra": [
+          -28,
+          19
+        ],
+        "bou": [
+          -6,
+          15
+        ],
+        "plu": [
+          -39,
+          6
+        ],
+        "cat": [
+          -31,
+          33
+        ]
+      },
+      "locations": {
+        "can": "Southeast of Nevis",
+        "bar": "South of Around St Kitts",
+        "gra": "Southwest of Barfleur",
+        "bou": "South of Barfleur",
+        "plu": "Southwest of Basseterre Roads",
+        "cat": "Southwest of Barfleur",
+        "dra": "Southwest of Nevis",
+        "hoo": "South of Nevis",
+        "aff": "Southeast of Nevis",
+        "sol": "South of Nevis"
+      }
+    },
+    {
+      "time": "25 Jan",
+      "title": "Hood enters the vacant roads",
+      "focus": "Basseterre Roads",
+      "caption": "Hood moves northwest close along Nevis and St Kitts. Solebay grounds. The British van anchors while the center and rear are still passing the French.",
+      "why": "The midships and rear divisions take most of the pressure during the approach. The head of the column now has a secure berth.",
+      "watch": {
+        "dra": "Anchors first",
+        "aff": "Still under way",
+        "sol": "Lost off Nevis"
+      },
+      "paths": {
+        "dra": [
+          [
+            0,
+            10,
+            28
+          ],
+          [
+            0.47,
+            -7,
+            12
+          ],
+          [
+            0.93,
+            -31,
+            -7
+          ]
+        ],
+        "hoo": [
+          [
+            0,
+            33,
+            35
+          ],
+          [
+            0.31,
+            12,
+            27
+          ],
+          [
+            0.62,
+            3,
+            8
+          ],
+          [
+            0.93,
+            -8,
+            -6
+          ]
+        ],
+        "aff": [
+          [
+            0,
+            54,
+            28
+          ],
+          [
+            0.31,
+            30,
+            34
+          ],
+          [
+            0.62,
+            11,
+            21
+          ],
+          [
+            0.93,
+            7,
+            6
+          ]
+        ],
+        "can": [
+          [
+            0,
+            61,
+            16
+          ],
+          [
+            0.31,
+            40,
+            30
+          ],
+          [
+            0.62,
+            20,
+            25
+          ],
+          [
+            0.93,
+            7,
+            18
+          ]
+        ]
+      },
+      "move": {
+        "sol": [
+          15,
+          10
+        ],
+        "bar": [
+          -52,
+          24
+        ],
+        "gra": [
+          -17,
+          22
+        ],
+        "bou": [
+          7,
+          34
+        ],
+        "plu": [
+          -40,
+          17
+        ],
+        "cat": [
+          -32,
+          37
+        ]
+      },
+      "locations": {
+        "sol": "Southwest of Nevis",
+        "bar": "South of Around St Kitts",
+        "gra": "South of Barfleur",
+        "bou": "Southwest of Nevis",
+        "plu": "Southwest of Basseterre Roads",
+        "cat": "Southwest of Barfleur",
+        "dra": "West of Basseterre Roads",
+        "hoo": "Barfleur",
+        "aff": "Southwest of Nevis",
+        "can": "Southwest of Nevis"
+      }
+    },
+    {
+      "time": "26 Jan",
+      "title": "De Grasse returns",
+      "focus": "Barfleur",
+      "caption": "Hood bends his line back at one end. The French approach twice during the day. Pluton leads on the first pass. Canada moves under way before settling near the rear.",
+      "why": "The anchored fleet remains in place. The British soldiers on the hill several miles northwest are still surrounded.",
+      "watch": {
+        "plu": "Passes the British van",
+        "can": "Supports the rear"
+      },
+      "exit": [
+        "sol"
+      ],
+      "move": {
+        "dra": [
+          -34,
+          -8
+        ],
+        "aff": [
+          7,
+          0
+        ],
+        "bar": [
+          -41,
+          17
+        ],
+        "gra": [
+          -12,
+          10
+        ],
+        "bou": [
+          12,
+          29
+        ],
+        "cat": [
+          -22,
+          32
+        ]
+      },
+      "paths": {
+        "can": [
+          [
+            0,
+            7,
+            18
+          ],
+          [
+            0.47,
+            -5,
+            13
+          ],
+          [
+            0.93,
+            9,
+            13
+          ]
+        ],
+        "plu": [
+          [
+            0,
+            -40,
+            17
+          ],
+          [
+            0.47,
+            -45,
+            5
+          ],
+          [
+            0.93,
+            -26,
+            5
+          ]
+        ]
+      },
+      "locations": {
+        "dra": "West of Basseterre Roads",
+        "aff": "East of Barfleur",
+        "bar": "Southwest of Basseterre Roads",
+        "gra": "South of Barfleur",
+        "bou": "South of Nevis",
+        "cat": "South of Barfleur",
+        "can": "Southwest of Nevis",
+        "plu": "Southwest of Basseterre Roads"
+      }
+    },
+    {
+      "time": "28 Jan",
+      "title": "Prescott cannot break through",
+      "focus": "Basseterre",
+      "caption": "Robert Prescott advances near Basseterre. Fléchin’s small party delays him and de Bouillé sends help. Prescott’s force withdraws.",
+      "why": "The British can land a detachment near the fleet. They cannot bring it together with the garrison at Brimstone Hill.",
+      "watch": {
+        "pre": "Advances from the landing",
+        "fle": "Delays the relief force"
+      },
+      "paths": {
+        "pre": [
+          [
+            0,
+            7,
+            -22
+          ],
+          [
+            0.93,
+            4,
+            -25
+          ]
+        ]
+      },
+      "move": {
+        "fle": [
+          -2,
+          -26
+        ],
+        "bouil": [
+          -11,
+          -33
+        ],
+        "bar": [
+          -52,
+          25
+        ],
+        "gra": [
+          -28,
+          25
+        ],
+        "bou": [
+          -4,
+          26
+        ],
+        "plu": [
+          -42,
+          13
+        ],
+        "cat": [
+          -21,
+          39
+        ]
+      },
+      "locations": {
+        "fle": "Basseterre",
+        "bouil": "Northwest of Basseterre",
+        "bar": "South of Around St Kitts",
+        "gra": "Southwest of Barfleur",
+        "bou": "South of Barfleur",
+        "plu": "Southwest of Basseterre Roads",
+        "cat": "South of Barfleur",
+        "pre": "East of Basseterre"
+      }
+    },
+    {
+      "time": "12–13 Feb",
+      "title": "Brimstone Hill capitulates",
+      "focus": "Brimstone Hill",
+      "caption": "After weeks of siege Fraser opens negotiations. Wounds, sickness and damage to the works have reduced the garrison’s strength. Its surrender decides the island’s fate.",
+      "why": "The fleets have held each other at a distance since January 26. More French ships have arrived in the interval.",
+      "watch": {
+        "fra": "Agrees to terms",
+        "bouil": "Secures the post"
+      },
+      "exit": [
+        "pre"
+      ],
+      "move": {
+        "bouil": [
+          -18,
+          -33
+        ],
+        "fle": [
+          -3,
+          -24
+        ],
+        "gra": [
+          -9,
+          26
+        ],
+        "bar": [
+          -34,
+          18
+        ],
+        "bou": [
+          15,
+          31
+        ],
+        "plu": [
+          -52,
+          7
+        ],
+        "cat": [
+          -28,
+          35
+        ]
+      },
+      "locations": {
+        "bouil": "East of Brimstone Hill",
+        "fle": "Basseterre",
+        "gra": "South of Barfleur",
+        "bar": "Southwest of Basseterre Roads",
+        "bou": "South of Nevis",
+        "plu": "South of Around St Kitts",
+        "cat": "Southwest of Barfleur"
+      }
+    },
+    {
+      "time": "14 Feb",
+      "title": "An empty anchorage again",
+      "focus": "Around St Kitts",
+      "caption": "While de Grasse takes on stores near Nevis, Hood slips away around the northern end of St Kitts. The British ships later join Rodney for the spring campaign.",
+      "why": "Hood has preserved the fleet. France holds St Kitts, and will meet Hood again at the Saintes in April.",
+      "watch": {
+        "hoo": "Leaves the island",
+        "gra": "Moves toward Nevis"
+      },
+      "exit": [
+        "fra"
+      ],
+      "paths": {
+        "dra": [
+          [
+            0,
+            -34,
+            -8
+          ],
+          [
+            0.47,
+            -50,
+            -12
+          ],
+          [
+            0.93,
+            -56,
+            -37
+          ]
+        ],
+        "hoo": [
+          [
+            0,
+            -8,
+            -6
+          ],
+          [
+            0.47,
+            -40,
+            2
+          ],
+          [
+            0.93,
+            -57,
+            -21
+          ]
+        ],
+        "aff": [
+          [
+            0,
+            7,
+            0
+          ],
+          [
+            0.47,
+            -21,
+            6
+          ],
+          [
+            0.93,
+            -53,
+            -5
+          ]
+        ],
+        "can": [
+          [
+            0,
+            9,
+            13
+          ],
+          [
+            0.47,
+            -15,
+            16
+          ],
+          [
+            0.93,
+            -39,
+            7
+          ]
+        ]
+      },
+      "move": {
+        "gra": [
+          12,
+          24
+        ],
+        "bar": [
+          -10,
+          25
+        ],
+        "bou": [
+          39,
+          24
+        ],
+        "plu": [
+          3,
+          34
+        ],
+        "cat": [
+          28,
+          37
+        ]
+      },
+      "locations": {
+        "gra": "Southwest of Nevis",
+        "bar": "South of Barfleur",
+        "bou": "Southeast of Nevis",
+        "plu": "South of Barfleur",
+        "cat": "South of Nevis",
+        "dra": "Northwest of Around St Kitts",
+        "hoo": "Southwest of Around St Kitts",
+        "aff": "South of Around St Kitts",
+        "can": "Southwest of Basseterre Roads"
+      }
+    }
+  ]
+}

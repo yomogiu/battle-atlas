@@ -1,0 +1,466 @@
+{
+  "version": 2,
+  "id": "fairhaven",
+  "name": "Fairhaven · The Dartmouth whaling sloop",
+  "campaign": "American Revolution",
+  "start": "1775-05-11",
+  "theater": "New England",
+  "date": "11–14 May 1775",
+  "place": "Buzzards Bay, MA",
+  "overview": [
+    "The British garrison in Boston depended on the Royal Navy for food. On 11 May John Linzee’s Falcon took the transport Champion, carrying flour, and a second vessel from Nantucket. Linzee then sent a small detachment to Dartmouth to look for a shipment from the West Indies.",
+    "Local sailors put out after the detachment. Their home port was in the part of Dartmouth now called Fairhaven. This was a local initiative, months before Congress created the Continental Navy. The dates of the individual captures and some of the vessels’ names remain disputed."
+  ],
+  "review": "Use 14 May for the encounter. The battle article dates both seizures to the 13th. The Journal separates a Nantucket sloop taken on the 11th from Barlow’s vessel and questions the later name Success. Check Wing’s ownership, Pope’s role, 25 or 30 aboard, and 13 or 14 prisoners. The full crew of Falcon was never engaged in the recapture.",
+  "accuracy": "Fairhaven, the bay and Martha’s Vineyard share a compressed chart. A change of side creates a new entry for the same vessel. The larger ships show the context of the action. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Wikipedia · Battle of Fairhaven",
+      "https://en.wikipedia.org/wiki/Battle_of_Fairhaven",
+      "Date, two vessels, Egery and Pope, reported militia participants, Wing ownership and smaller prisoner count. Compare its compressed sequence with the Journal."
+    ],
+    [
+      "Journal of the American Revolution · First Naval Skirmish of the Revolution",
+      "https://allthingsliberty.com/2013/10/first-naval-skirmish-revolution/",
+      "Uses Falcon’s journal, Freeman’s letter, the Massachusetts Spy and correspondence of Graves. Separates Champion, gives the crew of the expedition and questions the name Success."
+    ],
+    [
+      "Wikipedia · Fairhaven, Massachusetts",
+      "https://en.wikipedia.org/wiki/Fairhaven,_Massachusetts",
+      "Local history gives 25 men, includes Noah Stoddard and agrees on 14 May."
+    ],
+    [
+      "Charles Oscar Paullin · The Navy of the American Revolution",
+      "https://www.gutenberg.org/ebooks/70320",
+      "Massachusetts chapter, p. 339 and note 414. Paullin places Dartmouth men and a prize of Falcon near Martha’s Vineyard before private commissions. His brief account describes only one prize and gives no exact day."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17750514,
+    "sea": true,
+    "islands": [
+      [
+        -35,
+        -56,
+        58,
+        26
+      ],
+      [
+        48,
+        45,
+        56,
+        20
+      ],
+      [
+        4,
+        66,
+        54,
+        34
+      ],
+      [
+        -67,
+        14,
+        16,
+        42
+      ]
+    ]
+  },
+  "places": {
+    "Falcon’s station": [
+      36,
+      4
+    ],
+    "Dartmouth": [
+      -26,
+      -25
+    ],
+    "Off Martha’s Vineyard": [
+      -15,
+      13
+    ],
+    "Second anchorage": [
+      1,
+      13
+    ],
+    "Fairhaven": [
+      -30,
+      -24
+    ]
+  },
+  "related": [
+    "chelsea-creek",
+    "machias"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Daniel Egery and local sailors",
+        "label": "Dartmouth",
+        "commanders": [
+          "Daniel Egery"
+        ],
+        "units": [
+          {
+            "id": "ege",
+            "name": "Egery · Whaling sloop",
+            "short": "Egery",
+            "kind": "Private vessel, often called Success",
+            "commanders": [
+              "Daniel Egery"
+            ],
+            "note": "Captain Daniel Egery took local men to sea. Later accounts call their sloop Success. The Journal traces Egery to Nathaniel Freeman’s letter and treats the vessel’s name more cautiously.",
+            "at": [
+              -32,
+              -26
+            ],
+            "icon": "ship",
+            "location": "Fairhaven",
+            "roster": [
+              {
+                "name": "Daniel Egery",
+                "role": "Captain, named in Freeman’s letter"
+              },
+              {
+                "name": "Nathaniel Pope",
+                "role": "Captain, command relationship to verify"
+              },
+              {
+                "name": "Noah Stoddard",
+                "role": "Named in two local lists"
+              },
+              {
+                "name": "Benjamin Spooner",
+                "role": "Reported participant"
+              },
+              {
+                "name": "Barnabas Hammond",
+                "role": "Reported participant"
+              }
+            ]
+          },
+          {
+            "id": "barback",
+            "name": "Barlow’s vessel · Recovered",
+            "short": "Barlow’s vessel",
+            "kind": "First vessel recovered",
+            "note": "The crew from Dartmouth recovered the vessel taken at Dartmouth and used it to approach the remaining prize. This is the same hull as the red marker for Barlow’s vessel.",
+            "icon": "ship"
+          },
+          {
+            "id": "wingback",
+            "name": "Second recovery · Nantucket sloop",
+            "short": "Second recovery",
+            "kind": "Recovered prize",
+            "note": "The same sloop that had carried Linzee’s detachment. Men from Dartmouth took her back into Fairhaven with the surviving captives.",
+            "icon": "ship"
+          }
+        ]
+      },
+      {
+        "name": "Royal Navy",
+        "label": "Royal Navy",
+        "commanders": [
+          "John Linzee"
+        ],
+        "units": [
+          {
+            "id": "fal",
+            "name": "Falcon · John Linzee",
+            "short": "Falcon",
+            "kind": "Royal Navy sloop",
+            "commanders": [
+              "John Linzee"
+            ],
+            "note": "Commander John Linzee remained with Falcon and her valuable transport prize. Estimates of a hundred or more usually refer to his whole ship’s company.",
+            "at": [
+              44,
+              -4
+            ],
+            "icon": "ship",
+            "location": "Northeast of Falcon’s station"
+          },
+          {
+            "id": "cha",
+            "name": "Champion · Transport",
+            "short": "Champion",
+            "kind": "Separate British prize",
+            "note": "The flour transport was taken to Boston later in May. It was not among the two ships recovered by Egery. The marker illustrates why Linzee had a separate interest elsewhere in the bay.",
+            "at": [
+              53,
+              6
+            ],
+            "icon": "ship",
+            "location": "East of Falcon’s station"
+          },
+          {
+            "id": "win",
+            "name": "Midshipman · Nantucket sloop",
+            "short": "Midshipman",
+            "kind": "Prize crew from Falcon",
+            "note": "A midshipman commanded the detachment. The Journal could not verify a frequently repeated name. The battle article names Simeon Wing and his son Thomas in connection with one of the two vessels.",
+            "at": [
+              31,
+              5
+            ],
+            "icon": "ship",
+            "location": "Falcon’s station",
+            "roster": [
+              {
+                "name": "One midshipman",
+                "role": "Assignment reported by the Journal"
+              },
+              {
+                "name": "Eight seamen",
+                "role": "Assignment reported by the Journal"
+              },
+              {
+                "name": "Three marines",
+                "role": "Assignment reported by the Journal"
+              },
+              {
+                "name": "Gunner",
+                "role": "Assignment reported by the Journal"
+              },
+              {
+                "name": "Surgeon’s mate",
+                "role": "Assignment reported by the Journal"
+              }
+            ]
+          },
+          {
+            "id": "bar",
+            "name": "Barlow’s vessel · Taken at Dartmouth",
+            "short": "Barlow’s vessel",
+            "kind": "Second prize",
+            "note": "According to the Journal the shipment had already been put ashore when the party arrived. The vessel was taken and sailed in company with the sloop. The marker changes sides on recovery.",
+            "icon": "ship"
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "11 May",
+      "title": "Two captures in Buzzards Bay",
+      "focus": "Falcon’s station",
+      "caption": "Falcon takes the transport Champion. Linzee also detains a sloop from Nantucket and learns of another vessel at Dartmouth. The transport and the sloop will have different fates.",
+      "why": "Champion is a separate prize. She carries flour intended for the provincial army. The two vessels recovered in the coming encounter are the smaller sloop and a vessel belonging to Jesse Barlow.",
+      "watch": {
+        "fal": "Takes two vessels",
+        "cha": "Remains with Falcon",
+        "win": "Assigned a prize crew"
+      },
+      "move": {
+        "fal": [
+          34,
+          -4
+        ],
+        "cha": [
+          44,
+          4
+        ],
+        "win": [
+          24,
+          2
+        ]
+      },
+      "locations": {
+        "fal": "North of Falcon’s station",
+        "cha": "East of Falcon’s station",
+        "win": "West of Falcon’s station"
+      }
+    },
+    {
+      "time": "12–13 May",
+      "title": "A detachment visits Dartmouth",
+      "focus": "Dartmouth",
+      "caption": "Linzee sends a midshipman and a small crew in the captured sloop. They find that Barlow’s cargo is already ashore. They take his vessel anyway. The two craft head away from Dartmouth.",
+      "why": "The naval journal and the later local histories differ on the dates of these movements. An early report places Egery in charge of the local response.",
+      "watch": {
+        "win": "Carries the detachment",
+        "bar": "Taken out of port",
+        "ege": "Prepares to sail"
+      },
+      "paths": {
+        "win": [
+          [
+            0,
+            24,
+            2
+          ],
+          [
+            0.47,
+            -20,
+            -18
+          ],
+          [
+            0.93,
+            -5,
+            7
+          ]
+        ],
+        "bar": [
+          [
+            0,
+            -30,
+            -17
+          ],
+          [
+            0.93,
+            -21,
+            11
+          ]
+        ]
+      },
+      "move": {
+        "ege": [
+          -31,
+          -22
+        ]
+      },
+      "locations": {
+        "ege": "Fairhaven",
+        "win": "Northwest of Second anchorage",
+        "bar": "West of Off Martha’s Vineyard"
+      }
+    },
+    {
+      "time": "14 May",
+      "title": "Egery finds the two prizes",
+      "focus": "Off Martha’s Vineyard",
+      "caption": "The whaling sloop follows and finds the vessels anchored some distance apart. Egery’s men regain Barlow’s vessel without a fight. Two vessels can now approach the remaining prize.",
+      "why": "British sailors are divided between the prizes. Their parent ship is elsewhere. The change of pennant on the chart records who has possession of the hull.",
+      "watch": {
+        "ege": "Reaches the first vessel",
+        "barback": "Returns to local hands",
+        "win": "Still under the midshipman"
+      },
+      "paths": {
+        "ege": [
+          [
+            0,
+            -31,
+            -22
+          ],
+          [
+            0.47,
+            -29,
+            -5
+          ],
+          [
+            0.93,
+            -22,
+            6
+          ]
+        ]
+      },
+      "exit": [
+        "bar"
+      ],
+      "enter": {
+        "barback": [
+          -21,
+          11
+        ]
+      },
+      "move": {
+        "win": [
+          -2,
+          12
+        ]
+      },
+      "locations": {
+        "win": "Second anchorage",
+        "barback": "West of Off Martha’s Vineyard",
+        "ege": "Northwest of Off Martha’s Vineyard"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The midshipman loses the sloop",
+      "focus": "Second anchorage",
+      "caption": "The Dartmouth vessels close with the sloop. A short fight ends with the detachment taken prisoner. The midshipman is among the wounded. Falcon remains at sea.",
+      "why": "The battle article gives thirteen prisoners. A reconstruction from the reported crew assignments gives fourteen. The difference may involve the officer or the reported death, but the surviving accounts here do not settle it.",
+      "watch": {
+        "ege": "Takes the second vessel",
+        "wingback": "Recovered by the Dartmouth men"
+      },
+      "move": {
+        "ege": [
+          -6,
+          8
+        ],
+        "barback": [
+          -7,
+          17
+        ]
+      },
+      "exit": [
+        "win"
+      ],
+      "enter": {
+        "wingback": [
+          0,
+          12
+        ]
+      },
+      "locations": {
+        "ege": "Northwest of Second anchorage",
+        "barback": "Southeast of Off Martha’s Vineyard",
+        "wingback": "Second anchorage"
+      }
+    },
+    {
+      "time": "Return",
+      "title": "Three craft return to Fairhaven",
+      "focus": "Fairhaven",
+      "caption": "The three vessels return together. The prisoners go ashore and are taken inland toward Taunton. Champion reaches Boston with her cargo at the end of the month.",
+      "why": "This early contest involved private sailors and part of a British crew. At Chelsea Creek later in May the provincials would fight naval vessels from the shore. At Machias in June another local expedition went to sea.",
+      "watch": {
+        "ege": "Brings in the prizes",
+        "cha": "Goes on to Boston"
+      },
+      "move": {
+        "ege": [
+          -35,
+          -23
+        ],
+        "barback": [
+          -25,
+          -20
+        ],
+        "wingback": [
+          -16,
+          -25
+        ],
+        "fal": [
+          47,
+          -15
+        ],
+        "cha": [
+          56,
+          -7
+        ]
+      },
+      "locations": {
+        "ege": "Fairhaven",
+        "barback": "Dartmouth",
+        "wingback": "East of Dartmouth",
+        "fal": "Northeast of Falcon’s station",
+        "cha": "Northeast of Falcon’s station"
+      }
+    }
+  ]
+}

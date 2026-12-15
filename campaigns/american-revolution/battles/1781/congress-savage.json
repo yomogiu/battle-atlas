@@ -1,0 +1,427 @@
+{
+  "version": 2,
+  "id": "congress-savage",
+  "name": "Congress and Savage · A privateer and her prize",
+  "campaign": "American Revolution",
+  "start": "1781-09-06",
+  "theater": "Atlantic",
+  "date": "6–13 September 1781",
+  "place": "Off Charleston, South Carolina",
+  "overview": [
+    "Congress belonged to Philadelphia merchants. Their captain, George Geddis, and his first lieutenant, Richard O’Brien, had returned to the American coast from the Caribbean. Allen McLane, a former Continental Army officer, commanded the Marines aboard the privateer.",
+    "Charles Stirling of the Royal Navy was cruising off Charleston to protect British shipping. On 6 September he saw a ship coming toward him. By the time he recognized the size of the stranger, Congress was gaining on Savage."
+  ],
+  "review": "Use the Journal’s chronology based on Stirling’s report and the log of Solebay as cited there. Confirm Geddis or Geddes, the reported convoy, strengths and casualty returns. Compare 200 on Congress in the Journal with 215 in the article and 150 in Abbot. The battle article dates recapture to the 12th. The Journal distinguishes sighting on the 12th from recapture on the 13th. The claim that McLane changed de Grasse’s plans is doubtful.",
+  "accuracy": "The final tracks lead toward distant ports. The encounter is shown offshore. Exact bearings and the locations of merchant ships are unknown. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "Willis J. Abbot · The Naval History of the United States, I",
+      "https://www.gutenberg.org/ebooks/22305",
+      "The section on privateering off Charleston describes the difficulty transferring a prize crew and a very different estimate of strength and losses. His Potomac chronology conflates separate cruises."
+    ],
+    [
+      "Wikipedia · Capture of HMS Savage",
+      "https://en.wikipedia.org/wiki/Capture_of_HMS_Savage",
+      "The convoy claim, captain and Marine commander, sequence of contact and surrender. Compare its two figures for British wounded, date of recapture and suggestion that Congress was also taken."
+    ],
+    [
+      "Journal of the American Revolution · Mismatch off Charleston: The Privateer Congress vs. HMS Savage",
+      "https://allthingsliberty.com/2022/04/mismatch-off-charleston-the-privateer-congress-vs-hms-savage/",
+      "Ship’s bond and privateering records, Geddis and O’Brien, the account of Stirling, the meeting with de Grasse in note 7 and the log of Solebay and arrival notices cited in note 14."
+    ],
+    [
+      "Wikipedia · Allan McLane",
+      "https://en.wikipedia.org/wiki/Allan_McLane",
+      "Command of Marines and an account of his possible role in French planning that the Journal challenges."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810906,
+    "sea": true,
+    "islands": [
+      [
+        -87,
+        -31,
+        30,
+        42
+      ]
+    ]
+  },
+  "places": {
+    "Morning sighting": [
+      10,
+      4
+    ],
+    "First encounter": [
+      9,
+      8
+    ],
+    "The gap": [
+      8,
+      -7
+    ],
+    "Surrender": [
+      0,
+      -10
+    ],
+    "Ships northbound": [
+      -1,
+      -23
+    ],
+    "Recapture": [
+      -13,
+      -21
+    ]
+  },
+  "fitScenes": true,
+  "related": [
+    "barren-hill",
+    "charleston",
+    "trumbull-watt",
+    "battle-capes",
+    "delaware-bay"
+  ],
+  "orderOfBattle": {
+    "fleetAt": "Vessels in the encounter on 6 September",
+    "sides": [
+      {
+        "name": "Philadelphia privateer",
+        "label": "Philadelphia privateer",
+        "commanders": [
+          "George Geddis"
+        ],
+        "vessels": 1,
+        "units": [
+          {
+            "id": "con",
+            "name": "Congress · George Geddis",
+            "short": "Congress",
+            "kind": "Privateer from Philadelphia",
+            "commanders": [
+              "George Geddis"
+            ],
+            "note": "Geddis, often spelled Geddes, had earlier commanded Holker. The Journal identifies a crew of 200. The muster on 6 September after the West Indies voyage is uncertain. Reported losses were eleven dead and thirty wounded.",
+            "at": [
+              -44,
+              -4
+            ],
+            "icon": "ship",
+            "location": "Southwest of Recapture",
+            "roster": [
+              {
+                "name": "Richard O’Brien",
+                "role": "First lieutenant"
+              },
+              {
+                "name": "Allen McLane",
+                "role": "Marine commander, also spelled Allan"
+              },
+              {
+                "name": "Former Continental soldiers",
+                "role": "Among the Marines aboard according to the Journal"
+              }
+            ]
+          },
+          {
+            "id": "prz",
+            "name": "Savage · American prize crew",
+            "short": "Savage",
+            "kind": "Captured Royal Navy vessel",
+            "note": "The action article puts 30 Americans aboard after surrender. Stirling and his men were transferred in the opposite direction. The prize was still slow when the ships next put to sea.",
+            "icon": "ship",
+            "separate": true
+          }
+        ]
+      },
+      {
+        "name": "Royal Navy",
+        "label": "Royal Navy",
+        "commanders": [
+          "Charles Stirling"
+        ],
+        "vessels": 1,
+        "units": [
+          {
+            "id": "sav",
+            "name": "Savage · Charles Stirling",
+            "short": "Savage",
+            "kind": "Royal Navy sloop",
+            "commanders": [
+              "Charles Stirling"
+            ],
+            "note": "Stirling succeeded Thomas Graves in May. The original establishment of 125 men in 1778 is not a September muster. The Journal gives eight killed and 26 wounded. Stirling was wounded and captured.",
+            "at": [
+              34,
+              14
+            ],
+            "icon": "ship",
+            "location": "East of First encounter",
+            "roster": [
+              {
+                "name": "Sailing master",
+                "role": "Killed in the first encounter, name to verify"
+              },
+              {
+                "name": "Boatswain",
+                "role": "Reported to have signalled surrender"
+              }
+            ]
+          },
+          {
+            "id": "sol",
+            "name": "Solebay · Returning patrol",
+            "short": "Solebay",
+            "kind": "Royal Navy frigate",
+            "note": "Arrived days after the original action. The Journal cites the captain’s log for the sighting and recapture. The ship took Savage back to British-held Charleston.",
+            "icon": "ship",
+            "separate": true
+          },
+          {
+            "id": "rec",
+            "name": "Savage · Restored to British control",
+            "short": "Savage",
+            "kind": "Recaptured sloop",
+            "note": "This is the same vessel as in the first encounter. The crew under Stirling remained prisoners aboard Congress even after the hull had been recaptured.",
+            "icon": "ship",
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "6 September",
+      "title": "A stranger off Charleston",
+      "focus": "Morning sighting",
+      "caption": "Charles Stirling approaches an unfamiliar vessel. George Geddis, looking for a prize on the trade route to Charleston, turns toward Savage. Stirling decides to draw away, but Congress is faster.",
+      "why": "The action account says Stirling was escorting merchant vessels. The Journal describes a patrol protecting commerce. No individual convoy ships can be placed with confidence.",
+      "watch": {
+        "con": "Approaches from offshore",
+        "sav": "Turns away"
+      },
+      "move": {
+        "con": [
+          -12,
+          6
+        ],
+        "sav": [
+          18,
+          10
+        ]
+      },
+      "locations": {
+        "con": "Southwest of Surrender",
+        "sav": "East of First encounter"
+      }
+    },
+    {
+      "time": "10.30 am",
+      "title": "The privateer catches up",
+      "focus": "First encounter",
+      "caption": "The two ships engage. Allen McLane commands the Marines on Congress. The sailing master of Savage is killed early. Both crews suffer as the ships come alongside.",
+      "why": "McLane had accompanied O’Brien aboard de Grasse’s flagship in August. The Journal questions a later claim that he persuaded the French admiral to head for the Chesapeake.",
+      "watch": {
+        "con": "Draws alongside",
+        "sav": "Loses the sailing master"
+      },
+      "move": {
+        "con": [
+          3,
+          4
+        ],
+        "sav": [
+          15,
+          2
+        ]
+      },
+      "locations": {
+        "con": "West of Morning sighting",
+        "sav": "Morning sighting"
+      }
+    },
+    {
+      "time": "12.30 pm",
+      "title": "A brief separation",
+      "focus": "The gap",
+      "caption": "Congress falls astern for a short time. Savage is badly damaged but Stirling stays in command. Geddis brings the two ships together again.",
+      "why": "Stirling described the separation as accidental. Later writers made it a pause for repairs. The chart follows the gap and the return without assigning a motive.",
+      "watch": {
+        "con": "Drops back",
+        "sav": "Still under way"
+      },
+      "paths": {
+        "con": [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0.47,
+            14,
+            13
+          ],
+          [
+            0.93,
+            23,
+            9
+          ]
+        ]
+      },
+      "move": {
+        "sav": [
+          7,
+          -12
+        ]
+      },
+      "locations": {
+        "sav": "The gap",
+        "con": "East of Morning sighting"
+      }
+    },
+    {
+      "time": "2.45 pm",
+      "title": "The boatswain signals surrender",
+      "focus": "Surrender",
+      "caption": "With Stirling wounded, a boatswain of Savage signals surrender. Both ships need days of work before they can sail. Men from Congress take charge of Savage and the British crew become prisoners.",
+      "why": "The Journal measures just over four hours from first contact to surrender. Other accounts count a much shorter close encounter. A prize still has to reach port before the owners can collect its value.",
+      "watch": {
+        "sav": "Surrenders",
+        "con": "Takes the prisoners"
+      },
+      "move": {
+        "con": [
+          9,
+          -7
+        ],
+        "sav": [
+          -4,
+          -12
+        ]
+      },
+      "locations": {
+        "con": "The gap",
+        "sav": "Surrender"
+      }
+    },
+    {
+      "time": "11–12 Sept",
+      "title": "A slow return voyage",
+      "focus": "Ships northbound",
+      "caption": "The two vessels start for Philadelphia on the 11th. The next day another Royal Navy ship comes into view. Solebay gains on the slower prize. Stirling and his crew are aboard Congress.",
+      "why": "The first encounter involved just one vessel on either side. Solebay and the prize crew belong to a different stage of the voyage.",
+      "watch": {
+        "sol": "Sights the pair",
+        "prz": "Falls behind",
+        "con": "Carries the prisoners"
+      },
+      "exit": [
+        "sav"
+      ],
+      "paths": {
+        "prz": [
+          [
+            0,
+            -4,
+            -12
+          ],
+          [
+            0.93,
+            -14,
+            -24
+          ]
+        ],
+        "sol": [
+          [
+            0,
+            37,
+            17
+          ],
+          [
+            0.93,
+            10,
+            -4
+          ]
+        ]
+      },
+      "move": {
+        "con": [
+          7,
+          -29
+        ]
+      },
+      "locations": {
+        "con": "Northeast of Ships northbound",
+        "prz": "Recapture",
+        "sol": "The gap"
+      }
+    },
+    {
+      "time": "13 September",
+      "title": "The ship returns without its captain",
+      "focus": "Recapture",
+      "caption": "Solebay takes Savage back. Congress reaches Philadelphia with Stirling on 18 September. The recovered sloop arrives in Charleston on the 22nd. The ship and her captain finish the voyage in different ports.",
+      "why": "The Journal cites the log of Solebay and newspapers in both cities. Together they support the recapture of Savage and the separate arrival of Congress, despite a later account claiming both were taken.",
+      "watch": {
+        "rec": "Bound for Charleston",
+        "con": "Continues to Philadelphia"
+      },
+      "exit": [
+        "prz"
+      ],
+      "paths": {
+        "rec": [
+          [
+            0,
+            -14,
+            -24
+          ],
+          [
+            0.93,
+            -28,
+            -6
+          ]
+        ],
+        "sol": [
+          [
+            0,
+            10,
+            -4
+          ],
+          [
+            0.47,
+            -1,
+            -18
+          ],
+          [
+            0.93,
+            -21,
+            6
+          ]
+        ]
+      },
+      "move": {
+        "con": [
+          21,
+          -45
+        ]
+      },
+      "locations": {
+        "con": "Northeast of Ships northbound",
+        "rec": "Southwest of Recapture",
+        "sol": "Southwest of Surrender"
+      }
+    }
+  ]
+}

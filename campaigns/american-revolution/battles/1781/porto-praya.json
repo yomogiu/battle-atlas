@@ -1,0 +1,652 @@
+{
+  "version": 2,
+  "id": "porto-praya",
+  "name": "Porto Praya · The race for the Cape",
+  "campaign": "American Revolution",
+  "start": "1781-04-16",
+  "theater": "Atlantic",
+  "date": "16 April 1781",
+  "place": "Praia, Santiago, Cape Verde",
+  "overview": [
+    "George Johnstone was taking an expedition to seize the Dutch Cape of Good Hope. Pierre André de Suffren had sailed from Brest to protect it before continuing to the Indian Ocean. The squadrons met unexpectedly at a watering place in neutral Portuguese territory.",
+    "Follow the fortunes of two namesakes, the French Héros and the British Hero. The encounter left Johnstone in possession of the anchorage but delayed his expedition."
+  ],
+  "review": "Mahan gives three quarters of an hour for the central fight, the article ninety minutes. Check where each interval begins and the sequence of the temporary captures. Only the five principal vessels on each side are compared. The merchant markers are examples.",
+  "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
+  "sources": [
+    [
+      "A. T. Mahan · The Major Operations of the Navies",
+      "https://www.gutenberg.org/ebooks/16602",
+      "Chapter XIV, April 16. British anchorage, French approach around the east point, positions of Héros and Annibal, delay to the Cape."
+    ],
+    [
+      "Wikipedia · Battle of Porto Praya",
+      "https://en.wikipedia.org/wiki/Battle_of_Porto_Praya",
+      "Ship tables supply the captains and transport names. Both accounts put most of the French burden on Héros and Annibal."
+    ],
+    [
+      "National Army Museum · The Duke of Albany’s Own Highlanders",
+      "https://www.nam.ac.uk/explore/72nd-regiment-foot-duke-albanys-own-highlanders",
+      "Origins section. Before the later change to the number 72, the regiment served as the 78th and fought as marines at Porto Praya."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.91,
+    165,
+    110
+  ],
+  "phoneSpan": 156,
+  "terrain": {
+    "seed": 17810416,
+    "sea": true,
+    "islands": [
+      [
+        0,
+        -53,
+        86,
+        32
+      ],
+      [
+        51,
+        -27,
+        27,
+        30
+      ],
+      [
+        -63,
+        -17,
+        19,
+        28
+      ]
+    ]
+  },
+  "places": {
+    "Porto Praya": [
+      -16,
+      -4
+    ],
+    "Eastern point": [
+      25,
+      0
+    ],
+    "The anchorage": [
+      -6,
+      -4
+    ],
+    "Bay entrance": [
+      3,
+      20
+    ],
+    "Open sea": [
+      -35,
+      31
+    ]
+  },
+  "related": [
+    "pondicherry",
+    "dogger-bank",
+    "sadras"
+  ],
+  "fitScenes": true,
+  "orderOfBattle": {
+    "fleetAt": "Principal ships in each squadron, excluding transports and smaller escorts",
+    "sides": [
+      {
+        "name": "Suffren’s eastbound division",
+        "label": "French",
+        "commanders": [
+          "Suffren"
+        ],
+        "vessels": 5,
+        "units": [
+          {
+            "id": "her",
+            "name": "Héros · Suffren’s flagship",
+            "short": "Héros",
+            "kind": "French flagship",
+            "commanders": [
+              "Félix d’Hesmivy de Moissac"
+            ],
+            "commandNote": "Pierre André de Suffren led the division. Félix d’Hesmivy de Moissac was captain of Héros.",
+            "note": "Pierre André de Suffren led the division in Héros. Félix d’Hesmivy de Moissac was her captain.",
+            "at": [
+              51,
+              14
+            ],
+            "icon": "ship",
+            "location": "Southeast of Eastern point"
+          },
+          {
+            "id": "ann",
+            "name": "Annibal · Achille de Trémigon",
+            "short": "Annibal",
+            "kind": "French second ship",
+            "commanders": [
+              "Achille de Trémigon"
+            ],
+            "note": "Trémigon died of his wounds. Morard de Galles was among the officers wounded in Annibal.",
+            "at": [
+              54,
+              26
+            ],
+            "icon": "ship",
+            "location": "Southeast of Eastern point"
+          },
+          {
+            "id": "art",
+            "name": "Artésien · Paul de Cardaillac",
+            "short": "Artésien",
+            "kind": "French third ship",
+            "commanders": [
+              "Paul de Cardaillac"
+            ],
+            "note": "Artésien sighted the British at anchor. Captain de Cardaillac was killed in the confusion inside the bay.",
+            "at": [
+              41,
+              24
+            ],
+            "icon": "ship",
+            "location": "Southeast of Eastern point"
+          },
+          {
+            "id": "fol",
+            "name": "Vengeur and Sphinx · Last ships",
+            "short": "Vengeur and Sphinx",
+            "kind": "French following pair",
+            "note": "These ships passed through without settling alongside the first pair.",
+            "at": [
+              53,
+              38
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Vengeur",
+                "role": "Charles de Forbin La Barben",
+                "offset": [
+                  -4,
+                  0
+                ]
+              },
+              {
+                "name": "Sphinx",
+                "role": "Charles du Chilleau de La Roche",
+                "offset": [
+                  4,
+                  0
+                ]
+              }
+            ],
+            "location": "Southeast of Eastern point"
+          }
+        ]
+      },
+      {
+        "name": "George Johnstone’s expedition",
+        "label": "British",
+        "commanders": [
+          "George Johnstone"
+        ],
+        "vessels": 5,
+        "units": [
+          {
+            "id": "haw",
+            "name": "Hero · James Hawker",
+            "short": "Hero",
+            "kind": "British ship of the line",
+            "commanders": [
+              "James Hawker"
+            ],
+            "note": "The largest British ship in the squadron. Her first French opponent was Héros.",
+            "at": [
+              -14,
+              -11
+            ],
+            "icon": "ship",
+            "location": "North of Porto Praya"
+          },
+          {
+            "id": "alm",
+            "name": "Monmouth · James Alms",
+            "short": "Monmouth",
+            "kind": "British ship of the line",
+            "commanders": [
+              "James Alms"
+            ],
+            "note": "Monmouth lay near Hero and later fell behind in the pursuit.",
+            "at": [
+              -5,
+              1
+            ],
+            "icon": "ship",
+            "location": "The anchorage"
+          },
+          {
+            "id": "sut",
+            "name": "Isis · Evelyn Sutton",
+            "short": "Isis",
+            "kind": "Outer ship",
+            "commanders": [
+              "Evelyn Sutton"
+            ],
+            "note": "Isis reported the newcomers. Sutton’s reluctance to sail immediately led to a court martial which acquitted him.",
+            "at": [
+              19,
+              10
+            ],
+            "icon": "ship",
+            "location": "Southwest of Eastern point"
+          },
+          {
+            "id": "joh",
+            "name": "Johnstone · Romney and Jupiter",
+            "short": "Johnstone",
+            "kind": "British command group",
+            "commanders": [
+              "George Johnstone"
+            ],
+            "note": "Commodore George Johnstone’s flagship Romney lay among a crowd of other ships. The National Army Museum places the 78th Highlanders at this battle as marines. Their names are grouped with the command because the source does not place them on individual ships.",
+            "at": [
+              -29,
+              -5
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Romney",
+                "role": "Roddam Home",
+                "offset": [
+                  -4,
+                  0
+                ]
+              },
+              {
+                "name": "Jupiter",
+                "role": "Thomas Pasley",
+                "offset": [
+                  4,
+                  0
+                ]
+              }
+            ],
+            "location": "West of Porto Praya",
+            "roster": [
+              {
+                "name": "78th (Highland) Foot",
+                "role": "Served as marines in the action, distribution by ship uncertain"
+              }
+            ]
+          },
+          {
+            "id": "ind",
+            "name": "East Indiamen · Convoy sample",
+            "short": "East Indiamen",
+            "kind": "Merchant ships",
+            "note": "Several vessels briefly changed hands. Hinchinbrook is also spelled Hinchinbrooke.",
+            "at": [
+              -36,
+              8
+            ],
+            "icon": "ship",
+            "children": [
+              {
+                "name": "Hinchinbrook",
+                "role": "Merchant ships",
+                "offset": [
+                  -12,
+                  0
+                ]
+              },
+              {
+                "name": "Fortitude",
+                "role": "Merchant ships",
+                "offset": [
+                  -4,
+                  0
+                ]
+              },
+              {
+                "name": "Osterley",
+                "role": "Merchant ships",
+                "offset": [
+                  4,
+                  0
+                ]
+              },
+              {
+                "name": "Essex",
+                "role": "Merchant ships",
+                "offset": [
+                  12,
+                  0
+                ]
+              }
+            ],
+            "location": "North of Open sea",
+            "separate": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Morning",
+      "title": "A neutral watering place",
+      "focus": "Porto Praya",
+      "caption": "The British expedition has been watering here since April 11. Many men are ashore. Artésien identifies ships in the roadstead as Isis signals the French approach.",
+      "why": "The bay belongs to Portugal. Both fleets have come for water, but Suffren decides to fight despite Portuguese neutrality.",
+      "watch": {
+        "sut": "Gives the warning",
+        "art": "Identifies the British"
+      },
+      "move": {
+        "art": [
+          30,
+          12
+        ],
+        "her": [
+          41,
+          18
+        ],
+        "ann": [
+          45,
+          27
+        ],
+        "fol": [
+          45,
+          37
+        ]
+      },
+      "locations": {
+        "art": "Southeast of Eastern point",
+        "her": "Southeast of Eastern point",
+        "ann": "Southeast of Eastern point",
+        "fol": "Southeast of Eastern point"
+      }
+    },
+    {
+      "time": "16 April",
+      "title": "Héros finds Hero",
+      "focus": "Eastern point",
+      "caption": "Suffren rounds the point and enters first. Annibal follows so closely that Héros has to shift back from Hero toward Monmouth.",
+      "why": "Two French ships now lie amid the anchored expedition. The rest of Suffren’s division has yet to take up positions.",
+      "watch": {
+        "her": "Anchors beside the British ships",
+        "ann": "Crowds the flagship"
+      },
+      "paths": {
+        "her": [
+          [
+            0,
+            41,
+            18
+          ],
+          [
+            0.23,
+            22,
+            17
+          ],
+          [
+            0.47,
+            6,
+            9
+          ],
+          [
+            0.7,
+            0,
+            -10
+          ],
+          [
+            0.93,
+            8,
+            -1
+          ]
+        ],
+        "ann": [
+          [
+            0,
+            45,
+            27
+          ],
+          [
+            0.31,
+            23,
+            20
+          ],
+          [
+            0.62,
+            12,
+            5
+          ],
+          [
+            0.93,
+            -2,
+            -13
+          ]
+        ]
+      },
+      "move": {
+        "art": [
+          18,
+          21
+        ],
+        "fol": [
+          32,
+          29
+        ]
+      },
+      "locations": {
+        "art": "East of Bay entrance",
+        "fol": "South of Eastern point",
+        "her": "East of The anchorage",
+        "ann": "Northeast of The anchorage"
+      }
+    },
+    {
+      "time": "Later",
+      "title": "The division separates",
+      "focus": "The anchorage",
+      "caption": "Artésien loses her captain and drifts away with a prize. Vengeur and Sphinx pass on. Héros and Annibal remain almost alone inside the anchorage.",
+      "why": "The five ships in the expedition have had very different experiences in the bay. Annibal is barely able to leave.",
+      "watch": {
+        "art": "Moves away from the main action",
+        "ann": "Suffers heavy damage"
+      },
+      "paths": {
+        "art": [
+          [
+            0,
+            18,
+            21
+          ],
+          [
+            0.47,
+            -18,
+            13
+          ],
+          [
+            0.93,
+            -39,
+            24
+          ]
+        ],
+        "fol": [
+          [
+            0,
+            32,
+            29
+          ],
+          [
+            0.47,
+            5,
+            15
+          ],
+          [
+            0.93,
+            -11,
+            24
+          ]
+        ]
+      },
+      "locations": {
+        "art": "Northwest of Open sea",
+        "fol": "West of Bay entrance"
+      }
+    },
+    {
+      "time": "Afternoon",
+      "title": "A slow pursuit",
+      "focus": "Bay entrance",
+      "caption": "Suffren heads out. Annibal loses her masts as she clears the bay. Johnstone consults his captains before following. Isis and Monmouth lag behind.",
+      "why": "Delay offshore matters because the two commanders are still competing to reach southern Africa.",
+      "watch": {
+        "joh": "Starts after Suffren",
+        "sut": "Falls behind"
+      },
+      "paths": {
+        "her": [
+          [
+            0,
+            8,
+            -1
+          ],
+          [
+            0.47,
+            6,
+            19
+          ],
+          [
+            0.93,
+            -21,
+            34
+          ]
+        ],
+        "ann": [
+          [
+            0,
+            -2,
+            -13
+          ],
+          [
+            0.31,
+            11,
+            8
+          ],
+          [
+            0.62,
+            0,
+            23
+          ],
+          [
+            0.93,
+            -8,
+            37
+          ]
+        ],
+        "joh": [
+          [
+            0,
+            -29,
+            -5
+          ],
+          [
+            0.47,
+            -14,
+            8
+          ],
+          [
+            0.93,
+            -7,
+            19
+          ]
+        ]
+      },
+      "move": {
+        "fol": [
+          -40,
+          34
+        ],
+        "art": [
+          -56,
+          23
+        ],
+        "haw": [
+          -15,
+          11
+        ],
+        "alm": [
+          10,
+          11
+        ],
+        "sut": [
+          20,
+          19
+        ]
+      },
+      "locations": {
+        "fol": "Open sea",
+        "art": "West of Open sea",
+        "haw": "South of Porto Praya",
+        "alm": "Northeast of Bay entrance",
+        "sut": "East of Bay entrance",
+        "her": "East of Open sea",
+        "ann": "Southwest of Bay entrance",
+        "joh": "West of Bay entrance"
+      }
+    },
+    {
+      "time": "Evening",
+      "title": "The expedition loses time",
+      "focus": "Open sea",
+      "caption": "Johnstone turns back. The French reach the Cape first and reinforce it. In July the British take Dutch merchant ships in Saldanha Bay, leaving the colony in Dutch hands.",
+      "why": "Follow Suffren east to Sadras. Several officers who appear here will command again off India, among them James Alms of Monmouth.",
+      "watch": {
+        "her": "Continues toward the Cape",
+        "joh": "Returns to port"
+      },
+      "exit": [
+        "fol",
+        "art"
+      ],
+      "move": {
+        "her": [
+          -57,
+          33
+        ],
+        "ann": [
+          -44,
+          36
+        ],
+        "joh": [
+          -21,
+          -5
+        ],
+        "haw": [
+          -3,
+          -12
+        ],
+        "alm": [
+          6,
+          -1
+        ],
+        "sut": [
+          23,
+          10
+        ]
+      },
+      "locations": {
+        "her": "West of Open sea",
+        "ann": "Southwest of Open sea",
+        "joh": "Porto Praya",
+        "haw": "North of The anchorage",
+        "alm": "East of The anchorage",
+        "sut": "South of Eastern point"
+      }
+    }
+  ]
+}
