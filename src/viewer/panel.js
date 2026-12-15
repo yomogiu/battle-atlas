@@ -12,7 +12,7 @@ import {
   sideTitle,
   strengthLine,
 } from './order-of-battle.js';
-import { formatUnit, rosterMatches, searchText, unitTerms } from './search.js';
+import { formatUnit, rosterMatches, searchText, unitTerms } from '../library/search.js';
 
 export function showPanel(
   { atlas, byStart, battle, units, step, active, child, tab, rosterQuery },
@@ -106,8 +106,10 @@ export function showPanel(
         switchTab('roster');
       };
     if (step === battle.stages.length - 1 && battle.pack?.start) {
-      const sequence = atlas.filter((b) => b.campaign === battle.campaign && b.pack?.start).sort(byStart);
-      const next = sequence[sequence.indexOf(battle) + 1];
+      const sequence = atlas
+        .filter((b) => b.campaign === battle.campaign && (b.pack ?? b).start)
+        .sort(byStart);
+      const next = sequence[sequence.findIndex((b) => b.id === battle.id) + 1];
       if (next) {
         const link = document.createElement('a');
         link.className = 'textBtn';

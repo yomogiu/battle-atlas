@@ -4,7 +4,7 @@ import { compile } from '../src/engine/index.js';
 import { placeFormation } from '../src/workshop/placement.js';
 import { loadSaved, saveBatch, saveDraft } from '../src/workshop/storage.js';
 import { orderOfBattleReport } from '../src/library/order-of-battle.js';
-import { rosterMatches, searchText, unitTerms } from '../src/viewer/search.js';
+import { rosterMatches, searchText, unitTerms } from '../src/library/search.js';
 import { draft, legacy, sample } from './fixtures.js';
 
 class Storage {

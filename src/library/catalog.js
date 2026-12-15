@@ -27,17 +27,21 @@ function withShips(battle) {
   );
 }
 
+// Only repository studies receive trusted choreography. Workshop copies
+// use the ordinary data compiler, even when they reuse a terrain preset.
+export function compilePublished(pack, compile, extensions) {
+  const battle = compile(pack);
+  extensions.get(battle.id)?.prepare?.(battle);
+  return battle;
+}
+
 function createAtlas({ manifests, packs, files }, extensions = new Map()) {
   const compile = createCompiler(extensions);
   const byStart = chronology(manifests);
   const atlas = packs
     .map((pack) => {
       try {
-        const battle = compile(pack);
-        // Only catalogued studies get custom choreography. Workshop JSON always
-        // goes through the ordinary data compiler, even for copies of these maps.
-        extensions.get(battle.id)?.prepare?.(battle);
-        return battle;
+        return compilePublished(pack, compile, extensions);
       } catch (error) {
         throw new Error((files?.get(pack.id) ?? pack.id) + ' • ' + error.message, { cause: error });
       }

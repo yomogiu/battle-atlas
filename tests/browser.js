@@ -7,6 +7,7 @@ import { buildSite, buildOffline } from '../scripts/build.js';
 import { loadCatalog } from '../scripts/catalog.js';
 import { exercisePlayer } from './browser/player.js';
 import { exerciseWorkshop } from './browser/workshop.js';
+import { exerciseLoading } from './browser/loading.js';
 
 // Fulfil every browser request from the isolated build. No live server, login,
 // external site, current dist/ or persistent browser profile is involved.
@@ -16,8 +17,10 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PAT
 try {
   buildSite(catalog, dir);
   buildOffline(path.join(dir, 'offline.html'), 'lexington', catalog);
+  await exerciseLoading(browser, dir, catalog);
   for (const offline of [false, true]) {
-    const file = 'https://atlas.test/' + (offline ? 'offline' : 'index') + '.html';
+    const prefix = '/battle-atlas/';
+    const file = 'https://atlas.test' + prefix + (offline ? 'offline' : 'index') + '.html';
     for (const [width, height] of [
       [1360, 840],
       [390, 844],
@@ -34,9 +37,10 @@ try {
       await page.route('**/*', async (route) => {
         const url = new URL(route.request().url());
         requests.push(url.href);
-        const asset = path.resolve(dir, '.' + url.pathname);
+        const asset = path.resolve(dir, url.pathname.slice(prefix.length));
         if (
           url.origin !== 'https://atlas.test' ||
+          !url.pathname.startsWith(prefix) ||
           !asset.startsWith(dir + path.sep) ||
           (offline && url.href !== file)
         ) {
@@ -54,12 +58,23 @@ try {
         await page.waitForSelector('#eventName:not(:empty)');
         await page.evaluate(() => document.fonts.ready);
         if (offline) await page.context().setOffline(true);
+        else {
+          const data = requests.filter((url) => url.includes('/data/'));
+          assert.equal(data.length, 1);
+          assert(data[0].includes('/studies/' + catalog.opening + '.'));
+          assert(!requests.some((url) => url.includes('local.js')));
+        }
         assert(
           await page.evaluate(() => !('atlas' in window || 'BattleKit' in window || 'battle' in window))
         );
         await exercisePlayer(page, catalog, offline ? 'lexington' : catalog.opening, downloadJSON);
         if (height >= 600) await exerciseWorkshop(page, downloadJSON, offline);
         if (offline) assert.deepEqual(requests, [file]);
+        else {
+          assert.equal(requests.filter((url) => url.includes('/data/search.')).length, 1);
+          assert.equal(requests.filter((url) => url.includes('/data/reviews.')).length, 1);
+          assert.equal(requests.filter((url) => url.includes('/studies/concord.')).length, 1);
+        }
         assert.deepEqual(errors, []);
         console.log('PASS', offline ? 'offline' : 'site', width + '×' + height);
       } catch (error) {

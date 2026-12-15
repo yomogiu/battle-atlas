@@ -1,6 +1,6 @@
-import { createAtlas } from './library/catalog.js';
+import { createBrowserCatalog } from './library/loader.js';
 import { mountPlayer } from './viewer/player.js';
 
-export function start({ manifests, packs, starter }, extensions) {
-  mountPlayer(createAtlas({ manifests, packs }, extensions), starter);
+export function start(library, extensions) {
+  mountPlayer(createBrowserCatalog(library, extensions), library.starter);
 }

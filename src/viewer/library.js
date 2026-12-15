@@ -1,45 +1,28 @@
-import { withShips } from '../library/catalog.js';
+import { describe, searchTerms } from '../library/metadata.js';
 import { $, $$, attr, download } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
-import { searchText, unitTerms } from './search.js';
+import { searchText } from '../library/search.js';
 
-export function createLibrary({ atlas, byStart, getBattle, workshop, closeMenus, setBattle, chime }) {
+export function createLibrary({
+  atlas,
+  byStart,
+  getBattle,
+  workshop,
+  closeMenus,
+  openStudy,
+  loadSearch,
+  loadReviews,
+  chime,
+}) {
   const libraryFilter = { query: '', theater: '', year: '', water: '', review: false };
+  let revision = 0;
   function renderLibrary() {
-    const battle = getBattle();
     const menu = $('#battleMenu'),
       state = libraryFilter;
     const rows = atlas
-      .map((b, i) => {
-        const roster = b.sides.flatMap((s) => [
-          s.name,
-          s.label,
-          s.commandNote,
-          ...(s.commanders ?? []),
-          ...s.units.flatMap((u) => [
-            unitTerms(u),
-            ...[...(u.children ?? []), ...(u.roster ?? [])].flatMap((c) => [c.name, c.role]),
-          ]),
-        ]);
-        const terms = [
-          b.name,
-          b.place,
-          b.date,
-          b.campaign,
-          b.id,
-          b.pack?.theater,
-          ...roster,
-          ...b.overview,
-          ...b.places.map((p) => p[0]),
-          ...b.stages.flat(),
-          ...b.sources.flatMap(([name, , scope]) => [name, scope]),
-          ...(b.story?.flatMap((s) => [s.why, ...s.cues.flatMap((c) => c.slice(1, 3))]) || []),
-          withShips(b) ? 'ship' : '',
-          b.pack?.terrain?.sea ? 'naval sea' : '',
-          b.fleetAt ? 'fleet ' + b.fleetAt : '',
-          b.pack?.review ? 'review ' + b.pack.review : '',
-        ];
-        return { b, i, title: searchText(b.name + ' ' + b.id), terms: searchText(terms.join(' ')) };
+      .map((entry, i) => {
+        const b = entry.pack ? describe(entry) : entry;
+        return { b, i, title: searchText(b.name + ' ' + b.id) };
       })
       .sort((a, b) => byStart(a.b, b.b));
     const options = (values, key) => {
@@ -58,13 +41,13 @@ export function createLibrary({ atlas, byStart, getBattle, workshop, closeMenus,
       '" placeholder="Battle, commander, regiment or ship">' +
       '<div class="shelfSelect"><select id="libraryYear" aria-label="Start year"><option value="">All years</option>' +
       options(
-        rows.map(({ b }) => b.pack?.start?.slice(0, 4)),
+        rows.map(({ b }) => b.start?.slice(0, 4)),
         'year'
       ) +
       '</select>' +
       '<select id="libraryTheater" aria-label="Theater"><option value="">All theaters</option>' +
       options(
-        rows.map(({ b }) => b.pack?.theater),
+        rows.map(({ b }) => b.theater),
         'theater'
       ) +
       '</select></div>' +
@@ -88,11 +71,10 @@ export function createLibrary({ atlas, byStart, getBattle, workshop, closeMenus,
           ),
           'application/json'
         );
-    function review({ pack, sources }) {
-      if (!state.review) return '';
+    function review({ review, sources }) {
       return (
         '<div class="queueNote">' +
-        attr(pack.review) +
+        attr(review) +
         '<details><summary>Sources (' +
         sources.length +
         ')</summary>' +
@@ -100,7 +82,7 @@ export function createLibrary({ atlas, byStart, getBattle, workshop, closeMenus,
           .map(
             ([title, url, scope]) =>
               '<a href="' +
-              attr(url) +
+              attr(/^https:\/\//i.test(url) ? url : '') +
               '" target="_blank" rel="noopener noreferrer">' +
               attr(title) +
               '</a><small>' +
@@ -111,26 +93,53 @@ export function createLibrary({ atlas, byStart, getBattle, workshop, closeMenus,
         '</details></div>'
       );
     }
-    function filter() {
-      const words = searchText(state.query.trim()).split(/\s+/);
+    async function filter() {
+      const request = ++revision;
+      const words = searchText(state.query).split(/\s+/).filter(Boolean);
+      const list = $('#libraryList');
+      $('#clearLibrary').disabled = !Object.values(state).some(Boolean);
+      let search, reviews;
+      if (words.length || state.review) {
+        list.setAttribute('aria-busy', 'true');
+        list.textContent = 'Loading…';
+        try {
+          [search, reviews] = await Promise.all([
+            words.length ? loadSearch() : null,
+            state.review ? loadReviews() : null,
+          ]);
+        } catch {
+          if (request !== revision) return;
+          list.setAttribute('aria-busy', 'false');
+          list.innerHTML =
+            '<p>Could not load the catalogue data.</p><button class="textBtn">Retry</button>';
+          list.querySelector('button').onclick = filter;
+          return;
+        }
+        if (request !== revision) return;
+      }
+      list.setAttribute('aria-busy', 'false');
+      const details = (b, i) => atlas[i].pack ?? reviews[b.id];
       const groups = new Map();
       // Prefer a match in the title over a passing reference in another study.
       // Retain the campaign chronology within each set of results.
       const inTitle = (row) => words.every((word) => row.title.includes(word));
       const ordered = words[0] ? [...rows.filter(inTitle), ...rows.filter((row) => !inTitle(row))] : rows;
-      for (const { b, i, terms } of ordered) {
-        if (state.year && !b.pack?.start?.startsWith(state.year)) continue;
-        if (state.theater && state.theater !== b.pack?.theater) continue;
-        if (state.water === 'sea' && !b.pack?.terrain?.sea) continue;
-        if (state.water === 'ships' && !withShips(b)) continue;
-        if ((state.water === 'vessels' && !b.fleetAt) || (state.review && !b.pack?.review)) continue;
-        if (!words.every((word) => terms.includes(word))) continue;
+      for (const row of ordered) {
+        const { b, i } = row;
+        if (state.year && !b.start?.startsWith(state.year)) continue;
+        if (state.theater && state.theater !== b.theater) continue;
+        if (state.water === 'sea' && !b.sea) continue;
+        if (state.water === 'ships' && !b.ships) continue;
+        if ((state.water === 'vessels' && !b.fleet) || (state.review && !b.review)) continue;
+        if (words.length) {
+          row.terms ??= atlas[i].pack ? searchTerms(atlas[i].pack) : search[b.id];
+          if (!words.every((word) => row.terms.includes(word))) continue;
+        }
         if (!groups.has(b.campaign)) groups.set(b.campaign, []);
         groups.get(b.campaign).push([b, i]);
       }
       const filtered = [...groups.values()].flat();
-      $('#clearLibrary').disabled = !Object.values(state).some(Boolean);
-      $('#libraryList').innerHTML =
+      list.innerHTML =
         (state.review && filtered.length
           ? '<button id="exportReview" class="textBtn">Export ' +
             filtered.length +
@@ -152,42 +161,40 @@ export function createLibrary({ atlas, byStart, getBattle, workshop, closeMenus,
                     '<div class="shelfRow"><button class="menuRow" data-i="' +
                     i +
                     '"' +
-                    (battle === b ? ' aria-current="true"' : '') +
+                    (getBattle()?.id === b.id ? ' aria-current="true"' : '') +
                     '><span>' +
                     attr(b.name) +
-                    (withShips(b)
-                      ? ' <em class="seaTag">' + (b.pack?.terrain?.sea ? 'Naval' : 'Ships') + '</em>'
-                      : '') +
+                    (b.ships ? ' <em class="seaTag">' + (b.sea ? 'Naval' : 'Ships') + '</em>' : '') +
                     '<small>' +
                     attr(b.date) +
                     ' · ' +
                     attr(b.place) +
-                    (b.local ? ' · Local' : b === workshop.preview ? ' · Preview' : '') +
+                    (atlas[i].local ? ' · Local' : atlas[i] === workshop.preview ? ' · Preview' : '') +
                     '</small></span>' +
-                    (battle === b ? icon('check', 18) : '') +
+                    (getBattle()?.id === b.id ? icon('check', 18) : '') +
                     '</button>' +
-                    (b.local ? '<button class="editLocal" data-i="' + i + '">Edit</button>' : '') +
+                    (atlas[i].local ? '<button class="editLocal" data-i="' + i + '">Edit</button>' : '') +
                     '</div>' +
-                    review(b)
+                    (state.review ? review(details(b, i)) : '')
                 )
                 .join('')
           )
           .join('') || '<p>No matching battles.</p>');
       if ($('#exportReview'))
         $('#exportReview').onclick = () => {
-          const notes = filtered.map(([b]) => ({
+          const notes = filtered.map(([b, i]) => ({
             id: b.id,
             name: b.name,
             date: b.date,
-            review: b.pack.review,
-            sources: b.sources,
+            review: details(b, i).review,
+            sources: details(b, i).sources,
           }));
           download('Battle-Atlas-review.json', JSON.stringify(notes, null, 2), 'application/json');
         };
       for (const e of $$('.menuRow'))
         e.onclick = () => {
           closeMenus();
-          if (battle !== atlas[e.dataset.i]) setBattle(atlas[e.dataset.i]);
+          openStudy(atlas[e.dataset.i]);
           chime();
         };
       for (const e of $$('.editLocal')) e.onclick = () => workshop.open(atlas[e.dataset.i]);

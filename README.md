@@ -1,6 +1,6 @@
 # Battle Atlas
 
-Battle Atlas is an offline historical map player and study editor. It includes 240 studies of the American Revolution and two of the French Revolution. Each study has its own map, order of battle, timeline, source list and reconstruction notes.
+Battle Atlas is a historical map player and study editor that runs on the web or offline. It includes 240 studies of the American Revolution and two of the French Revolution. Each study has its own map, order of battle, timeline, source list and reconstruction notes.
 
 ## Run the atlas
 
@@ -11,7 +11,11 @@ npm ci
 npm run build
 ```
 
-Open `dist/index.html` in a modern browser, or serve `dist/` with a static server. The player needs no server, network or package manager once built. External source links require internet access. A fragment such as `#concord/2` opens a specific study and zero-based scene.
+Serve the contents of `dist/` from any static host, including a GitHub Pages project directory. All asset paths are relative. A link ending in `#concord/2` opens Concord at scene 2, counting from zero. Building the site does not publish it.
+
+The web player loads a small catalogue and the selected study. Year, theater and naval filters work from that catalogue. The first text search or review request loads its own index. Returning to a study can reuse the browser cache. The map stops redrawing when paused and idle. During playback, the player adjusts the map resolution to keep motion smooth on slower devices.
+
+To use the full collection offline, keep the built folder together and open `dist/index.html` from disk. External source links still require internet access.
 
 For a single HTML file with the studies, fonts and artwork embedded, run the following command. The second argument chooses the opening study. Omit it to use the campaign default.
 
@@ -87,14 +91,14 @@ The Workshop and compiler read version 1 studies and older browser saves. Use `n
 
 | Command | Coverage |
 | --- | --- |
-| `npm test` | Engine, campaign discovery, study regressions, CLI, Workshop and saved data |
+| `npm test` | Engine, campaigns, CLI, Workshop, saved data, lazy loading, caching and render quality |
 | `npm run test:engine` | Engine and a fictional study in isolation |
 | `npm run test:campaigns` | Published studies and campaign-specific tests |
 | `node atlas.cjs check campaigns/french-revolution` | One campaign, including its extensions |
 | `npm run check` | All published studies, scene cameras and eight playback samples per scene |
 | `npm run verify` | Published studies plus the trusted [training example](examples/training-field.js) |
 | `npm run audit:revolution` | Historical source index, review queue, links, totals, land positions and vessel routes |
-| `npm run test:browser` | Fresh builds of both editions in headless Chromium at three screen sizes |
+| `npm run test:browser` | Both editions at three screen sizes, project paths, failed downloads, navigation and idle rendering |
 
 Set `CHROMIUM_PATH` if Chromium is installed somewhere other than `/usr/bin/chromium`. Playwright uses a temporary browser profile. The tests serve assets from a temporary build and keep the offline edition disconnected.
 

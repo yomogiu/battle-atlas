@@ -13,6 +13,7 @@ import {
 import { PI, clamp, floor, max, min, round } from '../engine/math.js';
 import { createAudio } from './audio.js';
 import { $, $$, attr } from '../ui/dom.js';
+import { createQuality } from './quality.js';
 import { fitScene } from './framing.js';
 import { showGuide } from './guide.js';
 import { compass, flagIcon, icon } from '../ui/icons.js';
@@ -20,15 +21,19 @@ import { placeLabels } from './labels.js';
 import { createLibrary } from './library.js';
 import { strengthLine } from './order-of-battle.js';
 import { showPanel } from './panel.js';
-import { formatUnit } from './search.js';
+import { formatUnit } from '../library/search.js';
 import { createWorkshop } from '../workshop/editor.js';
 
 // All mutable playback state belongs to this player. The library and editor
 // can select studies through callbacks without importing the viewer.
-export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
+export function mountPlayer(
+  { atlas, byStart, compile, opening, loadStudy, loadSearch, loadReviews },
+  starterPack
+) {
   const canvas = $('#scene'),
     ctx = canvas.getContext('2d', { alpha: false }),
     main = $('main');
+  const quality = createQuality(navigator);
   const small = () => matchMedia('(max-width:820px),(max-height:575px)').matches;
   // On short phones in landscape the timeline sits beside the map.
   const mapBottom = () =>
@@ -129,9 +134,49 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
       }
     );
   }
+  // A late response must never replace a newer selection or Workshop preview.
+  let selection = 0;
+  function loading(busy) {
+    main.inert = busy || !battle;
+    for (const button of $$('header button:not(#battles)')) button.disabled = main.inert;
+    $('#studyStatus').hidden = !busy;
+    $('#cancelStudy').hidden = !battle;
+    $('#retryStudy').hidden = true;
+  }
+  function cancelSelection() {
+    if (!battle) return;
+    selection++;
+    loading(false);
+    updateLocation();
+  }
+  $('#cancelStudy').onclick = cancelSelection;
+  async function openStudy(entry, n) {
+    if (n === undefined && entry.id === battle?.id) {
+      cancelSelection();
+      return;
+    }
+    const request = ++selection;
+    pause();
+    loading(true);
+    $('#studyStatus span').textContent = 'Loading ' + entry.name + '…';
+    let study;
+    try {
+      study = await loadStudy(entry);
+    } catch {
+      if (request !== selection) return;
+      $('#studyStatus span').textContent = 'Could not load ' + entry.name + '.';
+      $('#retryStudy').hidden = false;
+      $('#retryStudy').onclick = () => openStudy(entry, n);
+      return;
+    }
+    if (request === selection) setBattle(study, n);
+  }
   function setBattle(b, n = 0) {
+    selection++;
     pause();
     battle = b;
+    loading(false);
+    if (!$('#battleMenu').hidden) renderLibrary();
     step = clamp(n, 0, b.stages.length - 1);
     active = null;
     child = -1;
@@ -208,7 +253,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     t.innerHTML = icon(state ? 'plus' : 'minus', 18);
     t.setAttribute('aria-expanded', !state);
     setStatus(t, state ? 'Open battle panel' : 'Collapse panel');
-    dirty = true;
+    invalidate();
   }
   function lesson() {
     return battle.story?.[step];
@@ -251,9 +296,12 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     renderPanel();
     buildLabels();
     progress();
-    dirty = true;
+    invalidate();
     transport();
     if (sound) chime(300 + step * 35);
+    updateLocation();
+  }
+  function updateLocation() {
     try {
       history.replaceState(null, '', '#' + battle.id + '/' + step);
     } catch {}
@@ -267,7 +315,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
       const geo = force || geometryState !== open;
       if (geo) {
         world.faces.length = staticLength;
-        dirty = true;
+        invalidate();
       }
       if (geo || story)
         actors = battle.actors(
@@ -291,7 +339,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
         oldHeight = bar.offsetHeight;
       $('#eventText').textContent = marked[1];
       $('#event').scrollTop = 0;
-      if (oldHeight !== bar.offsetHeight) dirty = true;
+      if (oldHeight !== bar.offsetHeight) invalidate();
       $('#beat').textContent = story ? step + 1 + ' / ' + battle.stages.length : '';
       $('#spot b').textContent = marked[2] || '';
       if (playing) narrate();
@@ -318,6 +366,8 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     if (fraction() >= 1) setStep(step === battle.stages.length - 1 ? 0 : step + 1, false);
     if (small() && !collapsed) fold(true);
     playing = true;
+    if (quality.reduced) invalidate();
+    else requestFrame();
     once = single;
     tick = performance.now();
     transport();
@@ -325,6 +375,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     chime(470);
   }
   function pause() {
+    if (playing && quality.reduced) invalidate();
     playing = false;
     once = false;
     cancelSpeech();
@@ -386,6 +437,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     fold(false);
   }
   function highlight() {
+    requestFrame();
     for (let e of $$('.unitTag')) {
       e.classList.toggle('lit', (hover || active) === e.dataset.id);
       e.classList.toggle('dimmed', !!active && active !== e.dataset.id);
@@ -431,20 +483,20 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
         list.append(e);
       }
     highlight();
-    dirty = true;
+    invalidate();
   }
   function frameStory() {
     const shot = tab === 'story' && !prefs.overhead ? lesson()?.camera : null;
     view = (shot || battle.view).slice(0, 5);
     zoom = shot?.[5] || 1;
-    dirty = true;
+    invalidate();
   }
   function home() {
     customView = false;
     prefs.overhead = false;
     frameStory();
     layerButtons();
-    dirty = true;
+    invalidate();
   }
   function focusUnit() {
     let u = getActive();
@@ -457,7 +509,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     zoom = child < 0 ? 1.68 : 2.5;
     let angles = u.focus?.(step);
     if (angles) [view[3], view[4]] = angles;
-    dirty = true;
+    invalidate();
   }
   function scaleBy(k, x, y) {
     customView = true;
@@ -468,7 +520,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
       view[0] += (a - view[0]) * (1 - old / zoom);
       view[1] += (b - view[1]) * (1 - old / zoom);
     }
-    dirty = true;
+    invalidate();
   }
   function renderScene() {
     const W = main.clientWidth,
@@ -506,7 +558,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     view[0] = clamp(view[0], a, b);
     view[1] = clamp(view[1], c, d);
     let tilt = prefs.overhead ? 1.545 : view[4];
-    let size = moving ? 2.25 : clamp(W / 940, 1.25, 2.2);
+    const size = quality.pixelSize(W, H, playing, moving);
     let w = round(W / size),
       h = round(H / size);
     px = W / w;
@@ -534,7 +586,20 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     dirty = false;
     labelsDue = true;
   }
+  // Paused maps do no work until a gesture, layout change or selection.
+  let scheduled = false;
+  function requestFrame() {
+    if (scheduled || !battle || document.hidden) return;
+    scheduled = true;
+    requestAnimationFrame(loop);
+  }
+  function invalidate() {
+    dirty = true;
+    requestFrame();
+  }
   function loop(now) {
+    scheduled = false;
+    if (document.hidden || !battle) return;
     if (playing) {
       const before = elapsed / 1000;
       elapsed = min(duration(), elapsed + clamp(now - tick, 0, 240) * speed);
@@ -550,9 +615,11 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
       }
       progress();
     }
-    if (dirty || now - last > (playing ? 30 : 100) || labelsDue) {
+    if (dirty || !playing || now - last > 30 || labelsDue) {
+      const start = performance.now();
       const clock = elapsed / 1000;
       sampleScene();
+      const measure = playing && !moving && !dirty;
       if (dirty) renderScene();
       if (labelsDue) {
         placeLabels({
@@ -593,8 +660,9 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
         child
       );
       if (prefs.artillery) drawBattle(ctx, cam, base, actors, clock, prefs.effects);
+      if (measure && quality.sample(performance.now() - start)) invalidate();
     }
-    requestAnimationFrame(loop);
+    if (playing) requestFrame();
   }
 
   function closeMenus() {
@@ -689,7 +757,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
     let full = !!document.fullscreenElement || document.body.classList.contains('expanded');
     $('#fullscreen').innerHTML = icon(full ? 'shrink' : 'expand');
     setStatus($('#fullscreen'), full ? 'Exit full screen' : 'Full screen');
-    dirty = true;
+    invalidate();
   }
   document.addEventListener('fullscreenchange', screenState);
   $('#prev').onclick = () => jump(step - 1);
@@ -706,14 +774,14 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
   $('#compass').onclick = () => {
     customView = true;
     view[3] = 0;
-    dirty = true;
+    invalidate();
   };
   $('#zoomIn').onclick = () => scaleBy(1.22);
   $('#zoomOut').onclick = () => scaleBy(1 / 1.22);
   $('#rotate').onclick = () => {
     customView = true;
     view[3] += PI / 4;
-    dirty = true;
+    invalidate();
   };
   $('#home').onclick = home;
   let settle;
@@ -728,7 +796,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
         sampleScene();
         progress();
         transport();
-        last = -Infinity;
+        requestFrame();
       }
     },
     jump(i, continuous) {
@@ -739,11 +807,11 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
   function interaction() {
     customView = true;
     moving = true;
-    dirty = true;
+    invalidate();
     clearTimeout(settle);
     settle = setTimeout(() => {
       moving = false;
-      dirty = true;
+      invalidate();
     }, 135);
   }
   function pan(dx, dy) {
@@ -751,7 +819,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
       b = dy / (cam.b * cam.scale * px);
     view[0] -= a * cam.c - b * cam.s;
     view[1] -= a * cam.s + b * cam.c;
-    dirty = true;
+    invalidate();
   }
   bindMapGestures(canvas, {
     pan,
@@ -786,6 +854,7 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
       return;
     }
     if (
+      main.inert ||
       $('dialog[open]') ||
       e.target.matches('input,textarea,select') ||
       e.metaKey ||
@@ -816,36 +885,49 @@ export function mountPlayer({ atlas, byStart, compile, opening }, starterPack) {
   addEventListener('resize', () => {
     if (small() !== previousSmall) {
       previousSmall = small();
-      fold(previousSmall);
+      if (battle) fold(previousSmall);
     }
-    dirty = true;
+    invalidate();
     closeMenus();
   });
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden && playing) pause();
+    if (document.hidden) pause();
+    else invalidate();
   });
   document.fonts.ready.then(() => {
-    dirty = true;
+    invalidate();
   });
 
-  const workshop = createWorkshop({ atlas, compile, starterPack, setBattle, closeMenus, pause });
+  const workshop = createWorkshop({
+    atlas,
+    compile,
+    starterPack,
+    loadStudy,
+    setBattle,
+    closeMenus,
+    onOpen() {
+      cancelSelection();
+      pause();
+    },
+  });
   const renderLibrary = createLibrary({
     atlas,
     byStart,
     getBattle: () => battle,
     workshop,
     closeMenus,
-    setBattle,
+    openStudy,
+    loadSearch,
+    loadReviews,
     chime,
   });
   function openLocation() {
     const [key, initial] = location.hash.slice(1).split('/');
     const entry = atlas.find((b) => b.id === (key || document.body.dataset.start || opening));
-    if (!entry && battle) return;
+    if (!entry && battle) return cancelSelection();
     closeMenus();
-    setBattle(entry || atlas.find((b) => b.id === opening) || atlas[0], Number.parseInt(initial, 10) || 0);
+    openStudy(entry || atlas.find((b) => b.id === opening) || atlas[0], Number.parseInt(initial, 10) || 0);
   }
   addEventListener('hashchange', openLocation);
   openLocation();
-  requestAnimationFrame(loop);
 }

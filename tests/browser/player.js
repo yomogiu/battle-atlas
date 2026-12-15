@@ -23,10 +23,17 @@ export async function exercisePlayer(page, catalog, opening, downloadJSON) {
     );
     await current(id, part);
   };
-  const count = async (n) => assert.equal(await page.locator('.menuRow').count(), n);
+  const results = () => page.waitForSelector('#libraryList[aria-busy="false"]', { state: 'attached' });
+  const count = async (n) => {
+    await results();
+    assert.equal(await page.locator('.menuRow').count(), n);
+  };
   const attr = (s, k) => page.locator(s).first().getAttribute(k);
   const filter = (s, t) => page.selectOption(s, t);
-  const query = (t) => page.fill('#filterBattles', t);
+  const query = async (t) => {
+    await page.fill('#filterBattles', t);
+    await results();
+  };
   const roster = async (t) => {
     await openPanel();
     await click('#rosterTab');

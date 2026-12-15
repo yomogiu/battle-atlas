@@ -8,7 +8,7 @@ import { studyBrief } from './brief.js';
 import { orderForm } from './order-form.js';
 import { createPlan } from './plan.js';
 
-export function createWorkshop({ atlas, compile, starterPack, setBattle, closeMenus, pause }) {
+export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBattle, closeMenus, onOpen }) {
   // Browser-only workshop. A pending preview and a saved study are distinct.
   const bundled = new Set(atlas.map((b) => b.id));
   // Keep draft layout edits out of the portable ship/boat format. Key by ID
@@ -23,6 +23,12 @@ export function createWorkshop({ atlas, compile, starterPack, setBattle, closeMe
     raw = null,
     changed = false;
   const plan = createPlan();
+  let templateRequest = 0;
+  function loadingTemplate(busy) {
+    $('#workshop').setAttribute('aria-busy', busy);
+    $('.workBody').inert = busy;
+    for (const button of $$('.workFoot button, .workTools button')) button.disabled = busy;
+  }
   function initWorkshop() {
     try {
       atlas.push(...loadSaved(localStorage, compile, bundled));
@@ -31,19 +37,30 @@ export function createWorkshop({ atlas, compile, starterPack, setBattle, closeMe
     }
     $('#closeWork').onclick = () => $('#workshop').close();
     $('#workshop').onclose = () => {
+      templateRequest++;
+      if ($('.workBody').inert) message('');
+      loadingTemplate(false);
       dismissBatch();
       if (page === 'file') raw = $('#sourcePack')?.value ?? raw;
     };
-    $('#workBase').onchange = (e) => {
+    $('#workBase').onchange = async (e) => {
       const value = e.target.value;
       if (!value) return;
       e.target.value = '';
       if (changed && !window.confirm('Replace your current draft? Export it first to keep your edits.'))
         return;
-      if (value === 'starter') loadDraft(starterPack);
-      else {
-        const b = atlas.find((a) => a.id === value);
-        loadDraft(b.pack, b.local ? b.id : null);
+      const request = ++templateRequest;
+      loadingTemplate(true);
+      message('Loading template…');
+      try {
+        if (value === 'starter') return loadDraft(starterPack);
+        const b = await loadStudy(atlas.find((a) => a.id === value));
+        if (request === templateRequest) loadDraft(b.pack, b.local ? b.id : null);
+      } catch {
+        if (request === templateRequest)
+          message('Could not load that template. Select it again to retry.', true);
+      } finally {
+        if (request === templateRequest) loadingTemplate(false);
       }
     };
     $('#importPack').onclick = () => $('#filePack').click();
@@ -182,11 +199,11 @@ export function createWorkshop({ atlas, compile, starterPack, setBattle, closeMe
   }
   function openWorkshop(entry) {
     closeMenus();
-    pause();
+    onOpen();
     $('#workBase').innerHTML =
       '<option value="">New or existing battle…</option><option value="starter">New from River Crossing</option>' +
       atlas
-        .filter((b) => b.pack && b.editable !== false && b !== previewEntry)
+        .filter((b) => b.editable !== false && b !== previewEntry)
         .map(
           (b) =>
             '<option value="' + b.id + '">' + (b.local ? 'Edit ' : 'Copy ') + attr(b.name) + '</option>'

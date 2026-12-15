@@ -49,6 +49,24 @@ docs/
 * [Node tooling](../scripts) reads and checks the repository, runs render verification and bundles the app. The browser never scans directories or loads modules named by an imported study.
 * [Tests](../tests) cover general behavior and integration. Campaign-specific expectations stay with the [American](../campaigns/american-revolution/tests) and [French](../campaigns/french-revolution/tests) studies.
 
+## Loading and rendering
+
+The [build](../scripts/build.js) validates the full catalogue before writing the site. The browser receives an entry for each study with its title, date, place, campaign, filtering flags and a relative URL. The [metadata module](../src/library/metadata.js) also generates two optional indexes. Search includes commanders, roster entries, scene captions and other study text. Review includes the notes and source lists used for export.
+
+| File in `dist/` | When the browser requests it |
+| --- | --- |
+| `atlas.js` | Opening the web player, including a link to a specific scene |
+| `data/studies/<id>.<hash>.json` | Opening a built-in study or copying it into the Workshop |
+| `data/search.<hash>.json` | First full-text search |
+| `data/reviews.<hash>.json` | First use of **For review** |
+| `local.js` | Opening `index.html` directly from disk |
+
+The [browser loader](../src/library/loader.js) shares in-flight requests and retains the six most recently used compiled studies. The JSON filenames include a hash of their contents, so a changed file gets a new URL and unaffected studies can stay in the HTTP cache. A retry bypasses the cached response. A later selection takes precedence if requests finish out of order. Workshop drafts and browser saves stay local.
+
+The disk and single-file editions carry all published study data. They compile a study on selection and build the optional indexes in memory when needed. The single-file edition embeds both fonts and their license texts. All editions honor the same study IDs and scene numbers.
+
+The player requests frames for playback and for changes to a paused map. The [quality controller](../src/viewer/quality.js) uses available device hints for the initial resolution and measures drawing time during playback. It reduces the canvas resolution after sustained slow frames and waits for sustained headroom before increasing it again. Pausing restores the resting resolution. The camera, label layout and timeline still use the same coordinates and elapsed time.
+
 ## Add a campaign
 
 1. Create `campaigns/<campaign-id>/campaign.json`. Match `id` to the directory name. The display `name` must be unique across campaigns.
@@ -103,4 +121,4 @@ Use `createCompiler(new Map([[id, preset]]))` to provide terrain presets explici
 | `node test-kit.cjs` and `node verify.cjs` | `npm test` and `npm run verify` |
 | `node build.cjs` and `out/` | `npm ci` followed by `npm run build` writes `dist/` |
 
-The root `atlas.cjs`, `kit.cjs` and `offline.cjs` entry points remain available. The build uses esbuild to bundle the module graph, manifests and studies for direct use from disk. The offline edition inlines both fonts and their license texts. Rebuild before publishing the contents of `dist/`. Existing URLs use the same study IDs and scene numbers.
+The root `atlas.cjs`, `kit.cjs` and `offline.cjs` entry points remain available. Rebuild before publishing the contents of `dist/`. The generated files can run at the root of a static host or under a project path.

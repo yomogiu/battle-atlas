@@ -1,13 +1,13 @@
-// Build from the modules and validated JSON. The same bundle runs when served,
-// opened from disk, or embedded in the single-file edition.
+// Both editions use the same player with different sources of study data.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { buildSync } from 'esbuild';
+import { describe, reviewIndex, searchIndex } from '../src/library/metadata.js';
 import { root, loadCatalog, starter } from './catalog.js';
 
 const read = (file) => fs.readFileSync(path.join(root, 'src', file), 'utf8');
-const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
+const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const fonts = path.join(root, 'src/assets/fonts');
 const stylesheet = /<link rel="stylesheet" href="style\.css"\s*\/?>/;
 const script = /<script src="atlas\.js"><\/script>/;
@@ -20,7 +20,7 @@ function template() {
   return source;
 }
 
-function bundle({ manifests, packs, modules }) {
+function bundle({ manifests, opening, modules }, data) {
   const imports = [],
     pairs = [];
   for (const [id, file] of modules) {
@@ -29,7 +29,7 @@ function bundle({ manifests, packs, modules }) {
     imports.push('import ' + name + ' from ' + JSON.stringify(specifier) + ';');
     pairs.push('[' + JSON.stringify(id) + ',' + name + ']');
   }
-  const json = JSON.stringify({ manifests, packs, starter });
+  const json = JSON.stringify({ manifests, opening, starter, ...data });
   const contents = [
     "import {start} from './src/main.js';",
     ...imports,
@@ -39,6 +39,7 @@ function bundle({ manifests, packs, modules }) {
   return buildSync({
     stdin: { contents, resolveDir: root, sourcefile: 'library-entry.js' },
     bundle: true,
+    minify: true,
     format: 'iife',
     target: 'es2022',
     charset: 'utf8',
@@ -47,23 +48,67 @@ function bundle({ manifests, packs, modules }) {
   }).outputFiles[0].text;
 }
 
+function embeddedBundle(catalog) {
+  return bundle(catalog, { entries: catalog.atlas.map(describe), packs: catalog.packs });
+}
+
 export function buildSite(catalog = loadCatalog(), target = path.join(root, 'dist')) {
-  const js = bundle(catalog),
-    style = read('assets/style.css');
+  fs.mkdirSync(path.join(target, 'data/studies'), { recursive: true });
+  const generated = new Set();
+  function writeJSON(key, value) {
+    const content = JSON.stringify(value);
+    const file = 'data/' + key + '.' + hash(content) + '.json';
+    generated.add(file);
+    fs.writeFileSync(path.join(target, file), content);
+    return file;
+  }
+  const entries = catalog.atlas.map((battle) => ({
+    ...describe(battle),
+    file: writeJSON('studies/' + battle.id, battle.pack),
+  }));
+  const js = bundle(catalog, {
+    entries,
+    searchFile: writeJSON('search', searchIndex(catalog.packs)),
+    reviewFile: writeJSON('reviews', reviewIndex(catalog.packs)),
+  });
+  const style = read('assets/style.css');
+  // Browsers restrict fetch() on disk. Choose the embedded edition only on
+  // file: so an HTTP visit never downloads the full collection.
+  const bootstrap = `<script>
+      {
+        const player = document.createElement('script');
+        player.src = location.protocol === 'file:' ? 'local.js' : 'atlas.js?v=${hash(js)}';
+        document.body.append(player);
+      }
+    </script>`;
   const html = template()
     .replace(stylesheet, (tag) => tag.replace('style.css', 'style.css?v=' + hash(style)))
-    .replace(script, (tag) => tag.replace('atlas.js', 'atlas.js?v=' + hash(js)));
-  fs.mkdirSync(target, { recursive: true });
+    .replace(script, bootstrap);
   fs.cpSync(fonts, path.join(target, 'fonts'), { recursive: true });
   fs.writeFileSync(path.join(target, 'atlas.js'), js);
+  fs.writeFileSync(path.join(target, 'local.js'), embeddedBundle(catalog));
   fs.writeFileSync(path.join(target, 'style.css'), style);
   fs.writeFileSync(path.join(target, 'index.html'), html);
+
+  // Drop superseded hashes and studies from a previous campaign build.
+  for (const dir of ['data', 'data/studies']) {
+    for (const file of fs.readdirSync(path.join(target, dir), { withFileTypes: true })) {
+      const name = dir + '/' + file.name;
+      if (
+        file.isFile() &&
+        /^data\/(?:search|reviews|studies\/[a-z0-9-]+)\.[a-f0-9]{16}\.json$/.test(name) &&
+        !generated.has(name)
+      ) {
+        fs.unlinkSync(path.join(target, name));
+      }
+    }
+  }
 }
 
 export function buildOffline(filename, opening, catalog = loadCatalog()) {
   if (opening !== undefined && !catalog.files.has(opening))
     throw Error('Unknown opening study. Use an ID listed by node atlas.cjs list.');
-  const js = bundle(catalog);
+  const js = embeddedBundle(catalog);
   const css = read('assets/style.css').replace(
     /url\(\s*['"]?(fonts\/[\w.-]+\.ttf)['"]?\s*\)/g,
     (_, file) =>

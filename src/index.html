@@ -58,7 +58,12 @@
     </header>
     <div id="battleMenu" class="popup paper" hidden></div>
     <div id="layerMenu" class="popup paper" hidden></div>
-    <main>
+    <div id="studyStatus" class="paper" role="status">
+      <span>Loading study…</span>
+      <button id="retryStudy" class="textBtn" hidden>Retry</button>
+      <button id="cancelStudy" class="textBtn" hidden>Cancel</button>
+    </div>
+    <main inert>
       <canvas
         id="scene"
         tabindex="0"
