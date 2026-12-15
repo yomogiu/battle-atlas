@@ -1,0 +1,36 @@
+# Local hosting settings and credentials
+/.openai/
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Generated site and offline downloads. dist/ contains the runnable source.
+/out/
+/Battle-Atlas*.html
+/Battle Atlas*.html
+/Battle-Atlas-Source.zip
+/Battle-Atlas-[Pp]rompt.txt
+
+# Personal Workshop backups and unpublished studies. Keep packs/ public.
+/My-Battle-Atlas*.json
+/drafts/
+/exports/
+
+# Local tooling
+node_modules/
+coverage/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

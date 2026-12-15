@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "river-crossing",
+  "name": "River Crossing",
+  "campaign": "Practice",
+  "date": "Day one",
+  "place": "River valley",
+  "strengthAt": "River crossing · 09:00",
+  "overview": "A fictional exercise in following two formations across changing ground.",
+  "accuracy": "This example is fictional. Replace this note with what the evidence supports and where accounts differ.",
+  "sources": [],
+  "terrain": {
+    "hills": [[-47, -8, 27, 34, 11], [51, 25, 24, 27, 9]],
+    "woods": [[-34, 30, 20, 12, 90], [45, -34, 23, 13, 105], [-65, -43, 26, 12, 80]],
+    "rivers": [[9, [-12,-130], [6,-50], [0,0], [-9,43], [4,130]]],
+    "roads": [[4, [-140,22], [-40,0], [33,0], [130,-19]]],
+    "bridges": [[-7,0,7,0,6]],
+    "farms": [[-31,-19,3], [29,16,2]]
+  },
+  "places": {"Western hill": [-47,-8], "Bridge": [0,0], "East bank": [15,0], "Eastern hill": [51,25]},
+  "sides": [
+    {"name":"Blue army","people":1200,"estimate":true,"units":[{"id":"west","name":"Western division","kind":"Division","people":1200,"estimate":true,"at":"Western hill","children":[["First","Battalion",0,-4],["Second","Battalion",0,4]],"columns":4}]},
+    {"name":"Red army","people":800,"estimate":true,"units":[{"id":"east","name":"Eastern brigade","kind":"Brigade","people":800,"estimate":true,"at":"East bank"}]}
+  ],
+  "scenes": [
+    {"time":"08:00","title":"The approach","why":"The river divides the field. Both groups are close to the only crossing.","caption":"Watch the blue ranks descend the hill and approach the river.","focus":"Bridge","move":{"west":[-16,0]}},
+    {"time":"09:00","title":"A brief exchange","why":"The two groups are still on opposite banks.","caption":"The smoke marks an exchange across the river.","focus":"East bank","exchange":[["west","east"]]},
+    {"time":"10:00","title":"The road opens","why":"As the red brigade leaves the river, the blue division reaches the opposite bank.","caption":"Follow the red brigade back to the hill and the blue division across the bridge.","focus":"Eastern hill","move":{"east":"Eastern hill","west":"East bank"}}
+  ]
+}
