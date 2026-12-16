@@ -2420,6 +2420,7 @@ test('four columns on 2 June and a fifth detached for Gosselies', () => {
   assert.deepEqual(unit(b, 'c').pos[5], b.pack.places['Villers-Perwin']);
   assert.deepEqual(unit(b, 'd').pos[5], b.pack.places['Trois-Burettes sector']);
   assert.deepEqual(unit(b, 'i').pos.at(-1), b.pack.places.Genappe);
+  assert.ok(b.pack.places.Genappe[1] < b.pack.places['Quatre-Bras'][1] - 15);
   const g = studies.get('gosselies');
   assert.ok(unit(g, 'd').pos[0] && unit(g, 'e').pos[0]);
   assert.deepEqual(unit(g, 'c').pos[2], g.pack.places.Ransart);
