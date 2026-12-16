@@ -2599,6 +2599,42 @@ test('L’Entreprenant goes through Marchienne before Morlot’s ascent at Jumet
   assert.deepEqual(b.story[6].paths.bl.map(([, , , height = 0]) => height), [0, 7, 7, 0]);
 });
 
+test('the march brings four bodies to the Sambre and counts the transfer from Orange once', () => {
+  const b = studies.get('coburg-march');
+  assert.equal(b.sides[1].people, 52000);
+  assert.equal(['c', 'o', 'fr', 'be'].reduce((n, id) => n + unit(b, id).people, 0), b.sides[1].people);
+  assert.equal(unit(b, 'q').people ?? null, null);
+  for (const [i, stop] of ['Ath', 'Soignies', 'Nivelles camp'].entries()) {
+    assert.deepEqual(unit(b, 'c').pos[2 + i], b.pack.places[stop]);
+  }
+  assert.deepEqual(unit(b, 'fr').pos.at(-1), b.pack.places.Croix);
+});
+
+test('Duhesme returns over the Piéton and Hatry leaves the town before Fleurus', () => {
+  const b = studies.get('fleurus-positions');
+  assert.equal(b.sides[0].people, 75000);
+  assert.equal(42000 + 18000 + 11500 + unit(b, 'da').people + unit(b, 'db').people - 3000 - unit(b, 'ga').people, 74800);
+  assert.ok(unit(b, 'du').pos[0][0] > b.pack.places['Roux bridge'][0]);
+  assert.ok(unit(b, 'mt').pos.at(-1)[0] < b.pack.places['Roux bridge'][0]);
+  assert.deepEqual(unit(b, 'ha').pos[5], b.pack.places['Ransart reserve']);
+  assert.deepEqual(unit(b, 'ga').pos[5], b.pack.places.Charleroi);
+  for (const id of ['sambre-fifth', 'lambusart', 'heppignies', 'pont-migneloux', 'quatre-bras-1794', 'campinaire', 'fleurus-positions']) {
+    const { places } = studies.get(id).pack;
+    assert.ok(places.Chassart[1] < places.Mellet[1], id);
+  }
+});
+
+test('the five columns halt short of the French posts and the Namur party stays separate', () => {
+  const b = studies.get('fleurus-columns');
+  assert.equal(b.sides[1].people, 45775);
+  assert.deepEqual(['q', 'ka', 'ca', 'be'].map((id) => unit(b, id).people), [6447, 9192, 6430, 10298]);
+  assert.deepEqual(unit(b, 'co').pos[4], b.pack.places['Corroy château']);
+  assert.ok(unit(b, 'q').pos[4][1] < unit(b, 'mo').pos[4][1]);
+  assert.ok(unit(b, 'ka').pos[4][1] < unit(b, 'gr').pos[4][1]);
+  assert.deepEqual(unit(b, 'sc').pos[2], b.pack.places.Balâtre);
+  assert.ok(!unit(b, 'we').pos[5] && unit(b, 'we').pos[6][1] > b.pack.places.Auvelais[1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

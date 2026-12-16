@@ -601,6 +601,20 @@ The 12th Fédérés on the heights and 2nd Nord at Auvelais are absent from 794F
 
 In the last scene the basket rises and returns to its tethering point. Its height and the length of the animation are illustrative. [Guyton’s letter of 27 June](https://archive.org/details/lacampagnedelar00leplgoog/page/n566/mode/2up) gives two hours for Morlot’s own ascent and credits his reports. [Jourdan’s later assessment](https://archive.org/details/lacampagnedelar00leplgoog/page/n567/mode/2up) questions their value. The study leaves the influence on the outcome open.
 
+### The approach to Fleurus, 18–25 June 1794
+
+[Coburg’s march](battles/1794/coburg-march.json) ties the fall of Ypres to the third investment of Charleroi. Compare [Witzleben, III, pp. 288–289](https://archive.org/details/prinzfriedrichjo03witz/page/n303/mode/2up) with [Dupuis, pp. 318–319](https://archive.org/details/lesoprationsmil00histgoog/page/n342/mode/2up). Both give Ath on 21 June, Soignies on the 22nd and Nivelles on the 23rd. Quasdanovich arrived at Nivelles that evening with troops drawn from Orange. The map follows the reported stages and shows Frederick coming from a separate camp at Forest by Bavay.
+
+| Date and study | How the strength figure was obtained |
+| --- | --- |
+| 24 June · [Concentration](battles/1794/coburg-march.json) | Dupuis gives **52,000** available. The four components are 12,000 brought by Coburg, 28,000 under Orange, 4,000 with Prince Frederick and 8,000 under Beaulieu. The last three include detachments. |
+| 25 June · [French positions](battles/1794/fleurus-positions.json) | [Dupuis, pp. 323–325](https://archive.org/details/lesoprationsmil00histgoog/page/n347/mode/2up), allows 42,000 from the Moselle, 18,000 in Kléber’s two divisions, 11,500 from the Ardennes after the Dinant detachment, 6,000 under Daurier and 2,300 under Dubois. Subtracting 3,000 losses on 16 June and 2,000 for Charleroi and its prisoners gives **74,800**, rounded to 75,000. Jourdan recalled 76,000. |
+| Night of 25–26 June · [Allied columns](battles/1794/fleurus-columns.json) | [Witzleben, pp. 293–300](https://archive.org/details/prinzfriedrichjo03witz/page/n308/mode/2up), prints the disposition and notes the supplements. Its heading gives 58 battalions and 100 squadrons. His recap gives 61 and 106 with **45,775 men**, followed by a separate Namur detachment. Individual entries and the recap differ. Some entries count additional companies as fractions of a battalion. |
+
+[Dupuis, pp. 327–331](https://archive.org/details/lesoprationsmil00histgoog/page/n351/mode/2up), refers to the same disposition. The march account and [Beaulieu’s report as used on pp. 357–359](https://archive.org/details/lesoprationsmil00histgoog/page/n381/mode/2up) change the picture. Quasdanovich halted north of Frasnes. His intended camp at Grandchamp was still in French hands. Beaulieu could find no room next to Charles and formed three groups around Tongrinne, Balâtre and the road between Onoz and Spy. The reported camps take precedence over the projected destinations.
+
+The [Fleurus battle plate](https://en.wikipedia.org/wiki/File:Map_Fleurus_1794.jpg) helps relate the villages to the front. It includes successive movements on one sheet. The map places Chassart at the old farm on the Mellet–Wagnelée road, using Ferraris. On the French left the order to Duhesme puts his division at Jumet, where Kléber had his headquarters. Witzleben retains the name of the former divisional commander and gives Gosselies as its station.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
