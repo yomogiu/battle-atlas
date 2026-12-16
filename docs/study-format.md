@@ -30,9 +30,13 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | roads, rivers | [width,[east,south],[east,south],…] |
 | bridges | [east1,south1,east2,south2,width,optional type] |
 | walls | [east1,south1,east2,south2] |
+| hedges | [east1,south1,east2,south2] |
+| ditches | [east1,south1,east2,south2] |
 | farms | [east,south,building count] |
 | sea, islands | Set sea to true for a water chart. Each island is [east,south,east radius,south radius]. Use rivers on land maps for rivers and narrow channels. |
 | coasts | On a sea chart, trace land with a list of polygons. Each polygon has 3–120 [east,south] points in shoreline order. The last point connects back to the first. Omit a duplicate closing point. Use up to 24 polygons and 320 points in total. Islands and polygons can overlap. On these charts the relief tapers to sea level over the last six units of land. |
+
+Draw hedges and field drains as straight segments. Break them at lanes and farm entrances. A ditch has a dark bed with low turf banks and can be crossed on foot. Use a river for a watercourse that needs an explicit crossing. Each feature accepts up to 40 segments totalling 2,000 map units.
 
 Set an integer `seed` to fix field patterns and tree positions. Lay rivers along low ground, align bridges to roads and check paths through crossings. A bridge defaults to `"timber"`. Use `"stone"` for masonry, `"pontoon"` for a floating crossing or `"flooded"` for submerged boards such as those at [Menin](../campaigns/french-revolutionary-wars/battles/1794/menin-breakout.json). The flooded deck is drawn in blue-green at water level. The type affects appearance throughout the study. A registered map uses only a `preset` in its terrain object. See [campaign extensions](architecture.md#campaign-extensions).
 

@@ -527,6 +527,8 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             ['rivers', 'River'],
             ['bridges', 'Bridge'],
             ['walls', 'Stone wall'],
+            ['hedges', 'Hedgerow'],
+            ['ditches', 'Drainage ditch'],
             ['places', 'Named place'],
           ],
           '',
@@ -548,6 +550,8 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
                   rivers: [8, [0, -80], [0, 80]],
                   bridges: [-6, 3, 6, 3, 5],
                   walls: [-20, 0, 0, 0],
+                  hedges: [-20, 6, 0, 6],
+                  ditches: [-20, 9, 0, 9],
                 }[kind]
               );
             markEdit();
@@ -592,6 +596,8 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         rivers: 'Width, then points',
         bridges: 'Two endpoints, width and optional type ("timber", "stone", "pontoon" or "flooded")',
         walls: 'Two endpoints',
+        hedges: 'Two endpoints, with a separate segment after each gap',
+        ditches: 'Two endpoints, with a separate segment after each gap',
         places: 'East, south, optional label height',
       };
       button('Apply and return', () => {

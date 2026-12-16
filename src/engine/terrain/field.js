@@ -5,6 +5,8 @@ import { coastMesh, landDepth } from './coast.js';
 import { Landscape } from './landscape.js';
 import { mountainSurface } from './surface.js';
 
+const drainProfile = [[-1, 0.09], [-0.6, 0.48], [-0.35, 0.09], [0.35, 0.09], [0.6, 0.48], [1, 0.09]];
+
 // Terrain motifs in atlas coordinates. Each field is generated once per visit.
 // Explicit landforms take precedence over procedural field and tree decoration.
 function makeField(spec) {
@@ -192,6 +194,37 @@ function makeField(spec) {
       W.block(a - 3.5, b - 2.6, 7, 5.2, h - 4, h + 0.05, '#887266');
       house(W, a - 3.5, b - 2.6, 7, 5.2, j ? 1 : 2, h, j % 2 === 1 ? 6 : 2, false);
       if (dry(a + 4.6, b - 2.9, 1)) W.tree(a + 4.6, b - 2.9, 4 + r() * 2);
+    }
+  }
+  // Draw field boundaries last so adding them never moves an existing tree or house.
+  for (const [x, z, u, v] of spec.hedges || []) {
+    const n = Math.ceil(Math.hypot(u - x, v - z) / 1.15);
+    for (let i = 0; i < n; i++) {
+      const t = (i + 0.5) / n,
+        a = mix(x, u, t),
+        b = mix(z, v, t);
+      if (dry(a, b, 1)) W.tree(a, b, 1.7 + r() * 0.55, H(a, b) - 0.45);
+    }
+  }
+  // A dark bed between two low turf banks. A field drain is passable on foot.
+  for (const [x, z, u, v] of spec.ditches || []) {
+    const length = Math.hypot(u - x, v - z),
+      n = Math.ceil(length / 1.5);
+    function section(t) {
+      return drainProfile.map(([offset, lift]) => {
+        const a = mix(x, u, t) + offset * (z - v) / length,
+          b = mix(z, v, t) + offset * (u - x) / length;
+        return [a, b, H(a, b) + lift];
+      });
+    }
+    let prev = section(0);
+    for (let i = 1; i <= n; i++) {
+      const next = section(i / n),
+        t = (i - 0.5) / n;
+      if (dry(mix(x, u, t), mix(z, v, t), 1))
+        for (let k = 0; k < prev.length - 1; k++)
+          W.face([prev[k], next[k], next[k + 1], prev[k + 1]], k === 2 ? '#485039' : shadeGrass);
+      prev = next;
     }
   }
   return W;

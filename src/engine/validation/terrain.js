@@ -23,7 +23,7 @@ function coastCheck(spec) {
 }
 
 function terrainCheck(spec, presets) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts hills rivers roads woods farms bridges walls');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts hills rivers roads woods farms bridges walls hedges ditches');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -41,7 +41,7 @@ function terrainCheck(spec, presets) {
     for (let r of island.slice(2)) num(r, 'island radius', 2, 150);
   }
   if (spec.seed !== undefined) count(spec.seed, 'seed', 0, 2147483647);
-  for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'bridges', 'walls']) {
+  for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'bridges', 'walls', 'hedges', 'ditches']) {
     let total = 0;
     for (let [i, v] of list(spec[kind] ?? [], kind, 0, 40).entries()) {
       const k = kind + '[' + i + ']';
@@ -63,7 +63,7 @@ function terrainCheck(spec, presets) {
         check(total <= 120, 'Too many buildings.');
       } else {
         if (kind === 'bridges') list(v, k, 5, 6);
-        else list(v, k, kind === 'walls' ? 4 : 5);
+        else list(v, k, kind === 'hills' || kind === 'woods' ? 5 : 4);
         tuple(v.slice(0, 4), k, 4);
         if (kind === 'hills' || kind === 'woods') {
           num(v[2], k + ' radius', 2, 150);
@@ -76,7 +76,12 @@ function terrainCheck(spec, presets) {
             check(total <= 120, 'Check the combined hill heights.');
           }
         } else {
-          check(Math.hypot(v[0] - v[2], v[1] - v[3]) > 0.1, k + ' needs two distinct ends.');
+          const length = Math.hypot(v[0] - v[2], v[1] - v[3]);
+          check(length > 0.1, k + ' needs two distinct ends.');
+          if (kind === 'hedges' || kind === 'ditches') {
+            total += length;
+            check(total <= 2000, 'Reduce the total length of ' + kind + '.');
+          }
           if (kind === 'bridges') {
             num(v[4], k, 1, 18);
             if (v.length === 6)
