@@ -234,8 +234,11 @@ main {
   display: flex;
   gap: 8px;
   align-items: center;
+  /* Leave the collapse button clear even when a campaign name wraps. */
+  margin-inline-end: 26px;
+  text-wrap: balance;
   font-size: 0.752rem;
-  letter-spacing: 1.45px;
+  letter-spacing: 0.95px;
   line-height: 1.3;
   font-weight: 850;
   text-transform: uppercase;
@@ -915,6 +918,10 @@ main[inert]:has(#mast:empty) {
   }
   #mast {
     padding: 15px 16px 13px;
+  }
+  .eyebrow {
+    font-size: 0.71rem;
+    letter-spacing: 0.6px;
   }
   h1 {
     font-size: 2.3rem;
