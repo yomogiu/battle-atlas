@@ -1702,6 +1702,55 @@ test('the two fords, the mounted return and the delayed Austrian relief are dist
   assert.ok(unit(b, 'du').pos.at(-1)[1] < p['Tielt road'][1]);
 });
 
+test('Tourcoing keeps the separate march of Clerfayt and both passages of the Lys', () => {
+  const b = studies.get('tourcoing');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'cl').pos[0], p.Ingelmunster);
+  assert.deepEqual(unit(b, 'bu').pos[4], p.Dottignies);
+  assert.deepEqual(unit(b, 'yo').pos[7], p.Mouvaux);
+  assert.ok(unit(b, 'av').pos[8][1] > p['Lys crossing'][1]);
+  assert.ok(unit(b, 'cl').pos[8][1] < p['Lys crossing'][1]);
+  assert.deepEqual(unit(b, 'cl').pos[10], p.Linselles);
+  assert.deepEqual(unit(b, 'ot').pos[11], p.Leers);
+  assert.deepEqual(unit(b, 'yo').pos[12], p.Templeuve);
+  assert.deepEqual(unit(b, 'ar').pos[12], p.Chéreng);
+  assert.ok(unit(b, 'cl').pos.at(-1)[1] < p['Lys crossing'][1]);
+});
+
+test('Compère turns north from Tourcoing while the two Hanoverian parties separate', () => {
+  const b = studies.get('mouscron-may');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ri').pos[2], p.Luingne);
+  assert.deepEqual(unit(b, 'co').pos[2], p.Tourcoing);
+  assert.deepEqual(b.pack.scenes[3].paths.co[1].slice(1, 3), p.Neuville);
+  assert.deepEqual(unit(b, 'th').pos[4], p.Mouscron);
+  assert.deepEqual(unit(b, 'ri').pos[5], p.Dottignies);
+  assert.ok(unit(b, 'le').pos[5][1] < p.Herseaux[1]);
+  assert.equal(unit(b, 'le').pos.at(-1), null);
+});
+
+test('Hanstein takes the south road to Petit Leers and stays in Wattrelos as Germann moves on', () => {
+  const b = studies.get('otto-march');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ha').pos[1], p['Petit Leers']);
+  assert.deepEqual(unit(b, 'co').pos[3], p.Tourcoing);
+  assert.deepEqual(unit(b, 'co').pos.at(-1), p.Mouscron);
+  assert.deepEqual(unit(b, 'ha').pos.at(-1), p.Junction);
+  assert.deepEqual(unit(b, 're').pos.at(-1), p['Leers hill']);
+  assert.ok(unit(b, 'ge').pos.at(-1)[0] < p['Mill lane'][0]);
+});
+
+test('at Wattrelos the regiment, the duke and Trott take different crossings', () => {
+  const b = studies.get('wattrelos');
+  const p = b.pack.places;
+  const path = (step, id, point) => b.pack.scenes[step].paths[id][point].slice(1, 3);
+  assert.deepEqual(path(3, 'ha', 2), p['Lower bridge']);
+  assert.deepEqual(path(4, 'yo', 2), p['Upper bridge']);
+  assert.deepEqual(path(5, 'yo', 2), p['Ford near Trieu']);
+  assert.deepEqual(path(6, 'tr', 2), p['Lower ford']);
+  assert.ok(distance(unit(b, 'yo').pos.at(-1), p['Leers hill']) < 6);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -1774,6 +1823,7 @@ const crossings = new Map([
   ['menin-breakout', ['Shallow reach']],
   ['courtrai', ['Eastern ford']],
   ['ingelmunster', ['West ford', 'East ford']],
+  ['wattrelos', ['Ford near Trieu', 'Lower ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
