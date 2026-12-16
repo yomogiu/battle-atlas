@@ -33,6 +33,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.85892,7.20740,44.02108,7.43260,urn:ogc:def:crs:EPSG::4326",
       "Course of the Vésubie around Lantosque, the foothills above Loda and bends below the Figaret."
+    ],
+    [
+      "George F. Nafziger · 793GAT · French Army of Italy, 8 July 1793",
+      "https://web.archive.org/web/20161224023840id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793GAT.pdf",
+      "8 July, first line. The 5th Bouches-du-Rhône at La Condamine before the August fighting."
+    ],
+    [
+      "George F. Nafziger · 793IAU · French Army of Italy, 7 September 1793",
+      "https://web.archive.org/web/20161222181624id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IAU.pdf",
+      "Doude and La Condamine on 7 September. Use the names of the camps to compare the changes in the front."
     ]
   ],
   "view": [
@@ -725,7 +735,221 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5,
+          6
+        ]
+      },
+      "summary": "The camp lists bracket the fighting. La Condamine has a different designation in September from July. Neither date identifies all the French on the ridge in August. The 140 with Radicati count towards the estimated 300 in Canale’s detachment.",
+      "sources": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Canale",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "g": {
+          "name": "Guard on the ridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "s": {
+          "name": "Post on the knoll",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "h": {
+          "name": "Camp at Doude",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "f": {
+          "name": "Camp east of the river",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "c": {
+          "name": "Reserve in the Maluna woods",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Canale",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Canale’s chasseurs",
+              "role": "Light troops",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Volunteers",
+              "role": "Under Radicati",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Militia",
+              "role": "Accompany the main party",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Party sent along the ridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 140,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chevalier Radicati",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

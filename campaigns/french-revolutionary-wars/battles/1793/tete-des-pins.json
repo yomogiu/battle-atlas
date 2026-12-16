@@ -43,6 +43,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.85892,7.20740,44.02108,7.43260,urn:ogc:def:crs:EPSG::4326",
       "Course of the Vésubie around Lantosque, the foothills above Loda and bends below the Figaret."
+    ],
+    [
+      "Army of Italy · Return of 21 November 1793, document 79",
+      "https://archive.org/details/campagnesdansles01kreb/page/n513/mode/1up",
+      "Left and centre on 21 November. The 42nd has 97 at Le Cros and 211 at Utelle. The groups at Saint-Arnould total 1,045. Read the braces beside the figures."
+    ],
+    [
+      "George F. Nafziger · 793KAY · French Army of Italy, 21 November 1793",
+      "https://web.archive.org/web/20161223083035id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793KAY.pdf",
+      "Saint Arnould on 21 November. The grenadier battalion, 2nd Battalion of the 50th and 2nd Var total 1,045 men."
     ]
   ],
   "view": [
@@ -641,11 +651,25 @@
             "name": "Main column",
             "short": "Grenadiers",
             "kind": "Grenadier companies",
-            "note": "Saint-André counts ten companies working up the slope. The two flanking groups are part of that force.",
+            "note": "Saint-André counts ten companies working up the slope. The two flanking groups form part of the same force. The roster gives the camp five days earlier.",
             "at": "Saint-Arnoux",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Grenadier battalion",
+                "role": "492 at Saint-Arnoux on 21 November"
+              },
+              {
+                "name": "2nd Battalion of the 50th Line",
+                "role": "201 at the camp"
+              },
+              {
+                "name": "2nd Var",
+                "role": "352 at the camp"
+              }
+            ]
           },
           {
             "id": "l",
@@ -764,7 +788,303 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8
+        ]
+      },
+      "summary": "The 21 November list gives the Saint-Arnoux grenadier battalion 492 men. The estimate of 500 for Parra’s party comes from the later narrative. The reports identify the Austrian reinforcements. The earlier sixty guards belong to the ridge before they arrived.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Parra",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Austria and Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles-François Thaon de Saint-André",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "Major Brentano",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "m": {
+          "name": "Main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Grenadier battalion",
+              "role": "492 at Saint-Arnoux on 21 November",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "2nd Battalion of the 50th Line",
+              "role": "201 at the camp",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "2nd Var",
+              "role": "352 at the camp",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "l": {
+          "name": "Party on the left",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        },
+        "r": {
+          "name": "Party on the right",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        },
+        "s": {
+          "name": "Original ridge guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 60,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "v": {
+          "name": "Volunteers and militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chevalier Radicati",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Count Alciati",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "c": {
+          "name": "Caprara infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Brentano",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Captain Smith",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "g": {
+          "name": "Wollust Grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Gadolini",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "f": {
+          "name": "Gyulai free corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

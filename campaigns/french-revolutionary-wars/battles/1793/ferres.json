@@ -38,6 +38,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.79443,6.98503,43.93857,7.18497,urn:ogc:def:crs:EPSG::4326",
       "Bends of the Estéron from Roquestéron to the Var."
+    ],
+    [
+      "George F. Nafziger · 793JAV · Austro-Sardinian Army, 15 October 1793",
+      "https://web.archive.org/web/20161222181722id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793JAV.pdf",
+      "Cuébris, here Quebris. The volunteers are a component of the force there on 15 October."
+    ],
+    [
+      "George F. Nafziger · 793JAX · French Army of Italy, 24 October 1793",
+      "https://web.archive.org/web/20161224024411id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793JAX.pdf",
+      "Les Ferres and Le Broc, 24 October. A later distribution of the 3rd Haute-Garonne."
     ]
   ],
   "view": [
@@ -598,7 +608,202 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The list of 15 October assigns 200 volunteers at Cuébris to Sainte-Marguerite, with light infantry and a Belgiojoso detachment there too. The later French list has 108 of the 3rd Haute-Garonne at Les Ferres. The armed residents arriving from different villages are outside that return.",
+      "sources": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic and local supporters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Martin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      ],
+      "units": {
+        "c": {
+          "name": "Post at Les Ferres",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Campan",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "m": {
+          "name": "Reserve at Le Broc",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Martin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Reinforcement for Campan",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "v": {
+          "name": "Local gathering",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "l": {
+          "name": "Detachment from Puget",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "a": {
+          "name": "Volunteers at Cuébris",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain de Sainte-Marguerite",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

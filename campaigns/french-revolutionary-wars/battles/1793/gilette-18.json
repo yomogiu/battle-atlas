@@ -43,6 +43,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.79595,7.08905,43.90405,7.23895,urn:ogc:def:crs:EPSG::4326",
       "The courses of the Estéron and Var, and the position of the Latti west of Gilette and the Baus de Lunel ravine to its east."
+    ],
+    [
+      "George F. Nafziger · 793JAV · Austro-Sardinian Army, 15 October 1793",
+      "https://web.archive.org/web/20161222181722id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793JAV.pdf",
+      "The two Guard battalions at Villars and Bonaud and Piau at Revest before the move on the village."
+    ],
+    [
+      "George F. Nafziger · 793JAX · French Army of Italy, 24 October 1793",
+      "https://web.archive.org/web/20161224024411id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793JAX.pdf",
+      "Later post at Gilette. The three entries are 54 Corsican chasseurs, 252 in the free companies and 196 of the 3rd Haute-Garonne."
     ]
   ],
   "view": [
@@ -987,7 +997,437 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "The valley list separates the Guards at Villars, the Caprara companies and the volunteers at Revest. It predates their concentration. The displayed garrison figure is midway between 600 and 700. Five days after the relief the three entries at Gilette total 502.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "people": {
+            "value": 650,
+            "rating": "limited",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Battalion commander Madon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Austria and Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 3500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph de Vins",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Duke of Aosta",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "g": {
+          "name": "Castle and village",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "3rd Haute-Garonne",
+              "role": "Men from the Le Broc sector",
+              "rating": "limited",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Chasseurs and free companies",
+              "role": "Present in the earlier garrison return",
+              "rating": "limited",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        },
+        "m": {
+          "name": "Garrison reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Battalion commander Madon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "c": {
+          "name": "Rock above the eastern approach",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "p": {
+          "name": "Forward chapel position",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "t": {
+          "name": "Colombier trench",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "s": {
+          "name": "Supply party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Battalion commander Martin",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "d": {
+          "name": "Piedmont centuria",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Duvache",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "i": {
+          "name": "Volunteers of Pian",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Pian",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pian’s volunteers",
+              "role": "Advance guard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Belgiojoso",
+              "role": "Austrian infantry in support",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "French free company",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chevalier de Bonaud",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "y": {
+          "name": "Gyulai free corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "e": {
+          "name": "Eastern detachment of Caprara",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "a": {
+          "name": "Caprara at Longia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "w": {
+          "name": "Wollust Grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "r": {
+          "name": "Piedmont Guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Camp above Tourette",
+              "role": "Six companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Tourette",
+              "role": "One company",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "South of La Cime",
+              "role": "Two companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Bonson",
+              "role": "One company",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

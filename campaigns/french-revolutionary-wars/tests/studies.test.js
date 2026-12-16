@@ -830,6 +830,12 @@ test('the Vésubie station rolls keep the discrepancy in the Lantosque regulars 
   assert.equal(lantosque.pack.orderOfBattle.verification.sides[1].people.rating, 'disputed');
 });
 
+test('the two detachments of the 42nd follow the original braces in the 21 November return', () => {
+  const b = studies.get('castel-gineste');
+  const rows = unit(b, 'f').roster.filter((u) => u.name.includes('42nd'));
+  assert.deepEqual(rows.map((u) => u.role), ['Le Cros · 97', 'Utelle · 211']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
