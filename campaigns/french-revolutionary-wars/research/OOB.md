@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 359 studies contain 17,190 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 362 studies contain 17,334 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 206 | 21 | 171 | 14 |
+| [1794](oob/1794.md) | 209 | 21 | 174 | 14 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 359 | 51 | 269 | 39 |
+| **Total** | 362 | 51 | 272 | 39 |
 
 ## 1792
 
@@ -349,11 +349,14 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [Fleurus · The farms before Heppignies](oob/1794.md#saint-fiacre) · 26 June 1794
 - [Fleurus · The loss of Trazegnies](oob/1794.md#trazegnies-fleurus) · 26 June 1794
 - [Fleurus · Wespes and the heights of Leernes](oob/1794.md#wespes) · 26 June 1794
+- [Siege of Nieuwpoort](oob/1794.md#nieuwpoort) · 3–19 July 1794
 - [The camp on Argintzu](oob/1794.md#argintzu) · 10 July 1794
 - [Montagne de Fer and the road past Leuven](oob/1794.md#leuven) · 13–17 July 1794
 - [The passage of Mechelen](oob/1794.md#mechelen) · 13–17 July 1794
 - [The descent into the Baztan valley](oob/1794.md#baztan) · 24 July – 3 August 1794
 - [Delaborde’s advance on Bera](oob/1794.md#bera) · 24–28 July 1794
+- [Passage to Cadzand](oob/1794.md#cadzand) · 26–29 July 1794
+- [Siege of Sluis](oob/1794.md#sluis) · 27 July – 26 August 1794
 - [San Marcial and Hondarribia](oob/1794.md#san-marcial) · 30 July – 1 August 1794
 - [The surrender of San Sebastián](oob/1794.md#donostia) · 2–5 August 1794
 - [Second Battle of Sant Llorenç de la Muga](oob/1794.md#san-lorenzo) · 13–25 August 1794

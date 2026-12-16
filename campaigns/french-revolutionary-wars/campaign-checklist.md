@@ -18,7 +18,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [ ] First Dego
 - [x] [Ostend, Moira and the withdrawal through Ghent](battles/1794/ostend.json)
 - [x] [Montagne de Fer and the road past Leuven](battles/1794/leuven.json)
-- [ ] Siege of Sluis
+- [x] [Siege of Sluis](battles/1794/sluis.json)
 - [ ] Boxtel
 - [ ] Sprimont and the Ourthe
 - [ ] Aldenhoven and the Roer

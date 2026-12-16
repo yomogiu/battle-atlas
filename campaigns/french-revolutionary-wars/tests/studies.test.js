@@ -2755,6 +2755,36 @@ test('Kléber passes the ridge west of Leuven before Coburg leaves Tienen', () =
   assert.ok(distance(unit(b, 'kr').pos[6], b.pack.places.Diest) < 6);
 });
 
+test('Nieuwpoort distinguishes the morning boat from the three evening departures', () => {
+  const b = studies.get('nieuwpoort');
+  assert.ok(distance(unit(b, 'on').pos[3], unit(b, 'fl').pos[3]) < 12);
+  assert.ok(!unit(b, 'on').pos[4] && !unit(b, 'th').pos[3]);
+  assert.deepEqual(unit(b, 'th').pos[4], b.pack.places['Throat of the port']);
+  assert.ok(distance(unit(b, 'tw').pos[4], b.pack.places['Throat of the port']) > 20);
+  assert.ok(b.story[9].paths.ga.some(([, x, z]) => distance([x, z], b.pack.places['Veurne gate']) < 1));
+});
+
+test('the two Cadzand parties cross before the bridge and vehicles follow the cavalry', () => {
+  const b = studies.get('cadzand');
+  const bridge = b.pack.terrain.bridges[2];
+  assert.equal(bridgeType(bridge, 3), 'absent');
+  for (const id of ['le', 'ri']) assert.ok(unit(b, id).pos[2][1] < 4);
+  assert.equal(bridgeType(bridge, 4), 'pontoon');
+  assert.ok(unit(b, 'ho').pos[4][1] < 4 && unit(b, 'wa').pos[4][1] > 4);
+  assert.ok(unit(b, 'wa').pos[5][1] < 4);
+});
+
+test('Sluis restores the burned bridge and delays the march out until after signature', () => {
+  const b = studies.get('sluis');
+  const span = b.pack.terrain.bridges[0];
+  assert.equal(bridgeType(span, 1), 'broken');
+  assert.equal(bridgeType(span, 2), 'timber');
+  assert.deepEqual(unit(b, 'gr').pos[2], b.pack.places['Old retrenchment']);
+  assert.deepEqual(unit(b, 'gr').pos[3], unit(b, 'gr').pos[4]);
+  assert.deepEqual(unit(b, 'ga').pos[0], unit(b, 'ga').pos[7]);
+  assert.deepEqual(b.story[8].paths.ga[1].slice(1), b.pack.places.Zuidpoort);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -2784,6 +2814,8 @@ function* track(path) {
 
 // Crossings without a drawn bridge still have to pass the named site.
 const crossings = new Map([
+  ['cadzand', ['Left passage', 'Right passage']],
+  ['sluis', ['Low tide passage']],
   ['montcheutin', ['Termes', 'Mouron ford']],
   ['chemille', ['Upper passage', 'Road passage']],
   ['thouars', ['Gué-au-Riche']],
