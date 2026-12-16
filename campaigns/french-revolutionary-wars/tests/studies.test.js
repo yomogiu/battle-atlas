@@ -695,6 +695,19 @@ test('Mouret retreats to Le Beausset on 31 August, then returns by the Reppe and
   assert.deepEqual(unit(b, 'b').pos.at(-1), b.pack.places['Le Broussan']);
 });
 
+test('Dardennes connects the inland wings, and the upper and lower Faron works have different fates', () => {
+  const d = studies.get('dardennes');
+  const f = studies.get('faron');
+  assert.deepEqual(unit(d, 'w').pos.at(-1), d.pack.places.Dardennes);
+  assert.deepEqual(unit(d, 'r').pos.at(-1), d.pack.places['Le Revest']);
+  assert.deepEqual(d.pack.places['Le Revest'], f.pack.places['Le Revest']);
+  for (const pos of unit(f, 'f').pos) assert.deepEqual(pos, f.pack.places['Fort Faron']);
+  assert.deepEqual(unit(f, 'v').pos[2], f.pack.places['Croix-Faron']);
+  assert.deepEqual(unit(f, 'm').pos[5], f.pack.places['Croix-Faron']);
+  assert.equal(unit(f, 'b').pos[5], null);
+  assert.deepEqual(unit(f, 'b').pos.at(-1), f.pack.places['Le Revest']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
