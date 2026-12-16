@@ -411,6 +411,25 @@ test('Osuna goes through Arce before the Orbaizeta garrison leaves its works', (
   assert(unit(b, 'fab').pos[5][1] > b.pack.places['Arce valley'][1]);
 });
 
+test('Schilt precedes Dessein into Vitoria while Crespo reaches Bilbao ahead of the French', () => {
+  const b = studies.get('vitoria');
+  assert.deepEqual(unit(b, 'sch').pos[3], b.pack.places.Vitoria);
+  assert.deepEqual(unit(b, 'des').pos[4], b.pack.places.Vitoria);
+  assert.deepEqual(unit(b, 'cres').pos[4], b.pack.places.Bilbao);
+  assert.deepEqual(unit(b, 'fl').pos[6], b.pack.places.Bilbao);
+  assert.deepEqual(unit(b, 'cres').pos[6], b.pack.places['Pancorbo road']);
+});
+
+test('Miollis crosses twice while the pursuing squadrons stop on the Aquende side', () => {
+  const b = studies.get('miranda');
+  for (const id of ['mi', 'cav']) {
+    const p = unit(b, id).pos;
+    assert(p[0][1] < 0 && p[1][1] > 0 && p[3][1] < 0);
+  }
+  assert(unit(b, 'es').pos[3][1] > 0);
+  assert.deepEqual(unit(b, 'will').pos[4], b.pack.places['Camp above La Puebla']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
