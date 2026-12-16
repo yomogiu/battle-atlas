@@ -564,6 +564,20 @@ test('Valloire stays occupied through Épierre while the Beaufort column turns t
   assert.deepEqual(unit(e, 'e').pos[7], e.pack.places['La Chapelle']);
 });
 
+test('the French leave Sallanches by Saint-Martin and later approach it on both banks', () => {
+  const aug = studies.get('sallanches-aug');
+  assert(unit(aug, 't').pos[0][0] < 0);
+  assert(unit(aug, 't').pos[1][0] > 0);
+  const cluses = studies.get('cluses');
+  assert.equal(unit(cluses, 's').pos[2], null);
+  assert.deepEqual(unit(cluses, 's').pos[3], cluses.pack.places['Châtillon']);
+  assert.deepEqual(unit(cluses, 's').pos[4], cluses.pack.places.Cluses);
+  const sep = studies.get('sallanches');
+  assert.deepEqual(unit(sep, 'v').pos[5], sep.pack.places.Miribel);
+  assert.deepEqual(unit(sep, 'r').pos[6], sep.pack.places.Houches);
+  assert.deepEqual(unit(sep, 'h').pos[6], sep.pack.places['Saint-Martin']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
