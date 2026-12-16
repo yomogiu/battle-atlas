@@ -1564,6 +1564,45 @@ test('the last French advance closes the Herseaux road before the Hanoverian ret
   assert.deepEqual(unit(b, 'oy').pos.at(-1), b.pack.places.Pecq);
 });
 
+test('Menin counts the Hessian posts with the garrison and separates the cavalry measure', () => {
+  const a = studies.get('menin');
+  const b = studies.get('menin-breakout');
+  assert.deepEqual(a.pack.terrain, b.pack.terrain);
+  assert.equal(unit(a, 'hs').people, 3 + 16 + 3 + 260);
+  const soldiers = ['ge', 'dr', 'lo', 'hs', 'ri', 'im'].reduce((n, id) => n + unit(a, id).people, 0);
+  assert.equal(soldiers + 62, 2423);
+  assert.equal(unit(a, 'mv').people, undefined);
+  assert.equal(unit(b, 'sp').people, 7 + 13 + 30 + 200);
+  assert.ok(unit(b, 'bg').pos.at(-1));
+});
+
+test('the breakout from Menin uses four distinct crossings in the order described by the garrison', () => {
+  const b = studies.get('menin-breakout');
+  assert.deepEqual(b.pack.terrain.bridges.slice(0, 4).map(c => c[5]), ['stone', 'flooded', 'flooded', 'stone']);
+  function crosses(i, id, key) {
+    const [x, z] = b.pack.places[key];
+    assert.ok(b.pack.scenes[i].paths[id].some(([, u, v]) => x === u && z === v), key);
+  }
+  crosses(1, 'hu', 'Bruges bridge');
+  crosses(6, 'at', 'First footbridge');
+  crosses(7, 'tw', 'Second footbridge');
+  crosses(8, 'st', 'Stone crossing');
+  assert.equal(unit(b, 'hu').pos[5], null);
+  assert.ok(unit(b, 'va').pos.at(-1)[0] < unit(b, 'ea').pos.at(-1)[0]);
+});
+
+test('the two columns on the Heulebeek take different roads to Roeselare', () => {
+  const b = studies.get('menin-road');
+  assert.deepEqual(unit(b, 'mr').pos[2], b.pack.places.Ledegem);
+  assert.deepEqual(unit(b, 'ha').pos[2], b.pack.places.Moorsele);
+  assert.deepEqual(unit(b, 'ha').pos[4], b.pack.places.Izegem);
+  assert.deepEqual(unit(b, 'ha').pos[5], b.pack.places.Roeselare);
+  assert.deepEqual(unit(b, 'ba').pos[5], b.pack.places.Market);
+  assert.equal(unit(b, 'mo').people, 12 + 18);
+  assert.deepEqual(unit(b, 'ha').pos[7], b.pack.places.Bruges);
+  assert.deepEqual(unit(b, 'ha').pos.at(-1), b.pack.places.Eeklo);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

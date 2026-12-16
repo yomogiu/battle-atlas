@@ -590,7 +590,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         farms: 'East, south, buildings',
         roads: 'Width, then points',
         rivers: 'Width, then points',
-        bridges: 'Two endpoints, width',
+        bridges: 'Two endpoints, width and optional type ("timber", "stone", "pontoon" or "flooded")',
         walls: 'Two endpoints',
         places: 'East, south, optional label height',
       };

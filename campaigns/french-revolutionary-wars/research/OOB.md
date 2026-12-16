@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 229 studies contain 11,645 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 232 studies contain 11,780 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 78 | 11 | 54 | 13 |
+| [1794](oob/1794.md) | 81 | 13 | 55 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 229 | 41 | 150 | 38 |
+| **Total** | 232 | 43 | 151 | 38 |
 
 ## 1792
 
@@ -193,6 +193,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 
 - [Maroilles, Prisches and Le Favril](oob/1794.md#maroilles) · 25–29 April 1794
 - [Beaumont-en-Cambrésis and Troisvilles](oob/1794.md#beaumont) · 26 April 1794
 - [The junction at Beaumont in Hainaut](oob/1794.md#beaumont-hainaut) · 26–27 April 1794
+- [Siege of Menin](oob/1794.md#menin) · 26–29 April 1794
 - [The first fight at Mouscron and the entry into Courtrai](oob/1794.md#mouscron-first) · 26 April 1794
 - [Garnier on the Albéras ridge](oob/1794.md#alberas) · 27 April 1794
 - [Brulé at Cima del Bosco](oob/1794.md#cima-del-bosco) · 27–28 April 1794
@@ -206,7 +207,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 
 - [The evacuation of Saorge](oob/1794.md#saorge-1794) · 27–29 April 1794
 - [The night march from Authion](oob/1794.md#authion-retreat) · 28–29 April 1794
 - [Second Battle of Le Boulou](oob/1794.md#le-boulou) · 29 April – 1 May 1794
+- [The night breakout from Menin](oob/1794.md#menin-breakout) · 29–30 April 1794
 - [Battle of Mouscron](oob/1794.md#mouscron) · 29–30 April 1794
+- [Two roads from Menin to Roeselare](oob/1794.md#menin-road) · 30 April – 1 May 1794
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
 - [The changing garrisons around Tende](oob/1794.md#tende-posts) · 1–6 May 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794

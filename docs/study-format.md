@@ -28,13 +28,13 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | surface | Optional ground cover. Use `upland` for mountain pasture with exposed rock on steeper and higher ground. Use `alpine` for snow on the upper slopes. Omit it for the usual fields. Cover follows the relief and has no effect on elevation, tree positions or movement. Snow is illustrative. |
 | woods | [east,south,east radius,south radius,tree count] |
 | roads, rivers | [width,[east,south],[east,south],…] |
-| bridges | [east1,south1,east2,south2,width] |
+| bridges | [east1,south1,east2,south2,width,optional type] |
 | walls | [east1,south1,east2,south2] |
 | farms | [east,south,building count] |
 | sea, islands | Set sea to true for a water chart. Each island is [east,south,east radius,south radius]. Use rivers on land maps for rivers and narrow channels. |
 | coasts | On a sea chart, trace land with a list of polygons. Each polygon has 3–120 [east,south] points in shoreline order. The last point connects back to the first. Omit a duplicate closing point. Use up to 24 polygons and 320 points in total. Islands and polygons can overlap. On these charts the relief tapers to sea level over the last six units of land. |
 
-Set an integer `seed` to fix field patterns and tree positions. Lay rivers along low ground, align bridges to roads and check paths through crossings. A registered map uses only a `preset` in its terrain object. See [campaign extensions](architecture.md#campaign-extensions).
+Set an integer `seed` to fix field patterns and tree positions. Lay rivers along low ground, align bridges to roads and check paths through crossings. A bridge defaults to `"timber"`. Use `"stone"` for masonry, `"pontoon"` for a floating crossing or `"flooded"` for submerged boards such as those at [Menin](../campaigns/french-revolutionary-wars/battles/1794/menin-breakout.json). The flooded deck is drawn in blue-green at water level. The type affects appearance throughout the study. A registered map uses only a `preset` in its terrain object. See [campaign extensions](architecture.md#campaign-extensions).
 
 ## Order of battle
 

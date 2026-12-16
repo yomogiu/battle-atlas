@@ -62,7 +62,8 @@ function terrainCheck(spec, presets) {
         total += count(v[2] ?? 1, k, 1, 15);
         check(total <= 120, 'Too many buildings.');
       } else {
-        list(v, k, kind === 'walls' ? 4 : 5);
+        if (kind === 'bridges') list(v, k, 5, 6);
+        else list(v, k, kind === 'walls' ? 4 : 5);
         tuple(v.slice(0, 4), k, 4);
         if (kind === 'hills' || kind === 'woods') {
           num(v[2], k + ' radius', 2, 150);
@@ -76,7 +77,11 @@ function terrainCheck(spec, presets) {
           }
         } else {
           check(Math.hypot(v[0] - v[2], v[1] - v[3]) > 0.1, k + ' needs two distinct ends.');
-          if (kind === 'bridges') num(v[4], k, 1, 18);
+          if (kind === 'bridges') {
+            num(v[4], k, 1, 18);
+            if (v.length === 6)
+              check(['timber', 'stone', 'flooded', 'pontoon'].includes(v[5]), k + ' has an unknown bridge type.');
+          }
         }
       }
     }

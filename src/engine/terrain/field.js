@@ -1,5 +1,5 @@
 import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
-import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water } from '../rendering/materials.js';
+import { cap, grass, limestone, fieldPalette, sand, shadeGrass, stoneFloor, water } from '../rendering/materials.js';
 import { house } from './buildings.js';
 import { coastMesh, landDepth } from './coast.js';
 import { Landscape } from './landscape.js';
@@ -96,14 +96,28 @@ function makeField(spec) {
     strip([river[0] + 2.5, ...river.slice(1)], shadeGrass, 0.26);
     strip(river, water, 0.36);
   }
-  // Timber plank bridges, regularly spaced posts and dark cap rails.
-  for (let [x, z, u, v, w] of bridges) {
+  for (let [x, z, u, v, w, type = 'timber'] of bridges) {
     const dx = u - x,
       dz = v - z,
       d = Math.hypot(dx, dz),
       n = Math.ceil(d / 0.95),
-      h = max(H(x, z), H(u, v)) + 0.69;
+      h = max(H(x, z), H(u, v)) + (type === 'flooded' ? 0.4 : 0.69);
     const P = (t, k) => [x + t * dx + (k * dz) / d, z + t * dz - (k * dx) / d];
+    if (type === 'stone') {
+      W.rod(x, z, u, v, w, 0.04, h + 0.1, limestone, stoneFloor);
+      for (const a of [-1, 1].map(sign => sign * (w / 2 - 0.2)))
+        W.rod(...P(0, a), ...P(1, a), 0.4, h, h + 1, limestone, '#e3d5b7');
+      continue;
+    }
+    if (type === 'pontoon') {
+      const boats = Math.ceil(d / 3.5);
+      for (let i = 0; i < boats; i++) {
+        const t = (i + 0.5) / boats;
+        W.rod(...P(t, -w / 2 - 1.5), ...P(t, w / 2 + 1.5), 0.68 * d / boats, 0, h, '#563b2c', '#8d6040');
+      }
+    }
+    // The water is opaque. Tint the submerged boards and omit the high rails.
+    const wet = type === 'flooded';
     W.rod(x, z, u, v, w, 0.04, h, '#704532');
     for (let j = 0; j < n; j++)
       W.rod(
@@ -111,10 +125,11 @@ function makeField(spec) {
         ...P((j + 0.5) / n, w / 2),
         (d / n) * 0.92,
         h,
-        h + 0.1,
-        '#a27751',
-        j % 3 ? '#c59761' : '#deb580'
+        h + (wet ? 0.02 : 0.1),
+        wet ? '#406d71' : '#a27751',
+        wet ? (j % 3 ? '#62908c' : '#7ca199') : (j % 3 ? '#c59761' : '#deb580')
       );
+    if (type !== 'timber') continue;
     for (let sign of [-1, 1]) {
       const a = sign * (w / 2 - 0.2);
       W.rod(...P(0, a), ...P(1, a), 0.3, h + 1, h + 1.3, '#845337', '#e3b979');
