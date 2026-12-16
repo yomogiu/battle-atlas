@@ -723,6 +723,21 @@ test('the September flotilla returns, the October raiders return to Mulgrave and
   assert.deepEqual(unit(w, 'v').pos.at(-1), w.pack.places['Les Arènes']);
 });
 
+test('Cap Brun is recovered, O’Hara crosses separately and Mouret turns back short of Malbousquet', () => {
+  const c = studies.get('cap-brun');
+  const m = studies.get('malbousquet');
+  assert.deepEqual(unit(c, 'l').pos[1], c.pack.places['Cap Brun']);
+  assert.deepEqual(unit(c, 'b').pos.at(-1), c.pack.places['Cap Brun']);
+  assert.deepEqual(m.pack.places['Convention battery'], studies.get('toulon-west').pack.places['Les Arènes']);
+  assert.ok(unit(m, 'h').pos[1][0] > 40);
+  assert.ok(unit(m, 'h').pos[2][0] < 0);
+  assert.equal(unit(m, 'h').pos.at(-1), null);
+  assert.deepEqual(unit(m, 'b').pos[4], m.pack.places['Convention battery']);
+  assert.ok(unit(m, 'm').pos.at(-2)[0] > m.pack.places['Road bridge'][0]);
+  assert.ok(unit(m, 'm').pos.at(-1)[0] < m.pack.places['Road bridge'][0]);
+  for (const p of unit(m, 'f').pos) assert.deepEqual(p, m.pack.places.Malbousquet);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -789,6 +804,7 @@ const crossings = new Map([
   ['forez', ['Roanne passage', 'Feurs passage']],
   ['avignon', ['Barbentane ferry']],
   ['cadenet', ['Cadenet ferry']],
+  ['malbousquet', ['Arènes ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
