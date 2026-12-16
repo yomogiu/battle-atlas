@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 362 studies contain 17,334 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 365 studies contain 17,479 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 209 | 21 | 174 | 14 |
+| [1794](oob/1794.md) | 212 | 21 | 177 | 14 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 362 | 51 | 272 | 39 |
+| **Total** | 365 | 51 | 275 | 39 |
 
 ## 1792
 
@@ -360,6 +360,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [San Marcial and Hondarribia](oob/1794.md#san-marcial) · 30 July – 1 August 1794
 - [The surrender of San Sebastián](oob/1794.md#donostia) · 2–5 August 1794
 - [Second Battle of Sant Llorenç de la Muga](oob/1794.md#san-lorenzo) · 13–25 August 1794
+- [Battle of Boxtel](oob/1794.md#boxtel) · 14–16 September 1794
+- [The two bridges at Boxtel](oob/1794.md#boxtel-bridges) · 14 September 1794
+- [From Sint-Oedenrode to Veghel](oob/1794.md#sint-oedenrode) · 14–15 September 1794
 - [Mont-roig](oob/1794.md#mont-roig) · 21 September 1794
 - [The western advance to Lekunberri](oob/1794.md#lekunberri) · 15–18 October 1794
 - [Delaborde at Mezkiritz](oob/1794.md#mezkiritz) · 15–17 October 1794

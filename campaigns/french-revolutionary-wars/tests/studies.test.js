@@ -2785,6 +2785,40 @@ test('Sluis restores the burned bridge and delays the march out until after sign
   assert.deepEqual(b.story[8].paths.ga[1].slice(1), b.pack.places.Zuidpoort);
 });
 
+test('Abercromby reaches the Dommel on the second day and follows York across the Maas', () => {
+  const b = studies.get('boxtel');
+  const aa = b.pack.places['Middelrode bridge'][1];
+  const maas = b.pack.places['Maas at Grave'][1];
+  assert.ok(!unit(b, 'we').pos[2] && unit(b, 'we').pos[3][1] > aa);
+  assert.ok(unit(b, 'we').pos[5][1] < aa);
+  assert.ok(unit(b, 'yo').pos[6][0] > unit(b, 'ab').pos[6][0]);
+  assert.ok(unit(b, 'ab').pos[7][1] < maas);
+  assert.deepEqual(unit(b, 'yo').pos[7], b.pack.places.Wijchen);
+});
+
+test('the Boxtel pickets return before the bridges are gone, with Düring still outside town', () => {
+  const b = studies.get('boxtel-bridges');
+  const [oirschot, eindhoven] = b.pack.terrain.bridges;
+  assert.equal(bridgeType(eindhoven, 0), 'timber');
+  assert.ok(unit(b, 'pt').pos[0][1] < b.pack.places['Eindhoven bridge'][1]);
+  assert.equal(bridgeType(eindhoven, 2), 'broken');
+  assert.equal(bridgeType(oirschot, 3), 'broken');
+  assert.deepEqual(unit(b, 'du').pos[3], b.pack.places.Heath);
+  assert.ok(distance(unit(b, 'we').pos[4], b.pack.places['Wood edge']) < 4);
+});
+
+test('Hammerstein returns to Sint-Oedenrode and Ochs crosses the Aa before the bridge burns', () => {
+  const b = studies.get('sint-oedenrode');
+  const point = b.pack.places['North bank'];
+  const aa = b.pack.terrain.bridges[4];
+  assert.ok(distance(unit(b, 'ha').pos[2], point) > 20);
+  assert.ok(distance(unit(b, 'ha').pos[3], point) < 3);
+  assert.ok(distance(unit(b, 'ha').pos[4], point) > 20);
+  assert.equal(bridgeType(aa, 7), 'timber');
+  assert.ok(unit(b, 'oc').pos[6][1] > -43 && unit(b, 'oc').pos[7][1] < -43);
+  assert.equal(bridgeType(aa, 8), 'broken');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -2816,6 +2850,8 @@ function* track(path) {
 const crossings = new Map([
   ['cadzand', ['Left passage', 'Right passage']],
   ['sluis', ['Low tide passage']],
+  ['boxtel', ['Upstream sector']],
+  ['boxtel-bridges', ['Western passage', 'Upstream crossing', 'Northern passage']],
   ['montcheutin', ['Termes', 'Mouron ford']],
   ['chemille', ['Upper passage', 'Road passage']],
   ['thouars', ['Gué-au-Riche']],
