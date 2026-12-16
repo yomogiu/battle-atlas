@@ -489,6 +489,15 @@ test('the Calamosca detachment stays afloat and the Quartu brigades separate at 
   assert.deepEqual(unit(beach, 'p').pos[7], unit(beach, 'p').pos[5]);
 });
 
+test('the French reach Santo Stefano and recover the isolated grenadiers without crossing to La Maddalena', () => {
+  const b = studies.get('la-maddalena');
+  assert.deepEqual(unit(b, 'bon').pos[3], b.pack.places['Northern hill']);
+  assert.deepEqual(unit(b, 'gr').pos[6], b.pack.places['Eastern shore']);
+  assert(distance(unit(b, 'fe').pos[6], b.pack.places['Eastern shore']) < 10);
+  for (const id of ['bon', 'qu', 'ce', 'gr'])
+    assert(unit(b, id).pos.every((p) => !p || p[1] > b.pack.places.Channel[1]));
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
