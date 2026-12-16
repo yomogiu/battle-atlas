@@ -430,6 +430,17 @@ test('Miollis crosses twice while the pursuing squadrons stop on the Aquende sid
   assert.deepEqual(unit(b, 'will').pos[4], b.pack.places['Camp above La Puebla']);
 });
 
+test('the crossing at Montmélian and downstream delay at Barraux occur on different days', () => {
+  const b = studies.get('les-marches');
+  assert.deepEqual(unit(b, 'left').pos[3], b.pack.places['Aiguebelle road']);
+  assert.deepEqual(unit(b, 'mm').pos[4], b.pack.places['Saint-Pierre road']);
+  assert(unit(b, 'hl').pos[5][0] < b.pack.places['Barraux crossing'][0]);
+  assert(unit(b, 'hl').pos[6][0] > b.pack.places['Barraux crossing'][0]);
+  const a = studies.get('savoy-1792');
+  assert.deepEqual(unit(a, 'south').pos.at(-1), a.pack.places['Mont Cenis']);
+  assert.deepEqual(unit(a, 'aos').pos.at(-1), a.pack.places['Little St Bernard']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
