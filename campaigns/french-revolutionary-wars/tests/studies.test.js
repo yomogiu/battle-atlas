@@ -1892,6 +1892,52 @@ test('Charles halts southeast of Lille, leaving men near the crossing at Pont-à
   assert.equal(b.pack.orderOfBattle.sides[0].units.find(u => u.id === 'po').people, 300);
 });
 
+test('the first battalions at Wervik cross below the town before the main body', () => {
+  const b = studies.get('wervik-1794');
+  const bridge = b.pack.terrain.bridges[1];
+  assert.deepEqual([3, 4].map(i => bridgeType(bridge, i)), ['absent', 'pontoon']);
+  const [x, z] = b.pack.places['Lower crossing'];
+  assert.ok(x > b.pack.places['Old bridge'][0] && unit(b, 'va').pos[4][1] > z);
+  for (const id of ['cl', 'sz']) {
+    const line = unit(b, id).pos;
+    assert.ok(line[4][1] < z && line[5][1] > z);
+  }
+  assert.ok(unit(b, 'sz').pos[5][0] > unit(b, 'cl').pos[5][0]);
+});
+
+test('at Bousbecque two squadrons approach Halluin and return to the main column', () => {
+  const b = studies.get('bousbecque');
+  const p = b.pack.places;
+  for (const id of ['dr', 'le']) {
+    const line = unit(b, id).pos;
+    assert.ok(distance(line[3], p.Halluin) < 20 && distance(line[5], p.Bousbecque) < 10);
+    assert.ok(line[4][0] > unit(b, 'ca').pos[4][0]);
+  }
+  assert.ok(unit(b, 'sz').pos[3][0] < p.Bousbecque[0]);
+  assert.ok(unit(b, 'fr').pos[6] && !unit(b, 'fr').pos[5]);
+});
+
+test('the right column holds Linselles and retires by Blaton before recrossing', () => {
+  const b = studies.get('linselles-1794');
+  const p = b.pack.places;
+  assert.ok(distance(unit(b, 'du').pos[2], p.Linselles) < 3);
+  assert.ok(distance(unit(b, 'cl').pos[4], p.Blaton) < 5);
+  for (const id of ['lt', 'cl', 'du', 'sz']) {
+    const line = unit(b, id).pos;
+    assert.ok(line[5][1] > p['Lys crossing'][1] && line[6][1] < p['Lys crossing'][1]);
+  }
+});
+
+test('at Geluwe the suburb falls before the sortie, and the 9th leaves the road', () => {
+  const b = studies.get('geluwe');
+  const p = b.pack.places;
+  assert.ok(distance(unit(b, 'lo').pos[2], p['Bruges suburb']) < 3);
+  assert.ok(distance(unit(b, 'so').pos[4], p.Geluwe) < 3);
+  assert.ok(unit(b, 'ni').pos[5][1] > unit(b, 'lt').pos[5][1] + 10);
+  assert.ok(distance(unit(b, 'so').pos[6], p['Ypres gate']) < 3);
+  assert.deepEqual(unit(b, 'hq').pos[7], p['Beselare road']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
