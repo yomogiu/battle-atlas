@@ -11,7 +11,7 @@
     "Spain sought to recover both British strongholds in the western Mediterranean. While the siege of Gibraltar continued, the duke of Crillon took an expedition to Minorca. One volunteer on his staff was Lewis Littlepage of Virginia. John Jay, then in Madrid, had wanted him to stay there.",
     "The British gave up most of the island in days. The castle at the harbour entrance held out through the winter. The distance between a garrison on paper and the number of people well enough to stand watch explains much of what followed."
   ],
-  "review": "Check 19 versus 20 August for the landing and 4–6 February for the successive surrender steps. The 51st’s history gives January. Confirm the Hanoverian units, the composition of the October brigades and which escorts stayed. Littlepage’s 2,400, a reported 660 fit for duties and 2,481 surrendered refer to different stages or categories. Compare about 600 walking unaided in the Journal with about 950 walking in the invasion account.",
+  "review": "Mahon dates the landing to 19 August, the Journal to the 20th and Beatson earlier. On 1 February the four regiments reported 766 doing duty. By the 3rd this fell to 660. Murray counted 600 soldiers in the final march, besides seamen, artillery and others. Confirm the expedition’s changing numbers and brigade allocations.",
   "accuracy": "The eastern end of Minorca is enlarged. The island’s western ports and most of the voyage are omitted. The castle is on the south side of the entrance. The boat marks the crossing, with no claim about the number used. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -58,6 +58,36 @@
       "Wikipedia · Sir William Draper",
       "https://en.wikipedia.org/wiki/William_Draper_(British_Army_officer)",
       "Lieutenant governor, suspension and charges after the siege."
+    ],
+    [
+      "George F. Nafziger · 781NGAB · Combined Franco-Spanish Fleet out of Cadiz, July - August 1781",
+      "https://web.archive.org/web/20170125181400id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781NGAB.PDF",
+      "Wider combined fleet from Cádiz, including San Pasqual. Does not identify the ships remaining at Minorca."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Minorca, the 1781 and 1782 sections. Split escort, landing plan, vanguard, four French regiments in a footnote, four defending corps, sortie and surrender."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Minorca capitulation and returns, especially p. 366. Duty strengths on 1 February and medical returns on 3 February distinguish the four regiments."
+    ],
+    [
+      "Richard Cannon · Historical Record of the Sixty-First (Gloucestershire) Regiment of Foot",
+      "https://archive.org/details/cihm_45416",
+      "Pages 13–14. The four regiments, artillery, commanders, and Murray’s dispatch enumerating those who marched out."
+    ],
+    [
+      "Reginald H. Mahon · Life of General the Hon. James Murray (1921)",
+      "https://archive.org/details/lifeofgeneralhon00mahouoft",
+      "Chapters XVII–XVIII. Landing and family’s passage to Leghorn, reported reinforcement, Pringle, Draper and the decline in men fit for duty."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "Pages 374–376. Fleet separation, Córdova, Guichen, Moreno, 85 transports and a French account of the occupation of Mahón."
     ]
   ],
   "view": [
@@ -232,7 +262,7 @@
             "name": "San Pascual · Leading ship",
             "short": "San Pascual",
             "kind": "Spanish convoy",
-            "note": "The invasion narrative places San Pascual first past the harbour entrance. The wider escort under Luis de Córdova and the comte de Guichen is listed separately. It did not all remain at Minorca.",
+            "note": "Nafziger lists San Pasqual in the wider fleet. Only the invasion narrative places San Pascual first past the entrance. Beatson and Chevalier distinguish Moreno’s escort from the combined fleet that turned back.",
             "at": [
               -17,
               36
@@ -247,6 +277,10 @@
               {
                 "name": "Comte de Guichen",
                 "role": "French contribution to the wider escort"
+              },
+              {
+                "name": "Buenaventura Moreno",
+                "role": "Escort continuing to Minorca"
               }
             ]
           },
@@ -255,7 +289,7 @@
             "name": "Transports · Main body",
             "short": "Transports",
             "kind": "Troops and provisions",
-            "note": "The Journal reports seventy-five transports. The separate invasion account counts 51 troop carriers, 18 supply ships, three hospital vessels and three provision vessels, besides the armed escort.",
+            "note": "The invasion account’s four categories sum to the Journal’s 75 transports. Chevalier gives 85 transports and 20 escorts. The difference may reflect vessels joining or leaving en route.",
             "at": [
               -32,
               30
@@ -292,7 +326,21 @@
               37
             ],
             "icon": "ship",
-            "location": "West of Alcaufar"
+            "location": "West of Alcaufar",
+            "roster": [
+              {
+                "name": "Savoy",
+                "role": "Assigned to the southern detachment in Beatson"
+              },
+              {
+                "name": "Ultonia",
+                "role": "Assigned to the southern detachment in Beatson"
+              },
+              {
+                "name": "Princesa",
+                "role": "Assigned to the southern detachment in Beatson"
+              }
+            ]
           },
           {
             "id": "cri",
@@ -312,7 +360,7 @@
               },
               {
                 "name": "Baron de Falkenhayn",
-                "role": "Deputy named in the surrender account"
+                "role": "Commanded the French reinforcement in Beatson"
               },
               {
                 "name": "Miguel de la Grúa Talamanca Branciforte",
@@ -321,6 +369,14 @@
               {
                 "name": "Lewis Littlepage",
                 "role": "Virginian volunteer, royal permission dated 19 June"
+              },
+              {
+                "name": "Grenadiers, chasseurs and Catalan volunteers",
+                "role": "Vanguard at Mesquida"
+              },
+              {
+                "name": "Burgos, Murcia and América",
+                "role": "Brigades following the vanguard"
               }
             ]
           },
@@ -355,7 +411,7 @@
             "name": "Reinforcements · Two brigades",
             "short": "Reinforcements",
             "kind": "French and German brigades",
-            "note": "The invasion account adds 3,886 men to 10,411 already on Minorca by 23 October. The Journal rounds the resulting force to fourteen thousand. The split by brigade is uncertain.",
+            "note": "Beatson names four regiments under Falkenhayn. He gives two battalions each. Their paper strength cannot be equated with the reported 3,886 arrivals. Mahon records a report of 6,000 reinforcements.",
             "rows": 1,
             "columns": 1,
             "children": [
@@ -374,6 +430,27 @@
                   2.1,
                   0
                 ]
+              }
+            ],
+            "commanders": [
+              "Baron de Falkenhayn"
+            ],
+            "roster": [
+              {
+                "name": "Lyonnais",
+                "role": "Two battalions in Beatson’s list"
+              },
+              {
+                "name": "Bretagne",
+                "role": "Two battalions in Beatson’s list"
+              },
+              {
+                "name": "Bouillon",
+                "role": "Two battalions in Beatson’s list"
+              },
+              {
+                "name": "Royal Suédois",
+                "role": "Two battalions in Beatson’s list"
               }
             ]
           }
@@ -407,6 +484,18 @@
               {
                 "name": "Sir William Draper",
                 "role": "Lieutenant governor, later suspended"
+              },
+              {
+                "name": "Royal Artillery",
+                "role": "120 in the final procession"
+              },
+              {
+                "name": "Seamen",
+                "role": "200 in the final procession"
+              },
+              {
+                "name": "Corsicans",
+                "role": "20 in the final procession"
               }
             ],
             "icon": "officer"
@@ -416,7 +505,7 @@
             "name": "Foot · From Georgetown",
             "short": "Foot",
             "kind": "British infantry",
-            "note": "The histories of the 51st and 61st place both on Minorca. The latter confirms the siege at St Philip’s. The position of each company before the withdrawal is unknown.",
+            "note": "The regimental history and duty return identify the 51st and 61st. The figures apply at the end of the siege. They exclude the men already in hospital.",
             "at": [
               17,
               1
@@ -441,21 +530,41 @@
                 ]
               }
             ],
-            "location": "Georgetown"
+            "location": "Georgetown",
+            "roster": [
+              {
+                "name": "51st Foot",
+                "role": "158 doing duty on 1 February"
+              },
+              {
+                "name": "61st Foot",
+                "role": "177 doing duty on 1 February"
+              }
+            ]
           },
           {
             "id": "han",
             "name": "Hanoverians · Castle",
             "short": "Hanoverians",
             "kind": "Hanoverian contingent",
-            "note": "The invasion account lists Hanover with Britain. Hanoverian troops were sent to the Mediterranean early in the American war. Their precise regimental identities and stations in this siege remain open.",
+            "note": "The two Hanoverian units supplied 431 of the 766 infantrymen on duty on 1 February. The medical return two days later counts 153 and 176 respectively with scurvy still on duty.",
             "at": [
               27,
               13
             ],
             "rows": 2,
             "columns": 2,
-            "location": "St Philip’s Castle"
+            "location": "St Philip’s Castle",
+            "roster": [
+              {
+                "name": "Prince Ernest’s · 2nd Battalion",
+                "role": "184 doing duty on 1 February"
+              },
+              {
+                "name": "Goldacker’s",
+                "role": "247 doing duty on 1 February"
+              }
+            ]
           },
           {
             "id": "fam",
@@ -510,14 +619,822 @@
             "name": "Sortie · La Mola party",
             "short": "Sortie",
             "kind": "Garrison detachment",
-            "note": "The invasion narrative reports between four and seven hundred on the sortie. It lists eight officers and eighty soldiers taken on the opposite shore. These men came from the besieging force.",
+            "note": "Beatson gives over 100 prisoners including nine officers. The invasion article reports eight officers and 80 men. Neither provides a company list for the party crossing the harbour.",
             "rows": 2,
             "columns": 2,
             "separate": true
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          10
+        ]
+      },
+      "summary": "Nafziger lists San Pasqual with the wider fleet. Beatson separates Moreno’s escort and names both landing contingents. The duty return lists 158 of the 51st, 177 of the 61st, 184 of Prince Ernest’s second battalion and 247 of Goldacker’s, or 766 on 1 February. By 3 February 106 were in hospital from this group. Murray’s 600 soldiers marching out formed only part of the procession. Reinforcement strengths and dates remain disputed.",
+      "sources": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sides": [
+        {
+          "name": "Spain and France",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              10,
+              11,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              10,
+              11,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Crillon",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                6,
+                11,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Hanoverian garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Murray",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                6,
+                9,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "pas": {
+          "name": "San Pascual · Leading ship",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Luis de Córdova y Córdova",
+              "role": "Combined fleet escort at the start of the passage",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                11,
+                15
+              ]
+            },
+            {
+              "name": "Comte de Guichen",
+              "role": "French contribution to the wider escort",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                11,
+                15
+              ]
+            },
+            {
+              "name": "Buenaventura Moreno",
+              "role": "Escort continuing to Minorca",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                15
+              ]
+            }
+          ]
+        },
+        "trs": {
+          "name": "Transports · Main body",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6,
+              11,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6,
+              11,
+              15
+            ]
+          },
+          "roster": [
+            {
+              "name": "51 troop carriers",
+              "role": "Invasion narrative",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "18 supply vessels",
+              "role": "Invasion narrative",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "3 hospital ships",
+              "role": "Invasion narrative",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "3 provision vessels",
+              "role": "Separate category in the invasion narrative",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "The four figures are the breakdown in one account. Chevalier’s total is higher."
+        },
+        "alc": {
+          "name": "Alcaufar · Southern group",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "roster": [
+            {
+              "name": "Savoy",
+              "role": "Assigned to the southern detachment in Beatson",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Ultonia",
+              "role": "Assigned to the southern detachment in Beatson",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Princesa",
+              "role": "Assigned to the southern detachment in Beatson",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "cri": {
+          "name": "Crillon · Mesquida",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              11,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              11,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Crillon",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                6,
+                11,
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Louis des Balbes de Berton",
+              "role": "Duke of Crillon, in Spanish service",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Baron de Falkenhayn",
+              "role": "Commanded the French reinforcement in Beatson",
+              "rating": "documented",
+              "sources": [
+                5,
+                11
+              ]
+            },
+            {
+              "name": "Miguel de la Grúa Talamanca Branciforte",
+              "role": "Supervised Littlepage on the staff",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Lewis Littlepage",
+              "role": "Virginian volunteer, royal permission dated 19 June",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Grenadiers, chasseurs and Catalan volunteers",
+              "role": "Vanguard at Mesquida",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Burgos, Murcia and América",
+              "role": "Brigades following the vanguard",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "sth": {
+          "name": "Georgetown · Southern landing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          }
+        },
+        "mol": {
+          "name": "La Mola · North side",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          }
+        },
+        "for": {
+          "name": "Fornells · Marseilles convoy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "note": "Beatson confirms Fornells as a receiving port. The landing of these particular troops there follows the invasion article."
+        },
+        "rei": {
+          "name": "Reinforcements · Two brigades",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6,
+              11,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6,
+              11,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Baron de Falkenhayn",
+              "rating": "documented",
+              "sources": [
+                5,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "French brigade",
+              "role": "Reported in October",
+              "rating": "documented",
+              "sources": [
+                5,
+                11
+              ]
+            },
+            {
+              "name": "German brigade",
+              "role": "Reported in October",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lyonnais",
+              "role": "Two battalions in Beatson’s list",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Bretagne",
+              "role": "Two battalions in Beatson’s list",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Bouillon",
+              "role": "Two battalions in Beatson’s list",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Royal Suédois",
+              "role": "Two battalions in Beatson’s list",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "mur": {
+          "name": "Murray · Mahón",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "roster": [
+            {
+              "name": "James Murray",
+              "role": "Governor",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                6,
+                9,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "Sir William Draper",
+              "role": "Lieutenant governor, later suspended",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                9,
+                11,
+                13,
+                14
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "120 in the final procession",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Seamen",
+              "role": "200 in the final procession",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Corsicans",
+              "role": "20 in the final procession",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            }
+          ]
+        },
+        "foo": {
+          "name": "Foot · From Georgetown",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              7,
+              8,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              7,
+              8,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "children": [
+            {
+              "name": "51st Foot",
+              "role": "On Minorca since 1771",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                11,
+                12,
+                13,
+                14
+              ]
+            },
+            {
+              "name": "61st Foot",
+              "role": "At St Philip’s",
+              "rating": "corroborated",
+              "sources": [
+                8,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "51st Foot",
+              "role": "158 doing duty on 1 February",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "61st Foot",
+              "role": "177 doing duty on 1 February",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ]
+        },
+        "han": {
+          "name": "Hanoverians · Castle",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "roster": [
+            {
+              "name": "Prince Ernest’s · 2nd Battalion",
+              "role": "184 doing duty on 1 February",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                12,
+                13,
+                14
+              ]
+            },
+            {
+              "name": "Goldacker’s",
+              "role": "247 doing duty on 1 February",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "fam": {
+          "name": "Families · Town and castle",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              12,
+              14
+            ]
+          },
+          "roster": [
+            {
+              "name": "43 civilian workers",
+              "role": "Reported on surrender",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "154 wives",
+              "role": "Reported on surrender",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "212 children",
+              "role": "Reported on surrender",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ven": {
+          "name": "Venetian ship · To Livorno",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              14
+            ]
+          },
+          "note": "Mahon confirms Mrs Murray’s voyage to Leghorn with her infant. The vessel’s nationality follows the invasion article."
+        },
+        "cro": {
+          "name": "Crossing · Harbour boats",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          }
+        },
+        "sal": {
+          "name": "Sortie · La Mola party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -601,11 +1518,11 @@
       }
     },
     {
-      "time": "20 Aug",
+      "time": "19–20 Aug",
       "title": "Murray reaches the castle",
       "focus": "St Philip’s Castle",
       "caption": "Warnings reach the town from the island’s lookouts. Most of the garrison near Mahón has moved to the castle before the expedition can intercept it. Crillon’s men come ashore north and south of the harbour.",
-      "why": "The invasion account leads into the landings with the sighting of Minorca on the 19th. The Journal places the landing near Mahón on the 20th. The other ports are taken with little opposition.",
+      "why": "Mahon dates the landing and the governor’s family’s departure to 19 August. The Journal places the landing near Mahón on the 20th. Accounts differ on how many groups arrived together.",
       "watch": {
         "mur": "Inside San Felipe",
         "sth": "From Alcaufar",
@@ -767,7 +1684,7 @@
       "time": "11 Oct",
       "title": "A crossing to La Mola",
       "focus": "La Mola",
-      "caption": "A garrison party crosses the harbour and takes prisoners on the far side. Eight officers are among them. The party returns before the besiegers can intercept it.",
+      "caption": "A garrison party crosses the harbour and takes prisoners on the far side. Accounts disagree on the number of officers captured. The party returns to the castle.",
       "why": "The reports range from four hundred to seven hundred men on the crossing. The action takes place across the water from the castle, well away from the original landing at Alcaufar.",
       "watch": {
         "cro": "Cross the harbour",
@@ -821,7 +1738,7 @@
       "title": "Reinforcements from Marseilles",
       "focus": "Fornells",
       "caption": "The first of the reinforcements reach Fornells in the north. A French and a German brigade join the expedition. By late October the army on the island numbers roughly fourteen thousand.",
-      "why": "The expedition has grown from the eight thousand reported on the voyage from Cádiz. Two numbers that look incompatible can describe different weeks of the same siege.",
+      "why": "Beatson names four regiments under Falkenhayn. Reports of their strength differ. The figure of 14,000 includes troops from the original expedition.",
       "watch": {
         "for": "Arrivals from France",
         "rei": "Two brigades",
@@ -883,7 +1800,7 @@
       "title": "The garrison draws inward",
       "focus": "Inner citadel",
       "caption": "The siege intensifies in November. In January Murray pulls his soldiers inside the citadel. A fire destroys supplies. Scurvy spreads. A quarrel ends with Murray suspending his deputy, William Draper.",
-      "why": "The garrison has food but little fresh produce. More people go into hospital each day. By 3 February only 660 can perform any duty at all, according to the invasion account.",
+      "why": "The four infantry regiments report 766 men on duty on 1 February. Of these, 106 go to hospital by the 3rd, leaving 660. Many still serving have scurvy.",
       "watch": {
         "mur": "Withdraws to the citadel",
         "fam": "Inside the walls",
@@ -928,7 +1845,7 @@
       "title": "The march to Georgetown",
       "focus": "Georgetown",
       "caption": "Murray proposes terms on 4 February. The commanders agree on the 5th and sign on the 6th. The garrison marches out between the two armies. Those too sick to walk need help from their captors.",
-      "why": "The article reports 2,481 military personnel surrendered, including wounded men. The Journal describes only six hundred able to walk without help. Crillon and Littlepage will both go on to Gibraltar.",
+      "why": "Murray counts 600 soldiers marching out, plus 200 seamen, 120 artillerymen and several smaller groups. The reported total of 2,481 includes men unable to join the procession.",
       "watch": {
         "mur": "Surrenders the castle",
         "cri": "Receives the garrison",

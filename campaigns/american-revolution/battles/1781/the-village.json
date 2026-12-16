@@ -11,7 +11,7 @@
     "Spain had taken Mobile in March 1780. Across the bay, a Spanish post guarded the settlement known as La Aldea, or The Village, on the ferry road to Pensacola. A hurricane had scattered the first Spanish expedition against Pensacola. General John Campbell saw an opportunity to recover the eastern shore.",
     "A column under Johann von Hanxleden approached by land. Robert Deans brought ships from Pensacola. Many of the people on both sides knew this ground from earlier encounters. The New Orleans militia included Black veterans of Spain’s river campaigns. Choctaw parties had their own reasons for returning to the settlement."
   ],
-  "review": "The article gives 180 regulars and provincials plus 420 Indigenous participants. The detailed Journal article allows 180–200 plus 300–500 and describes a predominantly Choctaw force. A second account gives 160 regulars, 200 provincials and over 400 Choctaws. Review the allocation of the Foresters, Castro’s authority, the competing accounts of Key’s approach and the fleet list. The second article’s June date conflicts with Campbell’s 11 January return.",
+  "review": "Siebert and Eelking support January 7. The detailed Journal study gives 180–200 regulars and provincials, plus 300–500 Indigenous participants. Lowell gives a lower figure. The Foresters may already be included. The second Journal account gives higher figures and a conflicting date. The ship count and detailed militia losses remain uncertain.",
   "accuracy": "Mobile and Dauphin Island lie beyond this detail. The bay is shortened to include the ships. Key’s route follows the account from his side. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,21 @@
       "Journal of the American Revolution · Unappreciated Allies",
       "https://allthingsliberty.com/2017/05/unappreciated-allies-choctaws-creeks-defense-british-west-florida-1781/",
       "The Choctaw role, the dispute over a signal, the larger estimate for the column and the British debate about responsibility."
+    ],
+    [
+      "Wilbur H. Siebert · The Loyalists in West Florida and the Natchez District",
+      "https://archive.org/details/jstor-1886907",
+      "Page 476, January 7, third battalion of the 60th, Waldeck, the two Loyalist contingents, Foresters and failed naval support. The separate February and April corps figures are later returns."
+    ],
+    [
+      "Max von Eelking, trans. J. G. Rosengarten · The German Allied Troops in the North American War of Independence",
+      "https://archive.org/details/germanalliedtroo00eelk",
+      "Page 223, expedition on January 3, action on the 7th, deaths of Hanxleden and Stirlin, and Baumbach wounded. The text misplaces the village on the Mississippi."
+    ],
+    [
+      "Edward J. Lowell · The Hessians and the Other German Auxiliaries of Great Britain in the Revolutionary War",
+      "https://archive.org/details/hessiansandothe00lowegoog",
+      "Pages 253–254, Hanxleden’s January expedition, 115 men plus 300 Choctaws, withdrawal and death of the commander."
     ]
   ],
   "view": [
@@ -217,7 +232,7 @@
             "commanders": [
               "Ramón de Castro"
             ],
-            "note": "The summary credits Ramón de Castro y Gutiérrez with the post. José de Ezpeleta, governor at Mobile across the bay, reported the action. The regiments below contributed detachments. The company boundaries are unknown. Ezpeleta is not plotted at the eastern post.",
+            "note": "The Journal identifies Ramón de Castro as the commander at La Aldea. José de Ezpeleta reported the action from Mobile, across the bay. Four regiments contributed men. Their separate strengths are unknown.",
             "at": [
               8,
               -7
@@ -342,14 +357,24 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Ferry road"
+            "location": "East of Ferry road",
+            "roster": [
+              {
+                "name": "Johann Heinrich Stierlin",
+                "role": "Waldeck adjutant killed, Stirlin in Eelking"
+              },
+              {
+                "name": "Lieutenant Baumbach",
+                "role": "Wounded according to Eelking"
+              }
+            ]
           },
           {
             "id": "roy",
             "name": "60th Foot · British regulars",
             "short": "60th Foot",
             "kind": "3rd Battalion",
-            "note": "About 40 men from the Royal Americans followed the Waldeck detachment. The account associates the British regulars with the movement led by Key to one side of the works.",
+            "note": "Siebert identifies the 3rd Battalion of the 60th. The Journal estimates forty men from the battalion. These men formed part of the regular column.",
             "people": 40,
             "estimate": true,
             "at": [
@@ -405,7 +430,7 @@
             "commanders": [
               "Joseph Pinhorn"
             ],
-            "note": "Lieutenant Joseph Pinhorn led perhaps ten to twenty West Florida Royal Foresters. Their place in the reported totals is uncertain. They operated near the water with the Indigenous parties.",
+            "note": "Siebert confirms participation of the West Florida Royal Foresters. His total of 43 is for the troop on April 1. The Journal estimates ten to twenty with Lieutenant Pinhorn in January. Their inclusion in the expedition count is unclear.",
             "at": [
               53,
               23
@@ -468,7 +493,514 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Siebert and the Waldeck account support January 7. Siebert lists the 60th, Waldeck, both Loyalist groups and the Foresters. The Journal’s detailed study, citing Campbell’s January 11 return and Ezpeleta’s January 15 list, supplies most individual assignments. Its 40, 60 and 80 account for 180 before considering possible overlap with the Foresters. The land estimate adds 420 Indigenous participants. Lowell gives a smaller force. Naval crews and the supply boat are excluded.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Spanish post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ramón de Castro",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "people": {
+            "value": 190,
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "name": "Pensacola column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ludwig Wilhelm von Hanxleden",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Philip Barton Key",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "people": {
+            "value": 600,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          },
+          "note": "The two Journal accounts and Lowell do not support the same denominator."
+        }
+      ],
+      "units": {
+        "cas": {
+          "name": "De Castro · La Aldea",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ramón de Castro",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Príncipe",
+              "role": "Spanish regulars",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "España",
+              "role": "Spanish regulars",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Navarra",
+              "role": "Spanish regulars",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Havana",
+              "role": "Colonial troops",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "New Orleans · Militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Simón Calfá",
+              "role": "Militia officer, killed returning toward the post",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Juan Gros",
+              "role": "Free Black militiaman captured and enslaved",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Córdova · Outlying watch",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "sup": {
+          "name": "Supply boat · Off the wharf",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "note": "The vessel was at the wharf before the action. No complement is given."
+        },
+        "han": {
+          "name": "Waldeck · Von Hanxleden’s column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ludwig Wilhelm von Hanxleden",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 60,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Johann Heinrich Stierlin",
+              "role": "Waldeck adjutant killed, Stirlin in Eelking",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Lieutenant Baumbach",
+              "role": "Wounded according to Eelking",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "roy": {
+          "name": "60th Foot · British regulars",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "people": {
+            "value": 40,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "key": {
+          "name": "Key · Loyalist corps",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philip Barton Key",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "people": {
+            "value": 80,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "children": [
+            {
+              "name": "Pennsylvania Loyalists",
+              "role": "Lt. Benjamin Baynton among the wounded",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Maryland Loyalists",
+              "role": "Capt. Philip Barton Key",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4
+              ]
+            }
+          ],
+          "note": "Siebert confirms the parent corps. The detailed article draws on Baynton’s letter for the loss and retreat."
+        },
+        "for": {
+          "name": "Pinhorn · Royal Foresters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Pinhorn",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "cho": {
+          "name": "Choctaw parties · Shore",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "William McIntosh",
+              "role": "Interpreter and intermediary",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Farquhar Bethune",
+              "role": "Interpreter and intermediary",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The allied total cannot be assigned entirely to one community."
+        },
+        "dea": {
+          "name": "Mentor · Robert Deans",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Deans",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Martín Galvano",
+              "role": "Spanish officer taken with his boat near Dauphin Island",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "hou": {
+          "name": "Hound · Second vessel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "note": "The detailed account identifies Hound. The summary table gives a different number and mix of vessels."
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "One group of merchantmen had already escaped the harbour when the British took Sint Eustatius. Rear Admiral Willem Krul was escorting them north toward Europe in a Dutch ship of the line called Mars. A frigate with the same name remained behind.",
     "On learning about the sailing, George Rodney sent three ships after the convoy. Captain Francis Reynolds overtook Krul near Sombrero. The news that their two countries were at war had reached the British first."
   ],
-  "review": "The operation histories and most vessel accounts put about thirty merchantmen in this convoy. Hannay gives 130. Do not combine it with the ships taken in the roadstead. Check the duration, casualties, reports of Krul’s last order and whether all the merchantmen were brought back. Sibyl appears as Sybil in some narratives. Reynolds also appears under the later name Reynolds-Moreton.",
+  "review": "Rodney reports thirty merchant ships already at sea, with a single escort. Beatson names all three British captains and says the whole convoy was captured. His appendix names only some prizes. Hannay gives 130 merchantmen. Sibyl also appears as Sybil, and Reynolds later as Reynolds-Moreton.",
   "accuracy": "Sombrero is a point of reference. The interception is placed west of it for illustration. The voyage back to Sint Eustatius runs beyond the frame. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -48,6 +48,36 @@
       "Wikipedia · Dutch frigate Mars (1769)",
       "https://en.wikipedia.org/wiki/Dutch_frigate_Mars_(1769)",
       "Identifies the smaller Mars at the island under Van Bijland and dates her surrender to 3 February."
+    ],
+    [
+      "George F. Nafziger · 780NLAA · Royal Navy squadron escorting West Indies convoy December 1780",
+      "https://web.archive.org/web/20170131173621id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/780NLAA.pdf",
+      "Hood’s December convoy names Panther and Sybil. The entry Monarca is not sufficient to identify Reynolds’s Monarch."
+    ],
+    [
+      "George F. Nafziger · 781NDAB · Battle of Martinique, 29 April 1781",
+      "https://web.archive.org/web/20170126224740id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/781NDAB.pdf",
+      "The April Martinique table puts Monarch in Hood’s fleet at a later date."
+    ],
+    [
+      "Godfrey Basil Mundy · The Life and Correspondence of the Late Admiral Lord Rodney, vol. II (1830)",
+      "https://archive.org/details/lifecorresponden02munduoft",
+      "Pages 11 and 14. Rodney to Stephens, February 4 and 6. Thirty merchant ships, one escort, Reynolds and his three ships, interception and the Dutch admiral’s death."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 166–167. Krull, Reynolds, Harvey and Fitzgerald, the tow, return to the island and purchase as Prince Edward."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Notes 209–210. British command list followed by a partial list of Dutch merchant prizes taken by Reynolds."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. II",
+      "https://archive.org/details/10281675bsb",
+      "Pages 59–60. Byland’s frigate and the convoy’s larger Mars, pursued by Monarch, Panther and Sybil."
     ]
   ],
   "view": [
@@ -129,7 +159,7 @@
             "name": "Convoy · For the Netherlands",
             "short": "Convoy",
             "kind": "Homeward merchantmen",
-            "note": "About thirty vessels, some carrying sugar. Three markers follow the reported dispersal. Their relative places and individual names are unknown.",
+            "note": "Rodney counted thirty merchant vessels. Beatson’s appendix supplies some names but no order of sailing. Three markers represent the convoy.",
             "at": [
               -10,
               -17
@@ -241,7 +271,394 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8,
+          9
+        ]
+      },
+      "summary": "Rodney’s dispatches describe one Dutch escort and three pursuing ships. Beatson identifies the commanders and distinguishes the flagship from Byland’s frigate. Rodney’s thirty merchantmen agree with Beatson and Mahan. Hannay gives 130. The prize list in Beatson is shorter than the reported convoy. Nafziger’s earlier and later lists provide station context only.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "Dutch convoy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rear Adm. Willem Krul",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                6,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        {
+          "name": "Royal Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Reynolds",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 3,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              10,
+              11,
+              13
+            ]
+          }
+        }
+      ],
+      "units": {
+        "mar": {
+          "name": "Mars · Rear Adm. Willem Krul",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rear Adm. Willem Krul",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                6,
+                11
+              ]
+            }
+          ]
+        },
+        "con": {
+          "name": "Convoy · For the Netherlands",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              10,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "Merchant group A",
+              "role": "Illustrative grouping",
+              "rating": "illustrative",
+              "sources": []
+            },
+            {
+              "name": "Merchant group B",
+              "role": "Illustrative grouping",
+              "rating": "illustrative",
+              "sources": []
+            },
+            {
+              "name": "Merchant group C",
+              "role": "Illustrative grouping",
+              "rating": "illustrative",
+              "sources": []
+            }
+          ],
+          "note": "The reports disagree over numbers. The constituent merchant groups have no documented positions."
+        },
+        "mon": {
+          "name": "Monarch · Francis Reynolds",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Reynolds",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "pan": {
+          "name": "Panther · John Harvey",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Harvey",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "sib": {
+          "name": "Sibyl · Lord Charles FitzGerald",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lord Charles FitzGerald",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                11,
+                12
+              ]
+            }
+          ],
+          "note": "Rodney and Beatson spell the ship’s name Sybil."
+        },
+        "prz": {
+          "name": "Mars · Taken by Reynolds",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              10,
+              11,
+              13
+            ]
+          },
+          "roster": [
+            {
+              "name": "George Pulteney",
+              "role": "Later command as Prince Edward",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "James Macnamara",
+              "role": "Subsequent command in British service",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "Beatson confirms the purchase and new name. The two later commands are outside this action."
+        }
+      }
+    }
   },
   "scenes": [
     {

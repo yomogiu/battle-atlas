@@ -11,7 +11,7 @@
     "After weeks at the High Hills of Santee, Nathanael Greene brought his brigades back together. Francis Marion had just fought at Parker’s Ferry. With Andrew Pickens and other militia leaders he joined Greene near Burdell’s plantation. Lord Rawdon had left South Carolina and Lieutenant Colonel Alexander Stewart now commanded in the field.",
     "The armies met on the road to Charleston. Once the fighting moved into the British camp, the struggle around a brick house became as important as the long exchange along the road. Both commanders claimed a victory."
   ],
-  "review": "The Trust and Wikipedia put 2,200 Americans against 2,000 British. The state history gives 2,000 against 2,300. Check the conflicting assignments of Armstrong, Henderson’s first name, the designation of Sheridan’s New York troops and whether detachments overlap. Casualty figures within the Wikipedia article conflict. Stewart’s missing and Greene’s prisoners overlap and should not be added.",
+  "review": "Greene separates two North Carolina and two South Carolina militia battalions. Johnson and Lossing put Sumner on the right of the second line, Lee puts him in the center. Heitman identifies William Henderson. Keep Lee’s Captain Armstrong separate from Sumner’s major unless they can be shown to be the same man. Returns for prisoners and missing overlap.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,51 @@
       "American Battlefield Trust · Eutaw Springs · Through the British camp",
       "https://www.battlefields.org/learn/revolutionary-war/battles/eutaw-springs",
       "Checks 2,200 and 2,000, the foragers, the brick house and Stewart’s withdrawal toward Moncks Corner."
+    ],
+    [
+      "George F. Nafziger · 781IBL · Battle of Eutaw Springs, 8 September 1781",
+      "https://web.archive.org/web/20161224022108id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781IBL.pdf",
+      "Brigade strengths, battalion officers, the Brown or Finn alternative, provincial troops and the six flank companies. Check the Malmedy assignment."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Appendix, pp. 509–516. Stewart and Greene on the forces present, change of command, the reserves, Cruger, Allen, staff officers and Sheridan."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, II",
+      "https://archive.org/details/memoirsofwarin02leeh",
+      "Pages 282 onward. Strength, Malmedy, Captain Armstrong, Eggleston, Finn, the Continental center and right and the officers with Washington."
+    ],
+    [
+      "William Johnson · Sketches of the Life and Correspondence of Nathanael Greene, vol. II",
+      "https://archive.org/details/SketchesOfTheLifeAndCorrespondenceOfNathanaelGreeneVol.ii",
+      "Eutaw Springs, first and second lines, battalion commanders, reserves, Henderson, Hampton, Polk and Middleton."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1780–1783",
+      "https://archive.org/details/historyofsouthca00mccr_0",
+      "Pages 443–460. The estimate of 2,092, provincial corps, organization, militia, cavalry and the succession to Henderson. Draws on Johnson and Lee."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for William Henderson, John Armstrong, Henry Hardman, Thomas Edmunds, Smith Snead, William Gaines, Philip Stewart and John Finn."
+    ],
+    [
+      "Charles Stedman · History of the Origin, Progress, and Termination of the American War, vol. II",
+      "https://archive.org/details/historyoforiginp02sted",
+      "Eutaw Springs. The foragers, Majoribanks, Buffs, 63rd, 64th and Sheridan’s New York Volunteers."
+    ],
+    [
+      "William S. Stryker · The New Jersey Volunteers (Loyalists) in the Revolutionary War (1887)",
+      "https://archive.org/details/cu31924032743423",
+      "Page 20. Presence of the New Jersey Volunteers and James Shaw, also the earlier command at Ninety Six."
+    ],
+    [
+      "State of North Carolina · The State Records of North Carolina, vol. XV",
+      "https://archive.org/details/staterecordsofno15nort",
+      "Officers killed and wounded at Eutaw Springs, 8 September. Includes Campbell, Howard, Henderson, Watts and Stuart."
     ]
   ],
   "view": [
@@ -281,7 +326,13 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "Southeast of Road back to Burdell’s"
+            "location": "Southeast of Road back to Burdell’s",
+            "roster": [
+              {
+                "name": "Capt. Michael Rudolph",
+                "role": "Legion infantry"
+              }
+            ]
           },
           {
             "id": "egg",
@@ -299,7 +350,13 @@
             "rows": 2,
             "columns": 2,
             "location": "West of Road from Burdell’s",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Capt. Armstrong",
+                "role": "Forward patrol in Lee · identity uncertain"
+              }
+            ]
           },
           {
             "id": "hen",
@@ -307,9 +364,10 @@
             "short": "Henderson",
             "kind": "South Carolina state corps",
             "commanders": [
-              "Henderson"
+              "William Henderson",
+              "Wade Hampton"
             ],
-            "note": "Lieutenant Colonel Henderson commanded on the American left. When wounded, he was succeeded by Wade Hampton. Lossing also names Polk and Middleton. The sources differ on ranks and detachments.",
+            "note": "Heitman records William Henderson wounded here. The online roster calls him John. Greene names Hampton taking over. Johnson and McCrady also credit Polk and Middleton.",
             "at": [
               -33,
               -7
@@ -319,7 +377,7 @@
             "children": [
               {
                 "name": "State infantry",
-                "role": "Henderson",
+                "role": "Lt. Col. William Henderson",
                 "offset": [
                   -6.3,
                   0
@@ -360,7 +418,7 @@
             "commanders": [
               "Francis Marion"
             ],
-            "note": "Brigadier General Francis Marion commanded a South Carolina battalion. Lossing also credits him with direction of the first line.",
+            "note": "Marion led South Carolinians on the right in Lossing and Johnson. Nafziger puts Malmedy’s name against Marion’s brigade. Lee places Malmedy with the North Carolinians.",
             "at": [
               -44,
               2
@@ -429,7 +487,7 @@
             "commanders": [
               "Jethro Sumner"
             ],
-            "note": "Brigadier General Jethro Sumner brought forward three small battalions. Lossing names Ashe, Armstrong and Blount. The online account assigns Armstrong to mounted duty. His element is kept within the brigade here.",
+            "note": "Johnson, Lossing and Nafziger put Major Armstrong with Ashe and Blount. Lee calls the officer on the forward patrol Captain Armstrong. A single officer serving both roles has not been established.",
             "at": [
               -55,
               17
@@ -472,7 +530,7 @@
             "commanders": [
               "Richard Campbell"
             ],
-            "note": "Lieutenant Colonel Richard Campbell was mortally wounded in the advance that broke the British line. His two battalions were in the center of the Continental line.",
+            "note": "Johnson and Lossing put Campbell’s brigade in the center, Lee on the right. The state return lists Campbell among the dead. Heitman confirms Thomas Edmunds wounded here.",
             "at": [
               -56,
               5
@@ -490,7 +548,7 @@
               },
               {
                 "name": "Virginia battalion",
-                "role": "Captain Thomas Edmonds",
+                "role": "Capt. Thomas Edmunds · Edmonds in Nafziger",
                 "offset": [
                   2.1,
                   0
@@ -525,7 +583,7 @@
               },
               {
                 "name": "Maryland battalion",
-                "role": "Major Hardman",
+                "role": "Maj. Henry Hardman",
                 "offset": [
                   2.1,
                   0
@@ -552,7 +610,7 @@
             "children": [
               {
                 "name": "Leading section",
-                "role": "Lieutenant Stuart",
+                "role": "Lt. Philip Stuart · also Stewart",
                 "offset": [
                   -4.2,
                   0
@@ -597,10 +655,10 @@
           },
           {
             "id": "art",
-            "name": "Gaines and Brown · Artillery",
+            "name": "Gaines · Two detachments",
             "short": "Gaines and Brown",
             "kind": "Continental detachments",
-            "note": "Captain Lieutenant William Gaines accompanied the front line and Captain William Brown the second. Their marker follows the road and groups the detachments.",
+            "note": "Lossing and Johnson name Brown or Browne with the second line. Lee names Finn. Heitman records John Finn killed at Eutaw Springs. His presence alone cannot settle command.",
             "at": [
               -46,
               20
@@ -618,7 +676,7 @@
               },
               {
                 "name": "Second line",
-                "role": "William Brown",
+                "role": "William Brown or Finn · disputed",
                 "offset": [
                   2.1,
                   0
@@ -653,7 +711,25 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "East of British camp"
+            "location": "East of British camp",
+            "roster": [
+              {
+                "name": "Capt. Barry",
+                "role": "Deputy adjutant general"
+              },
+              {
+                "name": "Coxon",
+                "role": "Brigade major"
+              },
+              {
+                "name": "Lt. Ranken",
+                "role": "Assistant quartermaster general"
+              },
+              {
+                "name": "Roorback",
+                "role": "Acting brigade major"
+              }
+            ]
           },
           {
             "id": "for",
@@ -723,14 +799,28 @@
             "commanders": [
               "John Harris Cruger"
             ],
-            "note": "Lieutenant Colonel John Harris Cruger commanded Loyalists in the center. The online account identifies a battalion of De Lancey’s Brigade. Some accounts group Sheridan’s men with this command.",
+            "note": "Stewart thanked Cruger for commanding the front line. McCrady puts Cruger’s troops in the center, with Sheridan’s New York Volunteers separate.",
             "at": [
               35,
               1
             ],
             "rows": 2,
             "columns": 2,
-            "location": "British camp"
+            "location": "British camp",
+            "roster": [
+              {
+                "name": "De Lancey’s Brigade",
+                "role": "Battalion under Cruger"
+              },
+              {
+                "name": "New Jersey Volunteers",
+                "role": "Also in Stewart’s army · Allen or Greene, exact station uncertain"
+              },
+              {
+                "name": "Capt. James Shaw",
+                "role": "New Jersey Volunteers · mortally wounded in Stryker"
+              }
+            ]
           },
           {
             "id": "six",
@@ -772,7 +862,7 @@
             "commanders": [
               "John Marjoribanks"
             ],
-            "note": "Major John Marjoribanks, also rendered Majoribanks, held the thicket beside Eutaw Creek. The online roster attributes the men to three regiments.",
+            "note": "McCrady names Majoribanks of the 19th and a composite battalion of six companies. Nafziger calls it Major Bank’s battalion. Both the frontage and individual company stations remain approximate.",
             "at": [
               32,
               -22
@@ -829,7 +919,7 @@
             "commanders": [
               "Henry Sheridan"
             ],
-            "note": "Major Henry Sheridan took men into the brick house. Marshall calls them New York Volunteers. The party is shown by its station and may include men counted with Cruger.",
+            "note": "Stedman, McCrady and Nafziger identify Sheridan’s command as New York Volunteers. The men in the house were drawn from the field force.",
             "at": [
               43,
               -6
@@ -840,7 +930,1444 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "Nafziger and Johnson agree on 350 North Carolina, 250 Virginia and 250 Maryland Continentals. Lee and Johnson place Malmedy with North Carolina militia, against the assignment in Nafziger. Greene confirms four militia battalions. The Trust’s 2,200 against 2,000 differs from McCrady’s 2,092 and his discussion of a British estimate of 2,300. Heitman confirms William Henderson wounded. Command of the second artillery detachment remains disputed.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sides": [
+        {
+          "name": "Southern Army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 2200,
+            "rating": "disputed",
+            "sources": [
+              3,
+              4,
+              6,
+              9,
+              11
+            ]
+          }
+        },
+        {
+          "name": "Field force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Stewart",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                13
+              ]
+            }
+          ],
+          "people": {
+            "value": 2000,
+            "rating": "disputed",
+            "sources": [
+              3,
+              4,
+              6,
+              9,
+              11
+            ]
+          }
+        }
+      ],
+      "units": {
+        "gre": {
+          "name": "Greene · Command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "leg": {
+          "name": "Lee · Legion infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Michael Rudolph",
+              "role": "Legion infantry",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "egg": {
+          "name": "Eggleston · Legion horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Eggleston",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Armstrong",
+              "role": "Forward patrol in Lee · identity uncertain",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "hen": {
+          "name": "Henderson · State troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Henderson",
+              "rating": "disputed",
+              "sources": [
+                3,
+                7,
+                12,
+                15
+              ]
+            },
+            {
+              "name": "Wade Hampton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "State infantry",
+              "role": "Lt. Col. William Henderson",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                7,
+                10,
+                11,
+                12,
+                15
+              ]
+            },
+            {
+              "name": "Mounted troops",
+              "role": "Wade Hampton",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                8,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "State detachment",
+              "role": "Polk",
+              "rating": "documented",
+              "sources": [
+                2,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "State detachment",
+              "role": "Middleton",
+              "rating": "documented",
+              "sources": [
+                2,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "mar": {
+          "name": "Marion · Right of militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Marion",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                7,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "mal": {
+          "name": "Malmedy · Center of militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François de Malmédy",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                7,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "First small battalion",
+              "role": "North Carolina militia",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Second small battalion",
+              "role": "North Carolina militia",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "pic": {
+          "name": "Pickens · Left of militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "sum": {
+          "name": "Sumner · North Carolina",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jethro Sumner",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Ashe’s battalion",
+              "role": "John Baptista Ashe",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Armstrong’s contingent",
+              "role": "Major John Armstrong",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                7,
+                9,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Blount’s battalion",
+              "role": "Reading Blount",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "cam": {
+          "name": "Campbell · Virginia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Campbell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Virginia battalion",
+              "role": "Major Smith Snead",
+              "rating": "documented",
+              "sources": [
+                2,
+                7,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Virginia battalion",
+              "role": "Capt. Thomas Edmunds · Edmonds in Nafziger",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                10,
+                11,
+                12,
+                15
+              ]
+            }
+          ]
+        },
+        "wil": {
+          "name": "Williams · Maryland",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Otho Holland Williams",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Maryland battalion",
+              "role": "John Eager Howard",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                9,
+                10,
+                11,
+                15
+              ]
+            },
+            {
+              "name": "Maryland battalion",
+              "role": "Maj. Henry Hardman",
+              "rating": "documented",
+              "sources": [
+                2,
+                7,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "was": {
+          "name": "Washington · Reserve horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Leading section",
+              "role": "Lt. Philip Stuart · also Stewart",
+              "rating": "corroborated",
+              "sources": [
+                9,
+                12,
+                15
+              ]
+            },
+            {
+              "name": "Second in command",
+              "role": "Captain Watts",
+              "rating": "corroborated",
+              "sources": [
+                9,
+                15
+              ]
+            },
+            {
+              "name": "Surviving parties",
+              "role": "Parsons and Gordon",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "kir": {
+          "name": "Kirkwood · Delaware",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              8,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              8,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Kirkwood",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                8,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "art": {
+          "name": "Gaines · Two detachments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "First line",
+              "role": "William Gaines",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                9,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Second line",
+              "role": "William Brown or Finn · disputed",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                7,
+                9,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "ste": {
+          "name": "Stewart · Headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Stewart",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Barry",
+              "role": "Deputy adjutant general",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Coxon",
+              "role": "Brigade major",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Lt. Ranken",
+              "role": "Assistant quartermaster general",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Roorback",
+              "role": "Acting brigade major",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "for": {
+          "name": "Foragers · From the camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        "cof": {
+          "name": "Coffin · British left",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Coffin",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "adv": {
+          "name": "Forward party · Road",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              8,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              8,
+              10,
+              11
+            ]
+          }
+        },
+        "buf": {
+          "name": "Buffs · 3rd Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              11,
+              13
+            ]
+          }
+        },
+        "cru": {
+          "name": "Cruger · Center",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Harris Cruger",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                8,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "De Lancey’s Brigade",
+              "role": "Battalion under Cruger",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                11
+              ]
+            },
+            {
+              "name": "New Jersey Volunteers",
+              "role": "Also in Stewart’s army · Allen or Greene, exact station uncertain",
+              "rating": "disputed",
+              "sources": [
+                7,
+                8,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "Capt. James Shaw",
+              "role": "New Jersey Volunteers · mortally wounded in Stryker",
+              "rating": "documented",
+              "sources": [
+                14
+              ]
+            }
+          ]
+        },
+        "six": {
+          "name": "63rd and 64th · Left",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              11,
+              13
+            ]
+          },
+          "children": [
+            {
+              "name": "63rd Foot",
+              "role": "British regulars",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "64th Foot",
+              "role": "British regulars",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                7,
+                11,
+                13
+              ]
+            }
+          ]
+        },
+        "maj": {
+          "name": "Marjoribanks · Creek flank",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Marjoribanks",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd Foot",
+              "role": "Detached flank companies",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                11
+              ]
+            },
+            {
+              "name": "19th Foot",
+              "role": "Detached flank companies",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                11
+              ]
+            },
+            {
+              "name": "30th Foot",
+              "role": "Detached flank companies",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                11
+              ]
+            }
+          ]
+        },
+        "res": {
+          "name": "Reserve · Behind the left",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              10,
+              11
+            ]
+          }
+        },
+        "she": {
+          "name": "Sheridan · House party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Sheridan",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7,
+                8,
+                9,
+                10,
+                11,
+                13
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

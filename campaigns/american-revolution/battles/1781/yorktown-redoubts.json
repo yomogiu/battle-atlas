@@ -11,7 +11,7 @@
     "The second allied trench stopped short of the York River. Two detached British posts, called redoubts, still stood in its way. On 14 October the French were assigned the larger one inland, the Americans the smaller one by the water. They moved at almost the same moment.",
     "Hamilton’s report to Lafayette names the officers at the head of the American parties. Guillaume de Deux-Ponts described the French experience. Read them beside the accounts of the people who followed them. They agree on the outcome, but remember very different details of that night."
   ],
-  "review": "The siege handbook estimates 125 defenders at No. 9 and 70 at No. 10. Washington’s diary gives about 120 and 45. Marshall describes 45 privates plus officers at No. 10. Check No. 9’s commanding officer and whether the name James or Patrick belongs to Major Campbell. Accounts differ on the American wounded, the signal and the relative places of Morris’s company and Olney’s platoon. The German-speaking Royal Deux-Ponts served France.",
+  "review": "Washington estimated about 120 at No. 9 and 45 at No. 10. Hatch gives 125 and 70. Deux-Ponts and Johnston identify the first commander as MacPherson or McPherson. There were two majors named Campbell in the 71st. Hamilton describes Olney’s platoon. Morris remembers a supporting company. Their precise relative positions remain uncertain.",
   "accuracy": "This detail view omits the distant diversions. The elapsed time between the two captures is approximate. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -58,6 +58,41 @@
       "Wikipedia · Siege of Yorktown order of battle",
       "https://en.wikipedia.org/wiki/Yorktown_order_of_battle",
       "Composition of the light battalions and the two parent French infantry commands."
+    ],
+    [
+      "George F. Nafziger · 781IAM · Battle of Yorktown, 28 September - 19 October 1781",
+      "https://web.archive.org/web/20161224022053id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781IAM.pdf",
+      "September battalions, brigades, sappers and parent French regiments. The September entry for Scammell predates the subdivision of his troops."
+    ],
+    [
+      "George F. Nafziger · 781IBE · Yorktown Campaign, 29 September - 19 October 1781",
+      "https://web.archive.org/web/20161223081228id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781IBE.pdf",
+      "Siege commands including Hamilton, Gilliland, French regiments, MacPherson and the 71st. No roll of either redoubt."
+    ],
+    [
+      "William de Deux-Ponts · My Campaigns in America, 1780–1781 (1868)",
+      "https://archive.org/details/mycampaignsiname00deux",
+      "Pages 142–149. Formation of the temporary battalion, L’Estrade, supporting units, MacPherson, the two assaults and Rochambeau’s report."
+    ],
+    [
+      "Henry P. Johnston · The Yorktown Campaign and the Surrender of Cornwallis (1881)",
+      "https://archive.org/details/yorktowncampaign0000henr",
+      "Both assaults in the siege narrative, including the French reserve, Mansfield, Kirkpatrick, Betts and Williams, Olney, the supporting division and Wayne."
+    ],
+    [
+      "John C. Fitzpatrick, ed. · The Diaries of George Washington, vol. II (1925)",
+      "https://archive.org/details/diariesofgeorgew02wash",
+      "Entry of 14 October, pp. 266–267, and the editorial note distinguishing the two majors named Campbell. Compare the 45 and 120 with the handbook estimates."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 23",
+      "https://archive.org/details/writingsofgeorge23wash",
+      "Washington’s report of 16 October, pp. 227–228, and orders of 8 October on the reorganization of Scammell’s troops."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for John Mansfield, James Gilliland and David Kirkpatrick. The register lists Mansfield and Kirkpatrick as wounded at Yorktown on 14 October."
     ]
   ],
   "view": [
@@ -313,6 +348,14 @@
               {
                 "name": "Wilhelm von Schwerin",
                 "role": "Royal Deux-Ponts, grenadier company"
+              },
+              {
+                "name": "Bourbonnais and Agenois",
+                "role": "Chasseurs in support · outside assault total"
+              },
+              {
+                "name": "2nd Battalion, Gâtinais",
+                "role": "Reserve under the Comte de Rostaing · outside assault total"
               }
             ]
           },
@@ -328,7 +371,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "End of the second line"
+            "location": "End of the second line",
+            "commanders": [
+              "Baron de L’Estrade"
+            ]
           },
           {
             "id": "laf",
@@ -346,7 +392,17 @@
             "rows": 3,
             "columns": 4,
             "location": "South of New connecting trench",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Muhlenberg and Hazen",
+                "role": "Remainder of the Light Division in reserve"
+              },
+              {
+                "name": "Anthony Wayne",
+                "role": "Two Pennsylvania battalions behind the reserve"
+              }
+            ]
           },
           {
             "id": "ham",
@@ -371,7 +427,7 @@
             "short": "Mansfield",
             "kind": "Continental light infantry",
             "commanders": [
-              "Mansfield"
+              "John Mansfield"
             ],
             "note": "Lieutenant Mansfield led the twenty men of the advance guard in Hamilton’s report. The roster keeps the advance guard distinct from the battalion behind it.",
             "people": 20,
@@ -390,7 +446,7 @@
             "short": "Gilliland",
             "kind": "Continental detachment",
             "commanders": [
-              "Gilliland"
+              "James Gilliland"
             ],
             "note": "Captain Gilliland led the detachment that accompanied the advance guard. The recollections of enlisted men help explain the confusion outside the post.",
             "at": [
@@ -399,7 +455,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Redoubt 10"
+            "location": "Southeast of Redoubt 10",
+            "roster": [
+              {
+                "name": "Capt. David Kirkpatrick",
+                "role": "Wounded on 14 October"
+              }
+            ]
           },
           {
             "id": "gim",
@@ -409,7 +471,7 @@
             "commanders": [
               "Jean-Joseph de Gimat"
             ],
-            "note": "Lieutenant Colonel Jean-Joseph de Gimat commanded the leading battalion of the right column. Captain Stephen Olney of Rhode Island led its first platoon. The Connecticut account names Captain James Morris’s company.",
+            "note": "Hamilton places Gimat first on the right and Olney at the head of its first platoon. Morris recalls leading a company behind the advance guard. This does not establish Morris’s battalion or his exact place relative to Olney.",
             "at": [
               38,
               19
@@ -424,7 +486,7 @@
               },
               {
                 "name": "James Morris",
-                "role": "Connecticut light infantry, verify exact place in column"
+                "role": "Connecticut company · battalion uncertain"
               }
             ]
           },
@@ -462,7 +524,17 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "South of New connecting trench"
+            "location": "South of New connecting trench",
+            "roster": [
+              {
+                "name": "Capt. Stephen Betts",
+                "role": "Connecticut company from Scammell’s corps"
+              },
+              {
+                "name": "Capt. Ebenezer Williams",
+                "role": "Massachusetts company from Scammell’s corps"
+              }
+            ]
           },
           {
             "id": "wrk",
@@ -487,7 +559,7 @@
             "name": "No. 9 · Inland post",
             "short": "No. 9",
             "kind": "Mixed detachment",
-            "note": "British and German troops defended the larger redoubt. Washington and Marshall give about 120 under a lieutenant colonel. The defenders are grouped because neither account establishes the company stations.",
+            "note": "Deux-Ponts gives MacPherson on information from British officers. Johnston calls him McPherson. Washington gives the rank and about 120 men. The handbook estimates 125.",
             "people": 125,
             "estimate": true,
             "at": [
@@ -496,7 +568,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Redoubt 9"
+            "location": "Redoubt 9",
+            "commanders": [
+              "Lt. Col. McPherson"
+            ]
           },
           {
             "id": "cam",
@@ -506,7 +581,7 @@
             "commanders": [
               "Campbell"
             ],
-            "note": "Major Campbell commanded at No. 10. Hamilton names British and German troops. Washington estimated 45 men. Marshall distinguished the privates from the officers. Surviving accounts give different numbers of prisoners.",
+            "note": "Washington gives about 45 under Major Campbell. Marshall separates officers and privates. Johnston and Hatch give about 70. Fitzpatrick’s note identifies both James and Patrick Campbell as majors of the 71st at Yorktown.",
             "people": 70,
             "estimate": true,
             "at": [
@@ -534,7 +609,945 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          10,
+          11
+        ]
+      },
+      "summary": "The Nafziger tables give parent formations. Hamilton’s report in the NPS collection identifies the American detachments. Deux-Ponts lists the French supports separately from the battalion he led. Johnston gives 400 men for each assault. The 800 excludes reserves and working parties. The displayed 195 defenders combines two estimates from Hatch. Washington’s diary implies about 165. Neither total is a muster. The diary’s editor identifies two possible Major Campbells.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "sides": [
+        {
+          "name": "French and American",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lafayette",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "the Baron de Vioménil",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                10,
+                11,
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "people": {
+            "value": 800,
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              12,
+              13
+            ]
+          }
+        },
+        {
+          "name": "British garrisons · Cornwallis’s outer posts",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "people": {
+            "value": 195,
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              13,
+              14
+            ]
+          }
+        }
+      ],
+      "units": {
+        "via": {
+          "name": "Vioménil · French direction",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "the Baron de Vioménil",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        "deu": {
+          "name": "Deux-Ponts · Redoubt 9 party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "de Deux-Ponts",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Royal Deux-Ponts",
+              "role": "German-speaking regiment in French service",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Gâtinais",
+              "role": "French troops from Saint-Simon’s division",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Georg Daniel Flohr",
+              "role": "Private, Royal Deux-Ponts",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Wilhelm von Schwerin",
+              "role": "Royal Deux-Ponts, grenadier company",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Bourbonnais and Agenois",
+              "role": "Chasseurs in support · outside assault total",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "2nd Battalion, Gâtinais",
+              "role": "Reserve under the Comte de Rostaing · outside assault total",
+              "rating": "documented",
+              "sources": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "est": {
+          "name": "L’Estrade · Second in command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Baron de L’Estrade",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "laf": {
+          "name": "Lafayette · Light Division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lafayette",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Muhlenberg and Hazen",
+              "role": "Remainder of the Light Division in reserve",
+              "rating": "documented",
+              "sources": [
+                10,
+                13
+              ]
+            },
+            {
+              "name": "Anthony Wayne",
+              "role": "Two Pennsylvania battalions behind the reserve",
+              "rating": "documented",
+              "sources": [
+                10,
+                13
+              ]
+            }
+          ]
+        },
+        "ham": {
+          "name": "Hamilton · Redoubt 10 party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Hamilton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                13,
+                15
+              ]
+            }
+          ]
+        },
+        "man": {
+          "name": "Mansfield · Advance guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              13,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Mansfield",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                13,
+                16
+              ]
+            }
+          ],
+          "people": {
+            "value": 20,
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          }
+        },
+        "gil": {
+          "name": "Gilliland · Sappers and miners",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              13,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Gilliland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                11,
+                13,
+                16
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. David Kirkpatrick",
+              "role": "Wounded on 14 October",
+              "rating": "corroborated",
+              "sources": [
+                13,
+                16
+              ]
+            }
+          ]
+        },
+        "gim": {
+          "name": "Gimat · Leading battalion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              9,
+              10,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              9,
+              10,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Joseph de Gimat",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                9,
+                10,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Stephen Olney",
+              "role": "First platoon, Rhode Island",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                13
+              ]
+            },
+            {
+              "name": "James Morris",
+              "role": "Connecticut company · battalion uncertain",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "fis": {
+          "name": "Fish · Hamilton’s battalion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholas Fish",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                13
+              ]
+            }
+          ]
+        },
+        "lau": {
+          "name": "Laurens · Left column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Laurens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                13,
+                15
+              ]
+            }
+          ],
+          "people": {
+            "value": 80,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Capt. Stephen Betts",
+              "role": "Connecticut company from Scammell’s corps",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            },
+            {
+              "name": "Capt. Ebenezer Williams",
+              "role": "Massachusetts company from Scammell’s corps",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            }
+          ]
+        },
+        "wrk": {
+          "name": "Working parties · Overnight relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              13,
+              14
+            ]
+          }
+        },
+        "nin": {
+          "name": "No. 9 · Inland post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lt. Col. McPherson",
+              "rating": "documented",
+              "sources": [
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "people": {
+            "value": 125,
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              5,
+              13,
+              14
+            ]
+          }
+        },
+        "cam": {
+          "name": "Campbell · River post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Campbell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                13,
+                14
+              ]
+            }
+          ],
+          "people": {
+            "value": 70,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              13,
+              14
+            ]
+          }
+        },
+        "main": {
+          "name": "Yorktown · Inner line",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              10,
+              11,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              10,
+              11,
+              13,
+              14
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

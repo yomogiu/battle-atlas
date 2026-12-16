@@ -5,13 +5,13 @@
   "campaign": "American Revolution",
   "start": "1781-05-28",
   "theater": "Atlantic",
-  "date": "Late May 1781",
+  "date": "28 May 1781",
   "place": "North Atlantic, on the passage to Boston",
   "overview": [
     "After carrying John Laurens to France to seek aid, John Barry was bringing Alliance home. He had sent some of his sailors away with captured ships. A storm had damaged his own ship and injured men aboard her. Many of the people on board were already prisoners.",
     "Two smaller Royal Navy vessels appeared in a calm. In a few hours one captain would be wounded, a second killed and the third asked to hand over both his ship and his crew. The fate of the prisoners would soon take the two captured vessels in different directions."
   ],
-  "review": "Use 28 May for sorting after Griffin and the Atalanta article. Compare 27 May in Trepassey and 29 May in Barry. Confirm Hoysted Hacker’s post, the spelling Smyth or Smith, who took over the brig and whether the cartel went to Halifax or St. John’s. Check the date and ships in the recapture of Atalanta. Abbot counts 21 wounded Americans and Griffin 24. Earlier crew totals predate sickness and prize detachments.",
+  "review": "Smith distinguishes sighting on 27 May from combat on 28 May. Beatson and Schomberg agree on the latter date and King’s succession. Confirm Hacker’s post, the ships involved in recapture and the American strength. Abbot, Smith and Griffin put American wounded at 21, 22 and 24 respectively.",
   "accuracy": "The precise position is uncertain. The final tracks separate the three voyages and end well before land. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -53,6 +53,21 @@
       "Wikipedia · Sampson Edwards",
       "https://en.wikipedia.org/wiki/Sampson_Edwards",
       "Post-captain from October 1781. The identification aboard Atalanta comes from Griffin."
+    ],
+    [
+      "Charles R. Smith · Marines in the Revolution, U.S. Marine Corps History and Museums Division",
+      "https://archive.org/details/marinesinrevolut00wash",
+      "Pages 259–260. Kessler’s account, the opposing crews, Marine and naval officers, Welch’s orders and the cartel’s destination."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. II",
+      "https://archive.org/details/10281675bsb",
+      "Page 59. British commanders, both crew totals, 28 May and Lieutenant King’s succession."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 308–309. Lieutenant King’s command, Samuel Arden, both crew totals, Philip Windsor and the competing list of ships at the recapture."
     ]
   ],
   "view": [
@@ -133,11 +148,23 @@
             "roster": [
               {
                 "name": "Hoysted Hacker",
-                "role": "Lieutenant identified as Hoystead Hacker in the ship history, post under review"
+                "role": "Possible temporary command · office and presence uncertain"
               },
               {
                 "name": "John Kessler",
-                "role": "Shipboard witness quoted by Griffin"
+                "role": "Midshipman and shipboard witness"
+              },
+              {
+                "name": "Samuel Pritchard",
+                "role": "Marine lieutenant"
+              },
+              {
+                "name": "James Warren",
+                "role": "Lieutenant"
+              },
+              {
+                "name": "David Brewer",
+                "role": "Marine sergeant"
               }
             ]
           },
@@ -146,18 +173,24 @@
             "name": "Atalanta · Prize crew",
             "short": "Atalanta",
             "kind": "Captured British vessel",
-            "note": "An American crew tried to bring her to Boston. She was recaptured en route, with Charlestown named in the Alliance history and Vulture also credited in Griffin.",
+            "note": "Welch was ordered to take Atalanta to Boston. Beatson credits Assurance, Charlestown and Amphitrite with recapturing her. Griffin also mentions Vulture.",
             "icon": "ship",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Lt. Hezekiah Welch"
+            ]
           },
           {
             "id": "tre2",
             "name": "Trepassey · Prisoner exchange",
             "short": "Trepassey",
             "kind": "Cartel under a British master",
-            "note": "A ship assigned to carry prisoners for exchange. The brig’s history names Phillip Windsor as master. Her passengers included people taken before this encounter.",
+            "note": "Beatson names the master, Philip Windsor, and gives Halifax as the destination, as does the Marine Corps history. The brig also carried earlier prisoners.",
             "icon": "ship",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Philip Windsor"
+            ]
           }
         ]
       },
@@ -180,7 +213,14 @@
               -16
             ],
             "icon": "ship",
-            "location": "Northeast of First sighting"
+            "location": "Northeast of First sighting",
+            "roster": [
+              {
+                "name": "Lt. Samuel Arden",
+                "role": "Lieutenant of Atalanta"
+              }
+            ],
+            "people": 125
           },
           {
             "id": "tre",
@@ -200,17 +240,409 @@
             "roster": [
               {
                 "name": "Lt. King",
-                "role": "Surviving officer summoned by Barry, command succession uncertain"
+                "role": "Took command after the captain’s death"
               },
               {
-                "name": "Phillip Windsor",
-                "role": "Master, associated with the voyage to exchange prisoners"
+                "name": "Philip Windsor",
+                "role": "Master · directed the cartel to Halifax"
               }
-            ]
+            ],
+            "people": 80
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The Marine Corps history distinguishes the sighting on 27 May from the action on 28 May. Beatson, Schomberg and that history agree on crews of 125 and 80. King succeeded Smith or Smyth. Windsor took the cartel to Halifax, Welch the prize toward Boston. British estimates of 250 or 300 aboard Alliance do not establish Barry’s effective strength. The Newfoundland station list does not supply a crew return for the action.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Continental Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Barry",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                9,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          }
+        },
+        {
+          "name": "Royal Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              9,
+              10,
+              11
+            ]
+          },
+          "vessels": {
+            "value": 2,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              9,
+              10,
+              11
+            ]
+          }
+        }
+      ],
+      "units": {
+        "all": {
+          "name": "Alliance · Capt. John Barry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Barry",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                9,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Hoysted Hacker",
+              "role": "Possible temporary command · office and presence uncertain",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "John Kessler",
+              "role": "Midshipman and shipboard witness",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Samuel Pritchard",
+              "role": "Marine lieutenant",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "James Warren",
+              "role": "Lieutenant",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "David Brewer",
+              "role": "Marine sergeant",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "ata2": {
+          "name": "Atalanta · Prize crew",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lt. Hezekiah Welch",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "tre2": {
+          "name": "Trepassey · Prisoner exchange",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philip Windsor",
+              "rating": "documented",
+              "sources": [
+                6,
+                11
+              ]
+            }
+          ]
+        },
+        "ata": {
+          "name": "Atalanta · Sampson Edwards",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sampson Edwards",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 125,
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10,
+              11
+            ]
+          },
+          "roster": [
+            {
+              "name": "Lt. Samuel Arden",
+              "role": "Lieutenant of Atalanta",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "tre": {
+          "name": "Trepassey · James Smyth",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Smyth",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 80,
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10,
+              11
+            ]
+          },
+          "roster": [
+            {
+              "name": "Lt. King",
+              "role": "Took command after the captain’s death",
+              "rating": "documented",
+              "sources": [
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Philip Windsor",
+              "role": "Master · directed the cartel to Halifax",
+              "rating": "documented",
+              "sources": [
+                6,
+                11
+              ]
+            }
+          ],
+          "note": "British histories give Smith. The ship history gives Smyth. Beatson and Schomberg agree that King took over."
+        }
+      }
+    }
   },
   "scenes": [
     {

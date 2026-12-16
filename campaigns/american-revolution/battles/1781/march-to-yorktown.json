@@ -11,7 +11,7 @@
     "On 14 August, George Washington learned where Admiral de Grasse would bring the French fleet. The admiral had chosen the Chesapeake and could stay only until mid-October. Washington and Rochambeau had been preparing to attack New York. They now had a few weeks to bring two armies to Virginia before Cornwallis could be reinforced or evacuated.",
     "Rochambeau’s regiments had marched from Rhode Island in June and joined Washington on the Hudson in July. Another French force remained at Newport. It was Admiral de Barras who would sail from there in August with the heavy siege train."
   ],
-  "review": "Compare the departure from Newport in Wikipedia’s siege narrative with its route article and the NPS itinerary. Use 18 August for the first French column and the 19th for the infantry. Distinguish Marshall’s orders at Dobbs Ferry from the main crossing at King’s Ferry. Reconcile the successive totals at Philipsburg, Trenton and Head of Elk before assigning any more troops to individual transports.",
+  "review": "Deux-Ponts and Blanchard date the departure of the main French body to 19 August, after the first column. Washington distinguishes Hazen’s crossing at Dobbs Ferry from King’s Ferry. His diary places departure for the naval conference on 17 September and arrival aboard on the 18th. Successive head counts include different detachments.",
   "accuracy": "This route diagram expands the Chesapeake. HQ follows the commanders overland. Embarked units appear under their transports until landing. Only selected groups reappear at Williamsburg. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -48,6 +48,41 @@
       "Wikipedia · Yorktown campaign",
       "https://en.wikipedia.org/wiki/Yorktown_campaign",
       "The naval movements from Newport, New York and the West Indies developed separately from the march."
+    ],
+    [
+      "George F. Nafziger · 781XAA · Rochambeau's Army, 1781",
+      "https://web.archive.org/web/20161224022148id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781XAA.pdf",
+      "Rochambeau’s officers, four infantry regiments and Lauzun, and troops from the West Indies. An army list without a march sequence."
+    ],
+    [
+      "John C. Fitzpatrick, ed. · The Diaries of George Washington, vol. II (1925)",
+      "https://archive.org/details/diariesofgeorgew02wash",
+      "Washington’s diary, 19 August and the move through New Jersey, then 17–25 September. Both ferries, Scammell, Lamb, the conference party, Choisy and Barras."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 23",
+      "https://archive.org/details/writingsofgeorge23wash",
+      "Orders to Heath and the Jersey troops, 28 August instructions to Lincoln, then those to Hazen in September. Check the conditional arrival of the second New York regiment."
+    ],
+    [
+      "William de Deux-Ponts · My Campaigns in America, 1780–1781 (1868)",
+      "https://archive.org/details/mycampaignsiname00deux",
+      "Pages 121–132. Two rear-guard battalions and their commanders, Lauzun, King’s Ferry and the 15 vessels at Annapolis."
+    ],
+    [
+      "Henry P. Johnston · The Yorktown Campaign and the Surrender of Cornwallis (1881)",
+      "https://archive.org/details/yorktowncampaign0000henr",
+      "Pages 87–88 and the concentration in Virginia, including the French roster and note on the three regiments brought by Saint-Simon."
+    ],
+    [
+      "Claude Blanchard · The Journal of Claude Blanchard, Commissary of the French Auxiliary Army (1876)",
+      "https://archive.org/details/journalofclaudeb00blanch",
+      "Entries for 19 August and the journey from Head of Elk in September, grenadiers and chasseurs by water, Barras and Chastellux."
+    ],
+    [
+      "George F. Nafziger · 781IBE · Yorktown Campaign, 29 September - 19 October 1781",
+      "https://web.archive.org/web/20161223081228id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781IBE.pdf",
+      "September siege roster. Check the two brigades and distinguish Touraine, listed independently, from the other arrivals."
     ]
   ],
   "view": [
@@ -363,7 +398,7 @@
             "commanders": [
               "George Washington"
             ],
-            "note": "General George Washington commanded the combined movement. The headquarters marker follows the commanders ahead of the main body from Maryland. Chastellux accompanied them.",
+            "note": "Washington and Rochambeau rode ahead of the troops with Chastellux. Washington records setting out for the meeting on 17 September with Knox and Duportail also present, reaching Ville de Paris the next day.",
             "at": [
               45,
               -25
@@ -386,11 +421,11 @@
               },
               {
                 "name": "Henry Knox",
-                "role": "Artillery, at the 17 September conference"
+                "role": "Artillery · aboard Ville de Paris on 18 September"
               },
               {
                 "name": "Louis Duportail",
-                "role": "Engineers, at the 17 September conference"
+                "role": "Engineers · aboard Ville de Paris on 18 September"
               }
             ]
           },
@@ -409,7 +444,33 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of King’s Ferry"
+            "location": "Northwest of King’s Ferry",
+            "roster": [
+              {
+                "name": "Massachusetts line",
+                "role": "Ten regiments retained"
+              },
+              {
+                "name": "Connecticut line",
+                "role": "Five regiments retained"
+              },
+              {
+                "name": "New Hampshire line",
+                "role": "Two regiments retained"
+              },
+              {
+                "name": "Crane’s 3rd Artillery",
+                "role": "Highlands defence"
+              },
+              {
+                "name": "Sheldon’s Dragoons",
+                "role": "Highlands defence"
+              },
+              {
+                "name": "Militia parties",
+                "role": "Strength unspecified"
+              }
+            ]
           },
           {
             "id": "haz",
@@ -441,7 +502,11 @@
                 ]
               }
             ],
-            "location": "Southeast of King’s Ferry"
+            "location": "Southeast of King’s Ferry",
+            "commanders": [
+              "Moses Hazen"
+            ],
+            "commandNote": "Hazen led his Canadian regiment. Washington ordered it to join the Jersey troops. The combined marker follows the detachment."
           },
           {
             "id": "con",
@@ -467,7 +532,7 @@
               },
               {
                 "name": "Light Infantry Regiment",
-                "role": "Northern column"
+                "role": "Col. Scammell · northern column"
               },
               {
                 "name": "Artificer Regiment",
@@ -475,13 +540,17 @@
               },
               {
                 "name": "Corps of Sappers and Miners",
-                "role": "Northern column"
+                "role": "With stores and baggage in Washington’s orders"
               },
               {
                 "name": "Commander in chief’s guard",
                 "role": "Northern column"
               }
-            ]
+            ],
+            "commanders": [
+              "Benjamin Lincoln"
+            ],
+            "commandNote": "Washington addressed the 28 August marching instructions to Lincoln."
           },
           {
             "id": "lamb",
@@ -498,7 +567,17 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of King’s Ferry"
+            "location": "East of King’s Ferry",
+            "roster": [
+              {
+                "name": "2nd Continental Artillery",
+                "role": "Lamb’s regiment"
+              },
+              {
+                "name": "Lt. Col. Stevens",
+                "role": "Embarkation arrangements with Lamb"
+              }
+            ]
           },
           {
             "id": "roc",
@@ -536,6 +615,18 @@
               {
                 "name": "Lauzun’s Legion",
                 "role": "French contingent"
+              },
+              {
+                "name": "Vicomte de Vioménil",
+                "role": "Rear guard on departure · distinct from the baron"
+              },
+              {
+                "name": "William de Deux-Ponts",
+                "role": "Bourbonnais brigade grenadiers and chasseurs"
+              },
+              {
+                "name": "Chevalier de la Valette",
+                "role": "Soissonnais brigade grenadiers and chasseurs"
               }
             ]
           },
@@ -558,7 +649,7 @@
             "name": "2nd New York · At Trenton",
             "short": "2nd New York",
             "kind": "Continental infantry",
-            "note": "About 400 officers and men of the 2nd New York caught up at Trenton on 2 September. They later helped shift stores from the Christiana to the Head of Elk.",
+            "note": "The NPS itinerary gives about 400 at Trenton on 2 September and some 420 at Christiana, including the men who moved the boats. Washington’s earlier orders allowed for a late junction.",
             "rows": 3,
             "columns": 4
           },
@@ -608,7 +699,13 @@
               "de Barras"
             ],
             "note": "The Comte de Barras left Newport on 25 August with the siege train. His arrival in the Chesapeake while de Grasse and Graves were at sea made a formal siege possible. Choisy came with the convoy.",
-            "icon": "ship"
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "Gen. Choisy",
+                "role": "600 French troops from Rhode Island in Washington’s diary"
+              }
+            ]
           },
           {
             "id": "gra",
@@ -644,8 +741,38 @@
             "name": "Annapolis · French transports",
             "short": "Annapolis",
             "kind": "Detachment from the fleet",
-            "note": "Fifteen vessels from de Grasse took the main French body aboard at Annapolis. Several passed the smaller craft that had left Head of Elk earlier.",
-            "icon": "ship"
+            "note": "Deux-Ponts lists six named ships and nine transports. He travelled on Diligente. Iris and Richmond had just changed hands. The fifteen vessels are separate from the small craft out of Head of Elk.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "Romulus",
+                "role": "Annapolis convoy"
+              },
+              {
+                "name": "Gentille",
+                "role": "Annapolis convoy"
+              },
+              {
+                "name": "Diligente",
+                "role": "Annapolis convoy"
+              },
+              {
+                "name": "Aigrette",
+                "role": "Annapolis convoy"
+              },
+              {
+                "name": "Iris",
+                "role": "Annapolis convoy"
+              },
+              {
+                "name": "Richmond",
+                "role": "Annapolis convoy"
+              },
+              {
+                "name": "Nine transports",
+                "role": "Other vessels in the fifteen"
+              }
+            ]
           }
         ]
       },
@@ -704,7 +831,1200 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8,
+          14
+        ]
+      },
+      "summary": "Nafziger’s lists combine forces gathered at different times. Johnston distinguishes Saint-Simon’s three regiments from the northern column. Washington records Scammell, Hazen, Lamb and both York regiments in the plan, then the actual columns. The 2,100 selected at Philipsburg include the advance and support troops. The 2nd New York joined later. Deux-Ponts records six named ships and nine transports at Annapolis.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "American and French",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                9,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "de Rochambeau",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+              ]
+            },
+            {
+              "name": "de Grasse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                9,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sir Henry Clinton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9,
+                12
+              ]
+            },
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "wash": {
+          "name": "Washington · Allied headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "George Washington",
+              "role": "Continental commander in chief",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                9,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Comte de Rochambeau",
+              "role": "French commander",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Chevalier de Chastellux",
+              "role": "French general",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                9,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Henry Knox",
+              "role": "Artillery · aboard Ville de Paris on 18 September",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Louis Duportail",
+              "role": "Engineers · aboard Ville de Paris on 18 September",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "heath": {
+          "name": "Heath · Hudson Highlands",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Heath",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                10,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Massachusetts line",
+              "role": "Ten regiments retained",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Connecticut line",
+              "role": "Five regiments retained",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "New Hampshire line",
+              "role": "Two regiments retained",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Crane’s 3rd Artillery",
+              "role": "Highlands defence",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Sheldon’s Dragoons",
+              "role": "Highlands defence",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Militia parties",
+              "role": "Strength unspecified",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ]
+        },
+        "haz": {
+          "name": "Hazen · Jersey and Canadian regiments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              9,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              9,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Moses Hazen",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Hazen’s Canadians",
+              "role": "Moses Hazen",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                9,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "New Jersey line",
+              "role": "Advance detachment",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                9,
+                10,
+                12
+              ]
+            }
+          ]
+        },
+        "con": {
+          "name": "Continentals · Northern column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              9,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              9,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Lincoln",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st New York",
+              "role": "Northern column",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Rhode Island Regiment",
+              "role": "Northern column",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Light Infantry Regiment",
+              "role": "Col. Scammell · northern column",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Artificer Regiment",
+              "role": "Northern column",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Corps of Sappers and Miners",
+              "role": "With stores and baggage in Washington’s orders",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Commander in chief’s guard",
+              "role": "Northern column",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "lamb": {
+          "name": "Lamb · Continental train",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Lamb",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Continental Artillery",
+              "role": "Lamb’s regiment",
+              "rating": "documented",
+              "sources": [
+                4,
+                9,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Lt. Col. Stevens",
+              "role": "Embarkation arrangements with Lamb",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "roc": {
+          "name": "Rochambeau · French infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "de Rochambeau",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                8,
+                9,
+                11,
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Bourbonnais",
+              "role": "French contingent",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                11,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Royal Deux-Ponts",
+              "role": "French contingent",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                11,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Soissonnais",
+              "role": "French contingent",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                11,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Saintonge",
+              "role": "French contingent",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                11,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Lauzun’s Legion",
+              "role": "French contingent",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                11,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Vicomte de Vioménil",
+              "role": "Rear guard on departure · distinct from the baron",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "William de Deux-Ponts",
+              "role": "Bourbonnais brigade grenadiers and chasseurs",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Chevalier de la Valette",
+              "role": "Soissonnais brigade grenadiers and chasseurs",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "tre": {
+          "name": "French train · First column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "note": "Two journals give the main departure on the 19th. The 18th for the separate column follows the NPS itinerary."
+        },
+        "ny": {
+          "name": "2nd New York · At Trenton",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "note": "The diary names both New York regiments in the plan. The timing at Trenton follows the NPS itinerary."
+        },
+        "laf": {
+          "name": "Lafayette · Virginia force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          }
+        },
+        "sai": {
+          "name": "Saint-Simon · West Indian contingent",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              12
+            ]
+          },
+          "roster": [
+            {
+              "name": "Agenois",
+              "role": "French contingent",
+              "rating": "documented",
+              "sources": [
+                8,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Gâtinais",
+              "role": "French contingent",
+              "rating": "documented",
+              "sources": [
+                8,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Touraine",
+              "role": "French contingent",
+              "rating": "documented",
+              "sources": [
+                8,
+                12,
+                14
+              ]
+            }
+          ]
+        },
+        "bar": {
+          "name": "Barras · Newport convoy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "de Barras",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Gen. Choisy",
+              "role": "600 French troops from Rhode Island in Washington’s diary",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "gra": {
+          "name": "De Grasse · West Indian fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "de Grasse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                8,
+                9,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "elk": {
+          "name": "Elk flotilla · Mixed transports",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              11,
+              13
+            ]
+          },
+          "roster": [
+            {
+              "name": "Glasgow",
+              "role": "James Thacher and fellow passengers",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Nancy",
+              "role": "Lamb’s equipment, delayed",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ann": {
+          "name": "Annapolis · French transports",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              9,
+              11
+            ]
+          },
+          "roster": [
+            {
+              "name": "Romulus",
+              "role": "Annapolis convoy",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Gentille",
+              "role": "Annapolis convoy",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Diligente",
+              "role": "Annapolis convoy",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Aigrette",
+              "role": "Annapolis convoy",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Iris",
+              "role": "Annapolis convoy",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Richmond",
+              "role": "Annapolis convoy",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Nine transports",
+              "role": "Other vessels in the fifteen",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "cli": {
+          "name": "Clinton · New York",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sir Henry Clinton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9,
+                12
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Cornwallis · Yorktown",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9,
+                12
+              ]
+            }
+          ]
+        },
+        "gvs": {
+          "name": "Graves · Fleet from New York",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Graves",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

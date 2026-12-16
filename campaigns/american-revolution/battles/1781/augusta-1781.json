@@ -11,7 +11,7 @@
     "Following the September raid, Thomas Brown fortified the site of St. Paul’s Church as Fort Cornwallis. Fort Grierson stood farther west near a ravine. Georgia militia were again outside Augusta by April. Elijah Clarke returned as Andrew Pickens watched for relief from Ninety Six.",
     "Henry Lee joined them after taking Fort Granby and the stores at Silver Bluff on 21 May. This time Brown could expect little help from Ninety Six. Greene was investing that post at the same time."
   ],
-  "review": "Use 5 June for the capitulation, following Cashin and Marshall. Wikipedia’s heading extends the siege through 6 June. Verify the reported totals of 1,600 and 630, including the treatment of Black laborers and the outlying posts. Wikipedia’s unsourced account of all Grierson’s men being executed conflicts with Lossing’s description of escapees and prisoners. Grierson was killed after capture.",
+  "review": "Cashin, Marshall and McCall put the surrender on June 5. McCall records 334 prisoners at the principal post and reports prisoners at Grierson’s fort as well. The published totals of 1,600 and 630 do not come with comparable returns. The estimate of 200 Black workers remains unconfirmed.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,26 @@
       "New Georgia Encyclopedia · Thomas Brown",
       "https://www.georgiaencyclopedia.org/articles/history-archaeology/thomas-brown-1750-1825/",
       "Checks the church site, the Rangers, Indigenous allies and the escort to Savannah."
+    ],
+    [
+      "George F. Nafziger · 781FAC · Siege of Ninety Six, 22 May - 19 June 1781",
+      "https://web.archive.org/web/20161224021958id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781FAC.pdf",
+      "Pickens and Lee listed with Greene at the subsequent stage of the overlapping siege of Ninety Six. No dated strength at Augusta."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, II",
+      "https://archive.org/details/memoirsofwarin02leeh",
+      "Pages 90–95 and capitulation articles. Eggleston, junction with Pickens and Clarke, both forts, Eaton’s battalion, Finley and surrender to Rudolph."
+    ],
+    [
+      "Hugh McCall · The History of Georgia, vol. II",
+      "https://archive.org/details/historyofgeorgia02mcca",
+      "Pages 370–383, Williamson’s earlier investment, names of the Legion company commanders, Jackson and Eaton, and 334 prisoners including wounded at surrender. See also the earlier account of Clarke’s illness."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Pinketham Eaton, earlier line service, later militia association and death at Fort Grierson. The American reports style him major."
     ]
   ],
   "view": [
@@ -296,7 +316,7 @@
         "label": "Patriot forces",
         "commanders": [
           "Andrew Pickens",
-          "Clarke",
+          "Elijah Clarke",
           "Henry Lee"
         ],
         "units": [
@@ -323,9 +343,9 @@
             "short": "Clarke",
             "kind": "Georgia militia",
             "commanders": [
-              "Clarke"
+              "Elijah Clarke"
             ],
-            "note": "Elijah Clarke returned in May after illness. Militia companies were already outside the town. The article names Micajah Williamson in April. Lossing calls the acting commander Williams.",
+            "note": "McCall identifies Lieutenant Colonel Micajah Williamson in charge of Georgia troops during Elijah Clarke’s illness. Lossing gives Williams. Clarke was back with Pickens and Lee for the May investment.",
             "at": [
               -48,
               18
@@ -343,7 +363,7 @@
               },
               {
                 "name": "April camp",
-                "role": "Williamson, name to check",
+                "role": "Micajah Williamson · acting command",
                 "offset": [
                   2.1,
                   0
@@ -371,13 +391,13 @@
           },
           {
             "id": "eat",
-            "name": "Eaton · Continental detachment",
+            "name": "Eaton · North Carolina detachment",
             "short": "Eaton",
-            "kind": "Continental infantry",
+            "kind": "North Carolina troops",
             "commanders": [
-              "Eaton"
+              "Pinketham Eaton"
             ],
-            "note": "Major Eaton’s men joined Jackson near the river. Lossing records Eaton’s death in the advance on Fort Grierson.",
+            "note": "Lee calls Eaton’s men North Carolina levies. McCall calls them militia. Heitman records prior Continental service and identifies Pinketham Eaton as killed at Fort Grierson.",
             "at": [
               -16,
               25
@@ -401,7 +421,21 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Savannah road"
+            "location": "Southeast of Savannah road",
+            "roster": [
+              {
+                "name": "Capt. Carnes",
+                "role": "Legion infantry company · McCall’s list"
+              },
+              {
+                "name": "Capt. Rudolph",
+                "role": "Legion infantry company · McCall’s list"
+              },
+              {
+                "name": "Capt. Handy",
+                "role": "Legion infantry company · McCall’s list"
+              }
+            ]
           },
           {
             "id": "egg",
@@ -473,7 +507,7 @@
             "commanders": [
               "Thomas Brown"
             ],
-            "note": "Lieutenant Colonel Thomas Brown held Fort Cornwallis. A figure of about three hundred Loyalist soldiers appears in the article for the principal fort. It does not cover the whole area.",
+            "note": "Brown held Fort Cornwallis with his Rangers and other defenders. McCall reports 334 prisoners including wounded at the surrender. This does not count the whole force in the area at the beginning.",
             "at": [
               23,
               3
@@ -496,7 +530,7 @@
             "commanders": [
               "Grierson"
             ],
-            "note": "Colonel Grierson’s garrison is estimated at about eighty. Prisoner testimony and casualty lists would be needed to settle how many men reached the larger fort.",
+            "note": "Colonel Grierson commanded the outlying militia post. McCall reports 30 killed and 45 wounded and taken. He also reports Grierson killed after surrender. The fate of the entire garrison cannot be reduced to one account.",
             "at": [
               -23,
               -1
@@ -530,7 +564,557 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "McCall names Micajah Williamson as acting commander during Clarke’s illness. Lee and McCall identify Eaton and the two militia commands. Cashin and McCall give June 5 for Brown’s surrender. McCall records 334 prisoners including wounded there, and gives a separate account of prisoners at Grierson. This conflicts with the claim that all at the earlier post were killed. Nafziger’s Ninety Six table cannot be used to count Pickens and Lee at both places on the same day.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Patriot forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Elijah Clarke",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Thomas Brown’s Augusta command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Brown",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "pic": {
+          "name": "Pickens · Carolina militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "cla": {
+          "name": "Clarke · Georgia militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Elijah Clarke",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Wilkes County men",
+              "role": "Elijah Clarke",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "April camp",
+              "role": "Micajah Williamson · acting command",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        "jac": {
+          "name": "Jackson · Georgia party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Jackson",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "eat": {
+          "name": "Eaton · North Carolina detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pinketham Eaton",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "Heitman gives the first name. The sources differ over the organization and rank of the North Carolina detachment."
+        },
+        "lee": {
+          "name": "Lee · Legion infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Carnes",
+              "role": "Legion infantry company · McCall’s list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Capt. Rudolph",
+              "role": "Legion infantry company · McCall’s list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Capt. Handy",
+              "role": "Legion infantry company · McCall’s list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "egg": {
+          "name": "Eggleston · Legion horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Eggleston",
+              "rating": "documented",
+              "sources": [
+                2,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Mounted party",
+              "role": "Captain O’Neal",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Mounted party",
+              "role": "Captain Armstrong",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "fin": {
+          "name": "Finley · Attached party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Finley",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "bro": {
+          "name": "Brown · King’s Rangers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Brown",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Black laborers at the fort",
+              "role": "About 200 reported in the siege article · Status and numbers need review",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "gri": {
+          "name": "Grierson · Western post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Grierson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "aid": {
+          "name": "Allies · Fort Cornwallis",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "note": "Cashin identifies allies without enumerating each community."
+        },
+        "sal": {
+          "name": "Sorties · Rangers and Loyalists",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "note": "Parties from the fort, included once."
+        }
+      }
+    }
   },
   "scenes": [
     {

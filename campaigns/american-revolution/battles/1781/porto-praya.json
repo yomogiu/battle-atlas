@@ -11,7 +11,7 @@
     "George Johnstone was taking an expedition to seize the Dutch Cape of Good Hope. Pierre André de Suffren had sailed from Brest to protect it before continuing to the Indian Ocean. The squadrons met unexpectedly at a watering place in neutral Portuguese territory.",
     "Follow the fortunes of two namesakes, the French Héros and the British Hero. The encounter left Johnstone in possession of the anchorage but delayed his expedition."
   ],
-  "review": "Mahan gives three quarters of an hour for the central fight, the article ninety minutes. Check where each interval begins and the sequence of the temporary captures. Only the five principal vessels on each side are compared. The merchant markers are examples.",
+  "review": "Nafziger and Schomberg list five principal ships per side at the action. Their earlier sailing list also has Hannibal in Johnstone’s squadron. The French Annibal is a separate ship. Mahan gives three quarters of an hour for the central action, the battle article ninety minutes. The four merchant markers are a sample.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -28,6 +28,41 @@
       "National Army Museum · The Duke of Albany’s Own Highlanders",
       "https://www.nam.ac.uk/explore/72nd-regiment-foot-duke-albanys-own-highlanders",
       "Origins section. Before the later change to the number 72, the regiment served as the 78th and fought as marines at Porto Praya."
+    ],
+    [
+      "George F. Nafziger · 781NDAA · Battle of Porta Praya Bay 16 April 1781",
+      "https://web.archive.org/web/20170210122912id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781NDAA.PDF",
+      "Both principal squadrons and the separate commercial vessels. Lists ten Indiamen and also identifies three company vessels in the preceding section."
+    ],
+    [
+      "George F. Nafziger · 781NCAB · Royal Navy squadron sailing for India and the Cape, 14 March 1781",
+      "https://web.archive.org/web/20170125181321id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781NCAB.PDF",
+      "March 14 sailing list for Johnstone. Includes Hannibal, absent from the April 16 principal group."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. IV",
+      "https://archive.org/details/navalchronologyo04schoiala",
+      "Appendices 201 and 216, sailing and battle lists including captains and merchant losses. Shared source for the Nafziger tables."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "French division table preceding the April 16 episode, pp. 87–88, and successive arrivals in the bay."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "Chapter on Suffren, the April 16 action. Trémigon, Cardaillac, Forbin and du Chilleau and the parts of their ships in the encounter."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Johnstone at Port Praya, the merchant vessels, Captain Hawker’s message concerning Sutton and the return of Hinchinbrook."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. II",
+      "https://archive.org/details/10281675bsb",
+      "Account of the encounter and p. 134, the 1783 ruling on the charges against Captain Evelyn Sutton."
     ]
   ],
   "view": [
@@ -112,13 +147,19 @@
               "Félix d’Hesmivy de Moissac"
             ],
             "commandNote": "Pierre André de Suffren led the division. Félix d’Hesmivy de Moissac was captain of Héros.",
-            "note": "Pierre André de Suffren led the division in Héros. Félix d’Hesmivy de Moissac was her captain.",
+            "note": "Suffren commanded the division aboard Héros. The separate appointment of Moissac as ship captain comes from the battle article. Schomberg and Troude list Suffren.",
             "at": [
               51,
               14
             ],
             "icon": "ship",
-            "location": "Southeast of Eastern point"
+            "location": "Southeast of Eastern point",
+            "roster": [
+              {
+                "name": "Pierre André de Suffren",
+                "role": "Commander of the division"
+              }
+            ]
           },
           {
             "id": "ann",
@@ -134,7 +175,13 @@
               26
             ],
             "icon": "ship",
-            "location": "Southeast of Eastern point"
+            "location": "Southeast of Eastern point",
+            "roster": [
+              {
+                "name": "Morard de Galles",
+                "role": "Officer aboard Annibal"
+              }
+            ]
           },
           {
             "id": "art",
@@ -327,11 +374,643 @@
               }
             ],
             "location": "North of Open sea",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Queen",
+                "role": "Other East Indiaman listed in the bay"
+              },
+              {
+                "name": "Latham",
+                "role": "Other East Indiaman listed in the bay"
+              },
+              {
+                "name": "Hastings",
+                "role": "Other East Indiaman listed in the bay"
+              },
+              {
+                "name": "Valentine",
+                "role": "Other East Indiaman listed in the bay"
+              },
+              {
+                "name": "Asia",
+                "role": "Other East Indiaman listed in the bay"
+              },
+              {
+                "name": "Locke",
+                "role": "Other East Indiaman listed in the bay"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      "summary": "Nafziger’s five principal vessels on each side agree with the engagement lists. His tables derive from Schomberg. The additional British Hannibal on the March list should not be confused with the French Annibal in April. All four merchant markers occur among ten Indiamen, with variant spellings Hinchinbroke and Osterly. The National Army Museum confirms Highland participation but gives no distribution among the ships.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Suffren’s eastbound division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Suffren",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 5,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          }
+        },
+        {
+          "name": "George Johnstone’s expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Johnstone",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 5,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10
+            ]
+          }
+        }
+      ],
+      "units": {
+        "her": {
+          "name": "Héros · Suffren’s flagship",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Félix d’Hesmivy de Moissac",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pierre André de Suffren",
+              "role": "Commander of the division",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "ann": {
+          "name": "Annibal · Achille de Trémigon",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Achille de Trémigon",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Morard de Galles",
+              "role": "Officer aboard Annibal",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "art": {
+          "name": "Artésien · Paul de Cardaillac",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Paul de Cardaillac",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "fol": {
+          "name": "Vengeur and Sphinx · Last ships",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Vengeur",
+              "role": "Charles de Forbin La Barben",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Sphinx",
+              "role": "Charles du Chilleau de La Roche",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "haw": {
+          "name": "Hero · James Hawker",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Hawker",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        "alm": {
+          "name": "Monmouth · James Alms",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Alms",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        "sut": {
+          "name": "Isis · Evelyn Sutton",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Evelyn Sutton",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "joh": {
+          "name": "Johnstone · Romney and Jupiter",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Johnstone",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Romney",
+              "role": "Roddam Home",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Jupiter",
+              "role": "Thomas Pasley",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "78th (Highland) Foot",
+              "role": "Served as marines in the action, distribution by ship uncertain",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "ind": {
+          "name": "East Indiamen · Convoy sample",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "Hinchinbrook",
+              "role": "Merchant ships",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Fortitude",
+              "role": "Merchant ships",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Osterley",
+              "role": "Merchant ships",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Essex",
+              "role": "Merchant ships",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Queen",
+              "role": "Other East Indiaman listed in the bay",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Latham",
+              "role": "Other East Indiaman listed in the bay",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Hastings",
+              "role": "Other East Indiaman listed in the bay",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Valentine",
+              "role": "Other East Indiaman listed in the bay",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Asia",
+              "role": "Other East Indiaman listed in the bay",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Locke",
+              "role": "Other East Indiaman listed in the bay",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ],
+          "note": "This is a selection of the merchant fleet. The additional six are off the map. Schomberg and Nafziger are a single source for the shared list."
+        }
+      }
+    }
   },
   "scenes": [
     {

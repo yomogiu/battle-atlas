@@ -11,7 +11,7 @@
     "Cornwallis reached Petersburg in May after marching from Wilmington. William Phillips had died, and Benedict Arnold soon returned to New York. Outnumbered, the Marquis de Lafayette moved north to meet Anthony Wayne. In the interval Cornwallis sent two detachments west from the Hanover area.",
     "Banastre Tarleton’s mounted column headed for the Virginia assembly in Charlottesville. John Graves Simcoe moved toward the depot at the junction of the Rivanna and the James. The two raids had different outcomes for the people, supplies and forces involved."
   ],
-  "review": "Marshall estimates 500 with Simcoe against 500–600 new levies and some militia. The Yorktown campaign article puts the parties near 300 and 1,000. Wayne’s arrival is given as 800 by Marshall and 1,000 by Hatch. Confirm the designation of Gaskins’s battalion, how much matériel was lost, and the precise route of Jouett’s ride.",
+  "review": "Simcoe describes about 500 from the Rangers and 71st together. Kapp gives Steuben 420 recruits and Lawson 250 militia at the crossing. Cornwallis estimates 800 combined. Wayne’s arrival is given as 800 by Marshall and 1,000 by Hatch. Gaskins’s battalion title and Jouett’s exact route remain uncertain.",
   "accuracy": "The dates include a campaign epilogue. Civil markers show warnings and departures. The river bends, western roads and distances are greatly simplified. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,46 @@
       "Journal of the American Revolution · From Cuckoo to Charlottesville",
       "https://allthingsliberty.com/2013/03/from-cuckoo-to-charlottesville-jack-jouetts-overnight-ride/",
       "Reconstructs the routes and sources for the ride. Checks Tarleton’s mounted men, McLeod, Secretary’s Ford and the capture of seven assembly members."
+    ],
+    [
+      "George F. Nafziger · 781FAY · British forces under Cornwallis, 1 June 1781",
+      "https://web.archive.org/web/20161222175710id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781FAY.pdf",
+      "Headquarters return for 1 June. Lists the Legion, 23rd, Rangers, 71st and Hessian jägers before the detachments."
+    ],
+    [
+      "John Graves Simcoe · Military Journal of the Queen’s Rangers",
+      "https://archive.org/details/simcoesmilitaryj00simc",
+      "Pages 212–223. Ranger effectives, Hutchinson’s 71st, the marching column and the parties led across by Stevenson and Wolsey."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Pages 295–297. Orders, the 180 dragoons and 70 infantry, Champagne, opposition at the ford, seven legislators and Jefferson’s escape."
+    ],
+    [
+      "Friedrich Kapp · Life of Frederick William von Steuben (1859)",
+      "https://archive.org/details/lifefrederick00kapprich",
+      "Gaskins’s recruits, the crossing, the 420 remaining recruits, Lawson’s militia and Davies’s arrival in the Point of Fork narrative."
+    ],
+    [
+      "Lafayette · Memoirs, Correspondence and Manuscripts, 1837",
+      "https://archive.org/details/memoirscorrespon00lafarich",
+      "Additional correspondence, pp. 520–522. The levies, the two detachments and the subsequent arrival of the Pennsylvanians."
+    ],
+    [
+      "Benjamin Franklin Stevens, ed. · The Campaign in Virginia, 1781, vol. II",
+      "https://archive.org/details/campaigninvirgin02stevuoft",
+      "Cornwallis to Clinton from Williamsburg, June. Orders to both columns, prisoners at the assembly and an estimate of Steuben’s men."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Thomas Gaskins, especially the transfer to the 3rd Virginia in 1778. Regiment of record only."
+    ],
+    [
+      "A List of All the Officers of the Army (1781)",
+      "https://archive.org/details/listofallofficer00grea",
+      "23rd Foot, Royal Welsh Fuzileers. Forbes Champagne on the officers’ list."
     ]
   ],
   "view": [
@@ -313,14 +353,28 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of Point of Fork"
+            "location": "Northwest of Point of Fork",
+            "roster": [
+              {
+                "name": "Virginia recruits",
+                "role": "420 at the crossing in Kapp"
+              },
+              {
+                "name": "Gen. Lawson’s militia",
+                "role": "250, including 15 horsemen · south of the river"
+              },
+              {
+                "name": "Col. Davies",
+                "role": "Securing state stores"
+              }
+            ]
           },
           {
             "id": "gas",
             "name": "Gaskins · New levies",
             "short": "Gaskins",
             "kind": "Virginia Continentals",
-            "note": "The arsenal history identifies elements of the 5th Virginia as Gaskins’s battalion. Marshall describes new levies and gives no regimental title.",
+            "note": "Kapp names Gaskins with the recruits in May. Heitman lists Thomas Gaskins in the 3rd Virginia, while the arsenal article identifies the field battalion as the 5th. Its exact composition at the fork is uncertain.",
             "at": [
               -11,
               9
@@ -453,7 +507,7 @@
               },
               {
                 "name": "23rd Foot · 70",
-                "role": "Royal Welsh Fusiliers, mounted",
+                "role": "Capt. Forbes Champagne · mounted infantry",
                 "offset": [
                   2.1,
                   0
@@ -476,13 +530,13 @@
           },
           {
             "id": "sim",
-            "name": "Simcoe · Queen’s Rangers",
+            "name": "Simcoe · Mixed column",
             "short": "Simcoe",
             "kind": "Provincial column",
             "commanders": [
               "John Graves Simcoe"
             ],
-            "note": "Lieutenant Colonel John Graves Simcoe’s force was mostly on foot. After Steuben withdrew, a small party crossed the river to destroy what remained on the south side.",
+            "note": "Simcoe describes about 200 Rangers on foot and 100 mounted, joined by some 200 of the 71st. His smaller parties below are components of the column. Only a few men crossed after Steuben left.",
             "at": [
               45,
               13
@@ -500,18 +554,723 @@
               },
               {
                 "name": "Crossing party",
-                "role": "Detached after Steuben left",
+                "role": "Capt. Stevenson · 20 light infantry, then Cornet Wolsey with four hussars",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "South of Hanover area"
+            "location": "South of Hanover area",
+            "roster": [
+              {
+                "name": "71st Foot",
+                "role": "Capt. Hutchinson · 200 rank and file"
+              },
+              {
+                "name": "Lt. Spencer",
+                "role": "20 hussars in advance"
+              },
+              {
+                "name": "Lt. Beikel",
+                "role": "Hessian riflemen"
+              },
+              {
+                "name": "Capt. Althause",
+                "role": "Attached riflemen"
+              },
+              {
+                "name": "Capt. Shank",
+                "role": "Rangers cavalry"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The June return lists 173 in the Legion and 164 in the 71st. Tarleton gives 180 dragoons and 70 mounted infantry. Simcoe gives 200 rank and file from the 71st alongside about 300 Rangers. Differences in date and counting rules limit comparison. Kapp separates Lawson’s 250 from 420 recruits. Neither the militia’s county nor Gaskins’s field designation is secure.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "Separate commands",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              10,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              10,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lafayette",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Friedrich Wilhelm von Steuben",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Two detached columns",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "laf": {
+          "name": "Lafayette · Field force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lafayette",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "way": {
+          "name": "Wayne · Pennsylvania line",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Wayne",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "cam": {
+          "name": "Campbell · Militia reinforcement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Campbell",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "ste": {
+          "name": "Steuben · Point of Fork",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              8,
+              10,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              8,
+              10,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Wilhelm von Steuben",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                8,
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Virginia recruits",
+              "role": "420 at the crossing in Kapp",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Gen. Lawson’s militia",
+              "role": "250, including 15 horsemen · south of the river",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Col. Davies",
+              "role": "Securing state stores",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "gas": {
+          "name": "Gaskins · New levies",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              10,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3,
+              10,
+              11
+            ]
+          },
+          "note": "Heitman confirms the officer. The arsenal article is the link to the 5th Virginia."
+        },
+        "flu": {
+          "name": "Fluvanna · Local men",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3,
+              10
+            ]
+          }
+        },
+        "jou": {
+          "name": "Jouett · Warning ride",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          }
+        },
+        "jef": {
+          "name": "Jefferson · Monticello",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9
+            ]
+          }
+        },
+        "ass": {
+          "name": "Assembly · Charlottesville",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              11,
+              12
+            ]
+          }
+        },
+        "mil": {
+          "name": "Local militia · Secretary’s Ford",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "note": "Tarleton describes resistance at the ford. The Journal names it and identifies the defenders as militia."
+        },
+        "cor": {
+          "name": "Cornwallis · Main army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "tar": {
+          "name": "Tarleton · Mounted column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "British Legion · 180",
+              "role": "Mounted men",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
+              ]
+            },
+            {
+              "name": "23rd Foot · 70",
+              "role": "Capt. Forbes Champagne · mounted infantry",
+              "rating": "documented",
+              "sources": [
+                6,
+                9,
+                14
+              ]
+            }
+          ]
+        },
+        "mcl": {
+          "name": "McLeod · Monticello party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Kenneth McLeod",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "sim": {
+          "name": "Simcoe · Mixed column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Graves Simcoe",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Queen’s Rangers",
+              "role": "John Graves Simcoe",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                8,
+                9,
+                12
+              ]
+            },
+            {
+              "name": "Crossing party",
+              "role": "Capt. Stevenson · 20 light infantry, then Cornet Wolsey with four hussars",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "71st Foot",
+              "role": "Capt. Hutchinson · 200 rank and file",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Lt. Spencer",
+              "role": "20 hussars in advance",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Lt. Beikel",
+              "role": "Hessian riflemen",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Capt. Althause",
+              "role": "Attached riflemen",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Capt. Shank",
+              "role": "Rangers cavalry",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

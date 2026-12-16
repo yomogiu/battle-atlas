@@ -11,7 +11,7 @@
     "Congress belonged to Philadelphia merchants. Their captain, George Geddis, and his first lieutenant, Richard O’Brien, had returned to the American coast from the Caribbean. Allen McLane, a former Continental Army officer, commanded the Marines aboard the privateer.",
     "Charles Stirling of the Royal Navy was cruising off Charleston to protect British shipping. On 6 September he saw a ship coming toward him. By the time he recognized the size of the stranger, Congress was gaining on Savage."
   ],
-  "review": "Use the Journal’s chronology based on Stirling’s report and the log of Solebay as cited there. Confirm Geddis or Geddes, the reported convoy, strengths and casualty returns. Compare 200 on Congress in the Journal with 215 in the article and 150 in Abbot. The battle article dates recapture to the 12th. The Journal distinguishes sighting on the 12th from recapture on the 13th. The claim that McLane changed de Grasse’s plans is doubtful.",
+  "review": "Beatson names Wightman as master and gives Geddis. Allen uses Geddes. Congress’s complement remains uncertain. The Journal cites Solebay’s log for sighting on 12 September and recapture on the 13th. Claims about McLane changing French plans lack confirmation.",
   "accuracy": "The final tracks lead toward distant ports. The encounter is shown offshore. Exact bearings and the locations of merchant ships are unknown. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -33,6 +33,26 @@
       "Wikipedia · Allan McLane",
       "https://en.wikipedia.org/wiki/Allan_McLane",
       "Command of Marines and an account of his possible role in French planning that the Journal challenges."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 2",
+      "https://archive.org/details/navalhistoryofam02alleuoft",
+      "Pages 566–567. Stirling’s report, Geddes, American losses and Solebay’s recapture."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 305–306. Geddis and 215 aboard Congress, the officers of Savage and the recapture by Solebay."
+    ],
+    [
+      "French Ensor Chadwick, ed. · The Graves Papers (Naval History Society, 1916)",
+      "https://archive.org/details/gravespapersand00chadrich",
+      "The 5 September report on Shrewsbury names Everitt. Graves’s letter of 26 September describes dispatching Solebay to Charleston and mentions Stirling’s loss."
+    ],
+    [
+      "George F. Nafziger · 781NIAB · Battle of Chesapeake 5 September 1781",
+      "https://web.archive.org/web/20170125181415id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781NIAB.PDF",
+      "Solebay off the Chesapeake on 5 September. Context for the subsequent patrol, outside the two ships in the encounter."
     ]
   ],
   "view": [
@@ -110,7 +130,7 @@
             "commanders": [
               "George Geddis"
             ],
-            "note": "Geddis, often spelled Geddes, had earlier commanded Holker. The Journal identifies a crew of 200. The muster on 6 September after the West Indies voyage is uncertain. Reported losses were eleven dead and thirty wounded.",
+            "note": "The Journal gives 200 aboard, Beatson 215 and Abbot 150. Beatson reports eleven deaths on Congress, Allen eight. Geddis and Geddes refer to the same captain.",
             "at": [
               -44,
               -4
@@ -168,12 +188,20 @@
             "location": "East of First encounter",
             "roster": [
               {
-                "name": "Sailing master",
-                "role": "Killed in the first encounter, name to verify"
+                "name": "Mr. Wightman",
+                "role": "Master · killed in the action"
               },
               {
                 "name": "Boatswain",
                 "role": "Reported to have signalled surrender"
+              },
+              {
+                "name": "Lt. Shiels",
+                "role": "Lieutenant commended by Stirling"
+              },
+              {
+                "name": "Mr. Guyam",
+                "role": "Gunner commended by Stirling"
               }
             ]
           },
@@ -182,9 +210,12 @@
             "name": "Solebay · Returning patrol",
             "short": "Solebay",
             "kind": "Royal Navy frigate",
-            "note": "Arrived days after the original action. The Journal cites the captain’s log for the sighting and recapture. The ship took Savage back to British-held Charleston.",
+            "note": "Graves’s papers name Everitt on 5 September and record sending Solebay south. The Journal cites her log for the sighting on the 12th and recovery on the 13th. Continuity of command is probable.",
             "icon": "ship",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Capt. Everitt"
+            ]
           },
           {
             "id": "rec",
@@ -197,7 +228,341 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8
+        ]
+      },
+      "summary": "Nafziger places Solebay with Graves the day before the encounter. Graves confirms sending her toward Charleston. The Journal distinguishes the sighting on the 12th from the recapture on the 13th. Beatson names Wightman, Shiels and Guyam on Savage. He gives 215 for Congress, against the Journal’s 200 and Abbot’s 150. The 30 assigned to the prize lack a separate muster.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Philadelphia privateer",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Geddis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          }
+        },
+        {
+          "name": "Royal Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Stirling",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          }
+        }
+      ],
+      "units": {
+        "con": {
+          "name": "Congress · George Geddis",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Geddis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Richard O’Brien",
+              "role": "First lieutenant",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Allen McLane",
+              "role": "Marine commander, also spelled Allan",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Former Continental soldiers",
+              "role": "Among the Marines aboard according to the Journal",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "prz": {
+          "name": "Savage · American prize crew",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "note": "The reported 30 belong to the privateer’s complement."
+        },
+        "sav": {
+          "name": "Savage · Charles Stirling",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Stirling",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Mr. Wightman",
+              "role": "Master · killed in the action",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Boatswain",
+              "role": "Reported to have signalled surrender",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Lt. Shiels",
+              "role": "Lieutenant commended by Stirling",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Mr. Guyam",
+              "role": "Gunner commended by Stirling",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "sol": {
+          "name": "Solebay · Returning patrol",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Capt. Everitt",
+              "rating": "limited",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "rec": {
+          "name": "Savage · Restored to British control",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
