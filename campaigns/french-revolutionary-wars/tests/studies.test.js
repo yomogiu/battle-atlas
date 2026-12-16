@@ -441,6 +441,29 @@ test('the crossing at Montmélian and downstream delay at Barraux occur on diffe
   assert.deepEqual(unit(a, 'aos').pos.at(-1), a.pack.places['Little St Bernard']);
 });
 
+test('the patrol reaches Nice ahead of Brunet and the two coastal garrisons surrender in order', () => {
+  const b = studies.get('nice-1792');
+  assert.deepEqual(unit(b, 'pat').pos[3], b.pack.places.Nice);
+  assert.deepEqual(unit(b, 'body').pos[3], b.pack.places['Sainte-Hélène']);
+  assert.deepEqual(unit(b, 'body').pos[4], b.pack.places.Nice);
+  assert.deepEqual(unit(b, 'mac').pos[6], b.pack.places['Mont Alban']);
+  assert.deepEqual(unit(b, 'ans').pos[6], b.pack.places.Villefranche);
+  assert(unit(b, 'rest').pos[6][0] < b.pack.places['Lower Var ford'][0]);
+});
+
+test('Braus and Brouis lie on different roads from Sospel and the relief misses Lucéram', () => {
+  const a = studies.get('brouis'), b = studies.get('sospel');
+  const p = b.pack.places;
+  assert.deepEqual(a.pack.places, p);
+  assert(p['Col de Braus'][0] < p.Sospel[0] && p.Sospel[0] < p['Col de Brouis'][0]);
+  assert.deepEqual(unit(a, 'pat').pos[1], p['Col de Brouis']);
+  assert.deepEqual(unit(a, 'pat').pos[2], p['Col du Pérus']);
+  assert.deepEqual(unit(b, 'div').pos[4], p['Lucéram']);
+  assert(distance(unit(b, 'sal').pos[4], p.Moulinet) < 7);
+  assert.deepEqual(unit(b, 'ctr').pos[6], p.Sospel);
+  assert.deepEqual(unit(b, 'br').pos[8], p['L’Escarène']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -494,6 +517,7 @@ const crossings = new Map([
   ['sare', ['Bidasoa crossing']],
   ['san-marcial', ['Upper ford']],
   ['deba', ['First passage', 'Upper ford']],
+  ['nice-1792', ['Lower Var ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
