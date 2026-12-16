@@ -260,6 +260,50 @@ test('the Muga studies keep the pre-reservoir river but change brigade assignmen
   assert(unit(aug, 'po').pos.every((p) => distance(p, places.Darnius) < 4));
 });
 
+test('Bellegarde receives the convoy before surrender and sends prisoners in two directions', () => {
+  const b = studies.get('bellegarde-1794');
+  assert(distance(unit(b, 'cv').pos[1], b.pack.places.Bellegarde) < 7);
+  assert(unit(b, 'si').pos.slice(0, -1).every((p) => p === null));
+  assert(distance(unit(b, 'si').pos.at(-1), b.pack.places['Toward Céret']) < 5);
+  assert(distance(unit(b, 'fo').pos.at(-1), b.pack.places['Toward Perpignan']) < 5);
+});
+
+test('the sentry at Mont-roig covers the western tower before Papin reaches the east', () => {
+  const b = studies.get('mont-roig');
+  const p = b.pack.places;
+  assert(p['Castell de Mont-roig'][0] < p['Eastern summit'][0]);
+  assert(distance(unit(b, 'ta').pos[0], p['Eastern summit']) < 3);
+  assert(distance(unit(b, 'ro').pos[1], p['Castell de Mont-roig']) < 4);
+  assert(unit(b, 'pa').pos[2][0] > unit(b, 'ta').pos[2][0]);
+});
+
+test('Guieu stays at La Fita while Davin reaches Terrades and Beaufort returns', () => {
+  const b = studies.get('magdalena');
+  const f = b.pack.places['La Fita'];
+  assert.deepEqual(b.pack.terrain.rivers, studies.get('san-lorenzo').pack.terrain.rivers);
+  assert.deepEqual(unit(b, 'da').pos[4], b.pack.places['Terrades gorge']);
+  assert(distance(unit(b, 'bf').pos[4], f) > 18);
+  assert(distance(unit(b, 'bf').pos.at(-1), f) < 9);
+  assert(unit(b, 'gu').pos.slice(2).every((p) => distance(p, f) < 10));
+});
+
+test('the Black Mountain change of command precedes Guillot’s transfer and the second attack', () => {
+  const b = studies.get('black-mountain');
+  const p = b.pack.places;
+  const gl = unit(b, 'gl');
+  assert.deepEqual(unit(b, 'dg').pos[0], p['Mont-roig']);
+  assert.equal(unit(b, 'dg').pos[3], null);
+  assert(unit(b, 'by').pos[3]);
+  assert.deepEqual(unit(b, 'pe').pos[5], p['La Jonquera']);
+  assert(distance(gl.pos[4], p['Roc Blanc']) > 45);
+  assert(distance(gl.pos[5], p['Roc Blanc']) < 10);
+  assert.equal(unit(b, 'un').pos[8], null);
+  assert(unit(b, 'au').pos[8][1] < p['Pont de Molins'][1]);
+  assert(unit(b, 'ch').pos[8][1] > p['Pont de Molins'][1]);
+  assert(unit(b, 'au').roster.some((u) => u.name === '9th Drôme' && u.role.includes('Bon')));
+  assert(unit(b, 'ch').roster.some((u) => u.name === '9th Drôme' && u.role.includes('Verdier')));
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -304,6 +348,8 @@ const crossings = new Map([
   ['olette', ['Crossing near Olette']],
   ['montella', ['Valira crossing']],
   ['llobregat', ['Ford sector']],
+  ['black-mountain', ['Boadella passage']],
+  ['el-roure', ['Upper passage', 'River bend', 'Lower passage']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
