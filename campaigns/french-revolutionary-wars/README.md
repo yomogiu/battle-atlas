@@ -615,6 +615,17 @@ In the last scene the basket rises and returns to its tethering point. Its heigh
 
 The [Fleurus battle plate](https://en.wikipedia.org/wiki/File:Map_Fleurus_1794.jpg) helps relate the villages to the front. It includes successive movements on one sheet. The map places Chassart at the old farm on the Mellet–Wagnelée road, using Ferraris. On the French left the order to Duhesme puts his division at Jumet, where Kléber had his headquarters. Witzleben retains the name of the former divisional commander and gives Gosselies as its station.
 
+### Fleurus on 26 June · The western wing
+
+| Study | Reading the movements |
+| --- | --- |
+| [Loss of Trazegnies](battles/1794/trazegnies-fleurus.json) | The Piéton curves north and then back south. Waldeck crossed its upper reach from Chapelle. Beyond Courcelles the same stream separated the withdrawing troops from Kléber. Latour led Waldeck’s infantry. Riesch began between Waldeck and Prince Frederick. His role in the wood remains an inference. |
+| [Wespes and Leernes](battles/1794/wespes.json) | Compare [Witzleben, pp. 301–303](https://archive.org/details/prinzfriedrichjo03witz/page/n316/mode/2up) on Daurier at Wespes with [Dupuis, pp. 337 and 343](https://archive.org/details/lesoprationsmil00histgoog/page/n361/mode/2up) on the château and the separate route of Poncet. The study leaves a gap in the track of the brigade. Kléber names the 22nd and 25th Cavalry on the heights. Poncet names the 2nd Hussars and 7th Dragoons in pursuit. |
+| [Return across the Piéton](battles/1794/roux-fleurus.json) | [Kléber’s report of 27 June](https://archive.org/details/lesoprationsmil00histgoog/page/n602/mode/2up) puts Bernadotte on his right. This fixes the column order where Witzleben gives a different arrangement. The bridge lost and restored was at Marchienne on the Sambre. The three crossings on the Piéton illustrate the separate approaches to the woods. |
+| [Bernadotte at Roux](battles/1794/bernadotte-roux.json) | [Bernadotte’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n364/mode/2up) names two battalions of the 71st. The 3 June return has three. The four companies stayed with the first battalion. The 3,000 Dutch and four squadrons are the contents of a report from the road to Wilbeau-Roux. |
+
+[Sergeant Fricasse, 8 Messidor](https://www.gutenberg.org/cache/epub/31988/pg31988-images.html#footnotetag16), describes his battalion leaving a covered road, passing through narrow streets and reaching the approaches to Charleroi. His explanation of his own retreat is insufficient to establish why the whole division gave way. [Orange’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n366/mode/2up) puts his arrival near Marchienne at nine and his withdrawal towards Forchies at five. Dupuis estimates several of the intermediate times.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

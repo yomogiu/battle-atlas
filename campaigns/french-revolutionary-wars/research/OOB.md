@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 345 studies contain 16,573 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 349 studies contain 16,712 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 192 | 21 | 157 | 14 |
+| [1794](oob/1794.md) | 196 | 21 | 161 | 14 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 345 | 51 | 255 | 39 |
+| **Total** | 349 | 51 | 259 | 39 |
 
 ## 1792
 
@@ -337,6 +337,10 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 - [The surrender of Charleroi](oob/1794.md#charleroi-surrender) · 24–25 June 1794
 - [Fleurus · Coburg’s five columns](oob/1794.md#fleurus-columns) · 25–26 June 1794
 - [Fleurus · Jourdan’s dispositions](oob/1794.md#fleurus-positions) · 25 June 1794
+- [Fleurus · Bernadotte at Roux](oob/1794.md#bernadotte-roux) · 26 June 1794
+- [Fleurus · The return across the Piéton](oob/1794.md#roux-fleurus) · 26 June 1794
+- [Fleurus · The loss of Trazegnies](oob/1794.md#trazegnies-fleurus) · 26 June 1794
+- [Fleurus · Wespes and the heights of Leernes](oob/1794.md#wespes) · 26 June 1794
 - [The camp on Argintzu](oob/1794.md#argintzu) · 10 July 1794
 - [The descent into the Baztan valley](oob/1794.md#baztan) · 24 July – 3 August 1794
 - [Delaborde’s advance on Bera](oob/1794.md#bera) · 24–28 July 1794
