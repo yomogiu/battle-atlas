@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.46045,2.63717,42.56855,2.78383,urn:ogc:def:crs:EPSG::4326",
       "Present channels of the Tech and Riucerdà around the confluence."
+    ],
+    [
+      "Gazeta de Madrid · No. 38 · 13 May 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/038/A00552-00559.pdf",
+      "Pp. 553–55. La Unión’s retrospective on 28–29 April, roles of Mendinueta, Forbes and Montforte, and the later withdrawal."
+    ],
+    [
+      "George F. Nafziger · 794DDB · Abstract return, French Army at the Battle of Boulou, 30 April [1794]",
+      "https://web.archive.org/web/20161222182616id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794DDB.pdf",
+      "P. 1. The brigade list under Sauret, Pérignon and Augereau. Both catalogue and abstract print 1974. The action, date in April, commanders and matching brigade figures identify 1794."
     ]
   ],
   "view": [
@@ -490,7 +500,7 @@
             "commanders": [
               "Pierre Augereau"
             ],
-            "note": "The centre occupied Oms and made a show of preparing a road across the mountains.",
+            "note": "The centre occupied Oms and made a show of preparing a mountain road. The Boulou return two days later lists Mirabel and Guieux under Augereau along with a smaller detachment. Neither brigade is counted again here.",
             "at": [
               -14,
               -33
@@ -698,7 +708,357 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The Boulou abstract puts Mirabel and Guieux under Augereau on 30 April. The local columns in front of Oms are taken from Fervel and Chuquet. La Unión confirms the fighting on 28 and 29 April. His later account distinguishes the Portuguese withdrawal from that of the troops returning to Céret.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Right division, Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia and Portuguese contingent",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis Fermín de Carvajal, count of La Unión",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "au": {
+          "name": "Main body at Oms",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Guieu and Mirabel",
+              "role": "Brigades in the subsequent descent toward the Tech",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "ll": {
+          "name": "Llauro detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "al": {
+          "name": "Legion of the Allobroges",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Marie Dessaix",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "rt": {
+          "name": "Column on the western spur",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "lt": {
+          "name": "Column against Palmera",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "sp": {
+          "name": "Party cut off by the Tech",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ro": {
+          "name": "Battalion sent to Roure",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "pa": {
+          "name": "Redoubt of Palmera",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ri": {
+          "name": "Advanced post at Roirol",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "wa": {
+          "name": "Walloon Guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "me": {
+          "name": "Column from the bridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro de Mendinueta",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "mo": {
+          "name": "Troops from the Trompettes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Montforte",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "po": {
+          "name": "Portuguese in the valley",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Forbes",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1227,6 +1587,7 @@
   "related": [
     "ceret",
     "montella",
-    "le-boulou"
+    "le-boulou",
+    "montesquieu"
   ]
 }

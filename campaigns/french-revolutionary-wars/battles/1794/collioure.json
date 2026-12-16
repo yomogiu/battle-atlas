@@ -11,7 +11,7 @@
     "Le Boulou left Navarro’s coastal command isolated by land. Dugommier sent Sauret’s infantry to join La Barre’s horse at Argelès. Three ridges radiated from the Puig de les Daines. The western one ended at La Justice, the middle one at Saint-Elme and the eastern one at Cap Béar.",
     "Men could now reach the ports by sea alone. For a time the Spanish did just that, even as the two armies fought over the middle ridge."
   ],
-  "review": "Chuquet counts the six brigades together in the force under Sauret. Phipps distinguishes Victor’s reserve. The total here covers the investment, with Victor included once. The two paths used by Castrillo on 16 May indicate their objectives. The sources do not resolve each party’s track in the darkness.",
+  "review": "The total for Sauret includes Victor once. For 13 May Chuquet gives four frigates and sixty sail. The Spanish journal identifies a smaller convoy only tentatively. Castrillo’s three divisions in that journal are grouped by the two points of departure in Chuquet. At Saint-Elme the journal counts three assaults, the French account two. Both agree that the fort held that night.",
   "accuracy": "The two basins use the same ground as the December study. The roads from Argelès and to the pass of Banyuls are shortened. The numbered days are selected episodes in a siege of nearly four weeks. Individual ships stand for groups, with only their approach or departure shown. The short track into the hills from Paulilles took several days.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Wikipedia (fr) · Fort Saint-Elme (France)",
       "https://fr.wikipedia.org/wiki/Fort_Saint-Elme_(France)",
       "Relative heights and positions on the central ridge."
+    ],
+    [
+      "Gazeta de Madrid · No. 46 · 10 June 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/046/A00680-00687.pdf",
+      "Pp. 681–87. Journal of the defence, notices distinguishing the expected convoys, the sortie of 16–17 May, Saint-Elme return, and the date on which Gravina sailed."
+    ],
+    [
+      "George F. Nafziger · 794BCX · Spanish Army on the Pyrenees, February 1794",
+      "https://web.archive.org/web/20161222182219id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794BCX.pdf",
+      "P. 1. Tarragona, Burgos and Zaragoza among the Spanish formations in February. Compare the individual corps in the defence journal."
+    ],
+    [
+      "George F. Nafziger · 794XCW · French forces assigned to the Army of the Eastern Pyrenees, 1793, 1794, and 1795",
+      "https://web.archive.org/web/20161222183230id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794XCW.pdf",
+      "Pp. 1–2. Miquelets in the region and the 28th in the army. This multi-year list has no assignment for the sortie."
     ]
   ],
   "view": [
@@ -912,20 +927,41 @@
           {
             "id": "st",
             "name": "Garrison of Saint-Elme",
-            "short": "Saint-Elme",
+            "short": "Reyna",
             "kind": "Central spur",
-            "note": "The garrison held after two attempts on 22 May. It evacuated the ruined fort several nights later.",
+            "note": "The Zaragoza and Burgos parties on either side fell back. The garrison held through the night of 21–22 May. The officers listed in the Spanish casualty notice belong to this fight.",
             "at": "Fort Saint-Elme",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Francisco de Reyna"
+            ],
+            "roster": [
+              {
+                "name": "Spanish Guards",
+                "role": "One hundred under Somera and Esteves"
+              },
+              {
+                "name": "Spanish Guards relief",
+                "role": "Fifty more from the daily reinforcement"
+              },
+              {
+                "name": "Córdoba and Granada Provincials",
+                "role": "One hundred and ten men including workers"
+              },
+              {
+                "name": "Zaragoza and Burgos",
+                "role": "Outside the fort, about two hundred on each side"
+              }
+            ]
           },
           {
             "id": "pv",
             "name": "Port garrison",
-            "short": "Port-Vendres",
+            "short": "Ezpeleta",
             "kind": "Eastern basin",
-            "note": "The garrison repelled Micas and held until the abandonment of Saint-Elme.",
+            "note": "Navarro sent Ezpeleta to command here on 4 May. The marker represents the post before his arrival. The garrison held until the abandonment of Saint-Elme.",
             "at": [
               20,
               -1
@@ -933,7 +969,10 @@
             "location": "Near Port-Vendres",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Antonio Ezpeleta"
+            ]
           },
           {
             "id": "ho",
@@ -968,7 +1007,7 @@
             "name": "Convoy and escort",
             "short": "Convoy",
             "kind": "From offshore",
-            "note": "Four frigates escorted a reported sixty sail. The convoy entered the ports on 13 May.",
+            "note": "The journal suggests a convoy of 21 merchantmen from Roses under Baltasar Unquera. The editors separate it from a second group of 29 from Barcelona which turned back. Chuquet counts sixty sail and four frigates. Only the arriving convoy is shown.",
             "icon": "ship"
           },
           {
@@ -979,10 +1018,24 @@
             "commanders": [
               "Marquis of Castrillo"
             ],
-            "note": "Castrillo commanded about 3,000 in the two columns together.",
+            "note": "Chuquet gives about 3,000 for both routes. The Spanish loss list identifies corps across the whole sortie. Their individual routes are uncertain.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Spanish Guards",
+                "role": "Losses reported for the sortie"
+              },
+              {
+                "name": "Murcia",
+                "role": "Including the officer Vicente Rodríguez"
+              },
+              {
+                "name": "Tarragona",
+                "role": "Also in the casualty list"
+              }
+            ]
           },
           {
             "id": "b",
@@ -1002,7 +1055,7 @@
             "commanders": [
               "Federico Gravina"
             ],
-            "note": "Bad weather kept the fleet too far out to take the garrison aboard.",
+            "note": "Chuquet describes a fleet kept at sea by rough weather. The Spanish account dates Gravina’s departure for Collioure to 27 May. The route indicates his intended destination only.",
             "icon": "ship"
           },
           {
@@ -1012,10 +1065,833 @@
             "kind": "Passage in small craft",
             "note": "French royalists of the Queen’s Legion escaped by boat before Navarro signed. Their exact embarkation point is uncertain.",
             "icon": "boat"
+          },
+          {
+            "id": "mr",
+            "name": "Small craft from Port-Vendres",
+            "short": "Miralles",
+            "kind": "Local flotilla",
+            "icon": "boat",
+            "commanders": [
+              "Antonio Miralles"
+            ],
+            "note": "The journal names two boats sent out by Ezpeleta under Miralles. Chuquet reports five. The track represents their movement out to sea.",
+            "roster": [
+              {
+                "name": "José de Iturrigaray",
+                "role": "Led one of the two boats in the journal"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The defence journal names Ezpeleta and Reyna, lists the Guards and provincials in the fort and dates Gravina’s departure to the 27th. The convoy editors are tentative. The Spanish February list cannot supply a siege total. The multi-year French list places the 28th in this army.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "people": {
+            "value": 14000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques François Dugommier",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish command of the coastal places",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 7000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Eugenio Navarro",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "la": {
+          "name": "Cavalry in the plain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Barre",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "gu": {
+          "name": "Guillot’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guillot",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "name": "Micas’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Micas",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "pe": {
+          "name": "Pelletier’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pelletier",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Chasseurs",
+              "role": "One battalion detached to the Col del Mitg",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Miquelets",
+              "role": "Small detachment to the tower of La Massane",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Causse’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Jacques Causse",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "pi": {
+          "name": "Pinon’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pinon",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Reserve brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude Victor-Perrin",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Separate column from the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chabert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "fo": {
+          "name": "French flotilla",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Castagnier",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Dune-Libre",
+              "role": "Carried Castagnier and representative Milhaud",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "tr": {
+          "name": "Party from the beach",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "hg": {
+          "name": "Troops at the headquarters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques François Dugommier",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "28th Infantry",
+              "role": "Grenadiers at headquarters",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Chasseurs of Provence and Vosges",
+              "role": "Fought in the night action",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "as": {
+          "name": "Column at Saint-Elme",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Pierre-Amable de Soubrany",
+              "role": "Representative on mission",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "na": {
+          "name": "Town garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Eugenio Navarro",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "ju": {
+          "name": "Western posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "or": {
+          "name": "Post on Puig Oriol",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "st": {
+          "name": "Garrison of Saint-Elme",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco de Reyna",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "One hundred under Somera and Esteves",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Spanish Guards relief",
+              "role": "Fifty more from the daily reinforcement",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Córdoba and Granada Provincials",
+              "role": "One hundred and ten men including workers",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Zaragoza and Burgos",
+              "role": "Outside the fort, about two hundred on each side",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "pv": {
+          "name": "Port garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ezpeleta",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ho": {
+          "name": "Departing cavalry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "fr": {
+          "name": "Frigates and small craft",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "cv": {
+          "name": "Convoy and escort",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "a": {
+          "name": "Sortie from Collioure",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marquis of Castrillo",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "Losses reported for the sortie",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Murcia",
+              "role": "Including the officer Vicente Rodríguez",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Tarragona",
+              "role": "Also in the casualty list",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "Sortie from Port-Vendres",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "gr": {
+          "name": "Spanish fleet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Federico Gravina",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "em": {
+          "name": "Émigré party leaving the roadstead",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "mr": {
+          "name": "Small craft from Port-Vendres",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Miralles",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "José de Iturrigaray",
+              "role": "Led one of the two boats in the journal",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1423,7 +2299,7 @@
     {
       "time": "13 May",
       "title": "The blockade fails at sea",
-      "why": "Spanish craft come out of the port as four frigates escort a convoy toward the two towns. Castagnier withdraws around the cape. Supplies reach Navarro in full view of the army on the ridge.",
+      "why": "Small craft come out of Port-Vendres as a Spanish convoy approaches. Castagnier withdraws around the cape. Supplies enter the port while the frigates anchor outside, in view of the army on the ridge.",
       "cues": [
         [
           0.0,
@@ -1439,7 +2315,8 @@
       "watch": {
         "fo": "Round the cape and withdraw",
         "cv": "Enter the roadstead",
-        "na": "Receive supplies"
+        "na": "Receive supplies",
+        "mr": "Come out to meet the convoy"
       },
       "exit": [
         "tr"
@@ -1483,11 +2360,34 @@
             24,
             -10
           ]
+        ],
+        "mr": [
+          [
+            0,
+            24,
+            -11
+          ],
+          [
+            0.38,
+            42,
+            -19
+          ],
+          [
+            0.56,
+            53,
+            -17
+          ],
+          [
+            0.99,
+            34,
+            -14
+          ]
         ]
       },
       "locations": {
         "fo": "East of Banyuls-sur-Mer",
-        "cv": "Southwest of Harbour mouth"
+        "cv": "Southwest of Harbour mouth",
+        "mr": "Off the harbour mouth"
       }
     },
     {
@@ -1514,7 +2414,8 @@
       },
       "exit": [
         "cv",
-        "fo"
+        "fo",
+        "mr"
       ],
       "paths": {
         "a": [
@@ -1689,7 +2590,7 @@
     {
       "time": "25 May",
       "title": "Navarro loses the eastern basin",
-      "why": "The garrison evacuates the damaged fort. Navarro gives up Port-Vendres the same night. The survivors crowd into Collioure while rough seas keep Gravina’s ships offshore.",
+      "why": "The garrison evacuates the damaged fort. Navarro gives up Port-Vendres the same night. The survivors crowd into Collioure. Bad weather delays the expected relief.",
       "cues": [
         [
           0.0,
@@ -1706,7 +2607,6 @@
         "st": "Leave the fort",
         "pv": "Retire around the coast",
         "na": "Await evacuation",
-        "gr": "Remain offshore",
         "as": "Occupy the abandoned fort"
       },
       "exit": [
@@ -1769,18 +2669,6 @@
             2,
             -3
           ]
-        ],
-        "gr": [
-          [
-            0,
-            78,
-            -43
-          ],
-          [
-            0.95,
-            53,
-            -32
-          ]
         ]
       },
       "move": {
@@ -1793,14 +2681,13 @@
         "st": "Near Western basin",
         "pv": "Near Faubourg",
         "mi": "Near Eastern basin",
-        "as": "Fort Saint-Elme",
-        "gr": "West of Open sea"
+        "as": "Fort Saint-Elme"
       }
     },
     {
       "time": "26–27 May",
       "title": "The garrison goes home",
-      "why": "The Queen’s Legion escapes in small craft. Navarro capitulates on 26 May. The next day the garrison marches out under terms allowing it to return to Spain on parole. The promised reciprocal release of French prisoners becomes a point of dispute.",
+      "why": "The Queen’s Legion escapes by sea. Navarro capitulates on the 26th. On the 27th his troops march out on parole as Gravina sets out too late. The promised exchange of prisoners will be disputed.",
       "cues": [
         [
           0.0,
@@ -1817,7 +2704,7 @@
         "em": "Escape before the surrender",
         "na": "Lead the garrison out",
         "vi": "Take command of the town",
-        "gr": "Stay to seaward"
+        "gr": "Set out too late on the 27th"
       },
       "exit": [
         "st",
@@ -1880,12 +2767,30 @@
             -15,
             -13
           ]
+        ],
+        "gr": [
+          [
+            0,
+            86,
+            -53
+          ],
+          [
+            0.58,
+            84,
+            -50
+          ],
+          [
+            0.99,
+            49,
+            -29
+          ]
         ]
       },
       "locations": {
         "em": "Northwest of Open sea",
         "na": "Toward the Col de Banyuls",
-        "vi": "Near Collioure"
+        "vi": "Near Collioure",
+        "gr": "Approach from the open sea"
       }
     }
   ],

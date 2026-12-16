@@ -1148,6 +1148,22 @@ test('the April posts converge at La Seu and the June columns divide at Bellver'
   assert(unit(b, 'he').pos[1][1] > unit(b, 'ea').pos[1][1]);
 });
 
+test('Montforte’s report puts him forward and keeps the lower camp after dawn', () => {
+  const b = studies.get('montesquieu');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'mo').pos[1], p['Forward work']);
+  assert.deepEqual(unit(b, 'pu').pos[1], p['Intervening spur']);
+  assert.deepEqual(unit(b, 'lo').pos[4], p['Trompettes Basses']);
+  assert(distance(unit(b, 'sg').pos[4], p['Signal post']) > 10);
+  assert(unit(b, 'mo').pos.at(-1)[0] < p['Bellegarde road'][0]);
+});
+
+test('the convoy reaches Port-Vendres well before Gravina sets out', () => {
+  const b = studies.get('collioure');
+  assert(distance(unit(b, 'cv').pos[3], b.pack.places['Harbour mouth']) < 9);
+  assert.equal(unit(b, 'gr').pos.findIndex(Boolean), 7);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

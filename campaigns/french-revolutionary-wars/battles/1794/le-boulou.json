@@ -11,7 +11,7 @@
     "La Unión had concentrated his left around Céret. Much of Navarro’s right was still farther away, on the coast. In the centre just 2,800 men of the allied army remained on the south bank, according to Fervel. They held the Trompettes and the ledge of Montesquieu. Above them rose the unoccupied peak of Sant Cristau.",
     "Dugommier sent Pérignon across the Tech by night. Once Montesquieu fell, La Unión had to find a way back across the Pyrenees. The roads from each bank converged at Maureillas. The outcome turned on which columns could reach the Col de Portell."
   ],
-  "review": "Fervel and Chuquet put the fall of Montesquieu on 30 April, before the two upper posts fall on 1 May. The strength comparison uses Fervel’s active forces across the front, including the distant wings. It excludes the French levy displayed on Tresserre. Brigade figures describe the formations before detachments and should not be added to them.",
+  "review": "Fervel, Chuquet and Montforte put the loss of Montesquieu on 30 April. Montforte reports that the Signal post fell next dawn but that the higher camp continued to resist. The two high positions share a marker. Army totals follow Fervel’s active forces, excluding the French levy on Tresserre. Brigade numbers include later detachments.",
   "accuracy": "The October map is extended at both wings, with the more distant positions of Oms and the coastal screen drawn in. The roads to the two frontier passes diverge southward. A detachment represents Martin’s early movement to the Bellegarde road. His main body reaches Les Cluses the following morning. The actors for the horsemen change scale as La Barre divides the pursuit.",
   "sources": [
     [
@@ -43,6 +43,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.45753,2.74290,42.59087,2.92382,urn:ogc:def:crs:EPSG::4326",
       "Bends of the Tech from Céret to the Brouilla sector."
+    ],
+    [
+      "Gazeta de Madrid · No. 38 · 13 May 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/038/A00552-00559.pdf",
+      "Pp. 553–58. Reports by La Unión and Montforte. The posts lost on the north bank, withdrawal through Céret, Venegas at Montesquieu, the spur held by El Puerto and the retreat past Le Boulou."
+    ],
+    [
+      "George F. Nafziger · 794BCX · Spanish Army on the Pyrenees, February 1794",
+      "https://web.archive.org/web/20161222182219id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794BCX.pdf",
+      "P. 1. Spain’s February list, including Burgos and Valencia, both named again by La Unión in the withdrawal."
+    ],
+    [
+      "George F. Nafziger · 794DDB · Abstract return, French Army at the Battle of Boulou, 30 April [1794]",
+      "https://web.archive.org/web/20161222182616id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794DDB.pdf",
+      "P. 1. The brigade list under Sauret, Pérignon and Augereau. Both catalogue and abstract print 1974. The action, date in April, commanders and matching brigade figures identify 1794."
     ]
   ],
   "view": [
@@ -932,7 +947,8 @@
                 "name": "Hussars",
                 "role": "100 mounted men"
               }
-            ]
+            ],
+            "strengthNote": "Rounded. Fervel gives 7,364 foot and 100 horse. The abstract prints 7,362 foot and 100 horse."
           },
           {
             "id": "vi",
@@ -1124,7 +1140,7 @@
             ],
             "people": 3260,
             "estimate": true,
-            "note": "Sent up to reinforce Martin, then toward the lower Cluse and the road to Portell.",
+            "note": "Fervel gives Lemoine 3,257 men. The almost identical entry in the abstract is printed Lethione. The brigade reinforced Martin, then headed for Les Cluses Basses.",
             "at": [
               17,
               -51
@@ -1159,7 +1175,7 @@
             "commanders": [
               "François Jean Baptiste Quesnel"
             ],
-            "note": "Some 550 horse joined La Barre overnight. Next day Quesnel took a larger detachment of about 800 along the south bank.",
+            "note": "The abstract lists 550 as infantry. Fervel specifically calls them horse and has Quesnel join La Barre. Next day Quesnel took about 800 along the south bank.",
             "at": [
               34,
               -57
@@ -1252,7 +1268,7 @@
             "commanders": [
               "Juan Miguel de Vives"
             ],
-            "note": "Vives kept the crossing open for the retiring troops.",
+            "note": "La Unión names Vives and Cornel at Le Boulou. The marker follows Vives’s later role at the bridge of Céret.",
             "at": [
               -59,
               11
@@ -1270,7 +1286,7 @@
             "commanders": [
               "Prince of Montforte"
             ],
-            "note": "Summoned back from the Aspres, the prince at first sent only a detachment beyond Le Boulou. His group later follows the main body from the Trompettes.",
+            "note": "Called back from the Aspres, Montforte describes reaching the camp in time to reinforce Venegas. This marker follows the main body and then the withdrawal towards Portell.",
             "at": [
               -49,
               10
@@ -1288,7 +1304,7 @@
             "commanders": [
               "Jerónimo Girón-Moctezuma, marquis of Las Amarillas"
             ],
-            "note": "Fervel gives 5,514 in the works on the north bank, including the detached posts. The main body headed for Céret.",
+            "note": "Fervel assigns Las Amarillas the centre. La Unión names Vives and Cornel in command at Le Boulou and places Las Amarillas in the vanguard for the retreat.",
             "at": [
               -2,
               -11
@@ -1296,7 +1312,13 @@
             "location": "Near Le Boulou",
             "icon": "swiss",
             "columns": 5,
-            "rows": 3
+            "rows": 3,
+            "roster": [
+              {
+                "name": "Antonio Cornel",
+                "role": "Shared command of the Boulou position with Vives in La Unión’s account"
+              }
+            ]
           },
           {
             "id": "out",
@@ -1311,7 +1333,21 @@
             "location": "Near St Luc",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Spanish Guards",
+                "role": "One of the battalions cut off"
+              },
+              {
+                "name": "Burgos",
+                "role": "Another battalion in the advanced line"
+              },
+              {
+                "name": "Valencia",
+                "role": "Part of a battalion"
+              }
+            ]
           },
           {
             "id": "lo",
@@ -1326,14 +1362,28 @@
             "location": "Near Camp of the Trompettes",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Ildefonso Arias",
+                "role": "Shared the command with Montforte"
+              },
+              {
+                "name": "Count of El Puerto",
+                "role": "Held the intervening spur before drawing back"
+              },
+              {
+                "name": "Mallorca and Catalan Volunteers",
+                "role": "Covered the withdrawal from Montesquieu"
+              }
+            ]
           },
           {
             "id": "hi",
             "name": "Upper positions",
             "short": "Upper posts",
             "kind": "Signal and upper Trompettes",
-            "note": "The two higher positions held through the night of 30 April.",
+            "note": "The Signal post gave way at dawn. Montforte says the defenders of the higher camp and the lower works continued to dispute the ground. This marker follows the earliest withdrawal.",
             "at": [
               26,
               10
@@ -1369,7 +1419,17 @@
             "location": "Montesquieu",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Andalusian Provincials",
+                "role": "Some joined El Puerto on emerging from the village"
+              },
+              {
+                "name": "Reinforcement",
+                "role": "One battalion sent by Montforte"
+              }
+            ]
           },
           {
             "id": "dr",
@@ -1394,14 +1454,1041 @@
             "name": "Army transport",
             "short": "Train",
             "kind": "Road toward Maureillas",
-            "note": "The baggage and vehicles from Céret filled the constricted road on the south side of the river.",
+            "note": "The narrow road at the foot of the hills filled with vehicles. La Unión reports that the sick and the treasury had already gone ahead. Much of what remained was lost.",
             "icon": "swiss",
             "columns": 6,
             "rows": 1
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          8,
+          9
+        ]
+      },
+      "summary": "The Boulou abstract matches Martin, Chabert and Point to within rounding. It prints 1974, Lethione for the likely Lemoine entry, and infantry for Quesnel’s mounted reserve. Fervel supplies the branch and route. La Unión names the battalions lost north of the river. Montforte confirms Venegas and dates the loss of Montesquieu to 30 April.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "people": {
+            "value": 30900,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques François Dugommier",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia and Portuguese contingent",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "people": {
+            "value": 23300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis Fermín de Carvajal, count of La Unión",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gu": {
+          "name": "Guieu’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Joseph Guieu",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "name": "Mirabel’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guillaume Mirabel",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "name": "Coastal division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 7460,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Line and volunteers",
+              "role": "7,364 in Fervel’s return",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Hussars",
+              "role": "100 mounted men",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Victor’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude Victor-Perrin",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "ma": {
+          "name": "First brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 3100,
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Martin",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Miquelets",
+              "role": "Guides familiar with the tracks",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Fifty chasseurs",
+              "role": "Advance party going up to the chapel",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "cut": {
+          "name": "Detachment toward Pont Maillols",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 800,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ch": {
+          "name": "Second brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 2650,
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Théodore Chabert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "pt": {
+          "name": "Third brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 2770,
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Point",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "name": "Grenadiers of the 147th",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Frère",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "lb": {
+          "name": "Cavalry of the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "André de La Barre",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Hussars",
+              "role": "With La Barre on the north bank",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "22nd Chasseurs à cheval",
+              "role": "With La Barre in the pursuit",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "du": {
+          "name": "Headquarters and supporting troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques François Dugommier",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Despinoy",
+              "role": "About 1,070 from stationary battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "lev": {
+          "name": "Levy displayed on the heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "lm": {
+          "name": "Lemoine’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 3260,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Lemoine",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "The 3,257 in the abstract sits under Lethione. The name is not relied upon on its own."
+        },
+        "rs": {
+          "name": "Second reserve brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1910,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "qn": {
+          "name": "Mounted reserve",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Jean Baptiste Quesnel",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "note": "This is a disagreement over the arm. Both texts give 550 at the reserve crossing."
+        },
+        "hu": {
+          "name": "Party with Milhaud",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "7th Chasseurs",
+              "role": "Rabié and Cassan mentioned by Chuquet",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Hérault volunteers",
+              "role": "Chamorin entered the work. Sources differ on his battalion number",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "nv": {
+          "name": "Coastal wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Eugenio Navarro",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "md": {
+          "name": "Troops facing Oms",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro de Mendinueta",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Troops of Courten",
+              "role": "Part of the concentration in the Aspres",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Portuguese under Forbes",
+              "role": "The western contingent eventually withdrew by a different pass",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "vv": {
+          "name": "Brigade guarding the crossing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Miguel de Vives",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "mf": {
+          "name": "Reinforcement called west",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Montforte",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "am": {
+          "name": "Centre north of the Tech",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jerónimo Girón-Moctezuma, marquis of Las Amarillas",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Antonio Cornel",
+              "role": "Shared command of the Boulou position with Vives in La Unión’s account",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "out": {
+          "name": "Forward posts on the heights",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "One of the battalions cut off",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Burgos",
+              "role": "Another battalion in the advanced line",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Valencia",
+              "role": "Part of a battalion",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "lo": {
+          "name": "Camp of the lower Trompettes",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Ildefonso Arias",
+              "role": "Shared the command with Montforte",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Count of El Puerto",
+              "role": "Held the intervening spur before drawing back",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Mallorca and Catalan Volunteers",
+              "role": "Covered the withdrawal from Montesquieu",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "hi": {
+          "name": "Upper positions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Signal post",
+              "role": "On the western spur of Sant Cristau",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Trompettes Hautes",
+              "role": "Above the low camp",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "note": "Fervel treats the posts together. Montforte distinguishes the early loss of the Signal post from continued resistance above the lower camp."
+        },
+        "ve": {
+          "name": "Garrison of Montesquieu",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Javier Venegas",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Andalusian Provincials",
+              "role": "Some joined El Puerto on emerging from the village",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Reinforcement",
+              "role": "One battalion sent by Montforte",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "dr": {
+          "name": "Dragoons sent across the Tech",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "hu2": {
+          "name": "Dispersed rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          }
+        },
+        "tr": {
+          "name": "Army transport",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1822,7 +2909,7 @@
     {
       "time": "Morning",
       "title": "The ridge is lost",
-      "why": "Milhaud goes ahead with the hussars. The assault carries the village. The survivors take the wounded Venegas toward two battalions sent forward to meet them. The upper posts to the west still hold.",
+      "why": "Milhaud goes ahead with the hussars. The village falls. Four men carry out the wounded Venegas. The count of El Puerto’s men hold the intervening spur while the garrison falls back.",
       "cues": [
         [
           0.0,
@@ -2090,8 +3177,8 @@
     },
     {
       "time": "1 May 04:00",
-      "title": "The upper posts fall",
-      "why": "Martin and Lemoine carry the Signal post and the upper Trompettes. They turn toward the two villages of Les Cluses. In the west Mendinueta has already started for the bridge. Guieu and Mirabel come down from the Aspres.",
+      "title": "The first high post falls",
+      "why": "The Signal post falls. The higher camp holds out longer. Martin and Lemoine turn towards the two villages of Les Cluses. Mendinueta has already started for the bridge. Guieu and Mirabel come down from the Aspres.",
       "cues": [
         [
           0.0,
@@ -2858,6 +3945,7 @@
     "first-boulou",
     "villelongue",
     "oms",
+    "montesquieu",
     "collioure",
     "muga-may"
   ]
