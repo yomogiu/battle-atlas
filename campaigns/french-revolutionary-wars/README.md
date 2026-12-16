@@ -585,6 +585,16 @@ The 12th Fédérés on the heights and 2nd Nord at Auvelais are absent from 794F
 
 [The two orders on pp. 569–570](https://archive.org/details/lesoprationsmil00histgoog/page/n593/mode/2up) fix the new camps and the intended hour at Quatre-Bras. [Jourdan’s letter and Kléber’s order on p. 571](https://archive.org/details/lesoprationsmil00histgoog/page/n595/mode/2up) distinguish the cavalry movements towards Mons and Genappe. The printed order assigns four squadrons of the **12th Chasseurs** and three battalions of the 71st to the main column on the 22nd. A fifth squadron and fourth battalion could follow partway. The mounted commander Muller is a squadron commander. [Bernadotte’s report on pp. 572–573](https://archive.org/details/lesoprationsmil00histgoog/page/n596/mode/2up) describes one grenadier company each from the 47th and 1st Seine-et-Marne, then two from the **71st demi-brigade**. These are smaller groups within the action.
 
+### The third investment and surrender of Charleroi, 18–25 June 1794
+
+[The engineers and working parties](battles/1794/charleroi-third.json) return to a front that Marescot estimates was a quarter filled in. His [journal for 18–24 June](https://archive.org/details/lesoprationsmil00histgoog/page/n333/mode/2up) separates the wagons arriving at four from the labourers who reach the works at half past eight. The two flanks on the Dampremy and Montignies heights appear on the 20th. The party in the old post on 22 June goes back to ground occupied in the second siege.
+
+[The surrender](battles/1794/charleroi-surrender.json) follows the successive demands and the major’s visit to the French lines. Three pieces of evidence matter for the change of possession.
+
+* The [governor’s letter](https://archive.org/details/reimpressiondela21unse/page/n87/mode/2up) is dated **25 June**. The printing uses Reygnac. Dupuis writes Reynac.
+* [Jourdan’s evening report and the representatives’ letter](https://archive.org/details/reimpressiondela21unse/page/n88/mode/2up) bear the date **7 Messidor II**, also 25 June. Jourdan expects an attack tomorrow. Both letters give 3,000 prisoners.
+* [Marescot’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n335/mode/2up) gives about 2,800 and describes the honours accorded the garrison. The atlas follows his estimate. The two thousand French troops in [Dupuis’s subsequent calculation](https://archive.org/details/lesoprationsmil00histgoog/page/n347/mode/2up) cover both garrison and prisoner duties. The prisoners were sent to Philippeville.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

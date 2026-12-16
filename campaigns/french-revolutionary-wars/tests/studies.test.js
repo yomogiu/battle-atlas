@@ -2573,6 +2573,19 @@ test('the covering army makes two trips to Chapelle either side of the Genappe p
   assert.deepEqual(unit(second, 'po').pos.at(-1), second.pack.places['Piéton village']);
 });
 
+test('the third siege restores the old post before the French take Charleroi on 25 June', () => {
+  const siege = studies.get('charleroi-third');
+  assert.equal(unit(siege, 'wa').icon, 'wagon');
+  assert.ok(unit(siege, 'wa').pos[1] && !unit(siege, 'ce').pos[1]);
+  assert.ok(unit(siege, 'we').pos[3][0] < 0 && unit(siege, 'ea').pos[3][0] > 30);
+  assert.deepEqual(unit(siege, 're').pos[5], siege.pack.places['Old redoubt sector']);
+  const b = studies.get('charleroi-surrender');
+  assert.equal(b.sides[1].people, 2800);
+  assert.equal(unit(b, 'ga').people, 2000);
+  assert.ok(unit(b, 'gr').pos[4][1] < -18 && unit(b, 'ga').pos[4][1] > -10);
+  assert.deepEqual(unit(b, 'ha').pos.at(-1), b.pack.places['Camp road']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
