@@ -7,6 +7,19 @@ const { atlas, compile } = loadCatalog(new URL('../', import.meta.url));
 const valmy = atlas.find((b) => b.id === 'valmy');
 const bastille = atlas.find((b) => b.id === 'bastille');
 
+test('Valmy distinguishes four returns and the Bastille relies on other accounts', () => {
+  const french = valmy.pack.orderOfBattle.verification.nafziger;
+  assert.equal(french.coverage, 'direct');
+  assert.deepEqual(
+    french.sources.map((n) => valmy.pack.sources[n - 1][0].split(' · ')[1]),
+    ['792IAC', '792IAD', '792IAI', '792IAJ']
+  );
+  const siege = bastille.pack.orderOfBattle.verification;
+  assert.deepEqual(siege.nafziger, { coverage: 'none', sources: [] });
+  assert.equal(siege.units.veterans.people.value + siege.units.swiss.people.value, 114);
+  assert.equal(siege.sides[1].people.value, 114);
+});
+
 test('Valmy preserves its effect timing and replay', () => {
   const b = valmy,
     world = b.build();

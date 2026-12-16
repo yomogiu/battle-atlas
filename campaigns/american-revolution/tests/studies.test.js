@@ -6,6 +6,42 @@ import { loadCatalog } from '../../../scripts/catalog.js';
 const { atlas } = loadCatalog(new URL('../', import.meta.url));
 const get = (id) => atlas.find((b) => b.id === id);
 
+test('embarkations, field orders and adjacent returns keep their own citations', () => {
+  function titles(study, select) {
+    const { sources, orderOfBattle } = get(study).pack;
+    return select(orderOfBattle.verification.units)
+      .sources.map((n) => sources[n - 1][0])
+      .join(' / ');
+  }
+  const transport = titles('boston', (u) => u.perc.roster[0]);
+  assert.match(transport, /776CAP/);
+  assert.doesNotMatch(transport, /776CAA/);
+  assert.match(
+    titles('boston', (u) => u.thom.people),
+    /George Washington/
+  );
+  assert.match(
+    titles('princeton', (u) => u.dra.participation),
+    /George Washington/
+  );
+  assert.doesNotMatch(
+    titles('princeton', (u) => u.dra.participation),
+    /776LAG/
+  );
+  assert.match(
+    titles('princeton', (u) => u.sul.children[1]),
+    /Heitman/
+  );
+  assert.match(
+    titles('the-hook', (u) => u.mar.participation),
+    /Deux-Ponts/
+  );
+  assert.match(
+    titles('august-convoy', (u) => u.eic.roster[0]),
+    /Charles Hardy/
+  );
+});
+
 test('same-day studies follow the campaign sequence', () => {
   assert.deepEqual(
     atlas.filter((b) => b.pack.start === '1775-04-19').map((b) => b.id),
