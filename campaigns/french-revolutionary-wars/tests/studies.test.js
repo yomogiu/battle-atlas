@@ -526,6 +526,30 @@ test('the 1st Hérault occupies La Bollène while the 2nd deploys with Brunet at
   assert.deepEqual(unit(b, 'b').pos[6], p['Belvédère']);
 });
 
+test('Masséna reaches Mangiabo before the occupation of Moulinet and Doller leaves last', () => {
+  const b = studies.get('mangiabo'), p = b.pack.places;
+  assert.deepEqual(unit(b, 'ma').pos[4], p.Mangiabo);
+  assert.deepEqual(unit(b, 'gr').pos[6], p.Moulinet);
+  assert(distance(unit(b, 'do').pos[6], p['Col du Pérus']) < 10);
+  assert.deepEqual(unit(b, 'do').pos[7], p['Breil road']);
+});
+
+test('Sérurier changes fronts before the three attacks on the Authion', () => {
+  const flank = studies.get('raus');
+  const first = studies.get('authion-8');
+  const b = studies.get('authion'), p = b.pack.places;
+  assert.deepEqual(unit(flank, 's').pos[4], flank.pack.places['Fougasse road']);
+  assert.equal(unit(flank, 's').pos[5], null);
+  assert.deepEqual(unit(b, 's').pos[0], p.Fougasse);
+  assert.deepEqual(first.pack.places, p);
+  // The first two advances turn back within a scene. The third holds to the next scene.
+  for (const i of [2, 3, 4]) {
+    assert(b.story[i].paths.s.some(([, x, z]) => distance([x, z], p['Deux Flèches']) < 4));
+  }
+  assert.deepEqual(unit(b, 'g').pos.at(-1), p.Tueis);
+  assert.deepEqual(unit(b, 'm').pos.at(-1), p.Ventabren);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
