@@ -156,6 +156,47 @@ test('Jordy is ashore before Haxo and Aubertin cross the Gois in succession', ()
   assert.equal(unit(b, 'env').pos.findIndex(Boolean), 5);
 });
 
+test('the April bridge retreat and the June departure from Bellegarde are separate', () => {
+  const b = studies.get('ceret');
+  const bridge = b.pack.places['Pont du Diable'];
+  assert(unit(b, 'field').pos.at(-1)[1] < bridge[1]);
+  assert(unit(b, 'sau').pos.at(-1)[1] > bridge[1]);
+  assert(unit(b, 'bel').pos.every((p) => distance(p, b.pack.places.Bellegarde) < 1));
+  const siege = studies.get('bellegarde-1793');
+  const garrison = unit(siege, 'bel').pos;
+  assert.deepEqual(garrison.at(-2), siege.pack.places.Bellegarde);
+  assert(distance(garrison.at(-1), siege.pack.places['La Jonquera road']) < 2);
+});
+
+test('the Spanish infantry columns at Perpignan never reach the French camp', () => {
+  const b = studies.get('perpignan');
+  const ridge = b.pack.places['Mas Serre'];
+  for (const id of ['os', 'am', 'co']) {
+    assert(unit(b, id).pos.every((p) => !p || p[1] > ridge[1]));
+  }
+  assert.equal(unit(b, 'cu').pos.findIndex(Boolean), b.story.length - 1);
+});
+
+test('the division from Salses arrives after the initial attack at Peyrestortes', () => {
+  const b = studies.get('peyrestortes');
+  const camp = b.pack.places['Spanish camp'];
+  const goguet = unit(b, 'go').pos;
+  assert(distance(goguet[4], b.pack.places.Rivesaltes) < 6);
+  assert(distance(goguet[4], camp) > 15);
+  assert(distance(goguet[6], camp) < 6);
+  assert(distance(unit(b, 'pe').pos[6], camp) < 10);
+});
+
+test('at Truillas the study follows Chuquet’s reading of the orders', () => {
+  const b = studies.get('truillas');
+  const camp = b.pack.places['Spanish camp'];
+  assert(unit(b, 'le').pos.every((p) => p[0] > camp[0]));
+  assert(unit(b, 'ao').pos.every((p) => p[0] < camp[0]));
+  assert.deepEqual(unit(b, 'da').pos[2], b.pack.places['Outer work']);
+  assert(distance(unit(b, 'go').pos[2], b.pack.places.Thuir) < 16);
+  assert(distance(unit(b, 'da').pos.at(-1), b.pack.places['The Aspres']) < 2);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -193,6 +234,7 @@ const crossings = new Map([
   ['entrammes', ['Upper passage']],
   ['ceret', ['River bank']],
   ['mas-deu', ['Western passage', 'Eastern passage', 'Road crossing']],
+  ['perpignan', ['Canal de Perpignan', 'Canal passage']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
