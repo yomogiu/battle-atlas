@@ -5,13 +5,13 @@
   "campaign": "French Revolutionary Wars",
   "start": "1793-05-23",
   "theater": "Pyrenees and Catalonia",
-  "date": "23 May – 25 June 1793",
+  "date": "23 May – 26 June 1793",
   "place": "Tech valley and the road over Le Perthus",
   "overview": [
     "The road from Barcelona crossed the mountains at Le Perthus below Fort Bellegarde. The Spanish had turned that position by coming through Vallespir in April. The fort still held, and two other French garrisons remained in the valley of the Tech.",
     "After Mas Deu, Ricardos devoted the next month to securing the three places. Fort-les-Bains and Lagarde fell within days of each other. Bellegarde held out three weeks longer. During that interval de Flers was gathering men in a new camp outside Perpignan."
   ],
-  "review": "Fervel lists 1,046 fit men at the start of June. Other reconstructions give 1,536 at the outset and 1,450 survivors, or 1,200 and 900 respectively. The timeline uses 24 June for the reported capitulation and 25 June for the march out. Some French accounts count the investment from the first blockade in April.",
+  "review": "Fervel gives 1,046 fit men in early June. The Spanish journal records 900 marching out on 26 June. Rickard gives the 25th. The journal distinguishes the French agreement on the 24th, occupation of a gate on the 25th and departure on the 26th.",
   "accuracy": "This is a regional map of three separate sieges. The valley is shortened between Prats and Céret and the main pass is enlarged. The walls mark each defended site. The approach markers show the investment in each district, without reconstructing individual siege works. The eastern end of the Spanish line at Argelès is beyond the frame.",
   "sources": [
     [
@@ -38,6 +38,31 @@
       "Wikipedia (fr) · Fort de Bellegarde",
       "https://fr.wikipedia.org/wiki/Fort_de_Bellegarde",
       "Position above Le Perthus, occupation of Prats on 25 May and French chronology of the surrenders."
+    ],
+    [
+      "Gazeta de Madrid · No. 48 · 14 June 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/048/A00554-00556.pdf",
+      "P. 555. Ricardos to Madrid on 4 June. Capitulation on the 3rd, Granada grenadiers at the gate the next morning and march past the Navarra and Granada battalions."
+    ],
+    [
+      "Gazeta de Madrid · No. 49 · 18 June 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/049/A00567-00569.pdf",
+      "P. 569. Ricardos on Lagarde, the day of occupation and combined prisoners from the two Vallespir forts."
+    ],
+    [
+      "Gazeta de Madrid · No. 56 · 12 July 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/056/A00664-00669.pdf",
+      "Pp. 666–68. Siege journal for Bellegarde. First battalion of Soria, the supporting troops and movements of Córdoba and Mallorca on the 15th."
+    ],
+    [
+      "Gazeta de Madrid · No. 57 · 16 July 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/057/A00677-00685.pdf",
+      "Pp. 680–82. Journal for 24–26 June. One hundred Soria grenadiers, nine hundred men of the garrison, Soria and Granada at the departure and the road to La Jonquera."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. Soria, Navarra, Granada and Mallorca in Catalonia in March. The battalions sent to the three forts are identified from the siege journals."
     ]
   ],
   "view": [
@@ -526,7 +551,7 @@
             ],
             "people": 350,
             "estimate": true,
-            "note": "The post had been cut off since the Spanish descent into Vallespir. Its garrison numbered about 350.",
+            "note": "The garrison agreed to terms on 3 June and left the next morning. Ricardos estimated 350 to 400 men at the surrender.",
             "at": [
               -16,
               6
@@ -544,7 +569,7 @@
             "commanders": [
               "Colonel Dubois-Brulé, also Boisbrulé"
             ],
-            "note": "The commandant, also given as Dubois-Brullé, held a council of war before surrendering. His men marched into captivity.",
+            "note": "The commandant held a council before surrendering. The Spanish journal records 900 leaving on 26 June. The roster is from Fervel’s earlier return.",
             "at": [
               40,
               11
@@ -605,7 +630,17 @@
             "location": "East of Fort-les-Bains",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Granada grenadiers",
+                "role": "One company took the gate on the morning of 4 June"
+              },
+              {
+                "name": "Navarra and Granada",
+                "role": "The two battalions between which the garrison passed"
+              }
+            ]
           },
           {
             "id": "watch",
@@ -640,7 +675,17 @@
             "location": "East of Céret",
             "icon": "swiss",
             "columns": 5,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Córdoba and Mallorca",
+                "role": "Two battalions, one of each regiment, sent to reinforce the siege"
+              },
+              {
+                "name": "Soria and Granada",
+                "role": "1,200 men together at the departure on the 26th"
+              }
+            ]
           },
           {
             "id": "ri",
@@ -656,16 +701,386 @@
             "icon": "swiss",
             "columns": 5,
             "rows": 3
+          },
+          {
+            "id": "sor",
+            "name": "Soria grenadiers",
+            "short": "Soria",
+            "kind": "Gate detachment",
+            "people": 100,
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 1,
+            "note": "The 1st Battalion of Soria joined the siege. The marker tracks the hundred grenadiers of this regiment who took one gate on the morning of 25 June. The exact gate is uncertain."
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          10
+        ]
+      },
+      "summary": "The siege journal distinguishes the first battalion of Soria, a hundred grenadiers taking a gate and a larger body of Soria and Granada at the French departure. Fervel’s battalion list and strength precede the surrender. The March list places Soria, Granada and Mallorca in Catalonia.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Garrisons of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Charles de Flers",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ricardos",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "lag": {
+          "name": "Fort Lagarde",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "bai": {
+          "name": "Fort-les-Bains",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "people": {
+            "value": 350,
+            "rating": "limited",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Dandies",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "bel": {
+          "name": "Bellegarde garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Dubois-Brulé, also Boisbrulé",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "7th Line",
+              "role": "Four companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "7th Nantes Volunteers",
+              "role": "Pradelle and six captains opposed surrender",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st Gers Volunteers",
+              "role": "Second volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "4th Artillery",
+              "role": "Ten men listed by Fervel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "up": {
+          "name": "Upper valley detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        },
+        "mid": {
+          "name": "Force before Fort-les-Bains",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Granada grenadiers",
+              "role": "One company took the gate on the morning of 4 June",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Navarra and Granada",
+              "role": "The two battalions between which the garrison passed",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        "watch": {
+          "name": "Detachment at Le Perthus",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          }
+        },
+        "sie": {
+          "name": "Force investing Bellegarde",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "people": {
+            "value": 6000,
+            "rating": "limited",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ricardos",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Córdoba and Mallorca",
+              "role": "Two battalions, one of each regiment, sent to reinforce the siege",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Soria and Granada",
+              "role": "1,200 men together at the departure on the 26th",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "ri": {
+          "name": "Field troops on the Tech",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "sor": {
+          "name": "Soria grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "23 May",
       "title": "From watching to investment",
-      "why": "The army has withdrawn from the plateau at Mas Deu. The blockade of Bellegarde becomes a formal siege. A convoy from Collioure reached the fort on 24 April, but the last approach closed next day. The fort holds the hill to the southwest of Le Perthus.",
+      "why": "The Spanish army is back from Mas Deu. The blockade of Bellegarde tightens. A convoy from Collioure reached the fort on 24 April, but the last approach closed next day. The Spanish journal dates the start of work on the Perthus side to 15 June.",
       "cues": [
         [
           0.0,
@@ -751,9 +1166,9 @@
       }
     },
     {
-      "time": "3–5 Jun",
+      "time": "3–6 Jun",
       "title": "Two garrisons give up",
-      "why": "Dandies capitulates at Fort-les-Bains on 3 June. Two days later the defenders above Prats surrender too. The eastern fort still holds out.",
+      "why": "Dandies agrees to terms on 3 June. Granada grenadiers take the gate the next morning. Lagarde surrenders on the 5th and the Spanish enter it on the 6th. Bellegarde still holds.",
       "cues": [
         [
           0.0,
@@ -836,8 +1251,36 @@
     },
     {
       "time": "25 Jun",
+      "title": "Soria takes one gate",
+      "why": "At eight in the morning a hundred grenadiers of Soria take possession of a gate. The French garrison remains inside. Spanish officers begin the inventory.",
+      "caption": "The gate changes hands a day before the march out",
+      "focus": "Bellegarde",
+      "watch": {
+        "sor": "Reaches the gate",
+        "bel": "Remains in the fort"
+      },
+      "paths": {
+        "sor": [
+          [
+            0,
+            33,
+            0
+          ],
+          [
+            0.95,
+            40,
+            6.7
+          ]
+        ]
+      },
+      "locations": {
+        "sor": "Gate of Bellegarde"
+      }
+    },
+    {
+      "time": "26 Jun",
       "title": "The road to Catalonia opens",
-      "why": "At sunset the French survivors march down to Le Perthus and on into captivity in Catalonia. The fall of the fort secures the main road for Ricardos. His next advance will meet a much stronger French army at Perpignan.",
+      "why": "At six in the evening nine hundred men of the garrison march out between troops of Soria and Granada. They go down to Le Perthus and on towards La Jonquera under escort. The main road between Catalonia and Roussillon is open.",
       "cues": [
         [
           0.0,
@@ -899,7 +1342,10 @@
       "locations": {
         "bel": "Near La Jonquera road",
         "sie": "Bellegarde"
-      }
+      },
+      "exit": [
+        "sor"
+      ]
     }
   ],
   "related": [

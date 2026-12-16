@@ -1087,6 +1087,18 @@ test('the two accounts of Mas Deu use the same ground and opposite deployments',
   assert(unit(s, 'hib').pos[2]);
 });
 
+test('the Bellegarde gate and the later pursuit at Canohès have separate detachments', () => {
+  const b = studies.get('bellegarde-1793');
+  assert(unit(b, 'sor').pos.at(-2));
+  assert.equal(unit(b, 'sor').pos.at(-1), null);
+  assert.equal(b.story.at(-1).time, '26 Jun');
+  const p = studies.get('perpignan');
+  assert(unit(p, 'ca').pos[3]);
+  assert.equal(unit(p, 'ca').pos[4], null);
+  assert.equal(unit(p, 'cal').pos.findIndex(Boolean), 4);
+  assert.equal(unit(p, 'vel').pos.findIndex(Boolean), 5);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

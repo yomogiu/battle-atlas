@@ -38,6 +38,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.63076,2.81399,42.70284,2.91201,urn:ogc:def:crs:EPSG::4326",
       "Modern Basse and Canal de Perpignan on the western side of the field."
+    ],
+    [
+      "Gazeta de Madrid · No. 66 · 16 August 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/066/A00810-00815.pdf",
+      "Pp. 813–15. The actual order of 16–17 July. La Unión’s advance, the five columns, commanders, intended supports and the withdrawal."
+    ],
+    [
+      "Gazeta de Madrid · No. 68 · 23 August 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/068/A00843-00848.pdf",
+      "Pp. 843–46. Ricardos’s account and the loss return. No advance by the five columns. Reinforcement of Canohès and the two mounted actions during the afternoon."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. Spanish and Walloon Guards, Soria, Granada, Mallorca, Royal Carabiniers, Príncipe and Lusitania in Catalonia before the campaign."
     ]
   ],
   "view": [
@@ -644,7 +659,7 @@
         "commanders": [
           "Antonio Ricardos"
         ],
-        "commandNote": "La Unión was detailed to hold the plateau. Ricardos’s order gave Cagigal charge of the intended assault.",
+        "commandNote": "Ricardos commanded the army. Juan Manuel de Cagigal had charge of the intended attack. The later fighting near Canohès involved a different combination of troops.",
         "units": [
           {
             "id": "un",
@@ -662,7 +677,25 @@
             "location": "South of Mas Serre",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Valentín de Belvís",
+                "role": "Second in command"
+              },
+              {
+                "name": "Light troops",
+                "role": "300 men at the head"
+              },
+              {
+                "name": "Soria, Granada, Mallorca and Extremadura",
+                "role": "Four battalions"
+              },
+              {
+                "name": "Murcia",
+                "role": "300 men detailed for work on the height"
+              }
+            ]
           },
           {
             "id": "os",
@@ -687,8 +720,8 @@
                 "role": "Two battalions"
               },
               {
-                "name": "Volunteers",
-                "role": "Assigned to the head of the column"
+                "name": "Volunteers from the army",
+                "role": "About 600 at the head of each infantry column"
               }
             ]
           },
@@ -711,8 +744,12 @@
             "rows": 2,
             "roster": [
               {
-                "name": "Grenadiers",
+                "name": "Castile and Andalusia Grenadiers",
                 "role": "Two battalions"
+              },
+              {
+                "name": "Volunteers from the army",
+                "role": "At the head of the centre"
               }
             ]
           },
@@ -732,7 +769,17 @@
             "location": "Southeast of Approach to Canohès",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Walloon Guards",
+                "role": "Two battalions"
+              },
+              {
+                "name": "Volunteers from the army",
+                "role": "At the head of the left"
+              }
+            ]
           },
           {
             "id": "he",
@@ -748,23 +795,43 @@
               33
             ],
             "location": "Southeast of Main road",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Royal Carabiniers",
+                "role": "Two squadrons"
+              },
+              {
+                "name": "Mounted light parties",
+                "role": "Assigned to this column by the order"
+              }
+            ]
           },
           {
             "id": "ca",
             "name": "Left mounted column",
-            "short": "Calatayut",
+            "short": "Calatayud",
             "kind": "Canohès",
             "commanders": [
-              "Calatayut"
+              "Antonio Calatayud"
             ],
-            "note": "Carabiniers and dragoons on the left covered the withdrawal. A movement beyond Orles toward the Têt had depended on success in the centre.",
+            "note": "The left mounted column in the order for the intended attack. The Spanish report identifies other officers and troops in the later pursuits.",
             "at": [
               -48,
               28
             ],
             "location": "Near Canohès",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Cavalry carabiniers",
+                "role": "Selected men of the cavalry"
+              },
+              {
+                "name": "Dragoon grenadiers",
+                "role": "Selected men of the dragoon regiments"
+              }
+            ]
           },
           {
             "id": "sk",
@@ -800,12 +867,930 @@
             "kind": "Part of the left horse",
             "people": 100,
             "estimate": true,
-            "note": "A small body got across the obstacle before the rest. It became separated and was overwhelmed.",
+            "note": "Fervel describes this isolated party at the canal. The Spanish report names Príncipe and dragoons in the pursuit and does not specify the identity of the riders who crossed.",
             "icon": "rider"
+          },
+          {
+            "id": "vas",
+            "name": "Canohès reinforcement",
+            "short": "Vasco",
+            "kind": "Infantry",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 2,
+            "commanders": [
+              "Rafael Vasco"
+            ],
+            "note": "Vasco reinforced Canohès. The symbol follows the forward detachments, including the party under Ildefonso Arias sent to the house in the wood. Some men later supported the cavalry.",
+            "roster": [
+              {
+                "name": "Saboya, Mallorca and Navarra",
+                "role": "Battalions sent to Canohès"
+              },
+              {
+                "name": "Ildefonso Arias",
+                "role": "Colonel of Navarra, with the party at the house"
+              },
+              {
+                "name": "Soria detachment",
+                "role": "Joined the later support with grenadiers of Saboya and the Navarra battalion"
+              }
+            ]
+          },
+          {
+            "id": "cal",
+            "name": "Mounted troops at Canohès",
+            "short": "Calatrava",
+            "kind": "Cavalry",
+            "icon": "rider",
+            "note": "These men met the first French parties at Canohès. They had the support of Vasco’s infantry.",
+            "roster": [
+              {
+                "name": "Calatrava Cavalry",
+                "role": "Forty men under Tomás de San Juan"
+              },
+              {
+                "name": "Parties of Calatrava and Montesa",
+                "role": "Under Manuel de Freyre and Antonio Ovando"
+              }
+            ]
+          },
+          {
+            "id": "vel",
+            "name": "Later mounted advance",
+            "short": "Velarde",
+            "kind": "Cavalry",
+            "icon": "rider",
+            "commanders": [
+              "Francisco Velarde",
+              "José Moncada"
+            ],
+            "note": "Velarde led first. Moncada took over. The report places Príncipe and some dragoons at the front. The exact route to the canal follows the French narrative.",
+            "roster": [
+              {
+                "name": "Príncipe Cavalry",
+                "role": "One squadron"
+              },
+              {
+                "name": "Algarve Cavalry",
+                "role": "Algarbe in the report"
+              },
+              {
+                "name": "Numancia",
+                "role": "One squadron"
+              },
+              {
+                "name": "Lusitania Dragoons",
+                "role": "Forty horse"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8
+        ]
+      },
+      "summary": "The Spanish order and later report agree on the five columns and the cancellation of the intended assault. Ricardos distinguishes the parties near Canohès from Velarde’s later movement. The March return confirms several regiments in Catalonia but gives no positions in July.",
+      "sources": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Charles de Flers",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ricardos",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "rt": {
+          "name": "Orles wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "du": {
+          "name": "Mounted gendarmes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Dugua",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "fl": {
+          "name": "Centre at the Serrat",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Charles de Flers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lamartillière",
+              "role": "Directed the artillery of the camp",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "79th Line and 3rd Tarn",
+              "role": "Experienced battalions sent to the army, exact posts uncertain",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "lt": {
+          "name": "Cabestany wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Legion of the Eastern Pyrenees",
+              "role": "Mounted element with this wing",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "da": {
+          "name": "Party with Dagobert",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "pe": {
+          "name": "Legion infantry and Champagne",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Eastern Pyrenees Legion",
+              "role": "Half battalion forward of the Pain de Sucre",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Champagne grenadiers",
+              "role": "Regulars of the 7th Line",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Chasseurs",
+              "role": "About 150 sent to help the post",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "po": {
+          "name": "Reinforcement from the camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Poinsot de Chansac",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ba": {
+          "name": "Reinforcement to Mas Serre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hilarion Paul Puget de Barbantane",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "un": {
+          "name": "Advance on the heights",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis Fermín de Carvajal, count of La Unión",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Valentín de Belvís",
+              "role": "Second in command",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Light troops",
+              "role": "300 men at the head",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Soria, Granada, Mallorca and Extremadura",
+              "role": "Four battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Murcia",
+              "role": "300 men detailed for work on the height",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "os": {
+          "name": "Right infantry column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Osuna",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Volunteers from the army",
+              "role": "About 600 at the head of each infantry column",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "am": {
+          "name": "Central infantry column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jerónimo Girón-Moctezuma, marquis of Las Amarillas",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Castile and Andalusia Grenadiers",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Volunteers from the army",
+              "role": "At the head of the centre",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "co": {
+          "name": "Left infantry column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Courten",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Walloon Guards",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Volunteers from the army",
+              "role": "At the head of the left",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "he": {
+          "name": "Right mounted column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Tadeo Hermosa",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Royal Carabiniers",
+              "role": "Two squadrons",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Mounted light parties",
+              "role": "Assigned to this column by the order",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Left mounted column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Calatayud",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Cavalry carabiniers",
+              "role": "Selected men of the cavalry",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Dragoon grenadiers",
+              "role": "Selected men of the dragoon regiments",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "sk": {
+          "name": "Forward skirmishers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ea": {
+          "name": "Detachment facing Cabestany",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "cu": {
+          "name": "Carabiniers across the canal",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "vas": {
+          "name": "Canohès reinforcement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rafael Vasco",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Saboya, Mallorca and Navarra",
+              "role": "Battalions sent to Canohès",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Ildefonso Arias",
+              "role": "Colonel of Navarra, with the party at the house",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Soria detachment",
+              "role": "Joined the later support with grenadiers of Saboya and the Navarra battalion",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "cal": {
+          "name": "Mounted troops at Canohès",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Calatrava Cavalry",
+              "role": "Forty men under Tomás de San Juan",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Parties of Calatrava and Montesa",
+              "role": "Under Manuel de Freyre and Antonio Ovando",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "vel": {
+          "name": "Later mounted advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Velarde",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "José Moncada",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Príncipe Cavalry",
+              "role": "One squadron",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Algarve Cavalry",
+              "role": "Algarbe in the report",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Numancia",
+              "role": "One squadron",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Lusitania Dragoons",
+              "role": "Forty horse",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1088,7 +2073,7 @@
     {
       "time": "Afternoon",
       "title": "Poinsot goes beyond the plateau",
-      "why": "Poinsot crosses to the abandoned heights and follows the retreat toward Canohès. The Spanish horse turns on him. He falls back on a body of fresh troops under Barbantane.",
+      "why": "Poinsot crosses the abandoned heights. Vasco reinforces Canohès. His infantry and the mounted parties there drive back the French. Poinsot finds support from Barbantane at Mas Serre.",
       "cues": [
         [
           0.0,
@@ -1103,9 +2088,10 @@
       ],
       "watch": {
         "po": "Cross the plateau and return",
-        "ca": "Ride out from Canohès",
         "ba": "Secure the plateau",
-        "da": "Resume command in front"
+        "da": "Resume command in front",
+        "cal": "Rides out from Canohès",
+        "vas": "Reinforces the village"
       },
       "exit": [
         "he",
@@ -1113,7 +2099,8 @@
         "os",
         "co",
         "un",
-        "ea"
+        "ea",
+        "ca"
       ],
       "paths": {
         "po": [
@@ -1153,28 +2140,6 @@
             15
           ]
         ],
-        "ca": [
-          [
-            0,
-            -48,
-            28
-          ],
-          [
-            0.55,
-            -41,
-            23
-          ],
-          [
-            0.7,
-            -39,
-            21
-          ],
-          [
-            0.95,
-            -44,
-            25
-          ]
-        ],
         "ba": [
           [
             0,
@@ -1196,6 +2161,50 @@
             0,
             17
           ]
+        ],
+        "cal": [
+          [
+            0,
+            -48,
+            28
+          ],
+          [
+            0.55,
+            -41,
+            23
+          ],
+          [
+            0.7,
+            -39,
+            21
+          ],
+          [
+            0.95,
+            -44,
+            25
+          ]
+        ],
+        "vas": [
+          [
+            0,
+            -48,
+            39
+          ],
+          [
+            0.36,
+            -48,
+            29
+          ],
+          [
+            0.78,
+            -42,
+            15
+          ],
+          [
+            0.99,
+            -49,
+            25
+          ]
         ]
       },
       "move": {
@@ -1206,15 +2215,16 @@
       },
       "locations": {
         "po": "Near Mas Serre",
-        "ca": "Near Canohès",
         "ba": "East of Mas Serre",
-        "da": "Near Valley"
+        "da": "Near Valley",
+        "cal": "Near Canohès",
+        "vas": "Near Canohès"
       }
     },
     {
       "time": "Later",
       "title": "A second pursuit comes apart",
-      "why": "Dagobert leads a company of grenadiers back toward Canohès. The mounted troops return. The French recoil draws Poinsot’s party and Dugua’s gendarmes into the confusion.",
+      "why": "Dagobert leads grenadiers back towards Canohès. Velarde’s horsemen advance, with Príncipe and dragoons in front. The French recoil draws Poinsot’s party and Dugua’s gendarmes into the confusion.",
       "cues": [
         [
           0.0,
@@ -1229,9 +2239,10 @@
       ],
       "watch": {
         "da": "Advance and recoil",
-        "ca": "Turn back on the pursuers",
         "du": "Come from the French right",
-        "po": "Fall back toward Mas Serre"
+        "po": "Fall back toward Mas Serre",
+        "vel": "Leads the later pursuit",
+        "vas": "Brings up infantry"
       },
       "paths": {
         "da": [
@@ -1293,7 +2304,7 @@
             11
           ]
         ],
-        "ca": [
+        "vel": [
           [
             0,
             -44,
@@ -1309,6 +2320,23 @@
             -33,
             18
           ]
+        ],
+        "vas": [
+          [
+            0,
+            -49,
+            25
+          ],
+          [
+            0.54,
+            -43,
+            30
+          ],
+          [
+            0.96,
+            -39,
+            24
+          ]
         ]
       },
       "move": {
@@ -1320,8 +2348,9 @@
       "locations": {
         "da": "East of Canal passage",
         "du": "Northwest of Mas Serre",
-        "ca": "Near Approach to Canohès",
-        "po": "Near Mas Serre"
+        "po": "Near Mas Serre",
+        "vel": "Near Approach to Canohès",
+        "vas": "Near Canohès"
       },
       "smoke": [
         [
@@ -1332,12 +2361,15 @@
           -27,
           15
         ]
+      ],
+      "exit": [
+        "cal"
       ]
     },
     {
       "time": "By 19:30",
       "title": "The canal separates the pursuers",
-      "why": "Only about a hundred horsemen get across together. Barbantane, Dagobert, Dugua and Poinsot rally the French and overcome them. The main body retires. Perpignan and its camp remain in French hands.",
+      "why": "Fervel describes a small party isolated beyond the canal and overcome by the French. Ricardos reports an encounter by a wood and a withdrawal after dark. The French retain their camp at Perpignan.",
       "cues": [
         [
           0.0,
@@ -1352,10 +2384,10 @@
       ],
       "watch": {
         "cu": "Become isolated across the canal",
-        "ca": "Draw off with the main body",
         "du": "Rally at the channel",
         "da": "Turn back",
-        "ba": "Support the rally"
+        "ba": "Support the rally",
+        "vel": "Draw off with the main body"
       },
       "paths": {
         "cu": [
@@ -1377,10 +2409,6 @@
         ]
       },
       "move": {
-        "ca": [
-          -50,
-          31
-        ],
         "du": [
           -19,
           10
@@ -1396,15 +2424,24 @@
         "po": [
           -13,
           24
+        ],
+        "vel": [
+          -50,
+          31
+        ],
+        "vas": [
+          -44,
+          33
         ]
       },
       "locations": {
         "cu": "Near Canal passage",
-        "ca": "Near Canohès",
         "du": "Southeast of Canal bend",
         "da": "West of Mas Serre",
         "ba": "Near Mas Serre",
-        "po": "Southwest of Mas Serre"
+        "po": "Southwest of Mas Serre",
+        "vel": "Near Canohès",
+        "vas": "South of Canohès"
       },
       "smoke": [
         [
