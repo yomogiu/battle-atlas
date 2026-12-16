@@ -696,6 +696,7 @@ const crossings = new Map([
   ['cogoule', ['Rio ford']],
   ['flaut', ['Gordolasque ford', 'Del Vesco crossing']],
   ['gilette', ['Rabinel ford', 'Lower ford']],
+  ['forez', ['Roanne passage', 'Feurs passage']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
