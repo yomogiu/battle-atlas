@@ -2405,6 +2405,45 @@ test('Hardy precedes Cacault through Fontaine and the convoys reach Leernes sepa
   assert.ok(unit(b, 'e').pos.at(-1)[1] < b.pack.places.Leernes[1]);
 });
 
+test('the exchange of letters releases two battalions and separates four postings', () => {
+  const b = studies.get('charleroi-first');
+  assert.equal(unit(b, 'v').roster.length, 4);
+  assert.ok(unit(b, 'v').pos[2] && !unit(b, 'v').pos[3]);
+  for (const id of ['r', 'b', 'n', 'a']) assert.ok(unit(b, id).pos[3]);
+  assert.deepEqual(unit(b, 'r').pos[4], b.pack.places['Brussels road']);
+  assert.ok(!unit(b, 'f').pos[4]);
+});
+
+test('four columns on 2 June and a fifth detached for Gosselies', () => {
+  const b = studies.get('charleroi-relief');
+  assert.equal(b.sides[1].people, 33500);
+  assert.deepEqual(unit(b, 'c').pos[5], b.pack.places['Villers-Perwin']);
+  assert.deepEqual(unit(b, 'd').pos[5], b.pack.places['Trois-Burettes sector']);
+  assert.deepEqual(unit(b, 'i').pos.at(-1), b.pack.places.Genappe);
+  const g = studies.get('gosselies');
+  assert.ok(unit(g, 'd').pos[0] && unit(g, 'e').pos[0]);
+  assert.deepEqual(unit(g, 'c').pos[2], g.pack.places.Ransart);
+  assert.ok(unit(g, 'r').pos[2][1] > unit(g, 'c').pos[2][1]);
+  assert.ok(unit(g, 'h').pos[5][0] < unit(g, 'w').pos[5][0]);
+});
+
+test('Fromentin goes by Landelies, Soland crosses before the break, Monceau has a separate train', () => {
+  const b = studies.get('gosselies-retreat');
+  assert.deepEqual(unit(b, 'f').pos.at(-1), b.pack.places['Beaudribu farm']);
+  const bridge = b.pack.terrain.bridges[4];
+  assert.ok(unit(b, 's').pos[5][1] < 24 && unit(b, 's').pos[6][1] > 24);
+  assert.equal(bridgeType(bridge, 6), 'timber');
+  assert.equal(bridgeType(bridge, 7), 'broken');
+  const m = studies.get('monceau');
+  assert.equal(unit(m, 's').people, 10);
+  assert.equal(unit(m, 's').roster.length, 6);
+  assert.ok(unit(m, 'l').pos[0][0] < 0 && unit(m, 'l').pos[1][0] > 0);
+  assert.equal(bridgeType(m.pack.terrain.bridges[0], 2), 'pontoon');
+  assert.equal(bridgeType(m.pack.terrain.bridges[0], 3), 'absent');
+  assert.equal(unit(m, 'w').icon, 'wagon');
+  assert.ok(unit(m, 'w').pos.at(-1)[1] > 30);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
