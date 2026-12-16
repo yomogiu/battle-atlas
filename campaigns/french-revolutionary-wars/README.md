@@ -24,6 +24,8 @@ In April, armies came apart before they could make much contact with the Austria
 
 The brief contact at [Fontoy and Aumetz](battles/1792/fontoy.json) preceded Brunswick’s advance. Compare the three fortresses. [Longwy](battles/1792/longwy-1792.json) capitulated quickly, [Thionville](battles/1792/thionville.json) detained a separate force on the Moselle and the fall of [Verdun](battles/1792/verdun-1792.json) opened the approach to the Argonne.
 
+**Counting the garrison at Verdun.** The [printed note on page 227](https://archive.org/details/chuquet-les-guerres-de-la-revolution-v-01/page/n242/mode/2up) gives 176 at the depot of the 9th Chasseurs, where a transcription reads 116. With 176 the entries add to 4,128. That apparent precision hides an estimate of 1,300 shared between two volunteer battalions and a depot. Galbaud’s relief column never reached the town.
+
 The forest gave Dumouriez several passages to defend. [La Croix-aux-Bois](battles/1792/croix-aux-bois.json) shows why a small change in the guard mattered. After the pass was lost, the army went round the invaders by way of [Montcheutin](battles/1792/montcheutin.json). At [Valmy](battles/1792/valmy.json) compare Kellermann’s exposed ridge with Dumouriez’s position behind it. Brunswick still held the route toward Paris, but his army eventually withdrew east through the country it had just crossed.
 
 ### From Lille to the Main

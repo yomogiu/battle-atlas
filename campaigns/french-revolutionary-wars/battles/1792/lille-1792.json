@@ -28,6 +28,16 @@
       "J. Rickard · Siege of Lille, 25 September-7 October 1792",
       "https://www.historyofwar.org/articles/siege_lille_1792.html",
       "The summons, the continued inflow of troops and the effect of Brunswick’s withdrawal."
+    ],
+    [
+      "Arthur Chuquet · La retraite de Brunswick, scan",
+      "https://archive.org/details/lesguerresdelar03chuquoft",
+      "Pp. 243–246. The comparison of forces, Bryan, the specialists and the full 5 September list with dated arrivals. The first Manche is missing from the later table."
+    ],
+    [
+      "George F. Nafziger · 792HBW · French garrison and siege forces, Lille & Thionville, August-September 1792",
+      "https://web.archive.org/web/20161222180137id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792HBW.pdf",
+      "Pp. 1–2. Ruault, dated arrivals through 5 October and the columns of Ferrand and Lamarlière. Compare the incomplete volunteer list with the cited work by Chuquet."
     ]
   ],
   "view": [
@@ -383,7 +393,7 @@
         "commanders": [
           "Jean-Baptiste André Ruault de La Bonnerie"
         ],
-        "commandNote": "Ruault commanded the garrison. The local National Guard and the October relief columns had their own leaders.",
+        "commandNote": "Ruault commanded the city. Ferrand took 5,000 to Saint-Amand on 27 September, beyond this map. His men are separate from the October arrivals.",
         "people": 10000,
         "estimate": true,
         "units": [
@@ -420,6 +430,22 @@
               {
                 "name": "Calvados, Pas-de-Calais and 2nd National Volunteers",
                 "role": "Recorded on 21 September"
+              },
+              {
+                "name": "6th and 13th Cavalry",
+                "role": "With the garrison by 5 September"
+              },
+              {
+                "name": "3rd Artillery",
+                "role": "132 men listed on 5 September"
+              },
+              {
+                "name": "Champmorin, Garnier and Marescot",
+                "role": "Engineer command"
+              },
+              {
+                "name": "Guiscard",
+                "role": "Lieutenant colonel commanding the artillery"
               }
             ]
           },
@@ -439,7 +465,13 @@
             "location": "Northwest of Fives gate",
             "icon": "citizen",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Nicquet and Ovigneur",
+                "role": "Two local companies of 110 men each"
+              }
+            ]
           },
           {
             "id": "hussars",
@@ -613,7 +645,478 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The 5 September list in Chuquet includes the 1st Manche, omitted in the table based on his work. His text names Bryan where the table reads Bruan. His 11,000 foot and 1,840 horse give 12,840 against the modern estimate of 13,800. Ferrand’s column went to Saint-Amand.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Lille garrison and reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 10000,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste André Ruault de La Bonnerie",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Habsburg army before Lille",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 13800,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Albert of Saxe-Teschen",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "town": {
+          "name": "Line and volunteer garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste André Ruault de La Bonnerie",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "15th, 24th, 56th and 90th Line",
+              "role": "Listed on 5 September",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "1st Manche, 1st and 3rd Oise, 4th Somme",
+              "role": "Volunteer battalions listed on 5 September",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Eure, Nord and 2nd Somme",
+              "role": "Arrivals on 11, 14 and 20 September respectively",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Calvados, Pas-de-Calais and 2nd National Volunteers",
+              "role": "Recorded on 21 September",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "6th and 13th Cavalry",
+              "role": "With the garrison by 5 September",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "3rd Artillery",
+              "role": "132 men listed on 5 September",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Champmorin, Garnier and Marescot",
+              "role": "Engineer command",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Guiscard",
+              "role": "Lieutenant colonel commanding the artillery",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "guard": {
+          "name": "Lille National Guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bryan",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Nicquet and Ovigneur",
+              "role": "Two local companies of 110 men each",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "hussars": {
+          "name": "Mounted outposts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "belgians": {
+          "name": "Belgian battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "lam": {
+          "name": "Lamarlière’s reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lamarlière",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "74th and 87th Infantry",
+              "role": "Line regiments",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "6th, 8th, 14th, 15th, 16th and 17th Fédérés",
+              "role": "Six battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "late": {
+          "name": "Later infantry arrivals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "22nd Infantry",
+              "role": "Entered 4 October",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "19th Infantry",
+              "role": "Entered 5 October",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "front": {
+          "name": "Tyrolean light troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anton Sztáray",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "center": {
+          "name": "Centre at Flers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Albert of Saxe-Teschen",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Latour’s division",
+              "role": "Wenckheim’s brigade, including the Leeuven and Rousseau grenadiers",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Württemberg’s division",
+              "role": "Sztáray’s brigade, including Clerfayt and Alton infantry and Pückler grenadiers",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Beaulieu’s division",
+              "role": "Biela’s brigade, including Ligne, Murray and Colloredo infantry",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Civalart and Lambesc",
+              "role": "Cavalry brigades",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "right": {
+          "name": "Northern wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "left": {
+          "name": "Southern wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

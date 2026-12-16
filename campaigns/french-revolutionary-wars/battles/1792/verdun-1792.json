@@ -11,7 +11,7 @@
     "The Meuse divides the story of the siege. A Prussian army appeared on the heights east of the river. To the west, Galbaud was hurrying back toward the town he had commanded only weeks earlier.",
     "The town expected Galbaud at the Porte de France. His column had stopped at Varennes. The party that went out to meet him came home alone. Three days later the French left by that gate as Prussian troops entered from the opposite side."
   ],
-  "review": "Chuquet prints 4,128 in note 28. The listed numbers add to 4,068, including his allowance of 1,300 for three uncertain contingents. The display rounds to 4,100. The opposing 40,000 is an army estimate. The circumstances of Beaurepaire’s death remain disputed.",
+  "review": "The 9th Chasseurs depot has 176 men on the printed page. A transcription gives 116. The entries in print add to 4,128, including an allowance of 1,300 for three uncertain contingents. The display rounds to 4,100. The circumstances of Beaurepaire’s death remain disputed.",
   "accuracy": "The main Meuse channel and two gates orient an enlarged town. The minor channels, outer works and long stretch to Varennes are compressed. Kalkreuth’s light troops first appear on the west bank after a crossing beyond the map. The regulars’ several exit routes are omitted. The garrison estimate excludes the local National Guard and the relief column.",
   "sources": [
     [
@@ -28,6 +28,21 @@
       "Wikipedia · Battle of Verdun (1792)",
       "https://en.wikipedia.org/wiki/Battle_of_Verdun_(1792)",
       "The broad force comparison and the place of the siege in the invasion."
+    ],
+    [
+      "Arthur Chuquet · La première invasion prussienne, scan",
+      "https://archive.org/details/chuquet-les-guerres-de-la-revolution-v-01",
+      "Chapter on Verdun. The note reconstructing the strength from the Meuse commissioners and Neyon, including the estimated strength of three bodies and the printed total."
+    ],
+    [
+      "Arthur Chuquet · La première invasion prussienne, scan",
+      "https://archive.org/details/chuquet-les-guerres-de-la-revolution-v-01/page/n242/mode/2up",
+      "P. 227, continuation of the garrison note. The print reads 176 for the 9th Chasseurs. The digital transcription gives 116."
+    ],
+    [
+      "George F. Nafziger · 792IAD · Prussian forces, Battle of Valmy, 20 September 1792",
+      "https://web.archive.org/web/20161224022707id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAD.pdf",
+      "Pp. 1–2. Hohenlohe’s advance guard, the Schmettau and Wolfradt regiments, and Ében with Schenk and Legat on 20 September. Later organization only."
     ]
   ],
   "view": [
@@ -356,7 +371,7 @@
           "Nicolas-Joseph Beaurepaire",
           "Neyon"
         ],
-        "commandNote": "Beaurepaire held command until his death. Neyon, also written Deneyon, accepted command on 2 September.",
+        "commandNote": "Beaurepaire held command until his death. Neyon accepted the terms. The strength covers the garrison alone. Galbaud’s column never joined it.",
         "people": 4100,
         "estimate": true,
         "units": [
@@ -433,7 +448,7 @@
               },
               {
                 "name": "9th Chasseurs",
-                "role": "116 at the depot"
+                "role": "176 at the depot"
               },
               {
                 "name": "2nd Dragoons",
@@ -442,8 +457,13 @@
               {
                 "name": "1st Seine-et-Marne",
                 "role": "Volunteer depot, strength uncertain"
+              },
+              {
+                "name": "Gunners",
+                "role": "44 in the garrison calculation"
               }
-            ]
+            ],
+            "strengthNote": "The Seine-et-Marne depot shares a 1,300 estimate with Charente-Inférieure and Eure-et-Loir."
           },
           {
             "id": "patrols",
@@ -606,7 +626,475 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Chuquet’s figures total 4,128 when the 176 men of the 9th Chasseurs are read from the scan. Three bodies share an estimate of 1,300. The later Prussian return identifies the mounted advance and the Schenk and Legat battalions. It cannot establish which men entered the town.",
+      "sources": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French garrison and relief column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 4100,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas-Joseph Beaurepaire",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Neyon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Prussian army before Verdun",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 40000,
+            "rating": "limited",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles William Ferdinand, Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "anjou": {
+          "name": "1st Maine-et-Loire Volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 730,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas-Joseph Beaurepaire",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "vol": {
+          "name": "Other volunteer battalions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "1st Allier",
+              "role": "556 men in Chuquet’s reconstruction",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st Charente-Inférieure",
+              "role": "Lombard’s battalion, sent from Montmédy",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st Eure-et-Loir",
+              "role": "Arrived from Sedan just before the siege",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st and 2nd Marne, 5th Meurthe, 2nd Meuse and 3rd Paris",
+              "role": "Detachments under Neyon, together some 800 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "depots": {
+          "name": "Depot and specialist personnel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "92nd Line",
+              "role": "336 at the depot",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "9th Chasseurs",
+              "role": "176 at the depot",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "2nd Dragoons",
+              "role": "186 at the depot",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "1st Seine-et-Marne",
+              "role": "Volunteer depot, strength uncertain",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Gunners",
+              "role": "44 in the garrison calculation",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "patrols": {
+          "name": "Detachments on the Étain approaches",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "lombard": {
+          "name": "Lombard’s sortie",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lombard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "relief": {
+          "name": "Galbaud’s relief column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Thomas Galbaud",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Saône-et-Loire",
+              "role": "Volunteer battalion accompanying line infantry",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Hohenlohe’s mounted advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Hohenlohe",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Wolfradt Hussars",
+              "role": "Leading squadrons",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Schmettau Dragoons",
+              "role": "Leading squadrons",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "camp": {
+          "name": "Main Prussian camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles William Ferdinand, Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Köhler and Kleist",
+              "role": "Detached to cover the approach from Mars-la-Tour",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "west": {
+          "name": "Kalkreuth’s light troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Adolf von Kalckreuth",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Ében Hussars",
+              "role": "Five squadrons",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Schenk and Legat",
+              "role": "Fusiliers",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "entry": {
+          "name": "Prussian occupation force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Brunswick Grenadiers",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Hohenlohe Infantry",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Bayreuth Dragoons",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

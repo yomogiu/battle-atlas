@@ -869,6 +869,26 @@ test('the relief at Le Mans and the two different 31st formations at Savenay', (
   assert(unit(savenay, 'gr').commanders.includes('Pierre François Verger-Dubareau'));
 });
 
+test('the Verdun garrison reconciles to the print without the relief column', () => {
+  const b = studies.get('verdun-1792');
+  const depots = unit(b, 'depots').roster;
+  assert.equal(depots[1].name, '9th Chasseurs');
+  assert.match(depots[1].role, /^176 /);
+  const stated = (rows) => rows.reduce((total, row) => total + (parseInt(row.role, 10) || 0), 0);
+  const allier = unit(b, 'vol').roster[0];
+  const detachment = unit(b, 'vol').roster.at(-1);
+  assert.match(detachment.role, /800/);
+  const sharedEstimate = 1300;
+  assert.equal(stated(depots) + stated([allier]) + unit(b, 'anjou').people + 800 + sharedEstimate, 4128);
+});
+
+test('the disputed Chazot list does not turn the 4th Ardennes into a marching unit', () => {
+  const v = studies.get('croix-aux-bois').pack.orderOfBattle.verification;
+  assert.equal(v.units.fourth.participation.rating, 'disputed');
+  assert.equal(v.units.chazot.roster.find((u) => u.name === '3rd Ardennes').rating, 'disputed');
+  assert.equal(v.units.rear.roster.filter((u) => u.rating === 'disputed').length, 2);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

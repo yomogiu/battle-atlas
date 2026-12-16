@@ -28,6 +28,21 @@
       "J. Rickard · Battle of Valmy, 20 September 1792",
       "https://www.historyofwar.org/articles/battles_valmy.html",
       "The effect of losing the northern passage on the French concentration before Valmy."
+    ],
+    [
+      "Arthur Chuquet · Valmy, scan",
+      "https://archive.org/details/lesguerresdelar02chuquoft",
+      "Pp. 116–120, particularly the note on p. 119. The 4th Ardennes at Vouziers and the numbered list of Chazot’s troops. Same work as the transcript."
+    ],
+    [
+      "George F. Nafziger · 792IAB · Division Chazot, Armee du Nord, Battle of Croix Aux Bois, 15 September 1792",
+      "https://web.archive.org/web/20161222180208id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAB.pdf",
+      "P. 1. Chazot at La Croix-aux-Bois. The date, volunteer battalions, cavalry and allocation by column differ from Chuquet’s note."
+    ],
+    [
+      "George F. Nafziger · 792IAH · French Army, 16 September 1792",
+      "https://web.archive.org/web/20161222180229id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAH.pdf",
+      "Pp. 1–2. The 3rd Ardennes, 2nd Meuse, 7th and 23rd Cavalry in Dumouriez’s wider army on 16 September. Both Meurthe numbers occur."
     ]
   ],
   "view": [
@@ -443,7 +458,7 @@
             "commanders": [
               "Chazot"
             ],
-            "note": "The list covers the entire infantry detachment in Chuquet’s note 12. No particular battalion is assigned to either approach.",
+            "note": "The list covers the entire infantry detachment in Chuquet’s note 12. Neither column has a separate roll. The alternative list dates the action a day later and changes the numbers of two volunteer battalions.",
             "icon": "guard",
             "columns": 3,
             "rows": 3,
@@ -501,7 +516,7 @@
             "name": "Chazot’s five squadrons",
             "short": "Squadrons",
             "kind": "Mounted reserve",
-            "note": "The squadrons waited during the first assault. On the way back they covered the infantry.",
+            "note": "Chuquet gives five squadrons from the three regiments below. The other list divides the 2nd Dragoons and substitutes three squadrons of the 1st Cavalry for the other regiments.",
             "icon": "rider",
             "roster": [
               {
@@ -586,7 +601,432 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5,
+          6
+        ]
+      },
+      "summary": "Chuquet has the 1st Meurthe and 3rd Ardennes on 14 September, with the 4th still at Vouziers. The table dated the 15th has the 3rd Meurthe and 4th Ardennes and a different cavalry list. The return of the 16th supports the presence of the 7th and 23rd in the army.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Army of the Ardennes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 5000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles-François Dumouriez",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Chazot",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Austrian corps and Prussian observers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François de Croix, comte de Clerfayt",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "colomb": {
+          "name": "Colomb’s original guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Colomb",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "71st Infantry",
+              "role": "Line battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd Meuse",
+              "role": "Volunteers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd Dragoons",
+              "role": "1st Squadron",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "post": {
+          "name": "Remaining pass guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "fourth": {
+          "name": "4th Ardennes Volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "chazot": {
+          "name": "Chazot’s infantry · first column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chazot",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "71st Infantry",
+              "role": "Line infantry",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "98th Infantry",
+              "role": "Line infantry",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "29th Infantry",
+              "role": "Line infantry",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "1st Meurthe",
+              "role": "Volunteer battalion",
+              "rating": "disputed",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "1st Sarthe",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "3rd Paris",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "3rd Ardennes",
+              "role": "Volunteer battalion",
+              "rating": "disputed",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "2nd Meuse",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Seine-et-Oise",
+              "role": "Four companies",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "wing": {
+          "name": "Chazot’s infantry · second column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "rear": {
+          "name": "Chazot’s five squadrons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "2nd Dragoons",
+              "role": "Two squadrons",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "23rd Cavalry",
+              "role": "Two squadrons",
+              "rating": "disputed",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "7th Cavalry",
+              "role": "One squadron",
+              "rating": "disputed",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "light": {
+          "name": "Le Loup’s chasseurs and accompanying hussars",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Le Loup",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "first": {
+          "name": "Clerfayt Infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "reserve": {
+          "name": "Further Austrian reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Esterházy Hussars",
+              "role": "Several squadrons",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "legat": {
+          "name": "Legat Fusiliers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "The Prussian account places the battalion nearby as observers. It has no fighting part here."
+        }
+      }
+    }
   },
   "scenes": [
     {
