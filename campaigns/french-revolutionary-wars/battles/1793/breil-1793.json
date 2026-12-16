@@ -33,6 +33,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.85162,7.32117,44.00838,7.53883,urn:ogc:def:crs:EPSG::4326",
       "Roya loop and Lavina confluence. Width and sharp bends are exaggerated to leave room for the town."
+    ],
+    [
+      "George F. Nafziger · 793FAO · French Army of Italy, 7 June 1793",
+      "https://web.archive.org/web/20161224023647id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793FAO.pdf",
+      "Castillon, 7 June. The battalions of the 11th and the 1st Haute-Garonne are listed together with the 5th Var."
+    ],
+    [
+      "George F. Nafziger · 793FAM · Austro-Sardinian Army, 8 June 1793",
+      "https://web.archive.org/web/20161222181311id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793FAM.pdf",
+      "First battalion of the Queen’s regiment at Breil, here spelled Briel. The second battalion is at Brouis."
     ]
   ],
   "view": [
@@ -639,7 +649,213 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5,
+          6
+        ]
+      },
+      "summary": "The list for Castillon records 1,026 men of the 11th and 530 of the 1st Haute-Garonne. The Austrian and Sardinian table places part of the Queen’s regiment at Breil two days earlier. Neither gives assignments to the individual streets. Combret’s seven men rest on later testimony.",
+      "sources": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Jadart du Merbion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "General Saint-Hilaire",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      ],
+      "units": {
+        "l": {
+          "name": "Column by the main road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General Saint-Hilaire",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "11th Line",
+              "role": "Two battalions listed together at Castillon with 1,026 men on 7 June",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st Haute-Garonne",
+              "role": "530 in the same return",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "c": {
+          "name": "Column by the Lavina",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "r": {
+          "name": "Column from the cross",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "s": {
+          "name": "Seven men by the church",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 7,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "n": {
+          "name": "Roya posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "w": {
+          "name": "Lower town posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "t": {
+          "name": "Post at the tower",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

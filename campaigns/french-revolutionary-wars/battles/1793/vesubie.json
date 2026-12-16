@@ -33,6 +33,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.85892,7.20740,44.02108,7.43260,urn:ogc:def:crs:EPSG::4326",
       "Bends along the Vésubie and positions of the tributary valleys of the Infernet and Saint-Colomban."
+    ],
+    [
+      "Breil archive · Austro-Sardinian troops in the Vésubie, February 1793",
+      "https://archive.org/details/campagnesdansles01kreb/page/n458/mode/1up",
+      "P. XLIX. February stations at Utelle and Lantosque. The regulars at Lantosque add to 1,000 against a printed 950. The smaller groups at the posts are included in the wider station accounts."
+    ],
+    [
+      "George F. Nafziger · 793BAJ · Austro-Sardinian forces, Vesubie Valley, February 1793",
+      "https://web.archive.org/web/20161222180823id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793BAJ.pdf",
+      "Lantosque column of the February list. The entries for two Austrian companies, four Sardinian contingents, volunteers and Christ total 1,000."
+    ],
+    [
+      "George F. Nafziger · 793CAK · Situation, French Army of Italy, 5 March 1793",
+      "https://web.archive.org/web/20161222180907id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CAK.pdf",
+      "Camps at Saint-Arnould and L’Escarène. They postdate the separate climbs and identify the 50th and 91st in the sector."
     ]
   ],
   "view": [
@@ -564,6 +579,7 @@
     ]
   },
   "orderOfBattle": {
+    "strengthAt": "Lantosque station, February printed total before the arrival of men from Utelle",
     "sides": [
       {
         "name": "French Republic",
@@ -717,12 +733,14 @@
         ]
       },
       {
-        "name": "Kingdom of Sardinia",
+        "name": "Sardinia and Austria",
         "label": "Vésubie detachments",
         "flag": "red",
         "commanders": [
           "Major Balegno"
         ],
+        "commandNote": "The regular entries total 1,000 while the table prints 950. The 530 militia and 200 other men of the valley bring the printed total to 1,680. The 1,141 recorded at Utelle are separate.",
+        "people": 1680,
         "units": [
           {
             "id": "r",
@@ -767,11 +785,77 @@
             "commanders": [
               "Major Balegno"
             ],
-            "note": "Holds council at Lantosque. Viterbo from Utelle and officers from Moulinet are among those present.",
+            "note": "Viterbo from Utelle and officers from Moulinet attend Balegno’s council. The list gives the earlier February station, including parties stationed away from the village.",
             "at": "Lantosque",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Two Austrian companies",
+                "role": "300 in the February roll"
+              },
+              {
+                "name": "Tortona",
+                "role": "150 in the February roll"
+              },
+              {
+                "name": "Vercelli",
+                "role": "150 in the February roll"
+              },
+              {
+                "name": "Oneglia",
+                "role": "150 in the February roll"
+              },
+              {
+                "name": "Nice",
+                "role": "100 in the February roll"
+              },
+              {
+                "name": "Volunteers",
+                "role": "50 in the February roll"
+              },
+              {
+                "name": "Christ detail",
+                "role": "100 in the February roll"
+              },
+              {
+                "name": "Otto militia company",
+                "role": "100 in the February roll"
+              },
+              {
+                "name": "Conte militia company",
+                "role": "100 in the February roll"
+              },
+              {
+                "name": "Cagnoli militia company",
+                "role": "60 in the February roll"
+              },
+              {
+                "name": "Sena militia company",
+                "role": "105 in the February roll"
+              },
+              {
+                "name": "Contini militia company",
+                "role": "60 in the February roll"
+              },
+              {
+                "name": "Jalibo militia company",
+                "role": "40 in the February roll"
+              },
+              {
+                "name": "Valdiblora militia company",
+                "role": "35 in the February roll"
+              },
+              {
+                "name": "Prioris militia company",
+                "role": "30 in the February roll"
+              },
+              {
+                "name": "Other men of the valley",
+                "role": "200 in the February roll"
+              }
+            ]
           },
           {
             "id": "f",
@@ -786,7 +870,527 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The printed return gives 1,680 at Lantosque. Adding its entries, also listed in 793BAJ, gives 1,730. The difference lies in the regulars. The smaller force at Le Tournet is part of this command. Dagobert’s report describes the entry ahead of Brunet.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Luc-Siméon-Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sardinia and Austria",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 1680,
+            "rating": "disputed",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Balegno",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "g": {
+          "name": "Grenadiers of the 91st",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "m": {
+          "name": "Right of the advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Micas",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Corsican chasseurs",
+              "role": "Pass and pursuit with Dagobert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "28th Line",
+              "role": "Two grenadier companies, detached at Peïra Cava",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "61st Line",
+              "role": "Four companies in the later march to Le Figaret",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "d": {
+          "name": "Advance guard supports",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc-Siméon-Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "50th Line",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd Isère",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "Main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "v": {
+          "name": "1st Battalion, 91st Line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Colonel Vicose",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "t": {
+          "name": "Escort at Saint-Arnould",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "a": {
+          "name": "Relief for the advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "p": {
+          "name": "Supply convoy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "r": {
+          "name": "Le Tournet post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Rimberti",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Oneglia Regiment",
+              "role": "130 regulars",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Local militia",
+              "role": "Two companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Gaudissard force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "l": {
+          "name": "Valley command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Balegno",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Two Austrian companies",
+              "role": "300 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Tortona",
+              "role": "150 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Vercelli",
+              "role": "150 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Oneglia",
+              "role": "150 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Nice",
+              "role": "100 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Volunteers",
+              "role": "50 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Christ detail",
+              "role": "100 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Otto militia company",
+              "role": "100 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Conte militia company",
+              "role": "100 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Cagnoli militia company",
+              "role": "60 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Sena militia company",
+              "role": "105 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Contini militia company",
+              "role": "60 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jalibo militia company",
+              "role": "40 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Valdiblora militia company",
+              "role": "35 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Prioris militia company",
+              "role": "30 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Other men of the valley",
+              "role": "200 in the February roll",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "f": {
+          "name": "Le Pical post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

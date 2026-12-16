@@ -48,6 +48,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.80992,7.10449,43.97208,7.32951,urn:ogc:def:crs:EPSG::4326",
       "Courses of the Var, Tinée and Vésubie, including the bend below Le Cros."
+    ],
+    [
+      "Breil archive · Austro-Sardinian troops in the Vésubie, February 1793",
+      "https://archive.org/details/campagnesdansles01kreb/page/n458/mode/1up",
+      "P. XLIX. February stations at Utelle and Lantosque. The regulars at Lantosque add to 1,000 against a printed 950. The smaller groups at the posts are included in the wider station accounts."
+    ],
+    [
+      "George F. Nafziger · 793BAJ · Austro-Sardinian forces, Vesubie Valley, February 1793",
+      "https://web.archive.org/web/20161222180823id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793BAJ.pdf",
+      "Utelle, including the 2nd Saluzzo and the companies of Robaudi and Giletta. Compare the total with the printed roll from Breil."
+    ],
+    [
+      "George F. Nafziger · 793CAK · Situation, French Army of Italy, 5 March 1793",
+      "https://web.archive.org/web/20161222180907id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CAK.pdf",
+      "Distribution at Levens on 5 March. A check on possible units in the French columns."
     ]
   ],
   "view": [
@@ -651,6 +666,7 @@
     ]
   },
   "orderOfBattle": {
+    "strengthAt": "Utelle station, February return including the separate posts",
     "sides": [
       {
         "name": "French Republic",
@@ -739,6 +755,7 @@
           "Major Viterbo"
         ],
         "commandNote": "Viterbo of Saluzzo reports to Major Balegno at Lantosque.",
+        "people": 1141,
         "units": [
           {
             "id": "ch",
@@ -781,12 +798,24 @@
             "name": "First relief from Utelle",
             "short": "First relief",
             "kind": "Saluzzo and militia",
+            "commanders": [
+              "Lieutenant Marescial"
+            ],
             "people": 100,
-            "estimate": true,
             "note": "One of two detachments sent out at about half past seven. Its road leads to the sanctuary.",
             "icon": "swiss",
             "columns": 3,
-            "rows": 1
+            "rows": 1,
+            "roster": [
+              {
+                "name": "Saluzzo volunteers",
+                "role": "50 men"
+              },
+              {
+                "name": "Robaudi militia",
+                "role": "50 men"
+              }
+            ]
           },
           {
             "id": "ro",
@@ -797,11 +826,20 @@
               "Captain Robaudi"
             ],
             "people": 100,
-            "estimate": true,
             "note": "Sent towards La Villette. Some of Robaudi’s militia stay behind briefly as the plateau is abandoned.",
             "icon": "swiss",
             "columns": 3,
-            "rows": 1
+            "rows": 1,
+            "roster": [
+              {
+                "name": "Saluzzo volunteers",
+                "role": "50 men"
+              },
+              {
+                "name": "Robaudi militia",
+                "role": "50 men"
+              }
+            ]
           },
           {
             "id": "v",
@@ -811,15 +849,67 @@
             "commanders": [
               "Major Viterbo"
             ],
-            "note": "Rallies on Parabouquet behind three prepared posts. Receives Balegno’s order to join him at Lantosque.",
+            "note": "The reserve rallies behind three posts on Parabouquet, including Saint-Martin on the La Tour road. Balegno orders it to Lantosque. The roster covers the whole station, including the men outside the village.",
             "at": "Utelle",
             "icon": "swiss",
             "columns": 4,
             "rows": 2,
             "roster": [
               {
-                "name": "Saint-Martin",
-                "role": "Post also called Col de la Motta, on the road to La Tour"
+                "name": "2nd Saluzzo with grenadiers and chasseurs",
+                "role": "503 in the February roll"
+              },
+              {
+                "name": "Vercelli detail",
+                "role": "55 in the February roll"
+              },
+              {
+                "name": "Oneglia detail",
+                "role": "50 in the February roll"
+              },
+              {
+                "name": "Courten detail",
+                "role": "30 in the February roll"
+              },
+              {
+                "name": "Volunteers",
+                "role": "25 in the February roll"
+              },
+              {
+                "name": "Artillery",
+                "role": "18 in the February roll"
+              },
+              {
+                "name": "Robaudi militia company",
+                "role": "100 in the February roll"
+              },
+              {
+                "name": "Giletta militia company",
+                "role": "80 in the February roll"
+              },
+              {
+                "name": "Capatti militia company",
+                "role": "70 in the February roll"
+              },
+              {
+                "name": "Léa militia company",
+                "role": "50 in the February roll"
+              },
+              {
+                "name": "Bovis militia company",
+                "role": "30 in the February roll"
+              },
+              {
+                "name": "Masséna militia company",
+                "role": "20 in the February roll"
+              },
+              {
+                "name": "Falicon militia company",
+                "role": "30 in the February roll"
+              },
+              {
+                "name": "Men of Utelle and La Tour",
+                "role": "80 in the February roll"
               }
             ]
           },
@@ -848,7 +938,517 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9,
+          10
+        ]
+      },
+      "summary": "The station entries and the February transcription give 1,141 at Utelle. The two relief parties each include 50 of Robaudi’s 100 militia and 50 volunteers of Saluzzo. The 3rd Light, 70th and 91st are candidates for the attack. All three appear at Levens five days later.",
+      "sources": [
+        1,
+        2,
+        4,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Jadart du Merbion",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "people": {
+            "value": 1141,
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Viterbo",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "l": {
+          "name": "Left column from Saint-Martin",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "c": {
+          "name": "Centre column from Levens",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Jadart du Merbion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "3rd Light",
+              "role": "Several companies likely present",
+              "rating": "limited",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "70th and 91st Line",
+              "role": "Battalions probably present",
+              "rating": "limited",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "Detached companies",
+              "role": "Other grenadiers and chasseurs possible",
+              "rating": "limited",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Right column from Levens",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "d": {
+          "name": "Party on the direct path",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ch": {
+          "name": "Le Chaudan guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "gi": {
+          "name": "Lower posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Giletta",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "m": {
+          "name": "Sanctuary guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "a": {
+          "name": "First relief from Utelle",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Marescial",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Saluzzo volunteers",
+              "role": "50 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Robaudi militia",
+              "role": "50 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Second relief from Utelle",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Robaudi",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Saluzzo volunteers",
+              "role": "50 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Robaudi militia",
+              "role": "50 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "v": {
+          "name": "Utelle reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Viterbo",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Saluzzo with grenadiers and chasseurs",
+              "role": "503 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Vercelli detail",
+              "role": "55 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Oneglia detail",
+              "role": "50 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Courten detail",
+              "role": "30 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Volunteers",
+              "role": "25 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Artillery",
+              "role": "18 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Robaudi militia company",
+              "role": "100 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Giletta militia company",
+              "role": "80 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Capatti militia company",
+              "role": "70 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Léa militia company",
+              "role": "50 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Bovis militia company",
+              "role": "30 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Masséna militia company",
+              "role": "20 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Falicon militia company",
+              "role": "30 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Men of Utelle and La Tour",
+              "role": "80 in the February roll",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "f": {
+          "name": "Torriolo post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Ferrero",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "j": {
+          "name": "Saint-Joseph post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

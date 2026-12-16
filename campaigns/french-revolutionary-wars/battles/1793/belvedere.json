@@ -43,6 +43,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.95695,7.24938,44.04705,7.37462,urn:ogc:def:crs:EPSG::4326",
       "Vésubie, Gordolasque, the Planchette confluence and the Graus ravine."
+    ],
+    [
+      "George F. Nafziger · 793BAJ · Austro-Sardinian forces, Vesubie Valley, February 1793",
+      "https://web.archive.org/web/20161222180823id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793BAJ.pdf",
+      "Earlier distribution at Lantosque, before the concentrations near Belvédère."
+    ],
+    [
+      "George F. Nafziger · 793CAK · Situation, French Army of Italy, 5 March 1793",
+      "https://web.archive.org/web/20161222180907id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CAK.pdf",
+      "Stations on 5 March. The Hérault battalions are again separated after the action."
     ]
   ],
   "view": [
@@ -887,7 +897,542 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "The February table places Austrian companies and the Nice, Tortona and Christ contingents in the valley. Ravinel’s party is drawn from four companies in the later action. The March list places the 1st Hérault at Belvédère and the 2nd at Saint-Arnould. Their routes come from the reports of 2 March.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Luc-Siméon-Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia and Austria",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Balegno",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "m": {
+          "name": "3rd Bouches-du-Rhône",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sextius-Alexandre-François de Miollis",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "h": {
+          "name": "1st Hérault",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Macquard",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "d": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc-Siméon-Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Corsican chasseurs",
+              "role": "Advance guard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Grenadiers and chasseurs",
+              "role": "Companies from the other battalions",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Left detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hyacinthe-François-Joseph Despinoy",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "91st Line",
+              "role": "Grenadiers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "50th Line",
+              "role": "Part of a battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "p": {
+          "name": "Party for Mont Péla",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "b": {
+          "name": "Main column and 61st Line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Colonel Chartogne",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "61st Line",
+              "role": "Centre under Chartogne",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "91st Line",
+              "role": "Vicose, shown apart after deployment",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd Hérault",
+              "role": "Escalle, shown apart after deployment",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "v": {
+          "name": "91st Line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Colonel Vicose",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "e": {
+          "name": "2nd Hérault",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Colonel Escalle",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "a": {
+          "name": "Companies of the 91st",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "l": {
+          "name": "La Bollène post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "f": {
+          "name": "Flaut detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Baron Caravadossi",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Count Massa",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Nice and Tortona",
+              "role": "Volunteer detachments",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Christ Regiment",
+              "role": "One grenadier company",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Roquebillière detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "w": {
+          "name": "Belvédère force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Balegno",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Saluzzo",
+              "role": "Balegno’s own regiment",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Nice Regiment",
+              "role": "Grenadiers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Militia",
+              "role": "On the terraces",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "o": {
+          "name": "Austrian volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 180,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain de Ravinel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Leib, Ravinel, Paca and Major",
+              "role": "Parent companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

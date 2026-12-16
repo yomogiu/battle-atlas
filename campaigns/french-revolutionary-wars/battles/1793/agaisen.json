@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.83864,7.38023,43.95936,7.54777,urn:ogc:def:crs:EPSG::4326",
       "Courses of the Bévéra, lower Nièya and Basséra."
+    ],
+    [
+      "George F. Nafziger · 793CAK · Situation, French Army of Italy, 5 March 1793",
+      "https://web.archive.org/web/20161222180907id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CAK.pdf",
+      "The two French regiments in reserve at Nice on 5 March, before the advance to Sospel."
+    ],
+    [
+      "George F. Nafziger · 793CAL · Austro-Sardinian Army, 30 March 1793",
+      "https://web.archive.org/web/20161223082226id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CAL.pdf",
+      "Nice and the 8th Grenadiers in the left division on 30 March. The command at the crossing is supplied by the narrative."
     ]
   ],
   "view": [
@@ -771,7 +781,285 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      "summary": "The March tables put the 28th and 42nd in reserve at Nice and list the 8th Grenadiers and Nice under Pernigotti. The local report places the companies under their April commands. Saint-André’s estimate of the post predates the arrival of the second French party.",
+      "sources": [
+        1,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Armand-Louis de Gontaut-Biron",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia and Austria",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of Saint-André",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Michelangelo Colli",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "p": {
+          "name": "Agaisen guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "28th Line",
+              "role": "Grenadiers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Bouches-du-Rhône",
+              "role": "Grenadiers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Marseille",
+              "role": "Chasseurs",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Reinforcement from Sospel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "42nd Line",
+              "role": "Grenadiers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "28th Line",
+              "role": "Chasseurs",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "Town crossing guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "t": {
+          "name": "Pursuit along the road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "l": {
+          "name": "Column from Linière",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Chasseurs-carabiniers",
+              "role": "Light troops",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Militia",
+              "role": "Attached to the Linière column",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Column from the Nièya",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chevalier Radicati",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "c": {
+          "name": "Grenadiers at the pass",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Michelangelo Colli",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "8th Grenadiers",
+              "role": "One company",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Nice Regiment",
+              "role": "One grenadier company",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

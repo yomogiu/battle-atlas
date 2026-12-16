@@ -820,6 +820,16 @@ test('the force at Fréjus retains its September composition and the conflicting
   assert.equal(entry.rating, 'disputed');
 });
 
+test('the Vésubie station rolls keep the discrepancy in the Lantosque regulars visible', () => {
+  const utelle = studies.get('utelle-feb');
+  const lantosque = studies.get('vesubie');
+  const sum = (b, id) => unit(b, id).roster.reduce((n, row) => n + parseInt(row.role, 10), 0);
+  assert.equal(sum(utelle, 'v'), 1141);
+  assert.equal(sum(lantosque, 'l'), 1730);
+  assert.equal(lantosque.sides[1].people, 1680);
+  assert.equal(lantosque.pack.orderOfBattle.verification.sides[1].people.rating, 'disputed');
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
