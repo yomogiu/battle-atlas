@@ -2849,6 +2849,55 @@ test('Aywaille shows both passages of the Sougné ford and a different party at 
   assert.equal(unit(b, 'po').pos[5], null);
 });
 
+test('The Roer battle distinguishes a foothold on both wings from a centre still on the left bank', () => {
+  const b = studies.get('aldenhoven');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ma').pos[4], p['Düren']);
+  assert.ok(unit(b, 'ha').pos[5][0] > p['Winden passage'][0]);
+  assert.ok(unit(b, 'be').pos[6][1] < p['Ratheim passage'][1]);
+  assert.ok(unit(b, 'kl').pos[6][1] > p['Ratheim passage'][1]);
+  assert.ok(unit(b, 'ch').pos[7][0] < p['Jülich crossing'][0]);
+  assert.ok(unit(b, 'ch').pos[8][0] > p['Jülich crossing'][0]);
+});
+
+test('At Düren Lorges holds the town as Marceau returns from the lower ford before Hacquin appears', () => {
+  const b = studies.get('dueren');
+  const p = b.pack.places;
+  assert.ok(unit(b, 'ma').pos[2][0] > p['Mariaweiler passage'][0]);
+  assert.deepEqual(unit(b, 'lo').pos[3], p['Düren']);
+  assert.ok(unit(b, 'ha').pos[3][1] > p['Wooded heights'][1]);
+  assert.ok(distance(unit(b, 'ma').pos[4], p['East gate']) < 6);
+  assert.ok(distance(unit(b, 'ha').pos[5], p['Towards Binsfeld']) < 3);
+});
+
+test('Linnich loses its bridge after the outposts retire and Morlot turns away from Koslar', () => {
+  const b = studies.get('aldenhoven-plateau');
+  const p = b.pack.places;
+  const bridge = b.pack.terrain.bridges[0];
+  assert.deepEqual(unit(b, 'ln').pos[2], p.Gevenich);
+  assert.equal(bridgeType(bridge, 2), 'timber');
+  assert.equal(bridgeType(bridge, 3), 'broken');
+  assert.deepEqual(unit(b, 'mo').pos[5], p['River search']);
+  assert.deepEqual(unit(b, 'mo').pos[6], p.Rurdorf);
+  assert.equal(bridgeType(bridge, 7), 'timber');
+  assert.ok(unit(b, 'le').pos[7][0] > p['Linnich bridge'][0]);
+});
+
+test('At Ratheim the first party gets across before either completed bridge or the advance of Ney', () => {
+  const b = studies.get('ratheim');
+  const p = b.pack.places;
+  for (const bridge of b.pack.terrain.bridges.slice(2)) {
+    assert.equal(bridgeType(bridge, 4), 'absent');
+    assert.equal(bridgeType(bridge, 5), 'timber');
+  }
+  assert.ok(distance(unit(b, 'pa').pos[3], p.Krickelberg) < 4);
+  assert.deepEqual(unit(b, 'be').pos[3], p['The island']);
+  assert.equal(unit(b, 'dr').pos[4], null);
+  assert.ok(unit(b, 'ne').pos[5][0] > unit(b, 'dr').pos[5][0]);
+  assert.deepEqual(unit(b, 'kl').pos[7], p.Wassenberg);
+  assert.ok(unit(b, 'ri').pos[7][1] < 0 && unit(b, 'fr').pos[7][1] > 0);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -2882,6 +2931,9 @@ const crossings = new Map([
   ['sluis', ['Low tide passage']],
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['aywaille', ['Sougné ford', 'Nonceveux passage']],
+  ['aldenhoven', ['Mariaweiler ford', 'Southern crossing', 'Winden passage', 'Ratheim passage']],
+  ['dueren', ['Mariaweiler passage', 'Düren approach', 'Lendersdorf passage', 'Winden ford']],
+  ['ratheim', ['Island passage', 'Evening passage']],
   ['boxtel', ['Upstream sector']],
   ['boxtel-bridges', ['Western passage', 'Upstream crossing', 'Northern passage']],
   ['montcheutin', ['Termes', 'Mouron ford']],
