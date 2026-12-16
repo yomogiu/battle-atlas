@@ -11,7 +11,7 @@
     "Falmouth in the Massachusetts District of Maine occupied the site of modern Portland. Local men had briefly detained Henry Mowat there in May. In October Vice Admiral Samuel Graves ordered a punitive expedition along the New England coast. Mowat chose Falmouth.",
     "The settlement and the ships exchanged messages while residents tried to leave with their belongings. The accounts of the people ashore help explain how a naval expedition affected families who lost homes, shops, wharves and the means to earn a living before winter."
   ],
-  "review": "The Journal dates departure to 8 October with four ships, the article to the 6th with five including Symmetry. Bailey saw still more. Verify the supply ship’s presence, Mowat’s rank, two or four vessels carried away and militia resistance. Lossing denies a landing. Marshall and the Journal agree that people went ashore but differ about the opposition.",
+  "review": "Graves’s orders and the October 18 log agree on Canceaux, Symmetry, Halifax and Spitfire. A separate ship named Cat in the later list is unconfirmed. The October 19 log also mentions four prizes. Mowat’s own report of a landing under Fraser conflicts with Lossing’s account.",
   "accuracy": "The Fore River and the town occupy a single compressed view. Markers for families and the committee represent movements on land. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,16 @@
       "Journal of the American Revolution · Falmouth and Hampton",
       "https://allthingsliberty.com/2015/09/a-tale-of-two-cities-the-destruction-of-falmouth-and-the-defense-of-hampton/",
       "Cites Mowat’s orders and 19 October report, the Reverend Jacob Bailey and Daniel Tucker. Compares the landing and the town’s response with Hampton a week later."
+    ],
+    [
+      "George F. Nafziger · 775AAB · British North American squadron, 1 January 1775",
+      "https://web.archive.org/web/20161224020514id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/775AAB.PDF",
+      "January station list, p. 1. Canceaux under Mowat in New Hampshire and Halifax under Nunn in Casco Bay. Do not transfer the earlier crew figures to October."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 2",
+      "https://archive.org/details/navaldocumentsof02unit",
+      "Graves’s orders, p. 324. Canceaux’s log, pp. 501–502 and 516. Mowat to Graves, October 19, pp. 513–516, names Fraser and reports four vessels taken."
     ]
   ],
   "view": [
@@ -281,24 +291,11 @@
             "location": "East of Eastern approach"
           },
           {
-            "id": "cat",
-            "name": "Cat · Squadron ship",
-            "short": "Cat",
-            "kind": "Attached ship",
-            "note": "Named with the squadron in the article. The order in which these ships anchored is approximate.",
-            "at": [
-              40,
-              24
-            ],
-            "icon": "ship",
-            "location": "Eastern approach"
-          },
-          {
             "id": "hal",
             "name": "Halifax · Schooner",
             "short": "Halifax",
             "kind": "Royal Navy schooner",
-            "note": "The schooner in the published list. The Reverend Jacob Bailey’s description identifies ships by appearance and gives a different count.",
+            "note": "Graves calls Halifax a schooner in his orders. An editorial note in the naval collection describes a brig. The presence of the vessel is clear.",
             "at": [
               60,
               35
@@ -321,31 +318,273 @@
           },
           {
             "id": "sym",
-            "name": "Symmetry · Possible auxiliary",
+            "name": "Symmetry · Transport",
             "short": "Symmetry",
-            "kind": "Supply vessel",
-            "note": "The article includes Symmetry. Other accounts give only four ships. This marker stays apart from the inner anchorage because participation in the bombardment is unverified.",
+            "kind": "Transport in Mowat’s squadron",
+            "note": "Graves’s instructions name Symmetry and the log of Canceaux lists her at Falmouth. The exact order of anchoring remains approximate.",
             "at": [
-              32,
-              33
+              40,
+              24
             ],
             "icon": "ship",
-            "location": "Southwest of Eastern approach",
-            "separate": true
+            "location": "Eastern approach"
           },
           {
             "id": "lan",
             "name": "Landing parties · Waterfront",
             "short": "Landing parties",
             "kind": "Sailors and marines",
-            "note": "The Journal describes parties landing to burn buildings. These sailors and marines came from the ships already shown. Individual boat crews are not identified.",
+            "note": "Mowat reports a party of seamen and Marines under Fraser. The participants came from the ships already shown. Individual boat crews remain uncertain.",
             "rows": 3,
             "columns": 4,
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Mr Fraser"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The January list links Mowat to Canceaux. The October orders and the ship’s log agree on four vessels including Symmetry. The later list’s additional Cat is omitted. The October 19 log distinguishes the squadron from two schooners and two sloops taken as prizes. Mowat specifically describes the party ashore under Fraser.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Falmouth committee and militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          }
+        },
+        {
+          "name": "Royal Navy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Mowat",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "com": {
+          "name": "Town committee · Deputation",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Nathaniel Coffin",
+              "role": "Physician, named with the deputation",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Local militia · Guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          }
+        },
+        "fam": {
+          "name": "Residents · Falmouth Neck",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "note": "This marker traces civilians leaving town. It has no military strength."
+        },
+        "can": {
+          "name": "Canceaux · Henry Mowat",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Mowat",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "The orders identify Mowat as a lieutenant."
+        },
+        "hal": {
+          "name": "Halifax · Schooner",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "note": "Vessel type differs in the editorial apparatus. The label follows Graves’s wording."
+        },
+        "spi": {
+          "name": "Spitfire · Sloop",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          }
+        },
+        "sym": {
+          "name": "Symmetry · Transport",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          }
+        },
+        "lan": {
+          "name": "Landing parties · Waterfront",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mr Fraser",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "Mowat’s report and Marshall describe a landing. Lossing disputes it."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -363,10 +602,6 @@
           35,
           22
         ],
-        "cat": [
-          23,
-          20
-        ],
         "hal": [
           49,
           26
@@ -376,8 +611,8 @@
           31
         ],
         "sym": [
-          55,
-          36
+          23,
+          20
         ],
         "mil": [
           -20,
@@ -386,10 +621,9 @@
       },
       "locations": {
         "can": "Northwest of Eastern approach",
-        "cat": "Southeast of Inner harbor",
         "hal": "East of Eastern approach",
         "spi": "Southwest of Eastern approach",
-        "sym": "Southeast of Eastern approach",
+        "sym": "Southeast of Inner harbor",
         "mil": "West of Town center"
       }
     },
@@ -408,10 +642,6 @@
           3,
           15
         ],
-        "cat": [
-          -10,
-          14
-        ],
         "hal": [
           16,
           17
@@ -427,15 +657,19 @@
         "mil": [
           -14,
           -3
+        ],
+        "sym": [
+          -10,
+          14
         ]
       },
       "locations": {
         "can": "West of Inner harbor",
-        "cat": "Southwest of Falmouth wharves",
         "hal": "Inner harbor",
         "spi": "Southwest of Falmouth wharves",
         "com": "Falmouth wharves",
-        "mil": "Southwest of Town center"
+        "mil": "Southwest of Town center",
+        "sym": "Southwest of Falmouth wharves"
       }
     },
     {
@@ -544,10 +778,6 @@
         "lan"
       ],
       "move": {
-        "cat": [
-          18,
-          16
-        ],
         "can": [
           32,
           21
@@ -561,8 +791,8 @@
           21
         ],
         "sym": [
-          62,
-          38
+          18,
+          16
         ],
         "com": [
           -30,
@@ -570,11 +800,10 @@
         ]
       },
       "locations": {
-        "cat": "East of Inner harbor",
         "can": "West of Eastern approach",
         "hal": "East of Eastern approach",
         "spi": "Southwest of Inner harbor",
-        "sym": "Southeast of Eastern approach",
+        "sym": "East of Inner harbor",
         "com": "Southeast of Road off the Neck"
       }
     }

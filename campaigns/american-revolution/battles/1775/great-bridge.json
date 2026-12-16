@@ -11,7 +11,7 @@
     "The post left by Lord Dunmore in November had become Fort Murray, on the Norfolk side of the Southern Branch of the Elizabeth River. Colonel William Woodford reached the opposite end of the crossing on 2 December. Skirmishes continued at a ferry farther downriver, where Black Loyalists served with British regulars.",
     "Woodford’s return of 10 December lists 430 in the 2nd Virginia Regiment and 287 in the Culpeper Minute Battalion. His eleven companies account for 717 people. The return also lists 180 from Carolina. These are numbers for the camp after the battle. A much smaller guard met the advance."
   ],
-  "review": "Check 60 versus 90 at the works, the presence of light infantry alongside Fordyce’s grenadiers, the precise losses and the number of North Carolinians already present. The Ethiopian Regiment’s planned diversion did not take place. Sources differ about the reason. The eleven companies and their junior officers are organizational listings. Individual attendance needs checking.",
+  "review": "Dunmore names Captain Leslie, Fordyce and two lieutenants killed, including another Leslie. Virginia reports name the wounded prisoner Batut. The guard estimates of 60 and 90 may cover different posts. The Ethiopian Regiment’s planned diversion did not occur. Company lists and the December 10 return cannot establish individual attendance on December 9.",
   "accuracy": "The crossing is enlarged. The detached men at the works also appear on their parent company lists. The separate ferry landing is outside the frame. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,21 @@
       "American Battlefield Trust · Great Bridge · The road to Norfolk",
       "https://www.battlefields.org/learn/revolutionary-war/battles/great-bridge",
       "Names Batut and light infantry as well as grenadiers. Follows the action through Leslie’s retreat and the night evacuation. Compare the British casualty figure with Lossing."
+    ],
+    [
+      "George F. Nafziger · 775LAA · American Army of the United Colonies, December 1775",
+      "https://web.archive.org/web/20161224020647id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/775LAA.pdf",
+      "Page 2, army near Norfolk under Howe in December. This identifies the 2nd Virginia, Culpeper and 2nd North Carolina in the later command, without giving their December 9 strengths."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 3",
+      "https://archive.org/details/navaldocumentsof03unit",
+      "Virginia accounts on pp. 28–29 and 39–41. Dunmore’s report, pp. 140–141, names Captain Leslie, Fordyce and the two lieutenants killed."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 4",
+      "https://archive.org/details/americanarchives04forcuoft",
+      "December correspondence on Great Bridge, cols. 227–230, including the guard under Lieutenant Travis and Stevens’s Culpeper movement."
     ]
   ],
   "view": [
@@ -358,10 +373,7 @@
             "name": "Pickett · Detached men",
             "short": "Pickett",
             "kind": "Culpeper Minute Battalion",
-            "commanders": [
-              "Men of Captain William Pickett"
-            ],
-            "note": "Men of Captain William Pickett’s Fauquier company held a position to the side of the crossing. John Marshall, later chief justice, was a lieutenant in this company. The station of each officer is uncertain.",
+            "note": "A detachment came from William Pickett’s Fauquier company. Neither his personal command of this detachment nor the exact place of Lieutenant John Marshall is established.",
             "at": [
               -11,
               15
@@ -471,7 +483,17 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Norfolk road"
+            "location": "Norfolk road",
+            "roster": [
+              {
+                "name": "Lieutenant Napier",
+                "role": "Killed, 14th Foot"
+              },
+              {
+                "name": "Lieutenant Leslie",
+                "role": "Killed, distinct from Captain Samuel Leslie"
+              }
+            ]
           },
           {
             "id": "ford",
@@ -544,7 +566,682 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Woodford’s six companies and five from Culpeper are reconstructed in the Journal. The next day’s return lists 430, 287 and 180 North Carolinians respectively. Nafziger’s December return covers Howe’s later force near Norfolk. Neither establishes how many North Carolinians fought on December 9. Dunmore confirms that the diversion failed.",
+      "sources": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Virginia forces",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Woodford",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Loyalist",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Leslie",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "wood": {
+          "name": "Woodford · 2nd Virginia Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Woodford",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Charles Scott",
+              "role": "Lieutenant colonel",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Alexander Spotswood",
+              "role": "Major",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "William Fontaine",
+              "role": "Captain · Buckingham District",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Marks",
+              "role": "Lieutenant · Fontaine’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Thomas Hughes",
+              "role": "Lieutenant · Fontaine’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "William Robinson",
+              "role": "Ensign · Fontaine’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "George Nicholas",
+              "role": "Captain · Elizabeth City District",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Beverley Dickenson",
+              "role": "Lieutenant · Nicholas’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Thomas Russell",
+              "role": "Lieutenant · Nicholas’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Merrit Moore",
+              "role": "Ensign · Nicholas’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "George Johnston",
+              "role": "Captain · Prince William District",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Thomas Tibbs",
+              "role": "Lieutenant · Johnston’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "William Sanford",
+              "role": "Lieutenant · Johnston’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Peyton Harrison",
+              "role": "Ensign · Johnston’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Richard Kidder Meade",
+              "role": "Captain · Southampton District",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Edward Travis",
+              "role": "Lieutenant · Meade’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Bullar Claiborne",
+              "role": "Lieutenant · Meade’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Nicholas",
+              "role": "Ensign · Meade’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Richard Parker",
+              "role": "Captain · Lancaster District",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Catesby Jones",
+              "role": "Lieutenant · Parker’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Monroe",
+              "role": "Lieutenant · Parker’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Alexander Parker",
+              "role": "Ensign · Parker’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "William Taliaferro",
+              "role": "Captain · Caroline District",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Willis",
+              "role": "Lieutenant · Taliaferro’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Seymore Hooe",
+              "role": "Lieutenant · Taliaferro’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Benjamin Holmes",
+              "role": "Ensign · Taliaferro’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "North Carolina troops",
+              "role": "180 on the return of 10 December. Timing of arrivals uncertain.",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Robert Howe",
+              "role": "Colonel, North Carolina reinforcements after the battle",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "Officers are listed by company. Appointment alone does not place each junior officer at the bridge. The last two entries are later reinforcements, outside the regiment."
+        },
+        "guard": {
+          "name": "Travis · Meade’s detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Travis",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                8
+              ]
+            }
+          ],
+          "note": "The reports do not resolve whether all 60 to 90 men belonged to Meade’s company."
+        },
+        "pick": {
+          "name": "Pickett · Detached men",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "note": "Company affiliation is established. Pickett’s personal attendance with this party is uncertain."
+        },
+        "culp": {
+          "name": "Stevens · Culpeper Minutemen",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Stevens",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Edward Stevens",
+              "role": "Lieutenant colonel",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Thomas Marshall",
+              "role": "Major",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Abraham Buford",
+              "role": "Captain · Culpeper County",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Jameson",
+              "role": "Captain · Culpeper County",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Gabriel Long",
+              "role": "Lieutenant · Jameson’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "David Jameson",
+              "role": "Ensign · Jameson’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "William Pickett",
+              "role": "Captain · Fauquier County",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Marshall",
+              "role": "Lieutenant · Pickett’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Chilton",
+              "role": "Captain · Fauquier County",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Jonathan Keith",
+              "role": "Lieutenant · Chilton’s company",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Joseph Spencer",
+              "role": "Captain · Orange County",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The eleven names describe five companies and field officers. Individual stations are unknown for most."
+        },
+        "sent": {
+          "name": "Sentries · Forward watch",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "note": "The contemporary account describes an alarm. The position of the sentries follows the later reconstruction."
+        },
+        "les": {
+          "name": "Leslie · Reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Leslie",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Napier",
+              "role": "Killed, 14th Foot",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Lieutenant Leslie",
+              "role": "Killed, distinct from Captain Samuel Leslie",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "ford": {
+          "name": "Fordyce · 14th Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Fordyce",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Batut",
+              "role": "Lieutenant, named by the Trust",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Light infantry",
+              "role": "Participation reported by the Trust",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "The Trust uses Fordice. The Virginia reports place Batut among the prisoners. The light infantry attribution is less certain."
+        },
+        "nav": {
+          "name": "Naval party · Crossing support",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "note": "A naval contingent is described in the secondary account. A separate named company or return has not been established."
+        },
+        "loy": {
+          "name": "Loyalists · Reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Ethiopian Regiment",
+              "role": "Earlier ferry actions, planned diversion did not occur",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            },
+            {
+              "name": "Ned of Kemp’s Landing",
+              "role": "Captured near the ferry before 9 December",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "George of Suffolk",
+              "role": "Captured near the ferry before 9 December",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The two prisoners belong to earlier ferry operations. They are excluded from the December 9 contingent."
+        }
+      }
+    }
   },
   "scenes": [
     {

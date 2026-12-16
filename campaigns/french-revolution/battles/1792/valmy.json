@@ -18,7 +18,7 @@
     [
       "Arthur Chuquet · Valmy, pp. 124–148",
       "https://www.mediterranee-antique.fr/Fichiers_PdF/ABC/Chuquet/Valmy_Bataille.pdf#page=124",
-      "Sequence, unit groupings and strength estimates on p. 146, including note 2"
+      "PDF pp. 124–148. See p. 132 for both lines, p. 139 for Frégeville’s 8,000, p. 140 for La Lune and p. 146 note 2 for Chuquet’s figures."
     ],
     [
       "Arthur Chuquet · The cannonade, §§ VIII–XIII",
@@ -34,6 +34,26 @@
       "Assemblée nationale · Valmy, 230 years on",
       "https://presidence-16-braun-pivet.assemblee-nationale.fr/pdf/show/31384/discoursPDF/2022-09-20_Discours%20de%20Mme%20Ya%C3%ABl%20Braun-Pivet%2C%20Pr%C3%A9sidente%20de%20l%E2%80%99Assembl%C3%A9e%20nationale%20-%20230e%20anniversaire%20de%20la%20Bataille%20de%20Valmy.pdf#page=2",
       "Weather and political context"
+    ],
+    [
+      "George F. Nafziger · 792IAC · French forces, Battle of Valmy, 20 September 1792",
+      "https://web.archive.org/web/20161223081634id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAC.pdf",
+      "Pages 1–3 distinguish Dumouriez and Kellermann, Stengel’s brigade, Pully’s 8th and 10th cavalry and Valence’s reserve."
+    ],
+    [
+      "George F. Nafziger · 792IAD · Prussian forces, Battle of Valmy, 20 September 1792",
+      "https://web.archive.org/web/20161224022707id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAD.pdf",
+      "Pages 1–2 give Brunswick and Hohenlohe’s commands. Ernest and Müffling appear under Köhler in the detached corps."
+    ],
+    [
+      "George F. Nafziger · 792IAI · Hohenlohe's Advanced Guard, Battle of Valmy, 1st Phase, 20 September 1792",
+      "https://web.archive.org/web/20161223081648id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAI.pdf",
+      "First phase, p. 1. Hohenlohe’s first column includes Renouard and Müffling. Ernest does not appear in this table."
+    ],
+    [
+      "George F. Nafziger · 792IAJ · Deployment of the Prussians, Battle of Valmy, 20 September 1792",
+      "https://web.archive.org/web/20161224022841id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAJ.pdf",
+      "Pages 1–2. The later deployment places three fusilier battalions in support and lists five regiments in the first royal line. The source credit is Chuquet."
     ]
   ],
   "terrain": {
@@ -145,7 +165,8 @@
         "name": "French forces",
         "label": "France",
         "commanders": [
-          "François Christophe Kellermann"
+          "François Christophe Kellermann",
+          "Charles-François Dumouriez"
         ],
         "flag": "france",
         "people": 36000,
@@ -186,7 +207,7 @@
           },
           {
             "id": "stengel",
-            "name": "Stengel’s division",
+            "name": "Stengel’s detachment",
             "short": "Stengel",
             "kind": "Advance guard",
             "commanders": [
@@ -195,7 +216,8 @@
             "icon": "veteran",
             "people": 6000,
             "estimate": true,
-            "note": "Henri Stengel led troops detached by Dumouriez. Chuquet estimates 6,000 men. A contemporary recollection gives 8,000."
+            "note": "Henri Stengel led troops detached by Dumouriez. Chuquet estimates 6,000 men. A contemporary recollection gives 8,000.",
+            "commandNote": "Nafziger lists a brigade under Leveneur. Chuquet counts the larger body of troops under Stengel on the field."
           },
           {
             "id": "valence",
@@ -212,7 +234,8 @@
               39
             ]
           }
-        ]
+        ],
+        "commandNote": "Kellermann led the Army of the Centre on the ridge. Dumouriez commanded the Army of the North and sent reinforcements. The French total includes both commands."
       },
       {
         "name": "Prussian forces",
@@ -258,7 +281,11 @@
               }
             ],
             "columns": 4,
-            "strengthNote": "Mixed"
+            "strengthNote": "Mixed",
+            "commanders": [
+              "Prince of Hohenlohe"
+            ],
+            "commandNote": "The three battalions are the supports in the deployment account. Earlier marching columns and administrative brigades differ."
           },
           {
             "id": "main",
@@ -270,11 +297,11 @@
               "Duke of Brunswick"
             ],
             "icon": "officer",
-            "note": "The Duke of Brunswick directed the advance. The main body formed behind the vanguard. Its first line included six regiments. The crown prince led the second.",
+            "note": "The Duke of Brunswick directed the advance. The main body formed behind the vanguard. Chuquet counts six first-line regiments. Nafziger’s deployment table lists five. The crown prince led the second.",
             "children": [
               {
                 "name": "First line",
-                "role": "Six regiments",
+                "role": "Six regiments in Chuquet’s account",
                 "offset": [
                   4,
                   0
@@ -303,7 +330,355 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "summary": "Nafziger’s returns separate Dumouriez’s Army of the North from Kellermann’s Army of the Centre. The Prussian tables describe different stages. The three fusilier battalions belong together in the deployment table, while the first-phase table names only two of them. The deployment cites Chuquet, so agreement there does not count as independent corroboration.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French forces",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Christophe Kellermann",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Charles-François Dumouriez",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 36000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "The 36,000 estimate covers the battle line, including troops from both commands. Chuquet gives about 52,000 in the wider force."
+        },
+        {
+          "name": "Prussian forces",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 34000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "Chuquet allows for absences in estimating 34,000. The tables count formations."
+        }
+      ],
+      "units": {
+        "center": {
+          "name": "Army of the Centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Christophe Kellermann",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 16000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "children": [
+            {
+              "name": "Infantry lines",
+              "role": "Two lines on the crest",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pully’s cavalry",
+              "role": "8th and 10th cavalry",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "stengel": {
+          "name": "Stengel’s detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri Stengel",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 6000,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "note": "The estimate refers to troops under Stengel at Valmy. The brigade list alone cannot establish this headcount."
+        },
+        "valence": {
+          "name": "Valence’s reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Valence",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "advance": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Hohenlohe",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Renouard",
+              "role": "Fusilier battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Ernest",
+              "role": "Fusilier battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Müffling",
+              "role": "Fusilier battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            }
+          ],
+          "note": "Use the deployment table for these battalions’ role and the organizational table for their parent commands."
+        },
+        "main": {
+          "name": "Royal army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "First line",
+              "role": "Six regiments in Chuquet’s account",
+              "rating": "disputed",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Crown prince’s line",
+              "role": "Six battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "note": "The first-line entries disagree. The crown prince’s six battalions agree."
+        },
+        "road": {
+          "name": "Road contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "Chuquet places three regiments at La Lune in the afternoon. The earlier list in 792IAJ does not establish this later movement."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -814,5 +1189,6 @@
       ],
       "mist": 0.025
     }
-  ]
+  ],
+  "review": "Chuquet gives six first-line regiments, including Romberg and Thadden. Nafziger’s 792IAJ lists five, including Wolframsdorf, and cites Chuquet. Compare phase and nomenclature before reconciling the lists. Stengel’s reported 6,000 and 8,000 also differ."
 }

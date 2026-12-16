@@ -11,7 +11,7 @@
     "After Great Bridge, Lord Dunmore gave up Norfolk. Ships in the Elizabeth River became a refuge for Loyalists and their families. Many Black Virginians who had sought freedom with the British now faced hunger and abandonment. Virginia and North Carolina troops entered the town.",
     "Who destroyed Norfolk depends on which part of the story one follows. British landing parties set the waterfront alight. Some Patriot troops looted and burned property, and Virginia authorities later ordered the remaining buildings destroyed. Residents on both sides lost homes and livelihoods."
   ],
-  "review": "The Journal article dates Howe’s combined command to 14 December. Lossing has him joining Woodford the following morning. The display follows the Journal and Wikipedia on an afternoon bombardment. Lossing says 4 a.m. and Marshall describes the night. The commission’s valuations and the categories of property counted merit review alongside the house totals.",
+  "review": "Howe’s morning return of December 17 confirms the five entries and total. The Journal and Lossing differ by one day on his arrival. For January 1, Liverpool and Kingfisher record 3 p.m. and Otter records 4 p.m. The logs favor the afternoon over Lossing’s 4 a.m. and identify Matthew Squire as Otter’s captain.",
   "accuracy": "Buildings stand for the original street plan throughout the fire. The view covers only the Norfolk bank. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Journal of the American Revolution · Norfolk, Virginia, Sacked",
       "https://allthingsliberty.com/2017/11/norfolk-virginia-sacked-north-carolina-virginia-troops/",
       "Table 1 gives five American strength entries. Tables 2 and 3 separate British damage, state troops’ actions and the convention’s order. Includes the Otter journal and Bellew’s warning."
+    ],
+    [
+      "George F. Nafziger · 775LAA · American Army of the United Colonies, December 1775",
+      "https://web.archive.org/web/20161224020647id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/775LAA.pdf",
+      "Page 2, army near Norfolk. The five December lines count officers, NCOs, staff and rank and file present under arms. The two minute battalions differ from the categories in the December 17 return."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 3",
+      "https://archive.org/details/navaldocumentsof03unit",
+      "Norfolk correspondence, pp. 119 and 228. January 1 journals of Liverpool, Kingfisher and Otter, pp. 563–565, identify their captains, the afternoon timing and the landing."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 4",
+      "https://archive.org/details/americanarchives04forcuoft",
+      "Morning return of the forces under Colonel Howe, Norfolk, December 17, cols. 278–279. Individual strengths and total in the Journal’s table 1 derive from this return."
     ]
   ],
   "view": [
@@ -290,7 +305,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southwest of Road out of Norfolk"
+            "location": "Southwest of Road out of Norfolk",
+            "commanders": [
+              "Edward Stevens"
+            ]
           }
         ]
       },
@@ -309,7 +327,7 @@
             "commanders": [
               "John Murray"
             ],
-            "note": "John Murray, Earl of Dunmore, directed operations from the river. The vessel Dunmore was one of four named in the line off Norfolk.",
+            "note": "Liverpool’s log names Dunmore as the vessel from which boats put off at four. The marker also stands for the governor’s command afloat. His exact ship throughout the period is uncertain.",
             "at": [
               -26,
               -21
@@ -323,7 +341,10 @@
             "short": "Liverpool",
             "kind": "Royal Navy frigate",
             "note": "Captain Henry Bellew arrived with a supply vessel in December. He demanded provisions and protested the guard parades ashore.",
-            "icon": "ship"
+            "icon": "ship",
+            "commanders": [
+              "Henry Bellew"
+            ]
           },
           {
             "id": "ott",
@@ -331,9 +352,9 @@
             "short": "Otter",
             "kind": "Royal Navy sloop",
             "commanders": [
-              "Matthew Squires"
+              "Matthew Squire"
             ],
-            "note": "Captain Matthew Squires commanded Otter. The ship’s journal describes shots from shore by 14 December.",
+            "note": "Captain Matthew Squire commanded Otter. The ship’s journal describes shots from shore by 14 December.",
             "at": [
               -19,
               -6
@@ -352,7 +373,10 @@
               10
             ],
             "icon": "ship",
-            "location": "South of Elizabeth River"
+            "location": "South of Elizabeth River",
+            "commanders": [
+              "James Montagu"
+            ]
           },
           {
             "id": "lan",
@@ -383,7 +407,392 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Howe’s morning return lists 350, 172, 165, 438 and 150, totaling 1,275 on December 17. Nafziger’s monthly list totals 1,162 across five entries. It separates Culpeper and Southern minute battalions and has no separate line for North Carolina volunteers. The dated return controls here. The three ships’ logs place the January 1 action in the afternoon.",
+      "sources": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Virginia and North Carolina",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Howe",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "William Woodford",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 1275,
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "note": "The Journal reproduces the December 17 return. The two references represent one count."
+        },
+        {
+          "name": "Elizabeth River",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lord Dunmore",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "woo": {
+          "name": "Woodford · Virginia troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Woodford",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "2nd Virginia · 350",
+              "role": "William Woodford",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "1st Virginia · 172",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Virginia minute battalion · 165",
+              "role": "Minutemen",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "note": "Nafziger gives 273 for the 2nd and 162 for the detachment of the 1st. His 137 and 197 for separate minute battalions are not comparable to the single 165 here."
+        },
+        "how": {
+          "name": "Howe · North Carolina troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Howe",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "2nd North Carolina · 438",
+              "role": "Robert Howe",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "North Carolina volunteers · 150",
+              "role": "Volunteers",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "note": "Nafziger gives 393 for the 2nd North Carolina and no separate volunteer line."
+        },
+        "ste": {
+          "name": "Stevens · Detached Virginians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Stevens",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "dun": {
+          "name": "Dunmore · Governor’s vessel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Murray",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ],
+          "note": "Liverpool’s journal identifies the vessel by name. The governor’s personal whereabouts on board remain uncertain."
+        },
+        "liv": {
+          "name": "Liverpool · Arrival from sea",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Bellew",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "ott": {
+          "name": "Otter · Harbor squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Matthew Squire",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "kin": {
+          "name": "Kingfisher · Harbor squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Montagu",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "lan": {
+          "name": "Landing parties · Waterfront",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "Sailors",
+              "role": "Landing detachment",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Marines",
+              "role": "Landing detachment",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Kingfisher’s log specifies seamen. The inclusion of marines in the landing follows Lossing."
+        }
+      }
+    }
   },
   "scenes": [
     {

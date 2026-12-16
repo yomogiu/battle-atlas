@@ -11,7 +11,7 @@
     "Ticonderoga was only one of several posts along the water route into Canada. Seth Warner went a dozen miles north to Crown Point. Benedict Arnold sailed much farther, toward the Richelieu River and the British vessel at Saint-Jean, then usually called St. Johns.",
     "The episode makes sense of an apparent puzzle in the autumn campaign. Arnold took a vessel and left the settlement almost immediately. An army still had to besiege the reinforced British post in September."
   ],
-  "review": "Warner’s 12 May letter places the capture on the 11th. Lossing gives the 12th. Check the names George and Royal George for the sloop. Mahan gives 30 in Arnold’s boats against a sergeant and a dozen others. Wikipedia gives 35 and 21. The ship history gives seven in the morning. Mahan places the arrival at six. No complete boat returns are implied.",
+  "review": "The Crown Point figures differ. Arnold reported eleven prisoners, Lossing gives a sergeant and eleven men and Allen recalled a sergeant and twelve. Warner’s letter supports May 11. Arnold’s May 19 report gives 35 in two boats and a sergeant and twelve at Saint-Jean. Mahan gives 30 in the boats. The British sloop’s exact name remains uncertain.",
   "accuracy": "North lies at the top. Champlain drains north into the Richelieu. Saint-Jean and the two southern forts are placed on one greatly shortened axis. The change of flag shows one sloop in succession. A boat symbol may represent several craft. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,11 @@
       "Journal of the American Revolution · Seth Warner or Ethan Allen?",
       "https://allthingsliberty.com/2014/05/seth-warner-or-ethan-allen-who-led-the-green-mountain-boys/",
       "Supports Warner’s independent leadership and a capture the day after Ticonderoga."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 1",
+      "https://archive.org/details/navaldocumentsof01unit",
+      "Allen’s narrative, p. 305. Arnold to the Massachusetts Committee of Safety on May 14, p. 330, and May 19, pp. 364–366. Compare the prisoners at Crown Point with the party at Saint-Jean."
     ]
   ],
   "view": [
@@ -272,8 +277,10 @@
             "commanders": [
               "Benedict Arnold"
             ],
-            "note": "A smaller party left the schooner. Estimates range from thirty to thirty-five. The two markers for Liberty and the boats refer to the same expedition.",
-            "icon": "boat"
+            "note": "Arnold reported taking 35 men in two boats after the wind failed. Mahan gives 30. Both describe an arrival at six in the morning. The men came from the same expedition shown aboard the schooner.",
+            "icon": "boat",
+            "people": 35,
+            "estimate": true
           },
           {
             "id": "all",
@@ -283,8 +290,10 @@
             "commanders": [
               "Ethan Allen"
             ],
-            "note": "Ethan Allen followed Arnold north under oars. His party’s later attempt to hold Saint-Jean was a separate venture.",
-            "icon": "boat"
+            "note": "Arnold reported that Allen left Crown Point with 150 and that the two parties met as Arnold returned. Allen’s later attempt to hold Saint-Jean was a separate venture.",
+            "icon": "boat",
+            "people": 150,
+            "estimate": true
           },
           {
             "id": "ent",
@@ -305,9 +314,7 @@
             "name": "Crown Point · Guard",
             "short": "Crown Point",
             "kind": "Small British detachment",
-            "note": "The capture article gives nine defenders at Crown Point. The post stood on a promontory on the west side of the lake.",
-            "people": 9,
-            "estimate": true,
+            "note": "Benedict Arnold reported eleven prisoners on May 14. Lossing describes twelve defenders and Allen’s later account gives thirteen. The secondary estimate of nine is lower. The number captured need not equal the whole garrison.",
             "at": [
               -25,
               20
@@ -321,14 +328,16 @@
             "name": "Saint-Jean · Guard",
             "short": "Saint-Jean",
             "kind": "Post on the Richelieu",
-            "note": "Mahan describes a sergeant with about a dozen men. The larger number in the article may count different personnel. The post was reinforced soon after Arnold left.",
+            "note": "Arnold reported capturing a sergeant and his party of twelve. Mahan gives the same breakdown. The later reinforcements belong to a different stage.",
             "at": [
               -25,
               -31
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Saint-Jean"
+            "location": "Saint-Jean",
+            "people": 13,
+            "estimate": true
           },
           {
             "id": "ge",
@@ -354,7 +363,312 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Arnold reported eleven prisoners at Crown Point. Lossing’s garrison was twelve and Allen later gave thirteen. None establishes nine as the full garrison. At Saint-Jean Arnold reports 35 in two boats against a sergeant and twelve. Mahan gives 30 in the boats but agrees on the guard and the six o’clock arrival. Arnold also distinguishes Allen’s following party of 150.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Lake expeditions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Seth Warner",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          }
+        }
+      ],
+      "units": {
+        "war": {
+          "name": "Warner · Crown Point boats",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Seth Warner",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                6
+              ]
+            }
+          ],
+          "note": "The accounts differ on the day. Warner’s letter and the Journal support May 11."
+        },
+        "lib": {
+          "name": "Liberty · Arnold’s schooner",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "note": "Arnold confirms the schooner and 50 recruits. The names Katherine and Liberty follow the secondary account."
+        },
+        "row": {
+          "name": "Arnold · Night passage",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 35,
+            "rating": "disputed",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "note": "The figure follows the May 19 report. Mahan’s 30 is a different estimate for the same smaller party."
+        },
+        "all": {
+          "name": "Allen · Open boats",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ethan Allen",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "note": "Arnold reported Allen’s party on the outward passage. Survivors and later arrivals are separate questions."
+        },
+        "ent": {
+          "name": "Enterprise · Captured sloop",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "note": "The captured sloop’s later American name follows the vessel history."
+        },
+        "crown": {
+          "name": "Crown Point · Guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "note": "Eleven prisoners, twelve or thirteen defenders and the secondary figure of nine describe an uncertain population. No single garrison total is used."
+        },
+        "st": {
+          "name": "Saint-Jean · Guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "people": {
+            "value": 13,
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "note": "One sergeant and twelve men in Arnold’s report. Excludes the later Montreal detachment."
+        },
+        "ge": {
+          "name": "George · British sloop",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "note": "Arnold calls her the King’s sloop. The forms George and Royal George remain unresolved."
+        },
+        "pre": {
+          "name": "Preston · Reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "note": "Mahan confirms a relief force. The attribution to Preston comes from the secondary account."
+        }
+      }
+    }
   },
   "scenes": [
     {
