@@ -552,6 +552,7 @@ const crossings = new Map([
   ['san-marcial', ['Upper ford']],
   ['deba', ['First passage', 'Upper ford']],
   ['nice-1792', ['Lower Var ford']],
+  ['sospel-1793', ['La Commenda', 'Castillon ravine']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
