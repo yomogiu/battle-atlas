@@ -1233,6 +1233,34 @@ test('the last Cerdanya studies distinguish the two capitulations and the Crown 
   assert.deepEqual(b.cr.roster.map((u) => u.name), ['Voluntarios de la Corona', 'Hussars']);
 });
 
+test('the projected expedition and the April returns give different views of the 46th', () => {
+  const b = studies.get('nervia');
+  const formations = b.pack.orderOfBattle.verification.units;
+  assert.equal(formations.re.roster[2].name, '2nd Battalion, 46th');
+  assert.equal(formations.le.participation.rating, 'disputed');
+  assert.deepEqual(unit(b, 'te').pos.at(-1), unit(b, 'te').pos[3]);
+  assert.deepEqual(unit(b, 'ma').pos.at(-1), b.pack.places.Montalto);
+});
+
+test('at Oneglia the port falls before the columns meet inland', () => {
+  const b = studies.get('oneglia');
+  assert(b.pack.terrain.coasts.length);
+  assert.deepEqual(unit(b, 'mo').pos[3], b.pack.places.Oneglia);
+  assert.deepEqual(unit(b, 'ma').pos[4], b.pack.places.Carpasio);
+  assert.deepEqual(unit(b, 'ma').pos[5], b.pack.places.Conio);
+  assert.equal(unit(b, 'mi').people, 90);
+});
+
+test('Lombardia leaves before Laharpe crosses and bread follows the first 500 into Garessio', () => {
+  const a = studies.get('ponte-nava');
+  assert.deepEqual(unit(a, 'lo').pos[4], a.pack.places['Toward Termini']);
+  assert(unit(a, 'la').pos[4][1] > -20 && unit(a, 'la').pos[5][1] < -20);
+  const b = studies.get('ormea');
+  assert.equal(unit(b, 'ga').people, 500);
+  assert.deepEqual(unit(b, 'ga').pos[4], b.pack.places.Garessio);
+  assert(!unit(b, 'br').pos[4] && unit(b, 'br').pos[5]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

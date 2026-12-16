@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 183 studies contain 9,629 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 187 studies contain 9,820 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 85 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 90 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 32 | 4 | 15 | 13 |
+| [1794](oob/1794.md) | 36 | 6 | 17 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 183 | 34 | 111 | 38 |
+| **Total** | 187 | 36 | 113 | 38 |
 
 ## 1792
 
@@ -164,7 +164,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 85 a
 
 - [Recapture of Noirmoutier](oob/1794.md#noirmoutier) · 3 January 1794
 - [Battle of the Sans-Culottes camp](oob/1794.md#sans-culottes) · 5 February and 23 June 1794
+- [Masséna crosses into the Nervia valley](oob/1794.md#nervia) · 5–9 April 1794
+- [The capture of Oneglia](oob/1794.md#oneglia) · 6–11 April 1794
 - [Dagobert’s last expedition](oob/1794.md#montella) · 8–13 April 1794
+- [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
+- [Ormea and Garessio](oob/1794.md#ormea) · 16–19 April 1794
 - [Augereau in the Aspres](oob/1794.md#oms) · 27–30 April 1794
 - [Second Battle of Le Boulou](oob/1794.md#le-boulou) · 29 April – 1 May 1794
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
