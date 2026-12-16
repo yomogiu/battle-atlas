@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 187 studies contain 9,820 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 193 studies contain 10,087 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 90 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 36 | 6 | 17 | 13 |
+| [1794](oob/1794.md) | 42 | 6 | 23 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 187 | 36 | 113 | 38 |
+| **Total** | 193 | 36 | 119 | 38 |
 
 ## 1792
 
@@ -167,9 +167,15 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 90 a
 - [Masséna crosses into the Nervia valley](oob/1794.md#nervia) · 5–9 April 1794
 - [The capture of Oneglia](oob/1794.md#oneglia) · 6–11 April 1794
 - [Dagobert’s last expedition](oob/1794.md#montella) · 8–13 April 1794
+- [The post on the Tenarda ridge](oob/1794.md#tenarda) · 9–10 April 1794
+- [The outpost above Triora](oob/1794.md#pellegrino) · 14–27 April 1794
 - [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
 - [Ormea and Garessio](oob/1794.md#ormea) · 16–19 April 1794
+- [The withdrawal from Cime de Marta](oob/1794.md#marta) · 24–26 April 1794
+- [Brulé at Cima del Bosco](oob/1794.md#cima-del-bosco) · 27–28 April 1794
+- [The fall of the Fels redoubt](oob/1794.md#fels) · 27 April 1794
 - [Augereau in the Aspres](oob/1794.md#oms) · 27–30 April 1794
+- [Saccarello and the Tanarello pass](oob/1794.md#saccarello) · 27 April 1794
 - [Second Battle of Le Boulou](oob/1794.md#le-boulou) · 29 April – 1 May 1794
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794

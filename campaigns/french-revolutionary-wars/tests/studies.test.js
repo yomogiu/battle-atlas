@@ -1261,6 +1261,34 @@ test('Lombardia leaves before Laharpe crosses and bread follows the first 500 in
   assert(!unit(b, 'br').pos[4] && unit(b, 'br').pos[5]);
 });
 
+test('Maulandi’s volunteers and the disputed count at Tenarda remain distinct from the outpost', () => {
+  const b = studies.get('tenarda');
+  assert.equal(unit(b, 'po').people, 60);
+  assert.equal(unit(b, 'ma').people, 100);
+  assert.equal(b.pack.orderOfBattle.verification.units.ma.people.rating, 'disputed');
+});
+
+test('the columns of 27 April return to the same ground with the revised order for Hammel', () => {
+  const b = studies.get('fels');
+  assert.deepEqual(b.pack.terrain, studies.get('marta').pack.terrain);
+  assert.equal(unit(b, 'ha').people + unit(b, 'br').people, 3974);
+  assert.equal(b.pack.orderOfBattle.verification.units.ha.roster[0].name, '1st Light');
+  const s = studies.get('saccarello').pack.orderOfBattle.verification.units;
+  assert.equal(s.fi.roster[0].role, 'Thirteen companies');
+  assert.match(s.me.name, /99th/);
+});
+
+test('Balegno takes command of the reinforced garrison before the fight and leaves by night', () => {
+  const b = studies.get('cima-del-bosco');
+  assert.equal(b.sides[1].people, 296);
+  const guard = b.pack.orderOfBattle.verification.units.gu.roster[0];
+  assert.match(guard.role, /second/);
+  assert.equal(guard.rating, 'disputed');
+  assert.deepEqual(unit(b, 'la').pos[4], b.pack.places.Shelter);
+  assert.deepEqual(unit(b, 'ca').pos[5], b.pack.places['Toward Saccarello']);
+  assert.equal(unit(b, 'ba').pos[5], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
