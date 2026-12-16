@@ -50,6 +50,26 @@
       "Le Revest, Les Moulins, Favières, Tourris, Baù de Quatre-Ouro, the old Fort des Pomets and Fort Saint-Antoine."
     ],
     [
+      "Army of Italy · Situation on 7 September 1793, document 70",
+      "https://archive.org/details/campagnesdansles01kreb/page/n502/mode/1up",
+      "Second line, Revolutionary Army. Draguignan and Fréjus troops now form the group at Fréjus. The 1st Var is listed in the first line at Fougasse."
+    ],
+    [
+      "Army of the Midi · Formation of Carteaux’s army, document 104",
+      "https://archive.org/details/campagnesdansles01kreb/page/n541/mode/2up",
+      "Document 104, section 3. Two groups on 24 August, with separate additions on 7 September."
+    ],
+    [
+      "George F. Nafziger · 793GBE · Formation of the French Army of the Midi, July-October 1793",
+      "https://web.archive.org/web/20161222181424id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793GBE.pdf",
+      "Division drawn from the Army of Italy on 24 August. The two groups are listed separately."
+    ],
+    [
+      "George F. Nafziger · 793IAU · French Army of Italy, 7 September 1793",
+      "https://web.archive.org/web/20161222181624id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IAU.pdf",
+      "Second line. The ten entries at Fréjus total 3,528. The 1st Var appears in the first line."
+    ],
+    [
       "George F. Nafziger · 793HBH · Allied forces, Siege of Toulon, August - December 1793",
       "https://web.archive.org/web/20161224023918id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793HBH.pdf",
       "The general command succession and the earlier landings supply context for the Allied garrison."
@@ -1164,7 +1184,7 @@
             "commanders": [
               "Jean-François Cornu de La Poype"
             ],
-            "note": "La Poype succeeds Labarre in this command. The roster identifies the formation on its way west, before later redistributions.",
+            "note": "La Poype succeeds Labarre in this command. The Fréjus group totals 3,528 on 7 September. The three companies of sans-culottes in the August list are absent from this group in September.",
             "at": "Solliès-Farlède",
             "icon": "guard",
             "columns": 4,
@@ -1172,35 +1192,43 @@
             "roster": [
               {
                 "name": "2nd Battalion, 28th Line",
-                "role": "565 in the 24 August return"
+                "role": "525 on 7 Sep, previously 565 on 24 Aug"
               },
               {
                 "name": "1st Marseille",
-                "role": "551 in the return"
+                "role": "521, previously 551"
               },
               {
-                "name": "Vaucluse",
-                "role": "360 in the return"
+                "name": "2nd Vaucluse",
+                "role": "340, previously 360"
               },
               {
                 "name": "Union",
-                "role": "670 in the return"
+                "role": "515, previously 670"
               },
               {
-                "name": "5th Bouches-du-Rhône and 1st Var",
-                "role": "Sent subsequently"
+                "name": "5th Bouches-du-Rhône",
+                "role": "549, previously 589"
               },
               {
-                "name": "Three companies of sans-culottes",
-                "role": "Raised at Nice"
+                "name": "7th Var",
+                "role": "369, previously 379"
               },
               {
                 "name": "Le Beausset National Guard",
-                "role": "268 in the account of the detachment"
+                "role": "268, previously 288"
+              },
+              {
+                "name": "Pioneers",
+                "role": "54 on 7 Sep"
+              },
+              {
+                "name": "Artillery",
+                "role": "125 on 7 Sep"
               },
               {
                 "name": "15th Dragoons",
-                "role": "Most of the regiment"
+                "role": "262 on 7 Sep"
               }
             ]
           },
@@ -1324,16 +1352,22 @@
       "nafziger": {
         "coverage": "context",
         "sources": [
-          8
+          10,
+          11,
+          12
         ]
       },
-      "summary": "The divisional posts follow the French account. Cottin and Chuquet help locate the intervention at the mills. The eastern roster comes from the earlier detachment to Draguignan. The siege table identifies the Allied commands without allocating troops to each post.",
+      "summary": "The divisional posts follow the French account. Cottin and Chuquet help locate the intervention at the mills. The 24 August and 7 September tables give the 7th Var. The narrative names the 1st, which the September table places at Fougasse. The eastern roster follows the tables.",
       "sources": [
         1,
         2,
         3,
         4,
-        8
+        8,
+        9,
+        10,
+        11,
+        12
       ],
       "sides": [
         {
@@ -1377,14 +1411,14 @@
             "rating": "documented",
             "sources": [
               1,
-              8
+              12
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               1,
-              8
+              12
             ]
           },
           "commanders": [
@@ -1400,7 +1434,7 @@
               "rating": "documented",
               "sources": [
                 1,
-                8
+                12
               ]
             },
             {
@@ -1408,7 +1442,7 @@
               "rating": "documented",
               "sources": [
                 1,
-                8
+                12
               ]
             }
           ]
@@ -1495,14 +1529,16 @@
             "rating": "documented",
             "sources": [
               1,
-              2
+              2,
+              8
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               1,
-              2
+              2,
+              8
             ]
           },
           "commanders": [
@@ -1511,73 +1547,101 @@
               "rating": "documented",
               "sources": [
                 1,
-                2
+                2,
+                8
               ]
             }
           ],
           "roster": [
             {
               "name": "2nd Battalion, 28th Line",
-              "role": "565 in the 24 August return",
-              "rating": "limited",
+              "role": "525 on 7 Sep, previously 565 on 24 Aug",
+              "rating": "documented",
               "sources": [
-                1
+                8,
+                9
               ]
             },
             {
               "name": "1st Marseille",
-              "role": "551 in the return",
-              "rating": "limited",
+              "role": "521, previously 551",
+              "rating": "documented",
               "sources": [
-                1
+                8,
+                9
               ]
             },
             {
-              "name": "Vaucluse",
-              "role": "360 in the return",
-              "rating": "limited",
+              "name": "2nd Vaucluse",
+              "role": "340, previously 360",
+              "rating": "documented",
               "sources": [
-                1
+                8,
+                9
               ]
             },
             {
               "name": "Union",
-              "role": "670 in the return",
-              "rating": "limited",
+              "role": "515, previously 670",
+              "rating": "documented",
               "sources": [
-                1
+                8,
+                9
               ]
             },
             {
-              "name": "5th Bouches-du-Rhône and 1st Var",
-              "role": "Sent subsequently",
-              "rating": "limited",
+              "name": "5th Bouches-du-Rhône",
+              "role": "549, previously 589",
+              "rating": "documented",
               "sources": [
-                1
+                8,
+                9
               ]
             },
             {
-              "name": "Three companies of sans-culottes",
-              "role": "Raised at Nice",
-              "rating": "limited",
+              "name": "7th Var",
+              "role": "369, previously 379",
+              "rating": "disputed",
               "sources": [
-                1
+                1,
+                8,
+                9
               ]
             },
             {
               "name": "Le Beausset National Guard",
-              "role": "268 in the account of the detachment",
-              "rating": "limited",
+              "role": "268, previously 288",
+              "rating": "documented",
               "sources": [
-                1
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Pioneers",
+              "role": "54 on 7 Sep",
+              "rating": "documented",
+              "sources": [
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Artillery",
+              "role": "125 on 7 Sep",
+              "rating": "documented",
+              "sources": [
+                8,
+                9
               ]
             },
             {
               "name": "15th Dragoons",
-              "role": "Most of the regiment",
-              "rating": "limited",
+              "role": "262 on 7 Sep",
+              "rating": "documented",
               "sources": [
-                1
+                8,
+                9
               ]
             }
           ]

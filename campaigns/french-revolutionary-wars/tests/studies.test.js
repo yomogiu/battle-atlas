@@ -800,6 +800,26 @@ test('the old basin survives and the harbour boats depart ahead of the guard at 
   assert(unit(out, 'h').pos[6][0] > unit(out, 'd').pos[6][0]);
 });
 
+test('the 28 September Lyon roll reconciles each station with its division', () => {
+  const b = studies.get('lyon');
+  const rolls = ['r', 'n', 'e'].map((id) => unit(b, id));
+  assert.deepEqual(rolls.map((u) => u.people), [8806, 3513, 8872]);
+  assert.equal(rolls.flatMap((u) => u.roster).length, 56);
+  for (const u of rolls) {
+    const sum = u.roster.reduce((total, row) => total + Number(/(\d+) present$/.exec(row.role)[1]), 0);
+    assert.equal(sum, u.people);
+  }
+  assert.equal(rolls.reduce((sum, u) => sum + u.people, 0), 21191);
+});
+
+test('the force at Fréjus retains its September composition and the conflicting Var identification', () => {
+  const d = studies.get('dardennes');
+  const rows = unit(d, 'l').roster;
+  assert.equal(rows.reduce((sum, row) => sum + parseInt(row.role, 10), 0), 3528);
+  const entry = d.pack.orderOfBattle.verification.units.l.roster.find((row) => row.name === '7th Var');
+  assert.equal(entry.rating, 'disputed');
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

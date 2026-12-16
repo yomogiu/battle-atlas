@@ -38,6 +38,16 @@
       "IGN · Géoplateforme, géocodage des points d’intérêt",
       "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
       "La Gavotte, the Domaine de Fabregoules, Notre-Dame Limite, the Château d’Albertas, Septèmes and La Viste."
+    ],
+    [
+      "George F. Nafziger · 793HBF · Situation of the French troops under General Carteaux, 8 August 1793",
+      "https://web.archive.org/web/20161222181535id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793HBF.pdf",
+      "The Arles grouping on 8 August included the 2nd Côte-d’Or and the legion. Subsequent detachments changed these numbers."
+    ],
+    [
+      "George F. Nafziger · 793GBE · Formation of the French Army of the Midi, July-October 1793",
+      "https://web.archive.org/web/20161222181424id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793GBE.pdf",
+      "Valence and the Rhône valley. The arrival table establishes the wider force from which the first column was drawn."
     ]
   ],
   "view": [
@@ -710,7 +720,332 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The earlier return separates the Allobroges and the Côte-d’Or from the 59th at headquarters. Iung and Doppet place Delaborde at the pass. Only part of the force advances with Dessaix. The 11th section entering the city and the battalion from Fabregoules retain separate entries.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "François-Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marseille sections",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Villeneuve",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "d": {
+          "name": "Party sent from Aix",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "l": {
+          "name": "Côte-d’Or command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri-François Delaborde",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "a": {
+          "name": "Allobroge Legion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph-Marie Dessaix",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "j": {
+          "name": "Men from the departmental right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "c": {
+          "name": "Headquarters and entering troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "11th section",
+              "role": "Local supporters of the Convention",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "59th Line",
+              "role": "In the entering column",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Allobroges",
+              "role": "Also shown separately in the pursuit",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "v": {
+          "name": "Centre at Notre-Dame",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Villeneuve",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "w": {
+          "name": "Heights of La Gavotte",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Canonge",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Right on Fabregoules",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "m": {
+          "name": "Posts around the mills",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -38,6 +38,11 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.45170,4.74545,44.04630,5.56855,urn:ogc:def:crs:EPSG::4326",
       "Bend of the Durance beside Orgon, narrowing of the plain at Mérindol and the course past Cadenet."
+    ],
+    [
+      "George F. Nafziger · 793HBF · Situation of the French troops under General Carteaux, 8 August 1793",
+      "https://web.archive.org/web/20161222181535id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793HBF.pdf",
+      "The posts of the army during the crossing operations. Compare the repeated Côte-d’Or at Pertuis with the Mont-Blanc entry in document 107."
     ]
   ],
   "view": [
@@ -742,7 +747,382 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The 8 August return names the 59th at Saint-Rémy, Orgon and Pertuis. At Pertuis the printed return includes 110 of the 2nd Mont-Blanc. The transcription repeats Côte-d’Or there. The combined figure of 310 follows the original and excludes separately listed gunners. Cadenet has no separate strength.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "François-Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marseille sections",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Villeneuve",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "d": {
+          "name": "Command of the cordon",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "h": {
+          "name": "Headquarters troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "59th Line",
+              "role": "649",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "2nd Mont-Blanc",
+              "role": "120",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "5th Cavalry and gendarmes",
+              "role": "25 and 11",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "o": {
+          "name": "Orgon and dependent posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "c": {
+          "name": "Cavaillon post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Côte-d’Or",
+              "role": "Two companies, 190",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Mont-Blanc",
+              "role": "One company, 27",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Allobroge dragoons",
+              "role": "60",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "t": {
+          "name": "Eastern end at Pertuis",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "59th Line",
+              "role": "100",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Côte-d’Or",
+              "role": "90",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "2nd Mont-Blanc",
+              "role": "110",
+              "rating": "disputed",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Allobroge dragoons",
+              "role": "10",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "g": {
+          "name": "Cadenet post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "l": {
+          "name": "Allobroges and 59th",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Allobroge Legion",
+              "role": "Part of the relief",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "59th Line",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "m": {
+          "name": "Western demonstration",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Villeneuve",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "a": {
+          "name": "Column across the Durance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Arbaud",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Southern bank parties",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

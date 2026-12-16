@@ -53,6 +53,11 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.86292,4.69739,44.02508,4.92261,urn:ogc:def:crs:EPSG::4326",
       "The two Rhône channels at Avignon and the Durance above the confluence."
+    ],
+    [
+      "George F. Nafziger · 793GBE · Formation of the French Army of the Midi, July-October 1793",
+      "https://web.archive.org/web/20161222181424id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793GBE.pdf",
+      "Valence on 7 July and troops joining in the Rhône valley. The two battalions of the 59th appear under separate headings."
     ]
   ],
   "view": [
@@ -838,7 +843,332 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "Both the 59th and the Allobroges have detachments in the successive lists for the Rhône valley. Doppet and the accounts collected by Chuquet are more specific about the two banks. Bonaparte’s presence with Dours is disputed. The final total in document 104 includes men who arrived later.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marseille sections",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rousselet",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "d": {
+          "name": "Detachment on the right bank",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Dours",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Battalion, 59th Line",
+              "role": "300 men",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "Drôme National Guard",
+              "role": "Two companies",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "Artillery",
+              "role": "Sixteen men",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "m": {
+          "name": "Main body from Orange",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Mont-Blanc and Basses-Alpes",
+              "role": "Elements from Valence",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Allobroges",
+              "role": "Infantry joined at Montélimar",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Dommartin",
+              "role": "Artillery of the main body",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "f": {
+          "name": "Men of the 59th",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pellapra",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Saint-Marc",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Southern party",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "a": {
+          "name": "Advance guard horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Dragoons from Le Pontet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "g": {
+          "name": "Departmental force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          }
+        },
+        "e": {
+          "name": "Post at the eastern gates",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "w": {
+          "name": "South-west post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
