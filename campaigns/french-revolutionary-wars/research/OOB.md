@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 224 studies contain 11,406 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 226 studies contain 11,494 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 98 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 73 | 9 | 51 | 13 |
+| [1794](oob/1794.md) | 75 | 10 | 52 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 224 | 39 | 147 | 38 |
+| **Total** | 226 | 40 | 148 | 38 |
 
 ## 1792
 
@@ -181,11 +181,13 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 98 a
 - [Ormea and Garessio](oob/1794.md#ormea) · 16–19 April 1794
 - [The heights of Vaux and Prémont](oob/1794.md#bohain) · 17–18 April 1794
 - [The retreat to Grand-Fayt](oob/1794.md#catillon-april) · 17–18 April 1794
+- [Abscon and the diversion at Denain](oob/1794.md#denain-1794) · 19–27 April 1794
 - [The entrenched camp at Landrecies](oob/1794.md#landrecies-camp) · 19–20 April 1794
 - [The siege of Landrecies](oob/1794.md#landrecies) · 20–30 April 1794
 - [Grand Blocus and the retreat to Guise](oob/1794.md#grand-blocus) · 21 April 1794
 - [Prisches and the bridge at Petit-Fayt](oob/1794.md#prisches) · 21–22 April 1794
 - [Two roads through Nouvion forest](oob/1794.md#nouvion) · 22–23 April 1794
+- [The advance to the Lys](oob/1794.md#lys-1794) · 23 April – 2 May 1794
 - [Villers-en-Cauchies](oob/1794.md#villers-en-cauchies) · 23–24 April 1794
 - [The withdrawal from Cime de Marta](oob/1794.md#marta) · 24–26 April 1794
 - [Maroilles, Prisches and Le Favril](oob/1794.md#maroilles) · 25–29 April 1794

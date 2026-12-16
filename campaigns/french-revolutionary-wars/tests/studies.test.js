@@ -1515,6 +1515,28 @@ test('the Helpe study separates the reinforcements of 27 and 28 April', () => {
   assert.match(unit(b, 'fy').roster[0].name, /Nièvre/);
 });
 
+test('the Abscon counterattack and Clerfayt’s relief of Denain have different troops and dates', () => {
+  const b = studies.get('denain-1794');
+  assert.deepEqual(unit(b, 'bo').pos[0], b.pack.places.Abscon);
+  assert.deepEqual(unit(b, 'po').pos[1], b.pack.places.Abscon);
+  assert.equal(unit(b, 'cl').pos[1], null);
+  assert.deepEqual(unit(b, 'cl').pos[4], b.pack.places.Iwuy);
+  assert.deepEqual(unit(b, 'cl').pos[5], b.pack.places['To Tournai']);
+});
+
+test('the Lys campaign keeps the 24 April rolls apart from the change of command at Mouscron', () => {
+  const b = studies.get('lys-1794');
+  assert.equal(unit(b, 'mi').people, 446 + 13497);
+  assert.equal(unit(b, 'mo').people, 623 + 15325);
+  assert.equal(unit(b, 'so').people, 1147 + 30709);
+  assert.equal(unit(b, 'os').people, 253 + 7569);
+  assert.deepEqual(unit(b, 'mo').pos[3], b.pack.places.Gheluvelt);
+  assert.deepEqual(unit(b, 'wa').pos[4], b.pack.places.Dottignies);
+  assert.equal(unit(b, 'wa').pos[5], null);
+  assert.ok(unit(b, 'oy').pos[5]);
+  assert.deepEqual(unit(b, 'yo').pos.at(-1), b.pack.places['Saint-Amand']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
