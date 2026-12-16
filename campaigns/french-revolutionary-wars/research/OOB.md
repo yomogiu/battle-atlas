@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 281 studies contain 13,851 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 288 studies contain 14,148 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 110 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 112 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 128 | 14 | 101 | 13 |
+| [1794](oob/1794.md) | 135 | 15 | 107 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 281 | 44 | 199 | 38 |
+| **Total** | 288 | 45 | 205 | 38 |
 
 ## 1792
 
@@ -256,12 +256,19 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 110 
 - [The fighting in Tourcoing](oob/1794.md#tourcoing-town) · 18 May 1794
 - [Battle of Wattrelos](oob/1794.md#wattrelos) · 18 May 1794
 - [The castle of Bouillon](oob/1794.md#bouillon) · 19–20 May 1794
+- [Jourdan returns to Arlon](oob/1794.md#arlon-may) · 20–23 May 1794
 - [The boat bridge at Pecq](oob/1794.md#pecq) · 22 May 1794
 - [The fight for Pont-à-Chin](oob/1794.md#pont-a-chin) · 22 May 1794
 - [Templeuve and Blandain](oob/1794.md#templeuve-1794) · 22 May 1794
 - [Battle of Tournai](oob/1794.md#tournai-1794) · 22 May 1794
+- [The encounter at Neufchâteau](oob/1794.md#neufchateau) · 23–24 May 1794
+- [Saint-Hubert and Rochefort](oob/1794.md#saint-hubert) · 25–26 May 1794
+- [The march through Marche and Ciney](oob/1794.md#marche-1794) · 26–30 May 1794
+- [Lefebvre takes Dinant](oob/1794.md#dinant) · 29 May 1794
 - [Siege of Ypres](oob/1794.md#ypres-1794) · 29 May – 19 June 1794
 - [The race to relieve Ypres](oob/1794.md#ypres-relief) · 29 May – 19 June 1794
+- [Jourdan crosses the Meuse](oob/1794.md#dinant-crossing) · 30 May – 1 June 1794
+- [From the Meuse to Saint-Gérard](oob/1794.md#stave) · 31 May – 3 June 1794
 - [The relief from Diksmuide](oob/1794.md#diksmuide) · 2–14 June 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794

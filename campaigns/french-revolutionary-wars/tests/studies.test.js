@@ -2145,6 +2145,55 @@ test('Sedan keeps its relief south of the Semois while the three camps are repor
   assert.ok(unit(b, 'r').pos.at(-1)[1] > p.Bouillon[1]);
 });
 
+test('the May return includes all five blocks while Hatry stays behind at Arlon', () => {
+  const b = studies.get('arlon-may');
+  const left = b.sides[0];
+  assert.equal(left.people, 56014);
+  assert.equal(left.units.reduce((n, u) => n + u.people, 0), left.people);
+  assert.equal(left.units.flatMap((u) => u.roster).length, 51);
+  assert.deepEqual(unit(b, 'l').pos.at(-1), b.pack.places.Neufchâteau);
+  assert.deepEqual(unit(b, 'h').pos.at(-1), unit(b, 'h').pos[3]);
+});
+
+test('the advance separates the mounted pursuit, the main divisions and the frontier detachment', () => {
+  const n = studies.get('neufchateau');
+  for (const id of ['c', 'h']) {
+    assert.equal(unit(n, id).icon, 'rider');
+    assert.ok(unit(n, id).pos[3][1] < unit(n, 'l').pos[3][1]);
+  }
+  const s = studies.get('saint-hubert');
+  assert.deepEqual(unit(s, 'l').pos[3], s.pack.places.Nassogne);
+  assert.deepEqual(unit(s, 'c').pos[3], s.pack.places.Wavreille);
+  const m = studies.get('marche-1794');
+  assert.equal(unit(m, 't').roster.length, 7);
+  assert.deepEqual(unit(m, 'h').pos[2], m.pack.places.Neufchâteau);
+  assert.deepEqual(unit(m, 'l').pos[2], m.pack.places.Ciney);
+});
+
+test('the retreat up the left bank precedes the main Dinant crossing by two days', () => {
+  const b = studies.get('dinant');
+  const x = b.pack.places['Meuse bridge'][0];
+  assert.ok(unit(b, 'v').pos[2][0] < x && unit(b, 'r').pos[2][0] > x);
+  assert.ok(unit(b, 'r').pos[3][0] < x && unit(b, 'l').pos[3][0] > x);
+  const d = studies.get('dinant-crossing');
+  assert.equal(unit(d, 'w').icon, 'wagon');
+  assert.equal(unit(d, 'w').people, undefined);
+  assert.deepEqual(['m', 'h', 'w', 'c'].map((id) => unit(d, id).pos.findIndex((p) => p && p[0] < x)), [1, 2, 5, 6]);
+  assert.deepEqual(unit(d, 'j').pos.at(-1), d.pack.places['Toward Weillen']);
+});
+
+test('the printed June return and the disposition at Stave preserve different counts', () => {
+  const b = studies.get('stave');
+  const divisions = ['l', 'h', 'm', 'c'].map((id) => unit(b, id));
+  assert.equal(b.sides[0].people, 42441);
+  assert.equal(divisions.reduce((n, u) => n + u.people, 7221), 42861);
+  assert.equal(divisions.flatMap((u) => u.roster).length + unit(b, 'j').roster.length - 2, 51);
+  assert.equal(unit(b, 'g').people, 6000);
+  assert.equal(unit(b, 'g').separate, true);
+  for (const u of divisions) assert.deepEqual(u.pos[4], u.pos.at(-1));
+  assert.ok(unit(b, 'h').pos[4][1] < unit(b, 'm').pos[4][1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
