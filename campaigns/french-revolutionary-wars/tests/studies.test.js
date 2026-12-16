@@ -1395,6 +1395,32 @@ test('the April expedition turns west from Garessio before the right returns in 
   assert.deepEqual(unit(b, 'mc').pos.at(-1), b.pack.places.Limone);
 });
 
+test('the French keep Catillon on 29 March while the Imperial outpost returns to Ors', () => {
+  const a = studies.get('catillon');
+  const b = studies.get('le-cateau');
+  const c = studies.get('catillon-outposts');
+  assert.deepEqual(a.pack.terrain, b.pack.terrain);
+  const { seed, ...map } = c.pack.terrain;
+  assert.deepEqual({ ...map, seed: a.pack.terrain.seed }, a.pack.terrain);
+  assert.equal(unit(b, 'bo').people, 80);
+  assert.equal(b.pack.orderOfBattle.verification.units.bo.people.rating, 'limited');
+  assert.deepEqual(unit(c, 'or').pos.at(-1), c.pack.places.Ors);
+  assert.ok(unit(c, 'pa').pos[2][1] > unit(c, 'pa').pos[1][1]);
+  assert.ok(unit(c, 'pa').pos[3][1] < unit(c, 'pa').pos[2][1]);
+});
+
+test('Goguet leaves Bohain before Abercromby enters and the garrison at Landrecies stays in place', () => {
+  const b = studies.get('bohain');
+  assert.deepEqual(unit(b, 'go').pos[4], b.pack.places.Bohain);
+  assert.deepEqual(unit(b, 'go').pos[5], b.pack.places['Toward Guise']);
+  assert.deepEqual(unit(b, 'ab').pos[5], b.pack.places.Bohain);
+  assert.deepEqual(unit(b, 'ab').pos[6], b.pack.places.Vaux);
+  const c = studies.get('catillon-april');
+  assert.deepEqual(unit(c, 'ba').pos[2], c.pack.places['To Guise']);
+  assert.ok(unit(c, 'fr').pos.at(-1)[1] < c.pack.places['Grand-Fayt bridge'][1]);
+  assert.ok(unit(c, 're').pos.every(p => distance(p, c.pack.places.Landrecies) < 1));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
