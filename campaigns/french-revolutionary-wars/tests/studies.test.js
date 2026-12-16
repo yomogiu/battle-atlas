@@ -93,6 +93,69 @@ test('Champmorin’s scouts precede both lines and the centre remains beyond the
     assert(unit(b, id).pos.at(-1)[0] < b.pack.places.Neerheylissem[0]);
 });
 
+test('Freytag drops out after Rexpoëde and the pursuit leaves last', () => {
+  const b = studies.get('hondschoote');
+  assert(distance(unit(b, 'fre').pos[2], b.pack.places.Rexpoëde) < 8);
+  assert(unit(b, 'fre').pos.slice(3).every((p) => p === null));
+  assert.equal(unit(b, 'van').pos.findIndex(Boolean), 3);
+  const pursuit = unit(b, 'pursuit');
+  assert(pursuit.pos.slice(0, -1).every((p) => p === null));
+  assert.deepEqual(pursuit.pos.at(-1), b.pack.places.Houtem);
+});
+
+test('the centre reaches the Geisberg while the outer columns are still held up', () => {
+  const b = studies.get('geisberg');
+  assert(distance(unit(b, 'cen').pos[3], b.pack.places.Geisberg) < 4);
+  assert(unit(b, 'jac').pos.every((p) => distance(p, b.pack.places.Climbach) < 1));
+  const michaud = unit(b, 'mi').pos;
+  assert(michaud.slice(0, -1).every((p) => distance(p, michaud[0]) < 1));
+  assert.deepEqual(michaud.at(-1), b.pack.places.Schleithal);
+});
+
+test('Torfou distinguishes the Vendéen junction, rear guard and relief from Clisson', () => {
+  const b = studies.get('torfou');
+  for (const id of ['el', 'ro']) assert.equal(unit(b, id).pos.findIndex(Boolean), 2);
+  const guard = unit(b, 'che').pos;
+  assert.equal(guard.findIndex(Boolean), 3);
+  assert.equal(guard.filter(Boolean).length, 1);
+  for (const id of ['vi', 'can']) assert.equal(unit(b, id).pos.findIndex(Boolean), 4);
+});
+
+test('the Virée leaves families near Avranches and splits at Ancenis', () => {
+  const b = studies.get('viree-de-galerne');
+  const column = unit(b, 'col').pos;
+  const places = b.pack.places;
+  assert.deepEqual(column[0], places.Varades);
+  assert.deepEqual(column[2], places.Laval);
+  assert(distance(unit(b, 'wait').pos[4], places.Avranches) < 6);
+  assert.deepEqual(column[8], places.Ancenis);
+  assert(unit(b, 'cross').pos[9][1] > places['Ancenis passage'][1]);
+  assert.deepEqual(column[9], places.Blain);
+  assert.deepEqual(column.at(-1), places.Savenay);
+});
+
+test('Tilly is relieved in Le Mans and arrives late at Savenay', () => {
+  const b = studies.get('le-mans-1793');
+  assert.deepEqual(unit(b, 'ti').pos[3], b.pack.places['Main square']);
+  assert(unit(b, 'kl').pos[3][1] > b.pack.places.Pontlieue[1]);
+  assert.deepEqual(unit(b, 'kl').pos[4], b.pack.places['Main square']);
+  assert(unit(b, 'col').pos[3][0] < b.pack.places['Sarthe bridge'][0]);
+  const s = studies.get('savenay');
+  assert.equal(unit(s, 'ti').pos.findIndex(Boolean), 2);
+  assert(unit(s, 'ti').pos[2][0] < unit(s, 'ma').pos[2][0]);
+});
+
+test('Jordy is ashore before Haxo and Aubertin cross the Gois in succession', () => {
+  const b = studies.get('noirmoutier');
+  const haxo = unit(b, 'ha').pos;
+  assert(distance(unit(b, 'jo').pos[2], b.pack.places.Barbâtre) < 2);
+  assert.deepEqual(haxo[0], haxo[1]);
+  assert(distance(haxo[2], b.pack.places.Gois) < 2);
+  assert(unit(b, 'au').pos[2][0] > haxo[2][0]);
+  assert(distance(haxo[3], b.pack.places.Barbâtre) < 6);
+  assert.equal(unit(b, 'env').pos.findIndex(Boolean), 5);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
