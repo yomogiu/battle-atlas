@@ -11,7 +11,7 @@
     "While the French were still negotiating at Figueres, four brigades of Sauret’s division reached the hills and marshes around Roses. The roadstead remained open to the Spanish fleet. It could carry in supplies and replacements and take the sick to sea.",
     "The citadel stood west of the town. Beyond the houses, under the rocky shoulder of Puig Rom, the little fort of La Trinitat overlooked the bay. The siege went on at both places through winter storms, floods and snow."
   ],
-  "review": "The opening marks Fervel’s first cordon on 24 November. Many summaries start the formal siege on the 28th. Fervel’s detailed chronology puts the discovery of the empty fort on 7 January and surrender of 540 men on 3 February. A modern account gives 1 January and 300 prisoners on 4 February. The totals below compare the six-brigade cordon with the land garrison, before further reinforcements.",
+  "review": "The cordon starts on 24 November. Spanish naval returns count from the 26th and many accounts start on the 28th. Gravina reports the fort evacuation on 6 January. The French found it empty on the 7th. The land totals compare the enlarged French line with an early garrison estimate. Izquierdo reports 4,204 in the garrison on the last night.",
   "accuracy": "The field enlarges the shore between the citadel and the fort, 2.4 km apart. Puig Rom rises inland from the fort. The plain toward Castelló and the road to Palau are shortened. Low ground stands for the marshes. Water levels are fixed. Boat journeys represent many trips. Squadron symbols show presence and relief, without assigning individual anchorages.",
   "sources": [
     [
@@ -43,6 +43,36 @@
       "Castell de la Trinitat · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Castell_de_la_Trinitat",
       "Location of the fort southeast of the citadel, on the point below Puig Rom."
+    ],
+    [
+      "Gazeta de Madrid · No. 104 · 30 December 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/104/A01516-01521.pdf",
+      "P. 1517. Garrison journal for 3 December, the change of governor and support from the bay."
+    ],
+    [
+      "Gazeta de Madrid · No. 6 · 20 January 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/006/A00068-00080.pdf",
+      "Pp. 71–74. Journal and dispatch from Gravina dated 6 January. Wrecks, loss of contact and first boats back from La Trinitat."
+    ],
+    [
+      "Gazeta de Madrid · No. 7 · 23 January 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/007/A00087-00096.pdf",
+      "Pp. 93–94. Report by Antonio de Yepes dated 7 January, including the second trip with Somoza to collect the advanced guard."
+    ],
+    [
+      "Gazeta de Madrid · No. 13 · 13 February 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/013/A00175-00187.pdf",
+      "Pp. 176–186. Izquierdo to Urrutia, 3 February, and Gravina at sea, 4 February. Distribution at two in the morning, last officers ashore, boats and names of the final ships."
+    ],
+    [
+      "Gazeta de Madrid · No. 17 · 27 February 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/017/A00232-00235.pdf",
+      "Pp. 232–235. Service notices for the squadron and fort, including Morea and Ortiz de Canelas."
+    ],
+    [
+      "George F. Nafziger · 794KDE · Abstract return, French Army of the Eastern Pyrenees, 17 November 1794",
+      "https://web.archive.org/web/20161223084402id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794KDE.pdf",
+      "P. 1. Assignments before the siege, including Victor on the extreme left, Martin in the centre and Rougé with Augereau."
     ]
   ],
   "view": [
@@ -778,7 +808,7 @@
           "Juan de Lángara",
           "Federico Gravina"
         ],
-        "commandNote": "Tovar was governor at the first summonses. Izquierdo took over the defence. Lángara and then Gravina commanded at sea. The shore estimate excludes ships’ companies.",
+        "commandNote": "Tovar received the first summonses. Izquierdo relieved him on 3 December. Fervel assigns the first squadron to Lángara. Spanish dispatches put Gravina in the bay earlier than Fervel does. Ship crews are outside the land total.",
         "people": 5000,
         "estimate": true,
         "units": [
@@ -825,21 +855,38 @@
             "name": "Detachment at La Trinitat",
             "short": "La Trinitat",
             "kind": "Coastal fort",
-            "note": "The French called it the Bouton de Roses. Its defenders left by boat for the citadel.",
+            "note": "The French called the fort the Bouton de Roses. Its governor signalled for evacuation. Yepes collected the wounded and the guard as well as the main detachment.",
             "at": "Castell de la Trinitat",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Esteban Morea y de Planell"
+            ],
+            "roster": [
+              {
+                "name": "Joseph Ortiz de Canelas",
+                "role": "Engineer at the fort"
+              },
+              {
+                "name": "Juan Alas Pumariño",
+                "role": "Naval officer at La Trinitat"
+              },
+              {
+                "name": "Juan Burraggi",
+                "role": "Naval officer at La Trinitat"
+              }
+            ]
           },
           {
             "id": "la",
             "name": "First squadron",
-            "short": "Lángara",
+            "short": "First ships",
             "kind": "At anchor",
             "commanders": [
               "Juan de Lángara"
             ],
-            "note": "The fleet suffered severely in a winter storm. Gravina came from the direction of Barcelona to take over.",
+            "note": "Fervel attributes the first squadron to Lángara. By 6 January Gravina was reporting as commander in the bay. The journal identifies three ships damaged or lost that night.",
             "at": [
               -29,
               35
@@ -864,31 +911,59 @@
                 ]
               }
             ],
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Triunfante",
+                "role": "Wrecked off Sant Pere"
+              },
+              {
+                "name": "San Antonio",
+                "role": "Dismasted in the storm"
+              },
+              {
+                "name": "San Dámaso",
+                "role": "Damaged in the storm"
+              }
+            ]
           },
           {
             "id": "su",
             "name": "Boats of the roadstead",
             "short": "Boats",
             "kind": "Relief and supply",
-            "note": "Boats carried men and supplies ashore. In January a party left La Trinitat in boats under cover of darkness.",
+            "note": "These boats go between ships and shore throughout. On 6 January Yepes transferred the first load from the fort to a waiting boat and returned with Somoza.",
             "at": [
               -14,
               20
             ],
             "location": "Northeast of Roadstead",
             "icon": "boat",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Antonio de Yepes",
+                "role": "Directed the boats at La Trinitat"
+              },
+              {
+                "name": "Joaquín Somoza",
+                "role": "Helped pick up the last guard"
+              },
+              {
+                "name": "Antonio Miralles",
+                "role": "Kept station off the landing"
+              }
+            ]
           },
           {
             "id": "gv",
-            "name": "Relieving squadron",
+            "name": "Squadron under Gravina",
             "short": "Gravina",
-            "kind": "From Barcelona",
+            "kind": "Ships in the bay",
             "commanders": [
               "Federico Gravina"
             ],
-            "note": "After the brief meeting of the fleets Fervel records eight large ships remaining in the bay and a few small craft.",
+            "note": "Fervel saw eight large ships after the relief. Gravina names eight of several sizes still present on the last night. These are the latter eight, grouped for display.",
             "icon": "ship",
             "children": [
               {
@@ -908,30 +983,928 @@
                 ]
               }
             ],
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "San Francisco de Paula",
+                "role": "Izquierdo reported from aboard on 3 February"
+              },
+              {
+                "name": "Terrible",
+                "role": "Ship of the line"
+              },
+              {
+                "name": "San Julián",
+                "role": "Ship of the line"
+              },
+              {
+                "name": "Santa Matilde",
+                "role": "Frigate"
+              },
+              {
+                "name": "Santa Balbina",
+                "role": "Transport"
+              },
+              {
+                "name": "San León",
+                "role": "Brig in the third line of the evacuation"
+              },
+              {
+                "name": "San Lino",
+                "role": "Galleon in the third line"
+              },
+              {
+                "name": "Carmen",
+                "role": "Galleon in the third line"
+              }
+            ]
           },
           {
             "id": "ev",
             "name": "Embarkation boats",
             "short": "Main body",
             "kind": "Night evacuation",
-            "note": "The boats carried Izquierdo’s main body from the citadel to the squadron.",
+            "note": "The marker combines several trips. Boats ferried men to larger craft and on to the squadron. Gravina directed the transfer afloat.",
             "icon": "boat",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Joaquín de Sierra",
+                "role": "First line of boats"
+              },
+              {
+                "name": "Antonio de Yepes",
+                "role": "With Gravina in the boats"
+              },
+              {
+                "name": "Juan de Apodaca",
+                "role": "Remained with the squadron"
+              }
+            ]
           },
           {
             "id": "rgd",
             "name": "Rear guard in the citadel",
             "short": "Rear guard",
             "kind": "Men left ashore",
-            "note": "Fervel puts 540 under an unnamed colonel at dawn. Other accounts give 300. The boats for these men had pulled away.",
+            "note": "At two in the morning 1,300 men were still ashore. Petit reached a boat later. Izquierdo estimated about 300 left at dawn, against 540 in Fervel.",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Nicolás Esparza",
+                "role": "Colonel of Valencia, left in the citadel"
+              },
+              {
+                "name": "Cayetano Esparza",
+                "role": "Major of Navarra, left with Nicolás"
+              },
+              {
+                "name": "Diego Petit",
+                "role": "Shared command in the town, later embarked"
+              },
+              {
+                "name": "Francisco Cumplido",
+                "role": "Captain of Extremadura on duty inside the citadel"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          12
+        ]
+      },
+      "summary": "The 17 November return places Martin in the centre and Rougé on the right before their transfer to the siege. Izquierdo and Gravina identify the last ships and the officers ashore. Gravina’s orders to Yepes on 6 January precede Fervel’s 9 January relief. Izquierdo’s estimate of 300 left at dawn differs from Fervel’s 540.",
+      "sources": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 11000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Garrison and fleet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "people": {
+            "value": 5000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Manuel de Tovar",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Domingo Izquierdo",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Juan de Lángara",
+              "rating": "disputed",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Federico Gravina",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "sa": {
+          "name": "Siege headquarters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Andréossy",
+              "role": "Engineer responsible for the first plan",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Fournier-Verrière",
+              "role": "Direction of works",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Lamartillière",
+              "role": "Artillery command",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Brigade on the mountain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude Victor-Perrin",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                12
+              ]
+            }
+          ]
+        },
+        "mo": {
+          "name": "Middle of the line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Motte",
+              "rating": "documented",
+              "sources": [
+                1,
+                12
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Brigade on the plain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Jacques Causse",
+              "rating": "documented",
+              "sources": [
+                1,
+                12
+              ]
+            }
+          ]
+        },
+        "gl": {
+          "name": "Western brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Gilles Guillot",
+              "rating": "documented",
+              "sources": [
+                1,
+                12
+              ]
+            }
+          ]
+        },
+        "ma": {
+          "name": "Reinforcement from the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Magdelaine Martin",
+              "rating": "documented",
+              "sources": [
+                1,
+                12
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Reinforcement at the marshes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Théodore Chabert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "rg": {
+          "name": "Later reinforcement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rougé",
+              "rating": "documented",
+              "sources": [
+                1,
+                12
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "name": "Party from the mountain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "oc": {
+          "name": "Entry into the citadel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "to": {
+          "name": "Governor at the opening",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Manuel de Tovar",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "iz": {
+          "name": "Garrison under Izquierdo",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Domingo Izquierdo",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        "re": {
+          "name": "Guard of the town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "tr": {
+          "name": "Detachment at La Trinitat",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Esteban Morea y de Planell",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Joseph Ortiz de Canelas",
+              "role": "Engineer at the fort",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Juan Alas Pumariño",
+              "role": "Naval officer at La Trinitat",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Juan Burraggi",
+              "role": "Naval officer at La Trinitat",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "la": {
+          "name": "First squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Lángara",
+              "rating": "disputed",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Triunfante",
+              "role": "Wrecked off Sant Pere",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "San Antonio",
+              "role": "Dismasted in the storm",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "San Dámaso",
+              "role": "Damaged in the storm",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Inner station",
+              "role": "Toward the shore",
+              "rating": "illustrative",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Outer station",
+              "role": "Toward the bay",
+              "rating": "illustrative",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "su": {
+          "name": "Boats of the roadstead",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Antonio de Yepes",
+              "role": "Directed the boats at La Trinitat",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Joaquín Somoza",
+              "role": "Helped pick up the last guard",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Antonio Miralles",
+              "role": "Kept station off the landing",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "gv": {
+          "name": "Squadron under Gravina",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Federico Gravina",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "San Francisco de Paula",
+              "role": "Izquierdo reported from aboard on 3 February",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Terrible",
+              "role": "Ship of the line",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "San Julián",
+              "role": "Ship of the line",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Santa Matilde",
+              "role": "Frigate",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Santa Balbina",
+              "role": "Transport",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "San León",
+              "role": "Brig in the third line of the evacuation",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "San Lino",
+              "role": "Galleon in the third line",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Carmen",
+              "role": "Galleon in the third line",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Inshore division",
+              "role": "Nearer the anchorage",
+              "rating": "illustrative",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Seaward division",
+              "role": "Outer anchorage",
+              "rating": "illustrative",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "ev": {
+          "name": "Embarkation boats",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Joaquín de Sierra",
+              "role": "First line of boats",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Antonio de Yepes",
+              "role": "With Gravina in the boats",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Juan de Apodaca",
+              "role": "Remained with the squadron",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "rgd": {
+          "name": "Rear guard in the citadel",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Nicolás Esparza",
+              "role": "Colonel of Valencia, left in the citadel",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Cayetano Esparza",
+              "role": "Major of Navarra, left with Nicolás",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Diego Petit",
+              "role": "Shared command in the town, later embarked",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Francisco Cumplido",
+              "role": "Captain of Extremadura on duty inside the citadel",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1007,7 +1980,7 @@
     {
       "time": "1–10 Dec",
       "title": "Izquierdo takes command",
-      "why": "Pérignon comes to Palau after the success at Sant Ferran. The governor consults Girona. Izquierdo takes over. Martin and Chabert arrive. Guillot moves out to maintain contact with the centre. The general bombardment begins on 10 December.",
+      "why": "Pérignon comes to Palau. After consulting Girona, Tovar yields command to Izquierdo on 3 December. Martin and Chabert arrive. Guillot moves out to maintain contact with the centre. The general bombardment begins on 10 December.",
       "cues": [
         [
           0.0,
@@ -1281,7 +2254,7 @@
     {
       "time": "1–6 Jan",
       "title": "The storm",
-      "why": "Flooding forces men out of the low camps. Ships are wrecked or damaged. The two Spanish positions communicate by boat at night. Troops higher on the mountain stay near the fort.",
+      "why": "Flooding drives men out of the low camps. The storm wrecks Triunfante on the beach at Sant Pere. Communication with La Trinitat breaks down, even by boat. The French still hold the heights.",
       "cues": [
         [
           0.0,
@@ -1341,13 +2314,13 @@
       "mist": 0.28
     },
     {
-      "time": "7 Jan",
+      "time": "6–7 Jan",
       "title": "An empty fort",
-      "why": "The Spanish detachment leaves La Trinitat by night. Its boats bring the men back to the citadel. Late in the morning French troops find the fort empty. The main garrison still holds.",
+      "why": "At seven in the evening Yepes reaches the point. He comes back with Somoza for the last guard. The boats carry the garrison away. French troops find the fort empty next morning. The citadel still holds.",
       "cues": [
         [
           0.0,
-          "The boats take off the detachment.",
+          "Yepes returns for the last guard.",
           "Point landing"
         ],
         [
@@ -1414,22 +2387,22 @@
     },
     {
       "time": "9–10 Jan",
-      "title": "Gravina relieves Lángara",
-      "why": "For a day parts of both squadrons are in the roadstead. They put supplies ashore. Lángara sails away. The French turn back toward the town side of the citadel.",
+      "title": "A change in the roadstead",
+      "why": "Fervel sees two squadrons together and then one sailing away. Gravina had already reported from the bay on 6 January. The ships here show the change in numbers seen from shore. The French turn back toward the citadel.",
       "cues": [
         [
           0.0,
-          "The relief comes from Barcelona.",
+          "Ships come up from the south.",
           "Toward Barcelona"
         ],
         [
           0.5,
-          "Gravina takes over off Roses.",
+          "Gravina’s ships stay off Roses.",
           "Roadstead"
         ]
       ],
       "watch": {
-        "gv": "Take over the anchorage",
+        "gv": "Remain in the roadstead",
         "la": "Depart with the first squadron",
         "su": "Rejoin the ships",
         "ma": "Approach the town ravine",
@@ -1554,7 +2527,7 @@
     {
       "time": "2–3 Feb",
       "title": "The last boats",
-      "why": "Izquierdo gets the main body aboard. An alarm drives away the boats meant for the rear guard. At dawn the men still in the citadel signal surrender. The French enter the ruins that day.",
+      "why": "The boats carry men out in stages. At two in the morning 600 are still in town and 700 in the citadel. An alarm breaks up the embarkation. Petit gets away. Both Esparzas remain as the men left ashore surrender at dawn.",
       "cues": [
         [
           0.0,

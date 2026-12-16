@@ -1199,6 +1199,39 @@ test('Paredes rejoins the four dismounted companies and separates at els Hostale
   assert.deepEqual(roster.map((row) => row.name), ['Almansa', 'Pavía', 'Villaviciosa', 'Numancia']);
 });
 
+test('the reports from Roses distinguish the two withdrawals and name the last officers', () => {
+  const b = studies.get('roses');
+  assert.equal(b.pack.scenes[5].time, '6–7 Jan');
+  assert.equal(unit(b, 'tr').commanders[0], 'Esteban Morea y de Planell');
+  const { units } = b.pack.orderOfBattle.verification;
+  assert.equal(units.la.commanders[0].rating, 'disputed');
+  assert.equal(units.gv.roster.length, 8);
+  assert.deepEqual(units.rgd.roster.slice(0, 2).map((u) => u.name), ['Nicolás Esparza', 'Cayetano Esparza']);
+});
+
+test('Arias leaves the intended ford for Calabuig in May and follows the bridge in June', () => {
+  const may = studies.get('pontos').pack;
+  const june = studies.get('bascara').pack;
+  const passes = (line, [x, z]) => line.some(([, a, b]) => a === x && b === z);
+  const crossing = may.scenes[2].paths;
+  assert(!passes(crossing.ar, may.places['Arenys ford']));
+  assert(passes(crossing.ar, may.places['Calabuig ford']));
+  assert(passes(crossing.or, may.places['Vilajoan ford']));
+  for (const id of ['vi', 'lr']) assert(passes(crossing[id], may.places['Upper fords']));
+  assert(passes(june.scenes[4].paths.ar, june.places['Main road bridge']));
+  assert.equal(june.start, '1795-06-14');
+});
+
+test('the last Cerdanya studies distinguish the two capitulations and the Crown Volunteers', () => {
+  const town = studies.get('puigcerda').pack;
+  const post = studies.get('bellver-1795').pack;
+  const a = town.orderOfBattle.verification.units;
+  const b = post.orderOfBattle.verification.units;
+  assert.equal(a.co.roster[0].name, '1st Battalion, 29th Line');
+  assert.equal(b.ma.participation.rating, 'disputed');
+  assert.deepEqual(b.cr.roster.map((u) => u.name), ['Voluntarios de la Corona', 'Hussars']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -1246,7 +1279,7 @@ const crossings = new Map([
   ['black-mountain', ['Boadella passage']],
   ['el-roure', ['Upper passage', 'River bend', 'Lower passage']],
   ['besalu', ['Main road ford']],
-  ['pontos', ['Arenys ford', 'Torroella ford', 'Armentera passage']],
+  ['pontos', ['Arenys ford', 'Calabuig ford', 'Vilajoan ford', 'Upper fords', 'Torroella ford', 'Armentera passage']],
   ['bascara', ['Vilert ford', 'Torroella ford', 'Sant Miquel ford']],
   ['bellver-1795', ['Passage below Baltarga']],
   ['sare', ['Bidasoa crossing']],

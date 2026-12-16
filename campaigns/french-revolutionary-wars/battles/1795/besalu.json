@@ -23,6 +23,21 @@
       "R. W. Phipps · The Armies of the First French Republic, vol. 3",
       "https://archive.org/details/armiesoffirstfre0000phip_o2l4",
       "pp. 200–201. The demonstration on 1 March, its outcome and the change in the army’s orders."
+    ],
+    [
+      "Gazeta de Madrid · No. 22 · 17 March 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/022/A00302-00306.pdf",
+      "Pp. 304–306. Urrutia on the two crossings, the post at Besalú and Aguirre’s movement with 80 horsemen."
+    ],
+    [
+      "Gazeta de Madrid · No. 25 · 27 March 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/025/A00338-00343.pdf",
+      "Pp. 338–343. Accounts by La Cuesta, O’Farrill and Aguirre for 1 March. Arrival of the supports, scouts and changing composition of the force at Serinyà."
+    ],
+    [
+      "George F. Nafziger · 794KDE · Abstract return, French Army of the Eastern Pyrenees, 17 November 1794",
+      "https://web.archive.org/web/20161223084402id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794KDE.pdf",
+      "P. 1. Earlier organization under Augereau and Pérignon, with Rougé in the right division. It gives no March march order."
     ]
   ],
   "view": [
@@ -631,7 +646,7 @@
             "name": "Besalú post",
             "short": "Town guard",
             "kind": "Forward detachment",
-            "note": "Church bells sounded in the mountains. Most of the garrison and inhabitants left before the French entered.",
+            "note": "The post withdrew to the heights covering the Castellfollit and Olot roads. Aguirre reports 150 of his men assigned to Besalú before the action.",
             "at": [
               -46,
               -9
@@ -643,13 +658,13 @@
           },
           {
             "id": "cu",
-            "name": "Column from the pass",
+            "name": "La Cuesta’s support",
             "short": "La Cuesta",
             "kind": "Opposite the ford",
             "commanders": [
               "Gregorio García de la Cuesta"
             ],
-            "note": "La Cuesta and Iturrigaray came down against the exposed eastern brigade.",
+            "note": "Fervel places La Cuesta in the counterattack. In his own report he was still half an hour away when told of the French retreat.",
             "at": [
               47,
               45
@@ -657,17 +672,28 @@
             "location": "West of Coll d’Oriols",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Seven battalions",
+                "role": "Infantry coming up to the pass"
+              },
+              {
+                "name": "Carabineros Reales",
+                "role": "140 with the supporting column"
+              }
+            ]
           },
           {
             "id": "it",
-            "name": "Second column",
-            "short": "Iturrigaray",
+            "name": "First line near the pass",
+            "short": "Ordóñez",
             "kind": "From the heights",
             "commanders": [
-              "José de Iturrigaray"
+              "Juan Ordóñez",
+              "Benito San Juan"
             ],
-            "note": "The relative order of the two columns at the pass is uncertain.",
+            "note": "Fervel names Iturrigaray here. La Cuesta and Urrutia credit Ordóñez and San Juan with stopping the first advance.",
             "at": [
               65,
               47
@@ -675,31 +701,44 @@
             "location": "East of Coll d’Oriols",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Voluntarios de la Corona",
+                "role": "Ordóñez, including Juan Cruz’s company"
+              },
+              {
+                "name": "Light cavalry and dragoons",
+                "role": "San Juan’s mounted detachments"
+              }
+            ]
           },
           {
             "id": "ca",
             "name": "Light cavalry",
             "short": "Cavalry",
             "kind": "Main road",
-            "note": "The cavalry moved toward the plain beside the ford.",
+            "note": "Aguirre reports bringing his remaining 80 round the left of the French force. San Juan had taken the larger party to its front.",
             "at": [
               68,
               32
             ],
             "location": "Southeast of Bàscara",
-            "icon": "rider"
+            "icon": "rider",
+            "commanders": [
+              "Manuel Aguirre"
+            ],
+            "people": 80
           },
           {
             "id": "of",
-            "name": "Division of Vives",
+            "name": "Column through Banyoles",
             "short": "O’Farrill",
-            "kind": "From Coll d’Oriols",
+            "kind": "From the Banyoles road",
             "commanders": [
-              "Gonzalo O’Farrill",
-              "Juan Miguel de Vives y Feliu"
+              "Gonzalo O’Farrill"
             ],
-            "note": "Urrutia’s chief of staff brought Vives’s division to the position near Serinyà.",
+            "note": "Fervel labels this Vives’s division. O’Farrill describes collecting units at Banyoles and others on the road as he withdrew.",
             "at": [
               55,
               55
@@ -707,15 +746,51 @@
             "location": "South of Coll d’Oriols",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Voluntarios de Castilla",
+                "role": "Duke of Infantado, from Banyoles"
+              },
+              {
+                "name": "Órdenes Militares",
+                "role": "Battalion under Bernardo Hidalgo"
+              },
+              {
+                "name": "2nd Barcelona",
+                "role": "Narciso de la Valeta, joined on the left"
+              },
+              {
+                "name": "Granada",
+                "role": "Joined near the cavalry"
+              }
+            ]
           },
           {
             "id": "ho",
             "name": "Mounted advance near Serinyà",
             "short": "Horsemen",
             "kind": "With O’Farrill",
-            "note": "The cavalry came back against the detached chasseurs before retiring again.",
-            "icon": "rider"
+            "note": "O’Farrill held the main body back while Blake went forward. Arias ordered a mounted advance when his reinforcements arrived.",
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Santiago",
+                "role": "Part of a squadron with Daniel Magdonell"
+              },
+              {
+                "name": "Calatrava",
+                "role": "Part of a squadron with José María Bucareli"
+              },
+              {
+                "name": "Alcántara",
+                "role": "Squadron under Rafael Valcárcel"
+              },
+              {
+                "name": "Joaquín Blake",
+                "role": "Scouted ahead with 25 horsemen"
+              }
+            ]
           },
           {
             "id": "ar",
@@ -723,18 +798,621 @@
             "short": "Arias",
             "kind": "Reinforcement",
             "commanders": [
-              "Arias"
+              "Ildefonso Arias de Saavedra"
             ],
             "people": 1500,
             "estimate": true,
             "note": "Arias brought about fifteen hundred men to O’Farrill in the evening.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Valencia",
+                "role": "Count of Saint-Genois"
+              },
+              {
+                "name": "Voluntarios de Valencia",
+                "role": "Antonio Troncoso"
+              },
+              {
+                "name": "Walloon Guards",
+                "role": "Reduced battalions under Baron de Meer"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "La Cuesta places Ordóñez and San Juan at the first check and himself on the approach. Fervel gives La Cuesta and Iturrigaray the leading role there. O’Farrill’s letter identifies the mixed force near Serinyà and the order in which the two Valencia units and the Walloons joined. The November return predates these changes.",
+      "sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José de Urrutia y de las Casas",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gu": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guillaume",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Middle column of the right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "be": {
+          "name": "Left column of the right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Martial Beyrand",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "av": {
+          "name": "Party sent forward",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "3rd Chasseurs",
+              "role": "Forward battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Grenadiers of Guillaume",
+              "role": "Support",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ce": {
+          "name": "Main body of the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Beaufort de Thorigny",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "cr": {
+          "name": "Centre brigade over the river",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          }
+        },
+        "rg": {
+          "name": "Support sent to Navata",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rougé",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "sp": {
+          "name": "Besalú post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "cu": {
+          "name": "La Cuesta’s support",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Seven battalions",
+              "role": "Infantry coming up to the pass",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Carabineros Reales",
+              "role": "140 with the supporting column",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "it": {
+          "name": "First line near the pass",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Ordóñez",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Benito San Juan",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Voluntarios de la Corona",
+              "role": "Ordóñez, including Juan Cruz’s company",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Light cavalry and dragoons",
+              "role": "San Juan’s mounted detachments",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Light cavalry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "people": {
+            "value": 80,
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Manuel Aguirre",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "of": {
+          "name": "Column through Banyoles",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gonzalo O’Farrill",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Voluntarios de Castilla",
+              "role": "Duke of Infantado, from Banyoles",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Órdenes Militares",
+              "role": "Battalion under Bernardo Hidalgo",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "2nd Barcelona",
+              "role": "Narciso de la Valeta, joined on the left",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Granada",
+              "role": "Joined near the cavalry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ho": {
+          "name": "Mounted advance near Serinyà",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Santiago",
+              "role": "Part of a squadron with Daniel Magdonell",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Calatrava",
+              "role": "Part of a squadron with José María Bucareli",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Alcántara",
+              "role": "Squadron under Rafael Valcárcel",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Joaquín Blake",
+              "role": "Scouted ahead with 25 horsemen",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ar": {
+          "name": "Advance guard from the pass",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ildefonso Arias de Saavedra",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Valencia",
+              "role": "Count of Saint-Genois",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Voluntarios de Valencia",
+              "role": "Antonio Troncoso",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Walloon Guards",
+              "role": "Reduced battalions under Baron de Meer",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -976,7 +1654,7 @@
     {
       "time": "Morning",
       "title": "The lower crossing is lost",
-      "why": "La Cuesta and Iturrigaray come down from the heights. Cavalry approaches the ford. The French brigade regains the northern bank. Pérignon sends Rougé to Navata and asks for men to guard the crossing at Sant Pere farther east.",
+      "why": "Ordóñez and San Juan check the French brigade. Aguirre approaches its flank with 80 horsemen. La Cuesta reports the withdrawal already under way as he arrives. Pérignon sends Rougé to Navata.",
       "cues": [
         [
           0.0,
@@ -990,9 +1668,9 @@
         ]
       ],
       "watch": {
-        "cu": "Descend on the brigade",
-        "it": "Join the advance",
-        "ca": "Approach the ford",
+        "cu": "Move up behind the first line",
+        "it": "Block the main road",
+        "ca": "Approach on the French left",
         "cr": "Recross before the cavalry arrives",
         "rg": "Cover Navata",
         "of": "March toward Serinyà"
@@ -1000,7 +1678,7 @@
       "move": {
         "cu": [
           49,
-          23
+          36
         ],
         "it": [
           61,
@@ -1036,7 +1714,7 @@
         ]
       },
       "locations": {
-        "cu": "Southwest of Bàscara",
+        "cu": "Above the ford near Coll d’Oriols",
         "it": "South of Bàscara",
         "ca": "Near Bàscara",
         "cr": "North of Main road ford",
@@ -1046,7 +1724,7 @@
     {
       "time": "15:00",
       "title": "The advance party draws away",
-      "why": "O’Farrill arrives opposite Augereau and falls back. French chasseurs follow, then rally on Guillaume’s grenadiers when the Spanish cavalry turns. Augereau keeps his main body on the wooded heights.",
+      "why": "Blake scouts ahead of O’Farrill. The line falls back by stages, gathering reinforcements. The French chasseurs follow, then rally on Guillaume’s grenadiers when the cavalry turns. Augereau stays on the wooded heights.",
       "cues": [
         [
           0.0,

@@ -38,6 +38,26 @@
       "Vilallobent · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Vilallobent",
       "Location at the foot of the southern mountains near Age."
+    ],
+    [
+      "Gazeta de Madrid · No. 62 · 4 August 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/062/A00825-00827.pdf",
+      "P. 825. Urrutia transmits La Cuesta’s first report of 26 July. The Mayans pass, the three camps, the summons and the assault."
+    ],
+    [
+      "Gazeta de Madrid · No. 63 · 7 August 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/063/A00836-00839.pdf",
+      "Pp. 836–837. La Cuesta on the two wounded generals captured at Puigcerdà, the reinforcement of Oquendo and the next surrender."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Entries Charlet and Despinoy. Division command, wounds and capture at Puigcerdà. Use the dispatch for the date."
+    ],
+    [
+      "George F. Nafziger · 794XCW · French forces assigned to the Army of the Eastern Pyrenees, 1793, 1794, and 1795",
+      "https://web.archive.org/web/20161222183230id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794XCW.pdf",
+      "Pp. 1–2. Compare the 29th Light on page 1 with Fervel’s 29th Line. Page 2 lists the 15th Dragoons in the army."
     ]
   ],
   "view": [
@@ -626,7 +646,7 @@
             "commanders": [
               "Hyacinthe François Joseph Despinoy"
             ],
-            "note": "Despinoy and Charlet went to help the camp with the dragoons. The marker follows Despinoy back to the gate and later to the hospital.",
+            "note": "Charlet and Despinoy went to the camp with the dragoons. Despinoy returned to the gate and was later wounded in the arm. La Cuesta reported both generals too badly hurt to leave with the other prisoners.",
             "at": "France gate",
             "icon": "rider",
             "roster": [
@@ -737,7 +757,7 @@
         "commanders": [
           "Gregorio García de la Cuesta"
         ],
-        "commandNote": "La Cuesta brought the main force over the mountains. Oquendo’s separate command approached Bellver from La Seu d’Urgell.",
+        "commandNote": "La Cuesta says he passed the Coll de Maians in the night. He reports the camps of Err, Osséja and Puigcerdà taken in the morning. Oquendo’s approach to Bellver is shown separately.",
         "units": [
           {
             "id": "os1",
@@ -835,7 +855,493 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "La Cuesta confirms the attacks at Err, Osséja and Puigcerdà and two wounded generals. Fervel identifies the council and explicitly names the 29th Line. The theatre list has the 15th Dragoons but its 29th is light infantry. The latter cannot confirm the identity of the garrison.",
+      "sources": [
+        1,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Cerdanya division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Étienne Charlet",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Hyacinthe François Joseph Despinoy",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish and allied columns",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "co": {
+          "name": "Division headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Étienne Charlet",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Battalion, 29th Line",
+              "role": "Main body of the town garrison",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Piet",
+              "role": "Commandant of the place",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Caudieu",
+              "role": "Engineer on the council",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Baron",
+              "role": "Principal commissary",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pelleuk",
+              "role": "Acting chief of staff",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "de": {
+          "name": "Dragoons and gate guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hyacinthe François Joseph Despinoy",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Thomas",
+              "role": "Lieutenant, detachment of the 15th Dragoons",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "gi": {
+          "name": "Camp detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gilly",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "hp": {
+          "name": "Grenadier company",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Grenadiers of the 29th",
+              "role": "Hospital and courtyard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Folliasson",
+              "role": "Artillery captain on the council",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mu": {
+          "name": "Chasseurs at the farm",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "al": {
+          "name": "Detached post at Alp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 54,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "os": {
+          "name": "Post at Osséja",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "er": {
+          "name": "Post at Err",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "va": {
+          "name": "Posts in the Carol valley",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "os1": {
+          "name": "First column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "br": {
+          "name": "Second column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ma": {
+          "name": "Third column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "people": {
+            "value": 7500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Regiment of the Crown",
+              "role": "Regular infantry",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Extremadura militia",
+              "role": "Militia regiment",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Portuguese troops",
+              "role": "About 2,500 reported",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Girona Volunteers",
+              "role": "About 500",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Émigrés",
+              "role": "About 100",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Somatents",
+              "role": "Segre, Ter and Llobregat valleys",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Horsemen of the third column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ho": {
+          "name": "Detachment at the hospital",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

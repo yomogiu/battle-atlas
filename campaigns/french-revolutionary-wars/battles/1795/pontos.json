@@ -11,7 +11,7 @@
     "On the evening of 25 May the lookout at La Trinitat reported Spanish ships in the bay of Roses. Pérignon feared a concerted movement by sea and land. He sent all three divisions toward the Fluvià that night.",
     "Augereau occupied Pontós. The centre showed itself opposite Bàscara and then drew back toward Ermedàs. Sauret’s left had a separate assignment far downstream near Vilamacolum. The gap became important when the Spanish army came over in strength."
   ],
-  "review": "Fervel dates this action to 7 Prairial under Pérignon. The better known fight at the same hills in June involved Schérer, Beyrand and a foraging expedition. Strength and casualty totals from that action do not apply here.",
+  "review": "The May engagement falls on 7 Prairial under Pérignon. Urrutia distinguishes the projected Arenys crossing from the ford actually used near Calabuig. The two upstream divisions share a representative ford. The June expedition under Schérer has its own replay.",
   "accuracy": "The model follows the bend at Espinavessa, the bridge on the main road and several passage sectors downstream. The crossings used by the Spanish divisions are indicative. The roadstead of Roses lies beyond the northeastern edge. Fervel’s Armadas corresponds to Ermedàs, east of Pontós.",
   "sources": [
     [
@@ -28,6 +28,21 @@
       "Prairial · French Republican calendar, year III",
       "https://fr.wikipedia.org/wiki/Prairial",
       "Table for Year III. 6 and 7 Prairial fall on 25 and 26 May, 26 Prairial on 14 June."
+    ],
+    [
+      "Gazeta de Madrid · No. 45 · 5 June 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/045/A00601-00603.pdf",
+      "Pp. 601–602. Urrutia’s first account, dated 27 May, of the squadron in Roses and the action on land."
+    ],
+    [
+      "Gazeta de Madrid · No. 47 · 12 June 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/047/A00622-00628.pdf",
+      "Pp. 622–627. Urrutia’s detailed account dated 4 June, including the change of crossing, the upper fords and the push beyond Torroella."
+    ],
+    [
+      "George F. Nafziger · 794KDE · Abstract return, French Army of the Eastern Pyrenees, 17 November 1794",
+      "https://web.archive.org/web/20161223084402id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794KDE.pdf",
+      "P. 1. Earlier positions of Pérignon, Sauret and Augereau. No May division strength is inferred."
     ]
   ],
   "view": [
@@ -624,6 +639,18 @@
     "Road north": [
       -8,
       -26
+    ],
+    "Calabuig ford": [
+      -15,
+      14
+    ],
+    "Vilajoan ford": [
+      -9,
+      13
+    ],
+    "Upper fords": [
+      -34,
+      14
     ]
   },
   "orderOfBattle": {
@@ -719,9 +746,10 @@
             "short": "Arias",
             "kind": "Arenys sector",
             "commanders": [
-              "Arias"
+              "Ildefonso Arias de Saavedra",
+              "Count of Saint-Hilaire"
             ],
-            "note": "Arias first brought up some battalions and then the rest of the advance guard.",
+            "note": "Arias and Saint-Hilaire assembled near Arenys but crossed closer to Calabuig as the French retired. O’Farrill followed with additional troops.",
             "at": [
               -9,
               25
@@ -729,31 +757,73 @@
             "location": "East of Calabuig",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Mallorca",
+                "role": "One battalion near Calabuig"
+              },
+              {
+                "name": "2nd Voluntarios de la Corona",
+                "role": "Rafael de Zúñiga, with the covering troops"
+              },
+              {
+                "name": "Cuerpo franco",
+                "role": "Echevarría’s men, including Ruiz and Becerra"
+              },
+              {
+                "name": "General’s pioneers",
+                "role": "Two companies brought over by O’Farrill"
+              }
+            ]
           },
           {
             "id": "cv",
             "name": "Mounted troops",
             "short": "Cavalry",
             "kind": "With the advance guard",
-            "note": "The open plain between Ermedàs and the lower river allowed the cavalry to move beside the infantry.",
+            "note": "The mounted troops supported the advance. Their precise crossing place is uncertain. The marker represents successive parties.",
             "at": [
               -18,
               36
             ],
             "location": "North of Coll d’Oriols",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Almansa and Villaviciosa",
+                "role": "Miñano’s dragoons"
+              },
+              {
+                "name": "Carabineros Reales",
+                "role": "With Antonio de Córdoba"
+              }
+            ]
           },
           {
             "id": "or",
-            "name": "Troops from Coll d’Oriols",
-            "short": "Pass troops",
-            "kind": "With part of the right",
-            "note": "The force advancing on Ermedàs drew troops from the camp at the pass and from the Spanish right.",
+            "name": "Division toward Vilajoan",
+            "short": "La Cuesta",
+            "kind": "Against the centre",
+            "note": "Urrutia places La Cuesta and Taranco at the Vilajoan fords. Fervel describes the descent of troops from the pass and the right.",
             "at": "Coll d’Oriols",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Gregorio García de la Cuesta",
+              "Francisco Taranco"
+            ],
+            "roster": [
+              {
+                "name": "Provincial grenadiers and cazadores",
+                "role": "Brigade in the column"
+              },
+              {
+                "name": "Granada and Guadalajara",
+                "role": "With the division at the fords"
+              }
+            ]
           },
           {
             "id": "vi",
@@ -796,7 +866,7 @@
             "name": "Detachments on the lower river",
             "short": "Lower column",
             "kind": "Toward Vilamacolum",
-            "note": "Three squadrons and five companies in all crossed at two points. The two markers separate the approaches.",
+            "note": "Fervel gives three squadrons and five companies between the two crossings. Urrutia names Soler, Romero and Polanco on the approaches and describes Menacho’s advance through Torroella.",
             "at": [
               39,
               27
@@ -805,12 +875,20 @@
             "icon": "rider",
             "roster": [
               {
-                "name": "Hussars",
-                "role": "Three squadrons across the two detachments"
+                "name": "Voluntarios de la Corona",
+                "role": "Three companies under Francisco Soler"
               },
               {
-                "name": "Light infantry",
-                "role": "Five companies in all"
+                "name": "Spanish Hussars",
+                "role": "Third squadron under Joaquín Romero"
+              },
+              {
+                "name": "Voluntarios de Caballería",
+                "role": "Squadron under Felipe Polanco"
+              },
+              {
+                "name": "Rafael Menacho",
+                "role": "Led his company past the first wood"
               }
             ]
           },
@@ -831,7 +909,440 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Urrutia’s dispatch separates the intended ford at Arenys from Arias’s actual crossing near Calabuig. It names La Cuesta at Vilajoan and both western divisions upstream. The lower river parties share a single roster because the two accounts divide them differently. The November list checks the French commands before Pérignon took over the army.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José de Urrutia y de las Casas",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "au": {
+          "name": "Right division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "ce": {
+          "name": "Centre division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "re": {
+          "name": "Supports of the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "sa": {
+          "name": "Left division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "ar": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ildefonso Arias de Saavedra",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Count of Saint-Hilaire",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Mallorca",
+              "role": "One battalion near Calabuig",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "2nd Voluntarios de la Corona",
+              "role": "Rafael de Zúñiga, with the covering troops",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Cuerpo franco",
+              "role": "Echevarría’s men, including Ruiz and Becerra",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "General’s pioneers",
+              "role": "Two companies brought over by O’Farrill",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "cv": {
+          "name": "Mounted troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Almansa and Villaviciosa",
+              "role": "Miñano’s dragoons",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Carabineros Reales",
+              "role": "With Antonio de Córdoba",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "or": {
+          "name": "Division toward Vilajoan",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Francisco Taranco",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Provincial grenadiers and cazadores",
+              "role": "Brigade in the column",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Granada and Guadalajara",
+              "role": "With the division at the fords",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Division of Vives",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Miguel de Vives y Feliu",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "lr": {
+          "name": "Division of La Romana",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro Caro, marquis of La Romana",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "lo": {
+          "name": "Detachments on the lower river",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Voluntarios de la Corona",
+              "role": "Three companies under Francisco Soler",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Spanish Hussars",
+              "role": "Third squadron under Joaquín Romero",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Voluntarios de Caballería",
+              "role": "Squadron under Felipe Polanco",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Rafael Menacho",
+              "role": "Led his company past the first wood",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ea": {
+          "name": "Detachment below Armentera",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -873,7 +1384,7 @@
     {
       "time": "26 May · 04h",
       "title": "The centre draws back",
-      "why": "The bombardment resumes at Roses. The French open the action from Santa Anna. Arias gathers near the ford downstream of Bàscara. Pérignon’s centre retires toward Ermedàs.",
+      "why": "The bombardment resumes at Roses. The French open from Santa Anna. Arias first gathers men for the Arenys crossing. As the French centre draws back toward Ermedàs, he changes his route.",
       "cues": [
         [
           0.0,
@@ -938,12 +1449,12 @@
     {
       "time": "Morning",
       "title": "Urrutia crosses in force",
-      "why": "The advance guard, mounted troops and men from the pass move on Ermedàs. Vives and La Romana come across toward Pontós. Farther east two detachments prevent Sauret from closing the gap.",
+      "why": "Arias fords near Calabuig and La Cuesta crosses near Vilajoan. Vives and La Romana come over upstream toward Pontós. In the east Menacho passes Torroella, keeping Sauret apart from the centre.",
       "cues": [
         [
           0.0,
           "Two divisions head for Pontós.",
-          "Main road bridge"
+          "Upper fords"
         ],
         [
           0.5,
@@ -952,11 +1463,11 @@
         ]
       ],
       "watch": {
-        "ar": "Advance toward Ermedàs",
+        "ar": "Cross near Calabuig",
         "cv": "Move out onto the plain",
         "or": "Join the advance guard",
-        "vi": "Move on Pontós",
-        "lr": "Follow Vives",
+        "vi": "Ford above Bàscara",
+        "lr": "Turn from the upper fords toward Pontós",
         "lo": "Approach Sauret from the west",
         "ea": "Cross below Armentera",
         "re": "Support the centre"
@@ -969,19 +1480,19 @@
             16
           ],
           [
-            0.0582,
-            0,
-            15
+            0.32,
+            -15,
+            19
           ],
           [
-            0.27,
-            0,
-            11
+            0.48,
+            -15,
+            14
           ],
           [
-            0.4977,
-            0,
-            7
+            0.68,
+            -15,
+            9
           ],
           [
             0.99,
@@ -1033,19 +1544,23 @@
             22
           ],
           [
-            0.18,
-            -25,
+            0.36,
+            -23,
+            22
+          ],
+          [
+            0.62,
+            -9,
             18
           ],
           [
-            0.32,
-            -25,
-            13,
-            0.5
+            0.72,
+            -9,
+            13
           ],
           [
-            0.45,
-            -25,
+            0.82,
+            -9,
             8
           ],
           [
@@ -1061,20 +1576,19 @@
             33
           ],
           [
-            0.33,
-            -25,
-            18
+            0.26,
+            -34,
+            19
           ],
           [
-            0.5,
-            -25,
-            13,
-            0.5
+            0.45,
+            -34,
+            14
           ],
           [
-            0.68,
-            -25,
-            8
+            0.61,
+            -34,
+            9
           ],
           [
             0.97,
@@ -1089,20 +1603,19 @@
             42
           ],
           [
-            0.5,
-            -25,
-            18
+            0.43,
+            -34,
+            19
           ],
           [
-            0.69,
-            -25,
-            13,
-            0.5
+            0.58,
+            -34,
+            14
           ],
           [
-            0.88,
-            -25,
-            8
+            0.73,
+            -34,
+            9
           ],
           [
             0.98,
@@ -1244,7 +1757,7 @@
     {
       "time": "Noon",
       "title": "Augereau leaves Pontós",
-      "why": "Augereau, now alone on the high ground, retires last. The Spanish divisions do not pursue far. On the coast the squadron withdraws after its day in the bay. The field will see a second battle in June.",
+      "why": "Augereau leaves the high ground last in Fervel’s account. Urrutia reports a pursuit of the Ermedàs detachment toward Santa Llogaia before calling his troops back. The Spanish squadron leaves Roses.",
       "cues": [
         [
           0.0,

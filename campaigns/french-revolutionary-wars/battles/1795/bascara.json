@@ -11,7 +11,7 @@
     "Schérer succeeded Pérignon at the end of May. With little prospect of reinforcements, he sent troops to collect grain on the lower Fluvià. Urrutia saw French columns along both ends of his line and believed the whole Spanish army was under attack.",
     "The ground between the two groups was held by Beyrand’s brigade. When the Spanish columns came out of Bàscara, Beyrand had to hold the hills around Pontós until troops from either end of the French line could reach him."
   ],
-  "review": "Fervel gives 26 Prairial but translates it as 15 June, the day also given by Phipps. In Year III that Republican date corresponds to 14 June. The Catalan account dates the capture of the castle to the 11th. Spain took the hills and forced the French centre back. The French brought the grain home. Both sides claimed success.",
+  "review": "Urrutia dates the battle to 14 June in both his first notice and detailed account. This agrees with 26 Prairial. Fervel converts it to 15 June, also given by Phipps. The Catalan account gives the 11th for the castle. Spain took the hills. Fervel reports that the French carried off grain. Both armies claimed success.",
   "accuracy": "The terrain repeats the May map. The bend of the upper river, the castle hill and the ravines north of Pontós are widened. Vilert, Sant Miquel and Torroella are representative crossing sectors. The Spanish cavalry markers follow the two columns before their return south. Reserve formations count only their own men. The positions of the foragers on the southern bank are approximate.",
   "sources": [
     [
@@ -38,6 +38,21 @@
       "Batalla de Pontós · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Batalla_de_Pont%C3%B3s",
       "Catalan tradition of a fight at the castle dated 11 June."
+    ],
+    [
+      "Gazeta de Madrid · No. 50 · 23 June 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/050/A00658-00659.pdf",
+      "Pp. 658–659. Urrutia’s first notice, dated 15 June, puts the battle on the previous morning."
+    ],
+    [
+      "Gazeta de Madrid · No. 53 · 3 July 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/053/A00690-00704.pdf",
+      "Pp. 690–704. Urrutia on the three actions on 14 June. Vives’s columns, Vilarobau and Barberà, the order over the bridge, the split of the Barcelona battalion and the pursuit."
+    ],
+    [
+      "George F. Nafziger · 794XCW · French forces assigned to the Army of the Eastern Pyrenees, 1793, 1794, and 1795",
+      "https://web.archive.org/web/20161222183230id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794XCW.pdf",
+      "P. 1. The 8th Light appears in this theatre. The printed names “Venteurs” and “Dome” are insufficient by themselves to place Bon’s battalions."
     ]
   ],
   "view": [
@@ -876,7 +891,7 @@
             ],
             "people": 5000,
             "estimate": true,
-            "note": "Vives crossed to reconnoitre Bon’s position. The rest of his division followed and fought again at midday.",
+            "note": "Fervel places Vives’s force near Vilert. Urrutia lists two separate crossings on the western wing. One marker combines them.",
             "at": [
               -79,
               18
@@ -884,7 +899,29 @@
             "location": "South of Vilert ford",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Ulises Albergoti",
+                "role": "Catalonia, Tarragona and mounted troops to the Orfes ford"
+              },
+              {
+                "name": "Casimiro Bofarull",
+                "role": "Second column to the Juncarol ford"
+              },
+              {
+                "name": "Guadalajara",
+                "role": "One battalion with Bofarull"
+              },
+              {
+                "name": "Tortosa",
+                "role": "400 miquelets with Bofarull"
+              },
+              {
+                "name": "Sagunto",
+                "role": "Squadron with Bofarull"
+              }
+            ]
           },
           {
             "id": "ar",
@@ -892,23 +929,41 @@
             "short": "Arias",
             "kind": "Centre",
             "commanders": [
-              "Arias"
+              "Ildefonso Arias de Saavedra"
             ],
-            "note": "Arias approached the isolated castle hill in the centre of the attack.",
+            "note": "Arias and La Romana shared command of the advance guard. Arias went directly toward the castle while La Romana took the longer route.",
             "at": "Bàscara",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Cuerpo franco",
+                "role": "Pedro Echevarría, west slope"
+              },
+              {
+                "name": "Barcelona",
+                "role": "Half of the first battalion with José Desvalls"
+              },
+              {
+                "name": "Reina",
+                "role": "Pedro Rodríguez de la Buria, supporting the advance"
+              },
+              {
+                "name": "Mallorca",
+                "role": "Juan José de San Juan, in reserve"
+              }
+            ]
           },
           {
             "id": "lr",
-            "name": "Western division of the attack",
+            "name": "Western column of the advance guard",
             "short": "La Romana",
             "kind": "Toward Pontós",
             "commanders": [
               "Pedro Caro, marquis of La Romana"
             ],
-            "note": "The division took the village and moved round the western side of the hill.",
+            "note": "La Romana went by the village to reach the north side. Miralles led two Barcelona companies up the south slope.",
             "at": [
               -40,
               28
@@ -916,7 +971,21 @@
             "location": "Southwest of Bàscara",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "General’s battalion",
+                "role": "Roque Abarca"
+              },
+              {
+                "name": "Barcelona",
+                "role": "Other half of the first battalion, Antonio Miralles"
+              },
+              {
+                "name": "Navarra",
+                "role": "Diego Pereyra, supporting the northern movement"
+              }
+            ]
           },
           {
             "id": "cu",
@@ -926,7 +995,7 @@
             "commanders": [
               "Gregorio García de la Cuesta"
             ],
-            "note": "La Cuesta advanced on the high road to Ermedàs.",
+            "note": "La Cuesta followed the advance guard over Bàscara bridge. Separate bodies turned toward Ermedàs and along the high road.",
             "at": [
               -14,
               34
@@ -934,14 +1003,32 @@
             "location": "South of Calabuig",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Castilla la Nueva",
+                "role": "Count of Donadío, toward Ermedàs"
+              },
+              {
+                "name": "Órdenes Militares",
+                "role": "Antonio Deza, on the high road"
+              },
+              {
+                "name": "Burgos",
+                "role": "Manuel Arce, joined Órdenes after covering the plain"
+              },
+              {
+                "name": "Málaga",
+                "role": "Preceded the two battalions on the road"
+              }
+            ]
           },
           {
             "id": "lc",
             "name": "Horsemen of La Romana",
             "short": "Cavalry",
             "kind": "West of the village",
-            "note": "Part of the cavalry met Beyrand’s retiring men as they emerged from the ravines.",
+            "note": "Fervel assigns mounted men to La Romana. Urrutia lists detachments of España, Algarve, Villaviciosa, Almansa and Numancia with the attacking columns collectively.",
             "at": [
               -38,
               39
@@ -954,30 +1041,857 @@
             "name": "Upstream mounted column",
             "short": "First horse",
             "kind": "Sant Miquel crossing",
-            "note": "Banel repulsed these squadrons. They went downstream on the French bank and came upon Bougon’s right.",
+            "note": "In Fervel’s sequence these men came back along the north bank after Banel checked them. Urrutia names the Vilarobau crossing near Sant Miquel and the movement toward Sant Tomàs.",
             "at": [
               23,
               24
             ],
             "location": "South of Sant Miquel ford",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Rey",
+                "role": "Ignacio Guernica with some men of Santiago"
+              },
+              {
+                "name": "Santiago",
+                "role": "Daniel Macdonell, in support"
+              },
+              {
+                "name": "1st Voluntarios de la Corona",
+                "role": "Juan Ordóñez, with the supports"
+              },
+              {
+                "name": "Spanish Hussars",
+                "role": "50 with Aguirre"
+              }
+            ]
           },
           {
             "id": "s2",
             "name": "Downstream mounted column",
             "short": "Second horse",
             "kind": "Above Torroella",
-            "note": "The mounted troops briefly turned back toward the river. The light infantry accompanying the crossing had already recrossed.",
+            "note": "The line of movement follows Fervel near Torroella. Urrutia names the ford as Barberà and reports another party further down at Armentera.",
             "at": [
               45,
               26
             ],
             "location": "South of Torroella ford",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "2nd Voluntarios de la Corona",
+                "role": "Francisco Soler at the lower ford"
+              },
+              {
+                "name": "Spanish Hussars",
+                "role": "34 with Joaquín Romero"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8
+        ]
+      },
+      "summary": "The Spanish report for 14 June places Arias and La Romana together in the advance guard, with La Cuesta next over the bridge. It divides the first Barcelona battalion between the two leaders. The eastern horsemen follow Fervel’s sequence, with the Spanish roster assigned by crossing sector. Only the 8th Light can be matched here to Nafziger’s theatre list without amending a name.",
+      "sources": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Barthélemy Schérer",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José de Urrutia y de las Casas",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bo": {
+          "name": "Fourth column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis André Bon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jean-Baptiste Rusca",
+              "role": "Advance guard at the ravine",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st Vengeurs",
+              "role": "Companies along the wood",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Drôme battalion",
+              "role": "Also at the wood",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Mounted chasseurs",
+              "role": "Two squadrons behind the line",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "be": {
+          "name": "Third column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1900,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Martial Beyrand",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ba": {
+          "name": "Second column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1700,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Banel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "rg": {
+          "name": "First column, infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rougé",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "8th Light",
+              "role": "Carabiniers near the wood",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Detached infantry",
+              "role": "At Sant Pere Pescador",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "hu": {
+          "name": "Hussars with Rougé",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bougon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Charles Dugua",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pinon’s squadron",
+              "role": "About sixty men included here",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "po": {
+          "name": "First line of the reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Point",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dg": {
+          "name": "Mounted reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Dugua",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Hacquin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "gl": {
+          "name": "Last line of the reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Gilles Guillot",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "au": {
+          "name": "Part of the right reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "du": {
+          "name": "Help from Figueres",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Léonard Duphot",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Spanish left",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "people": {
+            "value": 5000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Miguel de Vives y Feliu",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Ulises Albergoti",
+              "role": "Catalonia, Tarragona and mounted troops to the Orfes ford",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Casimiro Bofarull",
+              "role": "Second column to the Juncarol ford",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Guadalajara",
+              "role": "One battalion with Bofarull",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Tortosa",
+              "role": "400 miquelets with Bofarull",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Sagunto",
+              "role": "Squadron with Bofarull",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "ar": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ildefonso Arias de Saavedra",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Cuerpo franco",
+              "role": "Pedro Echevarría, west slope",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Barcelona",
+              "role": "Half of the first battalion with José Desvalls",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Reina",
+              "role": "Pedro Rodríguez de la Buria, supporting the advance",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Mallorca",
+              "role": "Juan José de San Juan, in reserve",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "lr": {
+          "name": "Western column of the advance guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro Caro, marquis of La Romana",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "General’s battalion",
+              "role": "Roque Abarca",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Barcelona",
+              "role": "Other half of the first battalion, Antonio Miralles",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Navarra",
+              "role": "Diego Pereyra, supporting the northern movement",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "cu": {
+          "name": "Eastern division of the attack",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Castilla la Nueva",
+              "role": "Count of Donadío, toward Ermedàs",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Órdenes Militares",
+              "role": "Antonio Deza, on the high road",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Burgos",
+              "role": "Manuel Arce, joined Órdenes after covering the plain",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Málaga",
+              "role": "Preceded the two battalions on the road",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "lc": {
+          "name": "Horsemen of La Romana",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        },
+        "s1": {
+          "name": "Upstream mounted column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Rey",
+              "role": "Ignacio Guernica with some men of Santiago",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Santiago",
+              "role": "Daniel Macdonell, in support",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "1st Voluntarios de la Corona",
+              "role": "Juan Ordóñez, with the supports",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Spanish Hussars",
+              "role": "50 with Aguirre",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "s2": {
+          "name": "Downstream mounted column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "2nd Voluntarios de la Corona",
+              "role": "Francisco Soler at the lower ford",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Spanish Hussars",
+              "role": "34 with Joaquín Romero",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1541,7 +2455,7 @@
     {
       "time": "Pontós",
       "title": "Three columns close around the hill",
-      "why": "La Romana takes Pontós. Arias comes up against the hill of the ruined castle. When La Cuesta reaches the high road Beyrand retreats behind the hill into the broken ground to the north. He leaves his guns in the ravines.",
+      "why": "La Romana passes through Pontós to the north side of the castle. Echevarría’s men approach from the west and Miralles from the south. As La Cuesta reaches the high road, Beyrand falls back into the ravines and leaves his guns.",
       "cues": [
         [
           0.0,
@@ -1557,7 +2471,7 @@
       "watch": {
         "be": "Draw in and retire through the ravines",
         "ar": "Reach the hill",
-        "lr": "Take the village",
+        "lr": "Reach the north side through Pontós",
         "cu": "Advance to Ermedàs",
         "lc": "Ride round the village",
         "au": "Turn back toward Beyrand"
@@ -1642,8 +2556,8 @@
           -4
         ],
         "lr": [
-          -25,
-          -8
+          -21,
+          -10
         ],
         "cu": [
           -9,
@@ -1653,7 +2567,7 @@
       "locations": {
         "be": "North of Pontós",
         "ar": "Near Castle hill",
-        "lr": "Near Pontós",
+        "lr": "Northwest of Castle hill",
         "cu": "Near Ermedàs",
         "lc": "Southeast of Mill stream valley",
         "au": "Near Mill stream valley"

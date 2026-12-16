@@ -11,7 +11,7 @@
     "On 25 July Oquendo left La Seu d’Urgell while La Cuesta descended on Puigcerdà. At Bellver, Martin had brought in the downstream detachments. Two posts, Olopte and Torrelles, still covered the route upstream through the narrows of Isòvol. A third held the mountain road at Talltendre.",
     "The first alarm had come a week earlier when local levies appeared on the heights and withdrew. This time regular troops were coming up both banks. The garrison had little food left."
   ],
-  "review": "Fervel gives about 2,000 at Bellver during the earlier dispersal and about 1,500 when describing the investment. The smaller figure is used for Martin’s command with its nearby posts. Fervel does not follow the men at Olopte individually after the opening.",
+  "review": "Fervel gives about 2,000 men at an earlier stage and 1,500 with the outposts when the investment began. La Cuesta counts a general and about 1,000 prisoners on capitulation. These are different stages of the action. The fate of the individual Olopte detachment remains uncertain.",
   "accuracy": "The camp, town, river and Talltendre rock repeat the June 1794 field. The climb to the Baltarga ridge and descent to the Segre are compressed. The passage below the ridge is a sector, distinct from the town bridge where the men returned to the south bank. The route of the Crown regiment from Puigcerdà is indicative.",
   "sources": [
     [
@@ -38,6 +38,16 @@
       "Olopte · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Olopte",
       "Olopte on the opposite bank."
+    ],
+    [
+      "Gazeta de Madrid · No. 63 · 7 August 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/063/A00836-00839.pdf",
+      "Pp. 836–837. La Cuesta on the two wounded generals captured at Puigcerdà, the reinforcement of Oquendo and the next surrender."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Entry for Joseph-Magdelaine Martin. Assignment to Charlet at Bellver and capture on 27 July, with the place of capture given as Puigcerdà."
     ]
   ],
   "view": [
@@ -672,7 +682,7 @@
         "label": "Republic",
         "flag": "france",
         "commanders": [
-          "Martin"
+          "Joseph Magdelaine Martin"
         ],
         "people": 1500,
         "estimate": true,
@@ -683,7 +693,7 @@
             "short": "Martin",
             "kind": "Town",
             "commanders": [
-              "Martin"
+              "Joseph Magdelaine Martin"
             ],
             "note": "Martin had little more than a day’s provisions left when the investment began. He negotiated on the second day.",
             "at": "Bellver",
@@ -749,9 +759,9 @@
         "label": "Spain",
         "flag": "red",
         "commanders": [
-          "Oquendo"
+          "Joaquín de Oquendo"
         ],
-        "commandNote": "Fervel gives 4,000 to 5,000 in the two columns. The Crown regiment joined from La Cuesta’s force on 27 July.",
+        "commandNote": "Fervel puts 4,000 to 5,000 in the two columns before La Cuesta sent help from Puigcerdà. La Cuesta arrived during the negotiations.",
         "people": 4500,
         "estimate": true,
         "units": [
@@ -786,7 +796,7 @@
             "short": "Oquendo",
             "kind": "From Montellà",
             "commanders": [
-              "Oquendo"
+              "Joaquín de Oquendo"
             ],
             "note": "The main body went beyond Bellver on the mountainside and formed a new camp east of Talló. The forward detachments come from this column.",
             "at": [
@@ -842,18 +852,388 @@
           },
           {
             "id": "cr",
-            "name": "Regiment of the Crown",
-            "short": "Crown",
+            "name": "Reinforcements from Puigcerdà",
+            "short": "La Corona",
             "kind": "From Puigcerdà",
-            "note": "The arrival of the Crown regiment confirmed that Puigcerdà had already fallen.",
+            "note": "Fervel singles out the Crown regiment. La Cuesta names hussars as well as Crown Volunteers, sent after the first demand failed.",
             "icon": "swiss",
             "columns": 4,
             "rows": 2,
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Voluntarios de la Corona",
+                "role": "From La Cuesta’s column"
+              },
+              {
+                "name": "Hussars",
+                "role": "Sent with the volunteers"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "La Cuesta identifies Joaquín de Oquendo and the reinforcements. His account distinguishes the surrender of Bellver from the capture of two generals at Puigcerdà the previous day. Six places Martin at Bellver but records his capture at Puigcerdà. Fervel and La Cuesta support Bellver.",
+      "sources": [
+        1,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Garrison and outposts of Bellver",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Magdelaine Martin",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Column from La Seu d’Urgell",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "people": {
+            "value": 4500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joaquín de Oquendo",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ma": {
+          "name": "Garrison at Bellver",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Magdelaine Martin",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Forward camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "td": {
+          "name": "Mountain post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ol": {
+          "name": "Olopte post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 178,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "tr": {
+          "name": "Torrelles post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "no": {
+          "name": "Column on the right bank",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Savoy regiment",
+              "role": "300 Swiss in Fervel’s account",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Miquelets",
+              "role": "Twelve companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "so": {
+          "name": "Column on the left bank",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joaquín de Oquendo",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Miquelets",
+              "role": "Sixteen platoons",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Girona",
+              "role": "250 men described as the Reds of Girona",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Horsemen",
+              "role": "54 with the column",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "name": "Detachment toward Torrelles",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "cv": {
+          "name": "Horsemen from the new camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ri": {
+          "name": "Upstream detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "cr": {
+          "name": "Reinforcements from Puigcerdà",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Voluntarios de la Corona",
+              "role": "From La Cuesta’s column",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Hussars",
+              "role": "Sent with the volunteers",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1205,11 +1585,11 @@
     {
       "time": "27 Jul · 17h",
       "title": "The second garrison surrenders",
-      "why": "The Crown regiment arrives in the morning. Martin tries to secure his men’s release but signs at five in the afternoon. They become prisoners. On 30 July Schérer finally receives word of peace.",
+      "why": "La Cuesta sends hussars and the Voluntarios de la Corona from Puigcerdà. He arrives as talks begin. Martin signs at five. The prisoners set off toward La Seu and Barcelona. On 30 July Schérer receives word of peace.",
       "cues": [
         [
           0.0,
-          "The regiment comes from Puigcerdà.",
+          "The reinforcements arrive from Puigcerdà.",
           "Toward Puigcerdà"
         ],
         [
