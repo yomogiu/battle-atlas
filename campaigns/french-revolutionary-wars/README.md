@@ -595,6 +595,12 @@ The 12th Fédérés on the heights and 2nd Nord at Auvelais are absent from 794F
 * [Jourdan’s evening report and the representatives’ letter](https://archive.org/details/reimpressiondela21unse/page/n88/mode/2up) bear the date **7 Messidor II**, also 25 June. Jourdan expects an attack tomorrow. Both letters give 3,000 prisoners.
 * [Marescot’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n335/mode/2up) gives about 2,800 and describes the honours accorded the garrison. The atlas follows his estimate. The two thousand French troops in [Dupuis’s subsequent calculation](https://archive.org/details/lesoprationsmil00histgoog/page/n347/mode/2up) cover both garrison and prisoner duties. The prisoners were sent to Philippeville.
 
+### L’Entreprenant, 20–26 June 1794
+
+[Coutelle’s balloon company](battles/1794/entreprenant.json) appears first in the [journal at Maubeuge](https://archive.org/details/lacampagnedelar00leplgoog/page/n556/mode/2up). Donnot, Coutelle and Varlet are named there on 2 Messidor. [Dupuis, pp. 377–379](https://archive.org/details/lesoprationsmil00histgoog/page/n401/mode/2up), traces the move on the night of 22–23 June to Marchienne and then Jumet. His map reference places the balloon near the mill. The road between the recorded stops represents the journey with the inflated balloon. The company and balloon move as separate markers for legibility.
+
+In the last scene the basket rises and returns to its tethering point. Its height and the length of the animation are illustrative. [Guyton’s letter of 27 June](https://archive.org/details/lacampagnedelar00leplgoog/page/n566/mode/2up) gives two hours for Morlot’s own ascent and credits his reports. [Jourdan’s later assessment](https://archive.org/details/lacampagnedelar00leplgoog/page/n567/mode/2up) questions their value. The study leaves the influence on the outcome open.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

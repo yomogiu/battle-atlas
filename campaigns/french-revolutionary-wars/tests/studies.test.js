@@ -2587,6 +2587,18 @@ test('the third siege restores the old post before the French take Charleroi on 
   assert.deepEqual(unit(b, 'ha').pos.at(-1), b.pack.places['Camp road']);
 });
 
+test('L’Entreprenant goes through Marchienne before Morlot’s ascent at Jumet', () => {
+  const b = studies.get('entreprenant');
+  const balloon = unit(b, 'bl');
+  assert.equal(balloon.icon, 'balloon');
+  assert.ok(balloon.pos[0][0] < -115);
+  assert.ok(b.story[3].paths.bl.some(([, x, z]) => distance([x, z], b.pack.places['Marchienne bridge']) === 0));
+  assert.ok(distance(balloon.pos[4], b.pack.places['Jumet mill sector']) < 7);
+  assert.ok(unit(b, 'mo').pos[5] && !unit(b, 'ga').pos[5]);
+  assert.deepEqual(balloon.pos[5], balloon.pos[6]);
+  assert.deepEqual(b.story[6].paths.bl.map(([, , , height = 0]) => height), [0, 7, 7, 0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
