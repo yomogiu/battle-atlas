@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 243 studies contain 12,287 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 247 studies contain 12,430 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 92 | 13 | 66 | 13 |
+| [1794](oob/1794.md) | 96 | 13 | 70 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 243 | 43 | 162 | 38 |
+| **Total** | 247 | 43 | 166 | 38 |
 
 ## 1792
 
@@ -229,7 +229,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 
 - [Battle of Ingelmunster](oob/1794.md#ingelmunster) · 12 May 1794
 - [Battle of Tourcoing](oob/1794.md#tourcoing) · 15–19 May 1794
 - [Bussche at Mouscron](oob/1794.md#mouscron-may) · 17 May 1794
+- [The evening at Mouvaux](oob/1794.md#mouvaux) · 17 May 1794
 - [Otto’s march to Tourcoing](oob/1794.md#otto-march) · 17 May 1794
+- [York’s march to Roubaix](oob/1794.md#york-march) · 17 May 1794
+- [The garrison of Lannoy](oob/1794.md#lannoy) · 18 May 1794
+- [The fighting in Tourcoing](oob/1794.md#tourcoing-town) · 18 May 1794
 - [Battle of Wattrelos](oob/1794.md#wattrelos) · 18 May 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794

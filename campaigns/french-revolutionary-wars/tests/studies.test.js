@@ -1751,6 +1751,44 @@ test('at Wattrelos the regiment, the duke and Trott take different crossings', (
   assert.ok(distance(unit(b, 'yo').pos.at(-1), p['Leers hill']) < 6);
 });
 
+test('Tourcoing falls before Montfrault leaves the ridge for Leers', () => {
+  const b = studies.get('tourcoing-town');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ma').pos[2], p.Tourcoing);
+  const line = unit(b, 'cl').pos;
+  assert.deepEqual(line[2], line[4]);
+  assert.ok(line[5][1] > line[4][1]);
+  assert.deepEqual(line.at(-1), p.Leers);
+});
+
+test('the Willems detachment rejoins York while the Leib Regiment remains behind', () => {
+  const b = studies.get('york-march');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'au').pos[1], p.Willems);
+  assert.ok(distance(unit(b, 'au').pos[2], unit(b, 'yo').pos[2]) < 7);
+  assert.deepEqual(unit(b, 'gu').pos[4], p.Roubaix);
+  assert.ok(distance(unit(b, 'he').pos.at(-1), p.Lannoy) < 4);
+});
+
+test('at Mouvaux the night ride to Bondues diverges from the road to Roncq', () => {
+  const b = studies.get('mouvaux');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'fl').pos[2], p.Mouvaux);
+  assert.deepEqual(unit(b, 'no').pos[3], p['Blanc-Four']);
+  assert.deepEqual(unit(b, 'pt').pos[4], p.Bondues);
+  assert.ok(distance(unit(b, 'pt').pos.at(-1), p.Church) < 5);
+});
+
+test('the British pass Lannoy before the main garrison escapes through the Tournai gate', () => {
+  const b = studies.get('lannoy');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'br').pos[4], p.Templeuve);
+  assert.deepEqual(unit(b, 'he').pos[4], p.Lannoy);
+  assert.deepEqual(unit(b, 'bk').pos[5], p['Tournai gate']);
+  assert.ok(distance(unit(b, 're').pos[7], p.Lannoy) < 5);
+  assert.deepEqual(unit(b, 'he').pos.at(-1), p.Templeuve);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -1824,6 +1862,7 @@ const crossings = new Map([
   ['courtrai', ['Eastern ford']],
   ['ingelmunster', ['West ford', 'East ford']],
   ['wattrelos', ['Ford near Trieu', 'Lower ford']],
+  ['tourcoing-town', ['Southern ford', 'Western ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
