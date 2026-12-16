@@ -38,6 +38,11 @@
       "Wikipedia (es) · Arruiz, la enciclopedia libre",
       "https://es.wikipedia.org/wiki/Arruiz",
       "Arruitz, the village on the southeastern approach."
+    ],
+    [
+      "Gazeta de Madrid · No. 56 · 14 July 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/056/A00745-00750.pdf",
+      "P. 746. Castelfranco’s account, 7 July. Change of line in the early hours of 2 July after Crespo had given ground."
     ]
   ],
   "view": [
@@ -649,6 +654,7 @@
         "label": "Centre, Army of Navarre",
         "flag": "red",
         "commanders": [
+          "Prince of Castelfranco",
           "Antonio Filangieri"
         ],
         "units": [
@@ -660,7 +666,7 @@
             "commanders": [
               "Antonio Filangieri"
             ],
-            "note": "Retires in the night to the second position at Irurtzun.",
+            "note": "Castelfranco ordered a withdrawal from the exposed posts on 2 July. Beaulac describes the force as having retired in the night before the French arrival.",
             "at": "Lekunberri",
             "icon": "swiss",
             "columns": 4,
@@ -677,9 +683,232 @@
             "columns": 4,
             "rows": 2
           }
-        ]
+        ],
+        "commandNote": "Castelfranco commanded the army. Filangieri commanded the centre."
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Castelfranco dates the change of line to the early hours of 2 July. Beaulac gives the night before the French entered on the 3rd. Both accounts describe a withdrawal before the planned engagement. Neither identifies a garrison at Arruitz.",
+      "sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Castelfranco",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Antonio Filangieri",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "will": {
+          "name": "Returning column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "mer": {
+          "name": "Main road column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre-Hugues-Victoire Merle",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mor": {
+          "name": "Gorriti column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Morand",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "dig": {
+          "name": "Column from Doneztebe",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Digonet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "main": {
+          "name": "Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Filangieri",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "arr": {
+          "name": "Arruitz posts",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -732,25 +961,26 @@
       }
     },
     {
-      "time": "2 Jul",
-      "title": "The eastern column crosses the hills",
-      "why": "Merle and Morand leave Tolosa by different routes. Willot forms up outside the town by evening. Digonet has already made the long march across Spanish-held ground to Beruete.",
+      "time": "2 Jul dawn",
+      "title": "The Spanish withdraw first",
+      "why": "Castelfranco dates his change of position to the early hours of 2 July. His troops leave Lekunberri as the French columns converge. Digonet makes the long march to Beruete that day.",
       "cues": [
         [
-          0.0,
-          "Morand comes by Gorriti",
-          "Gorriti"
+          0,
+          "The withdrawal follows the main road",
+          "Latasa"
         ],
         [
-          0.5,
-          "Digonet reaches Beruete",
+          0.54,
+          "Digonet crosses the hills",
           "Beruete"
         ]
       ],
       "watch": {
+        "main": "Retires towards Irurtzun",
+        "arr": "Leaves the outlying post",
         "mer": "Marches up the main road",
         "mor": "Approaches Gorriti",
-        "will": "Forms in front of Tolosa",
         "dig": "Reaches Beruete"
       },
       "paths": {
@@ -831,28 +1061,7 @@
             -4,
             19
           ]
-        ]
-      },
-      "locations": {
-        "mer": "Near Areso",
-        "mor": "Near Gorriti",
-        "will": "Near Tolosa road",
-        "dig": "Beruete"
-      }
-    },
-    {
-      "time": "Night",
-      "title": "Filangieri does not wait",
-      "why": "The Spanish withdraw to the next junction. The garrison around Arruitz joins the retirement. Willot’s column comes up through the hills while the French continue to expect a fight.",
-      "caption": "The Spanish force moves towards Irurtzun",
-      "focus": "Latasa",
-      "watch": {
-        "main": "Retires down the valley",
-        "arr": "Precedes the main column",
-        "will": "Moves onto the eastern hills",
-        "mer": "Approaches the village"
-      },
-      "paths": {
+        ],
         "main": [
           [
             0,
@@ -886,7 +1095,30 @@
             -5,
             48
           ]
-        ],
+        ]
+      },
+      "locations": {
+        "mer": "Near Areso",
+        "mor": "Near Gorriti",
+        "will": "Near Tolosa road",
+        "dig": "Beruete",
+        "main": "Near Latasa",
+        "arr": "Irurtzun road"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "The approach in the dark",
+      "why": "Willot comes up through the hills while the French still expect a fight. Beaulac dates the evacuation to this night. The Spanish commander had already moved his line, according to his letter of 7 July.",
+      "caption": "Willot comes round the flank",
+      "focus": "Eastern ridge",
+      "watch": {
+        "will": "Moves onto the eastern hills",
+        "mer": "Approaches the village",
+        "mor": "Comes round the west",
+        "dig": "Waits at Beruete"
+      },
+      "paths": {
         "will": [
           [
             0,
@@ -921,8 +1153,6 @@
         ]
       },
       "locations": {
-        "main": "Near Latasa",
-        "arr": "Irurtzun road",
         "will": "Near Eastern ridge",
         "mer": "West of Eastern ridge",
         "mor": "Near Western hills"

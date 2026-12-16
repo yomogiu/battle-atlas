@@ -1050,6 +1050,17 @@ test('Mendizábal recalls the men from Sasiola and returns after the action on t
   assert.deepEqual(unit(b, 'men').pos.at(-1), b.pack.places.Bergara);
 });
 
+test('Castelfranco moves before the Lekunberri junction and Villalonga retakes Atondo', () => {
+  const l = studies.get('lekunberri-1795');
+  assert(unit(l, 'main').pos[1][1] > l.pack.places.Lekunberri[1]);
+  assert.deepEqual(unit(l, 'mer').pos[3], l.pack.places.Lekunberri);
+  const b = studies.get('irurtzun');
+  assert.deepEqual(unit(b, 'ato').pos[3], b.pack.places.Atondo);
+  assert.deepEqual(unit(b, 'vil').pos[4], b.pack.places.Atondo);
+  assert.deepEqual(unit(b, 'har').pos.at(-1), b.pack.places.Aizkorbe);
+  assert.deepEqual(unit(b, 'will').pos.at(-1), b.pack.places.Irurtzun);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

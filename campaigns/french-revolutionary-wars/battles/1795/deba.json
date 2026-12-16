@@ -5,14 +5,14 @@
   "campaign": "French Revolutionary Wars",
   "start": "1795-06-28",
   "theater": "Western Pyrenees and the Basque coast",
-  "date": "28–29 June 1795",
+  "date": "28–30 June 1795",
   "place": "Sasiola, Mutriku and the heights of Elosua",
   "overview": [
     "By June Crespo’s corps held the Deba from the coast to Bergara and the heights farther east at Elosua. Filangieri held the approach to Pamplona at Lekunberri. Defeating one corps still left the other free to move.",
     "The French first crossed near the sea. While Raoul remained on the heights above Mutriku, two columns under Willot moved towards Elosua. Merle came from Tolosa towards Villarreal, now Urretxu."
   ],
   "review": "Beaulac gives Raoul five and a half battalions, including the 250 chasseurs, and Willot ten battalions divided into two columns. His 9,000 for Crespo are for the entire sector. The exact place at which each body reached the river is unknown.",
-  "accuracy": "The lower Deba is enlarged. The first unsuccessful passage and the successful one farther upstream indicate sectors near Sasiola. The longer withdrawal to Salinas de Léniz is compressed. Crespo’s route between Villarreal and Salinas is interpolated by the upper Deba valley. The final French movement heads back east.",
+  "accuracy": "The lower Deba is enlarged. The first unsuccessful passage and the successful one farther upstream indicate sectors near Sasiola. The longer withdrawal to Salinas de Léniz is compressed. Crespo’s reports from Bergara and Mondragón give stages of the withdrawal. His divisions occupied a longer front than the points shown at Elgeta, Descarga and Villarreal.",
   "sources": [
     [
       "Beaulac · Mémoires sur la dernière guerre entre la France et l’Espagne dans les Pyrénées occidentales (1801)",
@@ -28,6 +28,11 @@
       "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
       "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
       "Raoul, Charles-François, with Willot on 28 June. Willot’s return to the army and assumption of divisional command."
+    ],
+    [
+      "Gazeta de Madrid · No. 55 · 10 July 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/055/A00727-00732.pdf",
+      "Pp. 727–29. Crespo from Elosua, Bergara and Mondragón on 28–30 June. Príncipe at Laranga, Triest, the garrison at Villarreal, loss of Descarga and the second line."
     ]
   ],
   "view": [
@@ -145,8 +150,8 @@
         1
       ],
       [
-        -14,
-        19,
+        -16,
+        16,
         1
       ],
       [
@@ -408,6 +413,26 @@
     "Antzuola": [
       1,
       29
+    ],
+    "Asentzio": [
+      -23,
+      21
+    ],
+    "Madariaga": [
+      8,
+      -6
+    ],
+    "Descarga": [
+      8,
+      28
+    ],
+    "Laranga": [
+      1,
+      -32
+    ],
+    "Villarreal heights": [
+      22,
+      26
     ]
   },
   "orderOfBattle": {
@@ -516,8 +541,11 @@
         "label": "Corps of Gipuzkoa",
         "flag": "red",
         "commanders": [
-          "Crespo"
+          "José Simón de Crespo"
         ],
+        "commandNote": "Beaulac’s estimate covers the whole corps from the coast to the hills. The forces below are selected posts, including the later second line.",
+        "people": 9000,
+        "estimate": true,
         "units": [
           {
             "id": "posts",
@@ -535,28 +563,448 @@
             "rows": 2
           },
           {
+            "id": "lar",
+            "name": "Príncipe battalion",
+            "short": "Príncipe",
+            "kind": "Infantry",
+            "note": "Crespo reports heavy losses at Laranga, including many men scattered along the coast. Some later rejoined the corps.",
+            "at": "Laranga",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2
+          },
+          {
             "id": "main",
             "name": "Elosua camp",
             "short": "Crespo",
             "kind": "Main body",
             "commanders": [
-              "Crespo"
+              "José Simón de Crespo"
             ],
-            "note": "Warned of the French march, Crespo withdraws via Villarreal to Salinas.",
+            "note": "Crespo wrote from Elosua, Bergara and Mondragón on successive days. He describes his withdrawal by Villarreal and the loss of the height of Descarga.",
             "at": "Elosua",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "tri",
+            "name": "Inland posts",
+            "short": "Triest",
+            "kind": "Infantry",
+            "commanders": [
+              "Baron de Triest"
+            ],
+            "note": "Crespo reinforced Musquirichu and left Triest there. The marker represents his sector near Madariaga, then his new command west of Bergara.",
+            "at": [
+              3,
+              1
+            ],
+            "location": "Southwest of Madariaga",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Brigadier Eguía",
+                "role": "To confer with Triest after the loss of Sasiola"
+              }
+            ]
+          },
+          {
+            "id": "vill",
+            "name": "Villarreal garrison",
+            "short": "Villarreal",
+            "kind": "Local force",
+            "note": "Reinforced before the attack. Its men later joined Crespo on his withdrawal.",
+            "at": "Villarreal",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "asc",
+            "name": "Elgeta and Asentzio",
+            "short": "Second line",
+            "kind": "Advanced troops",
+            "commanders": [
+              "Baron de Triest"
+            ],
+            "note": "The northern part of a line extending to the approaches to Oñati. Triest remained responsible for these posts.",
             "icon": "swiss",
             "columns": 4,
             "rows": 2
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Crespo confirms the loss of Sasiola, names the battalion at Laranga and reports from Bergara on the 29th and Mondragón on the 30th. Beaulac describes the crossing and gives the estimate for the full Spanish corps. Triest reappears in charge of the second line.",
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 9000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Simón de Crespo",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "one": {
+          "name": "Leading column from Itziar",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Monroux",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "light": {
+          "name": "Chasseurs from the crossing force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ra": {
+          "name": "Rest of Raoul’s force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles-François Raoul",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "will": {
+          "name": "First Elosua column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "w2": {
+          "name": "Second Elosua column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "mer": {
+          "name": "Tolosa column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre-Hugues-Victoire Merle",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "posts": {
+          "name": "Lower Deba posts",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "lar": {
+          "name": "Príncipe battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "main": {
+          "name": "Elosua camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Simón de Crespo",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "tri": {
+          "name": "Inland posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Baron de Triest",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Brigadier Eguía",
+              "role": "To confer with Triest after the loss of Sasiola",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "vill": {
+          "name": "Villarreal garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "asc": {
+          "name": "Elgeta and Asentzio",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Baron de Triest",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "28 Jun",
       "title": "An unsuccessful passage",
-      "why": "Four parties move out from Itziar. The first men into the water above Sasiola turn back as it rises to their necks. Chasseurs look upstream.",
+      "why": "In dense mist four parties move out from Itziar. The first men into the water above Sasiola turn back as it rises to their necks. Chasseurs look upstream.",
       "caption": "The first party comes back to the eastern bank",
       "focus": "First passage",
       "watch": {
@@ -671,7 +1119,7 @@
     {
       "time": "28 Jun PM",
       "title": "Raoul takes the heights",
-      "why": "The last men follow the successful crossing. Raoul’s force stays above Mutriku while the next movement begins inland.",
+      "why": "The last men follow the successful crossing. Raoul’s force stays above Mutriku while the Príncipe battalion breaks up. Crespo learns that Sasiola too has fallen.",
       "caption": "The French hold the west bank near the sea",
       "focus": "Mutriku heights",
       "watch": {
@@ -714,38 +1162,65 @@
         "light": [
           -15,
           -30
+        ],
+        "lar": [
+          -22,
+          -33
         ]
       },
       "locations": {
         "one": "West of Upper ford",
         "ra": "Mutriku heights",
-        "light": "West of Mutriku heights"
+        "light": "West of Mutriku heights",
+        "lar": "West of Mutriku heights"
       }
     },
     {
       "time": "29 Jun",
       "title": "Crespo has warning",
-      "why": "Willot’s two columns approach Elosua. The third comes from Tolosa towards Villarreal. Crespo leaves his camp before they meet.",
+      "why": "Willot’s two columns head for Elosua and Merle comes from Tolosa. With the French already on the west bank, Crespo brings in his Villarreal garrison and withdraws as far as the pass of Descarga.",
       "cues": [
         [
           0.0,
-          "The main position is already empty",
+          "Willot finds the position abandoned",
           "Elosua"
         ],
         [
           0.5,
-          "The Spanish get through Villarreal first",
+          "The Spanish leave Villarreal",
           "Villarreal"
         ]
       ],
       "watch": {
-        "main": "Heads for Villarreal",
+        "main": "Comes through Villarreal",
         "will": "Goes towards the heights",
         "w2": "Approaches the camp",
-        "mer": "Comes from Tolosa"
+        "mer": "Comes from Tolosa",
+        "vill": "Joins the retirement"
+      },
+      "exit": [
+        "lar"
+      ],
+      "paths": {
+        "main": [
+          [
+            0,
+            5,
+            17
+          ],
+          [
+            0.59,
+            15,
+            30
+          ],
+          [
+            0.93,
+            8,
+            28
+          ]
+        ]
       },
       "move": {
-        "main": "Villarreal",
         "will": [
           0,
           12
@@ -757,56 +1232,83 @@
         "mer": [
           31,
           27
+        ],
+        "vill": [
+          1,
+          32
+        ],
+        "tri": [
+          -3,
+          17
         ]
       },
       "locations": {
+        "main": "Descarga",
         "will": "Northwest of Elosua",
         "w2": "Northeast of Elosua",
-        "mer": "East of Villarreal"
+        "mer": "East of Villarreal heights",
+        "vill": "Near Antzuola",
+        "tri": "West of Elosua"
       }
     },
     {
       "time": "29 Jun PM",
-      "title": "The two Spanish corps are closer",
-      "why": "Crespo withdraws towards Salinas and retains the road to the Spanish centre. With his first objective gone, Willot has to bring men back towards Tolosa for a new march against Filangieri.",
-      "caption": "The retreat goes up the Deba valley",
-      "focus": "Salinas road",
+      "title": "The second line takes shape",
+      "why": "The Spanish lose the pass of Descarga. Crespo is at Bergara when he reports the withdrawal on 29 June. Some of his men move on to the hills at Elgeta and Asentzio.",
+      "caption": "The retreat continues up the Deba valley",
+      "focus": "Bergara",
       "watch": {
-        "main": "Gets away to the southwest",
+        "main": "Reaches Bergara",
         "mer": "Reaches Villarreal",
-        "will": "Occupies the vacated position"
+        "will": "Occupies the vacated position",
+        "tri": "Heads towards Asentzio"
       },
+      "exit": [
+        "vill"
+      ],
       "paths": {
         "main": [
           [
             0,
-            15,
-            30
+            8,
+            28
           ],
           [
-            0.18,
+            0.4,
             1,
             29
           ],
           [
-            0.35,
+            0.99,
+            -5,
+            25
+          ]
+        ],
+        "tri": [
+          [
+            0,
+            -3,
+            17
+          ],
+          [
+            0.22,
+            -3,
+            24
+          ],
+          [
+            0.4,
             -6,
             28
           ],
           [
-            0.52,
+            0.64,
             -14,
             22
           ],
           [
-            0.77,
-            -26,
-            33
-          ],
-          [
-            0.99,
-            -44,
-            53
+            0.98,
+            -23,
+            21
           ]
         ]
       },
@@ -815,7 +1317,63 @@
         "will": "Elosua"
       },
       "locations": {
-        "main": "Near Salinas road"
+        "main": "Near Bergara",
+        "tri": "Asentzio"
+      }
+    },
+    {
+      "time": "30 Jun",
+      "title": "Crespo reports from Mondragón",
+      "why": "Triest reports renewed fighting at Asentzio. The second line still holds. Crespo goes on to Mondragón to arrange supplies. By the time of Willot’s next march the two Spanish corps are closer together.",
+      "cues": [
+        [
+          0.0,
+          "Triest remains on the second line",
+          "Asentzio"
+        ],
+        [
+          0.5,
+          "Crespo moves up the valley",
+          "Mondragón"
+        ]
+      ],
+      "watch": {
+        "main": "Reaches Mondragón",
+        "asc": "Holds the heights",
+        "will": "Will soon return towards Tolosa"
+      },
+      "exit": [
+        "tri"
+      ],
+      "enter": {
+        "asc": "Asentzio"
+      },
+      "paths": {
+        "main": [
+          [
+            0,
+            -5,
+            25
+          ],
+          [
+            0.2,
+            -6,
+            28
+          ],
+          [
+            0.37,
+            -14,
+            22
+          ],
+          [
+            0.96,
+            -27,
+            35
+          ]
+        ]
+      },
+      "locations": {
+        "main": "Near Mondragón"
       }
     }
   ],
