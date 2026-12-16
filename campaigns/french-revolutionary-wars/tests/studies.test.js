@@ -410,6 +410,7 @@ const crossings = new Map([
   ['pontos', ['Arenys ford', 'Torroella ford', 'Armentera passage']],
   ['bascara', ['Vilert ford', 'Torroella ford', 'Sant Miquel ford']],
   ['bellver-1795', ['Passage below Baltarga']],
+  ['sare', ['Bidasoa crossing']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
