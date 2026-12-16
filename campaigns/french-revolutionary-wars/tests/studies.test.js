@@ -3055,6 +3055,17 @@ test('Venlo opens its southern line first and holds the town until after the gat
   assert.deepEqual(unit(b, 'pf').pos[8], b.pack.places['Towards Geldern']);
 });
 
+test('The lower column turns uphill and Bentinck’s party stays behind when De Burgh retires', () => {
+  const b = studies.get('nijmegen-sortie');
+  const swiss = unit(b, 'sw').pos;
+  const workers = unit(b, 'du').pos;
+  assert.ok(swiss[1][1] < workers[1][1]);
+  assert.ok(swiss[2][0] >= b.pack.places['Foot of the hill'][0] && swiss[2][1] > 0);
+  assert.deepEqual(workers[5], workers[4]);
+  assert.ok(unit(b, 'br').pos[5][0] < 0 && workers[5][0] > 0);
+  assert.ok(workers[6][0] < b.pack.places.Hunnerpoort[0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

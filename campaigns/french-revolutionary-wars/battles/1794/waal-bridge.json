@@ -8,7 +8,7 @@
   "date": "7–8 November 1794",
   "place": "The bridge of boats and the ferry to Lent",
   "overview": [
-    "The main Allied battalions had already crossed to Lent. De Burgh’s pickets and the Dutch garrison remained in Nijmegen. Late on 7 November Major General van Haacke read the order to leave. The rear guard was to follow the other troops over the Waal.",
+    "The main Allied battalions had already crossed to Lent. De Burgh’s pickets and the Dutch garrison remained in Nijmegen. Late on 7 November Major General van Haacke read the order to leave. Colonel Balneavis of Regiment Stuart was to cover their passage of the Waal.",
     "The pontoon bridge burned before all the Dutch had crossed. One group tried the separate flying bridge, a ferry held by a long cable. The vessel was stranded in the stream. While the passengers were being brought back to shore, French troops reached the gates and the Dutch officers sought terms."
   ],
   "review": "Read the Dutch letter dated 9 November with York’s reports and Dejean. Some four hundred on the ferry form part of the remaining garrison. Fortescue gives 1,100 prisoners overall. The July and August lists can confirm higher commands but give no Dutch November return.",
@@ -78,6 +78,16 @@
       "J.-F.-A. Dejean · Relations des principaux sièges, ed. V.-D. Musset-Pathay, I",
       "https://archive.org/details/relationsdespri00mussgoog/page/n529/mode/2up",
       "Pp. 520–521. Souham, Bonnaud, part of Delmas and Compère. Souham in local command. Downstream and upstream approaches, the dyke and the mill."
+    ],
+    [
+      "F. H. A. Sabron · De oorlog van 1794–95, I",
+      "https://archive.org/details/deoorlogvanophe01sabrgoog/page/n377/mode/2up",
+      "Pp. 363–366. Regiment Stuart under Balneavis covered the withdrawal. Distinguish the order for the outposts under the senior officer of Bentinck, absent at the meeting."
+    ],
+    [
+      "F. H. A. Sabron · De oorlog van 1794–95, I",
+      "https://archive.org/details/deoorlogvanophe01sabrgoog/page/n465/mode/2up",
+      "Appendices 34 and 35. Colonel Balneavis’s report to the stadtholder, 9 November, and the agreement. Compare the transcription in the city account, pp. 126–133."
     ],
     [
       "George F. Nafziger · 794GCG · French Army of the North, 19 July 1794",
@@ -1252,10 +1262,13 @@
           },
           {
             "id": "gu",
-            "name": "Regiment covering the withdrawal",
-            "short": "Rear guard",
+            "name": "Regiment Stuart",
+            "short": "Balneavis",
             "kind": "Molenstraat",
-            "note": "The letter’s author reports receiving the rear guard duty. His name is transcribed as Balnaris. The extract does not establish his regimental title.",
+            "commanders": [
+              "Balneavis"
+            ],
+            "note": "Sabron identifies the colonel as Balneavis of Stuart. Major Scott and part of his company had crossed with the colours. Most of the regiment remained ashore.",
             "at": [
               -27,
               74
@@ -1272,6 +1285,29 @@
               {
                 "name": "Adjutant Wilson",
                 "role": "Sent with Pilkington to the Hertogsteeg gate"
+              }
+            ]
+          },
+          {
+            "id": "ev",
+            "name": "Officers carrying terms",
+            "short": "Van Voorst",
+            "kind": "Dutch delegation",
+            "commanders": [
+              "Van Voorst"
+            ],
+            "note": "Balneavis sent Captain van Voorst and Adjutant von Reitzenstein to French headquarters. The officers’ route and the position of the French lines on this edge of the map are representative.",
+            "icon": "swiss",
+            "columns": 2,
+            "rows": 1,
+            "roster": [
+              {
+                "name": "Von Reitzenstein",
+                "role": "Adjutant"
+              },
+              {
+                "name": "Trumpeter",
+                "role": "A dragoon accompanied the officers"
               }
             ]
           },
@@ -1368,11 +1404,11 @@
       "nafziger": {
         "coverage": "context",
         "sources": [
-          14,
-          15
+          16,
+          17
         ]
       },
-      "summary": "The 9 November letter lists ranks totalling 1,026 against a stated 1,025. Fortescue rounds the prisoners to 1,100. York’s four hundred refer to the ferry alone. The diary places Bentinck’s men there. The summer returns identify the higher commands only.",
+      "summary": "Sabron identifies Balneavis and Regiment Stuart and prints his report. The diary’s version of the 9 November letter lists ranks totalling 1,026 against a stated 1,025. Fortescue rounds the prisoners to 1,100. York’s four hundred refer to the ferry alone. The diary places Bentinck’s men there. The summer returns identify the higher commands only.",
       "sources": [
         1,
         2,
@@ -1382,7 +1418,9 @@
         6,
         13,
         14,
-        15
+        15,
+        16,
+        17
       ],
       "sides": [
         {
@@ -1391,7 +1429,7 @@
             "rating": "documented",
             "sources": [
               13,
-              14
+              16
             ]
           },
           "participation": {
@@ -1406,7 +1444,7 @@
               "rating": "documented",
               "sources": [
                 13,
-                14
+                16
               ]
             }
           ]
@@ -1418,7 +1456,7 @@
             "sources": [
               3,
               6,
-              15
+              17
             ]
           },
           "participation": {
@@ -1435,7 +1473,7 @@
               "sources": [
                 3,
                 6,
-                15
+                17
               ]
             }
           ]
@@ -1575,14 +1613,16 @@
             "rating": "documented",
             "sources": [
               5,
-              6
+              6,
+              14
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               5,
-              6
+              6,
+              14
             ]
           },
           "commanders": [
@@ -1591,32 +1631,45 @@
               "rating": "documented",
               "sources": [
                 5,
-                6
+                6,
+                14
               ]
             }
           ]
         },
         "gu": {
-          "name": "Regiment covering the withdrawal",
+          "name": "Regiment Stuart",
           "identity": {
             "rating": "documented",
             "sources": [
-              5
+              14,
+              15
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              5
+              14,
+              15
             ]
           },
+          "commanders": [
+            {
+              "name": "Balneavis",
+              "rating": "documented",
+              "sources": [
+                14,
+                15
+              ]
+            }
+          ],
           "roster": [
             {
               "name": "Captain Pilkington",
               "role": "Shown separately at the lunette",
               "rating": "documented",
               "sources": [
-                5
+                15
               ]
             },
             {
@@ -1624,7 +1677,49 @@
               "role": "Sent with Pilkington to the Hertogsteeg gate",
               "rating": "documented",
               "sources": [
-                5
+                15
+              ]
+            }
+          ]
+        },
+        "ev": {
+          "name": "Officers carrying terms",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Van Voorst",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Von Reitzenstein",
+              "role": "Adjutant",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "Trumpeter",
+              "role": "A dragoon accompanied the officers",
+              "rating": "documented",
+              "sources": [
+                15
               ]
             }
           ]
@@ -1634,13 +1729,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              15
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              15
             ]
           },
           "commanders": [
@@ -1648,7 +1745,8 @@
               "name": "Pilkington",
               "rating": "documented",
               "sources": [
-                5
+                5,
+                15
               ]
             }
           ]
@@ -1658,13 +1756,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              14
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              14
             ]
           }
         },
@@ -1673,13 +1773,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              15
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              15
             ]
           },
           "roster": [
@@ -2057,7 +2159,7 @@
     {
       "time": "About 03.00",
       "title": "The flying bridge stops in the river",
-      "why": "The ferry lost the use of its cable and swung in the river. York attributes this to a hit on the mast. Dejean describes fire from the far bank. Dardenne learned that the other advanced works were empty.",
+      "why": "The ferry lost the use of its cable and swung in the river. York attributes this to a hit on the mast. Dejean describes fire from the far bank. Balneavis sent Van Voorst and Von Reitzenstein out with terms. Pilkington and Wilson found the Hertogsteegpoort open.",
       "cues": [
         [
           0.0,
@@ -2079,6 +2181,7 @@
         "fe": "Stranded on the Waal",
         "da": "Move past the outer work",
         "pi": "With Wilson to the east gate",
+        "ev": "Carry the terms out of town",
         "gu": "At the council"
       },
       "paths": {
@@ -2097,6 +2200,23 @@
             0.99,
             42,
             -8
+          ]
+        ],
+        "ev": [
+          [
+            0,
+            -18,
+            62
+          ],
+          [
+            0.52,
+            -19,
+            84
+          ],
+          [
+            0.99,
+            -8,
+            106
           ]
         ],
         "pi": [
@@ -2139,6 +2259,7 @@
       "locations": {
         "fe": "Near Flying bridge",
         "da": "South of Eastern court",
+        "ev": "Southeast of Molenpoort",
         "pi": "Hertogsteegpoort",
         "we": "Northeast of Hees road",
         "re": "East of Hunnerpoort"
@@ -2172,6 +2293,9 @@
         "pi": "Report back",
         "ga": "Leave the eastern gate"
       },
+      "exit": [
+        "ev"
+      ],
       "paths": {
         "we": [
           [
@@ -2355,7 +2479,7 @@
     {
       "time": "Morning",
       "title": "The Dutch return covers more than the ferry",
-      "why": "Officers drew up terms in the Molenstraat. A letter written next day lists the rear guard regiment, Bentinck, a party of Randwijk, Swiss of Gumoens and a few British. Its stated total of 1,025 includes the ferry passengers.",
+      "why": "Souham agreed to take the officers and men prisoner. A letter written next day lists the rear guard regiment, Bentinck, a party of Randwijk, Swiss of Gumoens and a few British. Its stated total of 1,025 includes the ferry passengers.",
       "cues": [
         [
           0.0,

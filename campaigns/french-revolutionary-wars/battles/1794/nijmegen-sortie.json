@@ -8,11 +8,11 @@
   "date": "4–5 November 1794",
   "place": "Hunnerpoort and the slopes of the Hunnerberg",
   "overview": [
-    "On 4 November the French were working on two fronts outside Nijmegen. The main Allied sortie struck the eastern lines. Wallmoden sent six British battalions under De Burgh, two Dutch battalions and mounted troops of several contingents. Smaller movements also disturbed the western work.",
+    "On 4 November the French were working on two fronts outside Nijmegen. The main Allied sortie struck the eastern lines. Wallmoden sent six British battalions under De Burgh, working parties from Bentinck’s regiment and mounted troops of several contingents. Smaller movements also disturbed the western work.",
     "The first Allied troops got into the earthworks. French parties ran back towards the depot, followed by their reserve. Dejean describes the rally of a company of grenadiers and the arrival of Jardon. The city diary follows the return of the Highlanders and the wounded."
   ],
   "review": "Dejean and the city diary describe opposite sides of the retreat. York names the British, Hanoverian and Dutch contingents. His printed return includes the 28th, omitted from Calvert’s shorter list. The July and August returns are used only to check affiliations.",
-  "accuracy": "The ground east of the walls is enlarged. The dyke, ridge and work lines follow Tardieu, Dejean and the Dutch survey. The British roster follows York’s dispatch. The diary places Highlanders on the slope. The 78th is the Highland battalion in the return. The entry routes of the other battalions and the relative positions of the mounted contingents are representative. The smaller movements on the west are outside this view.",
+  "accuracy": "Sabron describes two Hanoverian battalions, Swiss and Dutch detachments. York lists two Dutch battalions. The two columns follow Sabron. The ground east of the walls is enlarged. The dyke, ridge and work lines follow Tardieu, Dejean and the Dutch survey. The British roster follows York’s dispatch. The diary places Highlanders on the slope. The 78th is the Highland battalion in the return. The division of the numbered battalions between columns and the exact course of the cavalry are uncertain. The smaller movements on the west are outside this view.",
   "sources": [
     [
       "J.-F.-A. Dejean · Relations des principaux sièges, ed. V.-D. Musset-Pathay, I",
@@ -63,6 +63,11 @@
       "Wikipedia (nl) · Beleg van Nijmegen (1794)",
       "https://nl.wikipedia.org/wiki/Beleg_van_Nijmegen_(1794)",
       "The Hunnerberg slope and the return of the Highlanders. This account draws on the town diary."
+    ],
+    [
+      "F. H. A. Sabron · De oorlog van 1794–95, I",
+      "https://archive.org/details/deoorlogvanophe01sabrgoog/page/n371/mode/2up",
+      "Pp. 357–359. The two infantry columns and the party from Bentinck’s regiment, the mounted contingents, De Burgh wounded and the late retreat of the working party."
     ],
     [
       "George F. Nafziger · 794GCG · French Army of the North, 19 July 1794",
@@ -1153,11 +1158,11 @@
             "id": "br",
             "name": "British battalions under De Burgh",
             "short": "De Burgh",
-            "kind": "Five battalions",
+            "kind": "Centre column",
             "commanders": [
               "De Burgh"
             ],
-            "note": "The 78th is shown separately. The dispatch and the accompanying returns name all six battalions. The list in Calvert omits the 28th.",
+            "note": "The roster includes both British battalions with the Swiss. They are unidentified in Sabron’s account of the lower road. The 78th is shown separately. The list in Calvert omits the 28th.",
             "at": [
               -107,
               2
@@ -1206,10 +1211,10 @@
           },
           {
             "id": "du",
-            "name": "Two Dutch battalions",
-            "short": "Dutch troops",
-            "kind": "Infantry",
-            "note": "The dispatch gives two battalions. The diary names regiments reaching Nijmegen on 4 November without identifying which two took part in this sortie.",
+            "name": "Bentinck’s working party",
+            "short": "Bentinck",
+            "kind": "Dutch infantry",
+            "note": "Sabron gives 200 men with engineers and a further detachment. They stayed in the works after the rest had begun to withdraw. York reports two Dutch battalions without naming them.",
             "at": [
               -104,
               15
@@ -1217,7 +1222,46 @@
             "location": "East of Nijmegen",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Regiment Bentinck",
+                "role": "200 men of the working party"
+              },
+              {
+                "name": "Lotichius, Meulen and Snoukaert",
+                "role": "Engineers with the party"
+              },
+              {
+                "name": "Blanken",
+                "role": "Guide through the outer works"
+              }
+            ]
+          },
+          {
+            "id": "sw",
+            "name": "British and Swiss column",
+            "short": "Gumoëns",
+            "kind": "Lower road",
+            "note": "Two of De Burgh’s six battalions and a Swiss detachment climbed near the Mannendaal inn. The bend onto the slope is approximate.",
+            "at": [
+              -92,
+              -6
+            ],
+            "location": "Northwest of Hunnerpoort",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Two British battalions",
+                "role": "Included with De Burgh in the British roster"
+              },
+              {
+                "name": "Depot of De Gumoëns",
+                "role": "Swiss detachment in Dutch service"
+              }
+            ]
           },
           {
             "id": "ld",
@@ -1247,7 +1291,10 @@
             "name": "Hanoverian mounted troops",
             "short": "Hanoverians",
             "kind": "Mounted support",
-            "note": "The dispatch enumerates the Hanoverian support. The return names Oynhausen, the Prince of Wales’s and Stockhausen’s regiments in addition to the Horse Guards.",
+            "commanders": [
+              "Von Hammerstein"
+            ],
+            "note": "Von Hammerstein commanded the mounted contingents. Sabron and York give different squadron lists. The return names Oynhausen, the Prince of Wales’s and Stockhausen’s regiments in addition to the Horse Guards.",
             "at": [
               -63,
               -17
@@ -1278,7 +1325,7 @@
             "name": "Légion de Damas",
             "short": "Damas",
             "kind": "In Dutch service",
-            "note": "York places Damas among the supporting units in Dutch service. Its path follows the other mounted troops.",
+            "note": "York places Damas among the supporting units in Dutch service. Sabron places Damas, British light dragoons and the Hanoverian horse artillery on the right of Bentinck’s party. The count led part of the pursuit past the Broerdijk.",
             "at": [
               -103,
               -9
@@ -1314,11 +1361,11 @@
       "nafziger": {
         "coverage": "context",
         "sources": [
-          11,
-          12
+          12,
+          13
         ]
       },
-      "summary": "The British dispatch lists six battalions including the 28th. Calvert names five. The August list predates the arrival of the 78th. Its identification with the Highlanders in the diary is inferred. The diary is also the source for the supporting Hanoverian battalion. Dejean supplies the French sequence and night command.",
+      "summary": "The British dispatch lists six battalions including the 28th. Calvert names five. The August list predates the arrival of the 78th. Its identification with the Highlanders in the diary is inferred. York’s two Dutch battalions are difficult to reconcile with Sabron’s two Hanoverian battalions and named Dutch and Swiss detachments. The tableau follows Sabron on the working party and left column. Dejean supplies the French sequence and night command.",
       "sources": [
         1,
         2,
@@ -1327,7 +1374,8 @@
         5,
         6,
         11,
-        12
+        12,
+        13
       ],
       "sides": [
         {
@@ -1361,7 +1409,7 @@
             "sources": [
               3,
               6,
-              12
+              13
             ]
           },
           "participation": {
@@ -1378,7 +1426,7 @@
               "sources": [
                 3,
                 6,
-                12
+                13
               ]
             }
           ]
@@ -1455,7 +1503,7 @@
             "rating": "documented",
             "sources": [
               2,
-              11
+              12
             ]
           },
           "participation": {
@@ -1470,7 +1518,7 @@
               "rating": "documented",
               "sources": [
                 2,
-                11
+                12
               ]
             }
           ]
@@ -1481,7 +1529,7 @@
             "rating": "documented",
             "sources": [
               2,
-              11
+              12
             ]
           },
           "participation": {
@@ -1496,7 +1544,7 @@
               "rating": "documented",
               "sources": [
                 2,
-                11
+                12
               ]
             }
           ]
@@ -1506,13 +1554,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              11
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              11
             ]
           },
           "commanders": [
@@ -1520,7 +1570,8 @@
               "name": "De Burgh",
               "rating": "documented",
               "sources": [
-                3
+                3,
+                11
               ]
             }
           ],
@@ -1531,7 +1582,8 @@
               "rating": "documented",
               "sources": [
                 3,
-                12
+                11,
+                13
               ]
             },
             {
@@ -1540,7 +1592,8 @@
               "rating": "documented",
               "sources": [
                 3,
-                12
+                11,
+                13
               ]
             },
             {
@@ -1549,7 +1602,8 @@
               "rating": "documented",
               "sources": [
                 3,
-                12
+                11,
+                13
               ]
             },
             {
@@ -1558,7 +1612,8 @@
               "rating": "documented",
               "sources": [
                 3,
-                12
+                11,
+                13
               ]
             },
             {
@@ -1567,7 +1622,8 @@
               "rating": "documented",
               "sources": [
                 3,
-                12
+                11,
+                13
               ]
             }
           ]
@@ -1578,32 +1634,93 @@
             "rating": "documented",
             "sources": [
               3,
-              6
+              6,
+              11
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               3,
-              6
+              6,
+              11
             ]
           },
           "note": "Presence of the 78th is documented. Its exact ascent is an interpretation of the diary."
         },
         "du": {
-          "name": "Two Dutch battalions",
+          "name": "Bentinck’s working party",
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              11
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              11
             ]
-          }
+          },
+          "roster": [
+            {
+              "name": "Regiment Bentinck",
+              "role": "200 men of the working party",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Lotichius, Meulen and Snoukaert",
+              "role": "Engineers with the party",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Blanken",
+              "role": "Guide through the outer works",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "sw": {
+          "name": "British and Swiss column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              11
+            ]
+          },
+          "roster": [
+            {
+              "name": "Two British battalions",
+              "role": "Included with De Burgh in the British roster",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Depot of De Gumoëns",
+              "role": "Swiss detachment in Dutch service",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
         },
         "ld": {
           "name": "British light dragoons",
@@ -1611,13 +1728,14 @@
             "rating": "documented",
             "sources": [
               3,
-              12
+              13
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              11
             ]
           },
           "roster": [
@@ -1627,7 +1745,7 @@
               "rating": "documented",
               "sources": [
                 3,
-                12
+                13
               ]
             },
             {
@@ -1636,7 +1754,7 @@
               "rating": "documented",
               "sources": [
                 3,
-                12
+                13
               ]
             }
           ]
@@ -1646,15 +1764,26 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              11
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              11
             ]
           },
+          "commanders": [
+            {
+              "name": "Von Hammerstein",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ],
           "roster": [
             {
               "name": "Hanoverian Horse Guards",
@@ -1695,13 +1824,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              11
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              11
             ]
           }
         },
@@ -1710,13 +1841,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              11
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              5
+              5,
+              11
             ]
           }
         },
@@ -1770,7 +1903,7 @@
     {
       "time": "About 16.30",
       "title": "The garrison comes out",
-      "why": "De Burgh brought forward six British battalions. Two Dutch battalions, British and Hanoverian horse and Damas’s legion also took part. The Highlanders headed up the slope.",
+      "why": "De Burgh brought forward six British battalions. The Highlanders climbed the slope, Bentinck’s party following the leading troops. Two battalions went by the lower road with a detachment of Swiss from the depot of De Gumoëns.",
       "cues": [
         [
           0.0,
@@ -1793,8 +1926,8 @@
         "sc": "Towards the slope",
         "du": "With the British infantry",
         "ld": "Follow the infantry",
-        "ha": "Along the low road",
-        "da": "Join the mounted troops"
+        "sw": "Left on the lower road",
+        "da": "Ride out on the right"
       },
       "paths": {
         "br": [
@@ -1880,6 +2013,28 @@
             4
           ]
         ],
+        "sw": [
+          [
+            0,
+            -92,
+            -6
+          ],
+          [
+            0.33,
+            -58,
+            -8
+          ],
+          [
+            0.66,
+            -23,
+            -17
+          ],
+          [
+            0.99,
+            4,
+            -14
+          ]
+        ],
         "da": [
           [
             0,
@@ -1888,25 +2043,25 @@
           ],
           [
             0.33,
-            -93,
-            0
+            -87,
+            2
           ],
           [
             0.66,
-            -71,
-            -6
+            -68,
+            13
           ],
           [
             0.99,
-            -50,
-            -11
+            -52,
+            28
           ]
         ]
       },
       "move": {
         "ha": [
           -25,
-          -18
+          -10
         ]
       },
       "locations": {
@@ -1915,13 +2070,14 @@
         "du": "Near Outskirts",
         "ld": "West of Outskirts",
         "ha": "Northeast of The covered way",
-        "da": "Northeast of Outskirts"
+        "sw": "North of Outer works",
+        "da": "Northeast of Town outwork"
       }
     },
     {
       "time": "First rush",
       "title": "The outer positions are empty",
-      "why": "The Allies entered works that Dejean says had been unoccupied since morning. The guards on the adjoining line fell back. Reports reaching town describe tools taken in the first two cuts.",
+      "why": "The Allies entered works that Dejean says had been unoccupied since morning. The guards on the adjoining line fell back. On the left the British and Swiss climbed by the Mannendaal inn. Damas and the light dragoons were on the right.",
       "cues": [
         [
           0.0,
@@ -1945,7 +2101,7 @@
         "sc": "Climb through the gardens",
         "gu": "Fall back along the line",
         "wo": "Return towards the dyke",
-        "ld": "Come up below the hill"
+        "sw": "Climb from the low road"
       },
       "paths": {
         "br": [
@@ -2011,14 +2167,41 @@
             4
           ],
           [
-            0.495,
+            0.33,
             -48,
-            6
+            16
+          ],
+          [
+            0.66,
+            -31,
+            30
           ],
           [
             0.99,
-            -23,
-            3
+            -16,
+            40
+          ]
+        ],
+        "sw": [
+          [
+            0,
+            4,
+            -14
+          ],
+          [
+            0.33,
+            13,
+            -13
+          ],
+          [
+            0.66,
+            34,
+            0
+          ],
+          [
+            0.99,
+            38,
+            16
           ]
         ]
       },
@@ -2033,11 +2216,11 @@
         ],
         "ha": [
           8,
-          -12
+          -2
         ],
         "da": [
-          -16,
-          -9
+          -19,
+          54
         ]
       },
       "locations": {
@@ -2046,15 +2229,16 @@
         "sc": "East of Gardens",
         "gu": "East of Upper slope",
         "wo": "West of The depot",
-        "ld": "Northwest of First line",
+        "ld": "East of Gardens",
         "ha": "North of Outer works",
-        "da": "North of First line"
+        "da": "South of Gardens",
+        "sw": "South of Foot of the hill"
       }
     },
     {
       "time": "About 17.00",
       "title": "The reserve joins the flight",
-      "why": "Men came out of the approaches in disorder. The reserve behind the dyke fell back with them. The diary describes increasing resistance farther up the hill and heavy losses among the Highlanders.",
+      "why": "Men came out of the approaches in disorder. The reserve behind the dyke fell back with them. Damas’s horse passed the Broerdijk. The diary describes increasing resistance farther up the hill and heavy losses among the Highlanders.",
       "cues": [
         [
           0.0,
@@ -2093,17 +2277,13 @@
           8,
           29
         ],
-        "ld": [
-          36,
-          13
-        ],
         "ha": [
-          31,
-          -3
-        ],
-        "da": [
-          9,
+          49,
           4
+        ],
+        "sw": [
+          55,
+          31
         ]
       },
       "paths": {
@@ -2167,6 +2347,50 @@
             107,
             80
           ]
+        ],
+        "ld": [
+          [
+            0,
+            -16,
+            40
+          ],
+          [
+            0.33,
+            12,
+            52
+          ],
+          [
+            0.66,
+            39,
+            61
+          ],
+          [
+            0.99,
+            66,
+            70
+          ]
+        ],
+        "da": [
+          [
+            0,
+            -19,
+            54
+          ],
+          [
+            0.33,
+            22,
+            66
+          ],
+          [
+            0.66,
+            57,
+            76
+          ],
+          [
+            0.99,
+            82,
+            83
+          ]
         ]
       },
       "locations": {
@@ -2176,9 +2400,10 @@
         "wo": "Northeast of Behind the dyke",
         "re": "Near Towards Beek",
         "du": "Southeast of Trench guard",
-        "ld": "South of Foot of the hill",
-        "ha": "Near Foot of the hill",
-        "da": "North of Outer works"
+        "ld": "Southwest of Behind the dyke",
+        "ha": "West of Low road",
+        "da": "Near Rally point",
+        "sw": "Northwest of The depot"
       }
     },
     {
@@ -2283,7 +2508,7 @@
     {
       "time": "Retirement",
       "title": "Back under the town works",
-      "why": "The Allied reports stress the capture of the works. Dejean and the diary describe the return of French troops and the withdrawal that followed. The 78th retired towards Nijmegen with its wounded.",
+      "why": "De Burgh was wounded. The Highlanders and the main body retired towards Nijmegen. No order reached Bentinck’s working party, which remained in the French positions as dusk fell.",
       "cues": [
         [
           0.0,
@@ -2305,7 +2530,7 @@
         "br": "Withdraw down the approach",
         "sc": "Return to the works",
         "hn": "Assist the return",
-        "du": "Go back with the infantry",
+        "du": "Still in the works",
         "gr": "Reoccupy the line",
         "ja": "Towards the returning troops"
       },
@@ -2371,26 +2596,31 @@
             23
           ]
         ],
-        "du": [
+        "sw": [
           [
             0,
-            8,
-            29
+            55,
+            31
           ],
           [
-            0.33,
-            -16,
-            21
+            0.247,
+            34,
+            0
           ],
           [
-            0.66,
-            -47,
-            9
+            0.495,
+            13,
+            -13
+          ],
+          [
+            0.742,
+            -22,
+            -19
           ],
           [
             0.99,
-            -71,
-            5
+            -52,
+            -7
           ]
         ],
         "gr": [
@@ -2413,67 +2643,77 @@
         "ld": [
           [
             0,
-            36,
-            13
+            66,
+            70
           ],
           [
-            0.33,
-            13,
-            6
+            0.247,
+            27,
+            64
           ],
           [
-            0.66,
-            -16,
-            -2
+            0.495,
+            -2,
+            52
+          ],
+          [
+            0.742,
+            -34,
+            40
           ],
           [
             0.99,
             -60,
-            -4
+            23
           ]
         ],
         "ha": [
           [
             0,
-            31,
-            -3
+            49,
+            4
           ],
           [
             0.33,
             6,
-            -11
+            -6
           ],
           [
             0.66,
             -29,
-            -17
+            -13
           ],
           [
             0.99,
-            -61,
-            -13
+            -59,
+            -19
           ]
         ],
         "da": [
           [
             0,
-            9,
-            4
+            82,
+            83
           ],
           [
-            0.33,
-            -16,
-            -5
+            0.247,
+            37,
+            77
           ],
           [
-            0.66,
-            -50,
-            -10
+            0.495,
+            -7,
+            60
+          ],
+          [
+            0.742,
+            -46,
+            49
           ],
           [
             0.99,
-            -83,
-            -3
+            -80,
+            25
           ]
         ]
       },
@@ -2487,18 +2727,18 @@
         "br": "The covered way",
         "sc": "Near Town outwork",
         "hn": "South of The covered way",
-        "du": "West of Outskirts",
+        "sw": "Northeast of Outskirts",
         "gr": "Near Upper slope",
         "ja": "East of Eastern line",
-        "ld": "North of Outskirts",
+        "ld": "Northeast of Town outwork",
         "ha": "North of Outskirts",
-        "da": "Near Hunnerpoort"
+        "da": "Northwest of Town outwork"
       }
     },
     {
       "time": "After 18.00",
       "title": "Work resumes on the Hunnerberg",
-      "why": "Once the Allies had gone back, working parties began repairing the damaged positions. De Winter commanded on the eastern front that night.",
+      "why": "Bentinck’s men retired when the French came close. French working parties began repairing the damaged positions. De Winter commanded on the eastern front that night.",
       "cues": [
         [
           0.0,
@@ -2623,16 +2863,61 @@
             -104,
             11
           ]
+        ],
+        "sw": [
+          [
+            0,
+            -52,
+            -7
+          ],
+          [
+            0.495,
+            -88,
+            0
+          ],
+          [
+            0.99,
+            -114,
+            -6
+          ]
+        ],
+        "du": [
+          [
+            0,
+            8,
+            29
+          ],
+          [
+            0.198,
+            -16,
+            21
+          ],
+          [
+            0.396,
+            -47,
+            9
+          ],
+          [
+            0.594,
+            -71,
+            5
+          ],
+          [
+            0.792,
+            -88,
+            0
+          ],
+          [
+            0.99,
+            -117,
+            18
+          ]
         ]
       },
       "move": {
         "gr": [
           13,
           53
-        ],
-        "du": [
-          -117,
-          18
         ]
       },
       "locations": {
@@ -2642,6 +2927,7 @@
         "br": "South of Valkhof",
         "sc": "Northeast of Nijmegen",
         "gr": "South of Upper slope",
+        "sw": "South of Valkhof",
         "du": "Near Nijmegen"
       }
     },
