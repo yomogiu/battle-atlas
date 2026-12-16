@@ -2010,6 +2010,72 @@ test('the two contingents leave Ypres separately and Vandamme leaves a guard', (
   assert.ok(unit(b, 'pg').pos.at(-1)[1] > p['Messines gate'][1]);
 });
 
+test('the two battalions take different roads and Noble reaches the fort', () => {
+  const b = studies.get('diksmuide');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'th').pos[3], p.Klerken);
+  assert.deepEqual(unit(b, 'hm').pos[3], p.Woumen);
+  assert.deepEqual(unit(b, 'no').pos[5], p['Fort Knokke']);
+  assert.ok(unit(b, 'hm').pos[5][1] > p['Brook bridge'][1]);
+  assert.ok(unit(b, 'po').pos[5][0] < p.Steenstraat[0]);
+  assert.deepEqual(unit(b, 'vo').pos.at(-2), p.Diksmuide);
+  assert.deepEqual(unit(b, 'me').pos.at(-1), p.Diksmuide);
+});
+
+test('the Roeselare garrison escapes and the French take the old Allied positions', () => {
+  const b = studies.get('roeselare-june');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ro').pos[4], p.Roeselare);
+  assert.deepEqual(unit(b, 'gp').pos[4], p.Gap);
+  assert.deepEqual(unit(b, 'ro').pos[5], p.Koolskamp);
+  assert.deepEqual(unit(b, 'de').pos[5], p.Roeselare);
+  assert.deepEqual(unit(b, 'so').pos[6], p.Hooglede);
+  assert.deepEqual(unit(b, 'cl').pos[6], p.Lichtervelde);
+});
+
+test('the right of the French line at Hooglede retires on two roads before Salme returns', () => {
+  const b = studies.get('hooglede');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'mb').pos[4], p['Westrozebeke road']);
+  assert.deepEqual(unit(b, 'sa').pos[4], p['Menin road']);
+  assert.ok(unit(b, 'wi').pos[10][0] < unit(b, 'ma').pos[10][0]);
+  assert.deepEqual(unit(b, 'ke').pos[9], p.Roeselare);
+  assert.deepEqual(unit(b, 'sa').pos.at(-1), p.Roeselare);
+  assert.deepEqual(unit(b, 'ha').pos.at(-1), p['Torhout road']);
+  assert.equal(unit(b, 'ha').roster.length, 13);
+});
+
+test('at Gits the Imperial grenadiers go back through the village ahead of Hammerstein', () => {
+  const b = studies.get('gits');
+  const p = b.pack.places;
+  assert.ok(unit(b, 'gr').pos[3][1] < p.Gits[1]);
+  assert.deepEqual(unit(b, 'ha').pos[3], p.Hooglede);
+  assert.deepEqual(unit(b, 'cl').pos[3], p['Mill height']);
+  assert.ok(!unit(b, 'th').pos[4] && unit(b, 'th').pos[5][0] > p.Gits[0]);
+  assert.ok(b.pack.terrain.hedges.length && b.pack.terrain.ditches.length);
+});
+
+test('the third column crosses the highway from Beveren and returns east without joining the second', () => {
+  const b = studies.get('beveren-1794');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'st').pos[2], p.Beveren);
+  assert.ok(p.Windmill[1] < p.Beveren[1]);
+  assert.ok(b.pack.terrain.mills[0][1] < p.Beveren[1]);
+  for (const k of ['st', 'au', 'sz']) assert.ok(unit(b, k).pos[4][0] < p.Highway[0]);
+  assert.deepEqual(unit(b, 'sz').pos.at(-1), p['Rally ground']);
+});
+
+test('the last relief march turns at Kooigem between the capitulation and the march out', () => {
+  const b = studies.get('ypres-relief');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ha').pos[5], p.Torhout);
+  assert.deepEqual(unit(b, 'so').pos[7], p.Hooglede);
+  assert.deepEqual(unit(b, 'co').pos[10], p.Kooigem);
+  assert.deepEqual(unit(b, 'sa').pos[10], p.Ypres);
+  assert.ok(unit(b, 'sa').pos[11][0] > p.Ypres[0]);
+  assert.ok(unit(b, 'co').pos[11][1] > p.Kooigem[1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

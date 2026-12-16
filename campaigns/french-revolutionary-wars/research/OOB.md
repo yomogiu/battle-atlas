@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 268 studies contain 13,276 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 274 studies contain 13,596 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 106 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 106 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 117 | 14 | 90 | 13 |
+| [1794](oob/1794.md) | 123 | 14 | 96 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 268 | 44 | 186 | 38 |
+| **Total** | 274 | 44 | 192 | 38 |
 
 ## 1792
 
@@ -254,11 +254,17 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 106 
 - [Templeuve and Blandain](oob/1794.md#templeuve-1794) · 22 May 1794
 - [Battle of Tournai](oob/1794.md#tournai-1794) · 22 May 1794
 - [Siege of Ypres](oob/1794.md#ypres-1794) · 29 May – 19 June 1794
+- [The race to relieve Ypres](oob/1794.md#ypres-relief) · 29 May – 19 June 1794
+- [The relief from Diksmuide](oob/1794.md#diksmuide) · 2–14 June 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794
 - [The last road into Ypres](oob/1794.md#sint-jan) · 4–8 June 1794
+- [Roeselare and Westrozebeke](oob/1794.md#roeselare-june) · 6–11 June 1794
 - [Combat of the Llobregat](oob/1794.md#llobregat) · 7 June 1794
 - [The defence of Bellver](oob/1794.md#bellver-1794) · 8–26 June 1794
+- [Beveren and the third column](oob/1794.md#beveren-1794) · 13 June 1794
+- [Gits and the mill height](oob/1794.md#gits) · 13 June 1794
+- [Battle of Hooglede](oob/1794.md#hooglede) · 13 June 1794
 - [The garrison leaves Ypres](oob/1794.md#ypres-gates) · 17–19 June 1794
 - [The camp on Argintzu](oob/1794.md#argintzu) · 10 July 1794
 - [The descent into the Baztan valley](oob/1794.md#baztan) · 24 July – 3 August 1794
