@@ -11,8 +11,8 @@
     "When Doppet led much of the Cerdanya division toward the Ter, Porte’s three thousand men had to guard the upper Segre. His main camp was on the hill above Bellver. The two outlying posts were Pi on the southern bank and Talltendre in the northern mountains.",
     "A first attack came on 8 June. On the 26th La Cuesta returned from La Seu d’Urgell with regular troops and thousands of local volunteers. The fighting on the two banks took very different courses."
   ],
-  "review": "The French were already holding Bellver when the action began. A contemporary summary described them taking it. The northern Spanish column is 2,000 in Chuquet and about 4,000 in Fervel. Chuquet places the Ariège companies with the 6th Battalion and Fervel with the 1st. Their battalion number is left open.",
-  "accuracy": "The narrow strip between the river and Montarrós is enlarged. The northern road beyond Isòvol leads to the plain of Puigcerdà. Éller and the Llosa valley mark the mountain routes. Placement of the rock near Talltendre, the fold in front of camp and the Bastide wood is approximate. The 8 June and 26 June attacks have separate markers.",
+  "review": "Cuesta calls his force three columns. One went by Talltendre and two came through Olià and Pi. The narrative prints the 27th for the approach. The attached casualty return and both French accounts give 26 June. Chuquet names Numancia Dragoons, Cuesta and his return Sagunto. Accounts differ on the size of the northern column and the number of the Ariège battalion.",
+  "accuracy": "The narrow strip between the river and Montarrós is enlarged. Éller and the Llosa valley mark the northern routes. The two southern columns are shown separately on the march. Their division into two attacks at Talló follows the French view. Cuesta describes the men of both columns engaged together. The line assigned to each marker there is uncertain.",
   "sources": [
     [
       "Arthur Chuquet · Dugommier (1738–1794), ch. 13",
@@ -28,6 +28,21 @@
       "Talltendre · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Talltendre",
       "Village position north of Bellver."
+    ],
+    [
+      "Gazeta de Madrid · No. 58 · 22 July 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/058/A00868-00875.pdf",
+      "Pp. 871–73. Cuesta’s account of the second expedition, composition and original directions of all three columns, Rutiman at Pi and the loss return headed 26 June."
+    ],
+    [
+      "George F. Nafziger · 794BCX · Spanish Army on the Pyrenees, February 1794",
+      "https://web.archive.org/web/20161222182219id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794BCX.pdf",
+      "P. 1. Numancia and Sagunto both on the February list. The June expedition return is more specific."
+    ],
+    [
+      "George F. Nafziger · 794FDC · Abstract return, French Army of the Eastern Pyrenees, 18 June 1794",
+      "https://web.archive.org/web/20161223084216id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794FDC.pdf",
+      "P. 1. Army abstract with Cerdanya and Mont-Libre shown separately. It has no list for the men left at Bellver."
     ]
   ],
   "view": [
@@ -701,7 +716,7 @@
               "Bélichon"
             ],
             "people": 200,
-            "note": "Two hundred men under a cavalry officer occupied the village and had a fallback position on a rock nearby.",
+            "note": "Bélichon’s two hundred men withdrew to the rock in the French account. Cuesta heard that the commander had been killed. The later return to Talltendre follows the French narrative.",
             "at": "Talltendre",
             "icon": "guard",
             "columns": 4,
@@ -844,53 +859,672 @@
           {
             "id": "no",
             "name": "Northern column",
-            "short": "North bank",
+            "short": "La Buria",
             "kind": "Toward Puigcerdà",
-            "note": "The column passed Talltendre without taking the last French position. News from the opposite bank left it isolated.",
+            "note": "Cuesta gives these figures on departure. His account leaves 180 men at Talltendre and describes a retreat into the Llosa valley after the French return to the village.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Pedro Rodríguez de la Buria"
+            ],
+            "roster": [
+              {
+                "name": "Reina",
+                "role": "Six hundred infantry"
+              },
+              {
+                "name": "Girona Volunteers",
+                "role": "Three hundred and sixty under Josep Joaquim Martí"
+              },
+              {
+                "name": "Sagunto Dragoons",
+                "role": "Eighty under Francisco Pastor"
+              },
+              {
+                "name": "Local companies",
+                "role": "Four hundred under Segura, Carreu and Isern"
+              }
+            ]
           },
           {
             "id": "so",
-            "name": "Main body of La Cuesta",
-            "short": "La Cuesta",
+            "name": "Second column with Cuesta",
+            "short": "Rutiman",
             "kind": "Southern bank",
             "commanders": [
-              "Gregorio García de la Cuesta"
+              "Gregorio García de la Cuesta",
+              "Cristóbal de Rutiman"
             ],
-            "note": "The force came by the Segre gorge. The roster records regular contingents for the whole operation, alongside thousands of somatents.",
+            "note": "The second column dislodged the French at Pi. Cuesta then brought the regulars and horse of both southern columns against the hills.",
             "icon": "swiss",
             "columns": 5,
             "rows": 3,
             "roster": [
               {
-                "name": "Reina and Princesa",
-                "role": "Infantry regiments"
+                "name": "Rutiman",
+                "role": "Three hundred and fifty Swiss infantry"
               },
               {
-                "name": "Girona and St Gall",
-                "role": "Infantry contingents"
+                "name": "Sagunto Dragoons",
+                "role": "Sixty on the march"
               },
               {
-                "name": "Numancia Dragoons",
-                "role": "About 400 mounted men"
+                "name": "Urgell contingent",
+                "role": "Six hundred under Mariano Marañosa"
               }
             ]
           },
           {
             "id": "ea",
-            "name": "Second group from Talló",
-            "short": "Eastern attack",
+            "name": "Third column and eastern attack",
+            "short": "Pardo",
             "kind": "Toward the Allobroges",
-            "note": "The larger part of the divided southern force enveloped the knoll east of Montarrós.",
+            "note": "Pardo was meant to interpose between Bellver and Puigcerdà at the Soler bridge. Cuesta describes using the column at Bellver. Its marker follows the eastern of the two attacks seen from the French line.",
             "icon": "swiss",
             "columns": 5,
+            "rows": 2,
+            "commanders": [
+              "Benito Pardo de Figueroa"
+            ],
+            "roster": [
+              {
+                "name": "Princesa",
+                "role": "Four hundred infantry"
+              },
+              {
+                "name": "Dragoons",
+                "role": "Sixty, later under Ramón de Villalba with the horse of the second column"
+              },
+              {
+                "name": "Cervera contingent",
+                "role": "Eight hundred under Jaime Doyle"
+              }
+            ]
+          },
+          {
+            "id": "he",
+            "name": "Cover from the Pendís heights",
+            "short": "Henríquez",
+            "kind": "Upper flank",
+            "commanders": [
+              "Mateo Henríquez"
+            ],
+            "people": 600,
+            "estimate": true,
+            "note": "Local men from Cerdanya, Berga and Manresa. Cuesta ordered them down from the heights to cover the rear of Pardo’s march. Their later route is inferred.",
+            "icon": "swiss",
+            "columns": 3,
             "rows": 2
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5,
+          6
+        ]
+      },
+      "summary": "Cuesta’s three march columns explain how two groups appeared at Bellver while a third descended towards Puigcerdà. His casualty table names Sagunto and Rutiman, where Chuquet names Numancia and St Gall. Both mounted regiments appear in the February list. The French accounts differ over the Ariège companies.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Troops left in Cerdanya",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Adjutant General Porte",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army of Catalonia and local levies",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "po": {
+          "name": "Main camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Porte",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Grenadiers and chasseurs of the Hautes-Alpes",
+              "role": "In front of the camp",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd La Montagne",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "be": {
+          "name": "Talltendre post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bélichon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "Cuesta gives the size of this post but no name for the officer."
+        },
+        "de": {
+          "name": "Pi detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Marie Dessaix",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ai": {
+          "name": "Companions of the Allobroges",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "note": "Chuquet identifies the 6th, Fervel the 1st. Both agree on two companies from Ariège."
+        },
+        "ve": {
+          "name": "Reserve from the Vengeurs",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chavardès",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Return of Charlet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Étienne Charlet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "wh": {
+          "name": "Detachment from Bellver",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Porte",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dp": {
+          "name": "Returning division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "er": {
+          "name": "8 June advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Reina Regiment",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Swiss infantry",
+              "role": "About 500",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Cavalry",
+              "role": "About 200",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ir": {
+          "name": "Somatents above Talltendre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "no": {
+          "name": "Northern column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro Rodríguez de la Buria",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Reina",
+              "role": "Six hundred infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Girona Volunteers",
+              "role": "Three hundred and sixty under Josep Joaquim Martí",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Sagunto Dragoons",
+              "role": "Eighty under Francisco Pastor",
+              "rating": "disputed",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Local companies",
+              "role": "Four hundred under Segura, Carreu and Isern",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "so": {
+          "name": "Second column with Cuesta",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Cristóbal de Rutiman",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Rutiman",
+              "role": "Three hundred and fifty Swiss infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Sagunto Dragoons",
+              "role": "Sixty on the march",
+              "rating": "disputed",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Urgell contingent",
+              "role": "Six hundred under Mariano Marañosa",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ea": {
+          "name": "Third column and eastern attack",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benito Pardo de Figueroa",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Princesa",
+              "role": "Four hundred infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Dragoons",
+              "role": "Sixty, later under Ramón de Villalba with the horse of the second column",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Cervera contingent",
+              "role": "Eight hundred under Jaime Doyle",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "he": {
+          "name": "Cover from the Pendís heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mateo Henríquez",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -968,7 +1602,7 @@
     {
       "time": "25–26 Jun",
       "title": "Two banks of the Segre",
-      "why": "A warning reaches Porte. The troops from La Seu approach during the night. The northern column climbs toward Talltendre while the larger body follows the southern bank toward Pi.",
+      "why": "A warning reaches Porte. Cuesta has sent Rodríguez de la Buria up towards Talltendre. He brings Rutiman and Pardo along the other bank through Olià towards Pi. Henríquez comes down from the Cadí.",
       "cues": [
         [
           0.0,
@@ -985,7 +1619,8 @@
         "no": "Climb by Prullans",
         "so": "Advance toward Pi",
         "po": "Return to camp",
-        "be": "Guard the road"
+        "be": "Guard the road",
+        "ea": "March with the second column"
       },
       "exit": [
         "er",
@@ -1025,6 +1660,40 @@
             -31,
             32
           ]
+        ],
+        "ea": [
+          [
+            0,
+            -96,
+            15
+          ],
+          [
+            0.26,
+            -82,
+            19
+          ],
+          [
+            0.83,
+            -38,
+            26
+          ],
+          [
+            0.98,
+            -39,
+            32
+          ]
+        ],
+        "he": [
+          [
+            0,
+            -10,
+            60
+          ],
+          [
+            0.96,
+            -13,
+            49
+          ]
         ]
       },
       "move": {
@@ -1032,14 +1701,16 @@
       },
       "locations": {
         "no": "Southwest of Talltendre",
-        "so": "West of Pi"
+        "so": "West of Pi",
+        "ea": "West of Pi",
+        "he": "Below the Cadí"
       },
       "mist": 0.13
     },
     {
       "time": "03:00–04:00",
       "title": "Bélichon leaves the village",
-      "why": "After an hour the defenders retire to the rock. The Spanish column leaves them there and descends by Éller into the plain. South of the river Dessaix withdraws from Pi to the camp.",
+      "why": "Bélichon leaves the village for the rock. Rodríguez de la Buria leaves a guard and heads by Éller for the plain. South of the river Rutiman pushes back the French post at Pi. Dessaix falls back to the camp.",
       "cues": [
         [
           0.0,
@@ -1056,7 +1727,8 @@
         "be": "Take refuge on the rock",
         "no": "Pass on toward Puigcerdà",
         "de": "Withdraw to Montarrós",
-        "so": "Follow from Pi to Talló"
+        "so": "Follow from Pi to Talló",
+        "ea": "Follow through Pi"
       },
       "paths": {
         "be": [
@@ -1131,13 +1803,38 @@
             0,
             29
           ]
+        ],
+        "ea": [
+          [
+            0,
+            -39,
+            32
+          ],
+          [
+            0.53,
+            -20,
+            38
+          ],
+          [
+            0.98,
+            7,
+            28
+          ]
         ]
       },
       "locations": {
         "be": "Talltendre rock",
         "no": "Southwest of Toward Puigcerdà",
         "de": "West of Montarrós",
-        "so": "Talló"
+        "so": "Talló",
+        "ea": "East of Talló",
+        "he": "South of Pi"
+      },
+      "move": {
+        "he": [
+          -17,
+          42
+        ]
       }
     },
     {
@@ -1375,14 +2072,19 @@
           -82,
           26
         ],
-        "be": "Talltendre"
+        "be": "Talltendre",
+        "he": [
+          -38,
+          51
+        ]
       },
       "locations": {
         "ve": "East of Montellà",
         "ea": "Northeast of Montellà",
         "so": "Near Montellà",
         "de": "Northwest of Pi",
-        "ch": "North of Bellver bridge"
+        "ch": "North of Bellver bridge",
+        "he": "Along the foot of the mountains"
       }
     },
     {
@@ -1411,7 +2113,8 @@
       "exit": [
         "po",
         "ea",
-        "so"
+        "so",
+        "he"
       ],
       "paths": {
         "no": [

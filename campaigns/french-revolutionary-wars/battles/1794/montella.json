@@ -11,7 +11,7 @@
     "In April Dagobert set off down the Segre again. Montellà had changed hands before. This time he wanted Charlet, on the higher ground north of the river, to reach the bridge at El Pont de Bar before the garrison could get away.",
     "Snow, delays over supplies and a long detour through the hills left the bridge open. At the other end of the march was a second obstacle. The town of La Seu d’Urgell and the forts on the opposite bank of the Valira were separate objectives."
   ],
-  "review": "Chuquet dates the opening to 8 April and the advance beyond the bridge to the 10th. The intervening local movements lack a consistent hour-by-hour chronology. The sequence preserves the late arrival of Charlet without assigning an exact calendar day to each stop.",
+  "review": "The dates on the main route follow Chuquet. Saint-Hilaire reports his men back at La Seu on 8 April and the entry of French light troops on the morning of the 10th. The French accounts distinguish the arrival of the main columns and occupation of the town. The times of their intermediate marches differ.",
   "accuracy": "This is a route map. North–south distances are expanded, especially the space between the Segre and the hilltop villages. La Bastide in the French account is left unplaced. Charlet’s loop represents the delay around the Llosa valley. The crossing of the Valira above town and the rise beyond are approximate. The bridge marker at El Pont de Bar remains as a reference after its destruction.",
   "sources": [
     [
@@ -28,6 +28,21 @@
       "Arthur Chuquet · Dugommier (1738–1794), ch. 9",
       "https://www.mediterranee-antique.fr/Auteurs/Fichiers/ABC/Chuquet/Dugommier/Dugommier_09.htm",
       "The orders to Charlet, the march through snow, the disputed contribution, Bellver on the 13th and Dagobert’s death."
+    ],
+    [
+      "Gazeta de Madrid · No. 35 · 2 May 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/035/A00502-00510.pdf",
+      "Pp. 502–06. Saint-Hilaire to the army commander on 15 April. Posts on the 8th, withdrawals, allocation to the forts, movement of Acero and Truc, and return of losses."
+    ],
+    [
+      "George F. Nafziger · 794ACV · Abstract return, French armies on the Spanish frontier, 4 January 1794",
+      "https://web.archive.org/web/20161222182059id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794ACV.pdf",
+      "P. 1. Cerdagne, printed Gerdagne, as a separate detachment on 4 January. Its strength cannot represent the two April columns."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. Reina and Girona in the previous year’s return. The April report identifies the detachments and Princesa."
     ]
   ],
   "view": [
@@ -542,6 +557,18 @@
     "Road to Puigcerdà": [
       82,
       -14
+    ],
+    "Músser": [
+      14,
+      -13
+    ],
+    "Aristot": [
+      3,
+      -16
+    ],
+    "Arsèguel bridge": [
+      -14,
+      -3
     ]
   },
   "orderOfBattle": {
@@ -627,21 +654,31 @@
             ],
             "people": 550,
             "estimate": true,
-            "note": "Chuquet places 400 soldiers and 150 local men here. The commander was lieutenant colonel of the Reina regiment.",
+            "note": "The estimate follows Chuquet. Saint-Hilaire describes reinforcement of 300 regulars with another 100 and also mentions 300 additional local men from the Pendís and nearby villages. Their arrival is unclear.",
             "at": "Montellà",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Reina, Princesa and Girona",
+                "role": "Regulars at the post"
+              },
+              {
+                "name": "Francisco Carreu",
+                "role": "Led the original 150 local men"
+              }
+            ]
           },
           {
             "id": "ce",
-            "name": "Company at Martinet",
+            "name": "Lleida company at Martinet",
             "short": "Segura",
             "kind": "Spanish centre",
             "commanders": [
               "Tomás Segura"
             ],
-            "note": "This post stood on the line of the valley. Dagobert bypassed it on his way to Montellà. Its retirement is schematic.",
+            "note": "Segura brought his company back to La Seu after the loss of the two flanking posts.",
             "at": "Martinet",
             "icon": "swiss",
             "columns": 2,
@@ -657,11 +694,21 @@
             ],
             "people": 250,
             "estimate": true,
-            "note": "The two posts shared a reported 150 soldiers and 100 local men. Their routes after the loss of Lles are uncertain.",
+            "note": "Saint-Hilaire gives 150 regulars and 100 local men here. Isern led the local contingent. The surviving troops reached La Seu on 8 April.",
             "at": "Viliella",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Reina, Princesa and Girona",
+                "role": "Regulars at Lles and the outposts"
+              },
+              {
+                "name": "Local party",
+                "role": "One hundred under Isern"
+              }
+            ]
           },
           {
             "id": "sh",
@@ -675,7 +722,21 @@
             "at": "Castellciutat",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Girona Volunteers",
+                "role": "Josep Martí at Castellciutat and the bridge"
+              },
+              {
+                "name": "Princesa",
+                "role": "Benito Pardo at the castle and Solsona tower"
+              },
+              {
+                "name": "Reina",
+                "role": "Pedro Rodríguez de la Buria in the citadel"
+              }
+            ]
           },
           {
             "id": "cv",
@@ -686,10 +747,471 @@
             "icon": "swiss",
             "columns": 4,
             "rows": 1
+          },
+          {
+            "id": "ac",
+            "name": "Party from the forts",
+            "short": "Acero",
+            "kind": "Selected companies",
+            "commanders": [
+              "José Acero",
+              "Antonio Truc"
+            ],
+            "note": "Saint-Hilaire sent both officers of Reina out against the French above the river. His Monte del Cuervo and the heights of the French account are treated as one sector.",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Reina",
+                "role": "One hundred men"
+              },
+              {
+                "name": "Princesa and Girona",
+                "role": "Fifty from each battalion"
+              },
+              {
+                "name": "Local men",
+                "role": "Also in the detachment"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5,
+          6
+        ]
+      },
+      "summary": "Saint-Hilaire’s report closely matches Chuquet’s post commanders and adds the Lleida company and the division of the forts. Its local reinforcements may change the effective number at Montellà. The January station return and the March 1793 Spanish list establish context only.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Division of Cerdagne",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish troops of the upper Segre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of La Haye Saint-Hilaire",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "da": {
+          "name": "Valley column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 2300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Mountain column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charlet",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Chasseurs",
+              "role": "Companies of the four battalions placed in front",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Miquelets",
+              "role": "Three guides in Chuquet’s account",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "pa": {
+          "name": "Detachment across the Valira",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "mo": {
+          "name": "Montellà garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 550,
+            "rating": "limited",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mateo Henríquez",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Reina, Princesa and Girona",
+              "role": "Regulars at the post",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Francisco Carreu",
+              "role": "Led the original 150 local men",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ce": {
+          "name": "Lleida company at Martinet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Tomás Segura",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "is": {
+          "name": "Viliella and Lles posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Isern",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Reina, Princesa and Girona",
+              "role": "Regulars at Lles and the outposts",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Local party",
+              "role": "One hundred under Isern",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "sh": {
+          "name": "Spanish garrison near La Seu",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of La Haye Saint-Hilaire",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Girona Volunteers",
+              "role": "Josep Martí at Castellciutat and the bridge",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Princesa",
+              "role": "Benito Pardo at the castle and Solsona tower",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Reina",
+              "role": "Pedro Rodríguez de la Buria in the citadel",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "cv": {
+          "name": "Convoy toward the rear",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ac": {
+          "name": "Party from the forts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Acero",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Antonio Truc",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Reina",
+              "role": "One hundred men",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Princesa and Girona",
+              "role": "Fifty from each battalion",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Local men",
+              "role": "Also in the detachment",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -855,7 +1377,7 @@
     {
       "time": "By evening",
       "title": "A late junction",
-      "why": "Charlet takes first Viliella and then Lles. He reaches the bridge about six in the evening. Dagobert is already ill with fever. They agree to continue down the valley.",
+      "why": "Charlet takes Viliella and Lles. Isern’s men retire by Músser and Aristot to the bridge at Arsèguel, then join the men of Montellà on the way to La Seu. Charlet reaches Dagobert at El Pont de Bar about six.",
       "cues": [
         [
           0.0,
@@ -863,7 +1385,12 @@
           "Lles"
         ],
         [
-          0.5,
+          0.34,
+          "Isern’s party takes the hill road.",
+          "Aristot"
+        ],
+        [
+          0.72,
           "The columns come together at the crossing.",
           "El Pont de Bar"
         ]
@@ -904,14 +1431,29 @@
             -41
           ],
           [
-            0.31,
+            0.19,
             27,
             -21
           ],
           [
-            0.8,
-            9,
-            -24
+            0.35,
+            14,
+            -13
+          ],
+          [
+            0.46,
+            3,
+            -16
+          ],
+          [
+            0.64,
+            -14,
+            -3
+          ],
+          [
+            0.99,
+            -42,
+            3
           ]
         ],
         "da": [
@@ -939,8 +1481,8 @@
       },
       "move": {
         "mo": [
-          -30,
-          -1
+          -39,
+          -3
         ],
         "ce": [
           -46,
@@ -949,7 +1491,7 @@
       },
       "locations": {
         "ch": "North of El Pont de Bar",
-        "is": "West of Lles",
+        "is": "Approaching La Seu",
         "da": "Near El Pont de Bar",
         "mo": "Near Lower valley",
         "ce": "Northeast of La Seu d’Urgell"
@@ -1023,9 +1565,9 @@
       }
     },
     {
-      "time": "Night",
+      "time": "10 Apr",
       "title": "The town and the forts",
-      "why": "A party crosses the Valira upstream and turns back after a check on the heights. The French enter the undefended town during the night. Saint-Hilaire still holds the three forts. The inhabitants cannot meet Dagobert’s demand for 100,000 livres.",
+      "why": "A detachment crosses the Valira upstream and turns back after a check on the heights. The French enter La Seu but Saint-Hilaire holds the three forts. The inhabitants cannot meet Dagobert’s demand for 100,000 livres.",
       "cues": [
         [
           0.0,
@@ -1042,7 +1584,8 @@
         "pa": "Cross and return to the east bank",
         "cv": "Move down the western road",
         "sh": "Keep the ridge",
-        "da": "Enter the town"
+        "da": "Enter the town",
+        "ac": "Come out from the ridge"
       },
       "paths": {
         "pa": [
@@ -1088,6 +1631,23 @@
             -80,
             25
           ]
+        ],
+        "ac": [
+          [
+            0,
+            -73,
+            2
+          ],
+          [
+            0.56,
+            -70,
+            -10
+          ],
+          [
+            0.96,
+            -73,
+            0
+          ]
         ]
       },
       "move": {
@@ -1099,7 +1659,8 @@
       "locations": {
         "pa": "Near Calbinyà",
         "da": "La Seu d’Urgell",
-        "cv": "Toward Organyà"
+        "cv": "Toward Organyà",
+        "ac": "Below Castellciutat"
       }
     },
     {

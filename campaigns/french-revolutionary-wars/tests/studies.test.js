@@ -1135,6 +1135,19 @@ test('Witt precedes Solano at Saint-Elme and Eguía retains the harbour', () => 
   assert.deepEqual(unit(b, 'eg').pos[4], b.pack.places['Port-Vendres']);
 });
 
+test('the April posts converge at La Seu and the June columns divide at Bellver', () => {
+  const a = studies.get('montella');
+  const b = studies.get('bellver-1794');
+  const path = a.pack.scenes[2].paths.is;
+  assert.deepEqual(path[3].slice(1), a.pack.places.Aristot);
+  assert.deepEqual(path[4].slice(1), a.pack.places['Arsèguel bridge']);
+  assert(distance(unit(a, 'is').pos[2], a.pack.places['La Seu d’Urgell']) < 10);
+  assert(unit(b, 'no').pos[1][1] < 0);
+  assert(unit(b, 'so').pos[1][1] > 0);
+  assert(unit(b, 'ea').pos[1][1] > 0);
+  assert(unit(b, 'he').pos[1][1] > unit(b, 'ea').pos[1][1]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

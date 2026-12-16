@@ -28,6 +28,21 @@
       "Guerra Gran · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Guerra_Gran",
       "Cerdanya and the offensive in Catalonia, for regional context."
+    ],
+    [
+      "Gazeta de Madrid · No. 53 · 4 July 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/053/A00791-00793.pdf",
+      "Pp. 791–92. Orders to Vives, intended approaches from Olot, Beget, Ripoll and Bagà, the subsidiary movement from La Seu and the wounding of Vives."
+    ],
+    [
+      "Gazeta de Madrid · No. 58 · 22 July 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/058/A00868-00875.pdf",
+      "P. 871. Cuesta’s purpose in setting out again for Cerdanya was in part to relieve pressure at Camprodon."
+    ],
+    [
+      "George F. Nafziger · 794FDC · Abstract return, French Army of the Eastern Pyrenees, 18 June 1794",
+      "https://web.archive.org/web/20161223084216id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794FDC.pdf",
+      "P. 1. Separate Cerdanya and Mont-Libre lines. No date printed in the abstract, and no breakdown for the Ter expedition."
     ]
   ],
   "view": [
@@ -791,7 +806,7 @@
         "commanders": [
           "Juan Miguel de Vives y Feliu"
         ],
-        "commandNote": "Vives directed the later movement from Olot. The earlier guards of Ribes and Camprodon are shown separately.",
+        "commandNote": "The army commander entrusted the counterstroke to Vives. Local forces were already in the passes. The movements ordered by way of Bagà and from La Seu are outside this field.",
         "units": [
           {
             "id": "sw",
@@ -829,7 +844,7 @@
             "commanders": [
               "Juan Miguel de Vives y Feliu"
             ],
-            "note": "Vives brought about 1,200 infantry and 300 cavalry by Beget toward Molló. After his wounding the marker follows the column.",
+            "note": "The movement by Beget follows Fervel. The Spanish report gives some 300 horse for the combined effort and confirms that a wound forced Vives to retire. The marker then follows the column.",
             "icon": "swiss",
             "columns": 4,
             "rows": 2
@@ -856,7 +871,448 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The army report confirms Vives’s command, the approach through Beget and his wounding. It also records an intended approach from Bagà, without establishing that troops reached Ribes by that road. French column strengths follow Chuquet and Fervel. The army abstract treats the Cerdanya division and Mont-Libre separately.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Cerdanya division and detachments from the Muga",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish regulars and Catalan forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Miguel de Vives y Feliu",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "th": {
+          "name": "First column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thonin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Second column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Étienne Charlet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Supply train",
+              "role": "About 900 mules in the original column",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dp": {
+          "name": "Third column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Peyron",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "pe": {
+          "name": "Detachment against Castellar",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pellenc",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "bo": {
+          "name": "Reinforcement from Augereau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis André Bon",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "jo": {
+          "name": "Intermediate post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "ad": {
+          "name": "Advance guard on the return",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "pa": {
+          "name": "Chasseurs at Sant Antoni",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Papin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Diversion from the Muga",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Lemoine",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "sw": {
+          "name": "Post above Ribes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "mi": {
+          "name": "Camprodon garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "people": {
+            "value": 1200,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "vi": {
+          "name": "Column from Olot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Miguel de Vives y Feliu",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "su": {
+          "name": "Local levies from Olot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "he": {
+          "name": "Party on the heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
