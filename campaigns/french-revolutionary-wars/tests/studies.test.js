@@ -197,6 +197,54 @@ test('at Truillas the study follows Chuquet’s reading of the orders', () => {
   assert(distance(unit(b, 'da').pos.at(-1), b.pack.places['The Aspres']) < 2);
 });
 
+test('Villelongue distinguishes the rout from the later mounted passage', () => {
+  const b = studies.get('villelongue');
+  const ford = b.pack.places['Brouilla ford'];
+  for (const id of ['gr', 'ra', 'ca']) {
+    const u = unit(b, id).pos;
+    assert(u[2][1] > ford[1] && u[3][1] < ford[1]);
+    assert.equal(u[4], null);
+  }
+  for (const id of ['la', 'ln', 'sa']) {
+    const u = unit(b, id).pos;
+    assert.equal(u.findIndex(Boolean), 4);
+    assert(u[4][1] > ford[1] && u.at(-1)[1] < ford[1]);
+  }
+});
+
+test('the two sieges on the Côte Vermeille agree on both basins and the central spur', () => {
+  const a = studies.get('collioure-1793');
+  const b = studies.get('collioure');
+  assert.deepEqual(a.pack.places, b.pack.places);
+  for (const feature of ['islands', 'hills', 'walls', 'roads'])
+    assert.deepEqual(a.pack.terrain[feature], b.pack.terrain[feature]);
+  assert.deepEqual(unit(a, 'so').pos.at(-1), unit(b, 'st').pos[0]);
+  assert.deepEqual(unit(b, 'st').pos[5], b.pack.places['Fort Saint-Elme']);
+  assert.deepEqual(unit(b, 'as').pos[6], b.pack.places['Fort Saint-Elme']);
+  assert.equal(unit(b, 'em').pos.findIndex(Boolean), 7);
+  assert(distance(unit(b, 'na').pos.at(-1), b.pack.places['Toward the Col de Banyuls']) < 2);
+});
+
+test('Le Boulou keeps the crest, brigade relief and two-bank pursuit in sequence', () => {
+  const b = studies.get('le-boulou');
+  const first = studies.get('first-boulou');
+  for (const feature of ['bridges', 'rivers'])
+    assert.deepEqual(first.pack.terrain[feature], b.pack.terrain[feature]);
+  assert(unit(first, 'de').pos.every((p) => p[0] > first.pack.places.Montesquieu[0]));
+  const places = b.pack.places;
+  assert.deepEqual(unit(b, 'ma').pos[1], places['Sant Cristau']);
+  assert(distance(unit(b, 'fr').pos[4], places.Montesquieu) < 3);
+  assert(unit(b, 'lm').pos[4][1] < places['Brouilla ford'][1]);
+  assert(unit(b, 'lm').pos[5][1] > places['Brouilla ford'][1]);
+  const train = unit(b, 'tr').pos.at(-1);
+  const laBarre = unit(b, 'lb').pos;
+  const quesnel = unit(b, 'qn').pos;
+  assert(laBarre[7][1] < 0 && quesnel[7][1] > 0);
+  assert(laBarre.at(-1)[0] < train[0] && quesnel.at(-1)[0] > train[0]);
+  assert.equal(unit(b, 'md').pos.at(-1)[1], places['Col de Portell'][1]);
+  assert(unit(b, 'lm').pos.at(-1)[1] < places['Col de Portell'][1]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -236,6 +284,8 @@ const crossings = new Map([
   ['mas-deu', ['Western passage', 'Eastern passage', 'Road crossing']],
   ['perpignan', ['Canal de Perpignan', 'Canal passage']],
   ['villelongue', ['Brouilla ford']],
+  ['oms', ['Riucerdà passage']],
+  ['le-boulou', ['Brouilla ford', 'Trompettes ford', 'St Jean ford', 'Ortaffa passage']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
