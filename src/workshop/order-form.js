@@ -95,6 +95,7 @@ export function orderForm({
       ['veteran', 'Veteran'],
       ['officer', 'Officer'],
       ['rider', 'Mounted'],
+      ['wagon', 'Wagon train'],
       ['ship', 'Ship'],
       ['boat', 'Open boat'],
     ],

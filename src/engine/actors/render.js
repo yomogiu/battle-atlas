@@ -1,4 +1,4 @@
-import { paintRider, paintShip } from './sprites.js';
+import { paintRider, paintShip, paintWagon } from './sprites.js';
 import { abs, clamp, floor, max, round, sin } from '../math.js';
 import { isVessel } from '../order-of-battle.js';
 
@@ -40,15 +40,17 @@ function drawActors(ctx, base, cam, actors, time, active, hover, showTroops, sho
       if (!f.visible) continue;
       let selected = (hover || active) === id && (child === -1 || child === f.sub);
       if (active && !selected) ctx.globalAlpha = 0.46;
-      if (icon === 'rider') {
+      if (icon === 'rider' || icon === 'wagon') {
+        const wagon = icon === 'wagon', center = wagon ? 18 : 10;
+        const paint = wagon ? paintWagon : paintRider;
         const bearing = f.direction ? f.direction[0] * cam.c + f.direction[1] * cam.s : 0;
         const left = abs(bearing) < 0.01 ? !!f.side : bearing < 0;
         const trot = f.walking && showEffects ? sin(time * 12 + seed * 6) : 0;
-        k = max(0.58, k);
+        k = wagon ? max(0.56, k * 0.82) : max(0.58, k);
         f.screen = [u, y - 8 * k];
-        paintRider(
+        paint(
           (a, b, c, d, color) =>
-            rect(u + (left ? 10 - a - c : a - 10) * k, y + (b - 18) * k, c * k, d * k, color),
+            rect(u + (left ? center - a - c : a - center) * k, y + (b - 18) * k, c * k, d * k, color),
           f.side,
           selected,
           trot

@@ -84,15 +84,15 @@ function compileOrderOfBattle(order, resolve) {
       const { icon = index ? 'swiss' : 'guard' } = u;
       check(
         isVessel(icon) ||
-          ['citizen', 'swiss', 'guard', 'prussian', 'veteran', 'officer', 'rider'].includes(icon),
+          ['citizen', 'swiss', 'guard', 'prussian', 'veteran', 'officer', 'rider', 'wagon'].includes(icon),
         id + ' has an unknown icon.'
       );
       if ('lift' in u) num(u.lift, id + ' lift', 0, 22);
       checkEntries(u, 'children');
       checkEntries(u, 'roster');
       const {
-        columns = isVessel(icon) ? 1 : icon === 'rider' ? 2 : 8,
-        rows = isVessel(icon) || icon === 'rider' ? 1 : 3,
+        columns = isVessel(icon) || icon === 'wagon' ? 1 : icon === 'rider' ? 2 : 8,
+        rows = isVessel(icon) || icon === 'wagon' || icon === 'rider' ? 1 : 3,
       } = u;
       count(columns, id + ' columns', 1, 20);
       count(rows, id + ' rows', 1, 12);

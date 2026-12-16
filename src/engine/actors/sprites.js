@@ -39,9 +39,8 @@ function paintShip(pixel, side, selected = false, icon = 'ship') {
   pixel(2, 14, 2, 1, ink);
   pixel(1, 19, 18, 1, selected ? '#ffe34c' : '#bce5db');
 }
-// Side-on miniature shared by the map and the roster. The coat follows the
-// atlas color key. Each pair of diagonal legs moves together at a trot.
-function paintRider(pixel, side, selected = false, stride = 0) {
+// The horse is shared by the mounted and transport miniatures.
+function paintHorse(pixel, side, selected, stride) {
   const ink = '#2d202b',
     coat = side ? '#c83827' : '#285aca',
     body = '#a45c35',
@@ -81,6 +80,11 @@ function paintRider(pixel, side, selected = false, stride = 0) {
   block(5, 9, 7, 4, ink);
   block(6, 10, 5, 2, coat);
   block(6, 12, 5, 1, '#f5c66c');
+  return { block, ink, coat };
+}
+
+function paintRider(pixel, side, selected = false, stride = 0) {
+  const { block, ink, coat } = paintHorse(pixel, side, selected, stride);
   block(6, 2, 5, 8, ink);
   block(7, 2, 3, 3, '#ffbd7e');
   block(6, 5, 4, 1, '#f6e7c6');
@@ -96,4 +100,33 @@ function paintRider(pixel, side, selected = false, stride = 0) {
   block(6, 1, 1, 1, '#ffcf60');
 }
 
-export { paintRider, paintShip };
+// A single wagon can stand for a whole train. The team moves independently
+// of the load, which stays level with the road.
+function paintWagon(pixel, side, selected = false, stride = 0) {
+  const { ink, coat } = paintHorse(
+    (x, y, w, h, c) => pixel(x + 16, y, w, h, c),
+    side,
+    selected,
+    stride
+  );
+  pixel(1, 18, 17, 1, selected ? '#ffe252' : '#3e302a99');
+  pixel(12, 12, 15, 1, ink);
+  pixel(26, 9, 1, 5, ink);
+  pixel(3, 3, 11, 7, ink);
+  pixel(1, 5, 15, 5, ink);
+  pixel(4, 4, 9, 5, '#fff0b9');
+  pixel(2, 6, 13, 3, '#e4bf7d');
+  for (const x of [4, 12]) pixel(x, 4, 1, 5, '#ae8348');
+  pixel(0, 9, 17, 5, ink);
+  pixel(1, 10, 15, 2, coat);
+  pixel(2, 12, 13, 1, '#df9b4e');
+  for (const x of [4, 13]) {
+    pixel(x - 2, 12, 5, 6, ink);
+    pixel(x - 3, 13, 7, 4, ink);
+    pixel(x - 2, 14, 5, 2, '#ca8743');
+    pixel(x - 1, 13, 3, 4, '#ca8743');
+    pixel(x, 14, 1, 2, ink);
+  }
+}
+
+export { paintRider, paintShip, paintWagon };

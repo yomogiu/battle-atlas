@@ -27,8 +27,9 @@ function fieldActors(W, step, battle, t = 1) {
         trim = scene.trim?.[0] === u.id;
       const parts = u.children || [{ offset: [0, 0] }];
       const vessel = isVessel(u.icon),
-        rider = u.icon === 'rider';
-      const direction = rider ? riderDirection(battle, step, u.id, t) : undefined;
+        rider = u.icon === 'rider',
+        wagon = u.icon === 'wagon';
+      const direction = rider || wagon ? riderDirection(battle, step, u.id, t) : undefined;
       if (vessel) shipCount += parts.length;
       for (let [
         sub,
@@ -39,8 +40,8 @@ function fieldActors(W, step, battle, t = 1) {
         for (let row = 0; row < u.rows; row++)
           for (let col = 0; col < u.columns; col++) {
             if (trim && sub === scene.trim[1] && col >= scene.trim[2]) continue;
-            let X = x + i + (row - (u.rows - 1) * 0.5) * (rider ? 4.5 : 2.2),
-              Z = z + j + (col - (u.columns - 1) * 0.5) * (rider ? 3 : 1.99);
+            let X = x + i + (row - (u.rows - 1) * 0.5) * (wagon ? 7 : rider ? 4.5 : 2.2),
+              Z = z + j + (col - (u.columns - 1) * 0.5) * (rider || wagon ? 3 : 1.99);
             if (scatter) {
               const [a, b] = u.pos[step];
               if (sub === scene.scatter[1]) {
@@ -67,7 +68,7 @@ function fieldActors(W, step, battle, t = 1) {
             });
           }
       }
-      if (army.flag !== 'none' && !vessel && u.icon !== 'citizen')
+      if (army.flag !== 'none' && !vessel && !wagon && u.icon !== 'citizen')
         flags.push({ x, z, h, style: army.flag, size: 0.83 });
     }
   for (const [x, z] of scene.smoke || []) clouds.push({ x, z, h: W.terrain(x, z) + 2, big: true });

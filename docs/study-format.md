@@ -108,7 +108,7 @@ The following fictional excerpt illustrates an inclusive headcount and a separat
 * `children` holds up to 18 objects with `name`, `role` and `offset` measured east and south from the parent. The subdivision follows the parent. Use another unit for independent movement. Mapped entries support one level of nesting.
 * `roster` holds up to 100 objects with `name` and `role`. This is where service rolls, named personnel and unplaced groups belong. The player makes these names searchable without adding map figures or people to a total.
 * Omit empty optional lists. Keep related names together in a single entry. A person named in a return may have been absent from a particular scene.
-* Figure styles include `guard`, `veteran`, `officer`, `prussian`, `swiss`, `citizen`, `rider`, `ship` and `boat`. A rider denotes a mounted party. A citizen carries no field flag. Ships and open boats take one figure per marker or child, so omit rows and columns or set both to 1. Side flags use blue, red, none, france, eagle, king, paris or guards. Colors and flags are visual keys.
+* Figure styles include `guard`, `veteran`, `officer`, `prussian`, `swiss`, `citizen`, `rider`, `wagon`, `ship` and `boat`. A rider denotes a mounted party. Use a wagon for baggage or supply trains. It defaults to one figure, follows the road bearing like a rider and carries no field flag. Only people belong in headcounts. A citizen also carries no field flag. Ships and open boats take one figure per marker or child, so omit rows and columns or set both to 1. Side flags use blue, red, none, france, eagle, king, paris or guards. Colors and flags are visual keys.
 
 ### Strength and fleet comparisons
 

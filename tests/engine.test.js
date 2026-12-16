@@ -240,3 +240,19 @@ test('mounted symbols retain their last direction when paused', () => {
   assert(!halted.walking);
   assert.deepEqual(halted.direction, [12, 4]);
 });
+
+test('a train follows its route as a single unflagged land marker', () => {
+  const p = draft();
+  west(p).icon = 'wagon';
+  delete west(p).children;
+  delete west(p).rows;
+  delete west(p).columns;
+  const b = compile(p);
+  const { figures, flags, shipCount } = b.actors(b.build(), 0, b, 0.35);
+  const train = figures.filter((f) => f.id === 'west');
+  assert.equal(train.length, 1);
+  assert.equal(train[0].icon, 'wagon');
+  assert.deepEqual(train[0].direction, [31, 8]);
+  assert.equal(shipCount, 0);
+  assert.equal(flags.length, 1);
+});
