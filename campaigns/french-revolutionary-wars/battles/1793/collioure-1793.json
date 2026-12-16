@@ -11,8 +11,8 @@
     "After Courten cleared the Col de Banyuls in mid-December, Delattre collected what remained of his division along the heights above the two ports. The ridge ran from the camp of La Justice around two steep basins to the headland of Béar. Only the coast road toward Argelès led back to the French army.",
     "Cuesta came up from Banyuls-sur-Mer. As his troops passed the crest, French units fell back toward three separate places of refuge. One after another these failed them."
   ],
-  "review": "Fervel dates the advance to 8 a.m. on 20 December, in agreement on the day with Chuquet. Other accounts give 21 December and some put the surrender as late as the 23rd. The replay distinguishes the evening capitulation from occupation next morning. It shows the closing of Saint-Elme without inferring the motives of its garrison.",
-  "accuracy": "Port-Vendres is east of Saint-Elme. Collioure lies below it to the northwest. The headlands and inlets are simplified, the occupied slopes enlarged and the initial distance from Banyuls shortened. Fervel distinguishes a fourth column at the pass. The markers follow Castrillo there and group the eastern approaches under Solano, Ortig and the reserve.",
+  "review": "Cuesta’s own report specifies five columns plus a reserve, the departure at 8.30 on 20 December and possession of Collioure at dawn on the 21st. Fervel gives 8 and describes fewer columns. He and Chuquet agree on the day. Later accounts put the surrender as late as the 23rd. The French and Spanish accounts of Saint-Elme differ. Its commander’s motives remain uncertain.",
+  "accuracy": "Port-Vendres is east of Saint-Elme. Collioure lies below it to the northwest. The headlands and inlets are simplified, the occupied slopes enlarged and the initial distance from Banyuls shortened. Cuesta gives only three paths for his five columns and reserve. Their spacing on the approaches is illustrative. Once across the ridge they separate again.",
   "sources": [
     [
       "J. N. Fervel · Campagnes de la Révolution française dans les Pyrénées Orientales, vol. 1 (1861)",
@@ -38,6 +38,21 @@
       "Wikipedia (fr) · Fort Saint-Elme (France)",
       "https://fr.wikipedia.org/wiki/Fort_Saint-Elme_(France)",
       "Position of Saint-Elme between the two ports."
+    ],
+    [
+      "Gazeta de Madrid · No. 4 · 14 January 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/004/A00056-00062.pdf",
+      "Pp. 56–61. Cuesta’s detailed report. Departure and composition on p. 57, pursuit and the two ports on pp. 58–60, the missing fifth command and entry of Witt on pp. 60–61."
+    ],
+    [
+      "George F. Nafziger · 793ICC · French Army of the Eastern Pyrenees, 1 September 1793",
+      "https://web.archive.org/web/20161224024052id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ICC.pdf",
+      "P. 1. The 70th Line and Ariège and Mont-Blanc battalions appear in the army in September. Their grouping at Béar comes from Fervel."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. Both Guards corps, Soria, Savoy, the Roses company and other formations in March. Compare the different battalion counts in December."
     ]
   ],
   "view": [
@@ -751,7 +766,7 @@
             "commanders": [
               "Dean"
             ],
-            "note": "The fort closed its gate to the division. Spanish troops were already inside when a French party tried to approach again.",
+            "note": "French survivors found the gate shut. Cuesta describes resistance followed by a summons and capitulation. The garrison became prisoners.",
             "at": "Fort Saint-Elme",
             "icon": "guard",
             "columns": 2,
@@ -811,7 +826,17 @@
             "location": "Northeast of Toward the Col de Banyuls",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Walloon Guards",
+                "role": "Two battalions"
+              },
+              {
+                "name": "Murcia and Tarragona",
+                "role": "One battalion each"
+              }
+            ]
           },
           {
             "id": "so",
@@ -821,7 +846,7 @@
             "commanders": [
               "Francisco Solano"
             ],
-            "note": "Solano continued to Fort Saint-Elme after the line broke.",
+            "note": "After securing the ridge, Solano went up to Saint-Elme. Cuesta explicitly says Witt was already inside. Solano assumed command there.",
             "at": [
               18,
               44
@@ -829,17 +854,27 @@
             "location": "South of Cosprons",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Soria",
+                "role": "Two battalions in the centre"
+              },
+              {
+                "name": "Vallespir volunteers",
+                "role": "With Soria"
+              }
+            ]
           },
           {
             "id": "ot",
             "name": "Coastal column",
-            "short": "Ortig",
+            "short": "Rozas",
             "kind": "Spanish right",
             "commanders": [
-              "Ortig"
+              "Ignacio Ortiz de Rozas"
             ],
-            "note": "Ortig reached the heights overlooking Port-Vendres and called for its surrender.",
+            "note": "Named Rozas by Cuesta. The right came down into the port and continued towards Collioure before Cuesta called the troops back.",
             "at": [
               36,
               52
@@ -847,14 +882,28 @@
             "location": "North of Banyuls-sur-Mer",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Spanish Guards",
+                "role": "One battalion and chasseurs"
+              },
+              {
+                "name": "Savoy",
+                "role": "One battalion"
+              },
+              {
+                "name": "Roses company",
+                "role": "Attached to the right"
+              }
+            ]
           },
           {
             "id": "re",
             "name": "Spanish reserve",
-            "short": "Reserve",
-            "kind": "Toward the seaward end",
-            "note": "The reserve joined the contest on the side of the Paulilles inlets.",
+            "short": "Witt",
+            "kind": "Reserve with Cuesta",
+            "note": "Cuesta took the reserve towards the last resistance on the ridge. He then sent it against Saint-Elme where Witt preceded Solano.",
             "at": [
               24,
               57
@@ -862,7 +911,20 @@
             "location": "West of Banyuls-sur-Mer",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Carlos de Witt"
+            ],
+            "roster": [
+              {
+                "name": "España",
+                "role": "One battalion"
+              },
+              {
+                "name": "Six grenadier companies",
+                "role": "Príncipe, Savoy, Córdoba, Valencia, Burgos and Extremadura"
+              }
+            ]
           },
           {
             "id": "fl",
@@ -886,16 +948,722 @@
             "icon": "swiss",
             "columns": 4,
             "rows": 2
+          },
+          {
+            "id": "ez",
+            "name": "Column between Solano and the sea",
+            "short": "Ezpeleta",
+            "kind": "Change of command",
+            "at": [
+              6,
+              52
+            ],
+            "location": "Southwest of Cosprons",
+            "columns": 3,
+            "rows": 2,
+            "icon": "swiss",
+            "commanders": [
+              "Juan Bautista de Castro",
+              "Antonio Ezpeleta"
+            ],
+            "note": "Castro, colonel of Granada, was wounded near a forward post. Ezpeleta succeeded him. Cuesta names both later in the report. The printed opening list omits their column, so its battalions are uncertain."
+          },
+          {
+            "id": "fm",
+            "name": "Column towards the shore works",
+            "short": "Fleming",
+            "kind": "Seaward approach",
+            "at": [
+              28,
+              47
+            ],
+            "location": "Southwest of Paulilles",
+            "columns": 3,
+            "rows": 2,
+            "icon": "swiss",
+            "commanders": [
+              "José de Fleming"
+            ],
+            "note": "The report gives Fleming a route around the Vigía height and down to the quay. The printed list is unclear about the Valencia battalion between Solano and Fleming.",
+            "roster": [
+              {
+                "name": "Olivença",
+                "role": "One battalion"
+              },
+              {
+                "name": "2nd Barcelona",
+                "role": "One battalion"
+              },
+              {
+                "name": "Valencia",
+                "role": "Also listed on this side of the centre, attachment uncertain"
+              }
+            ]
+          },
+          {
+            "id": "eg",
+            "name": "Mounted parties in the valley",
+            "short": "Eguía",
+            "kind": "Following the columns",
+            "at": [
+              7,
+              62
+            ],
+            "location": "South of Cosprons",
+            "icon": "rider",
+            "commanders": [
+              "Fermín de Eguía"
+            ],
+            "note": "Only where the ground allowed did the mounted troops follow. Small parties descended into the valley and took charge of the port as the infantry continued towards Collioure.",
+            "roster": [
+              {
+                "name": "Royal Carabiniers",
+                "role": "One party in the pursuit"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "Cuesta describes five columns on three tracks. The printed opening list skips a command. Pages 60–61 identify the wounded Castro and Ezpeleta who replaced him. The precise attachment of Valencia is less clear. The French September and Spanish March lists confirm some parent corps, months before the coastal action.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Coast division of the Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Pierre François Delattre",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish coastal force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio García de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "va": {
+          "name": "Advanced battalions",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "ri": {
+          "name": "Levies at the pass",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ce": {
+          "name": "Line on the inner ridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "le": {
+          "name": "Battalions of the Béar ridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Ariège",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Mont-Blanc",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "70th Line",
+              "role": "Regular battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Claude Dominique Côme Fabre",
+              "role": "Representative killed during the defeat",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "de": {
+          "name": "Party with Delattre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Pierre François Delattre",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "or": {
+          "name": "Post on the western spur",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maraudel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "st": {
+          "name": "Garrison of Saint-Elme",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dean",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "co": {
+          "name": "Defenders of Collioure",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Manneville",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Vincent Comes",
+              "role": "Mayor of Collioure",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "François Py",
+              "role": "Member of the municipal party",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Column at the pass",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marquis of Castrillo",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Walloon Guards",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Murcia and Tarragona",
+              "role": "One battalion each",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "so": {
+          "name": "Central column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Solano",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Soria",
+              "role": "Two battalions in the centre",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Vallespir volunteers",
+              "role": "With Soria",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "ot": {
+          "name": "Coastal column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ignacio Ortiz de Rozas",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "One battalion and chasseurs",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Savoy",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Roses company",
+              "role": "Attached to the right",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "re": {
+          "name": "Spanish reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Carlos de Witt",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "España",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Six grenadier companies",
+              "role": "Príncipe, Savoy, Córdoba, Valencia, Burgos and Extremadura",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "fl": {
+          "name": "Small supporting flotilla",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "in": {
+          "name": "Party entering the town",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "ez": {
+          "name": "Column between Solano and the sea",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Bautista de Castro",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Antonio Ezpeleta",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "fm": {
+          "name": "Column towards the shore works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José de Fleming",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Olivença",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "2nd Barcelona",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Valencia",
+              "role": "Also listed on this side of the centre, attachment uncertain",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "eg": {
+          "name": "Mounted parties in the valley",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Fermín de Eguía",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Royal Carabiniers",
+              "role": "One party in the pursuit",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
-      "time": "08:00",
+      "time": "08:30",
       "title": "The advance bends toward the sea",
-      "why": "Cuesta appears above Banyuls. The forward battalion nearest the pass is driven onto the other two. Delattre sends help toward Béar, where the fighting seems heaviest.",
+      "why": "Five columns and a reserve leave by three tracks. Castro falls wounded. Ezpeleta takes over and the post facing Fleming withdraws. Delattre sends help toward Béar.",
       "cues": [
         [
           0.0,
@@ -910,10 +1678,11 @@
       ],
       "watch": {
         "va": "Fall back toward the cape",
-        "de": "Hurry to the left",
         "ot": "Advance from Banyuls",
         "ca": "Approach the pass",
-        "so": "Come up from Cosprons"
+        "so": "Come up from Cosprons",
+        "ez": "Ezpeleta succeeds Castro",
+        "fm": "Move up beside the inlets"
       },
       "paths": {
         "va": [
@@ -971,6 +1740,18 @@
         "fl": [
           63,
           23
+        ],
+        "ez": [
+          6,
+          31
+        ],
+        "fm": [
+          27,
+          27
+        ],
+        "eg": [
+          3,
+          46
         ]
       },
       "locations": {
@@ -980,7 +1761,10 @@
         "ot": "Northwest of Paulilles",
         "de": "North of Perdiguer",
         "re": "Near Cosprons",
-        "fl": "South of Cap Béar"
+        "fl": "South of Cap Béar",
+        "ez": "West of Cosprons",
+        "fm": "West of Paulilles",
+        "eg": "Southwest of Cosprons"
       }
     },
     {
@@ -1036,8 +1820,20 @@
           4
         ],
         "re": [
-          33,
-          22
+          26,
+          25
+        ],
+        "ez": [
+          21,
+          19
+        ],
+        "fm": [
+          39,
+          14
+        ],
+        "eg": [
+          7,
+          32
         ]
       },
       "locations": {
@@ -1048,7 +1844,10 @@
         "ot": "Near Perdiguer",
         "va": "Near Béar ridge",
         "de": "West of Eastern basin",
-        "re": "Northwest of Paulilles"
+        "re": "West of Paulilles",
+        "ez": "Southwest of Perdiguer",
+        "fm": "South of Béar ridge",
+        "eg": "West of Cosprons"
       },
       "smoke": [
         [
@@ -1064,7 +1863,7 @@
     {
       "time": "Later",
       "title": "The position on Béar collapses",
-      "why": "The reserve joins the fight. An explosion at the coastal work ends the stand there. The division streams down toward the port and Saint-Elme. Delattre’s men find the fort closed.",
+      "why": "Cuesta brings up Witt’s reserve to support the seaward attack. An explosion ends resistance on the headland. The French stream down to Port-Vendres and Saint-Elme, where Delattre’s men find the gates closed.",
       "cues": [
         [
           0.0,
@@ -1079,11 +1878,12 @@
       ],
       "watch": {
         "le": "Come down to Port-Vendres",
-        "re": "Move up to Béar",
+        "re": "Come up behind the right",
         "va": "Seek refuge at the port",
         "ri": "Turn west below the fort",
         "st": "Keep the gates closed",
-        "de": "Retire to Collioure"
+        "de": "Retire to Collioure",
+        "fm": "Round the height"
       },
       "paths": {
         "le": [
@@ -1106,18 +1906,18 @@
         "re": [
           [
             0,
-            33,
-            22
+            26,
+            25
           ],
           [
-            0.49,
-            37,
-            15
+            0.53,
+            31,
+            16
           ],
           [
-            0.99,
-            44,
-            7
+            0.98,
+            24,
+            6
           ]
         ],
         "va": [
@@ -1206,18 +2006,33 @@
         "fl": [
           78,
           6
+        ],
+        "ez": [
+          16,
+          11
+        ],
+        "fm": [
+          40,
+          5
+        ],
+        "eg": [
+          20,
+          22
         ]
       },
       "locations": {
         "le": "Near Port-Vendres",
-        "re": "Near Béar ridge",
+        "re": "Below Perdiguer",
         "va": "Southwest of Port-Vendres",
         "ce": "East of Faubourg",
         "ri": "South of Faubourg",
         "de": "Near Faubourg",
         "so": "Northwest of Puig Lagrange",
         "ot": "Near Perdiguer",
-        "fl": "East of Cap Béar"
+        "fl": "East of Cap Béar",
+        "ez": "South of the basin",
+        "fm": "Béar ridge",
+        "eg": "South of Perdiguer"
       },
       "smoke": [
         [
@@ -1229,7 +2044,7 @@
     {
       "time": "Afternoon",
       "title": "Two places lost",
-      "why": "Ortig takes Port-Vendres. Fabre dies in the fighting. Solano receives Saint-Elme. Men rallied in the suburb of Collioure start back up the slope and are driven down again by fire from the fort.",
+      "why": "Rozas and Ezpeleta descend to Port-Vendres. Fleming reaches the quay. Fabre dies in the fighting. Witt’s men enter Saint-Elme. The French who start back up the slope from Collioure are driven down again.",
       "cues": [
         [
           0.0,
@@ -1243,11 +2058,11 @@
         ]
       ],
       "watch": {
-        "ot": "Enter the port",
-        "so": "Take over the fort",
-        "ri": "Turn back from the climb",
-        "de": "Rally the remains of the division",
-        "co": "Keep a party in the town"
+        "ot": "Reach the harbour",
+        "fm": "Approach the quay",
+        "re": "Take possession of Saint-Elme",
+        "so": "Secure the high ground",
+        "ri": "Give up the climb"
       },
       "exit": [
         "le",
@@ -1260,8 +2075,8 @@
           -1
         ],
         "so": [
-          2,
-          -3
+          4,
+          5
         ],
         "ce": [
           -24,
@@ -1270,6 +2085,14 @@
         "de": [
           -29,
           -16
+        ],
+        "ez": [
+          13,
+          2
+        ],
+        "eg": [
+          21,
+          7
         ]
       },
       "paths": {
@@ -1289,14 +2112,52 @@
             -18,
             -3
           ]
+        ],
+        "fm": [
+          [
+            0,
+            40,
+            5
+          ],
+          [
+            0.5,
+            27,
+            7
+          ],
+          [
+            0.98,
+            23,
+            -1
+          ]
+        ],
+        "re": [
+          [
+            0,
+            24,
+            6
+          ],
+          [
+            0.41,
+            13,
+            5
+          ],
+          [
+            0.98,
+            2,
+            -3
+          ]
         ]
       },
       "locations": {
         "ot": "Near Port-Vendres",
-        "so": "Fort Saint-Elme",
+        "so": "South of Saint-Elme",
         "ri": "Near Western basin",
         "ce": "North of Western basin",
-        "de": "Near Camp of La Justice"
+        "de": "Near Camp of La Justice",
+        "ez": "West of Port-Vendres",
+        "fm": "Near the quay",
+        "eg": "In the port valley",
+        "re": "Fort Saint-Elme"
       },
       "smoke": [
         [
@@ -1304,6 +2165,130 @@
           -2
         ]
       ]
+    },
+    {
+      "time": "Dusk",
+      "title": "The columns reach the suburb",
+      "why": "As Eguía’s parties take charge of the port, three infantry columns reach the suburb of Collioure. Cuesta calls them back to shelter below Saint-Elme. Solano joins Witt at the fort and takes command.",
+      "cues": [
+        [
+          0.0,
+          "The right passes through the port.",
+          "Port-Vendres"
+        ],
+        [
+          0.44,
+          "The columns draw back from the suburb.",
+          "Faubourg"
+        ],
+        [
+          0.8,
+          "Solano takes command at the fort.",
+          "Fort Saint-Elme"
+        ]
+      ],
+      "watch": {
+        "ot": "Reach the suburb and return",
+        "ez": "Cover the withdrawal",
+        "fm": "Follow the coast road",
+        "eg": "Hold the port",
+        "so": "Join Witt"
+      },
+      "move": {
+        "eg": [
+          19,
+          -2
+        ],
+        "so": [
+          2,
+          -3
+        ],
+        "re": [
+          -4,
+          -7
+        ]
+      },
+      "paths": {
+        "ot": [
+          [
+            0,
+            19,
+            -1
+          ],
+          [
+            0.36,
+            8,
+            -8
+          ],
+          [
+            0.63,
+            -8,
+            -7
+          ],
+          [
+            0.98,
+            7,
+            -9
+          ]
+        ],
+        "fm": [
+          [
+            0,
+            23,
+            -1
+          ],
+          [
+            0.25,
+            13,
+            -3
+          ],
+          [
+            0.49,
+            7,
+            -9
+          ],
+          [
+            0.69,
+            -6,
+            -9
+          ],
+          [
+            0.98,
+            12,
+            -5
+          ]
+        ],
+        "ez": [
+          [
+            0,
+            13,
+            2
+          ],
+          [
+            0.5,
+            -2,
+            -3
+          ],
+          [
+            0.75,
+            -9,
+            -5
+          ],
+          [
+            0.97,
+            -2,
+            2
+          ]
+        ]
+      },
+      "locations": {
+        "eg": "Port-Vendres",
+        "so": "Fort Saint-Elme",
+        "re": "Below Saint-Elme",
+        "ot": "Coast road",
+        "fm": "Coast road",
+        "ez": "West of Saint-Elme"
+      }
     },
     {
       "time": "Night",
@@ -1376,13 +2361,15 @@
         "or": "Leave before daybreak",
         "in": "Enter Collioure",
         "so": "Retain the fort",
-        "ot": "Hold the harbour"
+        "eg": "Hold the harbour"
       },
       "exit": [
         "co",
         "de",
         "ce",
-        "ri"
+        "ri",
+        "ez",
+        "re"
       ],
       "paths": {
         "or": [
@@ -1428,6 +2415,7 @@
   ],
   "related": [
     "villelongue",
+    "villelongue-iturrigaray",
     "montella",
     "collioure"
   ]

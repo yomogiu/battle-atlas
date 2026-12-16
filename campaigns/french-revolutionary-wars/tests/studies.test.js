@@ -1116,6 +1116,25 @@ test('the Le Vernet columns advance abreast and Adorno leaves before the afterno
   assert.deepEqual(b.pack.orderOfBattle.sides[1].commanders, ['Juan de Courten']);
 });
 
+test('the Villelongue accounts share a field and differ over the withdrawal', () => {
+  const a = studies.get('villelongue');
+  const b = studies.get('villelongue-iturrigaray');
+  assert.deepEqual(a.pack.terrain, b.pack.terrain);
+  assert.deepEqual(a.pack.places, b.pack.places);
+  assert(unit(a, 'sa').pos.at(-1)[1] < a.pack.places['Brouilla ford'][1]);
+  assert(unit(b, 'go').pos.at(-1)[0] > b.pack.places['St Genis'][0]);
+  assert(distance(unit(b, 'bk').pos[2], b.pack.places['Lower hill']) < 3);
+});
+
+test('Witt precedes Solano at Saint-Elme and Eguía retains the harbour', () => {
+  const b = studies.get('collioure-1793');
+  const fort = b.pack.places['Fort Saint-Elme'];
+  assert.deepEqual(unit(b, 're').pos[3], fort);
+  assert(distance(unit(b, 'so').pos[3], fort) > 5);
+  assert.deepEqual(unit(b, 'so').pos[4], fort);
+  assert.deepEqual(unit(b, 'eg').pos[4], b.pack.places['Port-Vendres']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

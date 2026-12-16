@@ -11,7 +11,7 @@
     "The French camp formed an elbow at Villelongue. One arm ran east across the lower slopes of the Albères. The other reached down to the ford of Brouilla on the Tech. The two armies set out to surprise each other on the night of 6 December.",
     "Courten arrived first. Twelve nights later, while Doppet prepared to withdraw toward Perpignan, d’Aoust brought a small force back across the swollen Tech."
   ],
-  "review": "Thoumas credits Lannes with taking the main work. Phipps contrasts Fervel’s account, which distinguishes the capture of the upper outposts from the success of Guieu and Banel at the main camp. That distinction is used here. The reported number killed after surrender is especially uncertain.",
+  "review": "For 7 December the direction of each column follows Fervel and its composition comes from Courten. Fervel and Chuquet date the French return to the 19th. Iturrigaray reports a closely matching action on the 21st. This replay follows Fervel, who gives Lannes the upper outposts and Guieu and Banel the main camp. Phipps discusses the attribution to Lannes. The reported number killed after surrender is particularly uncertain.",
   "accuracy": "The same field shows both actions. The summit post at the southern edge represents a much longer mountain journey. The ravines and the crossing tracks of the two forces on the first night are approximate. The ford also stands for the later passage on animals, for which Fervel does not give an exact point.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.49595,2.82763,42.60405,2.97437,urn:ogc:def:crs:EPSG::4326",
       "Tech at the crossing south of Brouilla."
+    ],
+    [
+      "Gazeta de Madrid · No. 104 · 27 December 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/104/A01373-01379.pdf",
+      "Pp. 1373–76. Courten’s letter places Navarro on his right, Cuesta in the centre and Narciso and Cornel on the left. March times, assignments, cavalry on the plain and Colins with the reserve."
+    ],
+    [
+      "Gazeta de Madrid · No. 3 · 10 January 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/003/A00038-00047.pdf",
+      "Pp. 39–43. Compare the date and the Oporto, Guadalajara and Sevilla battalions in Iturrigaray’s account of a subsequent French attack. His chronology differs from Fervel’s."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. March list includes the two Guards corps, Burgos and Savoy. The later Portuguese contingent is outside this return."
     ]
   ],
   "view": [
@@ -571,7 +586,7 @@
         "commanders": [
           "Antonio Ricardos"
         ],
-        "commandNote": "Juan de Courten led the four columns on 7 December. A largely Portuguese force subsequently held the old French camp.",
+        "commandNote": "Courten directed four columns on 7 December with António de Noronha beside him. The camp later had a mixed garrison.",
         "units": [
           {
             "id": "mp",
@@ -591,9 +606,9 @@
           {
             "id": "ro",
             "name": "Column on the Albères",
-            "short": "Laroque",
+            "short": "Navarro",
             "kind": "First column",
-            "note": "The southernmost body crossed the slopes toward Laroque.",
+            "note": "Courten gives Navarro the long detour on the right. The descent towards Laroque follows the southernmost column in Fervel.",
             "at": [
               -24,
               31
@@ -601,12 +616,29 @@
             "location": "Southeast of Montesquieu heights",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Eugenio Navarro"
+            ],
+            "roster": [
+              {
+                "name": "Spanish Guards",
+                "role": "One battalion"
+              },
+              {
+                "name": "España and Córdoba",
+                "role": "Grenadier companies"
+              },
+              {
+                "name": "Murcia",
+                "role": "First grenadier company and a hundred men"
+              }
+            ]
           },
           {
             "id": "up",
             "name": "Column against the upper works",
-            "short": "Heights",
+            "short": "Cuesta",
             "kind": "Second column",
             "note": "The second column went for the high ground overlooking Villelongue.",
             "at": [
@@ -616,12 +648,29 @@
             "location": "Near Montesquieu heights",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Gregorio de la Cuesta"
+            ],
+            "roster": [
+              {
+                "name": "Castile",
+                "role": "Provincial grenadier battalion"
+              },
+              {
+                "name": "Murcia",
+                "role": "Second grenadier company and chasseurs"
+              },
+              {
+                "name": "Portuguese detachment",
+                "role": "Two hundred men"
+              }
+            ]
           },
           {
             "id": "vi",
             "name": "Village column",
-            "short": "Village",
+            "short": "Narciso",
             "kind": "Third column",
             "note": "The third came in against Villelongue itself.",
             "at": [
@@ -631,12 +680,29 @@
             "location": "Northwest of Montesquieu",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "José Narciso"
+            ],
+            "roster": [
+              {
+                "name": "Oporto",
+                "role": "Portuguese battalion under its colonel"
+              },
+              {
+                "name": "Príncipe",
+                "role": "One battalion"
+              },
+              {
+                "name": "España",
+                "role": "A hundred men"
+              }
+            ]
           },
           {
             "id": "lo",
             "name": "Column on the plain",
-            "short": "Lower hill",
+            "short": "Cornel",
             "kind": "Fourth column",
             "note": "The fourth struck the grenadier battalion at the lower end of the line.",
             "at": [
@@ -646,30 +712,53 @@
             "location": "Northwest of Montesquieu heights",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Antonio Cornel"
+            ],
+            "roster": [
+              {
+                "name": "Walloon Guards",
+                "role": "Two battalions"
+              },
+              {
+                "name": "Olivença",
+                "role": "One Portuguese battalion"
+              },
+              {
+                "name": "Burgos",
+                "role": "Grenadier company"
+              }
+            ]
           },
           {
             "id": "ho",
             "name": "Spanish cavalry",
             "short": "Horse",
             "kind": "On the plain",
-            "note": "The mounted troops reached the open ground but failed to close the ford. A second appearance represents the belated relief on 19 December.",
+            "note": "Iturrigaray commanded the horse on 7 December and sent a hundred men round the hill. They failed to close the ford. Later the same symbol represents the belated arrival of horsemen in the French narrative.",
             "at": [
               -52,
               5
             ],
             "location": "Northwest of Montesquieu heights",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "José de Iturrigaray",
+                "role": "Directed the cavalry on 7 December"
+              }
+            ]
           },
           {
             "id": "re",
             "name": "Reserve near Montesquieu",
-            "short": "Courten",
-            "kind": "Spanish reserve",
+            "short": "Colins",
+            "kind": "Spanish and Portuguese reserve",
             "commanders": [
-              "Juan de Courten"
+              "Landelino Colins"
             ],
-            "note": "Courten kept a reserve in front of Montesquieu.",
+            "note": "Courten watched the attack from the centre. Colins held the two reserve battalions behind it and later took charge of the captured line.",
             "at": [
               -41,
               23
@@ -677,7 +766,17 @@
             "location": "West of Montesquieu heights",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Savoy",
+                "role": "One battalion"
+              },
+              {
+                "name": "Freire",
+                "role": "One Portuguese battalion"
+              }
+            ]
           },
           {
             "id": "po",
@@ -701,7 +800,650 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "Courten identifies all four columns and gives Colins the mixed reserve. The March return confirms several Spanish parent corps. For the French return the division of credit between Lannes and Guieu remains contested. Iturrigaray describes Champagne and an attack through the open side of the work two days later in his chronology.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Amédée Doppet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army of Catalonia and Portuguese auxiliaries",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ricardos",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "mi": {
+          "name": "Detachment to the crest",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernède",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Joseph Cassanyes",
+              "role": "Representative who encouraged the return to the crest and guided the retreat",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ra": {
+          "name": "Column toward Montesquieu",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Raymond",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "gr": {
+          "name": "Grenadiers on the lower hill",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ca": {
+          "name": "Remainder of the division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Pierre François Delattre",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "la": {
+          "name": "Upper column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Laterrade",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "ln": {
+          "name": "Advance guard of Laterrade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Lannes",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "name": "Column at the lower camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Eustache Charles d’Aoust",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Grenadiers of Champagne",
+              "role": "Led the attack on the lower hill",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "gb": {
+          "name": "Detachment around the camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Joseph Guieu",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pierre Banel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mp": {
+          "name": "Portuguese on the summit",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ro": {
+          "name": "Column on the Albères",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Eugenio Navarro",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "España and Córdoba",
+              "role": "Grenadier companies",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Murcia",
+              "role": "First grenadier company and a hundred men",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "up": {
+          "name": "Column against the upper works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio de la Cuesta",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Castile",
+              "role": "Provincial grenadier battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Murcia",
+              "role": "Second grenadier company and chasseurs",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Portuguese detachment",
+              "role": "Two hundred men",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Village column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Narciso",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Oporto",
+              "role": "Portuguese battalion under its colonel",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Príncipe",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "España",
+              "role": "A hundred men",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "lo": {
+          "name": "Column on the plain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Cornel",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Walloon Guards",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Olivença",
+              "role": "One Portuguese battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Burgos",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "ho": {
+          "name": "Spanish cavalry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "José de Iturrigaray",
+              "role": "Directed the cavalry on 7 December",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "re": {
+          "name": "Reserve near Montesquieu",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Landelino Colins",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Savoy",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Freire",
+              "role": "One Portuguese battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "po": {
+          "name": "Garrison of the former French camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "sp": {
+          "name": "Garrison above the camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -728,9 +1470,9 @@
       }
     },
     {
-      "time": "Night",
+      "time": "04:00",
       "title": "Two advances in the dark",
-      "why": "Raymond sets out for Montesquieu. Courten’s four columns move the other way. Men pass through the broken ground in darkness without discovering the scale of the opposite movement.",
+      "why": "As Raymond searches for the way to Montesquieu, Courten’s four columns leave at four. Navarro takes the long route across the hillside. Neither army sees the full extent of the other’s movement.",
       "cues": [
         [
           0.0,
@@ -818,9 +1560,9 @@
       "mist": 0.26
     },
     {
-      "time": "7 Dec",
+      "time": "05:45",
       "title": "Courten arrives first",
-      "why": "At about six the Spanish take the upper works, Villelongue and Laroque almost at once. The grenadiers hold briefly on the lower hill. Raymond sees the road toward Collioure closing behind him.",
+      "why": "At a quarter to six Cornel’s men go in first. The other columns reach the camp from the village side and the heights. Raymond sees the road to Collioure closing behind him.",
       "cues": [
         [
           0.0,
@@ -928,7 +1670,8 @@
         "ra": "Follow toward Brouilla",
         "ca": "Escape past the horse",
         "ho": "Stop short of the ford",
-        "mi": "Withdraw along the mountains"
+        "mi": "Withdraw along the mountains",
+        "re": "Colins occupies the captured line"
       },
       "paths": {
         "gr": [
@@ -1044,6 +1787,10 @@
         "ho": [
           -8,
           -19
+        ],
+        "re": [
+          -1,
+          7
         ]
       },
       "locations": {
@@ -1051,7 +1798,8 @@
         "ra": "North of Brouilla",
         "ca": "East of Brouilla",
         "ho": "Southwest of Brouilla ford",
-        "mi": "East of Laroque"
+        "mi": "East of Laroque",
+        "re": "Camp above the lower hill"
       }
     },
     {
@@ -1504,6 +2252,7 @@
   "related": [
     "first-boulou",
     "collioure-1793",
+    "villelongue-iturrigaray",
     "le-boulou"
   ]
 }
