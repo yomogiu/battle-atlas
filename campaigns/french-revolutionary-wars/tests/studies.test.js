@@ -1455,6 +1455,33 @@ test('the Landrecies infantry subtotal excludes the sortie and mounted troops', 
   assert.equal(b.pack.orderOfBattle.verification.nafziger.coverage, 'direct');
 });
 
+test('York arrives at Grand Blocus after Bernadotte has come back from the left', () => {
+  const b = studies.get('grand-blocus');
+  assert.ok(unit(b, 'be').pos[1][0] < unit(b, 'go').pos[1][0]);
+  assert.deepEqual(unit(b, 'be').pos[2], [5, 20]);
+  assert.equal(unit(b, 'yo').pos[2], null);
+  assert.deepEqual(unit(b, 'go').pos[3], b.pack.places['Camp of Guise']);
+  assert.ok(unit(b, 'yo').pos[3]);
+});
+
+test('the battalions suggested for Beaurepaire are distinct from the Petit-Fayt guard', () => {
+  const b = studies.get('prisches');
+  assert.deepEqual(unit(b, 'br').roster.map(x => x.name), ['1st Chasseurs of Hainaut', '1st Orne']);
+  assert.deepEqual(unit(b, 'so').roster.map(x => x.name), ['2nd Meurthe', '3rd Eure']);
+  assert.deepEqual(unit(b, 'pa').pos.at(-1), b.pack.places.Cartignies);
+});
+
+test('the Nouvion columns return on separate roads after their bivouac above Barzy', () => {
+  const b = studies.get('nouvion');
+  assert.deepEqual(unit(b, 'du').pos[3], b.pack.places['Ridge above Barzy']);
+  assert.equal(unit(b, 'bd').pos[3], null);
+  assert.ok(unit(b, 'bd').pos[4]);
+  assert.deepEqual(unit(b, 'dv').pos[5], b.pack.places['Main forest road']);
+  assert.deepEqual(unit(b, 'du').pos[5], b.pack.places['Le Garmouzet']);
+  assert.deepEqual(unit(b, 'dv').pos.at(-1), b.pack.places['La Capelle']);
+  assert.deepEqual(unit(b, 'du').pos.at(-1), b.pack.places.Fontenelle);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
