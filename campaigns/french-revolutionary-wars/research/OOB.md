@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 334 studies contain 16,141 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 339 studies contain 16,320 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 181 | 20 | 148 | 13 |
+| [1794](oob/1794.md) | 186 | 21 | 152 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 334 | 50 | 246 | 38 |
+| **Total** | 339 | 51 | 250 | 38 |
 
 ## 1792
 
@@ -325,7 +325,12 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 - [Lambusart · Pont-à-Migneloux](oob/1794.md#pont-migneloux) · 16 June 1794
 - [Lambusart · Kléber at Trazegnies](oob/1794.md#trazegnies) · 16 June 1794
 - [Trazegnies · The flag of the 2nd Vienne](oob/1794.md#vienne) · 16 June 1794
+- [Orange leaves Chapelle for Rouveroy](oob/1794.md#orange-june) · 17–18 June 1794
+- [Fifth passage of the Sambre](oob/1794.md#sambre-fifth) · 17–18 June 1794
 - [The garrison leaves Ypres](oob/1794.md#ypres-gates) · 17–19 June 1794
+- [First action at Chapelle-Herlaimont](oob/1794.md#chapelle-herlaimont) · 20 June 1794
+- [Championnet at Quatre-Bras](oob/1794.md#quatre-bras-1794) · 21 June 1794
+- [Second action at Chapelle-Herlaimont](oob/1794.md#chapelle-second) · 22 June 1794
 - [The camp on Argintzu](oob/1794.md#argintzu) · 10 July 1794
 - [The descent into the Baztan valley](oob/1794.md#baztan) · 24 July – 3 August 1794
 - [Delaborde’s advance on Bera](oob/1794.md#bera) · 24–28 July 1794

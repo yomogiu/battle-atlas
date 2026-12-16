@@ -2548,6 +2548,31 @@ test('the Châtelet bridge goes after Lefebvre and the remaining divisions use t
   for (const id of ['du', 'mu']) assert.ok(unit(b, id).pos[5][0] < -36 && unit(b, id).pos[6][0] > -36);
 });
 
+test('the fifth passage restores the French arc and sends Orange back to Rouveroy', () => {
+  const b = studies.get('sambre-fifth');
+  assert.deepEqual(unit(b, 'le').pos[3], b.pack.places.Souvret);
+  for (const [id, key] of [['sp', 'Quatre-Bras'], ['fa', 'Fleurus'], ['fg', 'Wanfercée']])
+    assert.deepEqual(unit(b, id).pos.at(-1), b.pack.places[key]);
+  const a = studies.get('orange-june');
+  assert.deepEqual(unit(a, 'or').pos[0], a.pack.places.Chapelle);
+  assert.deepEqual(unit(a, 'or').pos.at(-1), a.pack.places['Rouveroy camp']);
+  assert.deepEqual(unit(a, 'sp').pos.at(-1), a.pack.places['Quatre-Bras']);
+});
+
+test('the covering army makes two trips to Chapelle either side of the Genappe pursuit', () => {
+  const first = studies.get('chapelle-herlaimont');
+  assert.deepEqual(unit(first, 'ml').pos[0], first.pack.places.Morlanwelz);
+  assert.deepEqual(unit(first, 'sp').pos.at(-1), first.pack.places.Chapelle);
+  const q = studies.get('quatre-bras-1794');
+  assert.deepEqual(unit(q, 'ch').pos[2], q.pack.places['Quatre-Bras']);
+  assert.deepEqual(unit(q, 'ch').pos.at(-1), q.pack.places.Heppignies);
+  assert.ok(unit(q, 'db').pos.at(-1)[1] < -70);
+  const second = studies.get('chapelle-second');
+  for (const id of ['gr', 'sm', 'sg']) assert.ok(unit(second, id).pos[2]);
+  assert.deepEqual(unit(second, 'be').pos[1], second.pack.places['Gouy heights']);
+  assert.deepEqual(unit(second, 'po').pos.at(-1), second.pack.places['Piéton village']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

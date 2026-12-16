@@ -571,6 +571,20 @@ The 12th Fédérés on the heights and 2nd Nord at Auvelais are absent from 794F
 
 [The return over the Sambre](battles/1794/charleroi-retreat.json) follows [the reports of Championnet and Duhesme](https://archive.org/details/lesoprationsmil00histgoog/page/n321/mode/2up). The crossing at Châtelet disappears once Lefebvre is through. Championnet joins Hatry at La Tombe by way of Marchienne and the Eau d’Heure. Morlot stays at Montigny. Muller and Duhesme approach the Monceau pontoon separately. At Maubeuge [Favereau also reported a sortie](https://archive.org/details/lesoprationsmil00histgoog/page/n578/mode/2up) by about 600 of the garrison and camp towards Petit-Luxembourg. That detached action lay outside the field shown here.
 
+### Fifth crossing and the covering army, 17–22 June 1794
+
+[Reassembly and the fifth passage](battles/1794/sambre-fifth.json) follow the [orders of 17–18 June and Jourdan’s report on the 19th](https://archive.org/details/lesoprationsmil00histgoog/page/n585/mode/2up). The final stations and the two paths out of Monceau are the strongest evidence here. The roads to individual bridges are a reconstruction. Read the names Duhesme and Montaigu on this map in light of Kléber’s order addressed to both from Leernes. The earlier name Muller survives in the written order for Chapelle.
+
+[Orange leaves Chapelle](battles/1794/orange-june.json) follows [the change in his correspondence with Coburg](https://archive.org/details/lesoprationsmil00histgoog/page/n330/mode/2up). He had expected to send four battalions to Tournai. The reported occupation of Anderlues and Gosselies on the morning of 18 June convinced him that the threat was towards Mons. By evening he was at Rouveroy and could spare nothing for Ypres.
+
+| Day | Study | What changed |
+| --- | --- | --- |
+| 20 June | [First action at Chapelle-Herlaimont](battles/1794/chapelle-herlaimont.json) | The four columns advance by different roads. Spottendorf leaves and returns. Kléber keeps a shorter line with its junction at Trazegnies château. |
+| 21 June | [Quatre-Bras and Genappe](battles/1794/quatre-bras-1794.json) | Dubois brings Soland and d’Hautpoul together with Championnet. The infantry returns from Quatre-Bras while the horsemen go on to Genappe. |
+| 22 June | [Second action at Chapelle](battles/1794/chapelle-second.json) | Bernadotte marches from Courcelles by Gouy. Poncet approaches the other side. The French return to their old line that evening. |
+
+[The two orders on pp. 569–570](https://archive.org/details/lesoprationsmil00histgoog/page/n593/mode/2up) fix the new camps and the intended hour at Quatre-Bras. [Jourdan’s letter and Kléber’s order on p. 571](https://archive.org/details/lesoprationsmil00histgoog/page/n595/mode/2up) distinguish the cavalry movements towards Mons and Genappe. The printed order assigns four squadrons of the **12th Chasseurs** and three battalions of the 71st to the main column on the 22nd. A fifth squadron and fourth battalion could follow partway. The mounted commander Muller is a squadron commander. [Bernadotte’s report on pp. 572–573](https://archive.org/details/lesoprationsmil00histgoog/page/n596/mode/2up) describes one grenadier company each from the 47th and 1st Seine-et-Marne, then two from the **71st demi-brigade**. These are smaller groups within the action.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
