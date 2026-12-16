@@ -11,8 +11,8 @@
     "The direct road from Catalonia to Perpignan ran under the French fort at Bellegarde. In April 1793 the first Spanish troops appeared much farther west, at Saint-Laurent-de-Cerdans. Two days after reaching the valley of the Tech they were outside Céret.",
     "The French lined up between the town and its old bridge. The Spanish took the heights opposite them. When the line broke, men crowded toward the crossing and many tried to swim the river. Céret became the Spanish base for the advance into Roussillon."
   ],
-  "review": "The shorter French account gives 1,000 to 1,200 defenders. Another reckoning includes 800 regulars and 1,000 guards. Fervel gives about 1,500 facing 3,000 on the 20th. His account distinguishes Escoffet’s entry from the subsequent advance under La Unión. The two mountain columns which missed their objectives are omitted until they have rejoined.",
-  "accuracy": "The high southern frontier separates the two Spanish approaches. The map enlarges the space between Céret and the Pont du Diable on the Tech. The river entry marks a stretch where men attempted to swim. The exact point and the disposition of the individual French companies are unknown. Fort-les-Bains is shown separately from the troops who passed it.",
+  "review": "Fervel estimates about 1,500 Frenchmen at Céret on the 20th. The Spanish report puts them above 3,000, with under 3,000 Spaniards left after detaching troops at Saint-Laurent and Arles. Its planned three simultaneous advances became a succession of engagements.",
+  "accuracy": "The Tech bends around Arles. The Spanish report distinguishes a new bridge from a ford on another side of the town. Their exact sites and Gautier’s crossing are inferred. The Pont du Diable and Céret are enlarged. The river entry east of that bridge marks a stretch where men tried to swim.",
   "sources": [
     [
       "J. N. Fervel · Campagnes de la Révolution française dans les Pyrénées Orientales, vol. 1 (1861)",
@@ -43,6 +43,26 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.34389,2.55148,42.56011,2.84452,urn:ogc:def:crs:EPSG::4326",
       "Direction of the Tech through Arles, Les Bains and Céret."
+    ],
+    [
+      "Gazeta de Madrid · No. 39 · 14 May 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/039/A00431-00435.pdf",
+      "Pp. 432–35. The march orders at Maçanet, Escofet and Palafox, Negrete’s vanguard and Vives at Saint-Laurent, the separate crossings at Arles, La Unión and the advance to Céret."
+    ],
+    [
+      "IGN · Géoplateforme, géocodage des points d’intérêt",
+      "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
+      "The abbey at Arles-sur-Tech, the Pont Neuf sector downstream and Fort-les-Bains. The historical bridge and ford locations are approximate."
+    ],
+    [
+      "Charles-Pierre-Lubin Griois · Mémoires, 1792–1822, vol. I, ed. Arthur Chuquet",
+      "https://archive.org/details/memoires1792182201griouoft",
+      "Pp. 36–40. Eyewitness in the column leaving Perpignan. Gers, Champagne, Sauret and the small mounted detachment. Chuquet’s note on Willot’s actual rank."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. March list for Catalonia. Spanish Guards, Tarragona, Burgos, Granada, Mallorca and Valencia. The line mentioning Catalonia itself is incomplete."
     ]
   ],
   "view": [
@@ -65,6 +85,13 @@
         -2,
         -10,
         4.5
+      ],
+      [
+        -46,
+        4,
+        -35,
+        4,
+        5
       ]
     ],
     "hills": [
@@ -141,13 +168,13 @@
     ],
     "farms": [
       [
-        -58,
+        -60,
         45,
         1
       ],
       [
-        -50,
-        14,
+        -55,
+        1,
         1
       ],
       [
@@ -261,12 +288,28 @@
           39
         ],
         [
-          -59,
-          11
+          -62,
+          15
         ],
         [
-          -46,
+          -51,
+          14
+        ],
+        [
+          -45,
+          14
+        ],
+        [
+          -41,
+          10
+        ],
+        [
+          -41,
           4
+        ],
+        [
+          -37,
+          1
         ],
         [
           -34,
@@ -314,8 +357,12 @@
           23
         ],
         [
-          -44,
-          8
+          -37,
+          16
+        ],
+        [
+          -35,
+          4
         ],
         [
           -32,
@@ -379,6 +426,25 @@
           45,
           -24
         ]
+      ],
+      [
+        2.4,
+        [
+          -35,
+          4
+        ],
+        [
+          -49,
+          4
+        ],
+        [
+          -52,
+          14
+        ],
+        [
+          -48,
+          23
+        ]
       ]
     ]
   },
@@ -388,8 +454,8 @@
       43
     ],
     "Arles-sur-Tech": [
-      -44,
-      8
+      -49,
+      4
     ],
     "Fort-les-Bains": [
       -32,
@@ -446,6 +512,14 @@
     "North bank": [
       4,
       -29
+    ],
+    "Arles bridge": [
+      -41,
+      4
+    ],
+    "Arles ford": [
+      -52,
+      14
     ]
   },
   "orderOfBattle": {
@@ -487,7 +561,7 @@
             ],
             "people": 1000,
             "estimate": true,
-            "note": "The column left Perpignan on the 19th. Willot drew up the combined force between the river and an olive grove.",
+            "note": "Willot was still a lieutenant colonel although Griois calls him general in his memoirs. The column left Perpignan on the 19th. Sauret’s battalion is shown separately during the retreat.",
             "at": [
               32,
               -35
@@ -498,12 +572,20 @@
             "rows": 2,
             "roster": [
               {
-                "name": "Line infantry",
-                "role": "About half the column from Perpignan"
+                "name": "7th Line, former Champagne",
+                "role": "One battalion under Sauret"
               },
               {
-                "name": "Volunteers",
-                "role": "The other half of the reinforcement"
+                "name": "Gers volunteers",
+                "role": "One battalion in the column"
+              },
+              {
+                "name": "10th Company, 4th Artillery",
+                "role": "Detachment with Griois"
+              },
+              {
+                "name": "Mounted gendarmes",
+                "role": "Fifteen or twenty, according to Griois"
               }
             ]
           },
@@ -544,11 +626,7 @@
               "Paul-Louis Gaultier de Kervéguen"
             ],
             "note": "La Houlière’s chief of staff withdrew from Arles, reinforced Fort-les-Bains and joined Willot.",
-            "at": [
-              -43,
-              9
-            ],
-            "location": "Near Arles-sur-Tech",
+            "at": "Arles-sur-Tech",
             "icon": "guard",
             "columns": 4,
             "rows": 2
@@ -624,13 +702,13 @@
         "units": [
           {
             "id": "ri",
-            "name": "Invasion column",
+            "name": "Vallespir force",
             "short": "Escoffet",
             "kind": "Vallespir column",
             "commanders": [
-              "General Escoffet"
+              "Juan de Escofet"
             ],
-            "note": "Escoffet’s three columns failed to arrive simultaneously. The leading battalion reached Saint-Laurent and the other two columns rejoined it.",
+            "note": "Ricardos intended to occupy three towns at once. The columns failed to meet in time. Escofet, called Escoffet by Fervel, sent Negrete ahead before the main body followed.",
             "at": [
               -60,
               59
@@ -641,16 +719,20 @@
             "rows": 2,
             "roster": [
               {
-                "name": "1st Battalion of Catalonia",
-                "role": "First to reach the village"
+                "name": "Joaquín Palafox",
+                "role": "Second with the reserve before La Unión joined"
               },
               {
-                "name": "Arles column",
-                "role": "Abandoned the direct crossing"
+                "name": "Francisco Javier de Negrete",
+                "role": "Valencia and two light battalions ordered to Saint-Laurent"
               },
               {
-                "name": "Céret column",
-                "role": "Lost its way on the mountain"
+                "name": "Spanish Guards",
+                "role": "Four grenadier companies and four detachments in the march order"
+              },
+              {
+                "name": "Burgos, Mallorca, Valencia and Granada",
+                "role": "Grenadier companies. The order also names the Valencia and Granada battalions."
               }
             ]
           },
@@ -662,7 +744,7 @@
             "commanders": [
               "Luis Fermín de Carvajal, count of La Unión"
             ],
-            "note": "The local account identifies the count at the front on the 20th. Its strength belongs within the opening column.",
+            "note": "La Unión joined Escofet as his immediate subordinate for the march to Arles. In front of Céret he directed the deployment of the light troops. The symbol separates only on the 20th.",
             "icon": "veteran",
             "columns": 4,
             "rows": 2
@@ -681,16 +763,542 @@
             "icon": "swiss",
             "columns": 3,
             "rows": 2
+          },
+          {
+            "id": "viv",
+            "name": "1st Catalonia Light Infantry",
+            "short": "Vives",
+            "kind": "Leading battalion",
+            "at": [
+              -56,
+              52
+            ],
+            "location": "South of Saint-Laurent-de-Cerdans",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 2,
+            "commanders": [
+              "Juan Vives"
+            ],
+            "note": "Negrete’s leading battalion reached the village first. Vives returned from the pursuit to meet the approaching relief.",
+            "roster": [
+              {
+                "name": "Tarragona light troops",
+                "role": "A company joined on the left"
+              },
+              {
+                "name": "José Calvo and Juan Alegre",
+                "role": "Lieutenant colonel and adjutant attached to the vanguard"
+              }
+            ]
+          },
+          {
+            "id": "ford",
+            "name": "Two columns at the ford",
+            "short": "Ford parties",
+            "kind": "Part of Escofet’s force",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "note": "The Spanish report divides the force before Arles into three columns. Two went through the river together. The regiments in each are unknown."
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          10
+        ]
+      },
+      "summary": "Ricardos’s account names Escofet, Negrete and Vives and separates the arrival of La Unión from his role on the 20th. Fervel traces the French relief and withdrawal. The March list confirms Spanish formations in Catalonia but gives no assignments for these crossings.",
+      "sources": [
+        1,
+        2,
+        7,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "French troops in Roussillon",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mathieu Henri Marchant de La Houlière",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ricardos",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "post": {
+          "name": "Village post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Colonel Bourdes",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "field": {
+          "name": "Willot’s column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "7th Line, former Champagne",
+              "role": "One battalion under Sauret",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Gers volunteers",
+              "role": "One battalion in the column",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "10th Company, 4th Artillery",
+              "role": "Detachment with Griois",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Mounted gendarmes",
+              "role": "Fifteen or twenty, according to Griois",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "lat": {
+          "name": "Relief for Saint-Laurent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Colonel Laterrade",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Gers",
+              "role": "Laterrade’s own command",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Nantes volunteers",
+              "role": "Two companies joined the relief",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "gau": {
+          "name": "Troops from Arles",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Paul-Louis Gaultier de Kervéguen",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "sau": {
+          "name": "Champagne battalion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "river": {
+          "name": "Men driven to the river",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        },
+        "fort": {
+          "name": "Garrison of Fort-les-Bains",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Dandies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "bel": {
+          "name": "Bellegarde garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Boisbrulé",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ri": {
+          "name": "Vallespir force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Escofet",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Joaquín Palafox",
+              "role": "Second with the reserve before La Unión joined",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Francisco Javier de Negrete",
+              "role": "Valencia and two light battalions ordered to Saint-Laurent",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Spanish Guards",
+              "role": "Four grenadier companies and four detachments in the march order",
+              "rating": "documented",
+              "sources": [
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Burgos, Mallorca, Valencia and Granada",
+              "role": "Grenadier companies. The order also names the Valencia and Granada battalions.",
+              "rating": "documented",
+              "sources": [
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        "un": {
+          "name": "Leading body before Céret",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis Fermín de Carvajal, count of La Unión",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "per": {
+          "name": "Party watching the pass",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "viv": {
+          "name": "1st Catalonia Light Infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Vives",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Tarragona light troops",
+              "role": "A company joined on the left",
+              "rating": "documented",
+              "sources": [
+                7,
+                10
+              ]
+            },
+            {
+              "name": "José Calvo and Juan Alegre",
+              "role": "Lieutenant colonel and adjutant attached to the vanguard",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "ford": {
+          "name": "Two columns at the ford",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "17 Apr",
       "title": "An entry west of the main road",
-      "why": "The first Spanish column comes down on Saint-Laurent-de-Cerdans. Its small French post gives way. Bellegarde still controls the pass farther east.",
+      "why": "Negrete heads for Saint-Laurent with the light battalions and his own troops. Vives reaches the village first. The two French companies leave on the road to Arles. The main pass to the east is still in French hands.",
       "cues": [
         [
           0.0,
@@ -704,15 +1312,16 @@
         ]
       ],
       "watch": {
-        "ri": "Descend on the village",
-        "post": "Give up the post",
-        "per": "Watch the pass",
-        "bel": "Remain in the fort"
+        "viv": "Leads the advance",
+        "ri": "Follows the advance guard",
+        "post": "Leaves the village",
+        "per": "Watches the pass",
+        "bel": "Remains in the fort"
       },
       "move": {
         "ri": [
-          -50,
-          43
+          -55,
+          47
         ],
         "post": [
           -46,
@@ -725,10 +1334,14 @@
         "per": [
           51,
           17
+        ],
+        "viv": [
+          -50,
+          43
         ]
       },
       "locations": {
-        "ri": "Near Saint-Laurent-de-Cerdans",
+        "ri": "Southwest of Saint-Laurent-de-Cerdans",
         "post": "North of Relief height",
         "lat": "Near Relief height",
         "per": "South of Le Perthus"
@@ -737,13 +1350,14 @@
     {
       "time": "17 Apr AM",
       "title": "A relief arrives too late",
-      "why": "Laterrade passes the men of the village guard and takes a height northeast of Saint-Laurent. Finding the surrounding rocks occupied, he returns to Arles. The other Spanish columns rejoin Escoffet.",
+      "why": "Laterrade’s relief reaches a height northeast of Saint-Laurent. Vives has returned from the pursuit. A company from Tarragona joins his left. The relief withdraws towards Arles.",
       "caption": "The relief party comes back down the mountain.",
       "focus": "Relief height",
       "watch": {
         "lat": "Reach the height and withdraw",
         "ri": "Gather the separated columns",
-        "gau": "Receive the survivors"
+        "gau": "Receive the survivors",
+        "viv": "Holds the approach"
       },
       "exit": [
         "post"
@@ -771,26 +1385,31 @@
         "ri": [
           -49,
           36
+        ],
+        "viv": [
+          -46,
+          40
         ]
       },
       "locations": {
         "lat": "Southeast of Arles-sur-Tech",
-        "ri": "West of Relief height"
+        "ri": "West of Relief height",
+        "viv": "Northeast of Saint-Laurent-de-Cerdans"
       }
     },
     {
       "time": "18 Apr",
-      "title": "The valley opens toward Céret",
-      "why": "Escoffet reaches Arles on the Tech. His men continue down the valley past Fort-les-Bains. The fort itself is still occupied by the French.",
-      "caption": "The road and river turn northeast below Arles.",
-      "focus": "Arles-sur-Tech",
+      "title": "Three columns approach Arles",
+      "why": "La Unión has joined Escofet. One Spanish column comes up to the bridge. Two more cross the Tech at a ford. Gautier retires to Céret, reinforcing Fort-les-Bains on his way.",
       "watch": {
-        "ri": "Reach the valley",
-        "fort": "Receive reinforcements",
-        "gau": "Fall back by Les Bains"
+        "ri": "Enters by the bridge",
+        "ford": "Crosses on the other side",
+        "gau": "Goes on to Céret",
+        "fort": "Receives reinforcements"
       },
       "exit": [
-        "lat"
+        "lat",
+        "viv"
       ],
       "paths": {
         "ri": [
@@ -800,25 +1419,72 @@
             36
           ],
           [
-            0.45,
-            -48,
-            24
+            0.27,
+            -44,
+            22
           ],
           [
-            0.91,
-            -43,
-            9
+            0.52,
+            -35,
+            15
+          ],
+          [
+            0.66,
+            -35,
+            4
+          ],
+          [
+            0.88,
+            -46,
+            4
+          ],
+          [
+            0.98,
+            -49,
+            4
+          ]
+        ],
+        "ford": [
+          [
+            0,
+            -55,
+            32
+          ],
+          [
+            0.42,
+            -52,
+            22
+          ],
+          [
+            0.65,
+            -52,
+            14
+          ],
+          [
+            0.95,
+            -54,
+            8
           ]
         ],
         "gau": [
           [
             0,
-            -43,
-            9
+            -49,
+            4
           ],
           [
-            0.42,
-            -33,
+            0.12,
+            -46,
+            4
+          ],
+          [
+            0.26,
+            -35,
+            4
+          ],
+          [
+            0.4,
+            -31,
             5
           ],
           [
@@ -829,9 +1495,22 @@
         ]
       },
       "locations": {
-        "ri": "Near Arles-sur-Tech",
-        "gau": "Near Olive grove"
-      }
+        "gau": "Near Olive grove",
+        "ri": "Arles-sur-Tech",
+        "ford": "Southwest of Arles-sur-Tech"
+      },
+      "cues": [
+        [
+          0,
+          "The town lies inside the bend",
+          "Arles-sur-Tech"
+        ],
+        [
+          0.55,
+          "Two columns come in from the south",
+          "Arles ford"
+        ]
+      ]
     },
     {
       "time": "19 Apr",
@@ -870,7 +1549,10 @@
       },
       "locations": {
         "field": "Near Céret"
-      }
+      },
+      "exit": [
+        "ford"
+      ]
     },
     {
       "time": "20 Apr",
@@ -914,11 +1596,21 @@
         "ri": [
           [
             0,
-            -43,
-            9
+            -49,
+            4
           ],
           [
-            0.53,
+            0.14,
+            -46,
+            4
+          ],
+          [
+            0.47,
+            -35,
+            4
+          ],
+          [
+            0.63,
             -32,
             6
           ],

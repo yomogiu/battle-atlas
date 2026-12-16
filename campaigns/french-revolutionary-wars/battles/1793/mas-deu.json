@@ -1,7 +1,7 @@
 {
   "version": 2,
   "id": "mas-deu",
-  "name": "Battle of Mas Deu",
+  "name": "Mas Deu · Chuquet’s account",
   "campaign": "French Revolutionary Wars",
   "start": "1793-05-19",
   "theater": "Pyrenees and Catalonia",
@@ -11,7 +11,7 @@
     "The new French commander, de Flers, placed Dagobert’s advance guard on the narrow tongue of ground between two streams. Its right rested near Mas Conte and its left near the old commandery of Mas Deu. Thuir and Elne, where other French troops were posted, lay well outside the camp.",
     "An early reverse for the Spanish horse near the western ravine drew French troops toward that end of the line. At the other end Osuna reached Mas Deu. The gendarmes broke and the retreat took the French east toward the Perpignan road. Ricardos then turned back to the forts on his communications."
   ],
-  "review": "The three main columns follow Chuquet. Crespo is shown separately with the advance guard. The French synthesis and Chuquet differ on which regiments rode into the cut. The roster gives the column assignments and leaves the riders in that particular movement uncertain. The timing of Dugua’s arrival from Elne is disputed. He appears only during the retreat.",
+  "review": "This view follows Chuquet’s placement of Osuna on the east and Courten on the west. Ricardos reports reversing their positions, as shown in the companion study. Chuquet’s figures are 5,300 and 15,000. Griois estimates 4,000 Frenchmen. Ricardos reports 12,000 of his own.",
   "accuracy": "The camp occupies the spur east of Trouillas. Dry cuts along the Réart are exaggerated and the channel is drawn narrow to show how it could be crossed. The indicated passages are approximate. The commandery fixes the eastern end of the line. Thuir, Elne and the distant rally at Serrat d’en Vaquer lie beyond the map.",
   "sources": [
     [
@@ -43,6 +43,26 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.57257,2.79289,42.63743,2.88101,urn:ogc:def:crs:EPSG::4326",
       "Modern relationship of the Cantarana and Reart stream beds."
+    ],
+    [
+      "Gazeta de Madrid · No. 43 · 28 May 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/043/A00480-00482.pdf",
+      "Pp. 480–81. Early notice from Ricardos. Strength reported on leaving Céret, French line regiments, Osuna on the Spanish left, mounted movement and withdrawal."
+    ],
+    [
+      "Gazeta de Madrid · No. 44 · 31 May 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/044/A00497-00508.pdf",
+      "Pp. 499–503. Ricardos’s fuller account. The four bodies on the march, inversion of the wings, the new columns, the two mounted movements and the return towards Le Boulou."
+    ],
+    [
+      "Charles-Pierre-Lubin Griois · Mémoires, 1792–1822, vol. I, ed. Arthur Chuquet",
+      "https://archive.org/details/memoires1792182201griouoft",
+      "Pp. 41–45. Griois identifies his company, Captain Duroz, the infantry and the gendarmes by the commandery. Compare the editor’s correction on p. 42 regarding their number and Dugua’s location."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. March distribution in Catalonia. The two Guards regiments, Burgos, Valencia, the Carabiniers, Príncipe, Calatrava, Infante and the dragoon regiments precede the battle by over two months."
     ]
   ],
   "view": [
@@ -583,7 +603,7 @@
             "kind": "Near the left",
             "people": 300,
             "estimate": true,
-            "note": "The mounted gendarmes broke as the Spanish infantry closed on the French position. Their route through the retreating line is illustrative.",
+            "note": "Griois reports about 200 with Dugua. His editor Chuquet gives 300 and places Dugua himself at Elne until the retreat. This reconstruction follows the editor.",
             "at": [
               -2,
               -14
@@ -593,13 +613,13 @@
           },
           {
             "id": "art",
-            "name": "Company with Griois",
-            "short": "Griois",
+            "name": "10th Company, 4th Artillery",
+            "short": "Duroz",
             "kind": "Camp artillery",
             "commanders": [
-              "Charles-Pierre-Lubin Griois"
+              "Simon Duroz"
             ],
-            "note": "Griois placed his company by the buildings while describing it as on the right. The study uses the named landmark to resolve that inconsistency.",
+            "note": "Griois places his company by the buildings, though he calls that side of the position the right. He names Duroz as captain.",
             "at": [
               -9,
               2
@@ -610,12 +630,12 @@
             "rows": 1,
             "roster": [
               {
-                "name": "4th Artillery",
-                "role": "10th Company"
+                "name": "Charles-Pierre-Lubin Griois",
+                "role": "An officer with the company. He gives about fifty men from it in camp."
               },
               {
-                "name": "Regimental artillery",
-                "role": "Champagne and Gers also named in accounts"
+                "name": "Champagne and Gers detachments",
+                "role": "Separate bodies distributed along the line"
               }
             ]
           },
@@ -663,7 +683,8 @@
             "short": "Crespo",
             "kind": "First echelon",
             "commanders": [
-              "José Crespo"
+              "Duke of Montellano",
+              "José Simón de Crespo"
             ],
             "note": "The advance guard linked the columns in the plain west of Villemolaque.",
             "at": [
@@ -673,7 +694,21 @@
             "location": "Northwest of Villemolaque",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Catalonia and Tarragona",
+                "role": "Light troops"
+              },
+              {
+                "name": "Soria, Granada, Mallorca and Valencia",
+                "role": "Infantry in the march order"
+              },
+              {
+                "name": "Pavía Dragoons",
+                "role": "Mounted contingent in the advance guard"
+              }
+            ]
           },
           {
             "id": "co",
@@ -683,7 +718,7 @@
             "commanders": [
               "Juan de Courten"
             ],
-            "note": "Courten advanced past the monastery toward the French right. His surname also appears as Curten.",
+            "note": "The Walloon Guards and Burgos in the march order. Chuquet puts Courten on the western side in the action. Ricardos assigns him to the opposite side and later detaches Burgos.",
             "at": [
               -16,
               43
@@ -713,10 +748,10 @@
           },
           {
             "id": "ho",
-            "name": "Cavalry from the left column",
-            "short": "Left cavalry",
+            "name": "Mounted party in the ravine",
+            "short": "Horse",
             "kind": "Mounted regiments",
-            "note": "The cavalry detached from Courten was checked in the ravine before the right of the French line.",
+            "note": "Chuquet and Ricardos name the same four regiments for the unsuccessful movement. Their accounts put it on opposite wings. Men also take part in the later mounted advance.",
             "at": [
               -20,
               33
@@ -725,12 +760,12 @@
             "icon": "rider",
             "roster": [
               {
-                "name": "Lusitania and Villaviciosa",
-                "role": "Dragoon regiments"
+                "name": "Infante and Calatrava",
+                "role": "Cavalry"
               },
               {
-                "name": "Príncipe and Calatrava",
-                "role": "Cavalry regiments"
+                "name": "Pavía and Lusitania",
+                "role": "Dragoons"
               }
             ]
           },
@@ -770,7 +805,7 @@
             "commanders": [
               "Pedro Téllez-Girón, duke of Osuna"
             ],
-            "note": "The duke came up east of Villemolaque and carried Mas Deu when the French left weakened.",
+            "note": "Chuquet puts Osuna on the main road east of Villemolaque. Ricardos has him moving against the opposite flank. The roster describes the march order.",
             "at": [
               28,
               46
@@ -796,7 +831,566 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          10
+        ]
+      },
+      "summary": "The French reconstruction follows Chuquet, including his correction of Griois on Dugua. Griois names Duroz as his company commander. Ricardos’s own order confirms the march formations but explicitly reverses the wings. The earlier Catalonia list supports regimental identities only.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Advance guard of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 5300,
+            "rating": "disputed",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Charles de Flers",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "people": {
+            "value": 15000,
+            "rating": "disputed",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ricardos",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "da": {
+          "name": "Right at Mas Conte",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "61st Line, former Vermandois",
+              "role": "2nd Battalion present with the advance guard",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "National Guard battalions",
+              "role": "Other foot in the camp, assignments uncertain",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Infantry at Mas Deu",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "7th Line, former Champagne",
+              "role": "One battalion near Mas Deu",
+              "rating": "documented",
+              "sources": [
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        "det": {
+          "name": "Troops sent across the camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ge": {
+          "name": "Mounted gendarmes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "disputed",
+            "sources": [
+              1,
+              9
+            ]
+          }
+        },
+        "art": {
+          "name": "10th Company, 4th Artillery",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Duroz",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Charles-Pierre-Lubin Griois",
+              "role": "An officer with the company. He gives about fifty men from it in camp.",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Champagne and Gers detachments",
+              "role": "Separate bodies distributed along the line",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "du": {
+          "name": "Elne detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Dugua",
+              "rating": "disputed",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "fl": {
+          "name": "Troops brought from Perpignan",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Charles de Flers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "cr": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Montellano",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "José Simón de Crespo",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Catalonia and Tarragona",
+              "role": "Light troops",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Soria, Granada, Mallorca and Valencia",
+              "role": "Infantry in the march order",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Pavía Dragoons",
+              "role": "Mounted contingent in the advance guard",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "co": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Courten",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Walloon Guards",
+              "role": "1st, 2nd and 6th Battalions",
+              "rating": "limited",
+              "sources": [
+                3,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Burgos",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            }
+          ],
+          "note": "The battalion numbers for the Walloon Guards follow the French synthesis. The Spanish report confirms three battalions but gives no numbers."
+        },
+        "ho": {
+          "name": "Mounted party in the ravine",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Infante and Calatrava",
+              "role": "Cavalry",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Pavía and Lusitania",
+              "role": "Dragoons",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Central column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Garcerán de Vilalba",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Hibernia",
+              "role": "One battalion of the Irish regiment",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Provincial grenadiers and chasseurs",
+              "role": "Thirty companies in the cited order",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "os": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro Téllez-Girón, duke of Osuna",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "Four battalions",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Royal Carabiniers",
+              "role": "Brigade attached to the column",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Infante",
+              "role": "Cavalry regiment",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -860,7 +1454,7 @@
     {
       "time": "About 08:00",
       "title": "The cavalry recoils",
-      "why": "Mounted troops leave Courten’s column. Their advance breaks down in the cut running across the western part of the spur. Dagobert sees the disorder and his attention turns to the right.",
+      "why": "In Chuquet’s account the mounted movement fails in the cut on the west. Dagobert turns his attention to that end of the line. Ricardos places his own unsuccessful ride on the opposite wing.",
       "cues": [
         [
           0.0,
@@ -1431,6 +2025,7 @@
   ],
   "related": [
     "ceret",
+    "mas-deu-ricardos",
     "bellegarde-1793",
     "truillas"
   ]

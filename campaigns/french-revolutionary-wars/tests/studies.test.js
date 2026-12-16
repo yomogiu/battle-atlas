@@ -1073,6 +1073,20 @@ test('at Ollaregi the summit guard withdraws before Pardo reaches the river', ()
   assert.deepEqual(unit(b, 'gre').pos.at(-1), b.pack.places.Ollaregi);
 });
 
+test('the two accounts of Mas Deu use the same ground and opposite deployments', () => {
+  const f = studies.get('mas-deu');
+  const s = studies.get('mas-deu-ricardos');
+  assert.deepEqual(f.pack.terrain, s.pack.terrain);
+  assert.deepEqual(f.pack.places, s.pack.places);
+  assert.equal(f.pack.start, s.pack.start);
+  assert(f.pack.related.includes(s.id));
+  assert(unit(f, 'os').pos[0][0] > unit(f, 'co').pos[0][0]);
+  assert(unit(s, 'os').pos[1][0] < unit(s, 'co').pos[1][0]);
+  assert(unit(s, 'os').pos[4][0] < s.pack.places.Camp[0]);
+  assert.equal(unit(s, 'hib').pos[1], null);
+  assert(unit(s, 'hib').pos[2]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -1108,7 +1122,7 @@ const crossings = new Map([
   ['saumur', ['Chacé ford']],
   ['viree-de-galerne', ['First crossing', 'Ancenis passage']],
   ['entrammes', ['Upper passage']],
-  ['ceret', ['River bank']],
+  ['ceret', ['River bank', 'Arles ford']],
   ['mas-deu', ['Western passage', 'Eastern passage', 'Road crossing']],
   ['perpignan', ['Canal de Perpignan', 'Canal passage']],
   ['villelongue', ['Brouilla ford']],
@@ -1140,6 +1154,7 @@ const crossings = new Map([
   ['avignon', ['Barbentane ferry']],
   ['cadenet', ['Cadenet ferry']],
   ['malbousquet', ['Arènes ford']],
+  ['mas-deu-ricardos', ['Western passage', 'Eastern passage', 'Réart', 'Road crossing']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
