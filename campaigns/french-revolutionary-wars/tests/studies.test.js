@@ -2245,6 +2245,39 @@ test('at Merbes only the swimmers precede the new and restored crossings', () =>
   assert.ok(unit(b, 's').pos.at(-1)[1] > b.pack.places.Swimmers[1]);
 });
 
+test('Grand-Reng preserves the Maubeuge diversion, repeated entries and late arrivals', () => {
+  const field = studies.get('grand-reng');
+  assert.equal(field.sides[1].people, 17823 + 4530);
+  assert.equal(unit(field, 'v').people, 1200);
+  assert.deepEqual(unit(field, 'w').pos[1], unit(field, 'w').pos[4]);
+  const b = studies.get('grand-reng-town');
+  assert.deepEqual([1, 2, 4, 6].map(i => unit(b, 'm').pos[i][0] < 0), [true, false, true, false]);
+  assert.equal(unit(b, 'k').roster.length, 4);
+  for (const u of [unit(b, 'k'), unit(studies.get('croix-1794'), 'n')]) {
+    assert.ok(!u.pos[4] && u.pos[5]);
+  }
+});
+
+test('the late battalions at Labuissière cross only after repair and Duhesme stays north', () => {
+  const b = studies.get('sambre-retreat');
+  const bridge = b.pack.terrain.bridges[2];
+  assert.deepEqual([0, 2, 3, 4, 5].map(i => bridgeType(bridge, i)), ['pontoon', 'pontoon', 'broken', 'broken', 'pontoon']);
+  assert.ok(unit(b, 'm').pos[2][1] > 0);
+  assert.ok(unit(b, 'f').pos[4][1] < 0 && unit(b, 'f').pos[5][1] > 0);
+  assert.deepEqual(unit(b, 'd').pos.at(-1), b.pack.places['Lobbes heights']);
+  const l = studies.get('labuissiere');
+  assert.deepEqual(unit(l, 'a').pos[0], l.pack.places['Lobbes heights']);
+  assert.deepEqual(unit(l, 'a').pos.at(-1), l.pack.places['Lobbes Abbey']);
+});
+
+test('the council separates the old guard, replacements and May transfers', () => {
+  const b = studies.get('sambre-council');
+  for (const id of ['o', 'j']) assert.ok(unit(b, id).pos[0] && !unit(b, id).pos[1]);
+  assert.ok(!unit(b, 'y').pos[0] && unit(b, 'y').pos[1]);
+  assert.ok(unit(b, 'x').pos[3][1] > unit(b, 'z').pos[3][1]);
+  assert.ok(!unit(b, 'h').pos[3] && unit(b, 'h').pos[4]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -470,6 +470,17 @@ The [return dated 4 May](https://archive.org/details/lesoprationsmil00histgoog/p
 - In [the fight above Lobbes](battles/1794/bienne-1794.json), follow Degenschild from Mont-Sainte-Geneviève, Davidovich from Bienne and Reuss from Sars. Duhesme describes a mistaken turn toward Anderlues. The account of his return leaves the exact pond uncertain. The [letters of 12 May](https://archive.org/details/lesoprationsmil00histgoog/page/n497/mode/2up) put the repulse on the preceding evening. This resolves a conflicting date in the middle of Dupuis’s account of 11 May.
 - At [Merbes](battles/1794/merbes.json), follow the grenadiers of the 49th across the water first. The armies’ dispositions change once Poncet gets over at Labuissière and Richard at Vallemont. Muller and Fromentin bivouac on the left bank, Despeaux on the right. The next day’s attack begins from that separation.
 
+### Grand-Reng and the Sambre, 13–19 May 1794
+
+Compare [Dupuis, pp. 130–141](https://archive.org/details/lesoprationsmil00histgoog/page/n154/mode/2up) with [Jacques Fricasse’s journal](https://www.gutenberg.org/cache/epub/31988/pg31988-images.html#footnotetag13) for 24, 26 and 27 Floréal. Fricasse records what the volunteers experienced. The wider movements come from the divisional reports.
+
+- On [the field of Grand-Reng](battles/1794/grand-reng.json) the 17,823 Austrian and 4,530 Dutch troops include the mounted arm. The 1,200 men sent out of Maubeuge approached Boussois separately and occupied Werneck’s attention to the west.
+- At [Croix and Peissant](battles/1794/croix-1794.json) follow the two French columns, Fromentin’s injury, Duhesme’s assumption of command and the late appearance of Ney’s 4th Hussars. Péchant is Peissant. The location of La Praille near the Prelle is tentative.
+- [The village of Grand-Reng](battles/1794/grand-reng-town.json) changed hands repeatedly. Open Poncet for the distinction between the 2nd Calvados and the two battalions that held. Fricasse belonged to the 2nd Maine-et-Loire. The four bodies grouped with Kienmayer describe one late phase.
+- In [the withdrawal](battles/1794/sambre-retreat.json) Despeaux crossed at Solre. Muller used Labuissière, where the damaged passage delayed the last battalions. The park went round by Lobbes. Duhesme remained above the river as two fires broke out at the abbey on the 14th.
+- At [Labuissière](battles/1794/labuissiere.json) distinguish the three-hour attempt on 15 May from the contact next day. [Dupuis, pp. 145–146](https://archive.org/details/lesoprationsmil00histgoog/page/n169/mode/2up) gives the changes in the camps.
+- [The council and reorganisation](battles/1794/sambre-council.json) trace [the orders of 17–19 May](https://archive.org/details/lesoprationsmil00histgoog/page/n174/mode/2up). Mayer replaced Jacob. Duhesme returned to a brigade and d’Hautpoul led the new mounted advanced guard. Follow the exchange between Mayer and Marceau across Thuin. The return on 9 June places the 2nd Finistère and 20th Chasseurs back under Mayer.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
