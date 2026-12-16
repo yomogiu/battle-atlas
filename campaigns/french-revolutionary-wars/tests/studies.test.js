@@ -633,6 +633,21 @@ test('Guillot holds the pass as both heights change hands, then leads chasseurs 
   assert.deepEqual(unit(c, 'h').pos.at(-1), c.pack.places['Col du Fort']);
 });
 
+test('the crossings at Lyon keep the southern thrust distinct from the change at Saint-Irénée', () => {
+  const a = studies.get('lyon-aug');
+  const b = studies.get('lyon');
+  const c = studies.get('sainte-foy');
+  assert.deepEqual(a.pack.terrain.bridges, b.pack.terrain.bridges);
+  assert.deepEqual(unit(a, 'd').pos.at(-1), a.pack.places.Panthod);
+  assert.deepEqual(unit(b, 'l').pos[2], b.pack.places['Cuire cemetery']);
+  assert.deepEqual(unit(b, 'r').pos.at(-1), b.pack.places['Saint-Irénée']);
+  assert.deepEqual(unit(c, 'd').pos[2], c.pack.places['Saint-Irénée']);
+  assert.deepEqual(unit(c, 'r').pos[4], c.pack.places['Saint-Irénée']);
+  assert.deepEqual(unit(c, 'v').pos[5], c.pack.places['Cotton-bale work']);
+  assert.ok(unit(c, 'v').pos.at(-1)[0] < c.pack.places['La Mulatière'][0]);
+  assert.deepEqual(unit(c, 'p').pos.at(-1), c.pack.places['Sainte-Foy']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
