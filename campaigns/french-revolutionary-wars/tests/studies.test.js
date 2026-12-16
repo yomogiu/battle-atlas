@@ -2943,6 +2943,32 @@ test('Maastricht opens the hill front two nights later and separates capitulatio
   assert.ok(unit(b, 'be').pos[11][0] < p['Stone bridge'][0]);
 });
 
+test('The Engelen crossing and five siege fronts open in stages after Crèvecoeur', () => {
+  const fort = studies.get('crevecoeur');
+  assert.ok(unit(fort, 'bt').pos[4][1] < fort.pack.places['Water passage'][1]);
+  assert.ok(unit(fort, 'st').pos[4][1] > -33);
+  const town = studies.get('den-bosch');
+  const bridge = town.pack.terrain.bridges.find(([x]) => x === -35);
+  assert.equal(bridgeType(bridge, 2), 'absent');
+  assert.equal(bridgeType(bridge, 3), 'pontoon');
+  for (const [id, index] of [['en', 3], ['di', 4], ['hi', 4], ['is', 6]]) {
+    assert.equal(unit(town, id).pos[index - 1], null);
+    assert.ok(unit(town, id).pos[index]);
+  }
+  assert.ok(unit(town, 'dw').pos[6][0] < town.pack.places['Flooded meadow'][0]);
+  assert.deepEqual(unit(town, 'de').pos[8], town.pack.places['Northern gate']);
+  assert.ok(unit(town, 'ga').pos[9][0] > unit(town, 'ga').pos[8][0]);
+});
+
+test('Five boats stop at Lith, nine at Heerewaarden and eighteen reach the Waal', () => {
+  const b = studies.get('heerewaarden');
+  const boats = ['lt', 'he', 'wa'].map(id => unit(b, id));
+  assert.deepEqual(boats.map(u => u.pos.filter(Boolean).length), [2, 4, 5]);
+  assert.ok(boats[0].pos[1][0] > b.pack.places.Lith[0]);
+  assert.ok(boats[1].pos[3][0] < b.pack.places.Heerewaarden[0]);
+  assert.ok(boats[2].pos[4][1] < b.pack.places.Waal[1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

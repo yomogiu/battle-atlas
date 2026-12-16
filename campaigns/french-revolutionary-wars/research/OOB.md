@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 374 studies contain 17,837 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 377 studies contain 17,931 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 221 | 21 | 185 | 15 |
+| [1794](oob/1794.md) | 224 | 21 | 188 | 15 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 374 | 51 | 283 | 40 |
+| **Total** | 377 | 51 | 286 | 40 |
 
 ## 1792
 
@@ -365,8 +365,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [From Sint-Oedenrode to Veghel](oob/1794.md#sint-oedenrode) · 14–15 September 1794
 - [Aywaille and Sougné](oob/1794.md#aywaille) · 18 September 1794
 - [Battle of Sprimont](oob/1794.md#sprimont) · 18 September 1794
+- [Siege of ’s-Hertogenbosch](oob/1794.md#den-bosch) · 20 September – 12 October 1794
 - [Mont-roig](oob/1794.md#mont-roig) · 21 September 1794
 - [The investment of Maastricht](oob/1794.md#maastricht-investment) · 22 September – 14 October 1794
+- [Siege of Fort Crèvecoeur](oob/1794.md#crevecoeur) · 23–28 September 1794
+- [The bridge boats at Heerewaarden](oob/1794.md#heerewaarden) · 23–25 September 1794
 - [Battle of Aldenhoven](oob/1794.md#aldenhoven) · 2–3 October 1794
 - [The plateau before Jülich](oob/1794.md#aldenhoven-plateau) · 2–3 October 1794
 - [The fighting at Düren](oob/1794.md#dueren) · 2 October 1794
