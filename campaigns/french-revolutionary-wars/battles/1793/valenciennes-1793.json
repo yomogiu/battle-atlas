@@ -33,6 +33,36 @@
       "Wikipedia · Siege of Valenciennes (1793)",
       "https://en.wikipedia.org/wiki/Siege_of_Valenciennes_(1793)",
       "British participation in the July assault and an alternative garrison list, compared with note 15 in Chuquet."
+    ],
+    [
+      "J. W. Fortescue · A History of the British Army, vol. IV, part I",
+      "https://archive.org/details/p1historyofbritish04fortuoft",
+      "Pp. 112–15. York’s nomination, Ferraris, the distinction between 25,000 besiegers and the covering army, the role of the Guards and Abercromby."
+    ],
+    [
+      "Daniel MacKinnon · Origin and Services of the Coldstream Guards, II",
+      "https://archive.org/details/originandservic02mackgoog",
+      "Pp. 39–40, the British party from the Guards and line, the action at the outworks and the later posting at the Cambrai Gate."
+    ],
+    [
+      "George F. Nafziger · 793GAI · French garrison of Valenciennes, July 1793",
+      "https://web.archive.org/web/20161222181358id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793GAI.pdf",
+      "P. 1, July garrison. Based on Chuquet. Infantry, cavalry and artillery subtotals agree, but compare the battalion multiplicities with his note 15."
+    ],
+    [
+      "George F. Nafziger · 793CDK · French forces in Siege of Valenciennes, March 1793",
+      "https://web.archive.org/web/20161222181111id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CDK.pdf",
+      "P. 1, list headed March. Gives 75th for Royal-Comtois, one battalion each of it and Dillon and the 3rd permanent battalion. The siege began in May."
+    ],
+    [
+      "George F. Nafziger · 793EBZ · Anglo-Allied siege forces, Valenciennes, 24 May - 28 July 1793",
+      "https://web.archive.org/web/20161223082334id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793EBZ.pdf",
+      "P. 1, York’s siege force. Foot Guards, infantry, light dragoons and Freytag’s Hanoverian brigades."
+    ],
+    [
+      "George F. Nafziger · 793ECY · Austrian forces, siege of Valenciennes, May 1793",
+      "https://web.archive.org/web/20161223082621id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECY.pdf",
+      "P. 1, Ferraris’s siege corps in May. The brigades of Kray, Werneck and Wenckheim are distinct from the following observation corps."
     ]
   ],
   "view": [
@@ -505,7 +535,7 @@
             ],
             "people": 7900,
             "estimate": true,
-            "note": "The list follows note 15 in Chuquet. On 1 August the marker follows the remaining garrison of about 5,000, organized in six demi-brigades.",
+            "note": "Chuquet gives seventeen battalions. His list assigns two to the 29th alone. The July table assigns two each to the 29th, 73rd and 87th. About 5,000 left on 1 August in six demi-brigades.",
             "at": [
               -9,
               -1
@@ -679,7 +709,21 @@
             "location": "South of Onnaing",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Kray and Werneck",
+                "role": "Brigades in Erbach’s division in May"
+              },
+              {
+                "name": "Brechainville, Jordis and Brentano",
+                "role": "Two, one and two battalions under Werneck"
+              },
+              {
+                "name": "Central column in July",
+                "role": "174 volunteers with supporting troops in Chuquet"
+              }
+            ]
           },
           {
             "id": "west",
@@ -701,7 +745,19 @@
             "roster": [
               {
                 "name": "Wallmoden, Hammerstein and Oyenhausen",
-                "role": "Subordinate generals"
+                "role": "Subordinate generals in the narrative"
+              },
+              {
+                "name": "4th, 11th and 6th Hanoverian",
+                "role": "Two battalions each in Hammerstein’s brigade"
+              },
+              {
+                "name": "5th and 10th Hanoverian",
+                "role": "Two battalions each in Klinkowström’s brigade"
+              },
+              {
+                "name": "1st Grenadiers, 9th and 10th Light Dragoons",
+                "role": "Detached brigade on the siege list"
               }
             ]
           },
@@ -713,7 +769,7 @@
             "commanders": [
               "Paul Kray"
             ],
-            "note": "Kray drove in the Marly outposts on the morning of 26 May.",
+            "note": "Kray drove in the outposts at Marly on 26 May. On the night of the July assault he led a separate movement from Anzin to Saint-Roch and Noir-Mouton, beyond the route shown.",
             "at": [
               55,
               30
@@ -721,7 +777,13 @@
             "location": "West of Saultain",
             "icon": "prussian",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Beaulieu, Splény and Joseph Colloredo",
+                "role": "One battalion each in Kray’s May brigade"
+              }
+            ]
           },
           {
             "id": "aber",
@@ -743,11 +805,27 @@
             "roster": [
               {
                 "name": "Lake and Dundas",
-                "role": "Other British commanders at the siege"
+                "role": "British commanders at the siege"
               },
               {
-                "name": "Foot Guards",
-                "role": "Companies took part in the assault"
+                "name": "1st, Coldstream and 3rd Guards",
+                "role": "One battalion each"
+              },
+              {
+                "name": "14th and 53rd Foot",
+                "role": "One battalion each"
+              },
+              {
+                "name": "Grenadiers and light companies",
+                "role": "Two combined battalions"
+              },
+              {
+                "name": "11th, 15th and 16th Light Dragoons",
+                "role": "Two squadrons each"
+              },
+              {
+                "name": "Assault party",
+                "role": "MacKinnon gives 150 Guards and 150 from the line"
               }
             ]
           },
@@ -762,11 +840,669 @@
             "note": "Wenckheim’s column went toward the smaller hornwork and its detached work.",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Wallis and Wartensleben",
+                "role": "Two battalions each on the May brigade list"
+              },
+              {
+                "name": "Frontier marksmen",
+                "role": "One battalion in May"
+              },
+              {
+                "name": "Third column in July",
+                "role": "Three detachments with 50 to 100 volunteers in each, plus supports"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "summary": "The July table cites Chuquet and repeats his three subtotals, but its infantry entries imply 19 battalions. His text specifies 17. The list headed March also varies the regimental numbers and adds the Meurthe. The May lists identify the besieging brigades. The much smaller July assault parties follow Chuquet and MacKinnon.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Garrison of Valenciennes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 9000,
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Henri Becays Ferrand",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coalition siege corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 25000,
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of York",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Joseph de Ferraris",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "body": {
+          "name": "Infantry of the garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 7900,
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Henri Becays Ferrand",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "29th Line · Dauphin",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "73rd Line · Royal-Comtois and 87th Line · Dillon",
+              "role": "One battalion each",
+              "rating": "disputed",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Côte-d’Or and Loir-et-Cher",
+              "role": "1st Battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Charente, Mayenne-et-Loire and Deux-Sèvres",
+              "role": "1st Battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Nièvre, Seine-Inférieure and Gravilliers",
+              "role": "1st Battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Grenadiers of Paris and Côte-d’Or",
+              "role": "One battalion each",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "2nd Eure and 4th Ardennes",
+              "role": "Volunteer battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "2nd Permanent Battalion of Valenciennes",
+              "role": "Local infantry",
+              "rating": "disputed",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "horse": {
+          "name": "Mounted detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "25th and 26th Cavalry",
+              "role": "Detachments, also called Dragoons of the Republic",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "art": {
+          "name": "Garrison artillery personnel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 800,
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "1st and 3rd Artillery",
+              "role": "Regular detachments",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Valenciennes and Douai",
+              "role": "Four local companies and one from Douai",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Paris",
+              "role": "Eight companies",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "marly": {
+          "name": "Marly outpost",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Beauregard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "great": {
+          "name": "Main eastern post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "small": {
+          "name": "Southern post of the eastern front",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "er": {
+          "name": "Austrian camps and centre column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of Erbach",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Kray and Werneck",
+              "role": "Brigades in Erbach’s division in May",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Brechainville, Jordis and Brentano",
+              "role": "Two, one and two battalions under Werneck",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Central column in July",
+              "role": "174 volunteers with supporting troops in Chuquet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "west": {
+          "name": "Hanoverian contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Freytag",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Wallmoden, Hammerstein and Oyenhausen",
+              "role": "Subordinate generals in the narrative",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "4th, 11th and 6th Hanoverian",
+              "role": "Two battalions each in Hammerstein’s brigade",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "5th and 10th Hanoverian",
+              "role": "Two battalions each in Klinkowström’s brigade",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "1st Grenadiers, 9th and 10th Light Dragoons",
+              "role": "Detached brigade on the siege list",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "kray": {
+          "name": "Marly column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Paul Kray",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Beaulieu, Splény and Joseph Colloredo",
+              "role": "One battalion each in Kray’s May brigade",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "aber": {
+          "name": "British contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ralph Abercromby",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lake and Dundas",
+              "role": "British commanders at the siege",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st, Coldstream and 3rd Guards",
+              "role": "One battalion each",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
+              ]
+            },
+            {
+              "name": "14th and 53rd Foot",
+              "role": "One battalion each",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Grenadiers and light companies",
+              "role": "Two combined battalions",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "11th, 15th and 16th Light Dragoons",
+              "role": "Two squadrons each",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Assault party",
+              "role": "MacKinnon gives 150 Guards and 150 from the line",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "wen": {
+          "name": "Third assault column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Franz Xaver von Wenckheim",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Wallis and Wartensleben",
+              "role": "Two battalions each on the May brigade list",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Frontier marksmen",
+              "role": "One battalion in May",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Third column in July",
+              "role": "Three detachments with 50 to 100 volunteers in each, plus supports",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

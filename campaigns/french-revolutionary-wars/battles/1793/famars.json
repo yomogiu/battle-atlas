@@ -28,6 +28,21 @@
       "Wikipedia · Battle of Famars",
       "https://en.wikipedia.org/wiki/Battle_of_Famars",
       "Battle section on the start before dawn, Lake’s brigade, British regiments, Hohenlohe’s presence and the deserted camp."
+    ],
+    [
+      "J. W. Fortescue · A History of the British Army, vol. IV, part I",
+      "https://archive.org/details/p1historyofbritish04fortuoft",
+      "Pp. 109–11. The Rhonelle positions, field strength, assembly points, columns, the component companies of the third British battalion, cavalry on the slope and the move upstream."
+    ],
+    [
+      "Daniel MacKinnon · Origin and Services of the Coldstream Guards, II",
+      "https://archive.org/details/originandservic02mackgoog",
+      "Pp. 35–39. Lake’s command of the brigade, the separate grenadier battalion and York’s column near Maresches."
+    ],
+    [
+      "George F. Nafziger · 793ECX · Austrian forces, Battle of Famars, 23 May 1793",
+      "https://web.archive.org/web/20161222181300id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECX.pdf",
+      "P. 1, first and second main columns. The separate observation force and right wing are excluded. Adding the first column cavalry entries gives 28 squadrons."
     ]
   ],
   "view": [
@@ -583,13 +598,13 @@
         "commanders": [
           "Prince Josias of Saxe-Coburg"
         ],
-        "commandNote": "The Duke of York commanded the first main column. Ferraris led the second, with Benjowsky on his right, Louis of Coburg in the centre and Abercromby on his left.",
+        "commandNote": "York’s main column had 16 battalions. Fortescue gives 18 squadrons and the Austrian table implies 28. Ferraris had 12 battalions and 12 squadrons. His divisions are shown in Chuquet’s order.",
         "units": [
           {
             "id": "york",
             "name": "First main column",
             "short": "York",
-            "kind": "Sixteen battalions and eighteen squadrons",
+            "kind": "Sixteen battalions and supporting horse",
             "commanders": [
               "Duke of York"
             ],
@@ -604,16 +619,28 @@
             "rows": 3,
             "roster": [
               {
-                "name": "Gerard Lake",
-                "role": "British Guards brigade"
+                "name": "Sztáray, Callenberg, Hohenlohe and Stuart",
+                "role": "Two battalions each"
               },
               {
-                "name": "Hanoverian troops",
-                "role": "Part of the mixed column"
+                "name": "British and Hanoverian infantry",
+                "role": "Eight battalions including four British"
+              },
+              {
+                "name": "Gerard Lake",
+                "role": "Guards brigade, including a combined flank battalion"
+              },
+              {
+                "name": "Dundas",
+                "role": "Eight British squadrons in Fortescue"
+              },
+              {
+                "name": "Esterházy, Karaczay, Kaiser and Nassau",
+                "role": "Six, six, two and six squadrons in the Austrian table"
               },
               {
                 "name": "Hohenlohe and Mack",
-                "role": "Accompanied York"
+                "role": "With the duke in the secondary account"
               }
             ]
           },
@@ -636,7 +663,7 @@
               "Prince Louis of Coburg",
               "Joseph de Ferraris"
             ],
-            "note": "Ferraris had twelve battalions and twelve squadrons across all three groups. The force stopped on the captured ridge.",
+            "note": "The roster covers all three groups of Ferraris’s column. The Barco detachment and Abercromby’s brigade have separate markers. The main body stopped on the eastern ridge.",
             "at": [
               53,
               -16
@@ -644,7 +671,25 @@
             "location": "Southeast of Saultain",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Grenadiers and Jordis",
+                "role": "Three grenadier battalions and one line battalion"
+              },
+              {
+                "name": "British and Hanoverian infantry",
+                "role": "Eight battalions including Abercromby’s three"
+              },
+              {
+                "name": "Barco Hussars",
+                "role": "Six squadrons in the column"
+              },
+              {
+                "name": "British and Hanoverian cavalry",
+                "role": "Six squadrons"
+              }
+            ]
           },
           {
             "id": "ben",
@@ -672,7 +717,7 @@
             "commanders": [
               "Ralph Abercromby"
             ],
-            "note": "The British regulars here served in a different column from Lake’s Guards.",
+            "note": "The brigade is on the left of Ferraris’s column in Chuquet. Fortescue places it on the right during the assault. Both place it apart from York’s Guards.",
             "at": [
               42,
               -11
@@ -683,12 +728,12 @@
             "rows": 2,
             "roster": [
               {
-                "name": "14th Foot",
-                "role": "Line infantry"
+                "name": "14th Foot and 53rd Foot",
+                "role": "Two line battalions"
               },
               {
-                "name": "53rd Foot",
-                "role": "Line infantry"
+                "name": "Combined battalion",
+                "role": "Flank companies of the 14th, 53rd and 37th Foot"
               }
             ]
           },
@@ -720,7 +765,498 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The table and Fortescue agree on the infantry in the two main columns and the twelve squadrons with Ferraris. York’s cavalry totals differ by ten squadrons. Chuquet places Benjowsky on the right and Abercromby on the left, while Fortescue gives the opposite order in the assault. A single Barco squadron represents the local action.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Army of the North",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 25000,
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Joseph Drouot de Lamarche",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coalition main columns",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince Josias of Saxe-Coburg",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "camp": {
+          "name": "Main body on the western plateau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Joseph Drouot de Lamarche",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Des Bruslys",
+              "role": "Directed the evacuation",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Jean Alexandre Ihler",
+              "role": "Division commander at the council",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "east": {
+          "name": "Eastern position",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "horse": {
+          "name": "Mounted support on the east",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "art": {
+          "name": "Artres and the river posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "out": {
+          "name": "Outer posts of Famars",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "city": {
+          "name": "Valenciennes garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Henri Becays Ferrand",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "york": {
+          "name": "First main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of York",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Sztáray, Callenberg, Hohenlohe and Stuart",
+              "role": "Two battalions each",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "British and Hanoverian infantry",
+              "role": "Eight battalions including four British",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Gerard Lake",
+              "role": "Guards brigade, including a combined flank battalion",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Dundas",
+              "role": "Eight British squadrons in Fortescue",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Esterházy, Karaczay, Kaiser and Nassau",
+              "role": "Six, six, two and six squadrons in the Austrian table",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Hohenlohe and Mack",
+              "role": "With the duke in the secondary account",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "stay": {
+          "name": "Hanoverian detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "centre": {
+          "name": "Second column · centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince Louis of Coburg",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Joseph de Ferraris",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Grenadiers and Jordis",
+              "role": "Three grenadier battalions and one line battalion",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "British and Hanoverian infantry",
+              "role": "Eight battalions including Abercromby’s three",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Barco Hussars",
+              "role": "Six squadrons in the column",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "British and Hanoverian cavalry",
+              "role": "Six squadrons",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "ben": {
+          "name": "Second column · right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Andreas von Benjowsky",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "aber": {
+          "name": "Second column · left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ralph Abercromby",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "14th Foot and 53rd Foot",
+              "role": "Two line battalions",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Combined battalion",
+              "role": "Flank companies of the 14th, 53rd and 37th Foot",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "bar": {
+          "name": "Barco Hussars",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "guard": {
+          "name": "Hanoverian Life Guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

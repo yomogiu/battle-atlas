@@ -28,6 +28,26 @@
       "J. Rickard · Battle of Hondschoote, 8 September 1793",
       "https://www.historyofwar.org/articles/battles_hondschoote.html",
       "The original 14,500 in Freytag’s screen, the successive attacks and York’s withdrawal from Dunkirk."
+    ],
+    [
+      "J. W. Fortescue · A History of the British Army, vol. IV, part I",
+      "https://archive.org/details/p1historyofbritish04fortuoft",
+      "Pp. 129–32. The withdrawal order, Freytag’s encounter at Rexpoëde, succession and formation of the line across the roads."
+    ],
+    [
+      "R. W. Phipps · The Armies of the First French Republic, vol. 1",
+      "https://archive.org/details/armiesoffirstfre0000phip_u1b5",
+      "Dispositions on 5 September, Vandamme and Moreau, Colaud’s brigade with the 4th Hussars, Leclaire at Bergues, the detour of Hédouville and the night at Rexpoëde."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Entries for Joseph and Gabriel d’Hédouville. Joseph commanded the advance guard of the Army of the North in September. Gabriel was with the Army of the Moselle."
+    ],
+    [
+      "George F. Nafziger · 793ECS · Anglo-Allied siege forces, Dunkirk, 24 May - 28 July 1793",
+      "https://web.archive.org/web/20161223082532id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECS.pdf",
+      "Pp. 1–2, Hanoverian, Austrian and Hessian contingents in August. Diepenbrock’s two grenadier battalions, Brentano and the two Erbprinz battalions. Their later distribution comes from the battle narrative."
     ]
   ],
   "view": [
@@ -648,7 +668,13 @@
             "location": "South of Houtkerque",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "4th Hussars",
+                "role": "Attached to the brigade at the opening, with Ney"
+              }
+            ]
           },
           {
             "id": "hed",
@@ -656,7 +682,7 @@
             "short": "Hédouville",
             "kind": "Division",
             "commanders": [
-              "Hédouville"
+              "Joseph de Hédouville"
             ],
             "note": "From Poperinge the division turned northwest across the Yser. It later made a long detour toward Bergues.",
             "at": [
@@ -666,7 +692,8 @@
             "location": "Southwest of Poperinge",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commandNote": "The commander here was Joseph, a relative of Gabriel d’Hédouville, who served on the Moselle."
           },
           {
             "id": "van",
@@ -679,7 +706,13 @@
             "note": "Vandamme reached the field by Roesbrugge, Rexpoëde and West-Cappel after the action near Reningelst.",
             "icon": "veteran",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Moreau’s volunteers",
+                "role": "Part of the flying column in Phipps’s opening list"
+              }
+            ]
           },
           {
             "id": "lec",
@@ -687,11 +720,11 @@
             "short": "Leclaire",
             "kind": "Canal flank",
             "commanders": [
-              "Leclaire"
+              "Théodore François Joseph Leclaire"
             ],
             "people": 3000,
             "estimate": true,
-            "note": "Three thousand came out of Bergues with Leclaire along the canal. This column gained the outer position west of the town.",
+            "note": "Phipps puts 6,000 with Leclaire at Bergues before the battle. Chuquet gives 3,000 in the column that came out along the canal and gained the outer position.",
             "at": [
               -62,
               -11
@@ -854,7 +887,13 @@
             "note": "The right held the canal and the approach to the port. The 3rd Grenadiers fought here.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "3rd Hanoverian Grenadiers",
+                "role": "Fought on the right at the canal"
+              }
+            ]
           },
           {
             "id": "hess",
@@ -891,7 +930,616 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The Anglo-Allied list identifies the Hanoverian grenadiers and both Erbprinz battalions before the siege. Chuquet distinguishes their later assignments at Hondschoote. Six and Phipps identify Joseph de Hédouville. The route follows the Bergues detour and leaves the actual attack on that side to Leclaire’s column of 3,000.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Army of the North",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Nicolas Houchard",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Covering corps before Dunkirk",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Freytag",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Johann Ludwig von Wallmoden",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "land": {
+          "name": "Western demonstration",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Landrin",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "jour": {
+          "name": "Division of the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Jourdan",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pierre Delbrel",
+              "role": "Representative with the centre",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Reserve battalions",
+              "role": "Committed during the struggle before Hondschoote",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "col": {
+          "name": "Advance guard and right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude Sylvestre Colaud",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "4th Hussars",
+              "role": "Attached to the brigade at the opening, with Ney",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "hed": {
+          "name": "Eastern division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph de Hédouville",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Flying column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dominique Joseph Vandamme",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Moreau’s volunteers",
+              "role": "Part of the flying column in Phipps’s opening list",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "lec": {
+          "name": "Bergues column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Théodore François Joseph Leclaire",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Orne volunteers",
+              "role": "At the head of the column",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "24th Line · Brie",
+              "role": "Reinforced the advance",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Paris foot gendarmes",
+              "role": "Fought beside the regulars",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "pursuit": {
+          "name": "Limited pursuit",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "2nd Hussars",
+              "role": "Mounted detachment",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Infantry",
+              "role": "One battalion in support",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "fre": {
+          "name": "Corps headquarters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Freytag",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "wall": {
+          "name": "Western force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ludwig von Wallmoden",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Von dem Bussche",
+              "role": "Countermarch toward Rexpoëde",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "2nd Hanoverian Grenadiers",
+              "role": "With the returning troops",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Grün-Laudon",
+              "role": "Attached Austrian companies",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "prus": {
+          "name": "Herzeele and Bambecque posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prüschenk",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Hessian jägers",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Grün-Laudon and dragoons",
+              "role": "Two companies and a squadron",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Dachenhausen",
+              "role": "A battalion and two squadrons at the bridge",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "lin": {
+          "name": "Eastern posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Linsingen",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "diep": {
+          "name": "Right wing on the canal",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Diepenbrock",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "3rd Hanoverian Grenadiers",
+              "role": "Fought on the right at the canal",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "hess": {
+          "name": "Cochenhausen’s counterattack",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Cochenhausen",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Erbprinz",
+              "role": "1st Battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Brentano Infantry",
+              "role": "Two companies",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "rear": {
+          "name": "Erbprinz rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -28,6 +28,21 @@
       "Wikipedia · Battle of Hondschoote",
       "https://en.wikipedia.org/wiki/Battle_of_Hondschoote",
       "The separation of the siege and covering armies and the retreat on Veurne after Hondschoote."
+    ],
+    [
+      "J. W. Fortescue · A History of the British Army, vol. IV, part I",
+      "https://archive.org/details/p1historyofbritish04fortuoft",
+      "Pp. 124–32. The northern expedition, coastal channel, Brilliant and the cutters, weather, sortie at Rosendaël and order to move the heavy baggage."
+    ],
+    [
+      "Daniel MacKinnon · Origin and Services of the Coldstream Guards, II",
+      "https://archive.org/details/originandservic02mackgoog",
+      "Late August and early September, route through Ypres and Furnes, Guards on the canal and service of the flank battalion."
+    ],
+    [
+      "George F. Nafziger · 793ECS · Anglo-Allied siege forces, Dunkirk, 24 May - 28 July 1793",
+      "https://web.archive.org/web/20161223082532id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECS.pdf",
+      "Pp. 1–2. British, Hanoverian, Austrian and Hessian organizations headed 15–18 August. The Hessian names and the separate Jordis and Sztáray entries are useful for identification."
     ]
   ],
   "view": [
@@ -461,7 +476,7 @@
             "icon": "guard",
             "columns": 4,
             "rows": 3,
-            "commandNote": "Souham commanded the place. Hoche served on the staff."
+            "commandNote": "Souham commanded the place. Chuquet describes Hoche as chief of staff, though Fortescue calls him a battalion commander."
           },
           {
             "id": "gren",
@@ -582,12 +597,16 @@
             "rows": 2,
             "roster": [
               {
+                "name": "Dundas and Abercromby",
+                "role": "Subordinate commands under d’Alton"
+              },
+              {
                 "name": "O’Donnell Free Corps and Tyrolean chasseurs",
                 "role": "Light troops in the approach"
               },
               {
                 "name": "Sztáray Infantry",
-                "role": "One battalion"
+                "role": "One battalion at the suburb"
               },
               {
                 "name": "British regulars",
@@ -618,8 +637,8 @@
                 "role": "Lieutenant generals"
               },
               {
-                "name": "Lake and Harcourt",
-                "role": "Among the brigade commanders"
+                "name": "Lake, Harcourt, Bork and Werneck",
+                "role": "Subordinate generals"
               }
             ]
           },
@@ -641,6 +660,10 @@
             "columns": 4,
             "rows": 2,
             "roster": [
+              {
+                "name": "Buttlar",
+                "role": "Lieutenant general"
+              },
               {
                 "name": "Mansel, Cochenhausen and Dallwigk",
                 "role": "Among the subordinate generals"
@@ -685,7 +708,7 @@
             "name": "HMS Brilliant",
             "short": "Brilliant",
             "kind": "British frigate",
-            "note": "The frigate arrived on 29 August. A storm drove her off before the main naval force arrived.",
+            "note": "Brilliant arrived with a few armed cutters on 29 August. A storm drove her off. York still lacked the support of the main squadron.",
             "icon": "ship"
           },
           {
@@ -698,7 +721,534 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Chuquet’s siege list separates d’Alton and the two lines from Freytag’s inland force. The Anglo-Allied table covers both forces and bears the earlier dates 15–18 August. The Guards history records their march to Ghyvelde on the 22nd. Fortescue confirms the frigate, its escort and the baggage order.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Garrison and coastal flotilla",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "O’Meara",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Joseph Souham",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army before Dunkirk",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of York",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "camp": {
+          "name": "Ghyvelde camp and coastal posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Ghyvelde",
+              "role": "Main camp",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Zuydcoote and Leffrinckoucke",
+              "role": "Detached coastal positions",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "town": {
+          "name": "Dunkirk garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Souham",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Lazare Hoche",
+              "rating": "disputed",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "gren": {
+          "name": "Grenadiers from the garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Nouë",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "sea": {
+          "name": "Dunkirk flotilla",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "children": [
+            {
+              "name": "Inshore craft",
+              "role": "Coastal patrol",
+              "rating": "illustrative",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Supporting craft",
+              "role": "Farther offshore",
+              "rating": "illustrative",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "north": {
+          "name": "Dune column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "village": {
+          "name": "Rosendaël column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "south": {
+          "name": "Canal and chapel approaches",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "land": {
+          "name": "Reinforcements from inland",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Landrin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Allied advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count d’Alton",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Dundas and Abercromby",
+              "role": "Subordinate commands under d’Alton",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "O’Donnell Free Corps and Tyrolean chasseurs",
+              "role": "Light troops in the approach",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Sztáray Infantry",
+              "role": "One battalion at the suburb",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "British regulars",
+              "role": "Four battalions in the Rosendaël action",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "first": {
+          "name": "First line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "József Alvinczi",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Erskine and Wurmb",
+              "role": "Lieutenant generals",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Lake, Harcourt, Bork and Werneck",
+              "role": "Subordinate generals",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "second": {
+          "name": "Second line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Biela",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Buttlar",
+              "role": "Lieutenant general",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Mansel, Cochenhausen and Dallwigk",
+              "role": "Among the subordinate generals",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "hess": {
+          "name": "Reinforcements at Rosendaël",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wurmb",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Eschwege and Wurmb",
+              "role": "Grenadier battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Prince Charles and Kospoth",
+              "role": "Regiments sent to assist",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "jordis": {
+          "name": "Jordis Infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "brill": {
+          "name": "HMS Brilliant",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "train": {
+          "name": "Heavy baggage",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

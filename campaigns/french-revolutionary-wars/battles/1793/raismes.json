@@ -33,6 +33,21 @@
       "Arthur Chuquet · Valenciennes (1793), ch. 9",
       "https://www.mediterranee-antique.fr/Auteurs/Fichiers/ABC/Chuquet/G_Revolution/T10/Valenc_9.htm",
       "Section I for Chancel’s blockade, the terms of 10 July and the departure on 13 July."
+    ],
+    [
+      "J. W. Fortescue · A History of the British Army, vol. IV, part I",
+      "https://archive.org/details/p1historyofbritish04fortuoft",
+      "Pp. 105–07. The brigade of three battalions at Nivelle, Knobelsdorff’s request, the forest road, losses of the Coldstream and the French withdrawal."
+    ],
+    [
+      "Daniel MacKinnon · Origin and Services of the Coldstream Guards, II",
+      "https://archive.org/details/originandservic02mackgoog",
+      "1793, formation of Lake’s brigade and the action of 8 May. The march from Orcq through Maulde and Saint-Amand, Pennington’s battalion, Bosville and Gascoyne."
+    ],
+    [
+      "George F. Nafziger · 793ECL · French Army of the Center or the Ardennes, 13 May 1793",
+      "https://web.archive.org/web/20161222181232id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECL.pdf",
+      "P. 1. 17th Line and Mayenne-et-Loire under the Army of the Centre or Ardennes, five days after the action. Their position during the retreat comes from Chuquet."
     ]
   ],
   "view": [
@@ -680,9 +695,10 @@
             "short": "York",
             "kind": "British Foot Guards",
             "commanders": [
-              "Duke of York"
+              "Duke of York",
+              "Gerard Lake"
             ],
-            "note": "Two battalions stayed in support when the Coldstream battalion went forward.",
+            "note": "Lake commanded the Guards brigade under York. Two battalions stayed in support when the Coldstream moved into the woods.",
             "at": [
               -6,
               -44
@@ -710,14 +726,502 @@
             "commanders": [
               "Lowther Pennington"
             ],
-            "note": "Pennington’s battalion came out of the trees and had to retire. It is part of York’s brigade.",
+            "note": "MacKinnon puts about 600 rank and file under Pennington. The Coldstream followed the French into the forest and retired to the brigade.",
             "icon": "officer",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Bosville and Gascoyne",
+                "role": "Commanders with the two right companies at the ditch"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "Chuquet names the French columns and singles out the 17th and 1st Mayenne-et-Loire during the retreat. Both regiments appear on the Ardennes list of 13 May. Fortescue and the Coldstream history identify the battalion that entered the wood. The latter names Pennington and two of his company officers.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Army of the North",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Auguste Dampierre",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "François Joseph Drouot de Lamarche",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army of the Coalition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince Josias of Saxe-Coburg",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "left": {
+          "name": "La Marlière’s left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dominique Prosper de Chermont",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "name": "La Marlière’s centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Collier de La Marlière",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "des": {
+          "name": "La Marlière’s right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Joseph Leyris Desponchès",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "hed": {
+          "name": "Troops in the Raismes woods",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hédouville",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "lam": {
+          "name": "Frontal column at Vicoigne",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Joseph Drouot de Lamarche",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "kil": {
+          "name": "Road column from Anzin",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Edward Jennings de Kilmaine",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dam": {
+          "name": "Dampierre’s supporting column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Auguste Dampierre",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "17th Infantry",
+              "role": "Line regiment",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "1st Mayenne-et-Loire",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "chancel": {
+          "name": "Blockaded garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Nestor de Chancel",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "prus": {
+          "name": "Prussian forest posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Knobelsdorff",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "wen": {
+          "name": "Vicoigne village",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Franz Xaver von Wenckheim",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Württemberg, Ligne and Vierset",
+              "role": "Walloon regiments in Austrian service",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Kalkstein and Knobelsdorff",
+              "role": "Prussian detachments",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "cl": {
+          "name": "Raismes sector",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François de Clerfayt",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "york": {
+          "name": "Guards Brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of York",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Gerard Lake",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st and 3rd Foot Guards",
+              "role": "Supporting battalions",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Coldstream Guards",
+              "role": "Separate track on arrival",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "cold": {
+          "name": "Coldstream Guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lowther Pennington",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Bosville and Gascoyne",
+              "role": "Commanders with the two right companies at the ditch",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
