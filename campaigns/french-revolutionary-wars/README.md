@@ -115,6 +115,8 @@ On 16 October [Urrutia wrote from Irurtzun and Horcasitas from Sorauren, pp. 127
 
 [Colomera’s account of 24 November, pp. 1418–20](https://www.boe.es/datos/pdfs/BOE//1794/096/A01417-01425.pdf), gives the villages of Olabe and Olaiz, each on a different side of the Ultzama. The sequence fits these neighbouring places better than the more distant Olagüe in Beaulac. The next day’s action and the account of the killing of prisoners come from the French narrative.
 
+**The Deba ridge.** Follow [the assembly at Elgeta](battles/1794/elgeta.json) from the crossings at Sasiola and the left bank at Elgoibar. [Mendizábal’s report, pp. 1475–76](https://www.boe.es/datos/pdfs/BOE//1794/100/A01473-01476.pdf), picks up the story where Beaulac turns to the army’s winter quarters. It separates the day in the woods at Asentzio on 30 November from the Spanish return to Bergara on 2 December.
+
 **Two roads through Vitoria, 1795.** The French crossed the [Deba](battles/1795/deba.json) on the coast, returned to [Lekunberri](battles/1795/lekunberri-1795.json) and forced the way west at [Irurtzun](battles/1795/irurtzun.json). In [the race for Vitoria and Bilbao](battles/1795/vitoria.json), watch the direction each army takes through Durango. Troops still fought at [Ollaregi](battles/1795/ollaregi.json) back in Navarre. The advance ended with a crossing and a reversal at [Miranda de Ebro](battles/1795/miranda.json). The news from Basel reached the camp above La Puebla on 5 August.
 
 ## The Alpine and Mediterranean fronts

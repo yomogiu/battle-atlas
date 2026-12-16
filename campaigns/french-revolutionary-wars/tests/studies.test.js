@@ -1041,6 +1041,15 @@ test('the two battalions of Princesa arrive separately on Crespo’s wing', () =
   assert.deepEqual(unit(b, 'bas').pos[2], b.pack.places.Zubiri);
 });
 
+test('Mendizábal recalls the men from Sasiola and returns after the action on the ridge', () => {
+  const b = studies.get('elgeta');
+  const bridge = b.pack.places['Deba crossing'][0];
+  assert(unit(b, 'biz').pos[0][1] > b.pack.places.Sasiola[1]);
+  assert(unit(b, 'hill').pos[3][0] < bridge);
+  assert(unit(b, 'hill').pos[4][0] > bridge);
+  assert.deepEqual(unit(b, 'men').pos.at(-1), b.pack.places.Bergara);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
