@@ -941,6 +941,26 @@ test('Neerwinden distinguishes the front line, the village and the Halle detachm
   assert.equal(b.pack.orderOfBattle.verification.units.line.commanders[0].rating, 'disputed');
 });
 
+test('the two Ferrands and the transfer from Balland remain distinct', () => {
+  const before = studies.get('valenciennes-1793').pack.orderOfBattle;
+  const town = unit(studies.get('dunkirk-1793'), 'town');
+  assert.deepEqual(before.sides[0].commanders, ['Jean Henri Becays Ferrand']);
+  assert(town.commanders.includes('Jacques Ferrand'));
+  const b = studies.get('wattignies');
+  const army = b.pack.orderOfBattle.sides[0];
+  assert.deepEqual(unit(b, 'gar').commanders, ['Jacques Ferrand']);
+  assert(unit(b, 'gar').separate);
+  const divisions = ['fro', 'bal', 'duq', 'cord', 'bea'].map((key) => unit(b, key));
+  assert.equal(divisions.flatMap((u) => u.roster).length, 110);
+  for (const u of divisions) {
+    const sum = u.roster.reduce((n, r) => n + parseInt(r.role.replace(',', ''), 10), 0);
+    assert.equal(sum, u.people);
+  }
+  assert.equal(army.people, 43754);
+  assert.equal(army.units.reduce((n, u) => n + (u.people ?? 0), 0), army.people);
+  assert.equal(unit(b, 'jou').people, undefined);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

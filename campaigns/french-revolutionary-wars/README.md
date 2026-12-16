@@ -50,6 +50,10 @@ The next commander, Dampierre, fell in the attempt to relieve Condé at [Raismes
 
 Open the [Dunkirk siege](battles/1793/dunkirk-1793.json) and [Hondschoote](battles/1793/hondschoote.json) together. York faced the port, while a dispersed covering army stood between him and Houchard. The defeat of that army forced York to leave. In October Jourdan’s move toward [Wattignies](battles/1793/wattignies.json) brought relief to Maubeuge. The French right at Obrechies and the force that actually took Wattignies had very different experiences on the second day.
 
+**Who commanded the garrison?** Jean Henri Becays Ferrand defended Valenciennes. Jacques Ferrand replaced Souham at Dunkirk on 5 September. By October he was in charge at Maubeuge. The [September return](https://web.archive.org/web/20161222181634id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IBK.pdf) distinguishes the town garrison under Gudin from the camp under Colomb.
+
+**Count the relief army once.** The [15 October list](https://web.archive.org/web/20161222181732id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793JBL.pdf) gives 110 entries in five divisions. They sum to 43,754. Compare the [8 October list](https://web.archive.org/web/20161224024515id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793JBN.pdf) before carrying numbers forward. The 7th Jura alone goes from 577 to 377 on paper. The lists give no reason for the difference. When Jourdan moves to the right on the night of 15 October, his 6,000 have already been counted with Balland.
+
 ### The Rhine, the Vosges and the Lauter
 
 The [second siege of Mainz](battles/1793/mainz-1793.json) reversed the outcome of 1792. Its terms released the garrison for service in western France. In the east a French defeat at [Pirmasens](battles/1793/pirmasens.json) was followed by the loss of the [Lines of Wissembourg](battles/1793/wissembourg-1793.json). The road into Alsace lay open and Landau was isolated.

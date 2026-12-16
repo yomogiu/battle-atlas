@@ -40,6 +40,21 @@
       "Late August and early September, route through Ypres and Furnes, Guards on the canal and service of the flank battalion."
     ],
     [
+      "R. W. Phipps · The Armies of the First French Republic, vol. 1",
+      "https://archive.org/details/armiesoffirstfre0000phip_u1b5",
+      "The replacement of Souham on 5 September, his return on 11 September and the role of Hoche. Compare the name of the first governor with Six."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Jacques Ferrand, command at Dunkirk from 5 to 11 September and subsequent transfer to Maubeuge."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Thomas O’Meara and Jacques O’Moran. The former commanded Dunkirk until his suspension on 25 August. O’Moran had been arrested on 6 August."
+    ],
+    [
       "George F. Nafziger · 793ECS · Anglo-Allied siege forces, Dunkirk, 24 May - 28 July 1793",
       "https://web.archive.org/web/20161223082532id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECS.pdf",
       "Pp. 1–2. British, Hanoverian, Austrian and Hessian organizations headed 15–18 August. The Hessian names and the separate Jordis and Sztáray entries are useful for identification."
@@ -428,10 +443,11 @@
         "label": "France",
         "flag": "france",
         "commanders": [
-          "O’Meara",
-          "Joseph Souham"
+          "Thomas O’Meara",
+          "Joseph Souham",
+          "Jacques Ferrand"
         ],
-        "commandNote": "O’Meara held command when York appeared. Souham arrived on 26 August. Orders briefly displaced him before his reinstatement. Adjutant General Lazare Hoche took a leading part in the defence.",
+        "commandNote": "O’Meara held the place when York appeared. Souham arrived on 26 August. Jacques Ferrand replaced him on 5 September and held command when York left. Souham resumed command on 11 September.",
         "units": [
           {
             "id": "camp",
@@ -465,6 +481,7 @@
             "kind": "Town defence",
             "commanders": [
               "Joseph Souham",
+              "Jacques Ferrand",
               "Lazare Hoche"
             ],
             "note": "Hoche helped sustain the defence. The garrison supplied the parties shown in the sorties.",
@@ -476,7 +493,7 @@
             "icon": "guard",
             "columns": 4,
             "rows": 3,
-            "commandNote": "Souham commanded the place. Chuquet describes Hoche as chief of staff, though Fortescue calls him a battalion commander."
+            "commandNote": "Souham and then Ferrand commanded the place. Chuquet and Phipps give Hoche the post of chief of staff. Fortescue calls him a battalion commander."
           },
           {
             "id": "gren",
@@ -727,16 +744,19 @@
       "nafziger": {
         "coverage": "context",
         "sources": [
-          6
+          9
         ]
       },
-      "summary": "Chuquet’s siege list separates d’Alton and the two lines from Freytag’s inland force. The Anglo-Allied table covers both forces and bears the earlier dates 15–18 August. The Guards history records their march to Ghyvelde on the 22nd. Fortescue confirms the frigate, its escort and the baggage order.",
+      "summary": "Chuquet’s siege list separates d’Alton and the two lines from Freytag’s inland force. The Anglo-Allied table covers both forces and bears the earlier dates 15–18 August. Six confirms O’Meara at the start and Ferrand from 5 September. Phipps gives O’Moran for the earlier command, but he had been arrested on 6 August. Fortescue confirms the frigate, its escort and the baggage order.",
       "sources": [
         1,
         2,
         4,
         5,
-        6
+        6,
+        7,
+        8,
+        9
       ],
       "sides": [
         {
@@ -755,10 +775,12 @@
           },
           "commanders": [
             {
-              "name": "O’Meara",
-              "rating": "documented",
+              "name": "Thomas O’Meara",
+              "rating": "disputed",
               "sources": [
-                1
+                1,
+                6,
+                8
               ]
             },
             {
@@ -766,7 +788,17 @@
               "rating": "documented",
               "sources": [
                 1,
-                4
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Jacques Ferrand",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7
               ]
             }
           ]
@@ -844,14 +876,16 @@
             "rating": "documented",
             "sources": [
               1,
-              4
+              4,
+              6
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               1,
-              4
+              4,
+              6
             ]
           },
           "commanders": [
@@ -860,7 +894,17 @@
               "rating": "documented",
               "sources": [
                 1,
-                4
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Jacques Ferrand",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7
               ]
             },
             {
@@ -868,7 +912,8 @@
               "rating": "disputed",
               "sources": [
                 1,
-                4
+                4,
+                6
               ]
             }
           ]
@@ -1046,7 +1091,7 @@
               "rating": "documented",
               "sources": [
                 1,
-                6
+                9
               ]
             },
             {
@@ -1055,7 +1100,7 @@
               "rating": "documented",
               "sources": [
                 1,
-                6
+                9
               ]
             },
             {
@@ -1088,7 +1133,7 @@
               "rating": "documented",
               "sources": [
                 1,
-                6
+                9
               ]
             }
           ],
@@ -1183,7 +1228,7 @@
               "rating": "documented",
               "sources": [
                 1,
-                6
+                9
               ]
             },
             {
@@ -1192,7 +1237,7 @@
               "rating": "documented",
               "sources": [
                 1,
-                6
+                9
               ]
             }
           ]
@@ -1203,7 +1248,7 @@
             "rating": "documented",
             "sources": [
               1,
-              6
+              9
             ]
           },
           "participation": {
@@ -1598,7 +1643,7 @@
     {
       "time": "6 Sep",
       "title": "Four columns come out",
-      "why": "The two largest parties reach Rosendaël and the dunes. One briefly plants a flag on a high dune. Jordis recovers the gardens and the columns return.",
+      "why": "Jacques Ferrand took over from Souham yesterday. His columns reach Rosendaël and the dunes, briefly planting a flag on a high dune. Jordis recovers the gardens and the columns return.",
       "cues": [
         [
           0.0,
