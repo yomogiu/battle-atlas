@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 382 studies contain 18,143 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 384 studies contain 18,213 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 229 | 21 | 193 | 15 |
+| [1794](oob/1794.md) | 231 | 21 | 195 | 15 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 382 | 51 | 291 | 40 |
+| **Total** | 384 | 51 | 293 | 40 |
 
 ## 1792
 
@@ -370,6 +370,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [The investment of Maastricht](oob/1794.md#maastricht-investment) · 22 September – 14 October 1794
 - [Siege of Fort Crèvecoeur](oob/1794.md#crevecoeur) · 23–28 September 1794
 - [The bridge boats at Heerewaarden](oob/1794.md#heerewaarden) · 23–25 September 1794
+- [Moreau on the Maas](oob/1794.md#venlo-approach) · 29 September – 15 October 1794
 - [Battle of Aldenhoven](oob/1794.md#aldenhoven) · 2–3 October 1794
 - [The plateau before Jülich](oob/1794.md#aldenhoven-plateau) · 2–3 October 1794
 - [The fighting at Düren](oob/1794.md#dueren) · 2 October 1794
@@ -379,6 +380,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [The western advance to Lekunberri](oob/1794.md#lekunberri) · 15–18 October 1794
 - [Delaborde at Mezkiritz](oob/1794.md#mezkiritz) · 15–17 October 1794
 - [Orbaizeta and the escape from Roncesvalles](oob/1794.md#orbaizeta) · 15–18 October 1794
+- [Siege of Venlo](oob/1794.md#venlo) · 15–30 October 1794
 - [Crossing the Maas at Alphen](oob/1794.md#alphen) · 17–19 October 1794
 - [Battle of Puiflijk](oob/1794.md#puiflijk) · 19 October 1794
 - [Siege of Nijmegen](oob/1794.md#nijmegen) · 27 October – 8 November 1794

@@ -3031,6 +3031,30 @@ test('The Waal ferry returns to the south bank after the bridge of boats burns',
   assert.deepEqual(unit(b, 'pi').pos[8], p['Towards Ravenstein']);
 });
 
+test('The ferry at Roermond precedes the separate bridge at Tegelen', () => {
+  const b = studies.get('venlo-approach');
+  const [bridge] = b.pack.terrain.bridges;
+  assert.equal(bridgeType(bridge, 5), 'absent');
+  assert.equal(bridgeType(bridge, 6), 'pontoon');
+  assert.deepEqual(unit(b, 'co').pos[3], b.pack.places.Grubbenvorst);
+  assert.ok(unit(b, 'bt').pos[4]);
+  assert.deepEqual(unit(b, 'co').pos[5], b.pack.places.Tegelen);
+  assert.deepEqual(unit(b, 'co').pos[6], b.pack.places.Straelen);
+  assert.ok(unit(b, 'la').pos[6][0] > b.pack.places['Tegelen bridge'][0]);
+});
+
+test('Venlo opens its southern line first and holds the town until after the gate changes hands', () => {
+  const b = studies.get('venlo');
+  assert.ok(unit(b, 'sy').pos[2]);
+  assert.equal(unit(b, 'fi').pos[2], null);
+  assert.ok(unit(b, 'fi').pos[3]);
+  assert.equal(unit(b, 'lo').pos[3], null);
+  assert.ok(unit(b, 'lo').pos[4][1] < 0);
+  assert.ok(unit(b, 'ft').pos[6]);
+  assert.deepEqual(unit(b, 'gt').pos[7], b.pack.places['Gate of Roermond']);
+  assert.deepEqual(unit(b, 'pf').pos[8], b.pack.places['Towards Geldern']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3064,6 +3088,7 @@ const crossings = new Map([
   ['sluis', ['Low tide passage']],
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
+  ['venlo-approach', ['Roermond ferry']],
   ['aywaille', ['Sougné ford', 'Nonceveux passage']],
   ['aldenhoven', ['Mariaweiler ford', 'Southern crossing', 'Winden passage', 'Ratheim passage']],
   ['dueren', ['Mariaweiler passage', 'Düren approach', 'Lendersdorf passage', 'Winden ford']],

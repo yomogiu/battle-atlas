@@ -727,6 +727,12 @@ The [sortie of 4 November](battles/1794/nijmegen-sortie.json) compares the [Fren
 
 The [evacuation](battles/1794/waal-bridge.json) separates the bridge of boats from the ferry. Compare [York’s report](https://www.thegazette.co.uk/London/issue/13724/data.pdf), [Dejean’s account](https://archive.org/details/relationsdespri00mussgoog/page/n535/mode/2up) and the diary, pp. 108–139. The extract of the letter from Ravenstein on 9 November lists the rear guard, Bentinck, a detachment of Randwijk, Swiss of Gumoens and a few British soldiers. Its 1,025 includes the roughly 400 on the ferry. The seven rank entries total 1,026. The terms name the Molenpoort and nine in the morning for departure.
 
+### Moreau and Laurent at Venlo · 29 September – 30 October 1794
+
+[Moreau’s approach](battles/1794/venlo-approach.json) follows the brigades from Vierlingsbeek, the boat crossing and restored ferry at Roermond, and the new pontoon bridge at Tegelen. Compère appears with Bonnaud in July (794GCG, p. 3) and with Moreau in [Poitevin’s report](https://archive.org/details/relationsdespri00mussgoog/page/n506/mode/2up). Poitevin dates Moreau’s departure to take command to 15 October. [Dejean](https://archive.org/details/relationsdespri00mussgoog/page/n528/mode/2up) dates the transfer from Pichegru to 24 October.
+
+[Venlo](battles/1794/venlo.json) uses [plate XVII](https://archive.org/details/relationsdespri01mussgoog/page/n79/mode/2up) and the [Dutch survey](https://www.topotijdreis.nl/kaart/1850/10/209158/376268). The demonstration at Saint-Michel accompanies the opening of the upstream line. The 1st Finistère Battalion (794GCG, p. 2) returns with the displaced guard on 21 October. The lower works are later. [The signatures](https://archive.org/details/relationsdespri00mussgoog/page/n520/mode/2up) date the agreement to the 26th. In the reply to article III the projected departure is on the 29th, by way of Geldern, Cleves and Nijmegen. [Poitevin](https://archive.org/details/relationsdespri00mussgoog/page/n512/mode/2up) reports about 1,900 men leaving on the 30th for Heusden.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
