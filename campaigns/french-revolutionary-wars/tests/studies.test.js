@@ -778,6 +778,19 @@ test('the siege uses the 4 December commands without adding later rolls to the f
   assert.deepEqual(unit(b, 'm').pos.at(-1), b.pack.places.Arsenal);
 });
 
+test('the old basin survives and the harbour boats depart ahead of the guard at La Malgue', () => {
+  const dock = studies.get('toulon-arsenal');
+  const out = studies.get('toulon-evacuation');
+  assert(unit(dock, 'o').pos.every((p) => distance(p, dock.pack.places['Old basin']) === 0));
+  assert(!unit(dock, 'n').pos[4] && unit(dock, 't').pos[4]);
+  assert.deepEqual(unit(dock, 's').pos.at(-1), dock.pack.places['Towards the narrows']);
+  assert(unit(out, 'b').pos[0][1] > 0);
+  assert.deepEqual(unit(out, 'g').pos[4], out.pack.places['La Malgue']);
+  assert.deepEqual(unit(out, 'l').pos[2], out.pack.places.Postern);
+  assert(unit(out, 'h').pos[6][0] > unit(out, 'k').pos[6][0]);
+  assert(unit(out, 'h').pos[6][0] > unit(out, 'd').pos[6][0]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
