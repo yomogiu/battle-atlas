@@ -6,6 +6,7 @@
   "additionalProperties": false,
   "required": ["sides"],
   "properties": {
+    "verification": { "$ref": "#/$defs/verification" },
     "strengthAt": { "$ref": "#/$defs/text", "maxLength": 90 },
     "fleetAt": { "$ref": "#/$defs/text", "maxLength": 90 },
     "sides": {
@@ -26,6 +27,104 @@
       "not": { "pattern": "[<\\u0000]" }
     },
     "shortText": { "$ref": "#/$defs/text", "maxLength": 100 },
+    "citations": {
+      "description": "One-based positions in the enclosing study's source list. The compiler checks bounds and repeated URLs.",
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 40,
+      "items": { "type": "integer", "minimum": 1, "maximum": 40 }
+    },
+    "rating": {
+      "type": "object",
+      "required": ["rating", "sources"],
+      "properties": {
+        "rating": { "enum": ["corroborated", "documented", "limited", "disputed", "unverified", "illustrative"] },
+        "sources": { "$ref": "#/$defs/citations" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "rating": { "enum": ["corroborated", "disputed"] } } },
+          "then": { "properties": { "sources": { "minItems": 2 } } }
+        },
+        {
+          "if": { "properties": { "rating": { "enum": ["documented", "limited"] } } },
+          "then": { "properties": { "sources": { "minItems": 1 } } }
+        },
+        {
+          "if": { "properties": { "rating": { "const": "unverified" } } },
+          "then": { "properties": { "sources": { "maxItems": 0 } } }
+        }
+      ]
+    },
+    "claim": { "$ref": "#/$defs/rating", "unevaluatedProperties": false },
+    "countClaim": {
+      "$ref": "#/$defs/rating",
+      "unevaluatedProperties": false,
+      "required": ["value"],
+      "properties": { "value": { "type": "integer", "minimum": 1, "maximum": 99999999 } }
+    },
+    "commandClaim": {
+      "$ref": "#/$defs/rating",
+      "unevaluatedProperties": false,
+      "required": ["name"],
+      "properties": { "name": { "$ref": "#/$defs/shortText" } }
+    },
+    "entryClaim": {
+      "$ref": "#/$defs/rating",
+      "unevaluatedProperties": false,
+      "required": ["name", "role"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text", "maxLength": 90 },
+        "role": { "$ref": "#/$defs/text", "maxLength": 120 }
+      }
+    },
+    "assessment": {
+      "description": "The compiler matches counts, labels, names, roles and list positions to the corresponding side or unit.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "identity", "participation"],
+      "properties": {
+        "name": { "$ref": "#/$defs/text", "maxLength": 80 },
+        "identity": { "$ref": "#/$defs/claim" },
+        "participation": { "$ref": "#/$defs/claim" },
+        "people": { "$ref": "#/$defs/countClaim" },
+        "vessels": { "$ref": "#/$defs/countClaim", "properties": { "value": { "maximum": 99999 } } },
+        "commanders": { "type": "array", "minItems": 1, "maxItems": 25, "items": { "$ref": "#/$defs/commandClaim" } },
+        "children": { "type": "array", "minItems": 1, "maxItems": 18, "items": { "$ref": "#/$defs/entryClaim" } },
+        "roster": { "type": "array", "minItems": 1, "maxItems": 100, "items": { "$ref": "#/$defs/entryClaim" } },
+        "note": { "$ref": "#/$defs/text" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["checked", "nafziger", "summary", "sources", "sides", "units"],
+      "properties": {
+        "checked": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "nafziger": {
+          "type": "object",
+          "required": ["coverage", "sources"],
+          "additionalProperties": false,
+          "properties": {
+            "coverage": { "enum": ["direct", "context", "none"] },
+            "sources": { "$ref": "#/$defs/citations" }
+          },
+          "if": { "properties": { "coverage": { "const": "none" } } },
+          "then": { "properties": { "sources": { "maxItems": 0 } } },
+          "else": { "properties": { "sources": { "minItems": 1 } } }
+        },
+        "summary": { "$ref": "#/$defs/text" },
+        "sources": { "$ref": "#/$defs/citations", "minItems": 1 },
+        "sides": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/$defs/assessment" } },
+        "units": {
+          "type": "object",
+          "minProperties": 2,
+          "maxProperties": 100,
+          "propertyNames": { "$ref": "#/$defs/unit/properties/id" },
+          "additionalProperties": { "$ref": "#/$defs/assessment" }
+        }
+      }
+    },
     "point": {
       "type": "array",
       "minItems": 2,

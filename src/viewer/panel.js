@@ -1,6 +1,7 @@
 import { headcount, isVessel } from '../engine/index.js';
 import { min } from '../engine/math.js';
 import { $, $$, attr } from '../ui/dom.js';
+import { evidencePanel } from './evidence.js';
 import { reviewNote } from './guide.js';
 import { flagIcon, icon, portrait } from '../ui/icons.js';
 import {
@@ -224,6 +225,7 @@ export function showPanel(
     '</div><p>' +
     attr(u.note) +
     '</p>' +
+    evidencePanel(battle, u) +
     (!loc
       ? '<button id="arrival" class="textBtn">View at ' +
         battle.stages[u.pos.findIndex(Boolean)][0] +

@@ -240,6 +240,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
     working = JSON.parse(JSON.stringify(input));
     editingId = existing;
     if (!editingId && atlas.some((b) => b.id === working.id)) {
+      delete working.orderOfBattle.verification;
       working.id = unique(working.id + '-copy');
       working.name = working.name.slice(0, 82) + ' (copy)';
     }
@@ -312,6 +313,13 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
   const workScene = () => working.scenes[chapter];
   function markEdit() {
     changed = true;
+    // A derived draft cannot inherit the published study's assessments.
+    // The JSON editor accepts an explicitly supplied, validated replacement.
+    if (page !== 'file' && working.orderOfBattle.verification) {
+      delete working.orderOfBattle.verification;
+      message('Draft changed. Review the sources again before adding evidence ratings.');
+      return;
+    }
     message('Unsaved changes · Preview to check the playthrough.');
   }
   function changeFigure(u, value) {

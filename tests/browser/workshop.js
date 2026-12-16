@@ -18,7 +18,9 @@ export async function exerciseWorkshop(page, downloadJSON, offline) {
   assert.equal(await page.locator('#workBase option[value="bastille"]').count(), 0);
   await page.selectOption('#workBase', 'fort-cumberland');
   await page.waitForSelector('#workshop[aria-busy="false"]');
-  const start = unit(await read());
+  const copy = await read();
+  assert(!('verification' in copy.orderOfBattle));
+  const start = unit(copy);
   assert.equal(start.rows, 2);
   await tab('roster');
   await pick('boat');

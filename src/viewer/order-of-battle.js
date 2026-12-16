@@ -1,6 +1,7 @@
 import { headcount, isVessel } from '../engine/index.js';
 import { orderOfBattleReport } from '../library/order-of-battle.js';
 import { attr, download } from '../ui/dom.js';
+import { evidencePanel } from './evidence.js';
 import { reviewNote } from './guide.js';
 import { flagIcon, icon, portrait } from '../ui/icons.js';
 
@@ -149,6 +150,7 @@ export function renderRoster(battle, units, step) {
   return (
     summary +
     tools +
+    evidencePanel(battle) +
     find +
     groups +
     others +

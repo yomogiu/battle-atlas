@@ -3,6 +3,7 @@ import { migrateV1 } from './legacy.js';
 import { compileOrderOfBattle } from './order-of-battle.js';
 import { compileScenes } from './scenes.js';
 import { makeField } from './terrain/field.js';
+import { validateEvidence } from './validation/evidence.js';
 import { compilePlaces, validateMetadata } from './validation/metadata.js';
 import { terrainCheck } from './validation/terrain.js';
 import { check, limit, obj } from './validation/values.js';
@@ -26,6 +27,7 @@ function createCompiler(extensions = new Map()) {
     const positions = compilePlaces(pack);
     const { places } = positions;
     const forces = compileOrderOfBattle(pack.orderOfBattle, positions.resolve);
+    validateEvidence(pack.orderOfBattle, pack.sources);
     const { story, symbols } = compileScenes(pack, forces, positions);
     function build() {
       const scene = preset ? preset.build() : makeField(terrain);
