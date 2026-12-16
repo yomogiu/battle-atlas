@@ -129,4 +129,31 @@ function paintWagon(pixel, side, selected = false, stride = 0) {
   }
 }
 
-export { paintRider, paintShip, paintWagon };
+// A spherical silk envelope in a rope net. The small pendant uses the atlas side colour.
+function paintBalloon(pixel, side, selected = false) {
+  const ink = selected ? '#ffdf63' : '#37293b';
+  const rope = '#705037';
+  for (const [y, a] of [6, 4, 3, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 3, 4, 6].entries()) {
+    pixel(a, y, 20 - 2 * a, 1, ink);
+    if (y === 0 || y === 15) continue;
+    pixel(a + 1, y, 18 - 2 * a, 1, y < 11 ? '#efb34e' : '#be743c');
+    pixel(16 - a, y, 3, 1, y < 10 ? '#c27938' : '#8e5031');
+    if (y < 8) pixel(a + 2, y, 3, 1, '#ffe9a0');
+    const seam = round((10 - a) * 0.55);
+    for (const x of [9 - seam, 9, 9 + seam]) pixel(x, y, 1, 1, '#87552c');
+  }
+  for (const y of [4, 9, 13]) {
+    const a = y === 4 ? 3 : y === 9 ? 2 : 4;
+    pixel(a, y, 20 - 2 * a, 1, rope);
+  }
+  for (const x of [5, 14]) pixel(x, 14, 1, 3, ink);
+  for (const x of [6, 13]) pixel(x, 17, 1, 3, ink);
+  pixel(9, 16, 2, 3, rope);
+  pixel(14, 15, 5, 3, side ? '#c72d2a' : '#2351a7');
+  pixel(14, 15, 5, 1, '#fff3c9');
+  pixel(6, 19, 8, 4, ink);
+  pixel(7, 20, 6, 2, '#af6735');
+  pixel(7, 20, 4, 1, '#f5bd6b');
+}
+
+export { paintBalloon, paintRider, paintShip, paintWagon };

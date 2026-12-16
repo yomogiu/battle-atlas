@@ -61,6 +61,7 @@ function fieldActors(W, step, battle, t = 1) {
               icon: u.icon,
               id: u.id,
               scale: 0.73,
+              ...(u.icon === 'balloon' && { anchor: W.terrain(X, Z) }),
               sub,
               walking,
               direction,
@@ -68,7 +69,7 @@ function fieldActors(W, step, battle, t = 1) {
             });
           }
       }
-      if (army.flag !== 'none' && !vessel && !wagon && u.icon !== 'citizen')
+      if (army.flag !== 'none' && !vessel && !wagon && u.icon !== 'citizen' && u.icon !== 'balloon')
         flags.push({ x, z, h, style: army.flag, size: 0.83 });
     }
   for (const [x, z] of scene.smoke || []) clouds.push({ x, z, h: W.terrain(x, z) + 2, big: true });

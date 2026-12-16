@@ -1,4 +1,4 @@
-import { paintRider, paintShip, paintWagon } from './sprites.js';
+import { paintBalloon, paintRider, paintShip, paintWagon } from './sprites.js';
 import { abs, clamp, floor, max, round, sin } from '../math.js';
 import { isVessel } from '../order-of-battle.js';
 
@@ -40,6 +40,26 @@ function drawActors(ctx, base, cam, actors, time, active, hover, showTroops, sho
       if (!f.visible) continue;
       let selected = (hover || active) === id && (child === -1 || child === f.sub);
       if (active && !selected) ctx.globalAlpha = 0.46;
+      if (icon === 'balloon') {
+        k = max(0.72, k * 0.92);
+        const [, ground] = cam.point(x, z, f.anchor);
+        const span = max(0, ground - y);
+        const sway = showEffects ? sin(time * 1.4 + seed * 6) * clamp(span * 0.07, 0, k * 2) : 0;
+        rect(u - 4 * k, ground - k, 8 * k, k, '#38283a66');
+        // The basket follows the path height. Keep its tether attached to the terrain during seeks.
+        for (let dy = 0; dy < span && y + dy < base.h; dy++) {
+          const t = dy / span;
+          rect(u + sway * (1 - t) + k * 1.5 * t * (1 - t), y + dy, 1, 1, '#4c3326');
+        }
+        f.screen = [u + sway, y - 14 * k];
+        paintBalloon(
+          (a, b, c, d, color) => rect(u + sway + (a - 10) * k, y + (b - 23) * k, c * k, d * k, color),
+          f.side,
+          selected
+        );
+        ctx.globalAlpha = 1;
+        continue;
+      }
       if (icon === 'rider' || icon === 'wagon') {
         const wagon = icon === 'wagon', center = wagon ? 18 : 10;
         const paint = wagon ? paintWagon : paintRider;

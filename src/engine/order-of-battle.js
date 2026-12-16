@@ -3,6 +3,7 @@ import { check, count, list, num, obj, point, slug, str } from './validation/val
 // Only numeric people and vessels can contribute to a comparison. The symbols,
 // number of named entries and strength of a parent are never added together.
 const isVessel = (icon) => icon === 'ship' || icon === 'boat';
+const singleFigure = (icon) => isVessel(icon) || icon === 'balloon';
 
 function headcount(entry) {
   if (!Number.isInteger(entry.people)) return null;
@@ -83,7 +84,7 @@ function compileOrderOfBattle(order, resolve) {
       if ('note' in u) str(u.note, id + ' note');
       const { icon = index ? 'swiss' : 'guard' } = u;
       check(
-        isVessel(icon) ||
+        singleFigure(icon) ||
           ['citizen', 'swiss', 'guard', 'prussian', 'veteran', 'officer', 'rider', 'wagon'].includes(icon),
         id + ' has an unknown icon.'
       );
@@ -91,12 +92,13 @@ function compileOrderOfBattle(order, resolve) {
       checkEntries(u, 'children');
       checkEntries(u, 'roster');
       const {
-        columns = isVessel(icon) || icon === 'wagon' ? 1 : icon === 'rider' ? 2 : 8,
-        rows = isVessel(icon) || icon === 'wagon' || icon === 'rider' ? 1 : 3,
+        columns = singleFigure(icon) || icon === 'wagon' ? 1 : icon === 'rider' ? 2 : 8,
+        rows = singleFigure(icon) || icon === 'wagon' || icon === 'rider' ? 1 : 3,
       } = u;
       count(columns, id + ' columns', 1, 20);
       count(rows, id + ' rows', 1, 12);
       if (isVessel(icon)) check(rows === 1 && columns === 1, 'Use one ship or boat per marker or child.');
+      if (icon === 'balloon') check(rows === 1 && columns === 1, 'Use one balloon per marker or child.');
       figureCount += rows * columns * (u.children?.length || 1);
       if ('at' in u) current.set(id, resolve(u.at, id + ' start'));
       location.set(id, u.location ?? (typeof u.at === 'string' ? u.at : null));
@@ -128,4 +130,4 @@ function compileOrderOfBattle(order, resolve) {
   return { sides, ids, current, location };
 }
 
-export { compileOrderOfBattle, headcount, isVessel };
+export { compileOrderOfBattle, headcount, isVessel, singleFigure };

@@ -1,4 +1,4 @@
-import { paintRider, paintShip, paintWagon } from '../engine/actors/sprites.js';
+import { paintBalloon, paintRider, paintShip, paintWagon } from '../engine/actors/sprites.js';
 import { isVessel } from '../engine/order-of-battle.js';
 
 // Pixel miniatures for the toolbar and the roster.
@@ -74,6 +74,11 @@ function flagIcon(side = 'logo') {
   return art(22, 21, f);
 }
 function portrait(type, side = 0) {
+  if (type === 'balloon') {
+    let svg = '';
+    paintBalloon((...args) => (svg += box(...args)), side);
+    return art(20, 24, svg);
+  }
   if (type === 'rider' || type === 'wagon') {
     const wagon = type === 'wagon', paint = wagon ? paintWagon : paintRider;
     let svg = '';

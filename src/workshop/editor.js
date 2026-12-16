@@ -1,6 +1,6 @@
 import { placeFormation } from './placement.js';
 import { loadSaved, saveDraft, saveBatch } from './storage.js';
-import { isVessel } from '../engine/index.js';
+import { singleFigure } from '../engine/index.js';
 import { min } from '../engine/math.js';
 import { $, $$, attr, download } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
@@ -11,7 +11,7 @@ import { createPlan } from './plan.js';
 export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBattle, closeMenus, onOpen }) {
   // Browser-only workshop. A pending preview and a saved study are distinct.
   const bundled = new Set(atlas.map((b) => b.id));
-  // Keep draft layout edits out of the portable ship/boat format. Key by ID
+  // Keep draft layout edits out of single-figure symbols. Key by ID
   // because the JSON tab and placement tool both replace the unit objects.
   const landLayouts = new Map();
   let working,
@@ -323,8 +323,8 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
     message('Unsaved changes · Preview to check the playthrough.');
   }
   function changeFigure(u, value) {
-    const vessel = isVessel(value);
-    if (vessel && !isVessel(u.icon)) {
+    const single = singleFigure(value);
+    if (single && !singleFigure(u.icon)) {
       const layout = {};
       for (const key of ['columns', 'rows'])
         if (key in u) {
@@ -332,7 +332,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
           delete u[key];
         }
       landLayouts.set(u.id, layout);
-    } else if (!vessel && isVessel(u.icon) && landLayouts.has(u.id)) {
+    } else if (!single && singleFigure(u.icon) && landLayouts.has(u.id)) {
       Object.assign(u, landLayouts.get(u.id));
       landLayouts.delete(u.id);
     }
