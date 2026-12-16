@@ -2992,6 +2992,45 @@ test('Puiflijk keeps the Rohan cavalry separate from the light battalion on the 
   assert.deepEqual(unit(b, 'ro').pos[9], p['Towards Niftrik']);
 });
 
+test('Nijmegen distinguishes the field withdrawal from the last pickets and the loss of the bridge', () => {
+  const b = studies.get('nijmegen');
+  const [bridge] = b.pack.terrain.bridges;
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'wa').pos[8], p.Lent);
+  assert.ok(unit(b, 'db').pos[8][1] > p.Waal[1]);
+  assert.ok(unit(b, 'db').pos[9][1] < p.Waal[1]);
+  assert.equal(bridgeType(bridge, 9), 'pontoon');
+  assert.equal(bridgeType(bridge, 10), 'broken');
+  assert.equal(bridgeType(bridge, 11), 'absent');
+  assert.ok(unit(b, 'du').pos.every(pos => pos[1] > p.Waal[1]));
+});
+
+test('On the Hunnerberg the reserves retire before the rally and the later recovery party', () => {
+  const b = studies.get('nijmegen-sortie');
+  assert.ok(unit(b, 're').pos[3][0] > b.pack.places['The depot'][0]);
+  assert.equal(unit(b, 'gr').pos[3], null);
+  assert.ok(unit(b, 'gr').pos[4] && unit(b, 'ja').pos[4]);
+  assert.equal(unit(b, 'ad').pos[6], null);
+  assert.deepEqual(unit(b, 'ad').pos[8], b.pack.places.Hunnerpoort);
+});
+
+test('The Waal ferry returns to the south bank after the bridge of boats burns', () => {
+  const b = studies.get('waal-bridge');
+  const [bridge] = b.pack.terrain.bridges;
+  const p = b.pack.places;
+  assert.ok(unit(b, 'ha').pos[2][1] < p.Waal[1]);
+  assert.equal(bridgeType(bridge, 2), 'pontoon');
+  assert.equal(bridgeType(bridge, 3), 'broken');
+  assert.equal(unit(b, 'be').pos[3], null);
+  assert.ok(unit(b, 'fe').pos[4][1] < unit(b, 'fe').pos[6][1]);
+  assert.equal(unit(b, 'fe').pos[7], null);
+  assert.ok(unit(b, 'be').pos[7][1] > p.Waal[1]);
+  assert.deepEqual(unit(b, 'we').pos[5], p.Hezelpoort);
+  assert.deepEqual(unit(b, 're').pos[5], p.Hunnerpoort);
+  assert.deepEqual(unit(b, 'ga').pos[8], p.Molenpoort);
+  assert.deepEqual(unit(b, 'pi').pos[8], p['Towards Ravenstein']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

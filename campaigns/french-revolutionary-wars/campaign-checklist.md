@@ -23,7 +23,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Sprimont and the Ourthe](battles/1794/sprimont.json)
 - [x] [Aldenhoven and the Roer](battles/1794/aldenhoven.json)
 - [x] [Siege of Maastricht](battles/1794/maastricht-1794.json)
-- [ ] Siege of Nijmegen
+- [x] [Siege of Nijmegen](battles/1794/nijmegen.json)
 
 ## 1795
 

@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 379 studies contain 17,999 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 382 studies contain 18,143 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 226 | 21 | 190 | 15 |
+| [1794](oob/1794.md) | 229 | 21 | 193 | 15 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 379 | 51 | 288 | 40 |
+| **Total** | 382 | 51 | 291 | 40 |
 
 ## 1792
 
@@ -381,6 +381,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [Orbaizeta and the escape from Roncesvalles](oob/1794.md#orbaizeta) · 15–18 October 1794
 - [Crossing the Maas at Alphen](oob/1794.md#alphen) · 17–19 October 1794
 - [Battle of Puiflijk](oob/1794.md#puiflijk) · 19 October 1794
+- [Siege of Nijmegen](oob/1794.md#nijmegen) · 27 October – 8 November 1794
+- [Sortie from Nijmegen](oob/1794.md#nijmegen-sortie) · 4–5 November 1794
+- [Evacuation of Nijmegen](oob/1794.md#waal-bridge) · 7–8 November 1794
 - [The Magdalena and La Fita](oob/1794.md#magdalena) · 16–17 November 1794
 - [Battle of the Black Mountain](oob/1794.md#black-mountain) · 17–20 November 1794
 - [El Roure and Pont de Molins](oob/1794.md#el-roure) · 20 November 1794
