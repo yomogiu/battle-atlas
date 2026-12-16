@@ -304,6 +304,26 @@ test('the Black Mountain change of command precedes Guillot’s transfer and the
   assert(unit(b, 'ch').roster.some((u) => u.name === '9th Drôme' && u.role.includes('Verdier')));
 });
 
+test('the town is occupied before the governor hands over the separate fort at Figueres', () => {
+  const b = studies.get('figueres');
+  assert.deepEqual(unit(b, 'dr').pos[3], b.pack.places.Figueres);
+  assert.equal(unit(b, 'ke').pos[4], null);
+  assert.deepEqual(unit(b, 'ke').pos.at(-1), b.pack.places['Sant Ferran']);
+  assert(b.pack.places['Sant Ferran'].every((c, i) => c < b.pack.places.Figueres[i]));
+});
+
+test('at Roses the coastal fort falls before the fleet changes and the citadel is evacuated', () => {
+  const b = studies.get('roses');
+  assert.deepEqual(unit(b, 'fr').pos[5], b.pack.places['Castell de la Trinitat']);
+  assert.equal(unit(b, 'tr').pos[5], null);
+  assert(unit(b, 'la').pos[6] && unit(b, 'gv').pos[6]);
+  assert.equal(unit(b, 'la').pos[7], null);
+  assert(unit(b, 'iz').pos[7]);
+  assert.equal(unit(b, 'iz').pos[8], null);
+  assert(distance(unit(b, 'rgd').pos[8], b.pack.places.Citadel) < 5);
+  assert(distance(unit(b, 'ev').pos[8], b.pack.places.Citadel) > 40);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
