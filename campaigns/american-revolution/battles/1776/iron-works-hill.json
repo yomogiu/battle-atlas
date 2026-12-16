@@ -11,7 +11,7 @@
     "While George Washington planned to cross the Delaware north of Trenton, two smaller forces were moving far downstream. Colonel Samuel Griffin, sent into New Jersey from Philadelphia, collected militia and advanced to Mount Holly. Carl von Donop’s British and Hessian troops held winter posts from Bordentown to Black Horse.",
     "Compare the two hills. Near a meetinghouse north of town, Griffin’s people gave ground as Donop’s column spread out. Across Rancocas Creek, the position at the iron works let them make another stand. By the time Washington reached Trenton, Donop was still well south of Johann Rall."
   ],
-  "review": "Joseph Reed reports 600 and another account allows up to 800. For Donop, distinguish the winter command of roughly 3,000 from estimates of 2,000 to 2,400 on the march. Check 21 or 22 December at Petticoat Bridge, Woodlane’s proposed meetinghouse site and the Virginia contingent. Donop was away from Rall at a critical time. How far Griffin’s operation was prearranged with Washington remains uncertain. Stories about a widow do not establish why Donop stayed.",
+  "review": "Reed reports 600 at Mount Holly. Morris relays about 800. Nafziger lists 497 under Griffin, but his New Jersey roster repeats six names under St. Clair. The Virginia party is less certain than the militia. Ewald distinguishes two grenadier battalions and Lorey’s twelve from the larger winter command. The extent of coordination with Washington remains open.",
   "accuracy": "The map joins several miles of road north and south of Mount Holly. It separates the two water crossings and both hills. The Burlington and Trenton garrisons are outside the field. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,21 @@
       "Journal of the American Revolution · Prelude to Trenton: The Strategic Contest for Burlington County",
       "https://allthingsliberty.com/2023/11/prelude-to-trenton-the-strategic-contest-for-burlington-county/",
       "The winter command, advance from Bordentown, Burlington, occupation, plunder and Ewald’s description of the march to Crosswicks."
+    ],
+    [
+      "George F. Nafziger · 776LAB · American forces in New Jersey, December 1776",
+      "https://web.archive.org/web/20161224021041id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776LAB.pdf",
+      "Page 2, Griffin’s brigade and the immediately preceding St. Clair list. The same six names appear in both. The entry for Virginia gives no officer names."
+    ],
+    [
+      "George F. Nafziger · 776LAC · British forces in New Jersey, December 1776",
+      "https://web.archive.org/web/20161222174401id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776LAC.pdf",
+      "Page 1, British forces in New Jersey. The 42nd, Hessian grenadiers and jägers are in the theater. The December 1 arrangement predates Donop’s march."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 3",
+      "https://archive.org/details/s5americanarchiv03forcuoft",
+      "Robert Morris on Griffin’s reported 800 and Joseph Reed from Bristol, December 22, on 600 at Mount Holly and the appeal for support."
     ]
   ],
   "view": [
@@ -317,7 +332,7 @@
         "name": "Griffin’s detachment",
         "label": "Continental troops and militia",
         "commanders": [
-          "Griffin"
+          "Samuel Griffin"
         ],
         "units": [
           {
@@ -326,7 +341,7 @@
             "short": "Griffin",
             "kind": "Expedition commander",
             "commanders": [
-              "Griffin"
+              "Samuel Griffin"
             ],
             "note": "From Virginia and attached to Israel Putnam in Philadelphia, Griffin gathered militia in southern New Jersey. Joseph Reed reported his activities to Washington.",
             "at": [
@@ -391,7 +406,7 @@
         "name": "Donop’s corps",
         "label": "Hessian and British troops",
         "commanders": [
-          "Donop"
+          "Carl von Donop"
         ],
         "units": [
           {
@@ -400,7 +415,7 @@
             "short": "Donop",
             "kind": "Corps command",
             "commanders": [
-              "Donop"
+              "Carl von Donop"
             ],
             "note": "The Hessian colonel had responsibility for widely dispersed quarters. He moved south from Bordentown in response to news from Black Horse.",
             "at": [
@@ -450,7 +465,8 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Petticoat Bridge"
+            "location": "Petticoat Bridge",
+            "commandNote": "A forward post of Stirling’s regiment. The officer at the post is unconfirmed."
           },
           {
             "id": "lin",
@@ -492,7 +508,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Black Horse"
+            "location": "West of Black Horse",
+            "commanders": [
+              "Johann Ewald"
+            ]
           },
           {
             "id": "lor",
@@ -509,11 +528,363 @@
             "rows": 2,
             "columns": 2,
             "location": "Northwest of Black Horse",
-            "icon": "rider"
+            "icon": "rider",
+            "commanders": [
+              "Lorey"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      "summary": "Griffin’s 497 in the regional list differs from Reed’s 600 and Morris’s secondhand 800. Six of the militia officers are repeated under St. Clair’s New Hampshire troops, so the roster needs independent support. Ewald’s account identifies Linsing, Block and Lorey’s twelve. Donop’s full winter command was larger than the party that marched.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Griffin’s detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Griffin",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Donop’s corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Carl von Donop",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gri": {
+          "name": "Griffin · Col. Samuel Griffin",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Griffin",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Virginia personnel",
+              "role": "Possible small artillery party, presence and identity for review",
+              "rating": "limited",
+              "sources": [
+                1,
+                2,
+                4
+              ]
+            }
+          ],
+          "note": "Two unnamed Virginia companies in the regional list cannot establish which personnel took part."
+        },
+        "glo": {
+          "name": "Gloucester militia · New Jersey",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "pen": {
+          "name": "Pennsylvanians · Regular infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "pat": {
+          "name": "Griffin’s patrol",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "don": {
+          "name": "Donop · Col. Carl von Donop",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Carl von Donop",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "sti": {
+          "name": "Stirling · 42nd Royal Highland Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Stirling",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "One Highland company",
+              "role": "Initial advance with Ewald and Lorey",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Four Highland companies",
+              "role": "Right of the advance at Woodlane. May include the first company",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "These are stages in Ewald’s account. The company counts may overlap."
+        },
+        "sco": {
+          "name": "Highland post · 42nd Foot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "lin": {
+          "name": "Linsing · Grenadier Battalion von Linsing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "blo": {
+          "name": "Block · Grenadier Battalion von Block",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "ewa": {
+          "name": "Ewald · Capt. Johann Ewald",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ewald",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "lor": {
+          "name": "Lorey · Capt. Lorey",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lorey",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "people": {
+            "value": 12,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

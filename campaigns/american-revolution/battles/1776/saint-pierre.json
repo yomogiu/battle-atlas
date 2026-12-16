@@ -11,7 +11,7 @@
     "The failed assault of 31 December left an American army outside Quebec. Across the St. Lawrence, local residents supplied information and men to both sides. Some hoped to restore the governor’s authority. Others were helping the army that had come north from the colonies.",
     "At Saint-Pierre the main body supporting the Crown never reached the fighting. A party from that force met other Canadians recruited in some of the same parishes, accompanied by men sent by Benedict Arnold."
   ],
-  "review": "How many men did Beaujeu assemble? Garneau gives about 350, the biography 150, and the action article over a hundred plus seventy. These numbers concern the wider gathering. Only the advance party reached the house. Check the identification of Couillard, the casualty totals and how many prisoners reached camp. Gosselin’s biography calls the Loyalist recruiter Daniel. The study follows the action account and Louis’s biography pending an original list.",
+  "review": "Arnold’s March 28 letter names Major Dubois, 80 sent, fifty-odd opponents and 38 prisoners arrived. Mott reports 30 prisoners and a later letter says about 50 taken, 25 arrived. Codman gives 150 Americans. A parish account confirms the activity of Ayotte and Gosselin. The advance at Blais’s house was only part of Beaujeu’s levy.",
   "accuracy": "The riverbanks and parishes are compressed. A single marker locates the house. The courier is shown only on the St. Lawrence. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,31 @@
       "François-Xavier Garneau · Histoire du Canada, III",
       "https://www.gutenberg.org/ebooks/27133",
       "French account in L’armée américaine devant Québec. Garneau puts the March gathering at about 350. He describes Canadians marching with American troops, the surprise of the advance party, divided families and the subsequent dispersal."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 5",
+      "https://archive.org/details/americanarchives05forcuoft",
+      "New York officers ranked February 28. Arnold at Holland House, March 28, cols. 511–512. Compare Gershom Mott’s account, cols. 753–754, and the later report at cols. 805–806."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 6",
+      "https://archive.org/details/americanarchives06forcuoft",
+      "George Clinton to John McKesson, June 25, on Dubois, Bruyn and Piatt. Compare the June 26 certificate from Lewis Dubois and Jacobus Bruyn."
+    ],
+    [
+      "Société des études historiques · Le Bulletin des recherches historiques, vol. 6",
+      "https://archive.org/details/lebulletindesrec06soci",
+      "Pages 132–140. Compare Dionne’s introduction with the parish memoir on Ayotte, Gosselin, Beaujeu, his rear guard and conversations with Dubois."
+    ],
+    [
+      "John Codman · Arnold’s Expedition to Quebec",
+      "https://archive.org/details/arnoldsexpeditio00codmuoft",
+      "Page 290, account of the advance under Coullard and Bailly and the dispersal of Beaujeu’s larger gathering."
+    ],
+    [
+      "George F. Nafziger · 776CAA · American Army of the United Colonies, March 1776",
+      "https://web.archive.org/web/20161222173935id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776CAA.pdf",
+      "Page 1, troops before Quebec. The March list has Arnold and four New York regiments but does not isolate the party at Saint-Pierre or identify Dubois."
     ]
   ],
   "view": [
@@ -207,7 +232,7 @@
         "name": "Continental allies",
         "label": "Continental allies",
         "commanders": [
-          "John Dubois",
+          "Major Dubois",
           "Pierre Ayotte",
           "Clément Gosselin"
         ],
@@ -218,9 +243,9 @@
             "short": "Dubois",
             "kind": "Troops from the Quebec siege",
             "commanders": [
-              "John Dubois"
+              "Major Dubois"
             ],
-            "note": "John Dubois led the detachment sent by Arnold. The eighty refers to this body, before the local volunteers joined.",
+            "note": "Arnold reports sending Major Dubois with 80. The New York list names Major Lewis Dubois alongside Nicholson. The later battle article gives John. The officer’s surname is retained pending a signed field report.",
             "people": 80,
             "estimate": true,
             "at": [
@@ -229,7 +254,21 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southwest of Route to Quebec"
+            "location": "Southwest of Route to Quebec",
+            "roster": [
+              {
+                "name": "Aaron Piatt",
+                "role": "Named by Gershom Mott as in the party"
+              },
+              {
+                "name": "Philadelphia Hughes",
+                "role": "Named by Gershom Mott as in the party"
+              },
+              {
+                "name": "Captain Bruyn",
+                "role": "With Dubois in George Clinton’s June 25 letter"
+              }
+            ]
           },
           {
             "id": "gos",
@@ -249,20 +288,16 @@
             "roster": [
               {
                 "name": "Clément Gosselin",
-                "role": "Recruiter for Moses Hazen"
-              },
-              {
-                "name": "Pierre Ayotte",
-                "role": "Recruiter for Moses Hazen"
-              },
-              {
-                "name": "Clément Gosselin",
                 "role": "Captain, 7th Company of Hazen’s 2nd Canadian Regiment according to his biography"
               },
               {
                 "name": "Pierre Ayotte",
                 "role": "Recruiting among the parishes. Presence of his entire company unverified"
               }
+            ],
+            "commanders": [
+              "Clément Gosselin",
+              "Pierre Ayotte"
             ]
           },
           {
@@ -280,7 +315,8 @@
             "location": "Southeast of Route to Quebec",
             "separate": true
           }
-        ]
+        ],
+        "commandNote": "Dubois commanded the detachment. The other two men recruited locally. The New York officer list points to Lewis Dubois. The engagement reports give only a surname."
       },
       {
         "name": "Crown supporters",
@@ -329,24 +365,12 @@
               "Couillard",
               "Ignace Aubert de Gaspé"
             ],
-            "note": "Couillard and Ignace Aubert de Gaspé led about 46 sent ahead from Beaujeu’s body. The priest Charles-François Bailly de Messein was wounded in the encounter.",
+            "note": "The action article gives 46 under Couillard and Gaspé. Codman reports 50 and names Coullard and the priest Bailly. Arnold describes fifty-odd opponents. Exact command and strength remain uncertain.",
             "people": 46,
             "estimate": true,
             "rows": 3,
             "columns": 4,
             "roster": [
-              {
-                "name": "Ignace Aubert de Gaspé",
-                "role": "Advance party"
-              },
-              {
-                "name": "Couillard",
-                "role": "Advance party, given name to verify"
-              },
-              {
-                "name": "Charles-François Bailly de Messein",
-                "role": "Priest, wounded"
-              },
               {
                 "name": "Couillard",
                 "role": "Reported commander of the advance party, identification uncertain"
@@ -380,7 +404,411 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          11
+        ]
+      },
+      "summary": "Arnold sent 80 with Major Dubois. The named New York officer in the February list is Lewis, in tension with John in the article. Nafziger lists the parent regiments in March without identifying this party. Estimates of the advance guard range from 46 to 60. Mott reports 30 prisoners and Arnold 38 arrived. Another report gives about 50 captured and 25 arrived.",
+      "sources": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Continental allies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Dubois",
+              "rating": "documented",
+              "sources": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Pierre Ayotte",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Clément Gosselin",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Crown supporters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Liénard de Beaujeu",
+              "rating": "disputed",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ],
+          "note": "Accounts differ on the given name. The action account and the separate biography favor Louis."
+        }
+      ],
+      "units": {
+        "dub": {
+          "name": "Dubois · Continental detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Dubois",
+              "rating": "documented",
+              "sources": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 80,
+            "rating": "disputed",
+            "sources": [
+              7,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Aaron Piatt",
+              "role": "Named by Gershom Mott as in the party",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Philadelphia Hughes",
+              "role": "Named by Gershom Mott as in the party",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Captain Bruyn",
+              "role": "With Dubois in George Clinton’s June 25 letter",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "The reports name Dubois by surname. Mott gives 200 in all from the Point. Codman counts 150 Americans, while Arnold gives 80 sent."
+        },
+        "gos": {
+          "name": "Gosselin and Ayotte · Parish volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Clément Gosselin",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Pierre Ayotte",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 150,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Clément Gosselin",
+              "role": "Captain, 7th Company of Hazen’s 2nd Canadian Regiment according to his biography",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Pierre Ayotte",
+              "role": "Recruiting among the parishes. Presence of his entire company unverified",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                9
+              ]
+            }
+          ],
+          "note": "The parish memoir places the recruiters in the area. Individual company attendance at Blais’s house remains uncertain."
+        },
+        "bea": {
+          "name": "Beaumont · Local party",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "cha": {
+          "name": "Chasson · Messenger",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "bau": {
+          "name": "Beaujeu · Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Liénard de Beaujeu",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "note": "Beaujeu and his rear guard are distinct from the advance."
+        },
+        "gua": {
+          "name": "Couillard and Gaspé · Advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Couillard",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "Ignace Aubert de Gaspé",
+              "rating": "limited",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 46,
+            "rating": "disputed",
+            "sources": [
+              1,
+              7,
+              9,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Couillard",
+              "role": "Reported commander of the advance party, identification uncertain",
+              "rating": "limited",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "Ignace Aubert de Gaspé",
+              "role": "With the advance party",
+              "rating": "limited",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Charles-François Bailly de Messein",
+              "role": "Priest reported wounded in the encounter",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                10
+              ]
+            }
+          ],
+          "note": "Codman names Coullard and Bailly. The memoir mentions Couillard and a commission of Gaspé without resolving the field command."
+        },
+        "bla": {
+          "name": "Blais · Local household",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "note": "The Journal identifies Michael Blay as Michel Blais. This household marker represents the location and association, without a separate troop count."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -549,7 +977,7 @@
       "time": "Afterward",
       "title": "The main body disperses",
       "focus": "South shore road",
-      "caption": "Beaujeu disbands his remaining men and goes into hiding. Dubois releases some of the prisoners after receiving promises that they will take no further part. Twenty-one go on to the American camp.",
+      "caption": "Beaujeu disbands his remaining men and goes into hiding. Some prisoners are reportedly released. Letters from camp disagree about the number captured and the number brought back.",
       "why": "The result prevents this local attempt to help Carleton. It does little to resolve mounting disputes over the costs of the American occupation and relations between neighbors.",
       "watch": {
         "bau": "Disbands the gathering",

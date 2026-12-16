@@ -11,7 +11,7 @@
     "The Continental Navy was on its way home from the Bahamas with captured stores, prisoners and prizes. Sailors transferred to those prizes left fewer hands aboard Esek Hopkins’s own ships. In moonlight southeast of Block Island, one British ship approached the returning squadron.",
     "The encounter is a lesson in the gap between a fleet list and the ships actually in contact. Cabot and Alfred suffered almost all the American casualties. The pursuit ended when Hopkins feared meeting the rest of the British squadron off Newport."
   ],
-  "review": "The battle article includes Wasp and Fly with the prizes. Wasp’s ship history places her in Philadelphia on April 4. She is omitted here pending confirmation from logs. Paullin names five American vessels in the encounter. Check the time Columbus joined and the separate proceedings concerning Whipple, Hazard and Hopkins.",
+  "review": "Hopkins’s April 9 report separates Wasp before the encounter, confirms Cabot, Columbus and Alfred and records the capture of Glasgow’s tender. Allen also quotes participants on Andrew Doria and Providence. Fly’s exact station is uncertain. Whipple was acquitted and Hazard dismissed in separate proceedings.",
   "accuracy": "The island is a distant reference point. Fly’s station among the prizes is provisional. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -38,6 +38,31 @@
       "Wikipedia · USS Fly",
       "https://en.wikipedia.org/wiki/USS_Fly_(1776)",
       "The voyage back from the Bahamas, the American squadron’s presence on April 6 and the return to New London."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 5",
+      "https://archive.org/details/americanarchives05forcuoft",
+      "Hopkins to Hancock, April 9, cols. 823–824, and Jones to Hewes, April 14, cols. 931–933. Wasp’s separation, ships involved, officers lost and the capture of the tender."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "New Providence expedition, pp. 101–110. Compare the reports of Howe, Hopkins, Whipple, Nicholas and a prisoner aboard Glasgow, then the separate trials."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 3",
+      "https://archive.org/details/navaldocumentsof03unit",
+      "January lists, pp. 672–673. Captains of the larger ships and Providence, before the expedition."
+    ],
+    [
+      "George F. Nafziger · 776NXAA · Royal Navy forces, 1776",
+      "https://web.archive.org/web/20170125180806id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776NXAA.pdf",
+      "Page 2 lists Glasgow in North America. The annual assignment supplies neither her April 6 captain nor her tender’s name."
+    ],
+    [
+      "Edward Field · Esek Hopkins, Commander-in-Chief of the Continental Navy",
+      "https://archive.org/details/esekhopkinscomma00fieled",
+      "The return from New Providence, Cabot, Andrew Doria and Providence in the encounter, and proceedings against Whipple and Hazard."
     ]
   ],
   "view": [
@@ -116,7 +141,17 @@
               8
             ],
             "icon": "ship",
-            "location": "Main encounter"
+            "location": "Main encounter",
+            "roster": [
+              {
+                "name": "Sinclair Seymour",
+                "role": "Master, reported killed by Esek Hopkins"
+              },
+              {
+                "name": "Lieutenant Wilson",
+                "role": "Reported killed by Esek Hopkins"
+              }
+            ]
           },
           {
             "id": "alf",
@@ -132,7 +167,17 @@
               -8
             ],
             "icon": "ship",
-            "location": "North of Main encounter"
+            "location": "North of Main encounter",
+            "roster": [
+              {
+                "name": "John Paul Jones",
+                "role": "Lieutenant, wrote to Hewes on April 14"
+              },
+              {
+                "name": "Lieutenant Fitzpatrick",
+                "role": "Reported killed by Esek Hopkins"
+              }
+            ]
           },
           {
             "id": "and",
@@ -190,7 +235,7 @@
             "commanders": [
               "Hoysted Hacker"
             ],
-            "note": "The ship history places Fly with the returning squadron, and the battle article puts her among the prizes. The same article lists Wasp, whose ship history records arrival at Philadelphia two days earlier. Only Fly is shown here.",
+            "note": "Hopkins confirms Fly rejoined him at New Providence. The later account places Fly with the prizes, though no precise station is established. Hopkins reports Wasp parted company before April 6.",
             "at": [
               -12,
               -36
@@ -238,7 +283,355 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "Hopkins reports losing contact with Wasp before the fight, contrary to the battle article. Fly had rejoined at Nassau. The reports collected by Allen support five American vessels in contact and distinguish Whipple’s acquittal from Hazard’s dismissal. Nafziger confirms Glasgow’s annual station. Howe’s dispatch identifies her commander.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Esek Hopkins’s returning squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Esek Hopkins",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tyringham Howe’s dispatch ship",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Tyringham Howe",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "cab": {
+          "name": "Cabot · John Burroughs Hopkins",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Burroughs Hopkins",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Sinclair Seymour",
+              "role": "Master, reported killed by Esek Hopkins",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Lieutenant Wilson",
+              "role": "Reported killed by Esek Hopkins",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "alf": {
+          "name": "Alfred · Dudley Saltonstall",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dudley Saltonstall",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Paul Jones",
+              "role": "Lieutenant, wrote to Hewes on April 14",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Lieutenant Fitzpatrick",
+              "role": "Reported killed by Esek Hopkins",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "and": {
+          "name": "Andrew Doria · Nicholas Biddle",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholas Biddle",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        },
+        "col": {
+          "name": "Columbus · Abraham Whipple",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Abraham Whipple",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            }
+          ],
+          "note": "Whipple explained his late arrival in his own report."
+        },
+        "pro": {
+          "name": "Providence · John Hazard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hazard",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                10
+              ]
+            }
+          ],
+          "note": "A prisoner aboard Glasgow describes Providence joining."
+        },
+        "esc": {
+          "name": "Fly · Hoysted Hacker",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hoysted Hacker",
+              "rating": "documented",
+              "sources": [
+                5,
+                10
+              ]
+            }
+          ],
+          "note": "Escort duty with the prizes is less securely attested than membership of the squadron."
+        },
+        "gla": {
+          "name": "Glasgow · Tyringham Howe",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Tyringham Howe",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "note": "The comparison draws on the opposed reports of Hopkins and Howe."
+        },
+        "ten": {
+          "name": "Tender · Attached to Glasgow",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "note": "The tender’s name and crew strength remain open."
+        }
+      }
+    }
   },
   "scenes": [
     {

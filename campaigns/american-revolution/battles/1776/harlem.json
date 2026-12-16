@@ -11,7 +11,7 @@
     "The day after the landing at Kip’s Bay, George Washington still held the north end of Manhattan. A valley called the Hollow Way separated his outposts from the British on the Bloomingdale road. Thomas Knowlton took a small party south to find out how far the British had come.",
     "The morning patrol drew two armies into a fight among the farms. Watch the volunteers in the valley and the Virginians and Rangers to their east. When the British began to give ground, Washington had to decide how far to let his men follow."
   ],
-  "review": "Compare the scope of the first British contact with the strength later in the buckwheat field. The order and extent of the 33rd, grenadiers and 5th Foot’s involvement differ across accounts. The Trust groups the two American deaths together. Knowlton died that day and Leitch died later. Johnston reconstructs individual detachments from losses. Their exact stations remain uncertain.",
+  "review": "Howe identifies the 2nd and 3rd Light Infantry, 42nd and a company of chasseurs. He distinguishes men sent in support from those actually engaged. Washington names three Virginia companies and parts of Griffith’s and Richardson’s regiments. He reports Knowlton dead and Leitch wounded. The editor dates Leitch’s death to October 1.",
   "accuracy": "The first contact and the limits of the pursuit are approximate. Party markers continue after the loss of the two American officers. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,26 @@
       "British Battles · Harlem Heights",
       "https://www.britishbattles.com/war-of-the-revolution-1775-to-1783/battle-of-harlem-heights/",
       "The 42nd and 33rd, supporting Hessians and the end of the pursuit."
+    ],
+    [
+      "George F. Nafziger · 776IAA · American Army of the United Colonies, September 1776",
+      "https://web.archive.org/web/20161224020930id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776IAA.pdf",
+      "Pages 1–2, Harlem Heights. Compare the five regiments of Nixon and Sargent represented here, Cary under Fellows, Beall’s Maryland battalions and the 3rd Virginia."
+    ],
+    [
+      "George F. Nafziger · 776HAO · British forces under Howe, 1 August 1776",
+      "https://web.archive.org/web/20161222174320id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776HAO.pdf",
+      "Page 1, August 1 organization. The 42nd and 33rd are in the reserve and the 5th in the 2nd Brigade. This does not settle field assignments on September 16."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 2",
+      "https://archive.org/details/s5americanarchiv02forcuoft",
+      "Howe to Germain, September 21, col. 379. The paragraph beginning with the 16th distinguishes the troops ordered forward from those he describes as engaged."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 6",
+      "https://archive.org/details/writingsofgeorge006wash",
+      "Washington’s reports of September 17–18, pp. 62–69, especially note 74 and the account of Weedon’s three companies, the Rangers and Maryland reinforcements."
     ]
   ],
   "view": [
@@ -394,7 +414,10 @@
                 ]
               }
             ],
-            "location": "Northeast of Point of Rocks"
+            "location": "Northeast of Point of Rocks",
+            "commanders": [
+              "George Weedon"
+            ]
           },
           {
             "id": "md",
@@ -435,7 +458,8 @@
                 "name": "Ewing’s Maryland battalion",
                 "role": "Elements, Capt. Lowe wounded"
               }
-            ]
+            ],
+            "commandNote": "Washington identifies detachments of Griffith’s and Richardson’s regiments. Johnston adds other companies. A single commander of the combined marker is unconfirmed."
           },
           {
             "id": "new",
@@ -466,6 +490,10 @@
                 "name": "23rd Continental",
                 "role": "John Bailey’s regiment"
               }
+            ],
+            "commanders": [
+              "John Nixon",
+              "Paul Dudley Sargent"
             ]
           },
           {
@@ -499,6 +527,10 @@
                 "name": "Luther Jotham",
                 "role": "Cary’s Massachusetts militia"
               }
+            ],
+            "commanders": [
+              "William Douglas",
+              "Simeon Cary"
             ]
           },
           {
@@ -712,7 +744,759 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "Washington distinguishes three companies of Weedon’s regiment from the Rangers and the Maryland detachments. The September organization supports the parent regiments but gives no headcount at the field. Howe names the 2nd and 3rd Light Infantry and the 42nd. His reserve is less specific than later accounts of the 33rd and the grenadiers. Knowlton died that day. Leitch died later.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Continental Army, militia and levies",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Hessian forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Leslie",
+              "rating": "limited",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gw": {
+          "name": "Washington · Point of Rocks",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Joseph Reed",
+              "role": "Adjutant general",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Tench Tilghman",
+              "role": "Aide",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "kno": {
+          "name": "Knowlton · Rangers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Knowlton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Thomas Knowlton",
+              "role": "Lieutenant colonel",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "Stephen Brown",
+              "role": "Captain",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "cra": {
+          "name": "Crary · Volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Archibald Crary",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "vir": {
+          "name": "Leitch · 3rd Virginia detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Leitch",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                10
+              ]
+            }
+          ]
+        },
+        "weed": {
+          "name": "Weedon · Other Virginians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Weedon",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "George Weedon",
+              "role": "Colonel",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            },
+            {
+              "name": "John Chilton",
+              "role": "Captain and witness",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "md": {
+          "name": "Maryland · Independent companies and Flying Camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Three independent companies",
+              "role": "Maj. Price",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Griffith’s contingent",
+              "role": "Col. Charles Griffith, Maj. Mantz",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "Richardson’s contingent",
+              "role": "Col. William Richardson",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Ewing’s Maryland battalion",
+              "role": "Elements, Capt. Lowe wounded",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "note": "Washington confirms parts of two regiments. Johnston’s reconstruction from losses supplies the additional companies."
+        },
+        "new": {
+          "name": "Nixon and Sargent · Eastern detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Nixon",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Paul Dudley Sargent",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "4th Continental",
+              "role": "Thomas Nixon, Capt. Gleason killed",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "9th Continental",
+              "role": "James Varnum, Lt. Noel Allen killed and Capt. John Gooch wounded",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "11th Continental",
+              "role": "Daniel Hitchcock’s regiment",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "16th Continental",
+              "role": "Paul Dudley Sargent’s regiment",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "23rd Continental",
+              "role": "John Bailey’s regiment",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "note": "A casualty places individuals from the parent unit. Counting the entire regiment would also risk counting Crary’s volunteers twice."
+        },
+        "con": {
+          "name": "Douglas and Cary · Levies and militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Douglas",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Simeon Cary",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Connecticut levies",
+              "role": "Col. William Douglas",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Massachusetts militia",
+              "role": "Col. Simeon Cary",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Luther Jotham",
+              "role": "Cary’s Massachusetts militia",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "off": {
+          "name": "Greene · Senior officers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "children": [
+            {
+              "name": "Nathanael Greene",
+              "role": "Major general",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Israel Putnam",
+              "role": "Major general",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "George Clinton",
+              "role": "Brigadier general",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "les": {
+          "name": "Leslie · Light infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Leslie",
+              "rating": "limited",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "2nd Light Infantry",
+              "role": "Advance companies",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "3rd Light Infantry",
+              "role": "Supporting battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "note": "Howe confirms the two battalions. The brigade commander is less directly supported than those units."
+        },
+        "high": {
+          "name": "Black Watch · 42nd Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          }
+        },
+        "howe": {
+          "name": "Howe · Main camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "res": {
+          "name": "Reserve · British support",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "33rd Foot",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "British grenadiers",
+              "role": "Elements reported",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "note": "The August organization identifies parent units. Howe records the march of the reserve without naming the 33rd."
+        },
+        "jae": {
+          "name": "Jägers · Hessian support",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9
+            ]
+          }
+        },
+        "late": {
+          "name": "Late arrivals · 5th Foot and Linsingen",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "children": [
+            {
+              "name": "5th Foot",
+              "role": "British",
+              "rating": "limited",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Linsingen’s grenadiers",
+              "role": "Hesse-Kassel",
+              "rating": "limited",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "note": "Johnston places both near the close. Their arrival does not settle the extent of their involvement."
+        },
+        "pass": {
+          "name": "McGowan’s Pass · Detached Hessians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "children": [
+            {
+              "name": "Block’s grenadiers",
+              "role": "Hesse-Kassel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Minnigerode’s grenadiers",
+              "role": "Hesse-Kassel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

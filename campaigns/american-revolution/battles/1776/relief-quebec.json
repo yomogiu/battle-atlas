@@ -11,7 +11,7 @@
     "The American assault on 31 December had failed, but ice kept British reinforcements away for the winter. David Wooster tried to keep enough men outside Quebec to give the next commander a choice. As hundreds completed their enlistments, fresh detachments arrived to replace them.",
     "On 1 May the returns showed roughly 1,900 men. Exposure and smallpox left about half fit for duty, and the men were scattered among several posts. John Thomas faced two urgent problems. He needed to get the sick away, and the ships on which their evacuation depended would soon have British company."
   ],
-  "review": "Thomas arrived on 1 May in Marshall and on 2 May in the Wooster study. Compare three and six days of food, three named ships and five reported in sight, and 900 to 1,000 in Carleton’s sortie. Check which men of the 29th arrived on 6 May. The campaign article also gives 3,000 troops, far more than the first detachment in the Quebec article.",
+  "review": "Carleton’s May 14 letter confirms part of the 29th and Marines landing on May 6, about 200 combined. The June arrival in a regimental summary does not exclude this advance party. Journals put the sortie near 800, compared with 900–1,000 in later accounts. Douglas names Linzee and Harvey. Thomas’s May 1 or 2 arrival remains disputed.",
   "accuracy": "The river bends are compressed. The right edge stands for the approach from Île aux Coudres. The left edge leads upriver toward Deschambault and Trois-Rivières. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -53,6 +53,31 @@
       "Wikipedia · 29th Regiment of Foot",
       "https://en.wikipedia.org/wiki/29th_(Worcestershire)_Regiment_of_Foot",
       "The June arrival in the regimental account conflicts with other evidence of detachments in Canada by May."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 6",
+      "https://archive.org/details/americanarchives06forcuoft",
+      "Carleton to Germain, May 14, cols. 455–456. Admiralty extracts from Captain Douglas’s May 8 and 15 letters, cols. 457–458. Also the May 9 letter from Deschambault, cols. 398–400."
+    ],
+    [
+      "Literary and Historical Society of Quebec · Blockade of Quebec in 1775–1776",
+      "https://archive.org/details/blockadeofquebec00liteuoft",
+      "First journal, May 6, pp. 82–83, and parallel May 6 account naming MacLean and Caldwell. Compare the roughly 200 landed with the 800 in the sortie."
+    ],
+    [
+      "George F. Nafziger · 776NXAA · Royal Navy forces, 1776",
+      "https://web.archive.org/web/20170125180806id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776NXAA.pdf",
+      "Pages 1–2. Isis appears in North America. Surprise and Martin appear under Newfoundland. The list does not record their joint arrival at Québec."
+    ],
+    [
+      "George F. Nafziger · 776CAA · American Army of the United Colonies, March 1776",
+      "https://web.archive.org/web/20161222173935id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776CAA.pdf",
+      "Page 1, Maxwell’s 2nd New Jersey before Québec in March, under Arnold’s earlier command."
+    ],
+    [
+      "George F. Nafziger · 776EAA · American Army of the United Colonies, May 1776",
+      "https://web.archive.org/web/20161222174131id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776EAA.pdf",
+      "Canada, as of May 11. The 2nd New Jersey appears again. Neither list identifies the companies present on May 6."
     ]
   ],
   "view": [
@@ -260,21 +285,27 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of American camp"
+            "location": "West of American camp",
+            "commanders": [
+              "David Wooster"
+            ]
           },
           {
             "id": "jer",
             "name": "New Jersey · Detachments",
             "short": "New Jersey",
             "kind": "Continental troops",
-            "note": "Men of Colonel William Maxwell’s 2nd New Jersey reached Quebec in March. New Jersey troops later guarded sick men at Trois-Rivières. Verify the companies and whether both groups were the same men.",
+            "note": "William Maxwell commanded the 2nd New Jersey. Nafziger lists the regiment in March and again on May 11. These are parent commands. The exact companies outside Québec on May 6 and those on escort duty later cannot be matched.",
             "at": [
               -14,
               2
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southwest of American camp"
+            "location": "Southwest of American camp",
+            "commanders": [
+              "William Maxwell"
+            ]
           },
           {
             "id": "pos",
@@ -348,7 +379,7 @@
             "commanders": [
               "Guy Carleton"
             ],
-            "note": "Guy Carleton had commanded during the winter blockade. About noon on 6 May he took the greater part of his available force out of the town in two divisions. Their separate commanders and composition need confirmation.",
+            "note": "The two divisions follow Marshall. The garrison journal gives about 800 under Carleton. It names Maclean and Caldwell without assigning them command of the two divisions. The 200 newly landed men are included.",
             "at": [
               24,
               -11
@@ -373,7 +404,21 @@
                 ]
               }
             ],
-            "location": "North of Lower Town"
+            "location": "North of Lower Town",
+            "roster": [
+              {
+                "name": "Allan Maclean",
+                "role": "Second in command of the sortie"
+              },
+              {
+                "name": "Henry Caldwell",
+                "role": "British militia in the sortie"
+              },
+              {
+                "name": "Canadien militia",
+                "role": "Volunteers accompanying the regulars and sailors"
+              }
+            ]
           },
           {
             "id": "sur",
@@ -424,30 +469,502 @@
               6
             ],
             "icon": "ship",
-            "location": "East of Quebec harbour"
+            "location": "East of Quebec harbour",
+            "commanders": [
+              "Captain Harvey"
+            ]
           },
           {
             "id": "rel",
             "name": "Advance party · New arrivals",
             "short": "Advance party",
             "kind": "British infantry and marines",
-            "note": "The Quebec account places about two hundred regulars in the vanguard. An advance detachment of the 29th is reported. The regiment’s own summary dates its arrival to June. The men joining Carleton also form part of the estimated strength of his sortie.",
+            "note": "Carleton reports about 200 newly landed, combining the detachment of the 29th with Marines. The garrison journal agrees and places men of the 29th aboard Surprise. The total includes the Marines and is part of the sortie force.",
             "rows": 3,
             "columns": 4,
             "roster": [
               {
                 "name": "29th Foot",
-                "role": "Reported detachment, arrival date disputed"
+                "role": "Detachment aboard Surprise, May 6"
               },
               {
                 "name": "Marines",
-                "role": "Personnel and strength to check"
+                "role": "From the three ships, included in the landing estimate"
               }
-            ]
+            ],
+            "people": 200,
+            "estimate": true
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          11,
+          12,
+          13
+        ]
+      },
+      "summary": "Carleton’s letter and the journal agree on about 200 from the 29th and the Marines combined. Douglas names Linzee and Harvey. The journal puts the sortie near 800. Marshall gives 1,000. Nafziger’s annual stations separate the ships, while his March and May lists identify Maxwell’s parent regiment. These lists do not establish the composition of the first relief party.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "Continental army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Thomas",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guy Carleton",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Charles Douglas",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "tho": {
+          "name": "Thomas · Camp outside Quebec",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Thomas",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                9
+              ]
+            }
+          ],
+          "note": "The accounts differ by one day on Thomas’s arrival."
+        },
+        "woo": {
+          "name": "Wooster · Forward party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "David Wooster",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "jer": {
+          "name": "New Jersey · Detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "documented",
+              "sources": [
+                7,
+                12
+              ]
+            }
+          ],
+          "note": "The dates bracket the withdrawal without providing a roll for the crossing."
+        },
+        "pos": {
+          "name": "Outposts · Scattered troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "ill": {
+          "name": "Patients · Men awaiting transport",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "boa": {
+          "name": "Boats · Evacuation",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          }
+        },
+        "try": {
+          "name": "Vessel · Attempt of 3 May",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              10
+            ]
+          },
+          "note": "The journal and the American narrative describe the failed attempt before the relief."
+        },
+        "car": {
+          "name": "Carleton · Quebec garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guy Carleton",
+              "rating": "documented",
+              "sources": [
+                2,
+                9,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "First division",
+              "role": "Garrison and reinforcements",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Second division",
+              "role": "Garrison and reinforcements",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Allan Maclean",
+              "role": "Second in command of the sortie",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Henry Caldwell",
+              "role": "British militia in the sortie",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Canadien militia",
+              "role": "Volunteers accompanying the regulars and sailors",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "sur": {
+          "name": "Surprise · Robert Linzee",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Linzee",
+              "rating": "documented",
+              "sources": [
+                3,
+                9
+              ]
+            }
+          ],
+          "note": "The journal gives Lindsay. The Admiralty report uses Linzee."
+        },
+        "isi": {
+          "name": "Isis · Charles Douglas",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Douglas",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lord Petersham",
+              "role": "Troops aboard Isis according to Douglas",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "The presence of Petersham’s troops at sea does not place the full body ashore that morning."
+        },
+        "mar": {
+          "name": "Martin · River service",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Harvey",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "rel": {
+          "name": "Advance party · New arrivals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "29th Foot",
+              "role": "Detachment aboard Surprise, May 6",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Marines",
+              "role": "From the three ships, included in the landing estimate",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            }
+          ],
+          "note": "Both reports describe part of the regiment. The number of men supplied by each ship is uncertain."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -643,7 +1160,7 @@
       "time": "Noon",
       "title": "Carleton comes out in two divisions",
       "focus": "Outside the walls",
-      "caption": "About nine hundred to a thousand men come out with Carleton. Thomas can gather at most three hundred here. After consulting the officers with him, he orders an immediate retreat.",
+      "caption": "Carleton leads about 800 men out according to the garrison journal. Later estimates reach 1,000. Thomas can gather at most three hundred here. After consulting the officers with him, he orders an immediate retreat.",
       "why": "Many patients and stores remain behind. The speed of the departure exposes the difference between the army on the returns and the men who can keep up with the retreat.",
       "watch": {
         "car": "Leads the sortie",

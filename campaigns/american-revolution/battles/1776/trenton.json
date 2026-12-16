@@ -11,7 +11,7 @@
     "Most of the night had gone into getting George Washington’s army across the Delaware. At Birmingham the guides led two columns toward Trenton. Nathanael Greene came in on the Pennington road, John Sullivan beside the river. Despite the delay, the two columns reached the outposts within minutes of each other.",
     "Look for the bridge over Assunpink Creek. The troops expected from Pennsylvania had been stopped by ice. Several parties got away before Sullivan’s men reached the bridge, and some men crossed the creek even afterward. Johann Rall’s brigade broke into groups whose experiences differed greatly."
   ],
-  "review": "Use about 2,400 and 1,500 for the attacking force and garrison. The longer table gives 5,422 for the American list built from a 22 December return and estimates. It gives 1,382 on the other side. Check which Connecticut men crossed, Atlee’s remnant, the Philadelphia horse, individual company leaders and Forrest’s street. Compare 891 and 896 prisoners. The wounded overlap those counts. The exact number escaping remains disputed. The Trust places Nicholas’s Marines with Cadwalader downstream, although the table mentions some in town.",
+  "review": "The December 22 strengths include men who never crossed. Nafziger’s New Jersey file repeats six New Jersey officers under St. Clair and the battle list carries them over. Stryker’s roster is preferable here. Washington reported 23 officers and 886 men surrendering. The accompanying return and his letter to Heath give 918 prisoners. Later tables give 891 or 896, including wounded.",
   "accuracy": "The map begins after the crossing. The two streets and stream are enlarged. Detached groups are parts of their regiments, and the survivors’ crossing is indicative. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -73,6 +73,31 @@
       "American Battlefield Trust · Marines at Princeton",
       "https://www.battlefields.org/learn/articles/marines-battle-princeton",
       "Places the Continental Marines with John Cadwalader’s unsuccessful Christmas crossing. Compare the Trenton table’s claim that some Marines fought in town."
+    ],
+    [
+      "George F. Nafziger · 776LAG · Battle of Trenton, 26 December 1776",
+      "https://web.archive.org/web/20161223075421id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776LAG.pdf",
+      "Pages 1–2, Trenton. The strength note refers to December 22. Compare both columns, St. Clair’s six entries and the foot and horse totals. Based on Smith and Lesser."
+    ],
+    [
+      "George F. Nafziger · 776LAB · American forces in New Jersey, December 1776",
+      "https://web.archive.org/web/20161224021041id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776LAB.pdf",
+      "Pages 1–2, New Jersey command lists. The six names under St. Clair repeat in order under Griffin’s New Jersey militia. This compilation and 776LAG share sources."
+    ],
+    [
+      "William S. Stryker · The Battles of Trenton and Princeton",
+      "https://archive.org/details/battlesoftrenton00stry",
+      "Pages 113–114, 316–317 and 351–358. Compare actual command and absent colonels, the 6th Connecticut, the artillery companies and the Hessian officer and casualty lists."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 6",
+      "https://archive.org/details/writingsofgeorge006wash",
+      "General orders, p. 126, on Moylan’s resignation. See Washington’s December 27 reports and notes, pp. 441–446, on the columns, prisoners, Baylor and the lower crossings."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 3",
+      "https://archive.org/details/s5americanarchiv03forcuoft",
+      "Howe to Germain, December 29. Names Rall, Lossberg and Knyphausen, fifty chasseurs and twenty dragoons. Compare his estimate of those reaching Donop with later accounts."
     ]
   ],
   "view": [
@@ -400,11 +425,11 @@
               },
               {
                 "name": "Joseph Reed",
-                "role": "Adjutant general"
+                "role": "Adjutant general, associated with the lower crossing"
               },
               {
-                "name": "Stephen Moylan",
-                "role": "Quartermaster listed in return"
+                "name": "Thomas Mifflin",
+                "role": "Quartermaster general after Stephen Moylan’s resignation. Field presence unconfirmed."
               },
               {
                 "name": "Joseph Trumbull",
@@ -429,6 +454,10 @@
               {
                 "name": "Philadelphia Light Horse",
                 "role": "Capt. Samuel Morris, assignment disputed"
+              },
+              {
+                "name": "George Baylor",
+                "role": "Aide entrusted with Washington’s dispatch"
               }
             ]
           },
@@ -479,7 +508,10 @@
                 ]
               }
             ],
-            "location": "Pennington road"
+            "location": "Pennington road",
+            "commanders": [
+              "William Washington"
+            ]
           },
           {
             "id": "ste",
@@ -583,7 +615,7 @@
             "commanders": [
               "Hugh Mercer"
             ],
-            "note": "Brigadier General Hugh Mercer’s men entered houses along the western side. The Maryland and Virginia riflemen in this force were the composite companies formed after Fort Washington. John Phillips recalled guiding Mercer.",
+            "note": "Stryker and Nafziger identify Stone with the 1st Maryland. The battle table instead places Ware in command. Composite rifle companies drew on survivors of Fort Washington. John Phillips recalled guiding Mercer.",
             "at": [
               -39,
               -27
@@ -602,7 +634,7 @@
               },
               {
                 "name": "1st Maryland",
-                "role": "Lt. Col. Francis Ware",
+                "role": "John Stone or Francis Ware, command disputed",
                 "offset": [
                   -2.1,
                   -2
@@ -739,7 +771,7 @@
           },
           {
             "id": "stark",
-            "name": "Stark · New Hampshire advance",
+            "name": "Stark · 5th Continental",
             "short": "Stark",
             "kind": "5th Continental",
             "commanders": [
@@ -762,7 +794,7 @@
             "commanders": [
               "Arthur St. Clair"
             ],
-            "note": "Brigadier General Arthur St. Clair’s men had recently come south from the northern army. They reached the lower streets while Greene’s column fought nearer the head of town. Stark has his own marker.",
+            "note": "St. Clair’s brigade included Stark’s 5th, shown separately, plus the 8th, 2nd and 15th. Stryker distinguishes three New Hampshire regiments from Paterson’s Massachusetts men.",
             "at": [
               -46,
               -1
@@ -864,7 +896,7 @@
             "commanders": [
               "Paul Dudley Sargent"
             ],
-            "note": "Colonel Paul Dudley Sargent followed with Connecticut, Massachusetts and New York troops. The brigade moved upstream on the far bank. Stryker questions Chester’s presence, while Johnston places part of his command in the force.",
+            "note": "Stryker separates the officers present from those nominally in command. He says Chester’s battalion stayed in Pennsylvania. Johnston includes part of it. The December 22 return cannot settle who crossed.",
             "at": [
               -53,
               -28
@@ -1067,7 +1099,7 @@
             "location": "King Street",
             "roster": [
               {
-                "name": "Lt. Piel",
+                "name": "Lt. Jacob Piel",
                 "role": "Brigade adjutant"
               },
               {
@@ -1092,7 +1124,11 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "North of Queen Street"
+            "location": "North of Queen Street",
+            "commanders": [
+              "Franz Scheffer"
+            ],
+            "commandNote": "Stryker prints Francis Scheffer. The regimental commander and the brigade commander had distinct roles."
           },
           {
             "id": "kny",
@@ -1191,7 +1227,1453 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          13,
+          14
+        ]
+      },
+      "summary": "Nafziger’s two columns and Rall’s three regiments agree broadly with the narratives. The December 22 strength entries include men who did not cross. The New Jersey list repeats six militia names under St. Clair, also found in the battle file. Stryker identifies four Continental regiments instead. Washington’s 23 officers and 886 men surrendering differ from the 918 in his return and letter to Heath. Counts of captured and wounded overlap.",
+      "sources": [
+        1,
+        3,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "sides": [
+        {
+          "name": "Continental Army and supporting troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              13,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                16
+              ]
+            }
+          ],
+          "people": {
+            "value": 2400,
+            "rating": "documented",
+            "sources": [
+              11,
+              13
+            ]
+          }
+        },
+        {
+          "name": "Hessian brigade and British detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              13,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              13,
+              15,
+              16,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Rall",
+              "rating": "corroborated",
+              "sources": [
+                15,
+                16,
+                17
+              ]
+            }
+          ],
+          "people": {
+            "value": 1500,
+            "rating": "limited",
+            "sources": [
+              11,
+              13,
+              16,
+              17
+            ]
+          },
+          "note": "Howe gives 50 chasseurs and 20 dragoons. The rounded 1,500 is variously applied to the Hessian regiments or the entire garrison."
+        }
+      ],
+      "units": {
+        "gw": {
+          "name": "Washington · Army headquarters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "documented",
+              "sources": [
+                1,
+                16
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Commander in chief’s guard",
+              "role": "Capt. Caleb Gibbs",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Robert Hanson Harrison",
+              "role": "Secretary",
+              "rating": "documented",
+              "sources": [
+                3,
+                16
+              ]
+            },
+            {
+              "name": "Tench Tilghman",
+              "role": "Aide",
+              "rating": "documented",
+              "sources": [
+                3,
+                16
+              ]
+            },
+            {
+              "name": "Richard Cary",
+              "role": "Aide",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Samuel Blachley Webb",
+              "role": "Aide",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Joseph Reed",
+              "role": "Adjutant general, associated with the lower crossing",
+              "rating": "documented",
+              "sources": [
+                3,
+                16
+              ]
+            },
+            {
+              "name": "Thomas Mifflin",
+              "role": "Quartermaster general after Stephen Moylan’s resignation. Field presence unconfirmed.",
+              "rating": "limited",
+              "sources": [
+                16
+              ]
+            },
+            {
+              "name": "Joseph Trumbull",
+              "role": "Commissary general",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "William Palfrey",
+              "role": "Paymaster general",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Gunning Bedford",
+              "role": "Muster master general",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Morgan",
+              "role": "General hospital",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Rufus Putnam",
+              "role": "Chief engineer",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Philadelphia Light Horse",
+              "role": "Capt. Samuel Morris, assignment disputed",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "George Baylor",
+              "role": "Aide entrusted with Washington’s dispatch",
+              "rating": "documented",
+              "sources": [
+                16
+              ]
+            }
+          ],
+          "note": "Treat this as a staff list. Washington’s orders record Moylan’s resignation and Mifflin’s appointment before the campaign. Morris’s troop is 26 in the list, 20 in the summary and 25 in Stryker."
+        },
+        "gre": {
+          "name": "Greene · Inland column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                13,
+                15
+              ]
+            }
+          ]
+        },
+        "adv": {
+          "name": "Washington and Monroe · Advance party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Washington",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "William Washington",
+              "role": "Captain, 3rd Virginia",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "James Monroe",
+              "role": "Lieutenant, 3rd Virginia",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "ste": {
+          "name": "Stephen · Virginia brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Adam Stephen",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                13,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "4th Virginia",
+              "role": "Lt. Col. Robert Lawson",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            },
+            {
+              "name": "5th Virginia",
+              "role": "Col. Charles Scott",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "6th Virginia",
+              "role": "Col. Mordecai Buckner",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            }
+          ],
+          "note": "The 4th Virginia entry names Elliott. Stryker explicitly places Lawson in command while Elliott was absent."
+        },
+        "sti": {
+          "name": "Stirling · Mixed brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Alexander, Lord Stirling",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                15,
+                16
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Virginia",
+              "role": "Capt. John Fleming",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            },
+            {
+              "name": "1st Delaware",
+              "role": "Col. John Haslet",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "3rd Virginia",
+              "role": "Col. George Weedon",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "Pennsylvania State Rifles",
+              "role": "Maj. Ennion Williams",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "note": "Stryker assigns the Pennsylvania survivors to Williams. The two December lists instead associate Miles with a 6th Maryland entry. The attachment of Atlee’s men is disputed."
+        },
+        "mer": {
+          "name": "Mercer · Right brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hugh Mercer",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                13,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "20th Continental · Connecticut",
+              "role": "Col. John Durkee",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "1st Maryland",
+              "role": "John Stone or Francis Ware, command disputed",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "27th Continental · Massachusetts",
+              "role": "Maj. Ezra Putnam, disputed",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "Bradley’s Connecticut men",
+              "role": "Capt. Benjamin Mills, disputed",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "Maryland composite company",
+              "role": "Capt. Alexander Lawson Smith",
+              "rating": "limited",
+              "sources": [
+                3,
+                9,
+                15
+              ]
+            },
+            {
+              "name": "Virginia composite company",
+              "role": "Capt. Gabriel Long",
+              "rating": "limited",
+              "sources": [
+                3,
+                9,
+                15
+              ]
+            }
+          ],
+          "note": "Stryker gives Stone in command of the 1st Maryland. He also places Putnam and Mills in command of their units and names Harris for rifle volunteers. The two composite companies need a separate contemporary roll."
+        },
+        "fer": {
+          "name": "De Fermoy · Left brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              13,
+              15,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              13,
+              15,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Matthias Alexis Roche de Fermoy",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Pennsylvania",
+              "role": "Col. Edward Hand",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15,
+                16
+              ]
+            },
+            {
+              "name": "German Continentals",
+              "role": "Col. Nicholas Haussegger",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15,
+                16
+              ]
+            }
+          ],
+          "note": "Hand also appears under Mercer without a strength figure. The duplicated entry does not justify counting another regiment."
+        },
+        "kn": {
+          "name": "Knox · Upper column artillery",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Knox",
+              "rating": "documented",
+              "sources": [
+                1,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "New York Continental company",
+              "role": "Capt. Sebastian Baumann",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "New York State company",
+              "role": "Capt. Alexander Hamilton",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "Pennsylvania State company",
+              "role": "Capt. Thomas Forrest",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            }
+          ]
+        },
+        "sul": {
+          "name": "Sullivan · River column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              15,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              15,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Sullivan",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        "stark": {
+          "name": "Stark · 5th Continental",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Stark",
+              "rating": "documented",
+              "sources": [
+                1,
+                15
+              ]
+            }
+          ],
+          "note": "The 5th Continental appears separately on the map and belongs within St. Clair’s brigade."
+        },
+        "stc": {
+          "name": "St. Clair · Lower town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Arthur St. Clair",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "8th Continental",
+              "role": "Col. Enoch Poor",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "2nd Continental",
+              "role": "Israel Gilman",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "15th Continental",
+              "role": "Col. John Paterson",
+              "rating": "disputed",
+              "sources": [
+                3,
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "note": "Stryker names Poor, Gilman and Paterson in addition to Stark. The two Nafziger files duplicate a list of New Jersey officers here."
+        },
+        "glo": {
+          "name": "Glover · Bridge movement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Glover",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "14th Continental · Marblehead",
+              "role": "Maj. William R. Lee, reported",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            },
+            {
+              "name": "3rd Continental · Massachusetts",
+              "role": "Col. William Shepard",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "19th Continental · Connecticut",
+              "role": "Col. Charles Webb",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "23rd Continental",
+              "role": "Col. John Bailey",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "26th Continental",
+              "role": "Col. Loammi Baldwin",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            }
+          ],
+          "note": "Glover commanded the brigade. Stryker names Lee as acting commander of the 14th."
+        },
+        "sar": {
+          "name": "Sargent · Beyond the bridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Paul Dudley Sargent",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                13,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "16th Continental",
+              "role": "Capt. James Perry, disputed",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            },
+            {
+              "name": "Ward’s Connecticut Continentals",
+              "role": "Col. Andrew Ward",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "13th Continental",
+              "role": "Lt. Col. Ebenezer Clap",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            },
+            {
+              "name": "1st New York",
+              "role": "Capt. John Johnson",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            },
+            {
+              "name": "3rd New York",
+              "role": "Lt. Col. Friedrich von Weissenfels",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "6th Battalion, Connecticut State Troops",
+              "role": "John Chester, participation disputed",
+              "rating": "disputed",
+              "sources": [
+                1,
+                3,
+                13,
+                15
+              ]
+            }
+          ],
+          "note": "Stryker says Chester stayed across the river. Johnston includes part of the unit. Stryker distinguishes acting commands from the roster in the December tables."
+        },
+        "low": {
+          "name": "Lower artillery · River column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              13,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              13,
+              15
+            ]
+          },
+          "children": [
+            {
+              "name": "Massachusetts company",
+              "role": "Capt. Lt. Winthrop Sargent",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "New Jersey Eastern company",
+              "role": "Capt. Daniel Neil",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "New Jersey Western company",
+              "role": "Capt. Samuel Hugg",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            },
+            {
+              "name": "Philadelphia Associators",
+              "role": "Capt. Joseph Moulder",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                15
+              ]
+            }
+          ]
+        },
+        "wie": {
+          "name": "Wiederholdt · Outer picket",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andreas von Wiederholdt",
+              "rating": "documented",
+              "sources": [
+                4,
+                15
+              ]
+            }
+          ]
+        },
+        "alt": {
+          "name": "Altenbockum · Inner picket",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ernst von Altenbockum",
+              "rating": "documented",
+              "sources": [
+                4,
+                15
+              ]
+            }
+          ]
+        },
+        "jaeg": {
+          "name": "Gröthausen · The Hermitage",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              13,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              13,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich von Gröthausen",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                15
+              ]
+            }
+          ]
+        },
+        "rall": {
+          "name": "Rall · Grenadier regiment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Gottlieb Rall",
+              "rating": "documented",
+              "sources": [
+                4,
+                15,
+                17
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Johann Rall",
+              "role": "Brigade commander",
+              "rating": "documented",
+              "sources": [
+                4,
+                15,
+                17
+              ]
+            },
+            {
+              "name": "Balthasar Brethauer",
+              "role": "Acting regimental commander",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lt. Jacob Piel",
+              "role": "Brigade adjutant",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "Lt. Friedrich Fischer",
+              "role": "Artillery",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "Lt. Johann Engelhardt",
+              "role": "Artillery",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        "los": {
+          "name": "Lossberg · Fusilier regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              13,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              13,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Franz Scheffer",
+              "rating": "documented",
+              "sources": [
+                3,
+                15
+              ]
+            }
+          ],
+          "note": "Howe’s report names Lossberg. Washington’s report calls it Lanspatch."
+        },
+        "kny": {
+          "name": "Knyphausen · Fusilier regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              13,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              13,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Ludwig von Dechow",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                15
+              ]
+            }
+          ]
+        },
+        "dra": {
+          "name": "16th Light Dragoons · British detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              13,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              13,
+              17
+            ]
+          },
+          "note": "The battle table estimates eighteen. Howe and the battle file give twenty."
+        },
+        "brid": {
+          "name": "Müller · Bridge guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johannes Müller",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "esc": {
+          "name": "Biesenrodt · Knyphausen survivors",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard von Biesenrodt",
+              "rating": "documented",
+              "sources": [
+                5,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Bernard von Biesenrodt",
+              "role": "Captain",
+              "rating": "documented",
+              "sources": [
+                5,
+                15
+              ]
+            },
+            {
+              "name": "Jacob Baum",
+              "role": "Staff captain",
+              "rating": "documented",
+              "sources": [
+                5,
+                15
+              ]
+            },
+            {
+              "name": "Von Löwenstein",
+              "role": "Captain",
+              "rating": "documented",
+              "sources": [
+                5,
+                15
+              ]
+            },
+            {
+              "name": "Nicholas Vaupell",
+              "role": "Lieutenant",
+              "rating": "documented",
+              "sources": [
+                5,
+                15
+              ]
+            },
+            {
+              "name": "Barthold Helfrich von Schimmelpfennig",
+              "role": "Reported survivor",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Ludwig von Geyso",
+              "role": "Lieutenant, wounded",
+              "rating": "documented",
+              "sources": [
+                5,
+                15
+              ]
+            },
+            {
+              "name": "Conrad Muhling",
+              "role": "Fusilier",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Heinrich Reinhardt Hille",
+              "role": "Lieutenant, separate escape",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "The accounts distinguish a separate escape from the Knyphausen party. These are survivors from formations already shown."
+        }
+      }
+    }
   },
   "scenes": [
     {

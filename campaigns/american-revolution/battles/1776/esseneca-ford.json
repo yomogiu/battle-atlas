@@ -11,7 +11,7 @@
     "When Cherokee parties attacked farms in the South Carolina backcountry in July, Francis Salvador rode to Major Andrew Williamson with news of the fighting. Williamson gathered men from the Ninety Six District. Late on 31 July he took a mounted detachment toward the Keowee River looking for Alexander Cameron.",
     "The Cherokee town on the river appears under several names, including Isunigu, Esseneca and Seneca. The fight sometimes called Twelve Mile Creek began near the houses at the ford. It ended with the destruction of homes and food that the townspeople needed for the coming winter."
   ],
-  "review": "Compare 330 with 350 for Williamson’s first detachment. The South Carolina Encyclopedia gives as many as 1,200 opponents. Check which of them were actually present, Cameron’s precise location, the arrival of Pickens, the bank held during the night and Salvador’s rank. Keep the later Ring Fight separate. Its date is disputed.",
+  "review": "Williamson’s August 4 letter in American Archives gives 330 departing, against 350 in Roosevelt. He distinguishes Cameron’s camp from the ford. Another published account estimates 150 in that camp. Neither establishes 1,200 at the ford. Williamson calls Salvador “Mr.” The rank of captain and the timing of Pickens’s arrival remain uncertain.",
   "accuracy": "The ford is shown between two groups of houses. The river bends, orientation of the approach and withdrawal of townspeople are illustrative. Buildings mark the settlement even after its destruction. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,11 @@
       "South Carolina Encyclopedia · Francis Salvador",
       "https://www.scencyclopedia.org/sce/entries/salvador-francis/",
       "Confirms Salvador’s public service and death on 1 August during the night encounter."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 1",
+      "https://archive.org/details/s5americanarchiv01forcuoft",
+      "Andrew Williamson to Governor Rutledge, August 4, cols. 749–750. Compare the further account at cols. 779–780, including Cameron’s reported camp, the 330 horsemen and Salvador."
     ]
   ],
   "view": [
@@ -217,14 +222,16 @@
             "commanders": [
               "Andrew Williamson"
             ],
-            "note": "Andrew Williamson had gathered more than a thousand men. He took about 330 to 350 forward during the night. His later appointment as colonel belongs to the broader campaign.",
+            "note": "Williamson reported 330 mounted men leaving camp. The broader force of more than a thousand stayed largely behind. A later account gives 350. The figure is for the departure, before further arrivals.",
             "at": [
               46,
               22
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Road to the Keowee"
+            "location": "Southeast of Road to the Keowee",
+            "people": 330,
+            "estimate": true
           },
           {
             "id": "ham",
@@ -238,11 +245,14 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Road to the Keowee"
+            "location": "East of Road to the Keowee",
+            "commanders": [
+              "Leroy Hammond"
+            ]
           },
           {
             "id": "sal",
-            "name": "Salvador · Volunteer",
+            "name": "Salvador · With Williamson",
             "short": "Salvador",
             "kind": "Provincial Congress delegate",
             "note": "Francis Salvador, a member of a Sephardic Jewish family and a delegate from Ninety Six, had carried the July alarm to Williamson. He was mortally wounded near the ford. The state account calls him captain.",
@@ -294,7 +304,7 @@
             "commanders": [
               "Alexander Cameron"
             ],
-            "note": "Alexander Cameron served under John Stuart. The South Carolina account credits Cameron with leadership of the combined force. Roosevelt places his camp beyond the town. His marker stands for the reported position of his party.",
+            "note": "Williamson wrote that Cameron was still camped farther on. The state history assigns him personal leadership at the ford. The marker represents Cameron’s reported party, with his presence at the engagement disputed.",
             "at": [
               -32,
               -14
@@ -320,7 +330,254 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Williamson gives 330 mounted men, against Roosevelt’s 350. He places Cameron’s camp beyond the town, while the encyclopedia names him as leader at the ford. A reported 150 at the camp and an estimate of up to 1,200 at the encounter describe different bodies. The letter confirms Salvador’s presence without a military title.",
+      "sources": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "South Carolina militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Williamson",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cherokee defenders and Alexander Cameron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          }
+        }
+      ],
+      "units": {
+        "wil": {
+          "name": "Williamson · Mounted party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Williamson",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 330,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "note": "The displayed number follows Williamson’s report of those leaving camp."
+        },
+        "ham": {
+          "name": "Hammond · Men of the column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Leroy Hammond",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "sal": {
+          "name": "Salvador · With Williamson",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              7
+            ]
+          },
+          "note": "A public mission is documented. Williamson gives no rank and the encyclopedia calls him captain."
+        },
+        "pic": {
+          "name": "Pickens · Reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "His campaign service is clearer than the time he reached this action."
+        },
+        "che": {
+          "name": "Isunigu · Cherokee defenders",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "note": "This marker groups defenders. There is no independent muster by settlement."
+        },
+        "cam": {
+          "name": "Cameron · Loyalist party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Cameron",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                7
+              ]
+            }
+          ],
+          "note": "His association with the wider force is clear. Personal command at the ford is disputed."
+        },
+        "wes": {
+          "name": "West bank · Townspeople",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "note": "Houses on both sides are described. This supplies no separate body count or commander."
+        }
+      }
+    }
   },
   "scenes": [
     {

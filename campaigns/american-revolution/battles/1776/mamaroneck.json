@@ -11,7 +11,7 @@
     "Americans fought on both sides of this encounter in Westchester County. William Howe sent Robert Rogers and his recently raised Queen’s American Rangers to secure stores on the army’s right. The Loyalists took possession of the mills and houses at Mamaroneck. Their main camp lay on Heathcote Hill.",
     "Near White Plains, William Alexander, Lord Stirling, ordered Colonel John Haslet to take a mixed detachment against the outpost. Stirling knew these roads. Haslet had local guides, Virginians under John Green and men from Delaware and Maryland who had fought together in Brooklyn."
   ],
-  "review": "Use the night of 21–22 October after Johnston and the Mamaroneck study. The Rogers biography and Schenawolf imply a night later. Check 400 on the hill against 500 Rangers raised. Haslet says 36 prisoners, Hufeland 31. Verify Huston, Green’s injury and company assignments. Johnston calls Green’s wound mortal, Schenawolf says he recovered. McMichael’s account of friendly fire on the return needs separate corroboration.",
+  "review": "The October 22 letter from Valentine’s Hill gives Green 150 Virginians and Haslet 600 in support. It reports 36 prisoners, while 31 names appear on the list dated October 21. Schuyler relays 60. Washington’s 1777 correspondence disproves the claim that Green died of the wound. The roster of the outposts and the account of mistaken fire remain uncertain.",
   "accuracy": "The hill, schoolhouse, outpost and return patrol are indicative. The intervals around Cornell’s Fork are compressed. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,31 @@
       "Revolutionary War Journal · Mamaroneck",
       "https://www.revolutionarywarjournal.com/battle-of-mamaroneck/",
       "Crossroad at Cornell’s Fork, guides, the two wounded officers and the possible distinction between camp colors and regimental colors."
+    ],
+    [
+      "George F. Nafziger · 776JAA · American Army of the United Colonies, October 1776",
+      "https://web.archive.org/web/20161223075308id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776JAA.pdf",
+      "Pages 1–2, Lord Stirling’s brigade and the Delaware, Maryland, Virginia and Pennsylvania entries. Compare parent organizations with the smaller combined detachment."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 2",
+      "https://archive.org/details/s5americanarchiv02forcuoft",
+      "Prisoners taken October 21. The list for Rogers’s corps runs from Joseph Dana to John Charlick. See also Schuyler to Gates, reporting sixty."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 3",
+      "https://archive.org/details/s5americanarchiv03forcuoft",
+      "Headquarters at Valentine’s Hill, October 22, continued at White Plains on the 23rd. The opening report distinguishes Green’s two regiments from the support. Compare the December 1 British return for October 19–28. It reports a wounded Ranger subaltern and no named officer killed for this corps."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 6",
+      "https://archive.org/details/writingsofgeorge006wash",
+      "October headquarters correspondence and note 67 on Haslet’s detachment and Major John Green of the 1st Virginia."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "Washington to Lieutenant Colonel John Green, October 18, 1777, p. 395 and note 78. The editor identifies the officer of the 1st Virginia."
     ]
   ],
   "view": [
@@ -252,10 +277,10 @@
     "strengthAt": "Reported expedition and approximate Ranger strength at Mamaroneck",
     "sides": [
       {
-        "name": "Stirling’s brigade",
+        "name": "Detachment from Stirling’s brigade",
         "label": "Continental Army",
         "commanders": [
-          "Haslet"
+          "John Haslet"
         ],
         "people": 750,
         "estimate": true,
@@ -266,7 +291,7 @@
             "short": "Haslet",
             "kind": "Expedition command",
             "commanders": [
-              "Haslet"
+              "John Haslet"
             ],
             "note": "Stirling assigned Haslet the expedition. The colonel led the main body behind Green and reported to Caesar Rodney afterward.",
             "at": [
@@ -299,6 +324,9 @@
                 "name": "Dr. James Tilton",
                 "role": "Regimental surgeon and witness"
               }
+            ],
+            "commanders": [
+              "John Haslet"
             ]
           },
           {
@@ -320,7 +348,7 @@
             "name": "Green · Maj. John Green",
             "short": "Green",
             "kind": "Virginia Continentals and advance guard",
-            "note": "John Green travelled at the front with the guides. The 150 is the reported Virginia contingent. Its exact share in the advance guard is unclear.",
+            "note": "Major John Green of the 1st Virginia was wounded in the shoulder. He survived. In October 1777 Washington addressed him as lieutenant colonel of the same regiment.",
             "people": 150,
             "estimate": true,
             "at": [
@@ -329,7 +357,20 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of White Plains road"
+            "location": "Southeast of White Plains road",
+            "commanders": [
+              "John Green"
+            ],
+            "roster": [
+              {
+                "name": "1st Virginia",
+                "role": "Part of Green’s 150, according to the October 22 headquarters letter"
+              },
+              {
+                "name": "3rd Virginia",
+                "role": "Part of Green’s 150, according to the October 22 headquarters letter"
+              }
+            ]
           },
           {
             "id": "gui",
@@ -367,7 +408,7 @@
         "name": "Queen’s American Rangers",
         "label": "Loyalist provincials",
         "commanders": [
-          "Rogers"
+          "Robert Rogers"
         ],
         "people": 400,
         "estimate": true,
@@ -378,7 +419,7 @@
             "short": "Rogers",
             "kind": "Ranger command",
             "commanders": [
-              "Rogers"
+              "Robert Rogers"
             ],
             "note": "A veteran of the previous war, Rogers held a new provincial commission. His quarters were in a schoolhouse. Many narratives still use his former rank of major.",
             "at": [
@@ -423,7 +464,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Heathcote Hill"
+            "location": "East of Heathcote Hill",
+            "commanders": [
+              "John Eagles"
+            ]
           },
           {
             "id": "pos",
@@ -441,7 +485,427 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The headquarters letter gives 150 men from the 1st and 3rd Virginia and 600 supporting troops, against about 400 Rangers. The monthly return confirms parent units. The letter reports 36 prisoners. The printed roll has 31 names and Schuyler reports 60. Green survived his shoulder wound. Washington wrote to him in the same regiment a year later.",
+      "sources": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Detachment from Stirling’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Haslet",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 750,
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          }
+        },
+        {
+          "name": "Queen’s American Rangers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Rogers",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "note": "The field estimate is lower than the reported recruiting figure."
+        }
+      ],
+      "units": {
+        "has": {
+          "name": "Haslet · Col. John Haslet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Haslet",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "del": {
+          "name": "Delaware Blues · Delaware Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Haslet",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Charles Pope",
+              "role": "Wounded on the expedition",
+              "rating": "documented",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Dr. James Tilton",
+              "role": "Regimental surgeon and witness",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "mar": {
+          "name": "Maryland · Maryland Continentals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "note": "The two narratives name Marylanders. The October 22 letter gives no separate strength for them."
+        },
+        "vir": {
+          "name": "Green · Maj. John Green",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Green",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "1st Virginia",
+              "role": "Part of Green’s 150, according to the October 22 headquarters letter",
+              "rating": "documented",
+              "sources": [
+                7,
+                9
+              ]
+            },
+            {
+              "name": "3rd Virginia",
+              "role": "Part of Green’s 150, according to the October 22 headquarters letter",
+              "rating": "documented",
+              "sources": [
+                7,
+                9
+              ]
+            }
+          ],
+          "note": "The later correspondence and identification with the 1st Virginia contradict Johnston’s description of a mortal wound."
+        },
+        "gui": {
+          "name": "Local guides",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          }
+        },
+        "pen": {
+          "name": "Pennsylvania scouts · Miles’s rifle regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Sgt. James McMichael",
+              "role": "Account of the returning Pennsylvania scouts",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The scouting party was returning on a separate mission. McMichael is the source for the exchange with Haslet’s men."
+        },
+        "rog": {
+          "name": "Rogers · Lt. Col. Robert Rogers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Rogers",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                9
+              ]
+            }
+          ]
+        },
+        "ran": {
+          "name": "Queen’s Rangers · Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Ensign Huston",
+              "role": "Reported killed by Schenawolf, spelling and assignment for review",
+              "rating": "limited",
+              "sources": [
+                6,
+                9
+              ]
+            }
+          ],
+          "note": "The British aggregate lists a wounded subaltern. It does not confirm an officer killed or identify Huston."
+        },
+        "eag": {
+          "name": "Eagles · Capt. John Eagles",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Eagles",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 60,
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          }
+        },
+        "pos": {
+          "name": "Outer posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

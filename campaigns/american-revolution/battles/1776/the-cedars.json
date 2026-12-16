@@ -11,7 +11,7 @@
     "The St. Lawrence and Ottawa rivers carried trade between Montreal and the Great Lakes. Continental restrictions on that trade strained political ties. At Les Cèdres, or the Cedars, Timothy Bedel’s men established a post west of Montreal. News that British troops had reached Quebec City made the position of the entire American army in Canada precarious.",
     "The garrison and a relief column were taken on successive days by different forces. The status of the two groups of prisoners shaped the negotiations that followed. Indigenous leaders made their own decisions about fighting, taking prisoners, negotiating and returning home."
   ],
-  "review": "Compare 260 of Bedel’s men with 390–400 in the mixed garrison. Verify Arnold’s or Hazen’s initial order, Butterfield’s rank, and Bedel’s reason for leaving. Marshall gives 600 with Forster, far more than the article’s May column. Check the changing number of allied participants and which prisoners were included in the agreement. Later accusations about captives require individual evidence.",
+  "review": "Count the garrison, the first relief and the prisoners covered by the May 27 agreement separately. Butterfield is called a major in the contemporary report. The exchange list totals 474, including 31 officers. Arnold describes the role of Kahnawake intermediaries. Competing allegations concerning prisoners remain outside this count.",
   "accuracy": "The two waterways and several crossing sites are condensed. Prisoner markers follow the two groups in custody. The Kahnawake council is outside this view. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,16 @@
       "Journal of the American Revolution · Down the Warpath to the Cedars",
       "https://allthingsliberty.com/2021/07/review-down-the-warpath-to-the-cedars/",
       "Review of Mark R. Anderson’s study. Identifies the role of Indigenous nations and examines claims about the prisoners."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 6",
+      "https://archive.org/details/americanarchives06forcuoft",
+      "Reports on the Cedars, cols. 575–580, and Arnold’s dispatches, agreement and account of Sherburne’s party, cols. 593–598. Compare effective strength with numbers surrendered and enrolled for exchange."
+    ],
+    [
+      "George F. Nafziger · 776EAA · American Army of the United Colonies, May 1776",
+      "https://web.archive.org/web/20161222174131id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776EAA.pdf",
+      "Canadian forces as of May 11. The entry for five companies of Bedel’s New Hampshire regiment gives 7 officers, 11 NCOs, 1 staff officer and 106 rank and file present under arms."
     ]
   ],
   "view": [
@@ -238,7 +248,7 @@
         "name": "Continental army",
         "label": "Continental army",
         "commanders": [
-          "Bedel",
+          "Timothy Bedel",
           "Isaac Butterfield",
           "Henry Sherburne",
           "Benedict Arnold"
@@ -251,7 +261,7 @@
             "short": "Bedel",
             "kind": "New Hampshire colonel",
             "commanders": [
-              "Bedel"
+              "Timothy Bedel"
             ],
             "note": "Timothy Bedel arrived on 6 May. Anderson describes his departure for a Kahnawake council and the illness that prevented his return. A court-martial later rejected his defense.",
             "at": [
@@ -270,7 +280,7 @@
             "commanders": [
               "Isaac Butterfield"
             ],
-            "note": "Isaac Butterfield commanded while Bedel was absent. The Journal distinguishes 260 of Bedel’s own men from the several detachments added to the post. Disease further reduced the number available.",
+            "note": "Major Isaac Butterfield commanded in Bedel’s absence. The 260 of Bedel’s own men were only part of the garrison. An early report counts 300 effective men, compared with about 400 at the post and 390 reported captured.",
             "at": [
               -23,
               2
@@ -305,7 +315,7 @@
             "commanders": [
               "Henry Sherburne"
             ],
-            "note": "Major Henry Sherburne set out with about 140 men. Some stayed behind. About a hundred crossed the Ottawa and met the party with Lorimier.",
+            "note": "The commissioners reported 150 detached. Another officer gives 140 leaving Montreal and about 100 at the engagement. The 120 reported by the other side need not include everyone sent.",
             "rows": 3,
             "columns": 4
           },
@@ -376,7 +386,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Stockade"
+            "location": "West of Stockade",
+            "commanders": [
+              "Claude-Nicolas-Guillaume de Lorimier"
+            ]
           },
           {
             "id": "all",
@@ -413,20 +426,442 @@
             "kind": "Canadian militia reinforcement",
             "note": "Jean-Baptiste Testard de Montigny arrived with about forty during the siege. He owned the post at Senneville on Montreal Island.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Jean-Baptiste Testard de Montigny"
+            ]
           },
           {
             "id": "par",
             "name": "Parke · Negotiating boat",
             "short": "Parke",
             "kind": "British delegation",
-            "note": "Lieutenant Parke crossed with the captured Major Sherburne on 27 May. The water marker identifies the delegation carrying the proposed exchange.",
+            "note": "Arnold identifies Lieutenant Parke as the bearer of terms negotiated by Forster and Sherburne. The agreement of May 27 lists two majors, nine captains, twenty subalterns and 443 soldiers. It does not certify the delivery of each prisoner.",
             "icon": "boat",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Lieutenant Parke"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Nafziger’s 125 for five companies on May 11 cannot be equated to the Journal’s 260 of Bedel’s men or to the mixed post of roughly 400. The commissioners reported 300 effective and the British report gives 390 taken. The May 27 agreement lists 474 including men from the relief. It is a proposed exchange count, not a delivery receipt.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Continental army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Timothy Bedel",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "Isaac Butterfield",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "Henry Sherburne",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "George Forster and allied parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Forster",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bed": {
+          "name": "Bedel · Post command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Timothy Bedel",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        "but": {
+          "name": "Butterfield · The Cedars",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Butterfield",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Bedel’s Regiment",
+              "role": "New Hampshire",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Other Continental detachments",
+              "role": "Identities to verify",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ],
+          "note": "The contemporary account gives the rank of major. The battle article also uses lieutenant."
+        },
+        "she": {
+          "name": "Sherburne · First relief",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Sherburne",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "note": "Roughly 100 reached the encounter. The higher numbers refer to those sent."
+        },
+        "arn": {
+          "name": "Arnold · Second relief",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Moses Hazen",
+              "role": "Colonel, opposed the second crossing",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "kah": {
+          "name": "Kahnawake delegates · Negotiators",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "note": "Arnold records the delegation from Caughnawaga. The diplomatic party and Bedel’s scouts must be distinguished."
+        },
+        "for": {
+          "name": "Forster · 8th Foot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Forster",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "note": "The agreement is signed by George Forster. The contemporary report names the 8th."
+        },
+        "lor": {
+          "name": "Lorimier · Allied parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude-Nicolas-Guillaume de Lorimier",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "note": "The report prints Larimer and Mongtiny. Full names follow the later account."
+        },
+        "all": {
+          "name": "Allied nations · Main gathering",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "note": "The Journal review identifies several nations on both sides. Precise numbers assigned to each party are not established."
+        },
+        "can": {
+          "name": "Early Canadian party · Oswegatchie",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "note": "Canadian participants are documented. The early detachment’s exact number is uncertain."
+        },
+        "mon": {
+          "name": "Montigny · Additional militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Testard de Montigny",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "par": {
+          "name": "Parke · Negotiating boat",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Parke",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "note": "Arnold names Parke directly. Sherburne’s place in the same boat is less certain than his part in the terms."
+        }
+      }
+    }
   },
   "scenes": [
     {
