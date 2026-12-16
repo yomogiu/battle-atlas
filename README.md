@@ -1,6 +1,6 @@
 # Battle Atlas
 
-Battle Atlas is a historical map player and study editor that runs on the web or offline. It includes 240 studies of the American Revolution and two of the French Revolution. Each study has its own map, order of battle, timeline, source list and reconstruction notes.
+Battle Atlas is a historical map player and study editor that runs on the web or offline. It covers the American Revolution, the French Revolution and the [French Revolutionary Wars](campaigns/french-revolutionary-wars/README.md). Each study has its own map, order of battle, timeline, source list and reconstruction notes.
 
 ## Run the atlas
 
@@ -13,7 +13,7 @@ npm run build
 
 Serve the contents of `dist/` from any static host, including a GitHub Pages project directory. All asset paths are relative. A link ending in `#concord/2` opens Concord at scene 2, counting from zero. Building the site does not publish it.
 
-The web player loads a small catalogue and the selected study. Year, theater and naval filters work from that catalogue. The first text search or review request loads its own index. Returning to a study can reuse the browser cache. The map stops redrawing when paused and idle. During playback, the player adjusts the map resolution to keep motion smooth on slower devices.
+The web player loads a small catalogue and the selected study. Campaign, year, theater and naval filters work from that catalogue. The first text search or review request loads its own index. Returning to a study can reuse the browser cache. The map stops redrawing when paused and idle. During playback, the player adjusts the map resolution to keep motion smooth on slower devices.
 
 To use the full collection offline, keep the built folder together and open `dist/index.html` from disk. External source links still require internet access.
 
@@ -94,7 +94,7 @@ The Workshop and compiler read version 1 studies and older browser saves. Use `n
 | `npm test` | Engine, campaigns, CLI, Workshop, saved data, lazy loading, caching and render quality |
 | `npm run test:engine` | Engine and a fictional study in isolation |
 | `npm run test:campaigns` | Published studies and campaign-specific tests |
-| `node atlas.cjs check campaigns/french-revolution` | One campaign, including its extensions |
+| `node atlas.cjs check campaigns/french-revolutionary-wars` | One campaign, including its extensions |
 | `npm run check` | All published studies, scene cameras and eight playback samples per scene |
 | `npm run verify` | Published studies plus the trusted [training example](examples/training-field.js) |
 | `npm run audit:revolution` | Historical source index, review queue, links, totals, land positions and vessel routes |
@@ -106,6 +106,8 @@ Set `CHROMIUM_PATH` if Chromium is installed somewhere other than `/usr/bin/chro
 
 Each American Revolution study cites Wikipedia and other accounts. These include park histories, museum and university publications, service histories, published correspondence and eyewitness records. Their coverage varies. Consult the review notes before using a company assignment or strength as an established fact. The campaign includes international operations involving Britain, France, Spain, the Dutch Republic and regional powers. Many had no direct American participation. The selection leaves out many local encounters and cruises.
 
-The two French Revolution studies remain available. The Bastille combines Palloy’s plan, Coeuret’s description, Blanc’s garrison figures and the Élysée chronology. Valmy draws on Chuquet’s campaign history and French commemorative accounts. Each field guide links to the sources. Distances are compressed and actions are illustrative.
+The French Revolution opens in Paris at the Bastille in 1789. That study combines Palloy’s plan, Coeuret’s description, Blanc’s garrison figures and the Élysée chronology.
+
+Select **Battles → French Revolutionary Wars** to follow the wars of 1792–1802. The [campaign guide](campaigns/french-revolutionary-wars/README.md) connects the theaters and explains the evidence behind the maps. Valmy retains its original link, `#valmy/0`. Open **Battle overview** to follow related studies or **Field guide** to check the sources and reconstruction limits.
 
 All scene art and UI miniatures are drawn procedurally. DM Sans and Jersey 10 are bundled under their respective SIL Open Font Licenses in [src/assets/fonts](src/assets/fonts).
