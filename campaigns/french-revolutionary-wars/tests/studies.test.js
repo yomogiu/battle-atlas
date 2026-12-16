@@ -1164,6 +1164,17 @@ test('the convoy reaches Port-Vendres well before Gravina sets out', () => {
   assert.equal(unit(b, 'gr').pos.findIndex(Boolean), 7);
 });
 
+test('Hogan arrives first and the two Oporto battalions have separate assignments', () => {
+  const b = studies.get('llobregat');
+  const chapel = b.pack.places['Roure chapel'];
+  assert(distance(unit(b, 'ho').pos[3], chapel) < distance(unit(b, 'ma').pos[3], chapel));
+  const units = studies.get('san-lorenzo').pack.orderOfBattle.sides[1].units;
+  const porto = (id) => units.find((u) => u.id === id).roster.filter((r) => r.name.includes('Oporto'));
+  assert.deepEqual(porto('co').map((r) => r.name), ['1st Oporto and Freire de Andrade']);
+  assert.deepEqual(porto('fo').map((r) => r.name), ['2nd Oporto']);
+  assert.equal(unit(studies.get('mont-roig'), 'gd').pos.findIndex(Boolean), 3);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

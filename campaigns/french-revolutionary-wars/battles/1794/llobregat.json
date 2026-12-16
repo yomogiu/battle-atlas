@@ -11,7 +11,7 @@
     "Dugommier wanted to know what La Unión was building above the Muga. Pérignon went down the main road on the night of 6 June. The reconnaissance became a battle as two French columns took the unfinished work near the chapel of the Roure.",
     "North of the Muga the Llobregat d’Empordà runs southeast toward the plain. As Spanish horsemen advanced up its left bank, the French at the chapel suddenly had a fight behind them on the route to La Jonquera."
   ],
-  "review": "Pérignon set out with about 4,000 infantry and 600 horse. Only around 250 of those horsemen were with La Barre at the stream. Fervel and Chuquet agree on the sequence of the reverses, but the accounts differ on how far Soubrany was responsible for La Barre’s decision.",
+  "review": "Only around 250 of Pérignon’s 600 horse were with La Barre at the stream. La Unión names the Carabiniers and Numancia at the first encounter. Chuquet names Algarve and Pavía at the later halt. Their lists differ. The same marker follows the mounted force through both phases. Accounts also differ over Soubrany’s part in La Barre’s decision and the extent of Guieu’s success at Llers.",
   "accuracy": "The small Llobregat of the Empordà is distinct from the Catalan river that reaches the sea near Barcelona. The mapped crossing east of the Biure opening is a sector. The emergency movement from Terrades toward Llers is shortened. The Capmany bridge stands for the road crossing rather than the village itself.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Wikipedia · André de La Barre",
       "https://en.wikipedia.org/wiki/Andr%C3%A9_de_La_Barre",
       "Chronology of La Barre’s death and role of representative Soubrany."
+    ],
+    [
+      "Gazeta de Madrid · No. 49 · 20 June 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/049/A00730-00734.pdf",
+      "Pp. 730–33. La Unión on the chapel, Hogan and Málaga on opposite sides, the mounted action under Heredia and Iturrigaray, Courten at Llers and the list of corps."
+    ],
+    [
+      "George F. Nafziger · 794BCX · Spanish Army on the Pyrenees, February 1794",
+      "https://web.archive.org/web/20161222182219id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794BCX.pdf",
+      "P. 1. Málaga, Extremadura, Numancia, Pavía and Algarve among the February formations. The mounted action is described in La Unión’s dispatch."
+    ],
+    [
+      "George F. Nafziger · 794FDC · Abstract return, French Army of the Eastern Pyrenees, 18 June 1794",
+      "https://web.archive.org/web/20161223084216id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794FDC.pdf",
+      "P. 1. The centre and mounted arm in the June abstract. It offers no figure for the detachment at the Llobregat."
     ]
   ],
   "view": [
@@ -667,7 +682,7 @@
             "name": "Troops at the Muga",
             "short": "Pont de Molins",
             "kind": "River line",
-            "note": "The force near the crossing checked the descent from the plateau.",
+            "note": "Goosens commanded at Pont de Molins. La Unión sent further battalions here and kept horse on the flank.",
             "at": [
               18,
               36
@@ -675,7 +690,24 @@
             "location": "Near Pont de Molins",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Pedro Antonio Goosens"
+            ],
+            "roster": [
+              {
+                "name": "Extremadura",
+                "role": "Battalion sent to the position"
+              },
+              {
+                "name": "Peniche",
+                "role": "Portuguese reinforcement"
+              },
+              {
+                "name": "Casiano Arzún",
+                "role": "In charge of the supporting arm at the bridge"
+              }
+            ]
           },
           {
             "id": "ho",
@@ -683,9 +715,9 @@
             "short": "Hogan",
             "kind": "From the main guard",
             "commanders": [
-              "Major Hogan"
+              "Juan Hogan"
             ],
-            "note": "Hogan moved to help the Roure post on his own initiative.",
+            "note": "The major of Hibernia brought his battalion up on his own initiative. Both sides place him at the chapel before Málaga.",
             "at": [
               9,
               31
@@ -708,9 +740,9 @@
           {
             "id": "cv",
             "name": "Horse sent up the Llobregat",
-            "short": "Spanish horse",
+            "short": "Heredia",
             "kind": "On the left bank",
-            "note": "The mounted troops came up the far bank and halted before continuing toward La Jonquera.",
+            "note": "Heredia led the Carabiniers. Iturrigaray directed the first detached parties. The marker follows their part of the larger mounted action under Rafael Valdés.",
             "at": [
               63,
               13
@@ -721,9 +753,21 @@
             "rows": 2,
             "roster": [
               {
+                "name": "Royal Carabiniers",
+                "role": "Brigade under Heredia"
+              },
+              {
+                "name": "Numancia",
+                "role": "Under Ramón de Alós, alongside the Carabiniers"
+              },
+              {
                 "name": "Algarve and Pavía",
-                "role": "Mounted regiments named by Chuquet"
+                "role": "Named by Chuquet at the halt. Absent from the Spanish list of corps engaged"
               }
+            ],
+            "commanders": [
+              "Antonio de Heredia",
+              "José de Iturrigaray"
             ]
           },
           {
@@ -731,7 +775,7 @@
             "name": "Delayed relief",
             "short": "Málaga",
             "kind": "From behind the Muga",
-            "note": "Málaga was late. A separate mounted body directed toward the plateau lost its way. This marker follows the infantry.",
+            "note": "Goosens called for the Málaga battalions. The marker follows their belated arrival opposite Hogan. The crossing point is inferred.",
             "at": [
               32,
               55
@@ -739,14 +783,18 @@
             "location": "Northwest of Road from Figueres",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Mariano Tobías",
+              "Juan Urruela"
+            ]
           },
           {
             "id": "ll",
             "name": "Guard of the camp",
-            "short": "Llers",
+            "short": "Courten",
             "kind": "South of the Muga",
-            "note": "The camp on the Llers plateau was surprised from the west.",
+            "note": "The line at Llers was approached from the west. The brief displacement follows the French account. La Unión describes a successful defence.",
             "at": [
               2,
               54
@@ -754,11 +802,548 @@
             "location": "Llers camp",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Juan de Courten"
+            ],
+            "roster": [
+              {
+                "name": "Castile Volunteers",
+                "role": "Reinforcement under Joaquín Blake"
+              },
+              {
+                "name": "Órdenes",
+                "role": "Reinforcement under José Fernando Abascal"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "La Unión names Hogan, both officers of Málaga and the two commanders of the mounted parties. His list includes the Carabiniers and Numancia. Chuquet gives Algarve and Pavía for the later halt. Both latter corps appear in the February list. That list cannot identify the men who met La Barre. The two sides differ over Llers.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Centre of the Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis Fermín de Carvajal, count of La Unión",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ra": {
+          "name": "Frontal detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 800,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ramand",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ba": {
+          "name": "Brigade on the road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Banel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jean Lannes",
+              "role": "With the troops at the redoubt",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "pt": {
+          "name": "Brigade by the river",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Point",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "lb": {
+          "name": "Horse with Point",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "André de La Barre",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pierre-Amable de Soubrany",
+              "role": "Representative accompanying the advance",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "re": {
+          "name": "Reserve at the crossing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "gd": {
+          "name": "Grenadiers of the Gard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "gu": {
+          "name": "Reinforcement from Augereau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Joseph Guieu",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Troops on the plateau",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "po": {
+          "name": "Troops at the Muga",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro Antonio Goosens",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Extremadura",
+              "role": "Battalion sent to the position",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Peniche",
+              "role": "Portuguese reinforcement",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Casiano Arzún",
+              "role": "In charge of the supporting arm at the bridge",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ho": {
+          "name": "Local reinforcement",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Hogan",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Hibernia",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Royal Grenadiers and Numancia Dragoons",
+              "role": "Around 100 from the main guard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "cv": {
+          "name": "Horse sent up the Llobregat",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio de Heredia",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "José de Iturrigaray",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Royal Carabiniers",
+              "role": "Brigade under Heredia",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Numancia",
+              "role": "Under Ramón de Alós, alongside the Carabiniers",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Algarve and Pavía",
+              "role": "Named by Chuquet at the halt. Absent from the Spanish list of corps engaged",
+              "rating": "disputed",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "ma": {
+          "name": "Delayed relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mariano Tobías",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Juan Urruela",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ll": {
+          "name": "Guard of the camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Courten",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Castile Volunteers",
+              "role": "Reinforcement under Joaquín Blake",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Órdenes",
+              "role": "Reinforcement under José Fernando Abascal",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1085,6 +1670,33 @@
             -15,
             54
           ]
+        ],
+        "ma": [
+          [
+            0,
+            19,
+            47
+          ],
+          [
+            0.39,
+            18,
+            45
+          ],
+          [
+            0.5,
+            17,
+            41
+          ],
+          [
+            0.62,
+            16,
+            36
+          ],
+          [
+            0.98,
+            12,
+            28
+          ]
         ]
       },
       "move": {
@@ -1097,7 +1709,8 @@
         "pt": "Northwest of Biure opening",
         "gd": "Near Vineyards",
         "gu": "West of Llers camp",
-        "cv": "East of Vineyards"
+        "cv": "East of Vineyards",
+        "ma": "Northwest of Pont de Molins"
       },
       "smoke": [
         [
@@ -1109,7 +1722,7 @@
     {
       "time": "Noon",
       "title": "An attack called off",
-      "why": "Guieu reaches the camp of Llers just as Pérignon orders the retreat. The French give up the work at the Roure. Neither success on the heights has stopped construction of the Spanish line.",
+      "why": "Pérignon gives up the chapel. Hogan has come up on one side before Málaga can reach the other. Guieu reaches Llers but has to withdraw as well. The French say they entered the camp. Courten reports holding the line.",
       "cues": [
         [
           0.0,
@@ -1127,7 +1740,8 @@
         "ll": "Give way to the east",
         "ba": "Leave the chapel",
         "ra": "Return by the gorge",
-        "ho": "Regain the height"
+        "ho": "Regain the height",
+        "ma": "Arrive after Hogan"
       },
       "move": {
         "gu": [
@@ -1157,6 +1771,10 @@
         "gd": [
           -8,
           -9
+        ],
+        "ma": [
+          4,
+          25
         ]
       },
       "locations": {
@@ -1166,7 +1784,8 @@
         "ra": "South of Main road",
         "ho": "Near Roure chapel",
         "pt": "Near Main road",
-        "gd": "West of Vineyards"
+        "gd": "West of Vineyards",
+        "ma": "East of Roure chapel"
       },
       "smoke": [
         [

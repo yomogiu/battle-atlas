@@ -11,7 +11,7 @@
     "After the fall of Bellegarde the two field armies still faced one another south of the passes. Above the road to Figueres stood a narrow ridge. Its dark woods suggested the name Black Mountain to the French. To the south the bare rock looked red, hence the Catalan name Mont-roig.",
     "Augereau’s forward line ended at the old tower. From the tower his men could see little of the road. On 21 September Taranco climbed the mountain with about four thousand men."
   ],
-  "review": "Chuquet names the sentry Roques and counts 12 officers and 204 other ranks lost by Spain. Fervel calls him Roch and puts Spanish losses at 600. The two accounts agree on the order of the movements. The much larger November battle extended far beyond this ridge.",
+  "review": "Chuquet gives the sentry as Roques and Fervel as Roch. They put the Spanish losses at 216 and 600 respectively. The printed Spanish infantry return covers more than the summit. It also includes men reported bruised or missing. It cannot establish losses on the crest alone.",
   "accuracy": "The 276 m castle hill is west and a little north of the 295 m summit. The wooded slopes and the notch are enlarged. The valley floor represents the approach to Darnius. The road bends away to Figueres in the southeast. Separate Spanish markers follow the head, files on the slopes and men who pressed on toward the tower. Their relative sizes are unknown.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Castell de Mont-roig · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Castell_de_Mont-roig",
       "Position and elevation of the castle."
+    ],
+    [
+      "Gazeta de Madrid · No. 79 · 3 October 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/079/A01188-01193.pdf",
+      "Pp. 1190–92. La Unión’s account of 21 September. Taranco, the men who went past the halt, the covering movement of Godoy and the separate actions at Capmany and Biure."
+    ],
+    [
+      "Gazeta de Madrid · No. 80 · 7 October 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/080/A01203-01207.pdf",
+      "Pp. 1204–05. Printed return for 21 September. It lists the Swiss and Castile grenadiers, and names Castro of Granada and the Duke of Infantado. The table covers the wider action."
+    ],
+    [
+      "George F. Nafziger · 794IDA · Spanish Army, Campaign of Rosellon, 27 September 1794",
+      "https://web.archive.org/web/20161222183148id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794IDA.pdf",
+      "P. 1. Granada, provincial grenadiers and a Swiss battalion printed von Sehrraller. This is the army list of 27 September, six days after the climb."
     ]
   ],
   "view": [
@@ -367,7 +382,7 @@
     ]
   },
   "orderOfBattle": {
-    "strengthAt": "Spanish force sent up Mont-roig on 21 September",
+    "strengthAt": "Initial summit detachment in La Unión’s report, excluding the relief",
     "sides": [
       {
         "name": "Army of the Eastern Pyrenees",
@@ -480,9 +495,9 @@
         "label": "Spain",
         "flag": "red",
         "commanders": [
-          "Taranco"
+          "Francisco de Taranco y Llano"
         ],
-        "commandNote": "La Unión assigned the operation to Brigadier Taranco. Fervel spells his name Tarranco.",
+        "commandNote": "Taranco commanded the ascent under Las Amarillas. The total applies to the first detachment. Other forces demonstrated on both flanks.",
         "people": 4000,
         "estimate": true,
         "units": [
@@ -492,9 +507,9 @@
             "short": "Taranco",
             "kind": "Summit party",
             "commanders": [
-              "Taranco"
+              "Francisco de Taranco y Llano"
             ],
-            "note": "The eastern summit was the first objective. Taranco had orders to wait before moving farther west.",
+            "note": "Taranco was to wait on the eastern height. The four officers in the roster commanded parts of the whole column. Their exact places on the ascent are uncertain.",
             "at": [
               46,
               -3
@@ -502,7 +517,25 @@
             "location": "East of East slope",
             "icon": "swiss",
             "columns": 3,
-            "rows": 3
+            "rows": 3,
+            "roster": [
+              {
+                "name": "Juan Bautista de Castro",
+                "role": "Brigadier and colonel of Granada"
+              },
+              {
+                "name": "Duke of Infantado",
+                "role": "Colonel of the Castile Volunteers"
+              },
+              {
+                "name": "Juan Ogan",
+                "role": "Colonel named in the report"
+              },
+              {
+                "name": "Félix Maeso",
+                "role": "Also under Taranco"
+              }
+            ]
           },
           {
             "id": "no",
@@ -543,10 +576,435 @@
             "icon": "swiss",
             "columns": 3,
             "rows": 1
+          },
+          {
+            "id": "gd",
+            "name": "Covering column below the ridge",
+            "short": "Godoy",
+            "kind": "Reinforcement from the centre",
+            "commanders": [
+              "Diego Godoy"
+            ],
+            "note": "La Unión sent Godoy to collect the retreating force and check pursuit on its flank. The report does not fix the point on the lower slope. His men are outside Taranco’s four thousand.",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Schwaller",
+                "role": "One Swiss battalion"
+              },
+              {
+                "name": "Castile grenadiers",
+                "role": "One supporting battalion"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "La Unión gives four thousand for Taranco’s attack and names four officers and Godoy’s two supporting battalions. The printed loss return confirms both of those units in the wider action. The army return six days later has a Swiss name rendered Sehrraller. The contemporary account and the casualty list are clearer.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco de Taranco y Llano",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ms": {
+          "name": "Tower detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 50,
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Massol",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Roques",
+              "role": "1st Company, on outpost duty",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Forward sentry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "ba": {
+          "name": "Chasseurs below the tower",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "pa": {
+          "name": "Nearest battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Papin",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "po": {
+          "name": "New hill guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "ca": {
+          "name": "New camp below the tower",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Chasseurs",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Artillery",
+              "role": "Half a company",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "ta": {
+          "name": "Head of the column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco de Taranco y Llano",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Juan Bautista de Castro",
+              "role": "Brigadier and colonel of Granada",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Duke of Infantado",
+              "role": "Colonel of the Castile Volunteers",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Juan Ogan",
+              "role": "Colonel named in the report",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Félix Maeso",
+              "role": "Also under Taranco",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "no": {
+          "name": "Following troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "ea": {
+          "name": "Files on the east",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "sk": {
+          "name": "Forward skirmishers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "gd": {
+          "name": "Covering column below the ridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Diego Godoy",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Schwaller",
+              "role": "One Swiss battalion",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Castile grenadiers",
+              "role": "One supporting battalion",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -797,7 +1255,7 @@
     {
       "time": "Retreat",
       "title": "Back to the road",
-      "why": "Unable to see the size of Papin’s force, the men on the ridge believe their way out has been cut. The column breaks up. The fugitives reach the Figueres road and run back toward their own lines.",
+      "why": "The column breaks up on the ridge. As the fugitives stream down towards the Figueres road, La Unión sends Godoy with a Swiss battalion and Castile grenadiers. The pursuit stops short of the road.",
       "cues": [
         [
           0.0,
@@ -814,9 +1272,9 @@
         "ea": "Descend first",
         "ta": "Leave the summit",
         "no": "Escape to the east",
-        "sk": "Follow down the slope",
         "pa": "Reach the crest",
-        "ms": "Regain the eastern height"
+        "ms": "Regain the eastern height",
+        "gd": "Cover the retreat"
       },
       "paths": {
         "ea": [
@@ -896,6 +1354,23 @@
             53,
             13
           ]
+        ],
+        "gd": [
+          [
+            0,
+            70,
+            54
+          ],
+          [
+            0.42,
+            57,
+            36
+          ],
+          [
+            0.99,
+            43,
+            19
+          ]
         ]
       },
       "move": {
@@ -919,7 +1394,8 @@
         "sk": "Near Figueres road",
         "pa": "Southwest of East slope",
         "ms": "Near Eastern summit",
-        "ba": "East of Notch"
+        "ba": "East of Notch",
+        "gd": "Below the eastern slope"
       }
     },
     {
@@ -949,7 +1425,8 @@
         "ta",
         "no",
         "ea",
-        "sk"
+        "sk",
+        "gd"
       ],
       "enter": {
         "po": [

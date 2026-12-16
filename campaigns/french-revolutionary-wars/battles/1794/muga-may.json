@@ -43,6 +43,21 @@
       "Pont Vell, Sant Llorenç de la Muga · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Pont_Vell_(Sant_Lloren%C3%A7_de_la_Muga)",
       "Position of the downstream crossing northeast of the village."
+    ],
+    [
+      "Gazeta de Madrid · No. 44 · 3 June 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/044/A00652-00655.pdf",
+      "Pp. 653–55. La Unión’s report of 19 May. The commands of Vives and Solano, Mendinueta at Pont de Molins, El Puerto’s detour and the message about the pass."
+    ],
+    [
+      "George F. Nafziger · 794BCX · Spanish Army on the Pyrenees, February 1794",
+      "https://web.archive.org/web/20161222182219id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794BCX.pdf",
+      "P. 1. Málaga battalions and Vallespir volunteers in the February list, before the withdrawal towards the Muga."
+    ],
+    [
+      "George F. Nafziger · 794XCW · French forces assigned to the Army of the Eastern Pyrenees, 1793, 1794, and 1795",
+      "https://web.archive.org/web/20161222183230id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794XCW.pdf",
+      "Pp. 1–2. Bouches-du-Rhône grenadiers and the 39th among the units assigned to the army. No return for Darnius on the 19th."
     ]
   ],
   "view": [
@@ -769,7 +784,9 @@
         "label": "Spain",
         "flag": "red",
         "commanders": [
-          "Luis Fermín de Carvajal, count of La Unión"
+          "Count of La Unión",
+          "Juan Miguel de Vives",
+          "Francisco Solano"
         ],
         "units": [
           {
@@ -853,18 +870,24 @@
             "name": "Sixth column",
             "short": "Main-road horse",
             "kind": "Toward La Jonquera",
-            "note": "Horse supported by a brigade of infantry demonstrated on the main road.",
-            "icon": "rider"
+            "note": "The Spanish order places Mendinueta’s supporting infantry and horse at Pont de Molins. The marker represents the concentration on the road.",
+            "icon": "rider",
+            "commanders": [
+              "Pedro de Mendinueta"
+            ]
           },
           {
             "id": "sev",
             "name": "Seventh column",
             "short": "Espolla column",
             "kind": "Far eastern heights",
-            "note": "Came out of Espolla toward the heights near Cantallops.",
+            "note": "La Unión gave Arias a separate diversion. The line of movement from Espolla towards Cantallops follows the French account.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Ildefonso Arias"
+            ]
           },
           {
             "id": "fiv",
@@ -876,14 +899,535 @@
             ],
             "people": 600,
             "estimate": true,
-            "note": "Del Puerto’s men came through the mountains to the French rear and reached Coustouges. The long detour is condensed here.",
+            "note": "The strength refers to the miquelets in the French account. La Unión separately names the Castile volunteers and reports the seizure of the pass. The long journey towards Coustouges is compressed.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "1st Castile Volunteers",
+                "role": "Battalion assigned to the detour under the Duke of Infantado"
+              }
+            ]
           }
-        ]
+        ],
+        "commandNote": "La Unión gives the principal attacks to Vives and Solano. The seven movements on this field follow the French description. Their numbering does not consistently match Spanish commands."
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8,
+          9
+        ]
+      },
+      "summary": "The Spanish dispatch names Vives, Solano, Mendinueta and El Puerto, without mapping each of the seven movements in the French account to one commander. The multi-year French list contains the 39th and Bouches-du-Rhône grenadiers but cannot decide the battalion number. The deployment at Darnius follows Chuquet’s later identification.",
+      "sources": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Right division and neighbouring French posts",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Army of Catalonia and local forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of La Unión",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Juan Miguel de Vives",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Francisco Solano",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gu": {
+          "name": "Guieu’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Joseph Guieu",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Chasseurs",
+              "role": "Entered Sant Llorenç on 6 May",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "name": "Mirabel’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guillaume Mirabel",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Chasseurs of the Allobroges",
+              "role": "On the march to the foundry",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Light artillery",
+              "role": "Accompanied Mirabel to Sant Llorenç",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "rg": {
+          "name": "Detachments at the bridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "bo": {
+          "name": "6th Battalion of Chasseurs",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis André Bon",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "da": {
+          "name": "Detachment at Darnius",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Étienne Pourailly",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "3rd Battalion, 39th Demi-Brigade",
+              "role": "Identification discussed in the review",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Bouches-du-Rhône grenadiers",
+              "role": "Reinforced the post",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "co": {
+          "name": "Frontier detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "pe": {
+          "name": "Leading troops of the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "so": {
+          "name": "Somatents near the village",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "fo": {
+          "name": "Original guard of the foundry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Málaga and Vallespir",
+              "role": "One battalion of each in Chuquet",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        },
+        "one": {
+          "name": "First column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "two": {
+          "name": "Second column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "thr": {
+          "name": "Third column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "four": {
+          "name": "Fourth column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "six": {
+          "name": "Sixth column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro de Mendinueta",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "sev": {
+          "name": "Seventh column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ildefonso Arias",
+              "rating": "limited",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "fiv": {
+          "name": "Fifth column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count del Puerto",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Castile Volunteers",
+              "role": "Battalion assigned to the detour under the Duke of Infantado",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
