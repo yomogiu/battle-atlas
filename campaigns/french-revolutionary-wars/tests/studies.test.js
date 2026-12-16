@@ -708,6 +708,21 @@ test('Dardennes connects the inland wings, and the upper and lower Faron works h
   assert.deepEqual(unit(f, 'b').pos.at(-1), f.pack.places['Le Revest']);
 });
 
+test('the September flotilla returns, the October raiders return to Mulgrave and the army regains Les Arènes', () => {
+  const s = studies.get('toulon-roads');
+  assert.ok(unit(s, 'f').pos[2]);
+  assert.equal(unit(s, 'f').pos[3], null);
+  assert.ok(unit(s, 'o').pos.at(-1));
+  assert.ok(unit(s, 'p').pos.slice(0, -1).every((p) => !p));
+  assert.ok(unit(s, 'p').pos.at(-1));
+  const r = studies.get('les-sablettes');
+  assert.deepEqual(unit(r, 'n').pos.at(-1), r.pack.places['Fort Mulgrave']);
+  const w = studies.get('toulon-west');
+  assert.ok(unit(w, 'm').pos[2][0] < w.pack.places['Plateau des Caux'][0]);
+  assert.deepEqual(unit(w, 'm').pos.at(-1), w.pack.places.Malbousquet);
+  assert.deepEqual(unit(w, 'v').pos.at(-1), w.pack.places['Les Arènes']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
