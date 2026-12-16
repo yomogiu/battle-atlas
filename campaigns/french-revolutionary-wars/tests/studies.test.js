@@ -245,6 +245,21 @@ test('Le Boulou keeps the crest, brigade relief and two-bank pursuit in sequence
   assert(unit(b, 'lm').pos.at(-1)[1] < places['Col de Portell'][1]);
 });
 
+test('the Muga studies keep the pre-reservoir river but change brigade assignments', () => {
+  const may = studies.get('muga-may');
+  const aug = studies.get('san-lorenzo');
+  for (const feature of ['rivers', 'bridges', 'hills'])
+    assert.deepEqual(may.pack.terrain[feature], aug.pack.terrain[feature]);
+  const places = may.pack.places;
+  assert(distance(unit(may, 'mi').pos[1], places.Foundry) < 3);
+  assert(distance(unit(may, 'mi').pos[2], places['Sant Llorenç']) < 10);
+  assert(distance(unit(may, 'mi').pos[3], places.Foundry) < 3);
+  assert(distance(unit(aug, 'gu').pos[0], places.Foundry) < 3);
+  assert(distance(unit(aug, 'mi').pos[0], places.Magdalena) < 3);
+  assert.equal(unit(aug, 'mi').pos[5], null);
+  assert(unit(aug, 'po').pos.every((p) => distance(p, places.Darnius) < 4));
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -288,6 +303,7 @@ const crossings = new Map([
   ['le-boulou', ['Brouilla ford', 'Trompettes ford', 'St Jean ford', 'Ortaffa passage']],
   ['olette', ['Crossing near Olette']],
   ['montella', ['Valira crossing']],
+  ['llobregat', ['Ford sector']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
