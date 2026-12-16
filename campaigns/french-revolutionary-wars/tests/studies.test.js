@@ -2194,6 +2194,57 @@ test('the printed June return and the disposition at Stave preserve different co
   assert.ok(unit(b, 'h').pos[4][1] < unit(b, 'm').pos[4][1]);
 });
 
+test('the Sambre field group leaves Montaigu at Avesnes and draws its advanced guard from three divisions', () => {
+  const b = studies.get('maubeuge-may');
+  const divisions = ['m', 'f', 'd'].map((id) => unit(b, id));
+  assert.equal(divisions.flatMap((u) => u.roster).length, 47 + 5);
+  assert.equal(divisions.reduce((n, u) => n + u.people, 0), 31736);
+  assert.deepEqual(unit(b, 'm').commanders, ['François Muller']);
+  assert.equal(unit(b, 'a').people, 4741);
+  assert.equal(unit(b, 'a').separate, true);
+  assert.deepEqual(unit(b, 'a').pos.at(-1), b.pack.places.Avesnes);
+  const march = studies.get('sambre-may');
+  assert.deepEqual(unit(b, 'n').roster.slice(0, 7), unit(march, 'n').roster);
+  assert.deepEqual(unit(march, 's').pos.at(-1), march.pack.places['Sars-la-Buissière']);
+  assert.deepEqual(unit(march, 'h').pos.at(-1), march.pack.places.Hantes);
+});
+
+test('at Thuin the town falls before Ordonneau crosses while the skirmishers go west', () => {
+  const b = studies.get('thuin');
+  const p = b.pack.places;
+  assert.equal(unit(b, 'c').icon, 'rider');
+  assert.deepEqual(unit(b, 'd').pos[3], p.Faubourg);
+  assert.deepEqual(unit(b, 's').pos[4], p['Toward Lobbes']);
+  assert.ok(unit(b, 'o').pos[4][1] > p['Sambre bridge'][1]);
+  assert.deepEqual(unit(b, 'o').pos[5], p['North bank']);
+  assert.deepEqual(unit(b, 'o').pos[6], p['Opposite heights']);
+});
+
+test('part of Fromentin crosses on the 10th and Duhesme returns from the Anderlues road on the 11th', () => {
+  const b = studies.get('lobbes');
+  assert.deepEqual(unit(b, 'l').pos[4], b.pack.places['Northern camp']);
+  assert.ok(unit(b, 'f').pos[4][1] > b.pack.places['Lobbes bridge'][1]);
+  assert.deepEqual(unit(b, 'f').pos[5], b.pack.places['Northern camp']);
+  const w = studies.get('bienne-1794');
+  assert.deepEqual(unit(w, 'f').pos[0], w.pack.places['Bienne wood']);
+  assert.ok(unit(w, 'd').pos[1][1] < unit(w, 'd').pos[3][1]);
+  assert.ok(unit(w, 'd').pos[3][0] < w.pack.places['Woodland pond'][0]);
+  assert.deepEqual(unit(w, 'x').pos[2], unit(w, 'x').pos.at(-1));
+});
+
+test('at Merbes only the swimmers precede the new and restored crossings', () => {
+  const b = studies.get('merbes');
+  const [, poncet, richard] = b.pack.terrain.bridges;
+  assert.deepEqual([poncet, richard].map((x) => bridgeType(x, 3)), ['absent', 'broken']);
+  assert.deepEqual([poncet, richard].map((x) => bridgeType(x, 4)), ['pontoon', 'timber']);
+  assert.ok(unit(b, 'g').pos[2][1] < b.pack.places.Swimmers[1]);
+  for (const id of ['p', 'r']) {
+    assert.ok(unit(b, id).pos[3][1] > b.pack.places.Swimmers[1]);
+    assert.ok(unit(b, id).pos[4][1] < b.pack.places['Vallemont bridge'][1]);
+  }
+  assert.ok(unit(b, 's').pos.at(-1)[1] > b.pack.places.Swimmers[1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -2268,6 +2319,7 @@ const crossings = new Map([
   ['ingelmunster', ['West ford', 'East ford']],
   ['wattrelos', ['Ford near Trieu', 'Lower ford']],
   ['tourcoing-town', ['Southern ford', 'Western ford']],
+  ['merbes', ['Swimmers']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {

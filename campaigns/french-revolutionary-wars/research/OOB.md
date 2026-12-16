@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 288 studies contain 14,148 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 294 studies contain 14,453 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 112 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 112 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 135 | 15 | 107 | 13 |
+| [1794](oob/1794.md) | 141 | 15 | 113 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 288 | 45 | 205 | 38 |
+| **Total** | 294 | 45 | 211 | 38 |
 
 ## 1792
 
@@ -218,6 +218,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 112 
 - [The changing garrisons around Tende](oob/1794.md#tende-posts) · 1–6 May 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794
 - [The two marches on Courtrai](oob/1794.md#courtrai-march) · 4–12 May 1794
+- [Three divisions for the Sambre](oob/1794.md#maubeuge-may) · 4–9 May 1794
 - [Linsingen at Roeselare](oob/1794.md#roeselare) · 4 May 1794
 - [Action at Harelbeke](oob/1794.md#harelbeke) · 5 May 1794
 - [The blockade of Bellegarde](oob/1794.md#bellegarde-1794) · 6 May – 18 September 1794
@@ -227,10 +228,15 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 112 
 - [Tavan and the snowy ridge of Bec Roux](oob/1794.md#tavan) · 8 May 1794
 - [The second ascent of Fenestre](oob/1794.md#col-de-fenestre) · 9 May 1794
 - [From Limone to the plain of Cuneo](oob/1794.md#limone) · 9–10 May 1794
+- [Seven columns on the Sambre](oob/1794.md#sambre-may) · 9–10 May 1794
 - [Battle of Courtrai](oob/1794.md#courtrai) · 10–11 May 1794
 - [The two withdrawals at Espierres](oob/1794.md#espierres) · 10–11 May 1794
+- [Fromentin crosses at Lobbes](oob/1794.md#lobbes) · 10–11 May 1794
+- [The two fights for Thuin](oob/1794.md#thuin) · 10 May 1794
 - [Battle of Willems](oob/1794.md#willems) · 10 May 1794
+- [The fight above Lobbes](oob/1794.md#bienne-1794) · 11 May 1794
 - [Battle of Ingelmunster](oob/1794.md#ingelmunster) · 12 May 1794
+- [The advance to Merbes-le-Château](oob/1794.md#merbes) · 12 May 1794
 - [Battle of Tourcoing](oob/1794.md#tourcoing) · 15–19 May 1794
 - [The march to Pont-à-Marcq](oob/1794.md#pont-a-marcq) · 16–17 May 1794
 - [Kinsky at Bouvines](oob/1794.md#bouvines) · 17 May 1794
