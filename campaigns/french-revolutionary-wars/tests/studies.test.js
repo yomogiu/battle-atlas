@@ -889,6 +889,24 @@ test('the disputed Chazot list does not turn the 4th Ardennes into a marching un
   assert.equal(v.units.rear.roster.filter((u) => u.rating === 'disputed').length, 2);
 });
 
+test('the two April expeditions cross different streams and divide before turning back', () => {
+  const mons = studies.get('quievrain');
+  const field = mons.pack.places;
+  assert.deepEqual(unit(mons, 'post').pos[0], field['Quiévrain']);
+  assert(unit(mons, 'left').pos[1][1] < unit(mons, 'centre').pos[1][1]);
+  const right = unit(mons, 'reserve').pos;
+  assert(right[1][1] > unit(mons, 'centre').pos[1][1]);
+  assert(right.at(-2)[0] < field.Aunelle[0]);
+  assert.deepEqual(right.at(-1), field['Quiévrain']);
+  const lille = studies.get('marquain');
+  const bridge = lille.pack.places['Tressin bridge'][0];
+  for (const key of ['van', 'foot', 'gren', 'horse']) {
+    const pos = unit(lille, key).pos;
+    assert(pos[0][0] < bridge && pos[1][0] > bridge && pos.at(-1)[0] < bridge);
+  }
+  assert(unit(lille, 'right').pos[3][1] > unit(lille, 'van').pos[3][1]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

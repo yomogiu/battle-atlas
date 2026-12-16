@@ -18,7 +18,9 @@ The wars in the west of France form a linked civil conflict. They enter this col
 
 ### The northern sorties
 
-In April, armies came apart before they could make much contact with the Austrians. Start at [Quiévrain and Boussu](battles/1792/quievrain.json) on the road to Mons. A separate column left Lille for Tournai. Follow its outward march to [Marquain and retreat through Baisieux](battles/1792/marquain.json). The two episodes explain why the first invasion of the Austrian Netherlands stopped so quickly.
+Start with [Biron’s three columns on the road to Mons](battles/1792/quievrain.json). On 28 April a party of the 74th occupied Quiévrain. Two days later the 49th retraced its steps across the Aunelle and Hogneau while the camp broke up behind it. Compare the left near Saint-Ghislain and the right at Wasmes during the intervening night.
+
+A separate column left Lille for Tournai. Follow its [outward march to Marquain and retreat through Baisieux](battles/1792/marquain.json). Ruault combined the three regiments’ grenadiers at Ascq. The same men appear in different groups on the march and in the line near Hertain. [Sérignan’s account](https://archive.org/details/lapremireinvas00lort) also distinguishes this Baisieux from the village of the same name on Biron’s southern route.
 
 ### Lorraine and the Argonne
 
