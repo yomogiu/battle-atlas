@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 235 studies contain 11,928 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 239 studies contain 12,112 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 104 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 84 | 13 | 58 | 13 |
+| [1794](oob/1794.md) | 88 | 13 | 62 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 235 | 43 | 154 | 38 |
+| **Total** | 239 | 43 | 158 | 38 |
 
 ## 1792
 
@@ -213,7 +213,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 104 
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
 - [The changing garrisons around Tende](oob/1794.md#tende-posts) · 1–6 May 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794
+- [The two marches on Courtrai](oob/1794.md#courtrai-march) · 4–12 May 1794
 - [Linsingen at Roeselare](oob/1794.md#roeselare) · 4 May 1794
+- [Action at Harelbeke](oob/1794.md#harelbeke) · 5 May 1794
 - [The blockade of Bellegarde](oob/1794.md#bellegarde-1794) · 6 May – 18 September 1794
 - [First Battle of Sant Llorenç de la Muga](oob/1794.md#muga-may) · 6–19 May 1794
 - [The bridges of Tende](oob/1794.md#tende) · 7 May 1794
@@ -221,8 +223,10 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 104 
 - [Tavan and the snowy ridge of Bec Roux](oob/1794.md#tavan) · 8 May 1794
 - [The second ascent of Fenestre](oob/1794.md#col-de-fenestre) · 9 May 1794
 - [From Limone to the plain of Cuneo](oob/1794.md#limone) · 9–10 May 1794
+- [Battle of Courtrai](oob/1794.md#courtrai) · 10–11 May 1794
 - [The two withdrawals at Espierres](oob/1794.md#espierres) · 10–11 May 1794
 - [Battle of Willems](oob/1794.md#willems) · 10 May 1794
+- [Battle of Ingelmunster](oob/1794.md#ingelmunster) · 12 May 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794
 - [Combat of the Llobregat](oob/1794.md#llobregat) · 7 June 1794

@@ -339,6 +339,8 @@ At [Maroilles and Prisches](battles/1794/maroilles.json) read [Soland’s object
 
 For the [night of 29–30 April](battles/1794/menin-breakout.json), compare [the order and its execution, pp. 394–402](https://archive.org/details/bub_gb_zYxTgOZCC-oC/page/n405/mode/2up). The footnote on p. 396 explains why the émigré column goes over the works beside the barricaded Courtrai gate. From the main Bruges bridge follow the two **submerged wooden crossings** downstream, then the stone one after the turn in the brook. The bridge colors distinguish the flooded planks from masonry. The road marked on the [Ferrariskaart of 1777](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=ferraris&STYLES=&SRS=EPSG:4326&BBOX=3.089726,50.779493,3.155174,50.813307&WIDTH=890&HEIGHT=690&FORMAT=image/png) gives the street alignment. The siege account supplies the later defenses and the crossing intervals.
 
+[Ditfurth’s Hessian account, p. 449 and following leaves](https://archive.org/details/diehessenindenf00ditfgoog/page/n777/mode/2up), dates the arrival of the outposts and explains how Ludwig Bödicker came to command them. The combined artillery entry is 176, one below the sum of the Hanoverian and Imperial entries in Sichart. [On pp. 460–461](https://archive.org/details/diehessenindenf00ditfgoog/page/n784/mode/2up) follow Bödicker below the partly blocked bridge. He was briefly captured. Members of his detachment freed him. He reached a shallower stretch and crossed partly by swimming. The sixty or seventy men who gathered on the far side included Hanoverians. They were a fraction of the men already counted.
+
 On the [two roads north](battles/1794/menin-road.json) the western column repairs the broken bridge by Dadizele. Hammerstein crosses the same stream farther east at Moorsele. Follow his 200 infantry and 30 mounted men to Izegem. Compare the [reunion at Roeselare on pp. 402–403](https://archive.org/details/bub_gb_zYxTgOZCC-oC/page/n413/mode/2up) with the [report reaching York](https://www.thegazette.co.uk/London/issue/13651/data.pdf), which names Ingelmunster. The distances are compressed north of the rendezvous to include Torhout, Bruges and Eeklo.
 
 ### The fighting on 10 May
@@ -351,6 +353,20 @@ At [Willems](battles/1794/willems.json) follow Salme on the highway and Pierquin
 
 - [Calvert, pp. 203–205](https://archive.org/details/bub_gb_ME5NAAAAcAAJ/page/n216/mode/2up), sends a brigade after the cavalry and four battalions from the centre between Baisieux and Camphin. [Fortescue, pp. 248–250](https://archive.org/details/p1historyofbritish04fortuoft/page/n303/mode/2up), reverses them. The map follows the letter of 11 May. Compare Calvert on Laurie’s brigade on p. 197 with York’s return of losses for 10 May.
 - [Robert Wilson, pp. 75–78](https://archive.org/details/lifegeneralsirr01wilsgoog/page/n102/mode/2up), describes the crops, the Hungarian grenadiers, a change of formation near a wood and the killing of men asking for quarter. The final retreat follows his general direction. The moment at which the squares broke up remains uncertain.
+
+- [Ditfurth, pp. 75–77](https://archive.org/details/diehessenindenf00ditfgoog/page/n409/mode/2up), puts the Hesse-Cassel Garde-Grenadier and Germann troops near the work at Lamain. Düring’s Hessians belonged to a different contingent.
+
+### The two banks at Courtrai
+
+Read [Düring’s report of 7 May](https://archive.org/details/bub_gb_etEOAAAAYAAJ/page/n50/mode/2up) with [Harelbeke](battles/1794/harelbeke.json). The eleven prisoners belong to the previous day’s encounter at Kooigem. The party riding out on the 5th had a hundred men on foot and a hundred on horseback. Chamot’s squadron was already at Beveren. The distinction between the village and the barrier on the highway matters throughout the action.
+
+[The two marches on Courtrai](battles/1794/courtrai-march.json) trace the concentration from Roeselare and Vijve. Then follow Daendels, Macdonald and Malbrancq from the south. The last two brigades going by Menin missed the fighting. Compare [Sichart, pp. 430–433](https://archive.org/details/bub_gb_zYxTgOZCC-oC/page/n441/mode/2up) with [Jomini, pp. 66–68](https://archive.org/details/histoirecritiqu25jomigoog/page/n74/mode/2up).
+
+At [Courtrai on 10 and 11 May](battles/1794/courtrai.json), distinguish the Heulebeek at Heule, the crossing at Watermolen and the broken bridge to the east. [Bigge, pp. 35–36](https://archive.org/details/bub_gb_xM0OAAAAYAAJ/page/n56/mode/2up), describes Düring’s troops wading the brook and remaining on the town side until the afternoon of the 11th. The loss of the middle crossing separated them from Clerfayt. Read [Zimmermann, pp. 36–38](https://archive.org/details/bub_gb_etEOAAAAYAAJ/page/n53/mode/2up), for Schröder and the Austrian post under Utz.
+
+At [Ingelmunster on 12 May](battles/1794/ingelmunster.json), the west column followed Clerfayt toward Izegem. The other pressed Düring back to the Mandel. Infantry crossed in the water on both sides of the village while horsemen came up the street over the main bridge. [Bigge, pp. 37–38](https://archive.org/details/bub_gb_xM0OAAAAYAAJ/page/n58/mode/2up), separates the return of the Chevaulegers from the arrival of Kollowrath. [York’s account from Tournai](https://www.thegazette.co.uk/London/issue/13656/data.pdf) gives the larger withdrawal.
+
+For Düring’s brigade, compare 794CAA, p. 2, with 794HCC, p. 1. The first assigns his men to Hesse-Cassel. The second explicitly identifies the mounted regiment, grenadiers, Landgraf and Jäger as Darmstadt, leaving the neighbouring light battalion without a state. The two Darmstadt histories and Sichart support Darmstadt in May. Neither return fixes the strength on 12 May.
 
 ## Evidence and geography
 

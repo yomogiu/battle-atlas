@@ -1586,7 +1586,8 @@ test('the breakout from Menin uses four distinct crossings in the order describe
   crosses(1, 'hu', 'Bruges bridge');
   crosses(6, 'at', 'First footbridge');
   crosses(7, 'tw', 'Second footbridge');
-  crosses(8, 'st', 'Stone crossing');
+  crosses(8, 'he', 'Shallow reach');
+  crosses(9, 'st', 'Stone crossing');
   assert.equal(unit(b, 'hu').pos[5], null);
   assert.ok(unit(b, 'va').pos.at(-1)[0] < unit(b, 'ea').pos.at(-1)[0]);
 });
@@ -1637,6 +1638,68 @@ test('Willems follows both Marque roads and Calvert’s two different infantry m
   assert.deepEqual(unit(b, 'du').pos[8], p['South of Willems']);
   assert.deepEqual(unit(b, 'pi').pos.at(-1), p.Anstaing);
   assert.ok(unit(b, 'cy').pos.at(-1)[0] < p['Bouvines bridge'][0]);
+});
+
+test('at Lamain the general line and its Hessian flank are separate', () => {
+  const b = studies.get('willems');
+  assert.match(unit(b, 'ge').name, /Germann/);
+  assert.match(unit(b, 'gg').name, /Guard Grenadier/);
+  assert.ok(unit(b, 'gg').pos[3][1] > unit(b, 'ge').pos[3][1]);
+});
+
+test('the march to Courtrai separates the distant crossing at Vijve from the detour by Menin', () => {
+  const b = studies.get('courtrai-march');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'cl').pos[0], p.Vichte);
+  assert.deepEqual(unit(b, 'cl').pos[2], p.Hulste);
+  assert.deepEqual(unit(b, 'in').pos[2], p.Ingelmunster);
+  assert.deepEqual(unit(b, 'ma').pos[6], p.Aalbeke);
+  assert.deepEqual(b.pack.scenes[8].paths.ma[1].slice(1, 3), p['Menin bridge']);
+  assert.ok(unit(b, 'ma').pos[8][0] < p.Moorsele[0]);
+  assert.ok(unit(b, 'da').pos[8][0] > p.Moorsele[0]);
+});
+
+test('Vandamme goes back over the Lys and the second attack crosses the Heulebeek at Watermolen', () => {
+  const b = studies.get('courtrai');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'va').pos[1], p.Courtrai);
+  assert.deepEqual(b.pack.scenes[2].paths.le[2].slice(1, 3), p['Eastern ford']);
+  assert.deepEqual(unit(b, 'le').pos[2], p.Camp);
+  assert.deepEqual(unit(b, 'va').pos[7], p['Bruges road']);
+  assert.ok(unit(b, 'da').pos[7][0] < p['North suburb'][0]);
+  assert.ok(unit(b, 'wm').pos[9] == null);
+  assert.deepEqual(unit(b, 'le').pos[9], p['North farms']);
+  assert.deepEqual(b.pack.scenes[10].paths.wm[2].slice(1, 3), p.Watermolen);
+  assert.ok(unit(b, 'ut').pos[10][0] < p.Watermolen[0]);
+  assert.ok(unit(b, 'cl').pos[10][1] > p.Watermolen[1]);
+  assert.ok(unit(b, 'cl').pos.at(-1)[1] < p.Watermolen[1]);
+});
+
+test('Harelbeke separates the village and highway posts at Beveren and the two parties of horse', () => {
+  const b = studies.get('harelbeke');
+  const p = b.pack.places;
+  assert.ok(p.Beveren[1] < p.Barrier[1]);
+  assert.ok(unit(b, 'ch').pos[0][1] > p.Barrier[1]);
+  assert.ok(unit(b, 'ca').pos[0][1] < p.Barrier[1]);
+  assert.deepEqual(unit(b, 'fl').pos[2], p.Barrier);
+  assert.deepEqual(unit(b, 'sc').pos[5], p.Harelbeke);
+  assert.deepEqual(unit(b, 'sc').pos.at(-1), p.Barrier);
+  assert.deepEqual(unit(b, 'ca').pos.at(-1), p.Beveren);
+});
+
+test('the two fords, the mounted return and the delayed Austrian relief are distinct at Ingelmunster', () => {
+  const b = studies.get('ingelmunster');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'cl').pos[2], p.Izegem);
+  const crossings = b.pack.scenes[6].paths;
+  assert.deepEqual(crossings.lf[1].slice(1, 3), p['West ford']);
+  assert.deepEqual(crossings.rf[1].slice(1, 3), p['East ford']);
+  assert.deepEqual(b.pack.scenes[7].paths.ca[3].slice(1, 3), p['Mandel bridge']);
+  assert.ok(unit(b, 'ho').pos[8][1] < p.Ingelmunster[1]);
+  assert.equal(unit(b, 'ko').pos[8], null);
+  assert.deepEqual(unit(b, 'ko').pos[9], p.Ingelmunster);
+  assert.ok(unit(b, 'du').pos[10][1] > unit(b, 'du').pos[9][1]);
+  assert.ok(unit(b, 'du').pos.at(-1)[1] < p['Tielt road'][1]);
 });
 
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
@@ -1708,6 +1771,9 @@ const crossings = new Map([
   ['malbousquet', ['Arènes ford']],
   ['mas-deu-ricardos', ['Western passage', 'Eastern passage', 'Réart', 'Road crossing']],
   ['saorge-1794', ['Bendola crossing']],
+  ['menin-breakout', ['Shallow reach']],
+  ['courtrai', ['Eastern ford']],
+  ['ingelmunster', ['West ford', 'East ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
