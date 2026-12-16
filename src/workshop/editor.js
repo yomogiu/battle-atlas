@@ -527,6 +527,9 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             ['roads', 'Road'],
             ['rivers', 'River'],
             ['lakes', 'Lake or pond'],
+            ...(working.terrain?.sea || working.terrain?.rivers?.length || working.terrain?.lakes?.length
+              ? [['ice', 'Ice cover']]
+              : []),
             ['bridges', 'Bridge'],
             ['walls', 'Stone wall'],
             ['hedges', 'Hedgerow'],
@@ -552,6 +555,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
                   mills: [0, 0],
                   roads: [4, [-80, 3], [80, 3]],
                   rivers: [8, [0, -80], [0, 80]],
+                  ice: [spec.rivers?.length ? 1 : 0, 1, working.scenes.length],
                   lakes: [[-16, 0], [-8, -8], [11, -7], [16, 4], [0, 10], [-12, 7]],
                   bridges: [-6, 3, 6, 3, 5],
                   walls: [-20, 0, 0, 0],
@@ -601,6 +605,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         mills: 'East, south coordinates for the windmill base',
         roads: 'Width, then points',
         rivers: 'Width, then points',
+        ice: 'River number, first scene, last scene. Count from one. Use zero for the sea and all lakes.',
         lakes: 'Trace the shore with at least three points. The last connects to the first.',
         bridges: 'Two endpoints, width and optional type. Choose "timber", "stone", "pontoon", "flooded", "beams", "broken" or "absent". To change by scene use {"1":"broken","4":"timber"}.',
         walls: 'Two endpoints',
@@ -657,6 +662,14 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             () => {
               if (kind === 'places') delete group[k];
               else group.splice(k, 1);
+              const spec = working.terrain;
+              if (spec?.ice && kind === 'rivers') {
+                const number = Number(k) + 1;
+                spec.ice = spec.ice.filter(([n]) => n !== number);
+                for (const row of spec.ice) if (row[0] > number) row[0]--;
+              }
+              if (spec?.ice && kind === 'lakes' && !spec.sea && !group.length)
+                spec.ice = spec.ice.filter(([n]) => n !== 0);
               markEdit();
               drawForm();
             },
@@ -757,6 +770,10 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
           const spec = working.terrain;
           if (spec?.earthworks)
             spec.earthworks = spec.earthworks.filter(([first]) => first !== working.scenes.length);
+          if (spec?.ice) {
+            spec.ice = spec.ice.filter(([, first]) => first < working.scenes.length);
+            for (const row of spec.ice) row[2] = Math.min(row[2], working.scenes.length - 1);
+          }
           working.scenes.pop();
           chapter--;
           markEdit();

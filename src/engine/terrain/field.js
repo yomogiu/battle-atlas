@@ -30,8 +30,13 @@ function makeField(spec, step = 0) {
     : (x, z) => height(x, z, 6));
   W.hasRelief = hills.length > 0;
   const surface = spec.surface && mountainSurface(spec.surface);
+  // Keep references only to the faces that can freeze. The same bank edges
+  // and elevations are used before, during and after the frost.
+  const channels = new Map((spec.ice ?? []).map(([n]) => [n, []]));
+  let freezable = channels.get(0);
   function face(p, material, uv) {
     W.face(p, typeof material === 'function' ? material(p) : material, uv);
+    if (freezable && material === water) freezable.push(W.faces.at(-1));
   }
   // A fine central mesh and coarse apron keep off-axis views covered.
   const tile = (a, b, c, d, m, dy = 0) => {
@@ -41,6 +46,7 @@ function makeField(spec, step = 0) {
     face([p[0], p[2], p[3]], m, [...uv.slice(0, 2), ...uv.slice(4)]);
   };
   W.ground(-1400, -1400, 2800, 2800, -45, spec.sea ? water : grass, 150, 150);
+  if (spec.sea && freezable) freezable.push(W.faces.at(-1));
   const plots = new Map();
   function plot(x, z) {
     if (spec.sea) {
@@ -98,7 +104,8 @@ function makeField(spec, step = 0) {
     }
   }
   for (let road of roads) strip(road, sand, 0.19);
-  for (let river of rivers) {
+  for (const [i, river] of rivers.entries()) {
+    freezable = channels.get(i + 1);
     strip([river[0] + 2.5, ...river.slice(1)], shadeGrass, 0.26);
     strip(river, water, 0.36);
   }
@@ -197,7 +204,7 @@ function makeField(spec, step = 0) {
   attachChanges(W, spec, step, points => {
     for (let i = 1; i < points.length; i++)
       banks([...points[i - 1], ...points[i]], earthProfile, '#5b3827', '#b48757');
-  });
+  }, channels);
   return W;
 }
 

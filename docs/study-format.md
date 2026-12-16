@@ -28,6 +28,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | surface | Optional ground cover. Use `upland` for mountain pasture with exposed rock on steeper and higher ground. Use `alpine` for snow on the upper slopes. Omit it for the usual fields. Cover follows the relief and has no effect on elevation, tree positions or movement. Snow is illustrative. |
 | woods | [east,south,east radius,south radius,tree count] |
 | roads, rivers | [width,[east,south],[east,south],…] |
+| ice | [river number, first scene, last scene]. Use 0 for the sea and all lakes together. |
 | bridges | [east1,south1,east2,south2,width,optional type] |
 | walls | [east1,south1,east2,south2] |
 | hedges | [east1,south1,east2,south2] |
@@ -38,6 +39,8 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | sea, islands | Set sea to true for a water chart. Each island is [east,south,east radius,south radius]. Use rivers on land maps for rivers and narrow channels. |
 | coasts | On a sea chart, trace land with a list of polygons. Each polygon has 3–120 [east,south] points in shoreline order. The last point connects back to the first. Omit a duplicate closing point. Use up to 24 polygons and 320 points in total. Islands and polygons can overlap. On these charts the relief tapers to sea level over the last six units of land. |
 | lakes | Trace up to 24 bodies of water with the same polygon format as coasts. Coasts and lakes share the 320 point budget. Lakes cut into the land before islands are added. On inland fields the banks are grassy and relief tapers to water level within six units. Leave several units of dry ground between neighbouring ponds to show a causeway. |
+
+Count rivers and scenes from one. For example, `"ice":[[2,3,5]]` turns the second river pale blue during scenes 3 through 5. Its banks stay in place. Add a separate interval for a second freeze or a separate river for a reach that froze at a different time. Use up to 40 intervals. Cite the evidence for the particular crossings shown.
 
 Draw hedges and field drains as straight segments. Break them at lanes and farm entrances. A ditch has a dark bed with low turf banks and can be crossed on foot. Use a river for a watercourse that needs an explicit crossing. Each feature accepts up to 40 segments totalling 2,000 map units.
 

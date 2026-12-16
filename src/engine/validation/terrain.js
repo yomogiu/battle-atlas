@@ -36,7 +36,7 @@ function crossingCheck(type, key, scenes) {
 }
 
 function terrainCheck(spec, presets, scenes) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes hills rivers roads woods farms mills bridges walls hedges ditches earthworks');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes hills rivers roads woods farms mills bridges walls hedges ditches earthworks ice');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -55,6 +55,12 @@ function terrainCheck(spec, presets, scenes) {
     for (let r of island.slice(2)) num(r, 'island radius', 2, 150);
   }
   if (spec.seed !== undefined) count(spec.seed, 'seed', 0, 2147483647);
+  for (const row of list(spec.ice ?? [], 'ice', 0, 40)) {
+    list(row, 'ice', 3);
+    count(row[0], 'ice channel', spec.sea || spec.lakes?.length ? 0 : 1, spec.rivers?.length ?? 0);
+    count(row[1], 'ice first scene', 1, scenes);
+    count(row[2], 'ice last scene', row[1], scenes);
+  }
   for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'mills', 'bridges', 'walls', 'hedges', 'ditches', 'earthworks']) {
     let total = 0;
     for (let [i, v] of list(spec[kind] ?? [], kind, 0, 40).entries()) {

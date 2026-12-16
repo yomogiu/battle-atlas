@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { headcount, isVessel } from '../../../src/engine/index.js';
 import { bridgeType } from '../../../src/engine/terrain/bridges.js';
+import { frozen } from '../../../src/engine/terrain/changes.js';
 import { landDepth } from '../../../src/engine/terrain/coast.js';
 import { loadCatalog } from '../../../scripts/catalog.js';
 
@@ -3075,11 +3076,11 @@ function onStrip(x, z, [a, b], [c, d], width) {
   return Math.hypot(x - a - t * dx, z - b - t * dz) < width / 2;
 }
 
-function wet(terrain, x, z) {
+function wet(terrain, x, z, index) {
   const { sea, rivers = [] } = terrain;
-  if ((sea || terrain.lakes?.length) && landDepth(terrain, x, z) < 0) return true;
-  return rivers.some(([width, ...line]) =>
-    line.some((q, i) => i && onStrip(x, z, line[i - 1], q, width))
+  if ((sea || terrain.lakes?.length) && landDepth(terrain, x, z) < 0 && !frozen(terrain, 0, index)) return true;
+  return rivers.some(([width, ...line], n) =>
+    !frozen(terrain, n + 1, index) && line.some((q, i) => i && onStrip(x, z, line[i - 1], q, width))
   );
 }
 
@@ -3170,7 +3171,7 @@ test('land routes use mapped crossings and ships stay afloat throughout their tr
           for (const [dx, dz] of offsets) {
             const x = east + dx;
             const z = south + dz;
-            if (wet(terrain, x, z) === isVessel(u.icon)) continue;
+            if (wet(terrain, x, z, i) === isVessel(u.icon)) continue;
             if (!isVessel(u.icon)) {
               if (bridges.some(bridge => {
                 const [x1, z1, x2, z2, w] = bridge;

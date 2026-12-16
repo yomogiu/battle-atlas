@@ -43,6 +43,8 @@ const cobble = bricks('#d8be92', 96, 96, 6, 4, 14),
 const grass = noise('#97ad56', 42, 2350),
   shadeGrass = noise('#6d914f', 44, 1600),
   water = noise('#529c9c', 58, 750, 3);
+// A separate seed keeps the art of existing studies unchanged.
+const ice = materialTools(randomSource(1795)).noise('#b1d5e1', 48, 860, 3);
 const slate = ['#51617c', '#64728a', '#485976', '#657183', '#566580', '#797680', '#99594a', '#b86042'].map(
   (c) => bricks(c, 72, 72, 6, 3, 18, 13)
 );
@@ -174,4 +176,5 @@ export {
   stoneFloor,
   towerSlot,
   water,
+  ice,
 };
