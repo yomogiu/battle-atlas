@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 307 studies contain 15,033 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 313 studies contain 15,303 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 154 | 15 | 126 | 13 |
+| [1794](oob/1794.md) | 160 | 15 | 132 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 307 | 45 | 224 | 38 |
+| **Total** | 313 | 45 | 230 | 38 |
 
 ## 1792
 
@@ -282,11 +282,17 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 - [Bernadotte and the Vosges at Lobbes](oob/1794.md#lobbes-1794) · 24 May 1794
 - [Schröder crosses at Marchienne](oob/1794.md#marchienne-may) · 25–26 May 1794
 - [Saint-Hubert and Rochefort](oob/1794.md#saint-hubert) · 25–26 May 1794
+- [The turn toward Charleroi](oob/1794.md#thuin-council) · 25–27 May 1794
 - [The march through Marche and Ciney](oob/1794.md#marche-1794) · 26–30 May 1794
+- [Montigny and the camp of La Tombe](oob/1794.md#la-tombe) · 27 May 1794
+- [The third passage of the Sambre](oob/1794.md#marchienne) · 28 May 1794
+- [The first investment of Charleroi](oob/1794.md#charleroi-may) · 29 May 1794
 - [Lefebvre takes Dinant](oob/1794.md#dinant) · 29 May 1794
 - [Siege of Ypres](oob/1794.md#ypres-1794) · 29 May – 19 June 1794
 - [The race to relieve Ypres](oob/1794.md#ypres-relief) · 29 May – 19 June 1794
 - [Jourdan crosses the Meuse](oob/1794.md#dinant-crossing) · 30 May – 1 June 1794
+- [The night march around Fontaine](oob/1794.md#fontaine-retreat) · 31 May–1 June 1794
+- [Hardy’s column at Forchies](oob/1794.md#forchies) · 31 May 1794
 - [From the Meuse to Saint-Gérard](oob/1794.md#stave) · 31 May – 3 June 1794
 - [The relief from Diksmuide](oob/1794.md#diksmuide) · 2–14 June 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794

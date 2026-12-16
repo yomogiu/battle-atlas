@@ -2346,6 +2346,65 @@ test('Schröder passes Marchienne while Wartensleben stays north and reinforceme
   assert.deepEqual(unit(b, 'r').pos[5], b.pack.places['Espinette heights']);
 });
 
+test('the Thuin council divides the river commands and records a separate advanced guard', () => {
+  const b = studies.get('thuin-council');
+  const f = unit(b, 'f');
+  assert.equal(f.people, 8000);
+  assert.equal(f.roster.length, 6);
+  assert.ok(!f.pos[1] && f.pos[2]);
+  assert.deepEqual(unit(b, 's').roster.map(e => e.name), ['Montaigu', 'Muller']);
+  assert.equal(unit(b, 'a').roster.length, 7);
+  assert.ok(!unit(b, 'a').pos[3] && unit(b, 'a').pos[4]);
+});
+
+test('Lorge goes east of the Heure while the 71st follows the grenadiers at Montigny', () => {
+  const b = studies.get('la-tombe');
+  assert.ok(unit(b, 'o').pos[0][0] < b.pack.places['Jamioulx crossing'][0]);
+  assert.ok(unit(b, 'o').pos[1][0] > b.pack.places['Jamioulx crossing'][0]);
+  assert.equal(unit(b, 'b').name, unit(studies.get('lobbes-1794'), 'b').name);
+  assert.ok(unit(b, 'b').pos[3][1] > unit(b, 'g').pos[3][1]);
+  assert.ok(!unit(b, 'v').pos[3] && unit(b, 'v').pos[4] && !unit(b, 'v').pos[5]);
+  assert.deepEqual(unit(b, 'r').pos.at(-1), b.pack.places.Marcinelle);
+});
+
+test('Marchienne changes hands in stages and Mayer waits for the repaired bridge', () => {
+  const b = studies.get('marchienne');
+  const span = b.pack.terrain.bridges[4];
+  assert.deepEqual([1, 2, 4, 5, 6].map(i => bridgeType(span, i)), ['stone', 'broken', 'broken', 'beams', 'timber']);
+  assert.equal(unit(b, 'r').roster.length, 3);
+  assert.deepEqual(unit(b, 's').pos[1], b.pack.places['Espinette heights']);
+  assert.ok(unit(b, 'x').pos[4] && !unit(b, 'a').pos[4]);
+  assert.deepEqual(unit(b, 'a').pos[5], b.pack.places['Marchienne suburb']);
+  assert.ok(unit(b, 'g').pos[6][1] < -25 && unit(b, 'y').pos[6][1] > -25);
+  assert.ok(unit(b, 'y').pos[7][1] < -25);
+  assert.deepEqual(unit(b, 'k').pos.at(-1), b.pack.places.Chapelle);
+});
+
+test('the investment distinguishes the patrols, outer posts and handover at Dampremy', () => {
+  const b = studies.get('charleroi-may');
+  assert.deepEqual(unit(b, 'p').pos[2], b.pack.places.Ransart);
+  for (const [id, place] of [['p', 'Fleurus plain'], ['s', 'Jumet wood'], ['e', 'Soleilmont'], ['l', 'Lambusart']]) {
+    assert.deepEqual(unit(b, id).pos[3], b.pack.places[place]);
+  }
+  assert.ok(unit(b, 'd').pos[4] && !unit(b, 'd').pos[5]);
+  assert.ok(unit(b, 't').pos[5] && !unit(b, 'h').pos[5]);
+  assert.ok(!unit(b, 't').pos[6] && unit(b, 'h').pos[6]);
+});
+
+test('Hardy precedes Cacault through Fontaine and the convoys reach Leernes separately', () => {
+  const h = studies.get('forchies');
+  assert.equal(h.sides[0].people, 6800);
+  assert.deepEqual(unit(h, 'h').roster.map(e => e.name), ['172nd demi-brigade', '3rd Nord', '8th Nord', '5th Dragoons']);
+  assert.deepEqual(unit(h, 'h').pos[4], h.pack.places['Fontaine-l’Évêque']);
+  assert.ok(unit(h, 'h').pos[5][1] > unit(h, 'c').pos[5][1]);
+  const b = studies.get('fontaine-retreat');
+  assert.equal(bridgeType(b.pack.terrain.bridges[0], 1), 'flooded');
+  for (const id of ['x', 'y']) assert.equal(unit(b, id).icon, 'wagon');
+  assert.ok(unit(b, 'x').pos[3][1] > 30 && unit(b, 'y').pos[3][1] < 0);
+  assert.ok(unit(b, 'y').pos[4][1] > 30);
+  assert.ok(unit(b, 'e').pos.at(-1)[1] < b.pack.places.Leernes[1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -2421,6 +2480,7 @@ const crossings = new Map([
   ['wattrelos', ['Ford near Trieu', 'Lower ford']],
   ['tourcoing-town', ['Southern ford', 'Western ford']],
   ['merbes', ['Swimmers']],
+  ['marchienne', ['Soland’s ford', 'Swimmers']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
