@@ -848,6 +848,27 @@ test('the two detachments of the 42nd follow the original braces in the 21 Novem
   assert.deepEqual(rows.map((u) => u.role), ['Le Cros · 97', 'Utelle · 211']);
 });
 
+test('Dol follows the march from Baguer-Pican and keeps the planned Dinan route separate', () => {
+  const b = studies.get('dol');
+  const places = b.pack.places;
+  for (const id of ['bo', 'we']) {
+    const pos = unit(b, id).pos[0];
+    assert(pos[0] > places.Dol[0]);
+    assert(distance(pos, places['Baguer-Pican']) < 7);
+  }
+  assert(places['Dinan road'][0] < places.Dol[0]);
+});
+
+test('the relief at Le Mans and the two different 31st formations at Savenay', () => {
+  const leMans = studies.get('le-mans-1793');
+  const savenay = studies.get('savenay');
+  assert.deepEqual(unit(leMans, 'kl').roster.map(({ name }) => name),
+    ['Chasseurs Francs', 'Chasseurs de Kastel']);
+  assert.match(unit(savenay, 'ti').roster[0].name, /^31st Line/);
+  assert.match(unit(savenay, 'kl').roster[0].name, /^31st Gendarmerie/);
+  assert(unit(savenay, 'gr').commanders.includes('Pierre François Verger-Dubareau'));
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

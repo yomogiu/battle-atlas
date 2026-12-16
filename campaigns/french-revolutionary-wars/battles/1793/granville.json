@@ -28,6 +28,16 @@
       "Wikipedia · Battle of Granville",
       "https://en.wikipedia.org/wiki/Siege_of_Granville",
       "The unsuccessful second approach along the exposed foreshore and the reversal of the march."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, II",
+      "https://archive.org/details/bub_gb_35QFAAAAQAAJ",
+      "Pp. 549–553. D’Obenheim on the halt and withdrawal. Vachot sent back with 800, Le Carpentier’s order, Peyre’s account of the two craft and the 9th Manche."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "March on Granville. Families and baggage at Avranches, estimate of 30,000, duration of the attack and La Rochejaquelein’s attempt to continue north."
     ]
   ],
   "view": [
@@ -344,7 +354,7 @@
             "name": "Defenders of the upper town",
             "short": "Garrison",
             "kind": "Land entrance",
-            "note": "The garrison stayed above the Saint-Antoine suburb. Soldiers and inhabitants also had to keep the fire from spreading inside the walls.",
+            "note": "The garrison held the upper town. The roster also includes the men below the south front. Soldiers and inhabitants tried to stop the fire spreading within the walls.",
             "at": [
               -12,
               -3
@@ -356,11 +366,15 @@
             "roster": [
               {
                 "name": "François Vachot",
-                "role": "Joint command of the defence"
+                "role": "Sent back to Granville with 800"
               },
               {
                 "name": "Jean-Baptiste Le Carpentier",
                 "role": "Representative at Granville"
+              },
+              {
+                "name": "9th Manche",
+                "role": "Houses along the old quays"
               }
             ]
           },
@@ -379,7 +393,7 @@
             "name": "Two boats from Saint-Malo",
             "short": "Saint-Malo",
             "kind": "Inshore support",
-            "note": "The two craft came to the support of the garrison during the northern approach. The reports used here give no vessel names.",
+            "note": "The map follows the account of two craft from Saint-Malo off the north shore. Peyre reports two between the town and the new mole. Whether the accounts refer to the same pair is unclear.",
             "icon": "boat",
             "children": [
               {
@@ -458,7 +472,292 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Peyre places the 9th Manche along the old quays and describes support near the mole. The northern track on the second day depends on a different account. No names establish the identity of the two craft. The memoir puts about 30,000 on the march, above the estimate at the walls.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Granville garrison and supporting craft",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 5500,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "André Pacifique Peyre",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "François Vachot",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army and Chouans",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "people": {
+            "value": 25000,
+            "rating": "disputed",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "pey": {
+          "name": "Peyre’s advanced party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "André Pacifique Peyre",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "gar": {
+          "name": "Defenders of the upper town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "François Vachot",
+              "role": "Sent back to Granville with 800",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Le Carpentier",
+              "role": "Representative at Granville",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "9th Manche",
+              "role": "Houses along the old quays",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "pat": {
+          "name": "Party sent out by night",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "boat": {
+          "name": "Two boats from Saint-Malo",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "children": [
+            {
+              "name": "First boat",
+              "role": "Representative inshore position",
+              "rating": "illustrative",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Second boat",
+              "role": "Representative offshore position",
+              "rating": "illustrative",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "main": {
+          "name": "Main infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "north": {
+          "name": "Second assault group",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "chou": {
+          "name": "Chouans at the perimeter",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Aimé Picquet du Boisguy",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Jambe d’Argent",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

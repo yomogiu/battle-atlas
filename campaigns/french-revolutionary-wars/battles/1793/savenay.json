@@ -11,7 +11,7 @@
     "La Rochejaquelein and Stofflet had crossed the Loire at Ancenis when Republican vessels interrupted the passage. Thousands left on the north bank went on through Blain under Fleuriot. At Savenay they reached a town on the edge of a ridge, with marshland below it to the south.",
     "Fog delayed the Republican attack. During the night Tilly’s division arrived on the right. At dawn it was Lyrot who went forward first, trying to recover the wood northeast of town. By afternoon the force that had crossed the Loire after Cholet had ceased to exist as an army."
   ],
-  "review": "The totals compare approximate fighting strengths. Several thousand more noncombatants were with the Vendéens. The order follows the named divisions in the French synthesis. Mortonval places Kléber on the right during the advance and differs on who wanted to fight that night. Both accounts agree on Tilly’s late arrival.",
+  "review": "Totals compare approximate fighting strengths. Several thousand noncombatants remained with the Vendéens. The map follows the local account for the positions near the wood. Kléber describes taking charge of the right, Marceau of the centre and Canuel of the left. He distinguishes the arrival of Tilly’s troops from that of Tilly himself.",
   "accuracy": "The high ground runs across the north of the field. The descent south into the marshes and the westward retreat toward Blanche-Couronne define the limits of the map. The divisions form an arc around the ridge. The location of the Republican reserves and the exact course of Fleuriot’s ride through the right are approximations.",
   "sources": [
     [
@@ -33,6 +33,26 @@
       "Wikipedia (fr) · Abbaye Notre-Dame de Blanche-Couronne",
       "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Blanche-Couronne",
       "Location of Blanche-Couronne in La Chapelle-Launay, west and slightly south of Savenay."
+    ],
+    [
+      "Jean-Baptiste Kléber · Kléber en Vendée, ed. Baguenier-Désormeaux",
+      "https://archive.org/details/klberenvende00kl",
+      "Pp. 338–342 and order after the action. Blosse’s grenadiers under Duverger, arrival of Tilly’s division, the 31st Line, Cherbourg orders through Buquet, the Francs and Kastel."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, II",
+      "https://archive.org/details/bub_gb_35QFAAAAQAAJ",
+      "Pp. 452–454. Text of the action naming Verger, 300 grenadiers from Blosse and the battalion from Cherbourg."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Verger-Desbarreaux, also called Verger-Dubareau. Commander of the second battalion of combined grenadiers and present on 22 December."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "After Ancenis. Fleuriot chosen at Blain as more officers leave the column."
     ]
   ],
   "view": [
@@ -311,7 +331,7 @@
     ]
   },
   "orderOfBattle": {
-    "strengthAt": "Approximate fighting strengths after Tilly joined during the night.",
+    "strengthAt": "Approximate fighting strengths after the Cherbourg division joined overnight.",
     "sides": [
       {
         "name": "Armies of the West and the Coasts of Cherbourg",
@@ -343,13 +363,17 @@
           },
           {
             "id": "gr",
-            "name": "Forward grenadiers",
+            "name": "Blosse’s grenadiers",
             "short": "Grenadiers",
             "kind": "First line",
-            "note": "The grenadiers in front of Kléber fell back in the first shock after dawn. Their specific battalion is unclear.",
+            "note": "Kléber brought forward 300 grenadiers on the 22nd and divided them. Verger took one part. At daybreak the grenadiers fell back, then returned with support.",
             "icon": "veteran",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Pierre François Verger-Dubareau"
+            ],
+            "commandNote": "The Kléber edition reads Duverger and Savary reads Verger. Six records Verger-Dubareau at Savenay."
           },
           {
             "id": "kl",
@@ -359,7 +383,7 @@
             "commanders": [
               "Jean-Baptiste Kléber"
             ],
-            "note": "Kléber rallied the front at the wood. His group includes the Paris gendarmes.",
+            "note": "Kléber rallied the grenadiers. The Paris gendarmes appear in the local account. The battalion that Kléber identifies as supporting the grenadiers belonged to the 31st Line.",
             "icon": "guard",
             "columns": 5,
             "rows": 2,
@@ -392,7 +416,7 @@
                 ]
               },
               {
-                "name": "Chasseurs de Cassel",
+                "name": "Chasseurs de Kastel",
                 "role": "With the Legion in the central advance",
                 "offset": [
                   3,
@@ -407,19 +431,12 @@
             "short": "Canuel",
             "kind": "Republican left",
             "commanders": [
-              "Simon Canuel",
-              "Pierre François Verger-Dubareau"
+              "Simon Canuel"
             ],
             "note": "Canuel closed from the east while the centre fought for the high ground.",
             "icon": "guard",
             "columns": 4,
-            "rows": 2,
-            "roster": [
-              {
-                "name": "Blosse’s grenadiers",
-                "role": "Reinforcement attached to Canuel"
-              }
-            ]
+            "rows": 2
           },
           {
             "id": "ti",
@@ -429,14 +446,14 @@
             "commanders": [
               "Jacques Delaistre de Tilly"
             ],
-            "note": "Tilly arrived late from the Vannes direction. Parts of his line were briefly penetrated.",
+            "note": "The division formed at about two in the morning. At daybreak Kléber sent Buquet with orders to the officers before Tilly himself was on hand. The mark follows the bulk of the division.",
             "icon": "veteran",
             "columns": 5,
             "rows": 3,
             "roster": [
               {
                 "name": "31st Line, former Aunis",
-                "role": "Detachments with the Cherbourg division"
+                "role": "One battalion sent to help the grenadiers"
               },
               {
                 "name": "6th Line, former Armagnac",
@@ -566,7 +583,454 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Kléber and Savary give different forms of Verger’s name. Six places the grenadier commander here on 22 December. The 31st Line that supported his men belongs to the Cherbourg division. It must be distinguished from the Paris gendarmerie with the same number.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Armies of the West and the Coasts of Cherbourg",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "people": {
+            "value": 18000,
+            "rating": "limited",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Séverin Marceau",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Remnants of the Catholic and Royal Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 6000,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Nicolas Fleuriot de La Fleuriais",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "we": {
+          "name": "Forward cavalry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Joseph Westermann",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "gr": {
+          "name": "Blosse’s grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre François Verger-Dubareau",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "kl": {
+          "name": "Gendarmerie with Kléber",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "31st Gendarmerie, Paris",
+              "role": "Several battalions with Kléber",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ma": {
+          "name": "Legion and chasseurs",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Séverin Marceau",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Légion des Francs",
+              "role": "Included men of the 14th Chasseurs à Cheval",
+              "rating": "limited",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Chasseurs de Kastel",
+              "role": "With the Legion in the central advance",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Canuel’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Canuel",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ti": {
+          "name": "Cherbourg division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Delaistre de Tilly",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "31st Line, former Aunis",
+              "role": "One battalion sent to help the grenadiers",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "6th Line, former Armagnac",
+              "role": "Men of this regiment intercepted fugitives west of town",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "res": {
+          "name": "Following troops and reserves",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Muller’s division",
+              "role": "Included former Mainz troops",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Scherb’s division",
+              "role": "Marc Amand Élisée Scherb",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "4th Dordogne Volunteers",
+              "role": "Named in the Republican order",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd Ain Volunteers",
+              "role": "Named in the Republican order",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ly": {
+          "name": "Defenders of the wood",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François de Lyrot de La Patouillère",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mg": {
+          "name": "Artillery and train",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard de Marigny",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "fl": {
+          "name": "Mounted party and accompanying foot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Nicolas Fleuriot de La Fleuriais",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Georges Cadoudal",
+              "role": "Commanded the mounted party",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pierre-Mathurin Mercier, called La Vendée",
+              "role": "Accompanied Cadoudal",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Isolated defenders",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -713,7 +1177,7 @@
       "cues": [
         [
           0.0,
-          "Tilly takes the right.",
+          "Tilly’s troops form on the right.",
           "Vannes road"
         ],
         [
@@ -757,7 +1221,7 @@
     {
       "time": "Dawn",
       "title": "Lyrot moves first",
-      "why": "The troops from Savenay drive the foremost grenadiers out of position. Kléber comes down with the gendarmes. Marceau advances beside him but stops short of the town.",
+      "why": "Lyrot’s men drive back Verger’s grenadiers. Kléber sends a battalion of the 31st Line to their support. Canuel advances on the left and Marceau in the centre.",
       "cues": [
         [
           0.0,
@@ -772,15 +1236,12 @@
       ],
       "watch": {
         "ly": "Advance, then be driven back",
-        "gr": "Give up the forward edge",
-        "kl": "Return with the gendarmes",
-        "ma": "Be checked above town"
+        "gr": "Fall back and return",
+        "kl": "Rally the line",
+        "ma": "Be checked above town",
+        "ti": "Send up men of the 31st"
       },
       "move": {
-        "gr": [
-          14,
-          -31
-        ],
         "ma": [
           -2,
           -13
@@ -832,10 +1293,32 @@
             13,
             -11
           ]
+        ],
+        "gr": [
+          [
+            0,
+            16,
+            -15
+          ],
+          [
+            0.42,
+            13,
+            -29
+          ],
+          [
+            0.75,
+            10,
+            -21
+          ],
+          [
+            0.98,
+            8,
+            -12
+          ]
         ]
       },
       "locations": {
-        "gr": "Northeast of Sillon de Bretagne",
+        "gr": "Southwest of Touchelais wood",
         "ly": "Northeast of Savenay",
         "kl": "Southwest of Touchelais wood",
         "ma": "Southwest of Sillon de Bretagne",

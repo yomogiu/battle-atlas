@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=48.52447,-1.54964,48.58753,-1.45436,urn:ogc:def:crs:EPSG::4326",
       "Modern Couesnon corridor on the west side of Pontorson."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, II",
+      "https://archive.org/details/bub_gb_35QFAAAAQAAJ",
+      "November, pp. 360–365. The report of Vergnes, approach of the returning chasseurs, the detachment of the 77th, Tribout’s account from Dinan. See also p. 352 on La Rochejaquelein."
+    ],
+    [
+      "Jean-Baptiste Kléber · Kléber en Vendée, ed. Baguenier-Désormeaux",
+      "https://archive.org/details/klberenvende00kl",
+      "Meeting of the armies and reports of the loss of Pontorson. Tribout’s position and retreat to Antrain by part of the 77th. Also transcribed by Savary."
     ]
   ],
   "view": [
@@ -448,7 +458,268 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Vergnes estimated 4,000 with Tribout. Tribout reported 3,000 with only 2,000 engaged. The 77th’s retreat is recorded separately. The figure of 6,000 on the other side refers to an estimate of the advance guard. Tribout’s much larger estimate concerns the approaching army.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Column from Brest",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Auguste Joseph Tribout",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army, advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 6000,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "out": {
+          "name": "Returning detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Foot chasseurs",
+              "role": "Part of the returning detachment",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Mounted chasseurs",
+              "role": "Riders pursued by Forestier",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "tri": {
+          "name": "Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Auguste Joseph Tribout",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "post": {
+          "name": "Northern posts",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "sev": {
+          "name": "77th Infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          }
+        },
+        "fo": {
+          "name": "Forward cavalry",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri Forestier",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "right": {
+          "name": "Right of the advance",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Petite Vendée",
+              "role": "Men from the districts of Laval and Fougères",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "left": {
+          "name": "Left of the advance",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "la": {
+          "name": "Party with La Rochejaquelein",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

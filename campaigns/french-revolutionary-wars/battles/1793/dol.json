@@ -12,7 +12,7 @@
     "At one point fugitives came pouring back into Dol. Families and priests in the town helped rally them in the fog. When La Rochejaquelein came across from the Pontorson road the Republican columns were still jammed together. Their retreat brought the fighting all the way back to Antrain."
   ],
   "review": "Mortonval describes a second attack by Westermann on the 22nd. Other narratives place the decisive reversal in a single sequence from the night of the 21st. The two contacts are combined. The four columns proposed by Kléber and the nominal strengths in his plan cannot be equated with four simultaneous attacks.",
-  "accuracy": "The map covers about twenty kilometres. It separates the two corridors, the hill at Mont-Dol and the two crossings of the Couesnon. Village sites orient the viewer. The exact meeting points and the track joining the two actions are uncertain. The western column from the Dinan direction disappears from the accounts of the decisive fighting.",
+  "accuracy": "The map separates the two roads east of Dol, the hill at Mont-Dol and the two lower crossings of the Couesnon. The Dinan road belongs to the original plan. The joint advance follows Kléber’s account of what happened instead. The exact meeting points and the track joining the two actions are uncertain.",
   "sources": [
     [
       "Wikipedia (fr) · Bataille de Dol",
@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=48.37387,-1.81034,48.62613,-1.42966,urn:ogc:def:crs:EPSG::4326",
       "Course of the Couesnon from the Antrain reach to Pontorson."
+    ],
+    [
+      "Jean-Baptiste Kléber · Kléber en Vendée, ed. Baguenier-Désormeaux",
+      "https://archive.org/details/klberenvende00kl",
+      "Pp. 286–295. Kléber’s proposed columns, the changed orders, meeting at Baguer-Pican, joint night march, arrival of Muller, Amey and the retreat."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Pp. 352–361. Two roads, the rally in the fog, La Rochejaquelein’s own line from the Pontorson road to the Antrain road and Talmont’s party."
     ]
   ],
   "view": [
@@ -387,18 +397,18 @@
           },
           {
             "id": "bo",
-            "name": "Western light column",
+            "name": "Light troops with Marigny",
             "short": "Bouin",
-            "kind": "Dinan direction",
+            "kind": "With Westermann",
             "commanders": [
               "Jean Fortuné Boüin de Marigny"
             ],
-            "note": "Bouin de Marigny is associated with the early attack. His position relative to the town is indicative only.",
+            "note": "Marigny had already approached Dol before Westermann’s arrival. The two met at Baguer-Pican. The troops are shown together on the Pontorson road.",
             "at": [
-              -74,
-              -9
+              -16,
+              -13
             ],
-            "location": "Near Dinan road",
+            "location": "East of Baguer-Pican",
             "icon": "rider"
           },
           {
@@ -522,7 +532,13 @@
             "location": "Northwest of Antrain road",
             "icon": "citizen",
             "columns": 5,
-            "rows": 3
+            "rows": 3,
+            "roster": [
+              {
+                "name": "Prince de Talmont",
+                "role": "With about 400 on the far right in the memoir"
+              }
+            ]
           },
           {
             "id": "ral",
@@ -536,17 +552,346 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "In Kléber’s proposal Marigny would come from Dinan. In the account of the march he and Westermann set off together from Baguer-Pican at about one. The memoir describes the move across the two roads and places Talmont with about 400 on the right.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Armies of the West and the Coasts of Brest",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Antoine Rossignol",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "we": {
+          "name": "Light column from Pontorson",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Joseph Westermann",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Light infantry",
+              "role": "Foot with the column from Pontorson",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Cavalry",
+              "role": "Mounted element of the same column",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "bo": {
+          "name": "Light troops with Marigny",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Fortuné Boüin de Marigny",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ma": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Séverin Marceau",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "mu": {
+          "name": "Muller’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Muller",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Reserve and following columns",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Antoine Rossignol",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Boucret’s division",
+              "role": "At Antrain in the concentration",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Amey’s troops",
+              "role": "Also present there before the battle",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "kl": {
+          "name": "Battalions from Mainz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "la": {
+          "name": "Group on the Pontorson road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "st": {
+          "name": "Group on the Antrain road",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Prince de Talmont",
+              "role": "With about 400 on the far right in the memoir",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ral": {
+          "name": "Men rallied at Dol",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "21 Nov",
       "title": "An early start in the dark",
-      "why": "The two light columns begin before the army from Antrain can come up. La Rochejaquelein meets Westermann on the road east of Dol while Stofflet goes southeast to meet Marceau.",
+      "why": "Marigny and Westermann march together before the army from Antrain can come up. La Rochejaquelein meets them east of Dol while Stofflet goes southeast to meet Marceau.",
       "cues": [
         [
           0.0,
-          "Westermann has come from Pontorson.",
+          "Westermann and Marigny meet east of Dol.",
           "Baguer-Pican"
         ],
         [
@@ -557,7 +902,7 @@
       ],
       "watch": {
         "we": "Close on Dol from the east",
-        "bo": "Appear from the west",
+        "bo": "Go forward with Westermann",
         "ma": "Approach from Antrain",
         "st": "Turn southeast"
       },
@@ -567,8 +912,8 @@
           -18
         ],
         "bo": [
-          -60,
-          -12
+          -28,
+          -13
         ],
         "ma": [
           -9,
@@ -589,7 +934,7 @@
       },
       "locations": {
         "we": "Near Baguer-Pican",
-        "bo": "East of Dinan road",
+        "bo": "South of Baguer-Pican",
         "ma": "Near La Boussac",
         "st": "Southeast of Antrain road",
         "la": "Near Baguer-Pican",

@@ -28,6 +28,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=47.95495,0.12568,48.04505,0.26032,urn:ogc:def:crs:EPSG::4326",
       "Course of the Sarthe west of the centre and the Huisne at Pontlieue."
+    ],
+    [
+      "Jean-Baptiste Kléber · Kléber en Vendée, ed. Baguenier-Désormeaux",
+      "https://archive.org/details/klberenvende00kl",
+      "Pp. 325–329. Westermann’s account compared with testimony from the Cherbourg division. Haute-Saône battalions, two groups sent to relieve the exhausted troops and the position of Kléber’s main body."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Chapter on Le Mans. Talmont, La Rochejaquelein, the approaches and streets around the square, the bridge and the retreat."
+    ],
+    [
+      "George F. Nafziger · 793IBV · French Army of Mayenne, 29 September 1793",
+      "https://web.archive.org/web/20161224024042id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IBV.pdf",
+      "P. 1. Earlier Mainz affiliations of the Francs, the chasseurs of Kastel and the volunteers of Haute-Saône. The divisions had since been reorganised."
     ]
   ],
   "view": [
@@ -468,7 +483,13 @@
             "location": "Near La Flèche road",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Haute-Saône battalions",
+                "role": "Kléber records several that held together"
+              }
+            ]
           },
           {
             "id": "ti",
@@ -510,14 +531,18 @@
             "commanders": [
               "Jean-Baptiste Kléber"
             ],
-            "note": "After midnight Kléber received Marceau’s request for help. He relieved the exhausted troops of Tilly before dawn.",
+            "note": "The mark follows the troops Kléber sent to relieve the posts held by Tilly’s division and Westermann. Most of the division stayed on the outskirts.",
             "icon": "veteran",
             "columns": 5,
             "rows": 2,
             "roster": [
               {
-                "name": "Former Mainz troops",
-                "role": "Part of the force marching up behind Marceau"
+                "name": "Chasseurs Francs",
+                "role": "Entered the town before dawn"
+              },
+              {
+                "name": "Chasseurs de Kastel",
+                "role": "Shared the relief of the posts"
               }
             ]
           },
@@ -612,7 +637,346 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Witnesses disagree over the relative contributions of Westermann and Tilly. Kléber singles out Haute-Saône troops who held as Muller’s column broke, and names both groups that relieved the posts. The memoir gives a different view of the passage over the bridge.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Armies of the West and the Coasts of Cherbourg",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Séverin Marceau",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "we": {
+          "name": "Light cavalry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Joseph Westermann",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "mu": {
+          "name": "Muller’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Muller",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Haute-Saône battalions",
+              "role": "Kléber records several that held together",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ti": {
+          "name": "Cherbourg division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Delaistre de Tilly",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ma": {
+          "name": "Main body with Marceau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Séverin Marceau",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Staff and following troops",
+              "role": "Marceau’s immediate command",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "kl": {
+          "name": "Division following Kléber",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Chasseurs Francs",
+              "role": "Entered the town before dawn",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Chasseurs de Kastel",
+              "role": "Shared the relief of the posts",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Carpentier’s detachment",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Carpentier",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "la": {
+          "name": "Sortie from the town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "limited",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Antoine-Philippe de La Trémoille, prince de Talmont",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "col": {
+          "name": "Main body leaving Le Mans",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "gd": {
+          "name": "Guard at the exit",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "rear": {
+          "name": "Groups in the town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1045,7 +1409,7 @@
     {
       "time": "Before dawn",
       "title": "Kléber relieves Tilly",
-      "why": "The division Marceau had been waiting for reaches the town. Fresh troops take over after about six hours of fighting. Only isolated groups of the rear guard still resist in the streets.",
+      "why": "Kléber sends the chasseurs Francs and the chasseurs of Kastel to take over the posts in Le Mans. The rest of his division stops near the gates. Only isolated groups of the rear guard still resist in the streets.",
       "cues": [
         [
           0.0,

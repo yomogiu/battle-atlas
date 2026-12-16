@@ -33,6 +33,21 @@
       "Wikipedia (fr) · Dominique Aubertin",
       "https://fr.wikipedia.org/wiki/Dominique_Aubertin",
       "Aubertin’s 11th battalion and the date of his promotion."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, III",
+      "https://archive.org/details/bub_gb_5pQ_AAAAYAAJ",
+      "Pp. 15–19. Jordy’s report on the delayed sailing, demonstrations, landing, fighting at Barbâtre and arrival of Haxo with 700. Despatch of the representatives."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Nicolas-Louis Jordy. Earlier command of the 10th Meurthe, transfer from Mainz and wounds at Noirmoutier on 3 January."
+    ],
+    [
+      "George F. Nafziger · 793IBV · French Army of Mayenne, 29 September 1793",
+      "https://web.archive.org/web/20161224024042id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IBV.pdf",
+      "P. 2. The earlier Mainz reserve under Haxo includes 3rd Vosges and a battalion of the 57th. Its Meurthe battalion is numbered 1st. This September list cannot establish which detachments landed in January."
     ]
   ],
   "view": [
@@ -441,7 +456,8 @@
             "location": "Near Beauvoir side",
             "icon": "veteran",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "strengthNote": "Jordy reports Haxo with 700 at the junction around noon."
           },
           {
             "id": "au",
@@ -586,7 +602,438 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "Jordy’s report places Haxo with 700 at the junction. Six confirms Jordy’s earlier Meurthe command and wounds here. The detailed landing and reserve lists depend on a comparison of later accounts in the modern synthesis. The Gazette total covers a different selection.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Army of the West and supporting flotilla",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "people": {
+            "value": 3100,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas Haxo",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vendéen garrison",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1800,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexandre Pineau du Pavillon",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "René de Tinguy",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bo": {
+          "name": "First transport group",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas Louis Jordy",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "div": {
+          "name": "Northern diversion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "jo": {
+          "name": "Landing column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas Louis Jordy",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "3rd Vosges Volunteers",
+              "role": "Named by Jordy",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "10th Meurthe Volunteers",
+              "role": "Named by Jordy",
+              "rating": "limited",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "38th and 57th Line",
+              "role": "Infantry in the landing column",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "109th Line",
+              "role": "Detachment in the first wave",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Foot artillery",
+              "role": "One company landed with the infantry",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ha": {
+          "name": "Column of the Gois",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas Haxo",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "au": {
+          "name": "Reserve column",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dominique Aubertin",
+              "rating": "limited",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "11th Orléans formation",
+              "role": "Core of the column",
+              "rating": "limited",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "109th and 110th Line",
+              "role": "Detachments",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Mainz grenadiers",
+              "role": "Attached troops",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st Bas-Rhin Volunteers",
+              "role": "Artillery personnel",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "fo": {
+          "name": "Post at La Fosse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "ro": {
+          "name": "Barbâtre garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "people": {
+            "value": 500,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hyacinthe Hervouët de La Robrie",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "gu": {
+          "name": "Position at La Guérinière",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ga": {
+          "name": "Noirmoutier town and castle",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "René de Tinguy",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Alexandre Pineau du Pavillon",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Bernard Massip",
+              "role": "Second in command of the garrison",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Benjamin Dubois de La Guignardière",
+              "role": "Town commandant",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Louis Vasselot de Reigner",
+              "role": "Castle commandant",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "env": {
+          "name": "Mounted envoys",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

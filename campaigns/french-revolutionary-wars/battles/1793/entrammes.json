@@ -11,7 +11,7 @@
     "The Vendéen crossing of the Loire had turned the Republican victory at Cholet into a long pursuit. A night advance by Westermann and Beaupuy came to grief at Croix-Bataille outside Laval. The rest of the army had barely caught up when Léchelle ordered another attempt by the same road.",
     "Beaupuy’s troops ran into the main Vendéen army on the heights above Entrammes. The reserves came up in succession. Some helped hold the river line for a time. Others were already caught in the retreat. By dark the rout extended back through Château-Gontier."
   ],
-  "review": "The French account dates the action to 26 October. The English survey dates it to the 27th. The study uses the earlier date for sorting and the sequence from the night march to the pursuit for its stages. The 25,000 Vendéen fighters are an estimate for this battle. Many families stayed at Laval.",
+  "review": "The French survey dates the action to 26 October. The English account and the 6 Brumaire heading in the Kléber edition give the 27th. The study sorts on the earlier date. The estimate of 25,000 covers fighters. Many families stayed at Laval.",
   "accuracy": "The road runs north on the east bank of the Mayenne. From the south the Republicans cross first the Ouette and then the Jouanne. The map enlarges the ground beyond the second crossing and shortens the road to Villiers. The additional passage of the Jouanne is approximate. Château-Gontier is farther south than the last point on the road.",
   "sources": [
     [
@@ -33,6 +33,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=47.93342,-0.84446,48.08658,-0.61554,urn:ogc:def:crs:EPSG::4326",
       "Courses of the Mayenne, Jouanne and Ouette and order of their confluences."
+    ],
+    [
+      "Jean-Baptiste Kléber · Kléber en Vendée, ed. Baguenier-Désormeaux",
+      "https://archive.org/details/klberenvende00kl",
+      "Pp. 244–251. Westermann on the 300 men with Danican, Beaupuy’s departure, Marceau’s report, order of the divisions and collapse. The dated heading gives 6 Brumaire."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Battle outside Laval. La Rochejaquelein, Royrand and d’Autichamp with Baugé, the pursuit and the men left behind in Laval."
     ]
   ],
   "view": [
@@ -453,7 +463,8 @@
             "location": "South of Ouette bridge",
             "icon": "guard",
             "columns": 5,
-            "rows": 3
+            "rows": 3,
+            "commandNote": "Kléber commanded the division. Marceau, acting as chief of staff, went forward with Beaupuy before returning to report to Kléber."
           },
           {
             "id": "ch",
@@ -550,7 +561,325 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Westermann gives 300 with Danican. Kléber distinguishes Beaupuy, his own supporting division and the troops of Chalbos. The Vendéen memoir places Royrand and d’Autichamp close to La Rochejaquelein. Assigning individual leaders to wings and counting the local allies are less secure.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Army of the West",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "people": {
+            "value": 20000,
+            "rating": "limited",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Léchelle",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army and local allies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "people": {
+            "value": 25000,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ho": {
+          "name": "Forward horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Joseph Westermann",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Louis Danican",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "be": {
+          "name": "Leading Mainz troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Michel de Beaupuy",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "kl": {
+          "name": "Supporting Mainz battalions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "François Séverin Marceau",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Rear divisions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexis Chalbos",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "François Muller",
+              "rating": "limited",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "st": {
+          "name": "Main body",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Gaspard de Marigny",
+              "role": "With the force on the heights",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ta": {
+          "name": "Vendéen right",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince de Talmont",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Charles de Royrand",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Charles d’Autichamp",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "co": {
+          "name": "Local contingents",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Cottereau, called Jean Chouan",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

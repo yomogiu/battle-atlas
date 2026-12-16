@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=48.32047,-1.24745,48.38353,-1.15255,urn:ogc:def:crs:EPSG::4326",
       "Modern course of the Nançon west of the upper town and its confluence with the Couesnon."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, II",
+      "https://archive.org/details/bub_gb_35QFAAAAQAAJ",
+      "Pp. 336–339. Journal of the engineer d’Obenheim. Composition of the garrison, the losses at Ernée, two battalions sent forward, the old castle and his estimate of the advancing army."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Chapter on Fougères. The column approaching from Ernée and news of the town’s fall reaching those who followed."
     ]
   ],
   "view": [
@@ -518,7 +528,8 @@
                 "name": "Coutances and district guards",
                 "role": "Among the contingents assembled"
               }
-            ]
+            ],
+            "strengthNote": "D’Obenheim gives 3,000 to 4,000 National Guards alone, drawn from several districts."
           },
           {
             "id": "ob",
@@ -544,7 +555,7 @@
             "name": "Garrison remnants",
             "short": "Remnants",
             "kind": "High town",
-            "note": "Hundreds took refuge in the castle. Others trying to escape along the Pinterie met Talmont’s men.",
+            "note": "D’Obenheim puts about 400 in the old castle and more than 100 in hiding around town. Some of those trying to escape along the Pinterie encountered Talmont’s men.",
             "at": [
               -25,
               -6
@@ -634,7 +645,287 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The journal printed by Savary gives one chasseur and three volunteer battalions plus district guards, a shorter list than the modern reconstruction. It puts the attack on the 4th, a day later. D’Obenheim separately counts roughly 30,000 opposing infantry and 10,000–15,000 accompanying people.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Fougères garrison and district guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 6500,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon-Pierre Brière",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "people": {
+            "value": 30000,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "li": {
+          "name": "19th Light Infantry Battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "wo": {
+          "name": "La Chaudronnerais line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Chasseurs of the Charente",
+              "role": "Light infantry",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "6th Côte-d’Or, 3rd and 8th Calvados",
+              "role": "Volunteer battalions",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Seine-et-Oise",
+              "role": "One volunteer battalion",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Contrat-Social section",
+              "role": "Centre of the outer line",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Coutances and district guards",
+              "role": "Among the contingents assembled",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ob": {
+          "name": "Saint-Léonard defenders",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexandre Magnus d’Obenheim",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Louis Rallier",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "gar": {
+          "name": "Garrison remnants",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "ce": {
+          "name": "Road column",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "n": {
+          "name": "Northern field column",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "s": {
+          "name": "Southern field column",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "tal": {
+          "name": "Western circuit",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince de Talmont",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
