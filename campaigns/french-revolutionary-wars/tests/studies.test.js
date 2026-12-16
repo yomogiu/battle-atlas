@@ -2969,6 +2969,29 @@ test('Five boats stop at Lith, nine at Heerewaarden and eighteen reach the Waal'
   assert.ok(boats[2].pos[4][1] < b.pack.places.Waal[1]);
 });
 
+test('Bonnaud reaches Wamel before the last of Souham’s traffic crosses at Alphen', () => {
+  const b = studies.get('alphen');
+  const [bridge] = b.pack.terrain.bridges;
+  assert.equal(bridgeType(bridge, 0), 'absent');
+  assert.equal(bridgeType(bridge, 1), 'pontoon');
+  assert.deepEqual(unit(b, 'bo').pos[3], b.pack.places.Wamel);
+  assert.deepEqual(unit(b, 'dr').pos[3], b.pack.places.Dreumel);
+  assert.equal(unit(b, 're').pos[3], null);
+  assert.deepEqual(unit(b, 're').pos[5], b.pack.places.Alphen);
+});
+
+test('Puiflijk keeps the Rohan cavalry separate from the light battalion on the Maas', () => {
+  const b = studies.get('puiflijk');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'fl').pos[0], p['Rohan post']);
+  assert.ok(unit(b, 'ro').pos[0][1] > 0);
+  assert.deepEqual(unit(b, 'al').pos[3], p.Altforst);
+  assert.equal(unit(b, 'dr').pos[6], null);
+  assert.deepEqual(unit(b, 'su').pos[6], p['Road towards Nijmegen']);
+  assert.deepEqual(unit(b, 'ro').pos[8], p.Appeltern);
+  assert.deepEqual(unit(b, 'ro').pos[9], p['Towards Niftrik']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3001,6 +3024,7 @@ const crossings = new Map([
   ['cadzand', ['Left passage', 'Right passage']],
   ['sluis', ['Low tide passage']],
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
+  ['puiflijk', ['Canal crossing']],
   ['aywaille', ['Sougné ford', 'Nonceveux passage']],
   ['aldenhoven', ['Mariaweiler ford', 'Southern crossing', 'Winden passage', 'Ratheim passage']],
   ['dueren', ['Mariaweiler passage', 'Düren approach', 'Lendersdorf passage', 'Winden ford']],

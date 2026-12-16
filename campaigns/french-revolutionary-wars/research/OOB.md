@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 377 studies contain 17,931 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 379 studies contain 17,999 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 224 | 21 | 188 | 15 |
+| [1794](oob/1794.md) | 226 | 21 | 190 | 15 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 377 | 51 | 286 | 40 |
+| **Total** | 379 | 51 | 288 | 40 |
 
 ## 1792
 
@@ -379,6 +379,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [The western advance to Lekunberri](oob/1794.md#lekunberri) · 15–18 October 1794
 - [Delaborde at Mezkiritz](oob/1794.md#mezkiritz) · 15–17 October 1794
 - [Orbaizeta and the escape from Roncesvalles](oob/1794.md#orbaizeta) · 15–18 October 1794
+- [Crossing the Maas at Alphen](oob/1794.md#alphen) · 17–19 October 1794
+- [Battle of Puiflijk](oob/1794.md#puiflijk) · 19 October 1794
 - [The Magdalena and La Fita](oob/1794.md#magdalena) · 16–17 November 1794
 - [Battle of the Black Mountain](oob/1794.md#black-mountain) · 17–20 November 1794
 - [El Roure and Pont de Molins](oob/1794.md#el-roure) · 20 November 1794
