@@ -1982,6 +1982,34 @@ test('the Tournai overview separates Pecq, Pont-à-Chin and the transfer from Yo
   assert.deepEqual(unit(b, 'ch').pos.at(-1), p.Lamain);
 });
 
+test('Ypres separates the opening garrison from the reinforcement and the canal sorties', () => {
+  const b = studies.get('ypres-1794');
+  assert.equal(unit(b, 'sa').roster.length, 9);
+  const r = unit(b, 'ar').pos;
+  assert.ok(!r[2] && r[3]);
+  const [x] = b.pack.places['Canal post'];
+  assert.ok(unit(b, 'gr').pos[8][0] > x && unit(b, 'ca').pos[8][0] < x);
+  assert.ok(unit(b, 'we').pos.at(-1)[0] > b.pack.places['Poperinge gate'][0]);
+});
+
+test('the posts at Sint-Jan are restored in two stages', () => {
+  const b = studies.get('sint-jan');
+  assert.deepEqual(unit(b, 'da').pos[2], b.pack.places['Sint-Jan']);
+  assert.ok(unit(b, 'mi').pos[4] && !unit(b, 'mi').pos[5]);
+  for (const k of ['gr', 'ch']) assert.ok(!unit(b, k).pos[4] && unit(b, k).pos[5]);
+  assert.ok(!unit(b, 'la').pos[5] && unit(b, 'la').pos[6]);
+});
+
+test('the two contingents leave Ypres separately and Vandamme leaves a guard', () => {
+  const b = studies.get('ypres-gates');
+  const p = b.pack.places;
+  for (const k of ['st', 'od']) assert.ok(unit(b, k).pos[5][0] > p['Menin gate'][0]);
+  for (const k of ['ge', 'he']) assert.ok(unit(b, k).pos[5][0] < p['Bailleul gate'][0]);
+  assert.ok(unit(b, 'he').pos[6][0] > p['South causeway'][0]);
+  assert.deepEqual(unit(b, 'va').pos.at(-1), p['Sint-Jan slope']);
+  assert.ok(unit(b, 'pg').pos.at(-1)[1] > p['Messines gate'][1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
