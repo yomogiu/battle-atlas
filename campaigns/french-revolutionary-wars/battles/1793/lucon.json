@@ -1,0 +1,681 @@
+{
+  "version": 2,
+  "id": "lucon",
+  "name": "Third Battle of Luçon",
+  "campaign": "French Revolutionary Wars",
+  "start": "1793-08-14",
+  "theater": "Vendée and the west",
+  "date": "14 August 1793",
+  "place": "Plain north of Luçon, southern Vendée",
+  "overview": [
+    "With Nantes still in Republican hands, the Vendéen leaders disagreed over crossing the Loire again. D’Elbée instead brought together the main army, Royrand’s men and the Lower Poitou forces of Charette at Chantonnay for another attempt on Luçon. Bonchamps stayed in Anjou.",
+    "A bare plain lay between the three groups and the town. Charette got well ahead of his neighbours. On the other side of the field La Rochejaquelein lost his direction. Tuncq’s return to the centre broke up the main body and left Charette to retire alone."
+  ],
+  "review": "One account gives five in the morning for the arrival of the Vendéens and Mortonval says noon. The stages follow the sequence without fixing an hour. Mortonval groups Lescure with Charette. The more detailed disposition separates Lescure’s centre from the Charette–Joly wing. The numbers are approximate, especially for the three armies combined.",
+  "accuracy": "The town edge, roads through Corpe and Sainte-Gemme and fringe of the enclosed country orient the plain. There is very little cover in the middle. The track of La Rochejaquelein shows his separation to the east without claiming a known turning point. The cavalry and the group around Marigny are shown converging where their movements became confused.",
+  "sources": [
+    [
+      "Wikipedia (fr) · Troisième bataille de Luçon",
+      "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_bataille_de_Lu%C3%A7on",
+      "The Chantonnay concentration, assignments by wing, the separation of La Rochejaquelein, d’Elbée’s return to the centre and the isolated position of Charette."
+    ],
+    [
+      "M. Mortonval · Histoire des guerres de la Vendée, ch. 6",
+      "https://www.mediterranee-antique.fr/Auteurs/Fichiers/MNO/Mortonval/G_Vendee/G_Vendee_06.htm",
+      "The exposed plain, approximate composition of Tuncq’s division, pursuit and recriminations among the leaders."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.96,
+    168,
+    110
+  ],
+  "phoneSpan": 155,
+  "fitScenes": true,
+  "terrain": {
+    "seed": 17930814,
+    "hills": [
+      [
+        -35,
+        -35,
+        27,
+        12,
+        2
+      ],
+      [
+        42,
+        -30,
+        18,
+        12,
+        2
+      ],
+      [
+        -11,
+        22,
+        28,
+        15,
+        1.2
+      ]
+    ],
+    "farms": [
+      [
+        -15,
+        33,
+        3
+      ],
+      [
+        -23,
+        43,
+        2
+      ],
+      [
+        1,
+        43,
+        3
+      ],
+      [
+        15,
+        31,
+        1
+      ],
+      [
+        -61,
+        -16,
+        1
+      ],
+      [
+        58,
+        -30,
+        1
+      ],
+      [
+        48,
+        -18,
+        1
+      ],
+      [
+        -21,
+        -41,
+        1
+      ]
+    ],
+    "woods": [
+      [
+        -53,
+        -35,
+        14,
+        9,
+        20
+      ],
+      [
+        43,
+        -46,
+        12,
+        7,
+        11
+      ],
+      [
+        -45,
+        33,
+        13,
+        6,
+        14
+      ]
+    ],
+    "roads": [
+      [
+        2.6,
+        [
+          -15,
+          -50
+        ],
+        [
+          -10,
+          -14
+        ],
+        [
+          -2,
+          24
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      [
+        2.6,
+        [
+          68,
+          -44
+        ],
+        [
+          54,
+          -21
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          0,
+          36
+        ]
+      ],
+      [
+        2.6,
+        [
+          -63,
+          -22
+        ],
+        [
+          -56,
+          -18
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    ]
+  },
+  "places": {
+    "Luçon": [
+      0,
+      36
+    ],
+    "Northern outskirts": [
+      -2,
+      24
+    ],
+    "Open plain": [
+      -1,
+      0
+    ],
+    "Corpe road": [
+      -15,
+      -40
+    ],
+    "Chantonnay road": [
+      31,
+      -47
+    ],
+    "Sainte-Gemme": [
+      54,
+      -21
+    ],
+    "Les Magnils": [
+      -56,
+      -18
+    ],
+    "Western plain": [
+      -35,
+      6
+    ],
+    "Eastern plain": [
+      30,
+      0
+    ],
+    "Sainte-Hermine road": [
+      63,
+      -37
+    ]
+  },
+  "orderOfBattle": {
+    "strengthAt": "Approximate forces on the plain on 14 August.",
+    "sides": [
+      {
+        "name": "Luçon division",
+        "label": "Republic",
+        "flag": "france",
+        "commanders": [
+          "Augustin Tuncq"
+        ],
+        "commandNote": "Representatives supported Tuncq in his dispute with Rossignol. The division had received reinforcements the previous day.",
+        "people": 6000,
+        "estimate": true,
+        "units": [
+          {
+            "id": "f",
+            "name": "Forward infantry",
+            "short": "Foot",
+            "kind": "First line",
+            "note": "The foremost battalions came back toward town before the centre advanced again. Their separate battalion positions are uncertain.",
+            "at": [
+              0,
+              6
+            ],
+            "location": "South of Open plain",
+            "icon": "veteran",
+            "columns": 6,
+            "rows": 1
+          },
+          {
+            "id": "tu",
+            "name": "Main body of Tuncq’s division",
+            "short": "Tuncq",
+            "kind": "Northern outskirts",
+            "commanders": [
+              "Augustin Tuncq"
+            ],
+            "note": "Mortonval puts the infantry of the whole division at about 5,000. The first line is drawn separately.",
+            "at": [
+              -6,
+              19
+            ],
+            "location": "Northwest of Northern outskirts",
+            "icon": "guard",
+            "columns": 6,
+            "rows": 3,
+            "roster": [
+              {
+                "name": "Infantry battalions",
+                "role": "Majority of the division"
+              },
+              {
+                "name": "Reinforcement of 13 August",
+                "role": "Specialists attached to the centre"
+              }
+            ]
+          },
+          {
+            "id": "h",
+            "name": "Divisional horse",
+            "short": "Cavalry",
+            "kind": "Pursuit",
+            "note": "About four hundred mounted men in Mortonval’s account. They came forward after the main Vendéen body gave way.",
+            "at": [
+              17,
+              22
+            ],
+            "location": "East of Northern outskirts",
+            "icon": "rider",
+            "columns": 3,
+            "rows": 1
+          }
+        ]
+      },
+      {
+        "name": "Three Vendéen armies",
+        "label": "Vendéens",
+        "flag": "king",
+        "commanders": [
+          "Maurice d’Elbée"
+        ],
+        "commandNote": "The army of Anjou and Haut-Poitou joined Royrand and Charette. The eastern wing contained much of Royrand’s Army of the Centre.",
+        "people": 35000,
+        "estimate": true,
+        "units": [
+          {
+            "id": "ch",
+            "name": "Right wing",
+            "short": "Charette",
+            "kind": "Lower Poitou",
+            "commanders": [
+              "François Athanase Charette",
+              "Jean-Baptiste Joly"
+            ],
+            "note": "The western wing advanced farther than the others and had to come back after the collapse in the middle.",
+            "at": [
+              -41,
+              -24
+            ],
+            "location": "East of Les Magnils",
+            "icon": "citizen",
+            "columns": 5,
+            "rows": 3
+          },
+          {
+            "id": "le",
+            "name": "Middle group",
+            "short": "Lescure",
+            "kind": "Centre",
+            "commanders": [
+              "Louis de Lescure",
+              "Gaspard de Marigny"
+            ],
+            "note": "Lescure proposed successive advances by the different groups. Marigny directed the accompanying train.",
+            "at": [
+              -13,
+              -27
+            ],
+            "location": "South of Corpe road",
+            "icon": "citizen",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "ta",
+            "name": "Horse under Talmont",
+            "short": "Talmont",
+            "kind": "Mounted group",
+            "commanders": [
+              "Antoine Philippe de La Trémoille, Prince de Talmont"
+            ],
+            "note": "The riders became entangled with Marigny’s column. Only their approach and loss of room are indicated.",
+            "at": [
+              -2,
+              -38
+            ],
+            "location": "East of Corpe road",
+            "icon": "rider",
+            "columns": 3,
+            "rows": 1
+          },
+          {
+            "id": "ro",
+            "name": "Army of the Centre",
+            "short": "Royrand",
+            "kind": "Inner left",
+            "commanders": [
+              "Charles de Royrand"
+            ],
+            "note": "The army’s name can be misleading. Royrand began on the left of this particular deployment.",
+            "at": [
+              11,
+              -25
+            ],
+            "location": "Northeast of Open plain",
+            "icon": "citizen",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "el",
+            "name": "Angevin group",
+            "short": "D’Elbée",
+            "kind": "Left wing",
+            "commanders": [
+              "Maurice d’Elbée"
+            ],
+            "note": "D’Elbée left the eastern wing to assist the failing centre.",
+            "at": [
+              24,
+              -29
+            ],
+            "location": "South of Chantonnay road",
+            "icon": "citizen",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "la",
+            "name": "Outer left",
+            "short": "La Rochejaquelein",
+            "kind": "Eastern end",
+            "commanders": [
+              "Henri de La Rochejaquelein"
+            ],
+            "note": "These troops lost contact with their neighbours during the advance.",
+            "at": [
+              39,
+              -22
+            ],
+            "location": "West of Sainte-Gemme",
+            "icon": "citizen",
+            "columns": 4,
+            "rows": 2
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "14 August",
+      "title": "The first line gives ground",
+      "why": "The advance begins across the plain. The Republican foot comes back toward the houses. Charette moves rapidly on the western side, with no sign yet of the disruption farther east.",
+      "caption": "The town stays behind Tuncq as the first infantry retires toward him.",
+      "focus": "Northern outskirts",
+      "watch": {
+        "f": "Give ground toward Luçon",
+        "ch": "Move ahead on the west",
+        "le": "Cross the open middle",
+        "ro": "Come forward on the inner left"
+      },
+      "move": {
+        "f": [
+          0,
+          14
+        ],
+        "ch": [
+          -34,
+          2
+        ],
+        "le": [
+          -10,
+          -8
+        ],
+        "ro": [
+          9,
+          -11
+        ],
+        "el": [
+          22,
+          -13
+        ],
+        "la": [
+          44,
+          -6
+        ],
+        "ta": [
+          -5,
+          -22
+        ]
+      },
+      "locations": {
+        "f": "North of Northern outskirts",
+        "ch": "Near Western plain",
+        "le": "Northwest of Open plain",
+        "ro": "Northeast of Open plain",
+        "el": "Northwest of Eastern plain",
+        "la": "Northeast of Eastern plain",
+        "ta": "Southeast of Corpe road"
+      }
+    },
+    {
+      "time": "Advance",
+      "title": "The wings lose touch",
+      "why": "Charette is almost level with the northern suburbs. Talmont and Marigny impede one another. La Rochejaquelein is out of alignment on the far left. D’Elbée tries to rejoin Royrand.",
+      "cues": [
+        [
+          0.0,
+          "Charette keeps moving ahead.",
+          "Western plain"
+        ],
+        [
+          0.5,
+          "The groups nearest the middle crowd together.",
+          "Open plain"
+        ]
+      ],
+      "watch": {
+        "ch": "Reach the outer plain near town",
+        "ta": "Come up behind Marigny",
+        "la": "Lose touch to the east",
+        "el": "Move back toward Royrand"
+      },
+      "move": {
+        "ch": [
+          -28,
+          16
+        ],
+        "ta": [
+          -8,
+          -9
+        ],
+        "le": [
+          -9,
+          -3
+        ],
+        "el": [
+          8,
+          -10
+        ],
+        "ro": [
+          6,
+          -4
+        ],
+        "la": [
+          58,
+          -10
+        ],
+        "f": [
+          2,
+          23
+        ]
+      },
+      "locations": {
+        "ch": "Southeast of Western plain",
+        "ta": "Northwest of Open plain",
+        "le": "West of Open plain",
+        "el": "Northeast of Open plain",
+        "ro": "Northeast of Open plain",
+        "la": "South of Sainte-Gemme",
+        "f": "Near Northern outskirts"
+      },
+      "smoke": [
+        [
+          -6,
+          2
+        ]
+      ]
+    },
+    {
+      "time": "Reversal",
+      "title": "Tuncq returns to the centre",
+      "why": "The main Republican body advances past the withdrawn infantry. It passes well to the east of Charette. The mixed groups in front of it break back toward the road to Chantonnay.",
+      "caption": "Lescure and Royrand recoil while Charette still stands near the town.",
+      "focus": "Open plain",
+      "watch": {
+        "tu": "Move straight up the plain",
+        "le": "Fall back before Tuncq",
+        "ro": "Leave the middle",
+        "ch": "Remain isolated"
+      },
+      "move": {
+        "tu": [
+          -4,
+          3
+        ],
+        "le": [
+          -11,
+          -18
+        ],
+        "ta": [
+          -6,
+          -29
+        ],
+        "ro": [
+          8,
+          -21
+        ],
+        "el": [
+          18,
+          -24
+        ],
+        "h": [
+          13,
+          7
+        ]
+      },
+      "locations": {
+        "tu": "Near Open plain",
+        "le": "Northwest of Open plain",
+        "ta": "Southeast of Corpe road",
+        "ro": "Northeast of Open plain",
+        "el": "Southwest of Chantonnay road",
+        "h": "Southeast of Open plain"
+      },
+      "smoke": [
+        [
+          -4,
+          -3
+        ]
+      ]
+    },
+    {
+      "time": "Retreat",
+      "title": "Charette is the last to go",
+      "why": "The Republican horse follows the flight. Charette gives up the ground he gained. The leaders meet again at Chantonnay and blame one another for the defeat. The three armies separate.",
+      "caption": "The main retreat is to the northeast. The western wing has much farther to come back.",
+      "focus": "Chantonnay road",
+      "watch": {
+        "h": "Follow the main retreat",
+        "ch": "Pull back from Luçon",
+        "la": "Return north from the east",
+        "tu": "Hold the plain"
+      },
+      "move": {
+        "h": [
+          12,
+          -25
+        ],
+        "le": [
+          13,
+          -39
+        ],
+        "ro": [
+          29,
+          -43
+        ],
+        "ta": [
+          19,
+          -51
+        ],
+        "el": [
+          38,
+          -47
+        ],
+        "la": [
+          51,
+          -36
+        ],
+        "tu": [
+          -1,
+          -10
+        ]
+      },
+      "paths": {
+        "ch": [
+          [
+            0,
+            -28,
+            16
+          ],
+          [
+            0.5,
+            -32,
+            -9
+          ],
+          [
+            0.96,
+            -13,
+            -36
+          ]
+        ]
+      },
+      "locations": {
+        "h": "Northeast of Open plain",
+        "ch": "Near Corpe road",
+        "le": "Southwest of Chantonnay road",
+        "ro": "Near Chantonnay road",
+        "ta": "West of Chantonnay road",
+        "el": "East of Chantonnay road",
+        "la": "West of Sainte-Hermine road",
+        "tu": "North of Open plain"
+      }
+    }
+  ],
+  "related": [
+    "nantes",
+    "torfou"
+  ]
+}
