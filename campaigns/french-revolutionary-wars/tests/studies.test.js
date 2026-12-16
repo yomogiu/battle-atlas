@@ -498,6 +498,34 @@ test('the French reach Santo Stefano and recover the isolated grenadiers without
     assert(unit(b, id).pos.every((p) => !p || p[1] > b.pack.places.Channel[1]));
 });
 
+test('the Upper Var columns meet as Rose escapes by Rigaud', () => {
+  const b = studies.get('puget-theniers'), p = b.pack.places;
+  assert.deepEqual(unit(b, 'lo').pos[2], p['La Rove']);
+  assert.deepEqual(unit(b, 'ro').pos[2], p['Thiéry']);
+  assert.deepEqual(unit(b, 'ca').pos[3], p.Villars);
+  assert(distance(unit(b, 'ma').pos[3], p.Villars) < 6);
+  assert.deepEqual(unit(b, 'te').pos[3], p.Clans);
+});
+
+test('Dagobert reaches Lantosque before Brunet and the provision train', () => {
+  const b = studies.get('vesubie'), p = b.pack.places;
+  assert.deepEqual(unit(b, 'd').pos[4], p.Lantosque);
+  assert(distance(unit(b, 'b').pos[4], p['Loda bridge']) < 6);
+  assert.equal(unit(b, 'p').pos[5], null);
+  assert(distance(unit(b, 'p').pos.at(-1), p.Lantosque) < 12);
+});
+
+test('the 1st Hérault occupies La Bollène while the 2nd deploys with Brunet at Saint-Julien', () => {
+  const b = studies.get('belvedere'), p = b.pack.places;
+  assert.deepEqual(unit(b, 'h').pos[0], p['La Bollène']);
+  assert.deepEqual(unit(b, 'd').pos[1], p.Flaut);
+  assert.deepEqual(unit(b, 'b').pos[3], p['Saint-Julien']);
+  assert.equal(unit(b, 'e').pos[3], null);
+  assert(unit(b, 'e').pos[4][0] > unit(b, 'b').pos[4][0]);
+  assert.deepEqual(unit(b, 's').pos[5], p['Roquebillière']);
+  assert.deepEqual(unit(b, 'b').pos[6], p['Belvédère']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -555,6 +583,7 @@ const crossings = new Map([
   ['sospel-1793', ['La Commenda', 'Castillon ravine']],
   ['utelle-feb', ['Les Moulins', 'Cros ford']],
   ['vesubie', ['Figaret crossing']],
+  ['belvedere', ['Lantosque crossing', 'Planchette', 'Lower return', 'Saint-Julien crossing', 'Village crossing', 'Graus crossing']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
