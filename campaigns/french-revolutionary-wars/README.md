@@ -58,6 +58,8 @@ Open the [Dunkirk siege](battles/1793/dunkirk-1793.json) and [Hondschoote](battl
 
 The [second siege of Mainz](battles/1793/mainz-1793.json) reversed the outcome of 1792. Its terms released the garrison for service in western France. In the east a French defeat at [Pirmasens](battles/1793/pirmasens.json) was followed by the loss of the [Lines of Wissembourg](battles/1793/wissembourg-1793.json). The road into Alsace lay open and Landau was isolated.
 
+At Pirmasens compare the three Brunswick battalions with the two Guard battalions that followed them. Pages 62–63 of the [Prussian account](https://archive.org/details/10525877bsb/page/n67/mode/2up) give the brigade structure. Pages 89–92 describe the movements by reference to a numbered plan. The separate plan is missing from this copy. At Wissembourg, the sector figures include the garrison and forward posts. The French return of 12 October and the roster of 30 October show how much the command structure could change within weeks.
+
 Hoche first tried to get through the Prussians at [Kaiserslautern](battles/1793/kaiserslautern.json). After three days of fighting he shifted the effort across the Vosges. Follow the new approach at [Frœschwiller](battles/1793/froeschwiller.json) and then the junction of the French armies at the [Geisberg](battles/1793/geisberg.json). The allies retired beyond the Lauter and the siege of Landau ended.
 
 ## The Vendée and the march north of the Loire

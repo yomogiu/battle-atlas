@@ -11,7 +11,7 @@
     "The French now defended the city they had taken the previous October. The bridge of boats joined two different fronts. On the right bank the garrison of Kastel contested the roads to Mosbach and Kostheim. On the left bank the French twice visited Marienborn, first during a night sortie and later to negotiate terms.",
     "When the outposts had fallen and no relief army appeared, the council of war agreed to surrender. The terms barred the troops from fighting the Coalition for a year. Many of the men who left on 24 and 25 July went on to fight in the Vendée as the Army of Mainz."
   ],
-  "review": "The map opens with the documented sortie before the conventional 14 April start. The estimates compare the garrison at the opening with the forces on both banks. They exclude the armies farther afield. The surviving strength at surrender was lower. Roster entries on the last two columns are selections from the march list.",
+  "review": "The estimates compare the opening garrison and the two banks of the investment. The study opens on 10 April, before the conventional start on 14 April. The July rolls include hospital patients, some of whom stayed behind.",
   "accuracy": "The Rhine, bridge and old town retain their positions from the 1792 study. The new view extends to the lower Main and the northeastern posts. The April and May columns are detachments of the same garrison. Repeated fighting in the islands and at Kostheim is condensed. After the capitulation the detachments regroup into two march columns. The exits indicate the direction toward the Palatinate.",
   "sources": [
     [
@@ -53,6 +53,26 @@
       "Wikipedia · Siege of Mainz (1793)",
       "https://en.wikipedia.org/wiki/Siege_of_Mainz_(1793)",
       "The end of the Republic of Mainz and the use of the returning troops in the Vendée."
+    ],
+    [
+      "R. W. Phipps · The Armies of the First French Republic, vol. 2",
+      "https://archive.org/details/armiesoffirstfre0000phip",
+      "Custine’s withdrawal and the division of command at Mainz and Kastel. Phipps calls the commanders Doyré and Meunier."
+    ],
+    [
+      "Arthur Chuquet · Mayence, printed march list",
+      "https://archive.org/details/mayence01chuqgoog/page/n280/mode/2up",
+      "Pp. 270–71, note 3. Both march lists, the figures including patients and the last three grenadier regiments. Compare the hospital prisoners discussed later in the chapter."
+    ],
+    [
+      "George F. Nafziger · 793ECA · French garrison of Mainz, May 1793",
+      "https://web.archive.org/web/20161223082505id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECA.pdf",
+      "P. 1. Garrison total, regiments and detachments in May. The table cites Chuquet, so agreements with his book have one underlying source."
+    ],
+    [
+      "George F. Nafziger · 793ECB · Allied contingent, Mainz, May-July 1793",
+      "https://web.archive.org/web/20161224023538id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECB.pdf",
+      "P. 1, contingents for May to July. The table places Schönfeld on the left bank and lists Crousatz in the Prussian contingent."
     ]
   ],
   "view": [
@@ -572,7 +592,7 @@
             "icon": "guard",
             "columns": 4,
             "rows": 2,
-            "commandNote": "Aubert du Bayet succeeded Meusnier in June."
+            "commandNote": "Meusnier held the bridgehead in April and May. Aubert du Bayet succeeded him in June. The May table appears to anticipate the change."
           },
           {
             "id": "post",
@@ -745,8 +765,13 @@
               {
                 "name": "3rd Nièvre, 2nd Seine-et-Oise, 3rd and 8th Vosges",
                 "role": "Volunteer battalions"
+              },
+              {
+                "name": "1st National Fédérés and 1st Friends of the Republic",
+                "role": "Volunteer battalions"
               }
-            ]
+            ],
+            "strengthNote": "7,981 on the July roll including hospital cases"
           },
           {
             "id": "second",
@@ -756,7 +781,7 @@
             "commanders": [
               "Schaal"
             ],
-            "note": "Schaal led the second departure. The two march lists describe men already included in the opening army.",
+            "note": "Schaal led the second departure. The two lists give 18,675 in all. Over a thousand patients, orderlies and medical personnel were left in Mainz as prisoners.",
             "icon": "guard",
             "columns": 4,
             "rows": 3,
@@ -780,8 +805,33 @@
               {
                 "name": "2nd Ain, 2nd, 3rd, 5th and 9th Jura",
                 "role": "Volunteer battalions"
+              },
+              {
+                "name": "Bas-Rhin",
+                "role": "1st, 5th and 6th Battalions, one company of the 3rd"
+              },
+              {
+                "name": "Haut-Rhin",
+                "role": "1st and 4th Battalions"
+              },
+              {
+                "name": "Haute-Saône",
+                "role": "2nd, 9th, 10th, 11th and 12th Battalions"
+              },
+              {
+                "name": "Vosges",
+                "role": "7th and 13th Battalions"
+              },
+              {
+                "name": "3rd, 27th and 46th Line",
+                "role": "Two grenadier companies each in the printed march list"
+              },
+              {
+                "name": "5th and 2nd Artillery and Paris company",
+                "role": "Regimental contingent, mobile company and local volunteers"
               }
-            ]
+            ],
+            "strengthNote": "10,694 on the July roll including hospital cases"
           }
         ]
       },
@@ -915,11 +965,846 @@
             "location": "Near Kostheim",
             "icon": "prussian",
             "columns": 3,
-            "rows": 1
+            "rows": 1,
+            "roster": [
+              {
+                "name": "Crousatz Infantry",
+                "role": "Three companies in the April action"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          11,
+          12
+        ]
+      },
+      "summary": "The May list puts Aubert du Bayet at Kastel before the June succession. The Allied list puts Schönfeld on the left bank. The study follows Chuquet’s dated changes and his named camp locations on each bank. His July roll lists the 46th among the grenadiers, while the May list gives the 45th.",
+      "sources": [
+        1,
+        4,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Mainz and Kastel garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 23000,
+            "rating": "documented",
+            "sources": [
+              1,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Ignace d’Oyré",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Prussian-led siege army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 36000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Adolf von Kalkreuth",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Schönfeld",
+              "rating": "disputed",
+              "sources": [
+                1,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "town": {
+          "name": "Mainz garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Ignace d’Oyré",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Regular infantry",
+              "role": "Six line battalions and four grenadier regiments in the opening return",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Volunteers",
+              "role": "Twenty-nine battalions",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "14th Cavalry and 7th Chasseurs à cheval",
+              "role": "With further mounted detachments",
+              "rating": "documented",
+              "sources": [
+                1,
+                11
+              ]
+            }
+          ]
+        },
+        "kas": {
+          "name": "Kastel bridgehead",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Meusnier",
+              "rating": "disputed",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Aubert du Bayet",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "post": {
+          "name": "Weisenau post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lefaivre",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "sch": {
+          "name": "Mosbach column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Schaal",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Vidalot-Dusirat",
+              "role": "Five grenadier companies in front",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "dub": {
+          "name": "Biebrich column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Aubert du Bayet",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "k": {
+          "name": "Kostheim party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Michel Beaupuy",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "mar": {
+          "name": "Marigny’s main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marigny",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Infantry and mounted chasseurs",
+              "role": "1,100 foot and 100 riders",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Grenadier reserve",
+              "role": "300 men under Albert",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "south": {
+          "name": "Support toward Weisenau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Schaal",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "plateau": {
+          "name": "Bretzenheim support",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 1800,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Aubert du Bayet",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "first": {
+          "name": "First marching column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Aubert du Bayet",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Légion des Francs",
+              "role": "Two mounted and five foot companies",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "2nd, 8th and 10th Chasseurs à cheval",
+              "role": "Detachments",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "32nd and 82nd Infantry",
+              "role": "Line regiments",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "16th Chasseurs and 1st Republican Chasseurs",
+              "role": "Light infantry",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "4th and 6th Calvados, 5th Eure and 10th Meurthe",
+              "role": "Volunteer battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "3rd Nièvre, 2nd Seine-et-Oise, 3rd and 8th Vosges",
+              "role": "Volunteer battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "1st National Fédérés and 1st Friends of the Republic",
+              "role": "Volunteer battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        "second": {
+          "name": "Second marching column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Schaal",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "14th Cavalry and 7th Chasseurs à cheval",
+              "role": "Mounted troops",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "57th and 62nd Infantry",
+              "role": "Regular infantry",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Ardèche and Rhône-et-Loire",
+              "role": "Grenadier battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Saône-et-Loire",
+              "role": "Chasseurs",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "2nd Ain, 2nd, 3rd, 5th and 9th Jura",
+              "role": "Volunteer battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Bas-Rhin",
+              "role": "1st, 5th and 6th Battalions, one company of the 3rd",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Haut-Rhin",
+              "role": "1st and 4th Battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Haute-Saône",
+              "role": "2nd, 9th, 10th, 11th and 12th Battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Vosges",
+              "role": "7th and 13th Battalions",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "3rd, 27th and 46th Line",
+              "role": "Two grenadier companies each in the printed march list",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            },
+            {
+              "name": "5th and 2nd Artillery and Paris company",
+              "role": "Regimental contingent, mobile company and local volunteers",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        "hq": {
+          "name": "Left-bank investment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 24000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Adolf von Kalkreuth",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Prussia and Hesse-Darmstadt",
+              "role": "Marienborn to Finthen",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Electoral Palatinate",
+              "role": "Bodenheim and Mombach",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Austrians",
+              "role": "Laubenheim and Hechtsheim",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "wes": {
+          "name": "Palatine northern post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "heist": {
+          "name": "Austrian sector",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count Heister",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "rh": {
+          "name": "Right-bank investment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 12000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Schönfeld",
+              "rating": "disputed",
+              "sources": [
+                1,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Hesse-Kassel",
+              "role": "Erbenheim to the Salzbach",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Saxon contingent",
+              "role": "Hasenbach",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Prussian chasseurs",
+              "role": "Biebrich",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Hesse-Darmstadt horse",
+              "role": "Mosbach",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "kost": {
+          "name": "Kostheim outpost",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Crousatz Infantry",
+              "role": "Three companies in the April action",
+              "rating": "documented",
+              "sources": [
+                2,
+                12
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

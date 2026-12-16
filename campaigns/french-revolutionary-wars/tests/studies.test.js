@@ -961,6 +961,18 @@ test('the two Ferrands and the transfer from Balland remain distinct', () => {
   assert.equal(unit(b, 'jou').people, undefined);
 });
 
+test('At Pirmasens the Guards follow Brunswick and the pursuit separates at the hollow', () => {
+  const b = studies.get('pirmasens');
+  assert.equal(unit(b, 'fe').pos[3], null);
+  assert.deepEqual(unit(b, 'kal').pos[4], b.pack.places['Kleiner Hebel']);
+  assert(unit(b, 'guard').pos[4][1] < unit(b, 'kal').pos[4][1]);
+  assert(distance(unit(b, 'fe').pos[4], b.pack.places.Fehrbach) < 5);
+  assert(distance(unit(b, 'cu').pos[4], b.pack.places['Blümel valley']) < 4);
+  assert(distance(unit(b, 'cu').pos[5], b.pack.places.Gersbach) < 7);
+  const z = unit(b, 'bad').pos[5][1];
+  assert(b.pack.places.Gersbach[1] < z && z < b.pack.places.Winzeln[1]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
