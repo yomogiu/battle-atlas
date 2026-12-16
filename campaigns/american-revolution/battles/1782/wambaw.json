@@ -11,7 +11,7 @@
     "Francis Marion left his brigade to take a seat in the South Carolina legislature. Peter Horry, commanding in his place, fell ill. Hezekiah Maham’s dispute with Horry kept another body of horse apart. Benjamin Thompson’s column from Charleston met the divided brigade on two successive days.",
     "On the first day Thompson met the troops left by Horry. On the second, Marion himself was back in the field with Maham’s horse. He could not reverse the result."
   ],
-  "review": "Resolve William Benison in the battle article against Major Benson in James and Simms. Verify McDonald’s and Screven’s commands, the strength of the six-month men, which parts of Thompson’s wider command marched, and casualties on each date. James says the first loss of men was uncertain. Check the spelling and exact site of Tidyman’s or Tiddiman’s plantation.",
+  "review": "Marion’s order to Horry on 10 February named Maham as intended substitute. McDonald took over in practice. McCrady and Heitman call the major Benison, James and Johnson use Benson. Heitman’s day conflicts with the February reports. The 2 March Charleston report assigns the British infantry detachment to the 30th. The battle article lists the 13th.",
   "accuracy": "Two actions share a field. The approach from Mepkin is shortened. Black Dragoons are shown with the mounted column. Their exact position, like the individual infantry detachments, is unknown. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,31 @@
       "Journal of the American Revolution · Such As Are Absolutely Free: Benjamin Thompson's Black Dragoons",
       "https://allthingsliberty.com/2021/02/such-as-are-absolutely-free-benjamin-thompsons-black-dragoons/",
       "January correspondence, Black Pioneer Troop pay abstract and Royal Gazette extracts. Captain March, cavalry organization, 24 February at Wambaw and 25 February at Tidyman’s."
+    ],
+    [
+      "R. W. Gibbes, ed. · Documentary History of the American Revolution, vol. 3",
+      "https://archive.org/details/documentaryhisto03gibb",
+      "Marion to Horry, 10 February, and no. 271, 2 March, pp. 260–261. The intended transfer, the 25th, Smith and Smizer. See earlier references to Major Benson."
+    ],
+    [
+      "George E. Ellis · Memoir of Sir Benjamin Thompson, Count Rumford (1871)",
+      "https://archive.org/details/memoirofsirbenja00elliuoft",
+      "Page 128. Charleston report of 2 March reprinted by Rivington, dated accounts of both days, Thompson, Cunningham and Young, Doyle, jägers, Volunteers of Ireland and 30th Regiment."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1780–1783",
+      "https://archive.org/details/historyofsouthca00mccr_0",
+      "Pages 602–605. Benison, James, Screven, Bennett, the position at Drake’s, Smith and the two days. Draws on James and the same Charleston report. The note questions Doyle’s identification."
+    ],
+    [
+      "William Johnson · Sketches of the Life and Correspondence of Nathanael Greene, vol. II",
+      "https://archive.org/details/SketchesOfTheLifeAndCorrespondenceOfNathanaelGreeneVol.ii",
+      "Pages 307–308. Horry’s illness, McDonald, Coffin, James, Benson and Smith. The timing of losses differs from Marion’s account."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "William Benison, major of Marion’s brigade. The entry names Wambaw but gives 14 February, conflicting with the dated reports."
     ]
   ],
   "view": [
@@ -257,17 +282,20 @@
           },
           {
             "id": "ben",
-            "name": "Benson · Horry’s horse",
-            "short": "Benson",
+            "name": "Benison · Horry’s horse",
+            "short": "Benison",
             "kind": "Major",
-            "note": "The newly raised regiment was still incomplete. James places it with Major Benson at Durant’s plantation. Wikipedia names William Benison as the officer killed. Their identities should be checked before combining personal records.",
+            "note": "Benson in James, Simms, Johnson and earlier brigade correspondence. McCrady names Benison with Horry’s regiment. Heitman gives William Benison but dates the death at Wambaw to the 14th. Other evidence favors the 24th.",
             "at": [
               0,
               -20
             ],
             "rows": 2,
             "columns": 2,
-            "location": "Durant’s plantation"
+            "location": "Durant’s plantation",
+            "commanders": [
+              "William Benison"
+            ]
           },
           {
             "id": "jam",
@@ -281,7 +309,10 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "West of Wambaw camp"
+            "location": "West of Wambaw camp",
+            "commanders": [
+              "Maj. James"
+            ]
           },
           {
             "id": "scr",
@@ -295,17 +326,23 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "East of Wambaw camp"
+            "location": "East of Wambaw camp",
+            "commanders": [
+              "Col. Screven"
+            ]
           },
           {
             "id": "sco",
             "name": "Bennett · Scouts",
             "short": "Bennett",
             "kind": "Captain",
-            "note": "Bennett came from St. Thomas’s. He reported first at Durant’s and then at Horry’s headquarters. His distance from the two groups is compressed.",
+            "note": "James and Simms put Captain Bennett first at Durant’s with the warning and then at headquarters. His distance from the two groups is compressed.",
             "rows": 2,
             "columns": 2,
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Capt. Bennett"
+            ]
           },
           {
             "id": "mar",
@@ -328,7 +365,7 @@
             "commanders": [
               "John Carraway Smith"
             ],
-            "note": "John Carraway Smith commanded this body on the second day. James names Lieutenant Smizer among the dead. Simms preserves a dispute over the order Smith received.",
+            "note": "Marion’s 2 March letter blames a failure of communication by Captain Smith and names Lieutenant Smizer. James counts four killed. Simms quotes a later defense of Smith.",
             "rows": 2,
             "columns": 2,
             "roster": [
@@ -367,7 +404,7 @@
             "commanders": [
               "Benjamin Thompson"
             ],
-            "note": "Benjamin Thompson, later Count Rumford, brought together several mounted units at Charleston. Simms describes two hundred horse in the expedition. The Charleston command list was larger than the parties identified in the fighting.",
+            "note": "The Journal lists the cavalry available near Charleston. The Charleston report of 2 March specifically identifies Cunningham’s and Young’s troops in the expedition. It does not enumerate all of Thompson’s regular cavalry.",
             "at": [
               -49,
               25
@@ -398,7 +435,11 @@
               },
               {
                 "name": "Mounted militia",
-                "role": "Two troops in the wider command"
+                "role": "Cunningham’s and Young’s troops in the Charleston report"
+              },
+              {
+                "name": "Maj. Doyle",
+                "role": "Mounted militia in the Charleston report · identity uncertain"
               }
             ]
           },
@@ -446,7 +487,7 @@
             "name": "Infantry · Supporting column",
             "short": "Infantry",
             "kind": "British and provincial",
-            "note": "Simms gives five hundred infantry in Thompson’s expedition. Wikipedia identifies two contributing regiments. These are elements of the named units and their respective strengths are unknown.",
+            "note": "The Charleston account names the 30th, Volunteers of Ireland and jägers. McCrady draws on the same report. Simms gives 500 infantry overall. The mounted men went ahead on both days.",
             "at": [
               -57,
               32
@@ -463,26 +504,659 @@
                 ]
               },
               {
-                "name": "13th Foot",
-                "role": "British detachment",
+                "name": "30th Foot",
+                "role": "Detachment in the Charleston report · 13th in the online list",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "South of Edge of the wood"
+            "location": "South of Edge of the wood",
+            "roster": [
+              {
+                "name": "Jägers",
+                "role": "Additional contingent named in the Charleston report"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "No Wambaw order was located in Nafziger. Marion’s February instructions and March letter help separate the two days. The major called Benson by James appears as Benison in McCrady and Heitman. Heitman gives the 14th, but contemporary reports support 24–25 February. The Charleston report reprinted by Ellis and used by McCrady specifies the 30th Foot. The online list gives the 13th. Thompson’s wider Charleston command cannot be treated as a field return.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "South Carolina brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Archibald McDonald",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Francis Marion",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "name": "Crown expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Thompson",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 700,
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        }
+      ],
+      "units": {
+        "mcd": {
+          "name": "McDonald · Brigade headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Archibald McDonald",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "ben": {
+          "name": "Benison · Horry’s horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Benison",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "jam": {
+          "name": "James · McDonald’s regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maj. James",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "scr": {
+          "name": "Screven · Six-month men",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Col. Screven",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "sco": {
+          "name": "Bennett · Scouts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Capt. Bennett",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "mar": {
+          "name": "Marion · Returning force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Marion",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "smi": {
+          "name": "Smith · Maham’s cavalry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Carraway Smith",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Hezekiah Maham",
+              "role": "Colonel, absent",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                7
+              ]
+            },
+            {
+              "name": "John Carraway Smith",
+              "role": "Captain commanding on the 25th",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Lieutenant Smizer",
+              "role": "Reported killed by James",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "tho": {
+          "name": "Thompson · Expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Thompson",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "South Carolina Royalists",
+              "role": "Charleston cavalry command",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "New York Volunteers",
+              "role": "Troop in Charleston command",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "British Legion",
+              "role": "Charleston command",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Queen’s Rangers",
+              "role": "Charleston command",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "North Carolinians",
+              "role": "Charleston command, unit uncertain",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Mounted militia",
+              "role": "Cunningham’s and Young’s troops in the Charleston report",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Maj. Doyle",
+              "role": "Mounted militia in the Charleston report · identity uncertain",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "cof": {
+          "name": "Coffin · Cavalry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Coffin",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "bla": {
+          "name": "Black Dragoons · Captain March",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "March",
+              "role": "Captain, Black Pioneer Troop",
+              "rating": "limited",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "inf": {
+          "name": "Infantry · Supporting column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Volunteers of Ireland",
+              "role": "Provincial detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "30th Foot",
+              "role": "Detachment in the Charleston report · 13th in the online list",
+              "rating": "disputed",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jägers",
+              "role": "Additional contingent named in the Charleston report",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
-      "time": "23 Feb",
+      "time": "23–24 Feb",
       "title": "Separated commands",
       "focus": "Wambaw camp",
-      "caption": "Thompson moves out from Charleston. Horry has men at Wambaw and a separate camp at Durant’s. When Horry leaves sick, the brigade loses another senior officer. Maham’s troops are still away.",
+      "caption": "Horry has patrols out on the 23rd. He leaves McDonald in command on the 24th. That morning Thompson’s expedition moves inland from Daniel Island. Maham’s troops are still away.",
       "why": "The five hundred and seven hundred used here are estimates for the opposing commands on the first day. The Journal specifically notes that Thompson’s horse outpaced the infantry. Fewer men may have met in the opening encounter.",
       "watch": {
         "tho": "From Charleston",
@@ -518,8 +1192,8 @@
       "time": "24 Feb",
       "title": "Bennett reaches the two camps",
       "focus": "Durant’s plantation",
-      "caption": "Captain Bennett brings news to Benson and continues to McDonald’s headquarters. Shortly afterward Coffin’s cavalry reaches Durant’s. The regiment scatters and its major is killed.",
-      "why": "James and Simms name Benson. The battle article calls the man Benison. Accounts of the number killed are less certain than the identification of the two camps and the early loss of an officer.",
+      "caption": "Captain Bennett brings news to Benison and continues to McDonald’s headquarters. Shortly afterward Coffin’s cavalry reaches Durant’s. The regiment scatters and its major is killed.",
+      "why": "James and Simms use Benson. Heitman calls the major William Benison and McCrady places Benison with Horry’s regiment. The accounts describe one command at Durant’s.",
       "watch": {
         "sco": "Reports to both posts",
         "cof": "Reaches Durant’s",

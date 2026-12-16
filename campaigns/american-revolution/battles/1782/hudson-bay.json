@@ -11,7 +11,7 @@
     "After the French defeat at the Saintes, three ships left the Caribbean under sealed orders. They sailed past the usual ports of call for a French squadron in North America and entered Hudson Strait. Their destination was the west coast of Hudson Bay.",
     "Dene and Cree families supplied the Hudson’s Bay Company with food, clothing and transport. Inuit, Dene and Cree traders brought goods to the Churchill River. The loss of two trading posts would reach people far beyond the men listed on the company payroll."
   ],
-  "review": "Willson puts York’s surrender on the morning after 22 August. The expedition account gives 24 August. Check both against the ships’ journals. Willson and Laut describe 400 at Churchill. The article names 250 infantry and 40 artillerymen embarked, with sailors available too. The first frigate is called Astrée in the article and Astarte in Willson. Verify the French regiments, the frigate captains and the two escaped merchantmen.",
+  "review": "Lapérouse’s report places the arrival before York on the morning of 24 August. Willson’s account implies the 23rd. The report, Chevalier and Troude confirm Astrée and the two frigate commanders. Susane gives 250 infantry and 40 artillerymen embarked. Troude rounds the force to 300 and distinguishes the 250 near York. Estimates of 400 at Churchill may include sailors.",
   "accuracy": "The chart enlarges the river mouths. It omits most of the coastline between them and the Atlantic legs. The first landing marker represents the troops later under Rostaing at York. Frigate assignments during the chases are illustrative. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -43,6 +43,31 @@
       "Parks Canada · York Factory, human history",
       "https://parks.canada.ca/lhn-nhs/mb/yorkfactory/culture/histoire-history",
       "The setting of the post between two rivers and Indigenous trade before and during the company’s presence."
+    ],
+    [
+      "George F. Nafziger · 782NDAB · Battle of The Saints, 9th - 12th April 1782",
+      "https://web.archive.org/web/20170131173740id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/782NDAB.pdf",
+      "French list for April. Sceptre, Astrée and Engageante before the expedition. The separate British Sceptre in the East Indies was a different ship."
+    ],
+    [
+      "The Remembrancer, or Impartial Repository of Public Events, vol. XIV (1782)",
+      "https://archive.org/details/TheRemembrancerOrImpartialRepositoryOfPublicEventsvol.14",
+      "Pages 361–364. Lapérouse to Castries on 6 September, from the Gazette de France. Officers, 250 infantry, the two regiments, Rostaing, de Langle, and news received on 26 August of the arrival on the 24th. Several numerals are unclear in the scan."
+    ],
+    [
+      "Louis Susane · Histoire de l’ancienne infanterie française, tome III",
+      "https://archive.org/details/histoiredelanci02susagoog",
+      "Armagnac, pp. 86–87. Three ships, 250 infantry from two regiments, 40 artillerymen of Metz, Major de Rostaing and the landing for York."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Pages 219–221, three ships and officers. About 300 soldiers embarked and 250 on the march to York."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "Page 325, the three ships and their commanders in Vaudreuil’s detachment."
     ]
   ],
   "view": [
@@ -226,7 +251,10 @@
               -27
             ],
             "icon": "ship",
-            "location": "North of Passage north"
+            "location": "North of Passage north",
+            "commanders": [
+              "Lapérouse"
+            ]
           },
           {
             "id": "as",
@@ -236,7 +264,7 @@
             "commanders": [
               "Fleuriot de Langle"
             ],
-            "note": "Paul Antoine Fleuriot de Langle later went ashore for the march to York. This track represents one of the two frigates in pursuit. Which frigate pursued each ship needs checking.",
+            "note": "Lapérouse names de Langle in Astrée. Willson calls her Astarte. De Langle joined the shore party before York. The assignment of individual frigates to the two chases is uncertain.",
             "at": [
               49,
               -21
@@ -276,7 +304,7 @@
             "commanders": [
               "Rostaing"
             ],
-            "note": "Major Rostaing commanded the troops. The article lists 250 men from two infantry regiments and 40 artillerymen for the voyage. It gives no division of the infantry between regiments. Sailors helped ashore.",
+            "note": "Major de Rostaing of Armagnac led the detachment. Susane names Armagnac and Auxerrois together and specifies 40 men of Metz. Troude gives 250 at York. No split between the infantry regiments is documented here.",
             "rows": 1,
             "columns": 1,
             "children": [
@@ -339,13 +367,16 @@
             "name": "Sea Horse · Bound for Churchill",
             "short": "Sea Horse",
             "kind": "Company merchantman",
-            "note": "The expedition account credits William Cristopher with evading a French frigate on the way to Prince of Wales Fort. The name also appears as Christopher. The precise place of this encounter is uncertain.",
+            "note": "Willson gives Captain Christopher. The expedition account spells his name Cristopher and identifies the ship as Sea Horse. Neither identifies which frigate pursued him here.",
             "at": [
               9,
               -35
             ],
             "icon": "ship",
-            "location": "Northwest of Hudson Bay"
+            "location": "Northwest of Hudson Bay",
+            "commanders": [
+              "William Christopher"
+            ]
           },
           {
             "id": "sev",
@@ -388,6 +419,9 @@
                 "name": "John Townsend",
                 "role": "Dissented from Hearne’s decision in a letter quoted by Willson"
               }
+            ],
+            "commanders": [
+              "Samuel Hearne"
             ]
           },
           {
@@ -450,11 +484,639 @@
               32
             ],
             "icon": "ship",
-            "location": "Hayes River"
+            "location": "Hayes River",
+            "commanders": [
+              "Jonathan Fowler"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "No dedicated Nafziger order for Hudson Bay. Three ships appear in the Saintes list before their transfer. Lapérouse’s report and the French naval histories confirm the frigate names and commands. Susane specifies both infantry regiments and the Metz detachment. Figures for men embarked, the march on York and the landing at Churchill describe different groups. The company accounts cannot establish that everyone at either post served as a combatant.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "French squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Comte de Lapérouse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hudson’s Bay Company",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hearne",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Humphrey Marten",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "sc": {
+          "name": "Sceptre · Lapérouse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lapérouse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "as": {
+          "name": "Astrée · Fleuriot de Langle",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Fleuriot de Langle",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "en": {
+          "name": "Engageante · La Jaille",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Jaille",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "bo": {
+          "name": "Boats · Landing parties",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10
+            ]
+          }
+        },
+        "ros": {
+          "name": "Rostaing · Landing force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rostaing",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Armagnac",
+              "role": "Infantry detachment",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Auxerrois",
+              "role": "Infantry detachment",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Metz",
+              "role": "Artillery detachment",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Rostaing",
+              "role": "Commands troops at York",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Paul Antoine Fleuriot de Langle",
+              "role": "Joins landing from Astrée",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8
+              ]
+            },
+            {
+              "name": "250 infantry",
+              "role": "Armagnac and Auxerrois together, embarked",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "40 artillerymen",
+              "role": "Metz, embarked",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9
+              ]
+            }
+          ]
+        },
+        "sea": {
+          "name": "Sea Horse · Bound for Churchill",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Christopher",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "sev": {
+          "name": "Severn · Churchill River",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "hea": {
+          "name": "Hearne · Prince of Wales Fort",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Hearne",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 39,
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Samuel Hearne",
+              "role": "Governor at Churchill",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Edward Umfreville",
+              "role": "Company employee, captured",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "John Townsend",
+              "role": "Dissented from Hearne’s decision in a letter quoted by Willson",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "yor": {
+          "name": "Marten · York Factory",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Humphrey Marten",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 60,
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "res": {
+          "name": "York · Indigenous residents",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 12,
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "sco": {
+          "name": "Scouts · From York",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 2,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "kin": {
+          "name": "King George · Fowler",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jonathan Fowler",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -747,11 +1409,11 @@
       "mist": 0.2
     },
     {
-      "time": "23–24 Aug",
+      "time": "24 Aug",
       "title": "Marten yields York",
       "focus": "York Factory",
       "caption": "The French reach the post from the west. Marten capitulates. The French take prisoners and burn the post. Rostaing leaves provisions for returning traders.",
-      "why": "Willson’s dates imply the 23rd. The expedition article gives the 24th. Both place sixty British and twelve Indigenous people at the post. Those numbers describe people present, with no company muster by unit.",
+      "why": "Lapérouse reports the 24th. Willson’s dates imply the 23rd. Sixty British and twelve Indigenous people were reported at the post. Those numbers describe people present, with no company muster by unit.",
       "watch": {
         "yor": "Gives up the post",
         "ros": "Arrives from the west"

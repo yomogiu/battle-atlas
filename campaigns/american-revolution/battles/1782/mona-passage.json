@@ -11,7 +11,7 @@
     "The main French survivors from the Saintes were making for Cap Français when Sir Samuel Hood took ten ships of the line west in pursuit. Two smaller French groups had already left the fleet before the battle of April 12.",
     "This is a lesson in counting losses across a campaign. Caton and Jason appear in the earlier story, but neither was among the five French ships captured in the main action."
   ],
-  "review": "Mahan and Wikipedia count two ships of the line and two smaller vessels as prizes. Hannay counts three prizes in all. The battle article describes a brief encounter with Astrée and credits Valiant with both larger ships. Check the separate captures, the earlier collision involving Jason and the composition of the light escort. The chart combines sightings over a wide area.",
+  "review": "Hood’s report to Rodney gives four prizes. Hannay counts three. Hood credits Champion with Cérès and sends Warrior and Prince William after the fifth ship. Troude identifies the escapee as Astrée. The chart compresses the chase. For the ten ships of the line, compare Schomberg’s list with Hood’s letter and the previous week’s returns.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -38,6 +38,51 @@
       "David Hannay · A Short History of the Royal Navy, II",
       "https://www.gutenberg.org/ebooks/58814",
       "Conclusion of the battle of the Saintes. Hannay gives Hood permission to follow on 18 April and reports only three prizes the following day."
+    ],
+    [
+      "George F. Nafziger · 782NGAB · Royal Navy Fleet leaving Jamaica, 21 July 1782, arriving New York, 5 September 1782",
+      "https://web.archive.org/web/20170211214509id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/782NGAB.pdf",
+      "July under Pigot. Check continuity of British ship names only."
+    ],
+    [
+      "Navy Records Society · Letters Written by Sir Samuel Hood in 1781–2–3, ed. David Hannay",
+      "https://archive.org/details/letterswrittenby00hooduoft",
+      "Hood to Rodney, 22 April, pp. 133–134. Alecto’s signal, the chase, the three British ships credited with four prizes and pursuit of the fifth vessel."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. IV",
+      "https://archive.org/details/navalchronologyo04schoiala",
+      "List of Hood’s detachment of 17 April. Ten ships of the line and two smaller vessels, British officers, five French vessels and the two French line captains."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Mona passage after the Saintes. Names all five captains including Villages and Lapérouse, identifies the escapee, and dates the reunion with Triomphant."
+    ],
+    [
+      "François Joseph Paul de Grasse · Mémoire sur le combat naval du 12 avril 1782",
+      "https://archive.org/details/cihm_20630",
+      "De Grasse’s division list before the Saintes, including Villages and Framond. Evidence of previous command only."
+    ],
+    [
+      "W. Laird Clowes et al. · The Royal Navy, A History, vol. III",
+      "https://archive.org/details/royalnavyhistory03clowuoft",
+      "Page 520 and following. Earlier list checked against Steel and dispatches for the British command assignments. Mahan’s account overlaps the separate books."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "French account of the detachment, escape and losses, and text of the later court findings."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "July order under Pigot, where Yarmouth is assigned to Francis Parry. Do not carry the first name back to April."
+    ],
+    [
+      "George F. Nafziger · 782NDAB · Battle of The Saints, 9th - 12th April 1782",
+      "https://web.archive.org/web/20170131173740id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/782NDAB.pdf",
+      "British van in the preceding action, including the two escorts. French list includes Caton, Jason, Astrée and Cérès."
     ]
   ],
   "view": [
@@ -157,7 +202,7 @@
             "name": "Following ships · Other members of the ten",
             "short": "Following ships",
             "kind": "British ships of the line",
-            "note": "Ships that had fought at the Saintes now sailed west with Hood. The division is grouped without assigning a place in the chase.",
+            "note": "Hood says Warrior followed the fifth French ship and Prince William joined the pursuit. Parrey also appears as Parry. The place of each individual ship is schematic.",
             "at": [
               0,
               38
@@ -207,7 +252,7 @@
             "commanders": [
               "Samuel Goodall"
             ],
-            "note": "The battle account credits Goodall with taking both of the larger French vessels.",
+            "note": "Hood credits Goodall with both French ships of the line after Monarch and Belliqueux fell behind.",
             "at": [
               14,
               22
@@ -233,20 +278,31 @@
           },
           {
             "id": "cha",
-            "name": "Champion · Thomas West",
+            "name": "Champion · Captain disputed",
             "short": "Champion",
             "kind": "British escort",
-            "commanders": [
-              "Thomas West"
-            ],
-            "note": "The lighter Champion is associated with the unsuccessful attempt to keep Astrée. Alecto was also listed with Hood.",
+            "note": "Hood says Champion took Cérès. Schomberg names Alexander Hood as captain. Clowes gives Thomas West a week earlier. Alecto, which signaled the sighting, also sailed outside the ten.",
             "at": [
               0,
               9
             ],
             "icon": "ship",
             "location": "Mona Passage",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Thomas West",
+                "role": "Captain in the 12 April order and the online list"
+              },
+              {
+                "name": "Alexander Hood",
+                "role": "Captain according to Schomberg"
+              },
+              {
+                "name": "Alecto",
+                "role": "Fisher, with the escort"
+              }
+            ]
           }
         ]
       },
@@ -273,13 +329,13 @@
           },
           {
             "id": "jas",
-            "name": "Jason · De la Marthonie",
+            "name": "Jason · Couëte de Villages",
             "short": "Jason",
             "kind": "French ship of the line",
             "commanders": [
-              "De la Marthonie"
+              "Couëte de Villages"
             ],
-            "note": "Sent away before April 12. In British service Jason became Argonaut.",
+            "note": "The earlier collision put Jason out of the line. De Grasse names Villages, as do Troude and Schomberg. The online list has La Marthonie.",
             "at": [
               4,
               -8
@@ -312,7 +368,7 @@
             "commanders": [
               "De Paroy"
             ],
-            "note": "The smaller craft also appears as Ceres. Her loss is confirmed by Mahan.",
+            "note": "Hood identifies Champion as the ship that took the former British sloop Ceres.",
             "at": [
               14,
               -19
@@ -323,21 +379,650 @@
           },
           {
             "id": "ast",
-            "name": "Astrée · Escaping escort",
+            "name": "Astrée · Lapérouse",
             "short": "Astrée",
             "kind": "French frigate",
-            "note": "Identified with the earlier tow of Zélé. The list distinguishes her escape from the loss of Aimable.",
+            "note": "Troude places Lapérouse in Astrée, the only escapee. His account has her joining Triomphant three days later.",
             "at": [
               0,
               -26
             ],
             "icon": "ship",
             "location": "Northeast of Northern channel",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Lapérouse"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          14
+        ]
+      },
+      "summary": "No separate Nafziger order for the chase was located. The April and July orders give context. Hood’s letter of 22 April credits Valiant with both larger prizes, Magnificent with Aimable and Champion with Cérès. This supports four captures against Hannay’s three. Troude and Schomberg agree on the detached ships. The precise British officer list is less certain, especially on Champion. Alecto and Champion are outside the ten.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "Sir Samuel Hood’s pursuit",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9,
+              11,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9,
+              11,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Hood",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                8,
+                9,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 10,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              11
+            ]
+          }
+        },
+        {
+          "name": "Detached ships from de Grasse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "vessels": {
+            "value": 2,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          }
+        }
+      ],
+      "units": {
+        "hoo": {
+          "name": "Hood · Barfleur group",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Hood",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                7,
+                8,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Barfleur",
+              "role": "John Knight",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Alfred",
+              "role": "Thomas Dumaresq",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Belliqueux",
+              "role": "Andrew Sutherland",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Monarch",
+              "role": "Francis Reynolds",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                11
+              ]
+            }
+          ]
+        },
+        "lin": {
+          "name": "Following ships · Other members of the ten",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "Montagu",
+              "role": "George Bowen",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Prince William",
+              "role": "George Wilkinson",
+              "rating": "disputed",
+              "sources": [
+                2,
+                7,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Warrior",
+              "role": "James Wallace",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Yarmouth",
+              "role": "Anthony Parrey",
+              "rating": "limited",
+              "sources": [
+                2,
+                8,
+                11,
+                13
+              ]
+            }
+          ]
+        },
+        "val": {
+          "name": "Valiant · Samuel Goodall",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Goodall",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                11
+              ]
+            }
+          ]
+        },
+        "mag": {
+          "name": "Magnificent · Robert Linzee",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Linzee",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8,
+                11
+              ]
+            }
+          ]
+        },
+        "cha": {
+          "name": "Champion · Captain disputed",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              14
+            ]
+          },
+          "roster": [
+            {
+              "name": "Thomas West",
+              "role": "Captain in the 12 April order and the online list",
+              "rating": "disputed",
+              "sources": [
+                2,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Alexander Hood",
+              "role": "Captain according to Schomberg",
+              "rating": "disputed",
+              "sources": [
+                2,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Alecto",
+              "role": "Fisher, with the escort",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "cat": {
+          "name": "Caton · Georges-François de Framond",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Georges-François de Framond",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "jas": {
+          "name": "Jason · Couëte de Villages",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Couëte de Villages",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "aim": {
+          "name": "Aimable · De Suzannet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Suzannet",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "cer": {
+          "name": "Cérès · De Paroy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Paroy",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "ast": {
+          "name": "Astrée · Lapérouse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              9,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              9,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lapérouse",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -449,7 +1134,7 @@
       "time": "Later",
       "title": "Four prizes and an escape",
       "focus": "Northern channel",
-      "caption": "Valiant overtakes the two ships of the line. Magnificent captures Aimable and Cérès is taken too. Astrée escapes.",
+      "caption": "Valiant overtakes the two ships of the line. Magnificent captures Aimable and Champion takes Cérès. Astrée escapes.",
       "why": "Four vessels are lost, only two of them ships of the line. A count of all prizes would double the strength lost from the line.",
       "watch": {
         "val": "Takes the larger ships",
