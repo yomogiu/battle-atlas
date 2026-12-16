@@ -38,6 +38,16 @@
       "Pont Vell, Sant Llorenç de la Muga · Viquipèdia",
       "https://ca.wikipedia.org/wiki/Pont_Vell_(Sant_Lloren%C3%A7_de_la_Muga)",
       "Position of the downstream crossing northeast of the village."
+    ],
+    [
+      "Gazeta de Madrid · No. 96 · 2 December 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/096/A01417-01425.pdf",
+      "Pp. 1420–22. Las Amarillas on both days of battle, the loss of the left, La Unión’s death, the detour of the centre and the separate withdrawal of Vives."
+    ],
+    [
+      "George F. Nafziger · 794KDE · Abstract return, French Army of the Eastern Pyrenees, 17 November 1794",
+      "https://web.archive.org/web/20161223084402id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794KDE.pdf",
+      "P. 1. French army on 17 November. Compare pages 185–86 of Fervel II. The abstract places Rougé and Banal above the centre heading, while Fervel puts Rougé and Banel with Pérignon. It lists Cause, Guillet and 1,612 cavalry."
     ]
   ],
   "view": [
@@ -759,7 +769,7 @@
             ],
             "people": 2200,
             "estimate": true,
-            "note": "The brigade from Coustouges and Saint-Laurent-de-Cerdans passed east of Sant Llorenç de la Muga on the way to Terrades.",
+            "note": "Chuquet gives 2,200 for the march from Coustouges and Saint-Laurent-de-Cerdans. The abstract and Fervel’s opening list give Davin 2,509 in the division. The moving party passed east of Sant Llorenç.",
             "at": "Coustouges",
             "icon": "guard",
             "columns": 4,
@@ -793,7 +803,7 @@
             "commanders": [
               "Beaufort"
             ],
-            "note": "One of the three columns on the southern slope. Beaufort came back to aid Guieu. His assignment to the upstream route is tentative.",
+            "note": "One of the three columns on the southern slope. Beaufort came back to help Guieu. The assignment of the upstream crossing to his column is illustrative.",
             "at": [
               27,
               -46
@@ -873,7 +883,17 @@
             "at": "Coll de la Salut",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Noronha and Correia de Sá",
+                "role": "Under Courten on the left wing"
+              },
+              {
+                "name": "Colonel Abarca",
+                "role": "Communication towards Camprodon"
+              }
+            ]
           },
           {
             "id": "he",
@@ -981,7 +1001,439 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The abstract agrees with Fervel on Davin’s 2,509 and Beaufort’s 3,881 at the opening. Chuquet gives 2,200 for Davin on the march and separately names Bon and Guieu. The abstract has no separate lines for these last two commands. Las Amarillas confirms the loss of the western positions.",
+      "sources": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Right of the Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish left and auxiliaries",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Courten",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "da": {
+          "name": "Frontier brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 2200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Davin",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "bo": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis André Bon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "bf": {
+          "name": "Beaufort’s column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Beaufort",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "du": {
+          "name": "Duphot’s column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Léonard Duphot",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "gu": {
+          "name": "Column left at La Fita",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Joseph Guieu",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Detached chasseurs",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "co": {
+          "name": "Left wing on the ridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Courten",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Noronha and Correia de Sá",
+              "role": "Under Courten on the left wing",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Colonel Abarca",
+              "role": "Communication towards Camprodon",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "he": {
+          "name": "Magdalena positions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "fo": {
+          "name": "Outposts toward Darnius",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "pi": {
+          "name": "Bridge guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "fi": {
+          "name": "La Fita garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Legion of Vallespir",
+              "role": "About 300 émigrés included in the garrison",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "lo": {
+          "name": "Miquelets in the village",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 800,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ou": {
+          "name": "Outlying posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Mare de Déu del Fau",
+              "role": "First post",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Carbonils",
+              "role": "Camp",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Sant Jordi",
+              "role": "Chapel position",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

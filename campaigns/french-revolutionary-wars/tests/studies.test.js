@@ -1175,6 +1175,30 @@ test('Hogan arrives first and the two Oporto battalions have separate assignment
   assert.equal(unit(studies.get('mont-roig'), 'gd').pos.findIndex(Boolean), 3);
 });
 
+test('the opening return and the new columns at El Roure have distinct dates', () => {
+  const b = studies.get('black-mountain');
+  const check = b.pack.orderOfBattle.verification;
+  assert.equal(check.nafziger.coverage, 'direct');
+  assert.equal(check.units.du.people.rating, 'disputed');
+  assert.equal(check.units.ba.participation.rating, 'disputed');
+  const troops = studies.get('el-roure').pack.orderOfBattle.sides[0].units;
+  const chabert = troops.filter((u) => ['ch', 've'].includes(u.id));
+  assert.equal(chabert.reduce((n, u) => n + u.people, 0), 1980);
+});
+
+test('Paredes rejoins the four dismounted companies and separates at els Hostalets', () => {
+  const b = studies.get('paredes');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ro').pos[0], p['La Pedrera']);
+  assert.deepEqual(unit(b, 'ro').pos[1], p['Covered way']);
+  assert.equal(unit(b, 'oc').pos.findIndex(Boolean), 6);
+  assert(b.pack.scenes.at(-1).paths.gp.some(([, x, z]) => distance([x, z], p['Els Hostalets']) < 1));
+  assert(unit(b, 'gp').pos.at(-1)[0] < p['Llers'][0]);
+  assert(unit(b, 'ga').pos.at(-1)[1] < p['Els Hostalets'][1]);
+  const roster = b.pack.orderOfBattle.sides[1].units.find((u) => u.id === 'ro').roster;
+  assert.deepEqual(roster.map((row) => row.name), ['Almansa', 'Pavía', 'Villaviciosa', 'Numancia']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

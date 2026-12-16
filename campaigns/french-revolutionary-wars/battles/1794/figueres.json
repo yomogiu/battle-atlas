@@ -11,7 +11,7 @@
     "When the field army broke on 20 November, soldiers of many regiments poured into the castle of Sant Ferran above Figueres. Other men who had come out to rally the fugitives went south with them. The fort had ample stores. The troops now inside scarcely knew one another.",
     "Pérignon expected to turn first toward Roses on the coast. Reports from Figueres changed his mind. While his divisions spread out across the plain the Spanish governor began an exchange of letters."
   ],
-  "review": "Fervel quotes the governor’s letters signed Torres. An English summary names José Andrés López Valdés and dates surrender to 27 November. The map uses the signature in the correspondence and separates the negotiations from the documented French entry on 28 November. The totals follow Fervel for that transfer.",
+  "review": "The governor signed as Torres in the correspondence reproduced by Fervel. Paredes knew him as the colonel of Sagunto. An English summary names José Andrés López Valdés. Fervel places the formal handover at nine on the 28th. Paredes recalls French troops coming in about seven, and the Spanish headquarters report has the garrison coming out at nine. The totals follow Fervel.",
   "accuracy": "The outer perimeter and six projections of the inner wall are enlarged on the hill northwest of the town. The Manol turns north between Figueres and El Far. The Vilatenim passage represents the approaches from the east. The headquarters, envoys and handover point give the direction of communications. Their exact routes and the gate used are uncertain.",
   "sources": [
     [
@@ -38,6 +38,31 @@
       "Wikipedia · Battle of the Black Mountain",
       "https://en.wikipedia.org/wiki/Battle_of_the_Black_Mountain",
       "A different name for the commander and a date of 27 November for the capitulation."
+    ],
+    [
+      "Gazeta de Madrid · No. 97 · 5 December 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/097/A01433-01438.pdf",
+      "Pp. 1434–38. Report of Las Amarillas dated 29 November and sworn testimony of Ginés Paredes of Numancia. March to the fort, the four dismounted companies, guard relief, negotiations, march out and return to Courten."
+    ],
+    [
+      "Gazeta de Madrid · No. 96 · 2 December 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/096/A01417-01425.pdf",
+      "Pp. 1421–22. Las Amarillas on the attempt to collect the army before Figueres, Courten and the withdrawal towards Girona."
+    ],
+    [
+      "George F. Nafziger · 794IDA · Spanish Army, Campaign of Rosellon, 27 September 1794",
+      "https://web.archive.org/web/20161222183148id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794IDA.pdf",
+      "P. 1. The 27 September list includes Almansa, Pavía, Villaviciosa and Numancia. Paredes supplies the companies actually serving together on foot in November."
+    ],
+    [
+      "George F. Nafziger · 794JCY · 1st Spanish Army, 31 October 1794",
+      "https://web.archive.org/web/20161223084346id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794JCY.pdf",
+      "P. 1. The list dated 31 October puts Pavía and Villaviciosa in the 5th Cavalry Brigade, Numancia in the 6th and Infante in the 3rd. It does not list the improvised battalion."
+    ],
+    [
+      "George F. Nafziger · 794JCZ · Distribution of Spanish forces, 16 October 1794",
+      "https://web.archive.org/web/20161224025649id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794JCZ.pdf",
+      "P. 1. The distribution labelled 16 October 1794 has Jerez provincials at Figueres but keeps a principal camp at Le Boulou and troops at Bellegarde. Its geography predates the autumn situation. No garrison is inferred from it."
     ]
   ],
   "view": [
@@ -775,7 +800,7 @@
             "name": "Troops in the outer works",
             "short": "Outer guard",
             "kind": "Part of the garrison",
-            "note": "Units left the outer posts during the first night, returned and were again unsettled when the dragoons entered the town.",
+            "note": "Fervel describes troops leaving outlying posts. Paredes was on the covered way with dismounted dragoons during the night and saw guards in place. Their accounts may refer to different sections.",
             "at": [
               -4,
               -12
@@ -790,7 +815,7 @@
             "name": "Soldiers from the field",
             "short": "Fugitives",
             "kind": "Entering the garrison",
-            "note": "These men came from scattered elements of many regiments. The surrender count includes them.",
+            "note": "Many regiments contributed men. The separate view from Paredes’s company follows one of the groups arriving through the hills from Pont de Molins.",
             "at": [
               -27,
               -37
@@ -798,14 +823,24 @@
             "location": "Northwest of Northern face",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Dismounted dragoons",
+                "role": "Pedro Roca with companies of Almansa, Pavía, Villaviciosa and Numancia"
+              },
+              {
+                "name": "New Castile provincial chasseurs",
+                "role": "Relieved the dragoons on the covered way"
+              }
+            ]
           },
           {
             "id": "fa",
             "name": "Retreating field troops",
             "short": "Toward Girona",
             "kind": "Away from the fort",
-            "note": "Troops who had come out of Sant Ferran were swept along with the defeated field army.",
+            "note": "Las Amarillas reports a halt near Figueres. He ordered Izquierdo towards Bàscara and Courten to cover the withdrawal as the field army continued south.",
             "at": [
               -2,
               -24
@@ -818,13 +853,412 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8,
+          9,
+          10
+        ]
+      },
+      "summary": "The Spanish headquarters report confirms the departure on 28 November, estimating almost 8,000 men to Fervel’s 9,107. Paredes names the four dismounted companies and the troops relieving them. The two regimental lists are earlier than this mixed garrison. One October distribution still shows Spanish troops in France and cannot place the November garrison.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 14000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sant Ferran and the retreating army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "people": {
+            "value": 9107,
+            "rating": "disputed",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrés de Torres",
+              "rating": "disputed",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "au": {
+          "name": "Right division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Augereau",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "at": {
+          "name": "Forward troops of the right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ce": {
+          "name": "Centre division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Beaufort de Thorigny",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "li": {
+          "name": "Link to Sauret",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "sa": {
+          "name": "Left division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre François Sauret",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Causse",
+              "role": "Rejoined Sauret",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Motte and Victor",
+              "role": "On the road to Roses",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Guillot",
+              "role": "Returned from Augereau’s wing",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Cavalry on the Manol",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Jean Baptiste Quesnel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dr": {
+          "name": "Dragoons from Vilatenim",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "en": {
+          "name": "Headquarters messages",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ke": {
+          "name": "Occupation party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "go": {
+          "name": "Governor and council",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrés de Torres",
+              "rating": "disputed",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Brigadier Keating",
+              "role": "Artillery commander, recorded refusing to sign",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ga": {
+          "name": "Troops in the outer works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "st": {
+          "name": "Soldiers from the field",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Dismounted dragoons",
+              "role": "Pedro Roca with companies of Almansa, Pavía, Villaviciosa and Numancia",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "New Castile provincial chasseurs",
+              "role": "Relieved the dragoons on the covered way",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "fa": {
+          "name": "Retreating field troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "20 Nov",
       "title": "A garrison changes overnight",
-      "why": "After the fighting at Pont de Molins, part of the old garrison is carried away in the retreat. Men from many regiments arrive in its place. On the first night soldiers abandon the outer works.",
+      "why": "After Pont de Molins, men of many regiments reach Sant Ferran. Some of the original garrison leave with the field army. Where Fervel reports deserted outer posts, a dismounted dragoon recalls standing guard through the night.",
       "cues": [
         [
           0.0,
@@ -1276,6 +1710,7 @@
   "related": [
     "black-mountain",
     "el-roure",
+    "paredes",
     "roses"
   ]
 }
