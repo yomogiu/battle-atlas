@@ -324,6 +324,19 @@ test('at Roses the coastal fort falls before the fleet changes and the citadel i
   assert(distance(unit(b, 'ev').pos[8], b.pack.places.Citadel) > 40);
 });
 
+test('at Bàscara the two Spanish mounted columns join on the north bank before withdrawing', () => {
+  const b = studies.get('bascara');
+  assert.deepEqual(b.pack.terrain.rivers, studies.get('pontos').pack.terrain.rivers);
+  const a = unit(b, 's1');
+  const c = unit(b, 's2');
+  assert(a.pos[1][0] < c.pos[1][0] && distance(a.pos[1], c.pos[1]) > 10);
+  assert(distance(a.pos[2], c.pos[2]) < 8);
+  assert(a.pos[2][1] < b.pack.places['Torroella ford'][1]);
+  assert(a.pos[3][1] > b.pack.places['Torroella ford'][1]);
+  assert.equal(unit(b, 'au').pos[3], null);
+  assert(distance(unit(b, 'be').pos[6], b.pack.places['Borrassà']) < 4);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -370,6 +383,9 @@ const crossings = new Map([
   ['llobregat', ['Ford sector']],
   ['black-mountain', ['Boadella passage']],
   ['el-roure', ['Upper passage', 'River bend', 'Lower passage']],
+  ['besalu', ['Main road ford']],
+  ['pontos', ['Arenys ford', 'Torroella ford', 'Armentera passage']],
+  ['bascara', ['Vilert ford', 'Torroella ford', 'Sant Miquel ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
