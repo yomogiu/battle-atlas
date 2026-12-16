@@ -121,7 +121,11 @@ function* track(path) {
 }
 
 // Crossings without a drawn bridge still have to pass the named site.
-const crossings = new Map([['montcheutin', ['Termes', 'Mouron ford']]]);
+const crossings = new Map([
+  ['montcheutin', ['Termes', 'Mouron ford']],
+  ['chemille', ['Upper passage', 'Road passage']],
+  ['thouars', ['Gué-au-Riche']],
+]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
   for (const b of atlas) {
