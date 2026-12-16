@@ -11,7 +11,7 @@
     "Abraham Buford’s 3rd Virginia Detachment never reached Charleston. With the garrison gone, the column turned back toward North Carolina. Banastre Tarleton overtook it near the state line on May 29. Only part of the force that started the pursuit arrived together.",
     "Accounts distinguish Buford’s rejection of a demand to surrender from attempts to surrender after the fighting began. Many Virginians were killed or wounded after their line broke. The name “Tarleton’s quarter” became a rallying cry among his opponents."
   ],
-  "review": "The Trust lists 150 with Tarleton, yet its descriptions of the three groups already exceed that number. South Carolina Encyclopedia gives 250–300 in pursuit and 350–400 with Buford. Check how many reached the field, the rear guard, casualties after the line broke, and contradictory statements about flags, orders and individual attempts to surrender.",
+  "review": "Tarleton describes 40 of the 17th, 130 Legion dragoons and 100 mounted infantry. His report gives 270, within the encyclopedia’s 250–300 but above the Trust’s 150. Some straggled. The American rear guard, the timing of attempted surrender and the treatment of individuals remain disputed.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,21 @@
       "American Battlefield Trust · Waxhaws · Buford’s retreat",
       "https://www.battlefields.org/learn/revolutionary-war/battles/waxhaws",
       "Accounts for the three groups, the baggage, the first demand and the aftermath. Its 420 to 150 comparison is disputed."
+    ],
+    [
+      "George F. Nafziger · 780CAA · Siege and capture of Charleston, South Carolina, 7 March to 12 May 1780",
+      "https://web.archive.org/web/20161222175053id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780CAA.pdf",
+      "Page 2. The earlier siege order identifies Tarleton’s corps in the theater. Its estimated strength is not a return for May 29."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Chapter I, pp. 27–30, the pursuit, officers and reserve. See Buford’s reply and Tarleton’s report and returns on pp. 83–84."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 517–521, Buford’s column, Brownfield’s later account, Pearson, Corbet, Kinloch and Cochrane."
     ]
   ],
   "view": [
@@ -225,7 +240,7 @@
             "name": "Pearson · Rear guard",
             "short": "Pearson",
             "kind": "Detached dragoons",
-            "note": "A recollection by Robert Brownfield names Captain Pearson in the rear party. Check his account, written about forty years later.",
+            "note": "McCrady’s rendering of Robert Brownfield’s later recollection calls Pearson a lieutenant. The article calls him captain. The rear party and the surname are better supported than the rank.",
             "at": [
               2,
               8
@@ -306,7 +321,17 @@
               }
             ],
             "location": "South of Waxhaws road",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Captain Corbet",
+                "role": "Centre with Kinlock"
+              },
+              {
+                "name": "Captain Kinlock",
+                "role": "Centre after carrying the demand"
+              }
+            ]
           },
           {
             "id": "rig",
@@ -338,14 +363,20 @@
                 ]
               }
             ],
-            "location": "Southeast of Waxhaws road"
+            "location": "Southeast of Waxhaws road",
+            "roster": [
+              {
+                "name": "Major Cochrane",
+                "role": "Commanded the right"
+              }
+            ]
           },
           {
             "id": "kin",
             "name": "Kinlock · Messenger",
             "short": "Kinlock",
             "kind": "Detached officer",
-            "note": "The article names Captain David Kinlock as carrying the first demand. Different accounts place the exchange at different points in the pursuit.",
+            "note": "Tarleton names Captain Kinlock as the messenger and places him in the center afterward. McCrady spells the name Kinloch. This is one officer in successive roles.",
             "rows": 1,
             "columns": 1
           },
@@ -360,7 +391,464 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Tarleton’s detachment of 40 regular dragoons, 130 Legion cavalry and 100 mounted infantry totals 270. His own report repeats 270. The encyclopedia’s range includes it, while the Trust gives 150. Stragglers made the number present initially uncertain. His claimed 700 in the demand was a bluff. The official report and the later recollection of Brownfield need separate treatment, particularly on the surrender and the fate of the rear guard.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Buford’s retreating column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Abraham Buford",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tarleton’s advance",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "buf": {
+          "name": "Buford · 3rd Virginia Detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Abraham Buford",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 380,
+            "rating": "limited",
+            "sources": [
+              2,
+              3,
+              5,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Veterans",
+              "role": "Virginia line",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "New recruits",
+              "role": "Virginia line",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "note": "The estimate of 380 follows the article and the Trust. McCrady gives 350. Inclusion of the mounted detachment varies."
+        },
+        "dra": {
+          "name": "Virginia horse · Mounted survivors",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "people": {
+            "value": 40,
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "children": [
+            {
+              "name": "1st Continental Light Dragoons",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "3rd Continental Light Dragoons",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "pea": {
+          "name": "Pearson · Rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "note": "The disagreement concerns Pearson’s rank."
+        },
+        "wag": {
+          "name": "Baggage · Train and artillery",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        },
+        "tar": {
+          "name": "Tarleton · Left",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "name": "Center · Regular and Legion dragoons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "17th Light Dragoons",
+              "role": "British regulars",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "British Legion",
+              "role": "Provincial dragoons",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captain Corbet",
+              "role": "Centre with Kinlock",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Captain Kinlock",
+              "role": "Centre after carrying the demand",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "rig": {
+          "name": "Right · Mixed Legion party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Legion dragoons",
+              "role": "About sixty reported",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Mounted infantry",
+              "role": "Similar number reported",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Cochrane",
+              "role": "Commanded the right",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "kin": {
+          "name": "Kinlock · Messenger",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          }
+        },
+        "res": {
+          "name": "Late arrivals · Stragglers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "When Spain went to war against Britain in 1779 the Mississippi became a front in the wider conflict. On the west bank Spanish officers governed a largely French-speaking community. Across the river Virginia held Cahokia.",
     "The British lieutenant governor at Michilimackinac, Patrick Sinclair, turned to traders with ties to communities farther south. An expedition assembled on the upper river. Its members had their own commercial interests, alliances and rivalries."
   ],
-  "review": "The article’s 29 Louisiana regulars become thirty in its table. Check the sixty men attributed to the Vallé family against the militia figure of 168 and verify Montgomery’s command at Cahokia. Reports of losses often mix the dead, wounded and captives at the town and on the approach. Estimates made before the split cover both banks. Jean Marie Cardinal is documented among the dead. A later story that he first warned Leyba is disputed. The register as described in the Journal distinguishes fifteen white people and seven enslaved people killed.",
+  "review": "Navarro reports 29 veterans and 281 local men, a different basis from the article’s 168 dispersed militia. Do not add the Vallé party without a dated roll. The losses at St. Louis exclude losses on the approach. Jean Marie Cardinal is among the dead. The later story that he first warned Leyba remains disputed. Command at Cahokia is less certain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,31 @@
       "Journal of the American Revolution · Jean Marie Cardinal: Revolutionary War Hero?",
       "https://allthingsliberty.com/2024/06/jean-marie-cardinal-revolutionary-war-hero/",
       "Notes 22–24 compare John Conn’s warning in March, Jean Baptiste Riviere’s testimony and the Spanish casualty roster. The article questions the tradition of a warning by Jean Marie Cardinal."
+    ],
+    [
+      "State Historical Society of Wisconsin · Collections, vol. XVIII",
+      "https://archive.org/details/collectionsstate18stat_0",
+      "Martín Navarro to José de Gálvez, August 18, 1780, pp. 406–409. The Spanish report names Leyba and Cartabona and gives separate figures for veterans and local men."
+    ],
+    [
+      "State Historical Society of Wisconsin · Collections, vol. XI",
+      "https://archive.org/details/collectionsstate11stat",
+      "Sinclair’s orders to assemble the expedition and his correspondence on Hesse, Machiquawish, Wabasha and the two attacks, pp. 145–156."
+    ],
+    [
+      "Michigan Historical Collections · Vol. IX",
+      "https://archive.org/details/michiganhistoric09mich",
+      "Sinclair on the May 26 action, pp. 558–559. Compare the parties actually reported with those sought in earlier correspondence."
+    ],
+    [
+      "James A. James, ed. · George Rogers Clark Papers, 1771–1781",
+      "https://archive.org/details/georgerogersclar0008clar",
+      "Introduction, pp. cxxvii–cxxxiv. See particularly the note on Charles Vallé, the messages from Montgomery and the disputed movements of Clark."
+    ],
+    [
+      "Frederic L. Billon · Annals of St. Louis in Its Early Days",
+      "https://archive.org/details/cihm_00427",
+      "Biographical notices, pp. 199–200, Jean Marie Cardinal and others killed. Compare the later tradition with the register described in the Journal."
     ]
   ],
   "view": [
@@ -274,7 +299,7 @@
             "name": "Louisiana · Fixed Infantry Regiment",
             "short": "Louisiana",
             "kind": "Spanish regulars",
-            "note": "The small detachment of the Louisiana Fixed Infantry Regiment provided the regular garrison on the west bank.",
+            "note": "The Spanish report gives 29 veterans alongside the local defenders. Navarro also records a guard of twenty under Lieutenant Francisco Cartabona. The guard may overlap the garrison and is not added to it.",
             "people": 29,
             "estimate": true,
             "at": [
@@ -283,14 +308,20 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of Fort San Carlos"
+            "location": "Northeast of Fort San Carlos",
+            "roster": [
+              {
+                "name": "Francisco Cartabona",
+                "role": "Lieutenant, guard of twenty at the commandant’s house"
+              }
+            ]
           },
           {
             "id": "mil",
             "name": "St. Louis · Local militia",
             "short": "St. Louis",
             "kind": "Spanish Louisiana",
-            "note": "Leyba recalled men from the surrounding countryside. The figure covers militia reported available before the battle. How many took their places on the town line remains uncertain.",
+            "note": "The article gives 168 dispersed militia before the attack. Navarro describes 281 local men at the defenses. The later figure may include reinforcements and people outside the initial militia roll.",
             "people": 168,
             "estimate": true,
             "at": [
@@ -309,14 +340,20 @@
             "commanders": [
               "François Vallé"
             ],
-            "note": "François Vallé is credited with sending militia under his sons. This contribution remains to be reconciled with the other returns.",
+            "note": "The article credits François Vallé with sending two sons and sixty men. The Clark papers identify Charles Vallé with the militia from Sainte Geneviève and link their arrival to Lieutenant Cartabona.",
             "at": [
               -39,
               36
             ],
             "rows": 3,
             "columns": 4,
-            "location": "South of Western fields"
+            "location": "South of Western fields",
+            "roster": [
+              {
+                "name": "Charles Vallé",
+                "role": "Led militia from Sainte Geneviève in the Clark papers"
+              }
+            ]
           },
           {
             "id": "cah",
@@ -360,10 +397,10 @@
           },
           {
             "id": "mat",
-            "name": "Matchekewis · Ojibwe",
+            "name": "Matchekewis · Allied leadership",
             "short": "Matchekewis",
             "kind": "Allied warriors",
-            "note": "Matchekewis is described as coordinating the Indigenous contingents. Relations among the participating groups shaped the outcome.",
+            "note": "Sinclair names Machiquawish alongside Wabasha in organizing support. The modern article identifies him as Ojibwe. The Clark papers associate him with an Ottawa party. Individual affiliations and command of a mixed party are separate questions.",
             "at": [
               -31,
               -31
@@ -467,7 +504,486 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Navarro’s August report gives Leyba 29 veterans and 281 local men, plus a description of Cartabona’s guard. The earlier militia figure of 168 has a narrower scope. Do not add either the guard or Vallé’s party to the larger figure without a roll. Sinclair names Hesse, Machiquawish and Wabasha. He records action on both banks but assigns blame for the withdrawal. His judgment of the motives of the Sauk and Meskwaki is contested.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Leyba and the two settlements",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Fernando de Leyba",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hesse and the upper river expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Emanuel Hesse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ley": {
+          "name": "Leyba · Fort San Carlos",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Fernando de Leyba",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        "fix": {
+          "name": "Louisiana · Fixed Infantry Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "people": {
+            "value": 29,
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Francisco Cartabona",
+              "role": "Lieutenant, guard of twenty at the commandant’s house",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "St. Louis · Local militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7
+            ]
+          },
+          "people": {
+            "value": 168,
+            "rating": "limited",
+            "sources": [
+              1,
+              2,
+              4,
+              7
+            ]
+          },
+          "note": "The earlier count is reported by the article. The Journal describes over 200 militia. The Spanish report does not supply the earlier roll."
+        },
+        "val": {
+          "name": "Vallé · Sainte Geneviève",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Vallé",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Charles Vallé",
+              "role": "Led militia from Sainte Geneviève in the Clark papers",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "François is credited with sending help. The evidence points to Charles with the men in the field."
+        },
+        "cah": {
+          "name": "Cahokia · Virginia post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "note": "Montgomery appears in correspondence. The claim that he personally led the defense requires further evidence."
+        },
+        "hes": {
+          "name": "Hesse · Trading party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Emanuel Hesse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "The claim about two dozen traders is less certain. Sinclair lists twenty Canadian volunteers and distinguishes the traders and their servants."
+        },
+        "mat": {
+          "name": "Matchekewis · Allied leadership",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "note": "The sources support his leadership in the expedition. The exact extent of his authority on May 26 is less clear."
+        },
+        "wap": {
+          "name": "Wapasha I · Dakota",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wapasha",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "hoc": {
+          "name": "Ho-Chunk and Menominee · Parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Ho-Chunk",
+              "role": "Allied warriors",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Menominee",
+              "role": "Allied warriors",
+              "rating": "limited",
+              "sources": [
+                1,
+                5,
+                7
+              ]
+            }
+          ],
+          "note": "Menominee participation in the wider expedition is documented. Their place at St. Louis is uncertain."
+        },
+        "sau": {
+          "name": "Sauk and Meskwaki · Rock Island contingent",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Sauk",
+              "role": "Allied warriors",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Meskwaki",
+              "role": "Allied warriors",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "duc": {
+          "name": "Ducharme · Eastern party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Marie Ducharme",
+              "rating": "limited",
+              "sources": [
+                1,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "The reports mention Ducharme. The specific command of 300 on the east bank comes from the modern account."
+        }
+      }
+    }
   },
   "scenes": [
     {

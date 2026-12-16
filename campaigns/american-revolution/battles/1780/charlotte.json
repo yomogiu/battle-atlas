@@ -11,7 +11,7 @@
     "Cornwallis marched from Camden through the Waxhaws, expecting Patrick Ferguson’s force to protect his western flank. William Richardson Davie’s men harassed the column on the road, including a raid at Wahab’s Plantation on 20 September.",
     "At the crossing of two roads stood the county courthouse, with a market under its front. Davie and Joseph Graham reached Charlotte ahead of the British. Here the advance guard would meet a much smaller body of local troops."
   ],
-  "review": "The article gives 150 for Davie and no certain opposing strength. Lossing puts dismounted horsemen at the courthouse and Graham among the gardens. Wikipedia places cavalry on both side roads and describes three lines. Verify ranks, the timing of infantry support, the fatality attributed to Locke, and the very different British loss estimates.",
+  "review": "Davie and the Graham papers disagree about the militia, its numbers and Graham’s rank. The latter name Lieutenant George Locke where Lossing names Colonel Francis Locke. Hanger distinguishes two parties of infantry. Tarleton leaves the 71st behind. British casualties and the regiments that reached Charlotte remain disputed.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,36 @@
       "Wikipedia · Battle of Charlotte",
       "https://en.wikipedia.org/wiki/Battle_of_Charlotte",
       "Provides the market layout, the small party on the southern approach, Hanger replacing Tarleton and several competing casualty estimates."
+    ],
+    [
+      "George F. Nafziger · 780HAN · Battle of Camden, 16 August 1780",
+      "https://web.archive.org/web/20161224021812id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780HAN.pdf",
+      "Camden, August 16. Provides the parent formations for the advance north. The 71st was in reserve at Camden."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Page 159, Tarleton’s illness, the 71st at Blair’s mill, Hanger, the light infantry and wounded officers."
+    ],
+    [
+      "George Hanger · An Address to the Army",
+      "https://archive.org/details/cihm_20705",
+      "Pages 85–88, Hanger’s firsthand account of the mounted portion of the Legion infantry and the remaining infantry under Campbell."
+    ],
+    [
+      "C. L. Hunter · Sketches of Western North Carolina",
+      "https://archive.org/details/sketchesofwester00hunt",
+      "Charlotte, quotation from Davie’s autobiographical sketches. Distinguishes 150 mounted troops and fourteen volunteers, positions of three companies and Lieutenant Locke."
+    ],
+    [
+      "William A. Graham, ed. · General Joseph Graham and His Papers on North Carolina Revolutionary History",
+      "https://archive.org/details/generaljosephgra00grah",
+      "Pages 61–65, engagement at Charlotte and Cross Roads. Describes Graham’s company, Dickson, three lines, Brandon, Lindsey and Lieutenant George Locke."
+    ],
+    [
+      "John H. Wheeler · Historical Sketches of North Carolina",
+      "https://archive.org/details/historicalsketch00whee",
+      "Halifax County, pp. 195–196, Davie’s companies, Hanger, Cornwallis and the pursuit. Quotes Tarleton for British losses."
     ]
   ],
   "view": [
@@ -200,14 +230,20 @@
             "commanders": [
               "William Richardson Davie"
             ],
-            "note": "William Richardson Davie commanded the Americans. In Lossing’s account his men dismounted to occupy the front of the market. The whole force may have been about 150.",
+            "note": "Davie’s manuscript as printed by Hunter lists 150 cavalry and mounted infantry and fourteen volunteers with Graham. One company occupied the courthouse and two were farther forward. The Graham papers give a different organization.",
             "at": [
               -2,
               0
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Mecklenburg courthouse"
+            "location": "Mecklenburg courthouse",
+            "roster": [
+              {
+                "name": "George Locke",
+                "role": "Lieutenant killed, identified differently by Lossing"
+              }
+            ]
           },
           {
             "id": "gra",
@@ -217,7 +253,7 @@
             "commanders": [
               "Joseph Graham"
             ],
-            "note": "Major Joseph Graham and his volunteers occupied the gardens beside the street with Davie’s infantry. Graham was wounded during the engagement.",
+            "note": "Graham’s family history calls him captain of a company of 56 and puts him in reserve after the approach. Davie calls him major of fourteen volunteers. Lossing places him among the gardens. His wounding is well attested.",
             "at": [
               -13,
               14
@@ -231,7 +267,7 @@
             "name": "Southern post · Detached party",
             "short": "Southern post",
             "kind": "Militia",
-            "note": "A party of about twenty near a house appears in the battle article. Its relationship to Graham’s volunteers is unclear, so the marker represents part of the same forward line.",
+            "note": "The Graham papers describe Major Dickson’s party behind McCombs’ house. The small southern post is included in the militia. Its precise size and relationship to Graham are uncertain.",
             "at": [
               10,
               17
@@ -245,7 +281,7 @@
             "name": "Second line · Militia",
             "short": "Second line",
             "kind": "Militia",
-            "note": "Some accounts describe several successive bodies behind the courthouse. These men are grouped for clarity and their position is approximate.",
+            "note": "The Graham papers describe three successive lines of infantry and two troops of cavalry in the side streets. Davie instead describes one company at the courthouse and two ahead in the gardens.",
             "at": [
               0,
               -12
@@ -279,14 +315,24 @@
             "rows": 2,
             "columns": 2,
             "location": "South of The common",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Captain Campbell",
+                "role": "Following infantry, wounded"
+              },
+              {
+                "name": "Captain McDonald",
+                "role": "Wounded"
+              }
+            ]
           },
           {
             "id": "leg",
             "name": "Legion foot · Following party",
             "short": "Legion foot",
             "kind": "Provincial infantry",
-            "note": "The British Legion infantry followed the leading horsemen. Accounts disagree on when the infantry first engaged the Americans.",
+            "note": "Hanger says part of the Legion infantry rode with his dragoons, dismounted and formed before the horsemen finished falling back. The remaining infantry came up later with Campbell.",
             "at": [
               10,
               38
@@ -300,7 +346,7 @@
             "name": "Light infantry · Support",
             "short": "Light infantry",
             "kind": "British infantry",
-            "note": "Cornwallis brought the light troops forward. Lossing describes fighting in the gardens earlier than the battle article does.",
+            "note": "Hanger distinguishes Captain Campbell’s light and Legion infantry with Cornwallis from the mounted party. Tarleton places light infantry with the leading dragoons entering town.",
             "rows": 3,
             "columns": 4
           },
@@ -309,7 +355,7 @@
             "name": "Webster · Following regiments",
             "short": "Webster",
             "kind": "British regulars",
-            "note": "Lossing identifies men of the 33rd and 71st coming up under James Webster. The marker indicates support from the approaching army.",
+            "note": "Lossing puts the 33rd and 71st in support. Tarleton says the 71st stayed near Blair’s mill under McArthur. This marker represents the following column. The regiments actually reaching the town during the action are in doubt.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -323,7 +369,7 @@
               },
               {
                 "name": "71st Foot",
-                "role": "British regulars",
+                "role": "Presence disputed",
                 "offset": [
                   2.1,
                   0
@@ -345,14 +391,427 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4
+        ]
+      },
+      "summary": "Davie gives 150 cavalry and mounted infantry plus fourteen volunteers. The Graham papers give 56 assembled in Graham’s company, a different rank and a different sequence of positions. Hanger explains that part of the Legion infantry went with the horsemen while the rest followed. Nafziger identifies both regular regiments at Camden. For Charlotte, Tarleton contradicts Lossing on the 71st. Davie and the Graham papers support a lieutenant rather than Colonel Francis Locke among the dead.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "North Carolina militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Richardson Davie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Joseph Graham",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cornwallis’s advance guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "dav": {
+          "name": "Davie · Courthouse party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Richardson Davie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "George Locke",
+              "role": "Lieutenant killed, identified differently by Lossing",
+              "rating": "disputed",
+              "sources": [
+                1,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "gra": {
+          "name": "Graham · Volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Graham",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "The rank and size of the company are disputed even though the officer’s service is clear."
+        },
+        "adv": {
+          "name": "Southern post · Detached party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3,
+              8
+            ]
+          }
+        },
+        "sec": {
+          "name": "Second line · Militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "note": "Three lines follow Graham. Davie’s arrangement accounts for the same ground differently."
+        },
+        "han": {
+          "name": "Hanger · Legion horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Hanger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captain Campbell",
+              "role": "Following infantry, wounded",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Captain McDonald",
+              "role": "Wounded",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        "leg": {
+          "name": "Legion foot · Following party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "note": "Hanger’s own account is explicit about the two parties."
+        },
+        "lig": {
+          "name": "Light infantry · Support",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          }
+        },
+        "web": {
+          "name": "Webster · Following regiments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "children": [
+            {
+              "name": "33rd Foot",
+              "role": "British regulars",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "71st Foot",
+              "role": "Presence disputed",
+              "rating": "disputed",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "note": "The support marker should not be taken as confirmation of a 71st detachment."
+        },
+        "cor": {
+          "name": "Cornwallis · Army command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                7,
+                9
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "25–26 Sep",
       "title": "The market and the gardens",
       "focus": "Mecklenburg courthouse",
-      "caption": "Davie has men at the courthouse and along the street to the south. Graham’s volunteers spread among the gardens. Hanger’s horsemen emerge on the common outside the village.",
+      "caption": "Davie has men at the courthouse and along the gardens. Graham’s company has been watching the British approach. Hanger’s horsemen emerge on the common outside the village.",
       "why": "The building sits at the meeting of two roads. The market wall and the gardens account for the different parties mentioned by witnesses.",
       "watch": {
         "dav": "Waits near the market",

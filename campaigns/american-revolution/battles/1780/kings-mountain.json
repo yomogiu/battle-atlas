@@ -11,7 +11,7 @@
     "Major Patrick Ferguson was recruiting Loyalists to cover Cornwallis’s move into North Carolina. His threats against the settlements across the mountains helped bring militia from western North Carolina and Virginia together at Sycamore Shoals. They left on 26 September. More men joined at Quaker Meadows and the Cowpens.",
     "William Campbell was chosen as temporary commander. On 6 October, the officers selected mounted men to catch Ferguson before he reached Charlotte. The riders crossed the Broad River in the rain. Ferguson had stopped on a narrow wooded ridge with his camp near its northeast end."
   ],
-  "review": "The Trust and Wikipedia give 910 against 1,125. The NPS handbook distinguishes about 1,790 at the Cowpens from over 900 chosen for the march and counts 1,104 with Ferguson. Check provincial parent corps, the Chronicle and Hambright command relationship, the route of Sevier and counts of prisoners. The Trust describes fortification, while the state account explicitly denies prepared works.",
+  "review": "Draper estimates 910 mounted Patriots plus an uncounted group on foot. His figure includes Georgians with Williams. Allaire reports 800 with Ferguson and seventy in his own detachment. The park handbook gives 1,104 and the Trust 1,125. Sevier’s route, provincial parent corps and positions on the crest remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,31 @@
       "American Battlefield Trust · Kings Mountain · Eight detachments converge",
       "https://www.battlefields.org/learn/revolutionary-war/battles/kings-mountain",
       "Checks the named leaders and estimates for those engaged. Its reference to fortification differs from the state encyclopedia."
+    ],
+    [
+      "George F. Nafziger · 780JAD · Battle of Kings Mountain, 7 October 1780",
+      "https://web.archive.org/web/20161223080454id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780JAD.pdf",
+      "Page 1, dated October 7. Compare the component counts with the printed total, the state assigned to Williams and the Loyalist command assignments."
+    ],
+    [
+      "Lyman C. Draper · King’s Mountain and Its Heroes",
+      "https://archive.org/details/kingsmountain00drapgoog",
+      "Selection at Green River and the Cowpens, pp. 236–245 on the ridge, Chronicle’s death, analysis of Mills’s numbers, and Allaire’s diary for October 7 on p. 510."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 787–790, Allaire, Johnson, Mills, Hill and columns. Compare pp. 798–799 on Plummer and the uncertainty about senior command."
+    ],
+    [
+      "William S. Stryker · The New Jersey Volunteers (Loyalists) in the Revolutionary War",
+      "https://archive.org/details/newjerseyvolunt00strygoog",
+      "New Jersey Volunteers at King’s Mountain, Campbell, Ryerson, McGinnis and the biographical entry for surgeon Uzal Johnson."
+    ],
+    [
+      "Benjamin Franklin Stevens, ed. · The Campaign in Virginia, 1781, vol. I",
+      "https://archive.org/details/campaigninvirgin01stevrich",
+      "Cornwallis to Clinton, December 3, pp. 302–303. Distinguishes the militia from the remnant of Ferguson’s corps and relates Ferguson’s attempted junction."
     ]
   ],
   "view": [
@@ -223,7 +248,7 @@
   ],
   "fitScenes": true,
   "orderOfBattle": {
-    "strengthAt": "Estimated on the ridge, excluding men left behind at the Cowpens",
+    "strengthAt": "Estimated on the ridge, with 910 selected riders and an uncounted number on foot",
     "sides": [
       {
         "name": "Campbell and the militia commanders",
@@ -286,7 +311,7 @@
             "commanders": [
               "John Sevier"
             ],
-            "note": "Colonel John Sevier helped call the expedition together. Listed in the right flank column on the march, his men are placed on the western slope in the NPS battle description.",
+            "note": "Draper places John Sevier in charge of the right flank column. The park handbook also places him on that side on the march but describes him on the western slope in the fighting. The exact route is uncertain.",
             "at": [
               -52,
               31
@@ -363,9 +388,10 @@
             "short": "Chronicle and Hambright",
             "kind": "North Carolina militia",
             "commanders": [
-              "William Chronicle"
+              "William Chronicle",
+              "Frederick Hambright"
             ],
-            "note": "Major William Chronicle led the head of the left column. Lieutenant Colonel Frederick Hambright also served with this contingent. Chronicle was killed and Hambright wounded. They share one marker.",
+            "note": "Draper has Major Chronicle and Lieutenant Colonel Hambright leading together. After Chronicle fell he credits Hambright and other officers with carrying on. Hambright was wounded. The two share one marker.",
             "at": [
               -40,
               3
@@ -417,7 +443,7 @@
             "commanders": [
               "James Williams"
             ],
-            "note": "Colonel James Williams helped bring men together at the Cowpens. The roster groups officers of that gathering. Their companies’ exact stations in battle are uncertain. Williams was mortally wounded.",
+            "note": "Draper places Candler’s Georgians with Williams. Hill, Lacey and Hawthorne belong to the wider gathering and did not all serve under Williams. The marker groups several neighboring parties. Williams was mortally wounded.",
             "at": [
               -60,
               15
@@ -458,7 +484,13 @@
                 ]
               }
             ],
-            "location": "Northwest of Road back to the Broad"
+            "location": "Northwest of Road back to the Broad",
+            "roster": [
+              {
+                "name": "William Candler",
+                "role": "Major, Georgia militia with Williams in Draper"
+              }
+            ]
           }
         ]
       },
@@ -522,7 +554,7 @@
             "commanders": [
               "Abraham de Peyster"
             ],
-            "note": "Captain Abraham de Peyster was second in command. The NPS handbook names these parent units for about a hundred selected men. Their separate strengths and titles require checking against provincial returns.",
+            "note": "Allaire reports only seventy in his detachment on the field and names De Peyster as Ferguson’s successor. Nafziger gives a hundred. The park handbook and Draper list different parent corps. New Jersey personnel appear in Stryker’s account.",
             "at": [
               0,
               0
@@ -531,8 +563,8 @@
             "columns": 2,
             "children": [
               {
-                "name": "King’s American Rangers",
-                "role": "As listed by NPS",
+                "name": "King’s American Regiment",
+                "role": "Called King’s American Rangers by NPS",
                 "offset": [
                   -4.2,
                   0
@@ -548,14 +580,28 @@
               },
               {
                 "name": "Loyal American Regiment",
-                "role": "Detachment",
+                "role": "Reported by NPS, parentage uncertain",
                 "offset": [
                   4.2,
                   0
                 ]
               }
             ],
-            "location": "Northeast of Lower slopes"
+            "location": "Northeast of Lower slopes",
+            "roster": [
+              {
+                "name": "Patrick Campbell",
+                "role": "New Jersey Volunteers, wounded per Stryker"
+              },
+              {
+                "name": "Samuel Ryerson",
+                "role": "Captain, wounded"
+              },
+              {
+                "name": "Richard McGinnis",
+                "role": "New Jersey Volunteers, killed, rank disputed"
+              }
+            ]
           },
           {
             "id": "pic",
@@ -576,14 +622,24 @@
             "name": "Militia · Main ridge",
             "short": "Militia",
             "kind": "Carolina Loyalists",
-            "note": "Local militia accounted for roughly a thousand of Ferguson’s men. Their repeated movements down the two faces of the hill are combined here. County companies cannot be assigned confidently.",
+            "note": "Most of Ferguson’s men were local militia. Allaire gives 800 for the whole command. McCrady estimates about a thousand militia alone. Draper subtracts an absent foraging party. The available totals cannot be reconciled by county.",
             "at": [
               -11,
               6
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of Lower slopes"
+            "location": "Northeast of Lower slopes",
+            "roster": [
+              {
+                "name": "Ambrose Mills",
+                "role": "North Carolina Loyalists"
+              },
+              {
+                "name": "Daniel Plummer",
+                "role": "South Carolina officer, extent of command uncertain"
+              }
+            ]
           },
           {
             "id": "cmp",
@@ -601,7 +657,872 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Nafziger prints 940 but his listed Patriot groups sum to 700. Shelby and Sevier are missing as separate entries. Draper estimates 120 with each and counts Candler’s Georgians within Williams’s party. This gives 910 selected riders plus some on foot. The figures are reconstructions. Allaire records 800 under Ferguson, 70 in his own detachment and succession by De Peyster. The national park handbook gives 1,104 total and the Trust 1,125. Draper and McCrady discuss a detached party under Moore.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Campbell and the militia commanders",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Campbell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 910,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "note": "The strength includes the selected contingents. It excludes the rest of the earlier gathering."
+        },
+        {
+          "name": "Patrick Ferguson’s command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 1125,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "note": "The three components in Nafziger add to 850–906. Contemporary reports and the later totals differ widely."
+        }
+      ],
+      "units": {
+        "cam": {
+          "name": "Campbell · Virginia men",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Campbell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Washington County",
+              "role": "Virginia",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "she": {
+          "name": "Shelby · Sullivan County",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Shelby",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "sev": {
+          "name": "Sevier · Watauga settlements",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Sevier",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Washington County",
+              "role": "North Carolina",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "mcd": {
+          "name": "McDowell · Burke County",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph McDowell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "win": {
+          "name": "Winston · Wide circuit",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Winston",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Surry County",
+              "role": "Winston’s party",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Wilkes County",
+              "role": "Detached men",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "chr": {
+          "name": "Chronicle and Hambright · Lincoln men",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Chronicle",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Frederick Hambright",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "William Chronicle",
+              "role": "Major",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Frederick Hambright",
+              "role": "Lieutenant colonel",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "cle": {
+          "name": "Cleveland · Wilkes County",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Cleveland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "wil": {
+          "name": "Williams · Border detachments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Williams",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "James Williams",
+              "role": "South Carolina",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "William Hill",
+              "role": "South Carolina",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Edward Lacey",
+              "role": "South Carolina",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "James Hawthorne",
+              "role": "South Carolina",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Candler",
+              "role": "Major, Georgia militia with Williams in Draper",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "Nafziger assigns Williams to North Carolina. Draper places the command with the South Carolina parties and includes the Georgians. The state label does not describe every individual."
+        },
+        "fer": {
+          "name": "Ferguson · Ridge command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Patrick Ferguson",
+              "role": "Major",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Anthony Allaire",
+              "role": "Adjutant",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Uzal Johnson",
+              "role": "Surgeon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "dep": {
+          "name": "De Peyster · Provincial corps",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Abraham de Peyster",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "King’s American Regiment",
+              "role": "Called King’s American Rangers by NPS",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "New Jersey Volunteers",
+              "role": "Detachment",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Loyal American Regiment",
+              "role": "Reported by NPS, parentage uncertain",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Patrick Campbell",
+              "role": "New Jersey Volunteers, wounded per Stryker",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Samuel Ryerson",
+              "role": "Captain, wounded",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Richard McGinnis",
+              "role": "New Jersey Volunteers, killed, rank disputed",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                9
+              ]
+            }
+          ],
+          "note": "Draper also lists the Queen’s Rangers. The park handbook names the Loyal American Regiment. Stryker calls McGinnis an ensign, Allaire a lieutenant. Neither list is a complete return."
+        },
+        "pic": {
+          "name": "Outposts · Southwest crest",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7,
+              8
+            ]
+          }
+        },
+        "mil": {
+          "name": "Militia · Main ridge",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Ambrose Mills",
+              "role": "North Carolina Loyalists",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Daniel Plummer",
+              "role": "South Carolina officer, extent of command uncertain",
+              "rating": "documented",
+              "sources": [
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "note": "McCrady places Plummer with Ferguson in the final moments and explicitly leaves overall command of the South Carolina militia uncertain."
+        },
+        "cmp": {
+          "name": "Camp · Northeastern end",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "note": "This marker illustrates a location and a gathering of survivors, without a distinct company."
+        }
+      }
+    }
   },
   "scenes": [
     {

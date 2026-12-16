@@ -11,7 +11,7 @@
     "The British had gathered ships for two oceans into one convoy. Five East Indiamen and dozens of vessels bound for the Caribbean sailed from southern England in late July. Part of the Channel Fleet accompanied them out into the Atlantic before leaving John Moutray with just three escorts.",
     "A combined Spanish and French force had put out from Cádiz under Luis de Córdova. When sails appeared ahead of the British merchantmen on the evening of 8 August, neither side was sure at first what it was seeing."
   ],
-  "review": "Use 55 captured of 63 merchant ships with Mahan and the battle article. Hannay appears to say all. Compare 31 and 32 allied ships of the line, 16 and 18 transports, the lantern story and the conflicting prisoner totals of 2,805 and 3,144. Check the 90th Foot identification against its January arrival in the Leeward Islands. Ship accounts give a Portsmouth departure on 27 July, Hannay says Spithead on the 29th.",
+  "review": "Mahan gives eight escapes from 63. Beatson quotes Córdova describing a brig and six or seven others. Hardy agrees on the five East Indiamen and gives July 27 for departure. The number of allied ships, transport counts, attribution of Hillsborough, prisoner totals and identity of the 90th Foot remain open.",
   "accuracy": "The chart separates the two routes taken overnight and groups the captures. The French division is one marker. Accounts disagree on the size of the combined fleet. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -63,6 +63,36 @@
       "Wikipedia · HMS Thetis (1773)",
       "https://en.wikipedia.org/wiki/HMS_Thetis_(1773)",
       "Escape with the other escort vessels."
+    ],
+    [
+      "George F. Nafziger · 780NFAA · Royal Navy squadron cruising in the Soundings Summer 1780",
+      "https://web.archive.org/web/20170128112025id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780NFAA.PDF",
+      "Summer Channel squadron, Geary in Victory. Context for the earlier escort only."
+    ],
+    [
+      "George F. Nafziger · 780NKAA · Franco-Spanish Combined Fleets out of Cadiz, 7 November 1780",
+      "https://web.archive.org/web/20170125181214id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780NKAA.PDF",
+      "November 7 list, Spanish entries for Santísima Trinidad, Purísima Concepción and Firme. This is a later sailing."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 149–151, convoy breakdown, Córdova’s report as printed in the Madrid Gazette, pursuit by Beausset and escaped ships."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "July orders to Moutray, Garnier in Southampton and Linzee in Thetis. The margin names the five East Indiamen."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. II",
+      "https://archive.org/details/10281675bsb",
+      "August 9, 1780 entry with two footnotes naming the escort captains and the East India ships. Compare the later court martial entry."
+    ],
+    [
+      "Charles Hardy · A Register of Ships Employed in the Service of the United East India Company, 1811",
+      "https://archive.org/details/aregistershipse00hardgoog",
+      "Season 1779–80, p. 87. Ship register, officers, July 27 sailings and note on the capture by the combined fleets."
     ]
   ],
   "view": [
@@ -160,7 +190,10 @@
               34
             ],
             "icon": "ship",
-            "location": "Southwest of Separating groups"
+            "location": "Southwest of Separating groups",
+            "commanders": [
+              "Antoine Hilarion de Beausset"
+            ]
           },
           {
             "id": "sco",
@@ -231,7 +264,13 @@
               -29
             ],
             "icon": "ship",
-            "location": "West of Atlantic passage"
+            "location": "West of Atlantic passage",
+            "roster": [
+              {
+                "name": "Francis Geary",
+                "role": "Commanded the earlier Channel escort, absent on August 9"
+              }
+            ]
           },
           {
             "id": "the",
@@ -244,7 +283,10 @@
               -23
             ],
             "icon": "ship",
-            "location": "Northwest of Separating groups"
+            "location": "Northwest of Separating groups",
+            "commanders": [
+              "Robert Linzee"
+            ]
           },
           {
             "id": "sou",
@@ -257,14 +299,17 @@
               -25
             ],
             "icon": "ship",
-            "location": "Atlantic passage"
+            "location": "Atlantic passage",
+            "commanders": [
+              "William Garnier"
+            ]
           },
           {
             "id": "eic",
             "name": "East Indiamen · Five ships",
             "short": "East Indiamen",
             "kind": "East India Company",
-            "note": "Each ship is named in the article. Hillsborough was bound for Madras and Bengal. On Royal George the first officer was Nathaniel Dance. All five were captured.",
+            "note": "Hardy lists all five ships sailing from Portsmouth on July 27. He names Collett in Hillsborough, Haldane in Mount Stuart and Foxall in Royal George, with Nathaniel Dance first officer. Schomberg uses Mount Stewart.",
             "at": [
               20,
               -27
@@ -296,8 +341,8 @@
                 ]
               },
               {
-                "name": "Mountstuart",
-                "role": "East Indiaman",
+                "name": "Mount Stuart",
+                "role": "John Haldane",
                 "offset": [
                   -4,
                   4.5
@@ -385,7 +430,579 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          11,
+          12
+        ]
+      },
+      "summary": "The July orders name the two frigate captains and identify the five East Indiamen. Hardy independently records the ships, including Dance under Foxall. Beatson divides the 63 ships into five East Indiamen, eighteen supply transports and forty West India traders. Córdova’s report describes seven or eight merchant escapes. Neither the summer station list nor the November Cádiz sailing establishes the size of the allied line on August 9. The 90th’s posting predates the loss.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sides": [
+        {
+          "name": "Spanish and French fleets",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis de Córdova",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                13
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 32,
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          }
+        },
+        {
+          "name": "British convoy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Moutray",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                13,
+                14
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13,
+              14
+            ]
+          }
+        }
+      ],
+      "units": {
+        "cor": {
+          "name": "Córdova · Santísima Trinidad",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis de Córdova y Córdova",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Luis de Córdova y Córdova",
+              "role": "Commander of the combined fleet",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                13
+              ]
+            },
+            {
+              "name": "José de Mazarredo y Salazar",
+              "role": "Chief of staff",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ],
+          "note": "The flagship attribution comes from the action account. Its later appearance in the sailing list is supporting context."
+        },
+        "bau": {
+          "name": "Beausset · French division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Hilarion de Beausset",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                6,
+                13
+              ]
+            }
+          ]
+        },
+        "sco": {
+          "name": "Spanish frigates · Sighting",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "con": {
+          "name": "Purísima Concepción · Spanish division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Santiago de Liniers",
+              "role": "Associated with the capture of Hillsborough in the article, role disputed",
+              "rating": "limited",
+              "sources": [
+                3,
+                7
+              ]
+            }
+          ],
+          "note": "The capture account in the ship history and the officer’s report in the article credit different vessels."
+        },
+        "fir": {
+          "name": "Firme · Spanish ship",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "note": "Ferme is the officer’s rendering. The identification as Firme is plausible."
+        },
+        "ram": {
+          "name": "Ramillies · John Moutray",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Moutray",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                13,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Francis Geary",
+              "role": "Commanded the earlier Channel escort, absent on August 9",
+              "rating": "documented",
+              "sources": [
+                2,
+                11
+              ]
+            }
+          ]
+        },
+        "the": {
+          "name": "Thetis · Escort frigate",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              10,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              10,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Linzee",
+              "rating": "documented",
+              "sources": [
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        "sou": {
+          "name": "Southampton · Escort frigate",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Garnier",
+              "rating": "documented",
+              "sources": [
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        "eic": {
+          "name": "East Indiamen · Five ships",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13,
+              14,
+              15
+            ]
+          },
+          "children": [
+            {
+              "name": "Gatton",
+              "role": "East Indiaman",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "Godfrey",
+              "role": "East Indiaman",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "Hillsborough",
+              "role": "Pitt Collett",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "Mount Stuart",
+              "role": "John Haldane",
+              "rating": "documented",
+              "sources": [
+                3,
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "Royal George",
+              "role": "Thomas Foxall",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Nathaniel Dance",
+              "role": "First officer of Royal George",
+              "rating": "documented",
+              "sources": [
+                8,
+                15
+              ]
+            }
+          ]
+        },
+        "tro": {
+          "name": "Transports · West Indies",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13,
+              14
+            ]
+          },
+          "roster": [
+            {
+              "name": "90th Foot, Yorkshire Volunteers",
+              "role": "Reported in the convoy, but compare regimental dates",
+              "rating": "disputed",
+              "sources": [
+                3,
+                9
+              ]
+            }
+          ],
+          "note": "The regiment may have received drafts after its arrival. No specific transport roll resolves this."
+        },
+        "mer": {
+          "name": "West India trade · Merchantmen",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              13
+            ]
+          }
+        },
+        "esc": {
+          "name": "Eight escapes · Merchantmen",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              13
+            ]
+          },
+          "children": [
+            {
+              "name": "British Queen",
+              "role": "Named escape",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Fanny",
+              "role": "Named escape",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The names come from the action article. The number reflects Mahan’s calculation."
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "Some of the men who escaped Monck’s Corner reached the Santee River. Anthony Walton White brought more dragoons from Virginia and took command. Abraham Buford’s infantry approached the north bank as White moved south.",
     "On May 6 White returned to the ferry with prisoners. His horsemen and Buford’s Virginians were close enough to see one another but separated by the Santee."
   ],
-  "review": "The Trust and article give May 6. Marshall and Lossing link the action to Fort Moultrie’s surrender, often dated May 7. Check the article’s 350 Americans against who was actually south of the river, the 41 casualties against Lossing’s thirty and the precise sequence of boats arriving.",
+  "review": "Tarleton’s May 5 crossing and the following morning at Ball’s support May 6. He reports 41 killed or wounded. Compare Lossing’s thirty. The two banks, the size of the infantry detail, the number of British prisoners and White’s fate need separate checks.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,26 @@
       "American Battlefield Trust · Lenud’s Ferry",
       "https://www.battlefields.org/learn/revolutionary-war/battles/lenuds-ferry",
       "Identifies the 1st and 3rd dragoons, 3rd Virginia Detachment, Ball’s plantation, the banks of the river, 150 dragoons and eighteen prisoners."
+    ],
+    [
+      "George F. Nafziger · 780CAA · Siege and capture of Charleston, South Carolina, 7 March to 12 May 1780",
+      "https://web.archive.org/web/20161222175053id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780CAA.pdf",
+      "Page 2, the Legion and Tarleton during the siege. No return for his patrol on the Santee."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Chapter I, pp. 19–20, the May 5 crossing, Ball’s plantation the next morning, patrol, prisoners and river escapes."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 493–495, the accounts of the delayed infantry support and the smaller group of prisoners in Gervais’s account."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Anthony Walton White, William Washington, Richard Call and John Jameson. White’s entry records capture on May 6."
     ]
   ],
   "view": [
@@ -200,7 +220,7 @@
             "commanders": [
               "Anthony Walton White"
             ],
-            "note": "Lieutenant Colonel Anthony Walton White took command of the reassembled cavalry. The movement south includes only men who crossed with White.",
+            "note": "Anthony Walton White commanded the 1st Continental Light Dragoons. Heitman lists him as colonel and a prisoner on May 6. Tarleton describes him escaping by water. The marker follows only the men who crossed with White.",
             "at": [
               -11,
               -18
@@ -231,12 +251,12 @@
             "name": "Call and Jamieson · Detached riders",
             "short": "Call and Jamieson",
             "kind": "Continental horse",
-            "note": "Lossing distinguishes Major Call’s escape by land from Jamieson’s crossing by water. This marker follows Call after the force divides.",
+            "note": "Lossing distinguishes Call’s escape by land from Jamieson’s crossing by water. Heitman lists Richard Call’s majority only in 1782. The surname of the second officer also appears as Jameson.",
             "rows": 2,
             "columns": 2,
             "children": [
               {
-                "name": "Major Call",
+                "name": "Call",
                 "role": "Mounted party",
                 "offset": [
                   -2.1,
@@ -279,7 +299,7 @@
               },
               {
                 "name": "Artillery company",
-                "role": "Continental infantry",
+                "role": "Reported with the Virginians",
                 "offset": [
                   2.1,
                   0
@@ -323,7 +343,7 @@
             "name": "Ball’s plantation · British detachment",
             "short": "Ball’s plantation",
             "kind": "British patrol",
-            "note": "White’s party took eighteen men in the earlier encounter. Their parent unit is uncertain. They were prisoners at the ferry.",
+            "note": "Tarleton records one officer and seventeen dragoons. The account from John Lewis Gervais cited by McCrady gives one officer and thirteen privates. The detachment’s parent unit is uncertain.",
             "people": 18,
             "estimate": true,
             "at": [
@@ -337,14 +357,352 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Tarleton gives his own patrol as 150 dragoons. He distinguishes 200 infantry ordered to meet the cavalry from the men on White’s bank. McCrady also gives Gervais’s account of a different plan involving 300 foot. Tarleton reports 18 prisoners freed and White escaping by water. Gervais gives 14 prisoners and Heitman lists White as captured. The wider siege order cannot resolve those differences.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "American",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Walton White",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Abraham Buford",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tarleton’s mounted party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "whi": {
+          "name": "White · 1st Continental Light Dragoons",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Walton White",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "His command is secure. The accounts conflict on his escape."
+        },
+        "was": {
+          "name": "Washington · 3rd Continental Light Dragoons",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Washington",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "cal": {
+          "name": "Call and Jamieson · Detached riders",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Call",
+              "role": "Mounted party",
+              "rating": "limited",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Jamieson",
+              "role": "Cavalry officer",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "buf": {
+          "name": "Buford · 3rd Virginia Detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Abraham Buford",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd Virginia Detachment",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Artillery company",
+              "role": "Reported with the Virginians",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The Virginians remained across the river. Their numbers and movements in support are disputed."
+        },
+        "tar": {
+          "name": "Tarleton · British Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          }
+        },
+        "pri": {
+          "name": "Ball’s plantation · British detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "people": {
+            "value": 18,
+            "rating": "disputed",
+            "sources": [
+              3,
+              4,
+              6,
+              7
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "5–6 May",
       "title": "South of the Santee",
       "focus": "Ball’s plantation",
-      "caption": "White crosses the Santee with the mounted men and takes eighteen prisoners. Buford’s infantry approach along the north bank. Tarleton is patrolling farther south.",
+      "caption": "White crosses the Santee with the mounted men and takes prisoners. Buford’s infantry approach along the north bank. Tarleton is patrolling farther south.",
       "why": "The lower portion of the diagram condenses the distance to the earlier encounter. The prisoners move with White until the fighting at the ferry.",
       "watch": {
         "whi": "Leads the patrol",
@@ -459,7 +817,7 @@
       "time": "About 3 pm",
       "title": "The cavalry break up",
       "focus": "South landing",
-      "caption": "Tarleton’s dragoons reach the landing. The prisoners are freed. Some riders get away by land. White and Washington join men trying to swim the river.",
+      "caption": "Tarleton’s dragoons reach the landing and free the prisoners. Some riders get away by land. Tarleton describes White and Washington swimming the river. White’s service record in Heitman lists him as captured.",
       "why": "The accounts agree that many horses are left behind. They differ on the number of men killed, wounded or captured.",
       "watch": {
         "tar": "Reaches the landing",

@@ -11,7 +11,7 @@
     "As British expeditions approached Spanish St. Louis and the Illinois country, Major Arent DePeyster sent Captain Henry Bird south from Detroit. At the Ohio the expedition joined a much larger force assembled with Alexander McKee. Its leaders changed the destination from the Falls of the Ohio to the settlements on the Licking.",
     "The two surrenders that followed had different consequences. Isaac Ruddle sought British protection for everyone at his station. Families were separated almost immediately. Many people from Martin’s Station remained together in British custody. Enslaved people were taken from both settlements and some passed into the hands of expedition leaders."
   ],
-  "review": "Compare the estimated 600 in Roosevelt with the article’s 700 warriors and 150 troops. The parties changed en route. Verify Blue Jacket’s role and which units reached each settlement. Accounts differ over resistance at Ruddle’s, the deaths after surrender and the handling of prisoners. The estimates of 150 and 200–250 count captives in the two escorted groups.",
+  "review": "Filson places the attack on June 22. Bird says he reached Fort Liberty on June 24. McKee describes an advance party and a second surrender on June 28. Their accounts differ on the treatment of captives. Estimates cover different stages of the expedition. Blue Jacket’s role is uncertain.",
   "accuracy": "The field represents the inland part of the campaign along the South Fork. The march from Detroit and the return are condensed to the northern edge. Markers for settlements follow their people after surrender. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,26 @@
       "Journal of the American Revolution · Virginia Looking Westward: From Lord Dunmore’s War through the Revolution",
       "https://allthingsliberty.com/2016/02/virginia-looking-westward-from-lord-dunmores-war-through-the-revolution/",
       "The loss of Martin’s and Ruddle’s stations on the Licking River as the context of Clark’s next campaign. This passage does not supply a muster for Bird’s party."
+    ],
+    [
+      "Michigan Historical Collections · Vol. XIX",
+      "https://archive.org/details/michiganhistoric19mich_0",
+      "Haldimand papers, Bird to De Peyster, July 1 and 24, McKee to De Peyster, July 8, and De Peyster to Bolton, August 4, pp. 538–553."
+    ],
+    [
+      "Consul W. Butterfield · History of the Girtys",
+      "https://archive.org/details/cihm_00370",
+      "Pages 118–120, McKee’s party, the Girty brothers, Ruddle’s negotiations and the August 18 letter from Homan in the footnote."
+    ],
+    [
+      "John Filson · Discovery, Settlement and Present State of Kentucke (1784)",
+      "https://archive.org/details/discoverysettlem00fils",
+      "Boone narrative, entry for June 22, 1780. Compare its estimate for the entire party with McKee’s letter."
+    ],
+    [
+      "James A. James, ed. · George Rogers Clark Papers, 1771–1781",
+      "https://archive.org/details/georgerogersclar0008clar",
+      "Introduction, pp. cxxxvi–cxxxvii. Estimates for departure and for the Licking, the two settlements and the return."
     ]
   ],
   "view": [
@@ -312,6 +332,10 @@
               {
                 "name": "William Homan",
                 "role": "Bombardier, later report from the Miami country"
+              },
+              {
+                "name": "George Girty",
+                "role": "Accompanied Bird on the return, July 1 letter"
               }
             ]
           },
@@ -337,7 +361,7 @@
             "commanders": [
               "Alexander McKee"
             ],
-            "note": "Alexander McKee helped gather the Ohio country parties and joined Bird in the negotiation with Ruddle. Simon Girty carried a message to the settlement.",
+            "note": "McKee’s July 8 letter places him with about 200 in advance of Bird. Bird confirms that McKee helped negotiate the surrender. Butterfield describes Simon Girty as interpreter and messenger.",
             "at": [
               36,
               -32
@@ -354,17 +378,23 @@
           },
           {
             "id": "blu",
-            "name": "Blue Jacket · Shawnee and associates",
-            "short": "Blue Jacket",
+            "name": "Shawnee and other Ohio parties",
+            "short": "Ohio parties",
             "kind": "Ohio country parties",
-            "note": "The article identifies Blue Jacket with the group of about 600, mainly Shawnee. The participating leaders argued for moving against the settlements along the Licking.",
+            "note": "McKee describes the decision of a council of chiefs from several nations. The modern article names Blue Jacket. The correspondence does not establish his personal command of the combined force.",
             "at": [
               48,
               -28
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Return to the Ohio"
+            "location": "East of Return to the Ohio",
+            "roster": [
+              {
+                "name": "Blue Jacket",
+                "role": "Attributed leadership in the article"
+              }
+            ]
           },
           {
             "id": "gra",
@@ -378,7 +408,362 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "McKee reports over 700 Indigenous participants after the junction on the Ohio, with about 200 in his advance party. Filson’s account gives roughly 600 for the whole expedition. Bird confirms McKee’s presence during negotiations and names George Girty on the return. Butterfield distinguishes Simon’s interpreting role. De Peyster’s August 4 letter counts about 150 prisoners arriving with Bird and expects about 350 altogether. None of those prisoner counts measures the garrisons.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Isaac Ruddle and local households",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Ruddle",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Henry Bird, McKee and allied leaders",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Bird",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Alexander McKee",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "rud": {
+          "name": "Ruddle · Ruddle’s Station",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Ruddle",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "mar": {
+          "name": "Martin’s Station · Residents",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "note": "The post and its surrender are attested. Household membership and service are separate questions."
+        },
+        "bir": {
+          "name": "Bird · Detroit column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Bird",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "8th Foot detachment",
+              "role": "King’s Regiment",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Detroit militia",
+              "role": "Provincial contingent",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Attached detachment",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Homan",
+              "role": "Bombardier, later report from the Miami country",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "George Girty",
+              "role": "Accompanied Bird on the return, July 1 letter",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "Homan’s later correspondence confirms his connection to the expedition. His station at either surrender is unresolved."
+        },
+        "oda": {
+          "name": "Odawa and Ojibwe · Lake parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "note": "Butterfield gives about a hundred from the lakes. The specific communities come from the article."
+        },
+        "mck": {
+          "name": "McKee · British Indian Department",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander McKee",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Simon Girty",
+              "role": "Emissary to Ruddle’s Station",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "blu": {
+          "name": "Shawnee and other Ohio parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Blue Jacket",
+              "role": "Attributed leadership in the article",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The letters describe collective decisions. McKee does not name an overall commander of the Ohio parties."
+        },
+        "gra": {
+          "name": "Grant’s Station party · Detached",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "note": "Bird mentions an abandoned fort and McKee mentions two. Neither establishes the article’s identification and strength for the detached party."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -418,7 +803,7 @@
       }
     },
     {
-      "time": "21–22 June",
+      "time": "Late June",
       "title": "The first station",
       "focus": "Ruddle’s Station",
       "caption": "An advance party reaches Ruddle’s Station at night. There is a brief exchange next morning. At midday Bird arrives with his main body. The people inside show a white flag. Simon Girty carries a message.",
@@ -454,10 +839,10 @@
       }
     },
     {
-      "time": "22 June",
+      "time": "Surrender",
       "title": "A promise breaks down",
       "focus": "Ruddle’s enclosure",
-      "caption": "Bird and McKee agree to Ruddle’s request. People entering the post seize captives and separate families. A portion of the prisoners eventually reaches the British party. Most remain with other groups.",
+      "caption": "Bird and McKee agree to Ruddle’s request. People entering the post seize captives and separate families. Bird and McKee give different accounts of how many prisoners then came under British control.",
       "why": "The accounts disagree sharply on the number killed. The surrender divided the residents among groups with different destinations. The experience of enslaved inhabitants is particularly difficult to trace.",
       "watch": {
         "rud": "Taken prisoner",
@@ -497,7 +882,7 @@
       "time": "Next post",
       "title": "Martin’s Station surrenders",
       "focus": "Martin’s Station",
-      "caption": "The expedition’s leaders agree on new conditions before moving on. The residents of Martin’s Station surrender without a fight and enter British custody. The post is burned.",
+      "caption": "Residents at Martin’s Station surrender without a fight. McKee reports that guards take charge of the prisoners. Bird describes another breach of the surrender terms.",
       "why": "Some leaders want to continue toward Bryan Station and Lexington. Bird points to diminishing food and the number of prisoners. A smaller party continues toward Grant’s Station on its own.",
       "watch": {
         "mar": "Accepts terms",

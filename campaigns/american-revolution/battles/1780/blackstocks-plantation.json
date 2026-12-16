@@ -11,7 +11,7 @@
     "Following Fishdam Ford, Thomas Sumter crossed the Broad and met Georgia militia. His growing force threatened Ninety Six. Cornwallis recalled Banastre Tarleton from the pursuit of Francis Marion. A warning from a deserter helped Sumter turn back before Tarleton could cut off the column.",
     "Above the Tyger River, Thomas Brandon suggested a halt at William Blackstock’s farm. The militia gathered near its house, fences and outbuildings. Tarleton came up with his mounted party well ahead of the rest of his column."
   ],
-  "review": "The Trust includes McArthur’s Highlanders on the field. Check their arrival against the smaller advance in the NPS handbook. Tarleton’s loss report of about fifty is far below the Trust’s 192. James Jackson recalled an early wound to Sumter, while the Trust and Wikipedia place it late. Sources call the result a Patriot success, a draw or a British recovery of the ground.",
+  "review": "Cornwallis gives 1,000 opponents and 270 under Tarleton. McCrady estimates only 420 militia. Tarleton gives 250 in the advance. Neither British account places the Highlanders in the fighting. Compare the rank of Money, the timing of Sumter’s wound, command under Twiggs and the incompatible loss estimates.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,36 @@
       "American Battlefield Trust · Blackstock’s Plantation · Command passes to Twiggs",
       "https://www.battlefields.org/learn/revolutionary-war/battles/blackstocks-plantation",
       "Lists the officers around the farm and describes the movements of Twiggs, Money, Lacey, Skinner and the mounted party."
+    ],
+    [
+      "George F. Nafziger · 780KAE · Battle of Blackstocks, 20 November 1780",
+      "https://web.archive.org/web/20161223080526id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780KAE.pdf",
+      "Page 1, state groups, Sumter, 900–1,000 militia, Tarleton, Money, 80 from the 63rd and 190 from the Legion. Cites Lumpkin."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Pages 177–180, 170 cavalry, eighty of the 63rd, Skinner’s troop, following infantry, Money and the losses."
+    ],
+    [
+      "Benjamin Franklin Stevens, ed. · The Campaign in Virginia, 1781, vol. I",
+      "https://archive.org/details/campaigninvirgin01stevrich",
+      "Cornwallis to Clinton, December 3, pp. 306–307. Brierley’s Ferry, 190 cavalry, 80 infantry, the rank and fate of Money, Gibson, Cope and Skinner’s parent regiment."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 826–829, 420 under Sumter, assignments to house, woodland and reserve, the transfer to Twiggs and comparison of casualties."
+    ],
+    [
+      "Hugh McCall · The History of Georgia, vol. II",
+      "https://archive.org/details/historyofgeorgia02mcca",
+      "Pages 343–346, Hampton, Twiggs and the arrangement at the house. McCrady draws on this account."
+    ],
+    [
+      "Benjamin Franklin Stevens, ed. · The Campaign in Virginia, 1781, vol. II",
+      "https://archive.org/details/campaigninvirgin02stevuoft",
+      "Index under Money, John. Ensign in 1773 and lieutenant in 1775, Cornwallis’s aide and commander of the detachment."
     ]
   ],
   "view": [
@@ -282,14 +312,24 @@
             "commanders": [
               "John Twiggs"
             ],
-            "note": "Colonel John Twiggs led Georgians in front of the farm and took over when Sumter fell. The Trust describes about one hundred men in this party.",
+            "note": "McCrady places Clarke, Candler and Jackson with Colonel John Twiggs. The Trust gives about a hundred men. Twiggs took command when Sumter was wounded. The timing is disputed.",
             "at": [
               -2,
               5
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Lower pasture"
+            "location": "Lower pasture",
+            "roster": [
+              {
+                "name": "Elijah Clarke",
+                "role": "Colonel, Georgia militia"
+              },
+              {
+                "name": "William Candler",
+                "role": "Major, Georgia militia"
+              }
+            ]
           },
           {
             "id": "ham",
@@ -395,7 +435,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "South of Tyger crossing"
+            "location": "South of Tyger crossing",
+            "roster": [
+              {
+                "name": "Thomas Brandon",
+                "role": "Listed with the South Carolina militia, station uncertain"
+              }
+            ]
           }
         ]
       },
@@ -416,7 +462,7 @@
             "commanders": [
               "Banastre Tarleton"
             ],
-            "note": "Lieutenant Colonel Banastre Tarleton pressed ahead with fewer than two hundred horsemen and about ninety mounted infantry according to the NPS account.",
+            "note": "Tarleton gives his advance as 170 Legion cavalry and 80 mounted men of the 63rd. Cornwallis reports 190 cavalry and 80 infantry. Tarleton says his light infantry and Legion infantry were still coming up after dark.",
             "at": [
               -6,
               38
@@ -434,14 +480,24 @@
             "commanders": [
               "John Money"
             ],
-            "note": "Major John Money brought forward a party of the 63rd. The Trust estimates eighty. Money was mortally wounded near the buildings.",
+            "note": "Cornwallis identifies his aide John Money as a lieutenant commanding the mounted detachment of the 63rd. Tarleton agrees. Nafziger and the Trust give major. Money died of his wounds a few days later.",
             "at": [
               11,
               30
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Lower pasture"
+            "location": "Southeast of Lower pasture",
+            "roster": [
+              {
+                "name": "Lieutenant Gibson",
+                "role": "63rd, killed"
+              },
+              {
+                "name": "Lieutenant Cope",
+                "role": "63rd, killed"
+              }
+            ]
           },
           {
             "id": "ski",
@@ -451,7 +507,7 @@
             "commanders": [
               "Skinner"
             ],
-            "note": "Lieutenant Skinner’s horsemen encountered Lacey’s mounted party. The Trust describes them as part of the Legion contingent.",
+            "note": "Cornwallis identifies Lieutenant Skinner of the 16th serving with the Legion. Tarleton gives him a troop of cavalry. His men are included in the Legion contingent.",
             "at": [
               -23,
               33
@@ -466,13 +522,625 @@
             "name": "McArthur · Reported support",
             "short": "McArthur",
             "kind": "Highlanders",
-            "note": "The Trust places Major McArthur’s Highlanders at the farm. Other accounts stress how far behind most infantry remained. The marker records a reported presence with no additional strength assigned.",
+            "note": "Cornwallis places McArthur and the 1st Battalion of the 71st at Brierley’s Ferry and describes only the cavalry and mounted 63rd with Tarleton. The Trust places Highlanders at the farm. This marker is disputed and adds no men to the comparison.",
             "rows": 3,
             "columns": 4
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Nafziger’s 270 agree with Cornwallis’s 190 cavalry plus 80 from the 63rd. Tarleton counts 170 cavalry plus 80. He and Cornwallis put the infantry following the advance too far back to join it. The Trust includes McArthur’s Highlanders. Cornwallis and Tarleton both call Money lieutenant, confirmed by Stevens’s index. Nafziger and the Trust call him major. American strength ranges from McCrady’s 420 to Cornwallis’s 1,000. The displayed totals use Cornwallis’s estimates.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Thomas Sumter’s combined militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Sumter",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 1000,
+            "rating": "disputed",
+            "sources": [
+              4,
+              5,
+              7,
+              8
+            ]
+          }
+        },
+        {
+          "name": "Banastre Tarleton’s advance",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 270,
+            "rating": "disputed",
+            "sources": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        }
+      ],
+      "units": {
+        "sum": {
+          "name": "Sumter · Combined command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Sumter",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Thomas Sumter",
+              "role": "South Carolina",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "James Jackson",
+              "role": "Georgia",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "James Jackson belongs to the Georgia contingent. The accounts differ on when command passed."
+        },
+        "twi": {
+          "name": "Twiggs · Forward Georgians",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Twiggs",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Elijah Clarke",
+              "role": "Colonel, Georgia militia",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "William Candler",
+              "role": "Major, Georgia militia",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "ham": {
+          "name": "Hampton · Barn party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Hampton",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "bra": {
+          "name": "Bratton · Farm and fences",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "William Bratton",
+              "role": "Carolina militia",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Thomas Taylor",
+              "role": "Carolina militia",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "James McCall",
+              "role": "Carolina militia",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "lac": {
+          "name": "Lacey and Hill · Wooded right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "Edward Lacey",
+              "role": "Mounted party",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "William Hill",
+              "role": "Militia",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "McCrady groups Hill with Bratton and Taylor, with Lacey covering the right."
+        },
+        "win": {
+          "name": "Winn · Reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Winn",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Thomas Brandon",
+              "role": "Listed with the South Carolina militia, station uncertain",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "tar": {
+          "name": "Tarleton · Legion horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "mon": {
+          "name": "Money · 63rd Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Money",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Gibson",
+              "role": "63rd, killed",
+              "rating": "documented",
+              "sources": [
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Lieutenant Cope",
+              "role": "63rd, killed",
+              "rating": "documented",
+              "sources": [
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "note": "Command of the detachment is well supported despite the disagreement on rank."
+        },
+        "ski": {
+          "name": "Skinner · Legion detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Skinner",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "mca": {
+          "name": "McArthur · Reported support",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "note": "McArthur’s command is documented in the campaign. His participation is disputed and no extra strength is added."
+        }
+      }
+    }
   },
   "scenes": [
     {

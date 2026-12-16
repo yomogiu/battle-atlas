@@ -28,6 +28,46 @@
       "American Battlefield Trust · Connecticut Farms and Springfield",
       "https://www.battlefields.org/learn/revolutionary-war/battles/connecticut-farms-and-springfield",
       "Compare the June 7 section on Dayton, Maxwell, the burning of the village and the return to the Point with its combined figures."
+    ],
+    [
+      "George F. Nafziger · 780FAA · Continental forces, return for June 1780",
+      "https://web.archive.org/web/20161223080322id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780FAA.pdf",
+      "June return, Maxwell’s brigade. Dayton is with the third regiment and Ogden with the first."
+    ],
+    [
+      "George F. Nafziger · 780FAJ · British forces, Battle of Staten Island, 17 June 1780",
+      "https://web.archive.org/web/20161223080355id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780FAJ.pdf",
+      "The list is headed June 17. Use the regiments only as evidence of the neighboring operation. Compare Carrington’s dates."
+    ],
+    [
+      "New Jersey Archives · Newspaper extracts, second series, vol. IV",
+      "https://archive.org/details/ser2newjerseyrev04newjuoft",
+      "Pages 417–422 and later June reports of the landing, Dayton, the Jersey Brigade and the arrival of the second division."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 18",
+      "https://archive.org/details/writingsofgeorge18wash",
+      "Notes to the June 7 correspondence with the reports from Jonathan Dayton and Gibbs. See also Washington’s June 8 letters from the heights."
+    ],
+    [
+      "Edwin F. Hatfield · History of Elizabeth, New Jersey",
+      "https://archive.org/details/historyofelizabe00hatf",
+      "Pages 487–494, landing order, Stirling, the advance through town, Maxwell’s letter to Livingston on June 14 and the loss of Ensign Moses Ogden."
+    ],
+    [
+      "Carlos E. Godfrey · The Commander-in-Chief’s Guard, Revolutionary War",
+      "https://archive.org/details/bwb_W9-BBK-216",
+      "Page 72 on Hand’s wing and the wounded. See also Daley, Hetfield, Jones and Slocum in the roster."
+    ],
+    [
+      "Henry B. Carrington · Battles of the American Revolution, 1775–1781",
+      "https://archive.org/details/battlesofamerica00carruoft",
+      "Pages 498–500, separate June movements. Distinguish the invasion of June 6–7, Clinton’s June 17 arrival and the June 23 march."
+    ],
+    [
+      "William S. Stryker · The New Jersey Volunteers (Loyalists) in the Revolutionary War",
+      "https://archive.org/details/newjerseyvolunt00strygoog",
+      "June 7 and June 23 paragraphs, two battalions in the New Jersey expeditions."
     ]
   ],
   "view": [
@@ -272,11 +312,33 @@
             "commanders": [
               "Caleb Gibbs"
             ],
-            "note": "Major Caleb Gibbs brought Washington’s Guard forward late in the action. The reported 153 are a detachment from the main army.",
+            "note": "Major Gibbs reported on the advance party on June 8. Godfrey names the wounded and places the Guard under General Hand that evening. The article gives 153 men. The exact strength on the field is uncertain.",
             "people": 153,
             "estimate": true,
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Lieutenant Colfax",
+                "role": "Advance party in Gibbs’s June 8 report"
+              },
+              {
+                "name": "Solomon Daley",
+                "role": "Private, wounded"
+              },
+              {
+                "name": "Stephen Hetfield",
+                "role": "Private, wounded"
+              },
+              {
+                "name": "William Jones",
+                "role": "Private, wounded"
+              },
+              {
+                "name": "John Slocum",
+                "role": "Private, wounded"
+              }
+            ]
           }
         ]
       },
@@ -329,7 +391,7 @@
             "commanders": [
               "Ludwig von Wurmb"
             ],
-            "note": "Colonel Ludwig von Wurmb succeeded Stirling. The article places three Hessian formations in this division.",
+            "note": "The modern article puts Wurmb in charge after Stirling was wounded. Hatfield and Carrington say Knyphausen came to the front himself. Wurmb’s exact authority during that interval remains uncertain.",
             "at": [
               57,
               16
@@ -449,14 +511,583 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      "summary": "Maxwell’s letter names Dayton and distinguishes small militia parties from his main brigade. The June return identifies Dayton’s regiment. It names the other Ogden, a Continental colonel, not Ensign Moses Ogden. Gibbs’s letter confirms the Guard. Stryker records two battalions of New Jersey Volunteers. The June 17 list cannot establish the June 7 divisions. Accounts differ on who took over at the front when Stirling fell.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Maxwell and local militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Knyphausen’s advance",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Knyphausen",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ogd": {
+          "name": "Moses Ogden · Elizabethtown militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Moses Ogden",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 60,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "note": "Hatfield confirms the loss of Ensign Moses Ogden. The group of sixty at the orchard remains a separate claim."
+        },
+        "day": {
+          "name": "Dayton · New Jersey detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Elias Dayton",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "max": {
+          "name": "Maxwell · New Jersey Brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "New Jersey · Militia parties",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              8
+            ]
+          }
+        },
+        "was": {
+          "name": "Washington · Main army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7,
+              9
+            ]
+          }
+        },
+        "gib": {
+          "name": "Gibbs · Commander in Chief’s Guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Caleb Gibbs",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 153,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Lieutenant Colfax",
+              "role": "Advance party in Gibbs’s June 8 report",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Solomon Daley",
+              "role": "Private, wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Stephen Hetfield",
+              "role": "Private, wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "William Jones",
+              "role": "Private, wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "John Slocum",
+              "role": "Private, wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "kny": {
+          "name": "Knyphausen · Expedition command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Knyphausen",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "sti": {
+          "name": "Stirling · First division command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Stirling",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "wur": {
+          "name": "Wurmb · First division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ludwig von Wurmb",
+              "rating": "disputed",
+              "sources": [
+                2,
+                8,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Leib Regiment",
+              "role": "Hesse-Kassel",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Regiment von Donop",
+              "role": "Hesse-Kassel",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Jäger Corps",
+              "role": "Hesse-Kassel",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "note": "Knyphausen leading at the front does not necessarily exclude Wurmb directing part of the division. The succession is unresolved."
+        },
+        "inf": {
+          "name": "First division · British infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "children": [
+            {
+              "name": "37th Foot",
+              "role": "British infantry",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "38th Foot",
+              "role": "British infantry",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "mat": {
+          "name": "Mathew · Second division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Mathew",
+              "rating": "documented",
+              "sources": [
+                2,
+                8,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "22nd Foot",
+              "role": "British and Loyalist infantry",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "57th Foot",
+              "role": "British and Loyalist infantry",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "1st New Jersey Volunteers",
+              "role": "Loyalist",
+              "rating": "limited",
+              "sources": [
+                2,
+                11
+              ]
+            },
+            {
+              "name": "4th New Jersey Volunteers",
+              "role": "Loyalist",
+              "rating": "limited",
+              "sources": [
+                2,
+                11
+              ]
+            }
+          ],
+          "note": "Stryker confirms two battalions at the operation but does not number them here."
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "6–7 Jun",
       "title": "From Staten Island",
       "focus": "Elizabethtown Point",
-      "caption": "Knyphausen’s corps lands around midnight. Stirling is badly wounded early in the march. Wurmb takes over the first division as the leading parties move through Elizabethtown.",
+      "caption": "Knyphausen’s corps lands around midnight. Stirling is badly wounded early in the march. The accounts differ on who then led the first division through Elizabethtown.",
       "why": "The chart begins on the Jersey shore. A change in command slows the advance while militia gather inland.",
       "watch": {
         "sti": "Wounded at the outset",
@@ -559,7 +1190,7 @@
       "time": "Morning",
       "title": "Mathew comes up",
       "focus": "Connecticut Farms",
-      "caption": "Maxwell’s troops and militia dispute the ground around the village. Part of Mathew’s division joins Wurmb. The Americans give way toward Springfield.",
+      "caption": "Maxwell’s troops and militia hold the village for a time. Reinforcements from the second British division arrive and the Americans give way toward Springfield.",
       "why": "Accounts differ about where to place the hours of delay. Both the Trust and the article describe a renewed advance after reinforcements arrive.",
       "watch": {
         "mat": "Reinforces the advance",

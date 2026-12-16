@@ -11,7 +11,7 @@
     "Spain had entered the war against Britain and laid siege to Gibraltar. George Rodney was going to the Caribbean, but his first assignment was to escort supplies to the Rock. South of Portugal he came upon Juan de Lángara’s smaller squadron.",
     "The pursuit continued through the night. The number of ships that surrendered differs from the number delivered to Gibraltar. Follow the Spanish flagship and the two captured vessels that never joined the British prizes there."
   ],
-  "review": "Check San Genaro and San Justo, absent from Lángara’s reported line but included in British accounts. Mahan and British Battles describe both disputed prizes as lost ashore. The modern article has San Eugenio returning to Cádiz. The time Monarca surrendered also varies.",
+  "review": "Rodney and Nafziger list eleven Spanish ships of the line. San Genaro and San Justo are missing from Lángara’s reported line. Accounts disagree about the time of Monarca’s surrender and the fate of San Julián and San Eugenio. The eighteen British ships here combine the pursuit and the recently captured Prince William.",
   "accuracy": "British markers group ships by participation in the chase. A captured vessel leaves the chart after its surrender. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -33,6 +33,41 @@
       "Richard Cannon · Historical Record of the Seventy-first Regiment",
       "https://www.gutenberg.org/ebooks/60449",
       "2nd Battalion, January 1780. Rodney requested the Highlanders for service afloat. No vessel-by-vessel assignments are given."
+    ],
+    [
+      "George F. Nafziger · 780NAAA · Moonlight battle off Gibraltar, 16 January 1780",
+      "https://web.archive.org/web/20170125181137id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780NAAA.PDF",
+      "January 16. Count the British entries above Apollo, compare the flagships and check the two Spanish ships absent from Lángara’s reported line."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. IV",
+      "https://archive.org/details/navalchronologyo04schoiala",
+      "Appendix 188, the source of the compiled order. Several British captains differ from the sailing list in Beatson."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "British sailing order and Spanish squadron, pp. 232–234. Check the flags of Digby and Ross, the British captains and the officers of the Spanish prizes."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 107–110, the separation of two Spanish ships, the pursuit and conflicting accounts of the losses."
+    ],
+    [
+      "George F. Nafziger · 780NKAA · Franco-Spanish Combined Fleets out of Cadiz, 7 November 1780",
+      "https://web.archive.org/web/20170125181214id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780NKAA.PDF",
+      "November 7. A San Eugenio appears again in the combined fleet. A later name match alone cannot prove the ship’s fate."
+    ],
+    [
+      "John Drinkwater · A History of the Siege of Gibraltar, 1779–1783",
+      "https://archive.org/details/historysiegegibr00drin",
+      "Gibraltar journal, arrival of Edgar with the Spanish flagship and of Digby in Prince George."
+    ],
+    [
+      "Godfrey Basil Mundy · The Life and Correspondence of the Late Admiral Lord Rodney, vol. I (1830)",
+      "https://archive.org/details/lifeandcorrespo01mundgoog",
+      "Rodney’s dispatch and enclosure, pp. 220–224. The list counts four Spanish ships of the line as escaped and distinguishes the four prizes taken into Gibraltar."
     ]
   ],
   "view": [
@@ -312,7 +347,7 @@
             "commanders": [
               "George Rodney"
             ],
-            "note": "Admiral George Rodney was ill. Walter Young was his flag captain. Robert Digby in Royal George and John Lockhart-Ross in Prince George also flew flags.",
+            "note": "Walter Young served as Rodney’s flag captain in Sandwich. Digby flew his flag in Prince George and John Lockhart-Ross in Royal George. Drinkwater saw Digby arrive in Prince George at Gibraltar.",
             "at": [
               -42,
               -21
@@ -493,7 +528,709 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5,
+          9
+        ]
+      },
+      "summary": "Rodney lists eleven Spanish ships of the line, including San Genaro and San Justo. Beatson describes nine together. Nafziger follows Schomberg and lists fifteen British ships of the line. The eighteen here include Alcide, Culloden and the prize Prince William. British Battles adds Alfred. The article reverses two flags. Drinkwater, Beatson and the compiled order put Digby in Prince George and Ross in Royal George. The November appearance of a San Eugenio gives reason to question the reported wreck.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Juan de Lángara’s squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Lángara",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                7,
+                10,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 11,
+            "rating": "documented",
+            "sources": [
+              5,
+              7,
+              11
+            ]
+          },
+          "note": "Eleven assigned. The accounts differ on the number in line."
+        },
+        {
+          "name": "George Rodney’s relief fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Rodney",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                7,
+                8,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 18,
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          },
+          "note": "The count of eighteen follows the article’s table. Rosters cover different stages of the voyage."
+        }
+      ],
+      "units": {
+        "fen": {
+          "name": "Fénix · Juan de Lángara",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Lángara",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                7,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "dom": {
+          "name": "Santo Domingo · Ignacio Mendizábal",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ignacio Mendizábal",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "pri": {
+          "name": "Princesa · Manuel León",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Manuel León",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "mon": {
+          "name": "Monarca · Antonio Oyarvide",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Oyarvide",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "del": {
+          "name": "Other prizes · Diligente and companions",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "Diligente",
+              "role": "Antonio Albornoz",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "San Julián",
+              "role": "Juan Rodríguez de Valcárcel, Marqués de Medina",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "San Eugenio",
+              "role": "Antonio Domonte y Ortiz de Zuniga",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "note": "The names of the prizes agree. The loss of two of them remains disputed."
+        },
+        "ret": {
+          "name": "Escaping ships · Toward Cádiz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              5,
+              7,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "San Agustín",
+              "role": "Vicente Doz y Funes",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "San Lorenzo",
+              "role": "Juan de Araoz",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "San Genaro",
+              "role": "Félix Ignacio de Tejada",
+              "rating": "limited",
+              "sources": [
+                2,
+                7,
+                11
+              ]
+            },
+            {
+              "name": "San Justo",
+              "role": "Francisco Urreiztieta",
+              "rating": "limited",
+              "sources": [
+                2,
+                7,
+                11
+              ]
+            }
+          ],
+          "note": "The four names are in the British account. The last two may have been detached. The captain given for San Justo is particularly uncertain."
+        },
+        "van": {
+          "name": "Early arrivals · Edgar and consorts",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              8,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "Edgar",
+              "role": "John Elliot",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Marlborough",
+              "role": "Taylor Penny",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Ajax",
+              "role": "Samuel Uvedale",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Bedford",
+              "role": "Edmund Affleck",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        "flg": {
+          "name": "Rodney · Sandwich group",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Rodney",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                7,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Sandwich",
+              "role": "Walter Young",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Royal George",
+              "role": "John Bourmaster",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Prince George",
+              "role": "Philip Patton",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Monarch",
+              "role": "Adam Duncan",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "George Mackenzie",
+              "role": "Lieutenant colonel, 2nd Battalion of the 73rd Foot",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Highlanders of the 73rd",
+              "role": "Distributed among ships as marines after the January 8 captures",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "cap": {
+          "name": "Defence group · Pursuit of Fénix",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Defence",
+              "role": "James Cranston",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Montagu",
+              "role": "John Houlton",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Bienfaisant",
+              "role": "John MacBride",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Cumberland",
+              "role": "Joseph Peyton",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        "rem": {
+          "name": "Other pursuers · Alcide and consorts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Alcide",
+              "role": "John Brisbane",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Culloden",
+              "role": "George Balfour",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Invincible",
+              "role": "Samuel Cornish",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Resolution",
+              "role": "Sir Chaloner Ogle",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Terrible",
+              "role": "John Leigh Douglas",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Prince William",
+              "role": "Erasmus Gower",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "note": "These vessels did not necessarily operate as a group. The sailing list predates the capture of Prince William."
+        },
+        "apo": {
+          "name": "Apollo · Philemon Pownoll",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philemon Pownoll",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

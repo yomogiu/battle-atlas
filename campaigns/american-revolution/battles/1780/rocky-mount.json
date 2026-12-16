@@ -11,7 +11,7 @@
     "Victory over Christian Huck brought more men into Thomas Sumter’s militia. The British post that had sent Huck out still stood on a hill on the west bank of the Catawba. George Turnbull had New York Volunteers and militia from Camden there.",
     "Sumter met William Richardson Davie in the Waxhaws. As Sumter crossed the river for Rocky Mount, Davie would appear before another British outpost at Hanging Rock. The larger battle there lay a week ahead."
   ],
-  "review": "The Trust and South Carolina Encyclopedia use 30 July. Wikipedia gives 31 July or 1 August, 300 attackers and 600 defenders. Compare the Trust’s 500 and 300 with Lossing’s 600-plus recruits and 150 New York Volunteers plus militia. Check the garrison perimeter party, Land’s versus Blair’s Ford, identity of Neal or Neil, Catawba guide, losses and the later encounter with reinforcements.",
+  "review": "The Trust and South Carolina Encyclopedia give July 30. McCrady dates the attack August 1. Compare the size of the marching force with those at the post. The crossing, Neel’s given name, losses, the outer party and reinforcements remain disputed.",
   "accuracy": "The chart shortens the distance between the two posts. Only the main British garrison and Sumter’s western force enter the comparison. Terrain and the paths of the eastern diversion are approximate. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,21 @@
       "South Carolina Encyclopedia · Williamson’s Plantation",
       "https://www.scencyclopedia.org/sce/entries/williamson%c2%92s-plantation-battle-of/",
       "Turnbull’s earlier command of the post and the detachment sent out under Huck."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Pages 93–94 on Rocky Mount, Turnbull’s force and the late July march. Compare the larger estimate in the dispatch reporting the attack."
+    ],
+    [
+      "John H. Wheeler · Historical Sketches of North Carolina",
+      "https://archive.org/details/historicalsketch00whee",
+      "Halifax County, pp. 191–192. Joint plan, Turnbull’s contingent, the loss of Andrew Neal and Davie’s separate action."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 623–625, plan for the two posts, Andrew Neel, British losses and Davie’s account of the other action."
     ]
   ],
   "view": [
@@ -289,7 +304,7 @@
             "commanders": [
               "Thomas Sumter"
             ],
-            "note": "The Trust puts five hundred with Thomas Sumter crossing the Catawba. Lossing gives over six hundred with him earlier. Detachments counted here are part of his marching force.",
+            "note": "The Trust places 500 with Sumter. Lossing counts over 600 earlier. Tarleton estimates 900 and prints a report of 1,200. The comparison excludes Davie’s simultaneous movement toward Hanging Rock.",
             "at": [
               20,
               -30
@@ -330,10 +345,10 @@
           },
           {
             "id": "nea",
-            "name": "Neal · Militia party",
-            "short": "Neal",
+            "name": "Neel · Militia party",
+            "short": "Neel",
             "kind": "Lieutenant colonel",
-            "note": "The Trust names Thomas Neal. Lossing gives Colonel Neil. Both describe the loss of this officer, two other men and a Catawba man whom the Trust identifies as a guide.",
+            "note": "Wheeler names Colonel Andrew Neal and McCrady gives Andrew Neel. The Trust gives Thomas Neal. Lossing and the Trust identify two militiamen and a Catawba man among the dead. Wheeler and McCrady instead count five men with the colonel.",
             "rows": 2,
             "columns": 2,
             "roster": [
@@ -345,6 +360,9 @@
                 "name": "Two militiamen",
                 "role": "Killed with Neal"
               }
+            ],
+            "commanders": [
+              "Andrew Neel"
             ]
           },
           {
@@ -486,7 +504,475 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Tarleton counts 150 provincials and 150 militia under Turnbull. Wheeler confirms 150 New York Volunteers and additional militia. Their accounts do not resolve whether the outer party was included. Sumter’s estimates vary from 300 to 1,200 across reports, and some concern the march. Wheeler and McCrady favor Andrew over Thomas for the officer killed. The separate force at Hanging Rock is excluded from both totals.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Patriot militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Sumter",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3,
+              7
+            ]
+          }
+        },
+        {
+          "name": "Crown posts",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Turnbull",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 300,
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              7,
+              8
+            ]
+          },
+          "note": "The comparison follows the split in Tarleton and the Trust. The article gives 600."
+        }
+      ],
+      "units": {
+        "sum": {
+          "name": "Sumter · Main body",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Sumter",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Colonel Irvine",
+              "role": "Named in Lossing",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Colonel Lacy",
+              "role": "Named in Lossing",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Captain McClure",
+              "role": "Named in Lossing",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Gaston family members",
+              "role": "Individual names to check",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "win": {
+          "name": "Winn · Advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Winn",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "nea": {
+          "name": "Neel · Militia party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Neel",
+              "rating": "disputed",
+              "sources": [
+                3,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Catawba guide",
+              "role": "Killed, name unverified",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Two militiamen",
+              "role": "Killed with Neal",
+              "rating": "limited",
+              "sources": [
+                1,
+                3,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "The sources agree that the officer fell. The death toll differs and only the Trust identifies a guide."
+        },
+        "hil": {
+          "name": "Hill · Volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Jemmy Johnson",
+              "role": "Sergeant, named in the Trust account",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "dav": {
+          "name": "Davie · Diversion to the east",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "Dragoons",
+              "role": "About forty",
+              "rating": "documented",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Mounted riflemen",
+              "role": "About forty",
+              "rating": "documented",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "tur": {
+          "name": "Turnbull · Rocky Mount",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Turnbull",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "New York Volunteers",
+              "role": "150 provincials",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Camden militia",
+              "role": "150 Loyalists",
+              "rating": "documented",
+              "sources": [
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        "ext": {
+          "name": "Outer camp · Loyalists",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "note": "The relationship of the hundred outside to the other two groups is uncertain."
+        },
+        "bry": {
+          "name": "Bryan · Hanging Rock",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Bryan",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The eastern camp is a separate post. Only a portion of the regiment met Davie."
+        },
+        "rei": {
+          "name": "Reinforcements · On the road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -639,7 +1125,7 @@
       "time": "Morning",
       "title": "A demand for surrender",
       "focus": "Rocky Mount",
-      "caption": "Sumter’s men close on the post. Lieutenant Colonel Neal, two militiamen and a Catawba guide are killed. Turnbull refuses to surrender. The fighting resumes.",
+      "caption": "Sumter’s men close on the post. Colonel Neel and several others are killed. The accounts disagree on their number. Turnbull refuses to surrender and the fighting resumes.",
       "why": "The Trust and Lossing agree on these four deaths. The Trust counts six wounded and two captured as well. Lossing lists ten wounded. The figures for the later encounter on the road belong to a separate event.",
       "watch": {
         "nea": "Losses near the post",

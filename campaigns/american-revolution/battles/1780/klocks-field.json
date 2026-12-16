@@ -12,7 +12,7 @@
     "Colonel John Brown left Fort Paris that morning expecting to encounter an isolated party. Brigadier General Robert Van Rensselaer, pursuing along the other bank of the Mohawk, would meet Johnson on a different field near nightfall.",
     "Johnson led one of three expeditions planned by Frederick Haldimand. Major Christopher Carleton went down the Champlain corridor. Captain John Munro led a smaller party toward Ballston. Neither of those parties belongs in Johnson’s count on the Mohawk."
   ],
-  "review": "The 950 with Van Rensselaer belong to the later engagement. Brown’s 360 are a separate morning estimate. Verify the distribution of the 940 in Johnson’s expedition, including the Seneca parties. Stone gives the right of Johnson’s line to regulars while the article names Butler’s Rangers. The accounts of the withdrawal and pursuit differ.",
+  "review": "Brown’s morning force is separate. The evening estimates for Van Rensselaer range from 950 to 1,500. DuBois puts Rangers on Johnson’s right and regulars in the center. Stone gives a different order. The size of the Oneida party and the Seneca, artillery and independent company assignments remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -29,6 +29,21 @@
       "Journal of the American Revolution · Ballston Raid of 1780: Military Operation or a Time to Settle Old Scores",
       "https://allthingsliberty.com/2017/12/ballston-raid-1780-military-operation-time-settle-old-scores/",
       "The section on Haldimand’s three coordinated expeditions gives Johnson over 900, Carleton over 700, and under 200 with Munro. These are separate commands on different routes."
+    ],
+    [
+      "State of New York · Public Papers of George Clinton, VI",
+      "https://archive.org/details/publicpapersofge06innewy",
+      "Pages 692–700, sworn testimony by Harper, DuBois, Clyde and others at the inquiry into Van Rensselaer’s conduct. Compare the named columns and the Rangers’ position with Stone."
+    ],
+    [
+      "Ernest Cruikshank · The Story of Butler’s Rangers and the Settlement of Niagara (1893)",
+      "https://archive.org/details/storyofbutlersra00crui",
+      "Pages 82–87, orders to Butler, Brown’s force, the roles of Brant, McDonnell and the regulars, the Oneida and the pursuit."
+    ],
+    [
+      "Sir John Johnson · Orderly Book during the Oriskany Campaign, annotated edition, 1882",
+      "https://archive.org/details/orderlybookofsir00john",
+      "Appendix on Klock’s Field, composition of the pursuing force and the opposing lines at the orchard. The commentary on the 1780 action is separate from the earlier orderly book."
     ]
   ],
   "view": [
@@ -306,7 +321,7 @@
             "commanders": [
               "Robert Van Rensselaer"
             ],
-            "note": "Brigadier General Robert Van Rensselaer pursued from Schenectady. His force grew to about 950 by the later action.",
+            "note": "The battle article estimates 950 by evening. Stone and Cruikshank give about 1,500. The reports draw on different stages in a march with several reinforcements and no single confirmed count on the field.",
             "at": [
               59,
               36
@@ -317,10 +332,10 @@
           },
           {
             "id": "cuy",
-            "name": "Cuyler · Two Albany columns",
+            "name": "Cuyler and Whiting · Militia columns",
             "short": "Cuyler",
             "kind": "County militia",
-            "note": "Stone names Colonel Cuyler on the left. The Albany militia had been marching through much of the previous day and night.",
+            "note": "DuBois testified that Cuyler commanded the left and Whiting the center. Other testimony describes Rensselaer’s and Whiting’s regiments in the center. The two columns share this marker.",
             "at": [
               45,
               34
@@ -330,22 +345,26 @@
             "children": [
               {
                 "name": "Albany militia",
-                "role": "Left column",
+                "role": "Cuyler on the left",
                 "offset": [
                   -2.1,
                   0
                 ]
               },
               {
-                "name": "Albany militia",
-                "role": "Middle column",
+                "name": "Center militia",
+                "role": "Whiting, with Rensselaer’s regiment",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "East of Fort Plain"
+            "location": "East of Fort Plain",
+            "commanders": [
+              "Colonel Cuyler",
+              "Colonel Whiting"
+            ]
           },
           {
             "id": "dub",
@@ -355,7 +374,7 @@
             "commanders": [
               "Louis DuBois"
             ],
-            "note": "Colonel Louis DuBois had crossed and returned on news of Brown’s defeat. Lieutenant Colonel John Harper pressed for another immediate crossing.",
+            "note": "DuBois sent levies to support Brown and recalled them on news of the defeat. John Harper testified about the crossing, his own command of Indigenous men in the advance and his service under DuBois.",
             "at": [
               13,
               27
@@ -372,8 +391,8 @@
                 ]
               },
               {
-                "name": "2nd New York Levies",
-                "role": "Lt. Col. John Harper",
+                "name": "Harper’s party",
+                "role": "John Harper, serving under DuBois",
                 "offset": [
                   2.1,
                   0
@@ -407,7 +426,7 @@
             "commanders": [
               "Louis Cook"
             ],
-            "note": "Louis Cook, Akiatonharónkwen, led Oneida warriors across the Mohawk. They appear separately from the county militia.",
+            "note": "Stone names Louis with Oneida warriors. The summary gives 50, the Johnson volume 60 and Cruikshank nearly a hundred. Harper also reports leading Indigenous men ahead of the center. His men may overlap this party.",
             "people": 50,
             "estimate": true,
             "at": [
@@ -426,7 +445,7 @@
             "commanders": [
               "McKean"
             ],
-            "note": "Captain McKean and his volunteers accompanied the Oneida party. Stone also places Colonel Morgan Lewis with supporting troops.",
+            "note": "Stone gives Captain McKean eighty volunteers and names Morgan Lewis in support. The Johnson volume gives sixty. McKean’s men and the Oneida are shown separately.",
             "at": [
               21,
               36
@@ -520,7 +539,7 @@
             "name": "Butler’s Rangers · Provincial detachment",
             "short": "Butler’s Rangers",
             "kind": "Rangers",
-            "note": "The Rangers opposed Brown and later appear near the river in the modern account. John McDonell’s company became separated.",
+            "note": "DuBois placed the Rangers beside the river on Johnson’s right. Stone put regulars there. Cruikshank describes McDonnell’s service against Brown and later separation from Johnson.",
             "at": [
               38,
               1
@@ -595,7 +614,624 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Brown’s 360 are a morning estimate. For the later pursuit the battle article gives 950, Stone and Cruikshank about 1,500. DuBois names Cuyler on the left and Whiting in the center. He puts Johnson’s Rangers by the river and regulars in the center, differing from Stone. Johnson’s roughly 940 on the expedition include people who separated during the march. Orders for the 8th, 34th and Rangers are not an evening return.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "American and Oneida",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Brown",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Robert Van Rensselaer",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Johnson’s expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Johnson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bro": {
+          "name": "Brown · Fort Paris",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Brown",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 360,
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "children": [
+            {
+              "name": "Massachusetts levies",
+              "role": "Morning detachment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "New York militia",
+              "role": "Morning detachment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Van Rensselaer · Pursuing force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Van Rensselaer",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "cuy": {
+          "name": "Cuyler and Whiting · Militia columns",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Cuyler",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Colonel Whiting",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Albany militia",
+              "role": "Cuyler on the left",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Center militia",
+              "role": "Whiting, with Rensselaer’s regiment",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "dub": {
+          "name": "DuBois · New York levies",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis DuBois",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "DuBois’s levies",
+              "role": "Maj. Van Benschoten",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Harper’s party",
+              "role": "John Harper, serving under DuBois",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "John Harper testified in person. Stone names William Harper in a passage on the disputed delay."
+        },
+        "cly": {
+          "name": "Clyde · Tryon militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Clyde",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "one": {
+          "name": "Akiatonharónkwen · Oneida",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Cook",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 50,
+            "rating": "disputed",
+            "sources": [
+              2,
+              5,
+              6
+            ]
+          },
+          "note": "The estimates may include different parties. Harper’s testimony does not authorize adding a second count."
+        },
+        "mck": {
+          "name": "McKean · Volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "McKean",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "joh": {
+          "name": "Johnson · King’s Royal Regiment of New York",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Johnson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "reg": {
+          "name": "Regulars · 8th and 34th Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "8th Foot",
+              "role": "King’s Regiment",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "34th Foot",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Ten men reported",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "bra": {
+          "name": "Brant · Volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          "note": "Cruikshank describes a foot wound at Stone Arabia. The marker follows the party later in the day."
+        },
+        "but": {
+          "name": "Butler’s Rangers · Provincial detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "note": "The right wing follows DuBois’s testimony. Stone places regulars there."
+        },
+        "jag": {
+          "name": "Jägers and independents · Detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "Hesse-Hanau Jägers",
+              "role": "German and provincial troops",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Leake’s Independent Company",
+              "role": "German and provincial troops",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Leake’s party belongs to the expedition. Its location in this encounter is unresolved."
+        },
+        "sen": {
+          "name": "Seneca · Expedition parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "children": [
+            {
+              "name": "Sayenqueraghta",
+              "role": "Seneca leader",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Cornplanter",
+              "role": "Seneca leader",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The two leaders appear in the overview of the expedition. The record checked here does not establish a separate roll or station for either."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -780,7 +1416,7 @@
       "time": "Evening",
       "title": "On the Klock farm",
       "focus": "Klock’s Field",
-      "caption": "The two Albany columns face Johnson on the flats. DuBois, Clyde, McKean and the Oneida move farther north. Brant’s volunteers and the Jägers give ground on Johnson’s left.",
+      "caption": "Cuyler and Whiting meet Johnson on the flats. DuBois and Clyde move farther north. Oneida and other volunteers move ahead. Brant’s men and the Jägers give ground on Johnson’s left.",
       "why": "Different parts of the American force experience different results. The Albany militia fall back as the right reaches beyond Johnson’s line.",
       "watch": {
         "dub": "Extends beyond Johnson’s left",

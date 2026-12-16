@@ -11,7 +11,7 @@
     "George Rodney arrived in the Caribbean after relieving Gibraltar. Luc Urbain du Bouëxic, comte de Guichen, had succeeded d’Estaing. The two fleets met west of Martinique during French operations with the governor, the marquis de Bouillé.",
     "An order to engage the ship opposite meant different things to different captains. The British leading ship headed for the head of the French line while Rodney expected the leaders to turn in sooner. Follow Stirling Castle and Sandwich as their courses separate."
   ],
-  "review": "Use 22 French ships of the line from the named list and French returns cited by Mahan in note 78. Rodney reported 23 plus a smaller ship. The article’s summary uses 23. Verify Carkett’s reading of the signals and whether Sandwich actually passed through the French line.",
+  "review": "The French tables yield 22 ships. Rodney estimated 23 plus a smaller ship. Beatson’s April 17 line numbers 20 British ships, with Centurion in support. The combined April and May order includes later arrivals. Accounts differ on Carkett’s reading of the signals and the passage of Sandwich through the French line.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -28,6 +28,41 @@
       "David Hannay · Rodney",
       "https://www.gutenberg.org/ebooks/52155",
       "Account of the 17 April action, Carkett’s role and his subsequent defense. Hannay gives 23 French ships, illustrating the difference from the French return."
+    ],
+    [
+      "George F. Nafziger · 780NDAB · Actions of Martinique, 17 April, 15 May & 19 May 1780",
+      "https://web.archive.org/web/20170125181157id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780NDAB.PDF",
+      "Combined April and May list, pp. 1–2. Souverain twice, Triumph and Preston, and the flag on Triomphant require comparison with dated orders."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. IV",
+      "https://archive.org/details/navalchronologyo04schoiala",
+      "Appendix 197, the underlying three-action table. Check Pluton near Saint-Michel and the intervening May reinforcements."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Pages 71–73, both lines in order with captains, the French flags and note on Centurion."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "Pages 186–188, the two lines and commanders on April 17. Compare the boundary between van and centre and the reading of Affleck."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Note 183. Numbered British line for April 17, separate supporting and absent ships, and Triumph joining after the first action."
+    ],
+    [
+      "Godfrey Basil Mundy · The Life and Correspondence of the Late Admiral Lord Rodney, vol. I (1830)",
+      "https://archive.org/details/lifeandcorrespo01mundgoog",
+      "Rodney’s account, his assessment of the ships including Trident and the correspondence about Carkett."
+    ],
+    [
+      "Godfrey Basil Mundy · The Life and Correspondence of the Late Admiral Lord Rodney, vol. II (1830)",
+      "https://archive.org/details/lifecorresponden02munduoft",
+      "Appendix E, English line and captains, pp. 405–406. See Crespin, the two commodores and Centurion."
     ]
   ],
   "view": [
@@ -421,7 +456,7 @@
             "commanders": [
               "George Rodney"
             ],
-            "note": "Admiral George Rodney in Sandwich, with Captain Walter Young, later singled out the movements of Yarmouth and Cornwall.",
+            "note": "Walter Young captained Rodney’s flagship Sandwich. Beatson, Troude and the appendix to Rodney’s correspondence give Crespin in Suffolk. The article and Schomberg give Christian, whom Beatson lists in La Fortunee.",
             "at": [
               29,
               -11
@@ -463,7 +498,7 @@
               },
               {
                 "name": "Suffolk",
-                "role": "Hugh Cloberry Christian",
+                "role": "Captain Crespin · April 17 order",
                 "offset": [
                   -5.6,
                   3.8
@@ -484,6 +519,12 @@
                   5.6,
                   3.8
                 ]
+              }
+            ],
+            "roster": [
+              {
+                "name": "Thomas Collingwood",
+                "role": "Commodore aboard Grafton"
               }
             ]
           },
@@ -551,6 +592,12 @@
                   3.8
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "William Hotham",
+                "role": "Commodore aboard Vengeance"
+              }
             ]
           },
           {
@@ -572,7 +619,894 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          4
+        ]
+      },
+      "summary": "The April 17 French tables give 22 ships. Nafziger’s three-action list repeats Souverain, omits Pluton and includes Dauphin Royal. The underlying table places Pluton after Saint-Michel. For Britain, Beatson numbers 20, assigns Centurion to support, excludes Preston and dates Triumph’s arrival after April 17. Trident, absent in the compilation, is in the dated line and Rodney’s account. Captain Crespin is better supported than Christian in Suffolk.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "De Guichen’s fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Guichen",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 22,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "note": "Rodney’s larger estimate concerned his view of the enemy. The count here uses the French lists."
+        },
+        {
+          "name": "George Rodney’s fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Rodney",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 20,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "note": "The twenty represent the numbered line only."
+        }
+      ],
+      "units": {
+        "van": {
+          "name": "De Sade · White and Blue squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Destin",
+              "role": "François-Louis du Maitz de Goimpy",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Vengeur",
+              "role": "Jean-Georges du Croiset de Retz",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Saint Michel",
+              "role": "the Chevalier d'Aymar",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Pluton",
+              "role": "Joseph Léon de La Marthonie",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Triomphant",
+              "role": "Charles-René de Gras-Préville",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Souverain",
+              "role": "Jean-Baptiste de Glandevès du Castellet",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Solitaire",
+              "role": "Louis-Toussaint Champion de Cicé",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Citoyen",
+              "role": "Armand-Claude Poute de Nieuil",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "The printed compilation reads De Larde. French tables put de Sade in Triomphant. Chevalier groups Citoyen with the centre."
+        },
+        "gui": {
+          "name": "De Guichen · White squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Guichen",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Caton",
+              "role": "Georges-François de Framond",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Victoire",
+              "role": "Joseph François Auguste Jules d'Albert de Saint-Hippolyte",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Fendant",
+              "role": "Chef d'Escadre Louis-Philippe de Rigaud, Marquis de Vaudreuil",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Couronne",
+              "role": "Pierre-Louis François Buor de La Charoulière",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Palmier",
+              "role": "François-Aymar de Monteil",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Indien",
+              "role": "Jean-François de la Cour de Balleroy",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Actionnaire",
+              "role": "Jean-François Gilart de Larchantel",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "gra": {
+          "name": "De Grasse · Blue squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Joseph Paul de Grasse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Intrépide",
+              "role": "Louis Guillaume de Parscau du Plessix",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Triton",
+              "role": "the Chevalier de Boades",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Magnifique",
+              "role": "François-Louis de Brach",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Robuste",
+              "role": "Chef d'Escadre François Joseph Paul de Grasse",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Sphinx",
+              "role": "Claude-René Pâris de Soulanges",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Artésien",
+              "role": "Antoine de Thomassin de Peynier",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Hercule",
+              "role": "Claude-François Renart d'Amblimont",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "car": {
+          "name": "Stirling Castle · Robert Carkett",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Carkett",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "par": {
+          "name": "Hyde Parker · Forward division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hyde Parker",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                7,
+                8,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Ajax",
+              "role": "Samuel Uvedale",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Elizabeth",
+              "role": "Frederick Maitland",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Princess Royal",
+              "role": "Harry Harmood",
+              "rating": "documented",
+              "sources": [
+                2,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Albion",
+              "role": "George Bowyer",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Terrible",
+              "role": "John Leigh Douglas",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Trident",
+              "role": "Anthony James Pye Molloy",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "rod": {
+          "name": "Rodney · Center division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Rodney",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Grafton",
+              "role": "Thomas Newnham",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Yarmouth",
+              "role": "Nathaniel Bateman",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Cornwall",
+              "role": "Timothy Edwards",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Sandwich",
+              "role": "Walter Young",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Suffolk",
+              "role": "Captain Crespin · April 17 order",
+              "rating": "disputed",
+              "sources": [
+                2,
+                5,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Boyne",
+              "role": "Charles Cotton",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Vigilant",
+              "role": "Sir George Home",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Thomas Collingwood",
+              "role": "Commodore aboard Grafton",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "row": {
+          "name": "Rowley · After division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joshua Rowley",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                8,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Vengeance",
+              "role": "John Holloway",
+              "rating": "documented",
+              "sources": [
+                2,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Medway",
+              "role": "William Affleck",
+              "rating": "disputed",
+              "sources": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Montagu",
+              "role": "John Houlton",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Conqueror",
+              "role": "Thomas Watson",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Intrepid",
+              "role": "Henry St John",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Magnificent",
+              "role": "John Elphinstone",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Hotham",
+              "role": "Commodore aboard Vengeance",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                8,
+                10
+              ]
+            }
+          ],
+          "note": "The British list gives William Affleck in Medway. The French tables have Edmund. Hotham and Holloway were commodore and captain respectively."
+        },
+        "cen": {
+          "name": "Centurion · Richard Braithwaite",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Braithwaite",
+              "rating": "documented",
+              "sources": [
+                2,
+                8,
+                10
+              ]
+            }
+          ],
+          "note": "A supporting ship in the April order. Including it changes the British count."
+        }
+      }
+    }
   },
   "scenes": [
     {

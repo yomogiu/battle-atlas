@@ -11,7 +11,7 @@
     "Governor John Dalling of Jamaica hoped to gain a route into the Spanish provinces of Central America by the San Juan River. His expedition would have to get people and supplies from the Caribbean up to Lake Nicaragua. On the south bank at El Castillo, Juan de Ayssa commanded a fort that blocked the way.",
     "John Polson led the first British expeditionary force. Horatio Nelson’s orders were to escort the ships to the river. The young captain continued inland, leaving his ship near the coast. Neither man would command the later advance toward the lake."
   ],
-  "review": "The Journal gives Ayssa 149 armed defenders, the expedition article 160 with 60 soldiers, and the fortress article 228 in garrison. Check the British companies, the disputed Irish and Miskito contributions and the stages behind cumulative loss estimates near 2,500. Mahan and the Journal describe a later advance to the lake despite the summary saying the British never reached it. November orders and final withdrawal dates also differ.",
+  "review": "Ayssa’s return includes soldiers, families, labourers and fourteen captives from the outpost. Counts of 149 armed defenders, 160 men and 228 in garrison may cover different categories. The April casualty return confirms the Loyal Irish. Coastal auxiliaries, cumulative losses and the final withdrawal date remain uncertain.",
   "accuracy": "Lake Nicaragua is on the left and the Caribbean to the right. The long river and the much shorter trip from Bartola to the fort share one compressed chart. The advance is shown by boat and on the banks. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,31 @@
       "Wikipedia · Fortress of the Immaculate Conception",
       "https://en.wikipedia.org/wiki/Fortress_of_the_Immaculate_Conception",
       "South bank location, different count of the garrison, surrender on 29 April and the occupation into winter."
+    ],
+    [
+      "George F. Nafziger · 780NXAC · Royal Navy squadron at Jamaica 1780",
+      "https://web.archive.org/web/20170126224731id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/780NXAC.pdf",
+      "Jamaica station. Compare the entries for Hinchinbroke and Janus. The annual list does not identify the transports or the river party."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers, vol. II",
+      "https://archive.org/details/kemblepapers00howegoog",
+      "May 15 and July 7–8 and 26 journal entries, June reconnaissance, April 29 prisoner list and April 30 casualty return on pp. 214–215. See also the account on p. 412."
+    ],
+    [
+      "Nicolas, ed. · The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, vol. I",
+      "https://archive.org/details/dispatchesletter0001nich",
+      "Nelson’s account of his service and the notes on the change of command. Letter to Polson in June 1780 and notes on Bulkeley, the Despards and both Mounseys."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 96–98, Polson, the difficulties obtaining craft and the personnel in Nelson’s party."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Note 193, capitulation of Fort St Juan, signed by Polson and Ayssa."
     ]
   ],
   "view": [
@@ -483,7 +508,7 @@
             "commanders": [
               "James Mounsey"
             ],
-            "note": "Lieutenant James Mounsey led the land party in the Journal. This is a detachment of the 79th already present in Polson’s force.",
+            "note": "The Journal identifies James Mounsey of the 79th at Bartola. The regiment also had a Thomas Mounsey, whom Polson sent with the captured colours. The party is already included in the regiment.",
             "rows": 2,
             "columns": 2
           },
@@ -501,13 +526,13 @@
           },
           {
             "id": "lei",
-            "name": "Leigh · Castle garrison",
-            "short": "Leigh",
+            "name": "Leith · Castle garrison",
+            "short": "Leith",
             "kind": "Holding party",
             "commanders": [
-              "Alexander Leigh"
+              "Alexander Leith"
             ],
-            "note": "Sir Alexander Leigh stayed in charge of the castle when Kemble followed the July advance. His strength is unknown.",
+            "note": "Kemble left Sir Alexander Leith in command at the castle on July 8. His journal confirms Leith’s name again when recording his orders on July 31.",
             "rows": 2,
             "columns": 2
           },
@@ -516,7 +541,7 @@
             "name": "July boats · Advance to San Carlos",
             "short": "July boats",
             "kind": "Second river advance",
-            "note": "The Journal gives 250 setting off on 7 July. Kemble followed on the 8th. Edward Marcus Despard reported the position at the lake. The boats represent the travelling party ashore and afloat.",
+            "note": "Kemble recorded about 250 embarking on July 7, including 100 convalescents. He followed on July 8. The June reconnaissance report and the July expedition both describe the entrance to the lake.",
             "people": 250,
             "estimate": true,
             "icon": "boat",
@@ -639,7 +664,730 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The station list places Hinchinbroke at Jamaica. Polson identifies 34 seamen, one sergeant and twelve marines from the ship. His casualty return confirms the 60th, 79th, Loyal Irish and Jamaica Volunteers. Kemble’s July 26 sick return also names the Jamaica Legion and boatmen. His July 8 entry identifies Sir Alexander Leith, printed as Leigh in the article. Ayssa’s signed prisoner list includes families and workers alongside the garrison. It cannot be read as a count of armed defenders.",
+      "sources": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Expedition from Jamaica",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Polson",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Stephen Kemble",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish defence",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Don Juan de Ayssa",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Matías de Gálvez",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "hin": {
+          "name": "Hinchinbrook · Horatio Nelson",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Horatio Nelson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Horatio Nelson",
+              "role": "Captain, detached for service upriver",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Cuthbert Collingwood",
+              "role": "Succeeded Nelson",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            }
+          ]
+        },
+        "trn": {
+          "name": "Penelope and consorts · Transports",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Penelope",
+              "role": "Transport from Jamaica",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Two brigs",
+              "role": "In the expedition article",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Three sloops",
+              "role": "In the expedition article",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Royal George",
+              "role": "Tender in the same account",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "Penelope appears in the Kemble papers. The detailed breakdown of the other craft rests on the expedition article."
+        },
+        "pol": {
+          "name": "Polson · First expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Polson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "60th Royal Americans",
+              "role": "John Polson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "79th Liverpool Blues",
+              "role": "Richard Bulkeley",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Polson",
+              "role": "60th Royal Americans, about 100 in the article",
+              "rating": "limited",
+              "sources": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "name": "Richard Bulkeley",
+              "role": "79th Foot, about 140 in that account",
+              "rating": "limited",
+              "sources": [
+                3,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "James Mounsey",
+              "role": "Lieutenant, 79th, at Bartola",
+              "rating": "limited",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "vol": {
+          "name": "Volunteers · River base",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Royal Jamaica Volunteers",
+              "role": "Maj. James Macdonald, 240 in the article",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Jamaica Legion",
+              "role": "250 reported in the article",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Royal Batteaux Corps",
+              "role": "125 in the article",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Loyal Irish Corps",
+              "role": "Named in the Journal account",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            },
+            {
+              "name": "Black volunteers",
+              "role": "Named as a group, some recruited on the coast",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "note": "The late July return confirms the units then affected by illness. It cannot establish the February strengths."
+        },
+        "law": {
+          "name": "Lawrie · Coastal craft",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              3,
+              4,
+              8
+            ]
+          },
+          "note": "Polson reports an initial delay followed by assistance. The size of the party brought by Lawrie and its relation to the expected volunteers remain open."
+        },
+        "nel": {
+          "name": "Nelson · River party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9,
+              10
+            ]
+          },
+          "people": {
+            "value": 47,
+            "rating": "documented",
+            "sources": [
+              1,
+              8,
+              10
+            ]
+          },
+          "note": "The 47 are the party from the ship, exclusive of Nelson."
+        },
+        "mou": {
+          "name": "Mounsey · Bartola party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Mounsey",
+              "rating": "limited",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "The name in Nelson’s letter does not distinguish James from Thomas."
+        },
+        "kem": {
+          "name": "Kemble · New command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Stephen Kemble",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "lei": {
+          "name": "Leith · Castle garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Leith",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "adv": {
+          "name": "July boats · Advance to San Carlos",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Stephen Kemble",
+              "role": "Follows the first party on 8 July",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            },
+            {
+              "name": "Edward Marcus Despard",
+              "role": "Reports on the lake entrance",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ],
+          "note": "Includes one hundred convalescents. Despard’s earlier report is distinct from the July embarkation."
+        },
+        "bar": {
+          "name": "Bartola · Island outpost",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              8
+            ]
+          },
+          "note": "Ayssa’s list records fourteen prisoners from the advanced post."
+        },
+        "ays": {
+          "name": "Ayssa · El Castillo",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Don Juan de Ayssa",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                6,
+                8,
+                11
+              ]
+            }
+          ]
+        },
+        "gal": {
+          "name": "San Carlos · Lake entrance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Matías de Gálvez",
+              "role": "Regional direction of defence",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "San Miguel",
+              "role": "Among the places providing assistance",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Choluteca",
+              "role": "Also reinforced the Spanish defence",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "lak": {
+          "name": "Lake vessels · San Carlos",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Spanish sloop",
+              "role": "Lake Nicaragua",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            },
+            {
+              "name": "Spanish schooner",
+              "role": "Lake Nicaragua",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "jul": {
+          "name": "De Julia · Returning force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -988,7 +1736,7 @@
       "time": "7–8 July",
       "title": "The advance resumes",
       "focus": "River above the castle",
-      "caption": "An advance party of about 250 sets out. Kemble follows the next day, leaving Sir Alexander Leigh at El Castillo. Despard goes ahead to examine the entrance to the lake.",
+      "caption": "About 250 men set out on July 7, including 100 convalescents. Kemble follows the next day, leaving Sir Alexander Leith at El Castillo. Despard had already reported on the lake entrance in June.",
       "why": "The line of supply now stretches all the way from the Caribbean coast to the upper river. Even the second advance cannot escape the long delays and losses on the water.",
       "watch": {
         "adv": "Continues toward San Carlos",
