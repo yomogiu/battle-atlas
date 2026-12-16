@@ -2076,6 +2076,50 @@ test('the last relief march turns at Kooigem between the capitulation and the ma
   assert.ok(unit(b, 'co').pos[11][1] > p.Kooigem[1]);
 });
 
+test('Beauregard joins on the left after Udange and crosses Arlon before turning east', () => {
+  const march = studies.get('udange');
+  assert.equal(unit(march, 'c').people, 300);
+  assert.equal(unit(march, 'b').people, 2062);
+  assert.ok(unit(march, 'b').pos[6][0] < unit(march, 'd').pos[6][0]);
+  const b = studies.get('arlon-1793');
+  const p = b.pack.places;
+  assert.ok(unit(b, 'l').pos[3][1] > p.Weyler[1]);
+  assert.ok(unit(b, 'b').pos[4][0] < p.Arlon[0]);
+  assert.deepEqual(unit(b, 'b').pos[5], p.Arlon);
+  assert.ok(unit(b, 'b').pos[6][0] > p.Arlon[0]);
+  assert.ok(unit(b, 'r').pos[7][0] < unit(b, 'r').pos[6][0]);
+  assert.ok(unit(b, 'r').pos[8][0] > p['East woods'][0]);
+});
+
+test('the Moselle return of 4 April includes the light troops and the two disputed wings', () => {
+  const b = studies.get('arlon-1794');
+  const p = b.pack.places;
+  const counts = ['l', 'c', 'm'].map((id) => unit(b, id).people);
+  assert.deepEqual(counts, [5292, 8070, 8426]);
+  assert.equal(counts.reduce((a, v) => a + v), b.sides[0].people);
+  assert.match(b.pack.orderOfBattle.strengthAt, /4 April/);
+  for (const id of ['m', 'c']) {
+    assert.equal(b.pack.orderOfBattle.verification.units[id].participation.rating, 'disputed');
+  }
+  assert.deepEqual(unit(b, 'm').pos[3], p['West ridge']);
+  assert.deepEqual(unit(b, 'n').pos[3], p['Sélange wood']);
+  assert.deepEqual(unit(b, 'c').pos[4], p['Nider-Elter heights']);
+  assert.deepEqual(unit(b, 'l').pos[5], p.Arlon);
+  for (const [name, point] of Object.entries(studies.get('arlon-1793').pack.places)) {
+    assert.deepEqual(p[name], point);
+  }
+});
+
+test('Beaulieu holds the centre at Colpach until Welsch reaches the Sandberg', () => {
+  const b = studies.get('bonnert');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'w').pos[3], p.Sandberg);
+  assert.deepEqual(unit(b, 'a').pos[3], p['Colpach-Bas']);
+  assert.ok(unit(b, 'a').pos[4][1] > p['Colpach-Bas'][1]);
+  assert.ok(unit(b, 'z').pos[6][1] < unit(b, 'g').pos[6][1]);
+  assert.ok(unit(b, 'g').pos[7][1] > p['Messancy bridge'][1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 274 studies contain 13,596 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 278 studies contain 13,767 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 106 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 108 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
-| [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 123 | 14 | 96 | 13 |
+| [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
+| [1794](oob/1794.md) | 125 | 14 | 98 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 274 | 44 | 192 | 38 |
+| **Total** | 278 | 44 | 196 | 38 |
 
 ## 1792
 
@@ -74,7 +74,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 106 
 - [Combat of Château-Pignon](oob/1793.md#chateau-pignon) · 6 June 1793
 - [Moulinet and the Mangiabo](oob/1793.md#mangiabo) · 7–9 June 1793
 - [The Col de Raus](oob/1793.md#raus) · 7–12 June 1793
+- [The march to Udange](oob/1793.md#udange) · 7–8 June 1793
 - [First attack on the Authion](oob/1793.md#authion-8) · 8 June 1793
+- [Battle of Arlon](oob/1793.md#arlon-1793) · 9 June 1793
 - [Battle of Saumur](oob/1793.md#saumur) · 9–10 June 1793
 - [The entry into Breil](oob/1793.md#breil-1793) · 10 June 1793
 - [The second attack on the Authion](oob/1793.md#authion) · 11–12 June 1793
@@ -179,6 +181,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 106 
 - [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
 - [Eight columns from Le Cateau](oob/1794.md#eight-columns) · 16–19 April 1794
 - [Ormea and Garessio](oob/1794.md#ormea) · 16–19 April 1794
+- [Hatry takes Arlon](oob/1794.md#arlon-1794) · 17–18 April 1794
 - [The heights of Vaux and Prémont](oob/1794.md#bohain) · 17–18 April 1794
 - [The retreat to Grand-Fayt](oob/1794.md#catillon-april) · 17–18 April 1794
 - [Abscon and the diversion at Denain](oob/1794.md#denain-1794) · 19–27 April 1794
@@ -206,6 +209,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 106 
 - [Saccarello and the Tanarello pass](oob/1794.md#saccarello) · 27 April 1794
 - [The evacuation of Saorge](oob/1794.md#saorge-1794) · 27–29 April 1794
 - [The night march from Authion](oob/1794.md#authion-retreat) · 28–29 April 1794
+- [The surprise at Bonnert](oob/1794.md#bonnert) · 29–30 April 1794
 - [Second Battle of Le Boulou](oob/1794.md#le-boulou) · 29 April – 1 May 1794
 - [The night breakout from Menin](oob/1794.md#menin-breakout) · 29–30 April 1794
 - [Battle of Mouscron](oob/1794.md#mouscron) · 29–30 April 1794
