@@ -385,8 +385,8 @@ test('the Calvaire is recovered twice and the Liberté redoubt holds in February
   const b = studies.get('sans-culottes');
   assert.deepEqual(unit(b, 'hill').pos[1], b.pack.places.Calvaire);
   assert.deepEqual(unit(b, 'top').pos[3], b.pack.places.Calvaire);
-  assert.deepEqual(unit(b, 'jun').pos[4], b.pack.places.Calvaire);
-  assert.deepEqual(unit(b, 'aux').pos[5], b.pack.places.Calvaire);
+  assert.deepEqual(unit(b, 'jun').pos[5], b.pack.places.Calvaire);
+  assert.deepEqual(unit(b, 'aux').pos[6], b.pack.places.Calvaire);
   assert(unit(b, 'lib').pos.every((p) => distance(p, b.pack.places['Liberté redoubt']) === 0));
 });
 
@@ -998,6 +998,19 @@ test('Caro separates the April crossing from the two May approaches and stops in
   const b = studies.get('chateau-pignon');
   assert.deepEqual(unit(b, 'queen').pos.at(-1), b.pack.places['Orisson ridge']);
   assert(unit(b, 'mon').pos.at(-1)[1] < b.pack.places['Orisson ridge'][1]);
+});
+
+test('Escalante changes wings in June and Urrutia keeps the second line until the night march', () => {
+  const s = studies.get('sans-culottes');
+  assert(unit(s, 'sea').pos[0][0] < unit(s, 'centre').pos[0][0]);
+  assert.deepEqual(unit(s, 'jun').pos[4], s.pack.places['Xoldoko Gaina']);
+  assert(unit(s, 'jun').pos[4][0] > unit(s, 'roma').pos[4][0]);
+  const i = studies.get('izpegi');
+  const second = unit(i, 'urr').pos;
+  assert.deepEqual(second[0], second.at(-2));
+  assert(second.at(-2)[0] > i.pack.places.Erratzu[0]);
+  assert(second.at(-1)[0] < i.pack.places.Erratzu[0]);
+  assert(second.at(-1)[0] > i.pack.places.Arizkun[0]);
 });
 
 // The renderer draws channels as strips and islands as ellipses. Sample the

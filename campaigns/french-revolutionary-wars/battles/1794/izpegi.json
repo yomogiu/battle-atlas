@@ -5,13 +5,13 @@
   "campaign": "French Revolutionary Wars",
   "start": "1794-06-03",
   "theater": "Western Pyrenees and the Basque coast",
-  "date": "2–3 June 1794",
+  "date": "2–4 June 1794",
   "place": "Baigorri and Aldudes valleys, Basque frontier",
   "overview": [
     "The advance into the Baztan valley began with separate contests for its mountain entrances. On the Nive des Aldudes, two French columns could march to different passes without ever meeting. A third force approached the Maya pass farther north.",
     "Follow Lavictoire south of Autza towards Berdaritz and the Casa Fuerte. Then return to Baigorri to follow Lefranc’s simultaneous attack on the Izpegi ridge."
   ],
-  "review": "Modern summaries often put the Casa Fuerte at Izpegi. Beaulac puts it on the approach to Berdaritz and assigns Izpegi to Lefranc. He dates the departure to 14 Prairial II, 2 June. Charavay confirms the fighting at Berdaritz on 3 June. The roster follows the Mauco and Moncey entries in Six on the later transfer of command. The order of the two parallel episodes is for viewing.",
+  "review": "The movement on 14 Prairial corresponds to 2 June. Charavay and the Spanish reports date the fighting to the 3rd. The two attacks ran in parallel. Mazorra places the Casa Fuerte under Berdaritz and his regiment’s lieutenant colonel at the upper work. His account and Beaulac differ over the surrender.",
   "accuracy": "The Nive runs northeast from Les Aldudes by Banca. The heights between it and the Baztan separate the two engagements. The rock on the Elorrieta approach and the works at Berdaritz are approximate. On the edges of this action Castelvert’s 1,500 reached Maya and about 4,000 under Susamicq demonstrated towards Roncesvalles. Both are beyond the frame.",
   "sources": [
     [
@@ -53,6 +53,11 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.06093,-1.50076,43.20507,-1.30324,urn:ogc:def:crs:EPSG::4326",
       "Modern course of the Nive des Aldudes through Banca."
+    ],
+    [
+      "Gazeta de Madrid · No. 50 · 24 June 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/050/A00740-00750.pdf",
+      "Pp. 740–49. Urrutia’s second line and the withdrawal on the night of 3–4 June. Mazorra on the two works at Verderis, the explosion, Reynaud and de la Torre. Iriarte on the Aldudes outposts."
     ]
   ],
   "view": [
@@ -163,6 +168,11 @@
     ],
     "farms": [
       [
+        -52,
+        -26,
+        1
+      ],
+      [
         -38,
         -45,
         2
@@ -189,6 +199,13 @@
       ]
     ],
     "woods": [
+      [
+        -19,
+        1,
+        7,
+        4,
+        11
+      ],
       [
         12,
         -11,
@@ -373,7 +390,7 @@
           -38
         ],
         [
-          -47,
+          -51,
           -31
         ]
       ],
@@ -473,6 +490,10 @@
     ]
   },
   "places": {
+    "Arizkun": [
+      -51,
+      -31
+    ],
     "Baigorri": [
       34,
       -31
@@ -576,6 +597,16 @@
             ]
           },
           {
+            "id": "det",
+            "name": "Detachment in the wood",
+            "short": "Wood party",
+            "kind": "From the mountain force",
+            "note": "Mazorra distinguishes this party from the men in front of the work and the third column below. The route around the wooded side is approximate.",
+            "icon": "guard",
+            "columns": 3,
+            "rows": 1
+          },
+          {
             "id": "gorge",
             "name": "Aldudes detachment",
             "short": "Gorge",
@@ -655,37 +686,107 @@
         "units": [
           {
             "id": "zam",
-            "name": "Zamora regiment",
+            "name": "Zamora Infantry",
             "short": "Zamora",
-            "kind": "Spanish infantry",
+            "kind": "Upper work",
+            "commanders": [
+              "Diego Reynaud"
+            ],
             "people": 300,
             "estimate": true,
-            "note": "About three hundred men assigned to the upper position. The French account lists prisoners from this regiment at the lower work.",
+            "note": "Reynaud, the lieutenant colonel, led at the upper work while Colonel Agustín Mazorra was ill. Mazorra reports Reynaud killed there. Beaulac has the colonel captured. The number is Beaulac’s estimate.",
             "at": "Upper work",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Zamora advance post",
+                "role": "Joseph Castaño gave warning from Basaldegui at about five."
+              },
+              {
+                "name": "Zamora grenadiers",
+                "role": "Men from both companies are mentioned in Mazorra’s account."
+              }
+            ]
           },
           {
             "id": "house",
-            "name": "Defenders of the Aldudes",
+            "name": "Casa Fuerte garrison",
             "short": "Casa Fuerte",
-            "kind": "Valley posts",
-            "note": "These troops are grouped over the valley entrance. The exact complement of the house before the retreat is unknown.",
+            "kind": "Below Berdaritz",
+            "commanders": [
+              "Francisco de la Torre"
+            ],
+            "note": "Francisco de la Torre was wounded before surrendering. Mazorra gives the house several hours of resistance after the loss of the upper work. Beaulac describes an immediate surrender.",
             "at": "Casa Fuerte",
             "icon": "swiss",
             "columns": 4,
             "rows": 2,
             "roster": [
               {
+                "name": "África Infantry",
+                "role": "De la Torre’s regiment. His service here does not place the whole regiment in the house."
+              },
+              {
+                "name": "Zamora Infantry",
+                "role": "Beaulac reports large numbers of prisoners here, exceeding the Spanish return of all losses to the regiment."
+              }
+            ]
+          },
+          {
+            "id": "posts",
+            "name": "Aldudes valley posts",
+            "short": "Iriarte",
+            "kind": "Detached companies",
+            "commanders": [
+              "Cayetano Iriarte"
+            ],
+            "note": "These troops defended the approaches to Les Aldudes. The marker follows the withdrawal from the valley posts. It does not locate each small position.",
+            "at": [
+              -10,
+              21
+            ],
+            "location": "Southwest of Nive gorge",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 1,
+            "roster": [
+              {
+                "name": "1st Navarre Volunteers",
+                "role": "Iriarte commanded the outposts. Sebastián Mozo’s party of 30 received 24 more men."
+              },
+              {
+                "name": "Zamora Infantry",
+                "role": "Captain Ignacio Martínez Vallejo at Eguera"
+              },
+              {
                 "name": "Légion royale",
-                "role": "French émigrés in Spanish service"
+                "role": "French émigrés in Spanish service in the valley"
               },
               {
                 "name": "Aldudes chasseurs",
-                "role": "Some 300 local light troops"
+                "role": "About 300 according to the French account"
               }
             ]
+          },
+          {
+            "id": "urr",
+            "name": "Second line above Erratzu",
+            "short": "Urrutia",
+            "kind": "Baztan valley",
+            "commanders": [
+              "José de Urrutia"
+            ],
+            "note": "Urrutia held through the day. After consulting the Duke of Osuna he withdrew at night to ground between Erratzu and Arizkun. His command remained in the valley.",
+            "at": [
+              -17,
+              -43
+            ],
+            "location": "North of Second line",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2
           },
           {
             "id": "rock",
@@ -722,7 +823,451 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The Spanish reports distinguish the upper work and Casa Fuerte at Berdaritz from the pass of Izpegi. Mazorra was absent through illness. He reports the death of his deputy, where Beaulac describes the capture of a colonel. Urrutia places the withdrawal of his second line after dark.",
+      "sources": [
+        1,
+        2,
+        4,
+        6,
+        9
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Mauco",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain and French royalists",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Caro",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "lav": {
+          "name": "Berdaritz mountain column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Matenot (Lavictoire)",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Basque troops",
+              "role": "In the leading body at the height",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "det": {
+          "name": "Detachment in the wood",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          }
+        },
+        "gorge": {
+          "name": "Aldudes detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "people": {
+            "value": 800,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Jean-Isidore Harispe",
+              "role": "Credited by Six with taking Les Aldudes. His exact column on the way there is uncertain.",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "led": {
+          "name": "Izpegi main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Lefranc",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "south": {
+          "name": "Elorrieta column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "north": {
+          "name": "Buztanzelhai column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "zam": {
+          "name": "Zamora Infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Diego Reynaud",
+              "rating": "disputed",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Zamora advance post",
+              "role": "Joseph Castaño gave warning from Basaldegui at about five.",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Zamora grenadiers",
+              "role": "Men from both companies are mentioned in Mazorra’s account.",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "note": "The Spanish regimental report is based on survivors and observers on a nearby height. It lists about 200 enlisted casualties of all kinds against some 280 prisoners in the French account."
+        },
+        "house": {
+          "name": "Casa Fuerte garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco de la Torre",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "África Infantry",
+              "role": "De la Torre’s regiment. His service here does not place the whole regiment in the house.",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Zamora Infantry",
+              "role": "Beaulac reports large numbers of prisoners here, exceeding the Spanish return of all losses to the regiment.",
+              "rating": "disputed",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "note": "The Spanish report says that the fighting below had begun before the upper work fell and continued for three and a half hours."
+        },
+        "posts": {
+          "name": "Aldudes valley posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Cayetano Iriarte",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Navarre Volunteers",
+              "role": "Iriarte commanded the outposts. Sebastián Mozo’s party of 30 received 24 more men.",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Zamora Infantry",
+              "role": "Captain Ignacio Martínez Vallejo at Eguera",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Légion royale",
+              "role": "French émigrés in Spanish service in the valley",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Aldudes chasseurs",
+              "role": "About 300 according to the French account",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "urr": {
+          "name": "Second line above Erratzu",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José de Urrutia",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "note": "Urrutia commanded the second line. The identity of the injured officer brought away from the crest is uncertain."
+        },
+        "rock": {
+          "name": "Southern works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "pass": {
+          "name": "Izpegi crest",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "high": {
+          "name": "Northern works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -796,16 +1341,38 @@
       "focus": "Upper work",
       "watch": {
         "lav": "Loses its commander",
-        "gorge": "Closes on the village",
+        "gorge": "Close on the village",
+        "det": "Move into the wood",
         "zam": "Checks the leading body"
       },
       "move": {
         "lav": [
           -13,
           6
+        ],
+        "posts": [
+          -21,
+          28
         ]
       },
       "paths": {
+        "det": [
+          [
+            0,
+            -10,
+            0
+          ],
+          [
+            0.68,
+            -18,
+            1
+          ],
+          [
+            0.95,
+            -23,
+            5
+          ]
+        ],
         "gorge": [
           [
             0,
@@ -831,6 +1398,8 @@
       },
       "locations": {
         "lav": "Near Upper work",
+        "det": "Northwest of Upper work",
+        "posts": "South of Casa Fuerte",
         "gorge": "Les Aldudes"
       },
       "smoke": [
@@ -843,7 +1412,7 @@
     {
       "time": "Berdaritz",
       "title": "The upper work falls",
-      "why": "An explosion in the work is followed by a French rush. The survivors seek refuge in the Casa Fuerte. The defenders there surrender, among them the colonel and a large part of the Zamora detachment.",
+      "why": "An explosion and the arrival of a party from the wood break resistance above the pass. Some survivors reach the Casa Fuerte. Its wounded commander, Francisco de la Torre, becomes a prisoner.",
       "cues": [
         [
           0.0,
@@ -852,17 +1421,22 @@
         ],
         [
           0.5,
-          "Prisoners gather at the lower work",
+          "The house is already under attack when the upper work falls.",
           "Casa Fuerte"
         ]
       ],
       "watch": {
-        "lav": "Gains the upper work",
+        "det": "Reach the rear of the work",
+        "lav": "Gain the upper work",
         "zam": "Descends towards the house",
         "house": "Surrenders",
         "gorge": "Comes up from the village"
       },
       "move": {
+        "det": [
+          -23,
+          11
+        ],
         "lav": "Upper work",
         "zam": [
           -23,
@@ -874,6 +1448,7 @@
         ]
       },
       "locations": {
+        "det": "Near Berdaritz",
         "zam": "Near Berdaritz",
         "gorge": "Near Les Aldudes"
       }
@@ -902,7 +1477,9 @@
       },
       "exit": [
         "zam",
-        "house"
+        "house",
+        "posts",
+        "det"
       ],
       "move": {
         "led": [
@@ -987,27 +1564,27 @@
       }
     },
     {
-      "time": "Withdrawal",
-      "title": "The second line is passed by",
-      "why": "The Spanish retreat continues through the second line towards Erratzu. Farther north Castelvert finds the Maya pass open. The French now have access to the Baztan valley, but the army still has to cross it.",
+      "time": "3 Jun PM",
+      "title": "The retreat from the ridge",
+      "why": "Some of the retreating troops pass the second line and continue to Erratzu. Urrutia keeps that line in position until dark. Farther north Castelvert has found a way through the Maya pass.",
       "cues": [
         [
           0.0,
-          "The second line fails to stop the retreat",
+          "The men from the pass stream down the road.",
           "Second line"
         ],
         [
           0.5,
-          "The survivors make for Erratzu",
+          "The wounded commander is carried toward Erratzu.",
           "Erratzu"
         ]
       ],
       "watch": {
-        "pass": "Crosses the second line",
-        "high": "Leaves the northern works",
-        "rock": "Retires into the valley",
-        "led": "Occupies Izpegi",
-        "lav": "Holds the southern pass"
+        "pass": "Go through the second line",
+        "urr": "Hold until dark",
+        "rock": "Retire into the valley",
+        "led": "Occupy Izpegi",
+        "lav": "Hold the southern pass"
       },
       "paths": {
         "pass": [
@@ -1045,6 +1622,40 @@
         "high": "Northeast of Erratzu",
         "rock": "Southeast of Erratzu"
       }
+    },
+    {
+      "time": "3–4 Jun",
+      "title": "Urrutia moves in the night",
+      "why": "Only after dark does the second line withdraw. Urrutia positions his troops between Erratzu and Arizkun, still across the way into the Baztan valley. The two passes remain in French hands.",
+      "caption": "The division regroups west of the village.",
+      "focus": "Arizkun",
+      "watch": {
+        "urr": "Leave the second line after dark",
+        "pass": "Remain near Erratzu"
+      },
+      "paths": {
+        "urr": [
+          [
+            0,
+            -17,
+            -43
+          ],
+          [
+            0.49,
+            -25,
+            -35
+          ],
+          [
+            0.94,
+            -44,
+            -34
+          ]
+        ]
+      },
+      "locations": {
+        "urr": "Northeast of Arizkun"
+      },
+      "mist": 0.16
     }
   ],
   "related": [
