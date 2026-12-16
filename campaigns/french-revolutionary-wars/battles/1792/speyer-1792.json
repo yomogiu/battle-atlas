@@ -28,6 +28,16 @@
       "Wikipedia · Siege of Mainz (1792)",
       "https://en.wikipedia.org/wiki/Siege_of_Mainz_(1792)",
       "The reaction at Mainz to the loss of Speyer."
+    ],
+    [
+      "Arthur Chuquet · L’expédition de Custine, scan",
+      "https://archive.org/details/lesguerresdelar06chuquoft/page/n68/mode/2up",
+      "P. 61, final note on prisoners. The print gives 782 of Gyulai, where the transcription gives 780. Compare the preceding division into columns."
+    ],
+    [
+      "R. W. Phipps · The Armies of the First French Republic, vol. 2",
+      "https://archive.org/details/armiesoffirstfre0000phip",
+      "Custine’s raid on Speyer. His command under Biron, departure from Landau on 29 September, Savary in the 19th Cavalry and Bernadotte in the 36th."
     ]
   ],
   "view": [
@@ -331,7 +341,7 @@
         "commanders": [
           "Adam Philippe de Custine"
         ],
-        "commandNote": "Custine accompanied Neuvinger’s left column. The centre reached the defenders first.",
+        "commandNote": "Custine remained under Biron. Phipps places Savary of the 19th Cavalry and Bernadotte of the 36th in the expedition. Their individual routes are uncertain.",
         "units": [
           {
             "id": "center",
@@ -429,7 +439,7 @@
             "commanders": [
               "Colonel Winckelmann"
             ],
-            "note": "Winckelmann chose to remain. His troops fought outside and inside the town before retiring toward the Rhine.",
+            "note": "The full prisoner list includes mounted men shown separately. Winckelmann’s original garrison was larger. His foot fought inside and outside Speyer before falling back towards the Rhine.",
             "at": [
               7,
               -4
@@ -441,11 +451,23 @@
             "roster": [
               {
                 "name": "Electoral Mainz infantry",
-                "role": "Largest contingent among the prisoners"
+                "role": "1,451 prisoners"
               },
               {
                 "name": "Gyulai Infantry",
-                "role": "Austrian contingent identified in the prisoner list"
+                "role": "782 prisoners"
+              },
+              {
+                "name": "Horse",
+                "role": "90 prisoners"
+              },
+              {
+                "name": "Gunners",
+                "role": "55 prisoners"
+              },
+              {
+                "name": "Various regiments",
+                "role": "168 prisoners"
               }
             ]
           },
@@ -478,7 +500,285 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Chuquet assigns the three columns to Munnier, De Blou and Neuvinger, with Houchard on the right. The prisoner list totals 2,546 with the printed 782 for Gyulai. That figure covers part of an original garrison of about 3,000.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "French expedition from Landau",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Adam Philippe de Custine",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mainz and Austrian garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Winckelmann",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "center": {
+          "name": "De Blou’s central column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Blou",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Vidalot-Dusirat",
+              "role": "Officer in the first rally",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "right": {
+          "name": "Munnier’s right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Munnier",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Houchard’s advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Nicolas Houchard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "left": {
+          "name": "Neuvinger’s left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Neuvinger",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "def": {
+          "name": "Mainz and Austrian foot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Winckelmann",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Electoral Mainz infantry",
+              "role": "1,451 prisoners",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Gyulai Infantry",
+              "role": "782 prisoners",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Horse",
+              "role": "90 prisoners",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Gunners",
+              "role": "55 prisoners",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Various regiments",
+              "role": "168 prisoners",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "horse": {
+          "name": "Austrian cavalry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "pickets": {
+          "name": "Uhlan pickets",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

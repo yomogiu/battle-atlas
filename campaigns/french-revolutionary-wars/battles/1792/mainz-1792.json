@@ -11,7 +11,7 @@
     "Custine brought about 13,000 men to Mainz, considerably fewer than some observers in the town believed they saw. The city had already lost troops at Speyer. Its remaining garrison mixed regulars from several states with a hurried local levy.",
     "The French approached along the left bank. While the governor negotiated in the southwest, the bridge of boats on the northeast side still led into Germany. The Austrian contingent used it to leave separately."
   ],
-  "review": "Chuquet gives 5,780 including townsmen in note 25. His regular subtotal of 2,882 disagrees with the printed component figures of 1,080, 1,211 and 891. The comparison rounds his inclusive total. It includes Austrian troops and locally enrolled citizens.",
+  "review": "The 2,882 regulars include 1,080 Austrians, 1,211 men of Mainz and 591 from the other states. The figure of 891 in the digital transcript is a misreading. Chuquet puts the total including the local levy at 5,780. The Austrian contingent left separately.",
   "accuracy": "The curve of the Rhine puts Kastel opposite the old town. The single span stands for a bridge of boats. The outer works are reduced to Hauptstein and a schematic perimeter. Repeated marches represent the display outside the town. The route of the formal entry on 22 October and the positions of individual defenders inside Mainz are illustrative.",
   "sources": [
     [
@@ -28,6 +28,16 @@
       "J. Rickard · Siege of Mainz, 19-21 October 1792",
       "https://www.historyofwar.org/articles/siege_mainz_1792.html",
       "The capitulation on 21 October and the change of hands the following July."
+    ],
+    [
+      "Arthur Chuquet · L’expédition de Custine, scan",
+      "https://archive.org/details/lesguerresdelar06chuquoft/page/n89/mode/2up",
+      "P. 82 and the footnote. The regulars, the locally raised forces and the inclusive figure. The printed number for Worms, Fulda and Nassau is 591."
+    ],
+    [
+      "R. W. Phipps · The Armies of the First French Republic, vol. 2",
+      "https://archive.org/details/armiesoffirstfre0000phip",
+      "Custine’s march towards Mainz with 13,000 on 16 October and the surrender on the 21st."
     ]
   ],
   "view": [
@@ -486,7 +496,7 @@
             "commanders": [
               "Count von Gymnich"
             ],
-            "note": "The marker includes the locally raised companies and contingents from neighboring states.",
+            "note": "The first two entries and Andujar’s detachment give the regulars. Chuquet lists the other groups separately in his description of the local levy.",
             "at": [
               2,
               -2
@@ -498,15 +508,35 @@
             "roster": [
               {
                 "name": "Electoral Mainz infantry",
-                "role": "Largest electoral contingent"
+                "role": "1,211 regulars"
               },
               {
-                "name": "Worms, Fulda and Nassau contingents",
-                "role": "Other regulars"
+                "name": "Worms, Fulda and three Nassau states",
+                "role": "591 regulars"
               },
               {
-                "name": "Rheingau villagers, students, artisans and burghers",
-                "role": "Local levy"
+                "name": "Baron von Stein’s men",
+                "role": "About 60"
+              },
+              {
+                "name": "Former soldiers",
+                "role": "About 30"
+              },
+              {
+                "name": "Rheingau villagers",
+                "role": "200"
+              },
+              {
+                "name": "Law students",
+                "role": "One company"
+              },
+              {
+                "name": "Artisans and workers",
+                "role": "700"
+              },
+              {
+                "name": "Burghers",
+                "role": "1,500"
               }
             ]
           },
@@ -568,7 +598,366 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The facsimile resolves the apparent gap in the regular subtotal. Worms, Fulda and the Nassau states contributed 591, bringing the regulars to 2,882. Chuquet’s 5,780 includes the local levy. Phipps gives 13,000 for Custine’s march.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "French expedition to Mainz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 13000,
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Adam Philippe de Custine",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Electoral garrison and local levies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 5800,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count von Gymnich",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "van": {
+          "name": "Houchard’s advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Nicolas Houchard",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "left": {
+          "name": "Lafarelle’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lafarelle",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "body": {
+          "name": "Main body before Mainz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "hq": {
+          "name": "Custine at Marienborn",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Adam Philippe de Custine",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Munnier and Pétigny",
+              "role": "French representatives at the capitulation",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "town": {
+          "name": "Electoral troops and local contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count von Gymnich",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Electoral Mainz infantry",
+              "role": "1,211 regulars",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Worms, Fulda and three Nassau states",
+              "role": "591 regulars",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Baron von Stein’s men",
+              "role": "About 60",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Former soldiers",
+              "role": "About 30",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Rheingau villagers",
+              "role": "200",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Law students",
+              "role": "One company",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Artisans and workers",
+              "role": "700",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Burghers",
+              "role": "1,500",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "fort": {
+          "name": "Hauptstein post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General von Rüdt",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "envoy": {
+          "name": "Rudolf Eickemeyer",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rudolf Eickemeyer",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "austria": {
+          "name": "Austrian contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1080,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Andujar",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

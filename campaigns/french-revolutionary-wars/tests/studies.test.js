@@ -907,6 +907,23 @@ test('the two April expeditions cross different streams and divide before turnin
   assert(unit(lille, 'right').pos[3][1] > unit(lille, 'van').pos[3][1]);
 });
 
+test('the Speyer prisoner list and Mainz regulars reconcile to their separate printed totals', () => {
+  const sum = (rows) => rows.reduce((n, u) => n + parseInt(u.role.replace(',', ''), 10), 0);
+  const speyer = studies.get('speyer-1792');
+  const mainz = studies.get('mainz-1792');
+  assert.equal(sum(unit(speyer, 'def').roster), 2546);
+  assert.equal(speyer.pack.orderOfBattle.sides[1].people, 3000);
+  assert.equal(sum(unit(mainz, 'town').roster.slice(0, 2)) + unit(mainz, 'austria').people, 2882);
+});
+
+test('the Jemappes opening list puts Bender on the right and separates the Mons battalion', () => {
+  const b = studies.get('jemappes');
+  assert(unit(b, 'lilien').roster.some((row) => row.name === 'Bender Infantry'));
+  assert(!unit(b, 'cl').roster.some((row) => row.name.includes('Bender')));
+  assert.equal(unit(b, 'beaulieu').roster.filter((row) => row.name.includes('Hohenlohe')).length, 2);
+  assert.equal(b.pack.orderOfBattle.verification.units.ciply.roster[0].rating, 'disputed');
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
