@@ -6,6 +6,8 @@ Open **Battles** and choose **French Revolutionary Wars** in the campaign list. 
 
 The [order of battle index](research/OOB.md) links every study to a comparison of the sources. Use the [review guide](../../docs/oob-review.md) to tell a return for the action from a list for the same army on a different date.
 
+The [campaign checklist](campaign-checklist.md) tracks the later additions to the collection by year.
+
 ## Reading the maps
 
 - **Order of battle** lists the two sides, their commanders, formations and the evidence for individual assignments. Select a formation to follow it. Named subunits can move together under a parent. A roster entry alone places a unit with the command without assigning an independent route.
@@ -625,6 +627,10 @@ The [Fleurus battle plate](https://en.wikipedia.org/wiki/File:Map_Fleurus_1794.j
 | [Bernadotte at Roux](battles/1794/bernadotte-roux.json) | [Bernadotte’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n364/mode/2up) names two battalions of the 71st. The 3 June return has three. The four companies stayed with the first battalion. The 3,000 Dutch and four squadrons are the contents of a report from the road to Wilbeau-Roux. |
 
 [Sergeant Fricasse, 8 Messidor](https://www.gutenberg.org/cache/epub/31988/pg31988-images.html#footnotetag16), describes his battalion leaving a covered road, passing through narrow streets and reaching the approaches to Charleroi. His explanation of his own retreat is insufficient to establish why the whole division gave way. [Orange’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n366/mode/2up) puts his arrival near Marchienne at nine and his withdrawal towards Forchies at five. Dupuis estimates several of the intermediate times.
+
+### Fleurus on 26 June · The second column
+
+[Grandchamp and the Tintia](battles/1794/grandchamp.json) begins at the post of Frasnes and follows the two routes through Thiméon and Pont-à-Migneloux. [Morlot’s report of 8 Messidor](https://archive.org/details/lesoprationsmil00histgoog/page/n604/mode/2up) places him on his return from the balloon as the enemy approached the village. He gives two and a half hours for the earlier engagement of Dubois. Both he and Quasdanovich describe a French retirement. Morlot says he was recalled and resumed his position. [The extract from Quasdanovich](https://archive.org/details/lesoprationsmil00histgoog/page/n369/mode/2up) puts the Allied recall during preparations for another crossing. This is why the map does not carry the second column into Gosselies as in [Witzleben, p. 310](https://archive.org/details/prinzfriedrichjo03witz/page/n325/mode/2up).
 
 ## Evidence and geography
 

@@ -1,0 +1,144 @@
+# French Revolutionary Wars · Campaign checklist
+
+This list tracks the remaining campaign objectives after the first 350 studies, beginning with the completion of Fleurus. Each entry counts a battle, siege or related operation once. Its link opens the main study. A single entry can have several additional maps for separate dates or sectors. The [campaign guide](README.md) covers the whole collection and explains the sources.
+
+## 1793
+
+- [ ] Siege of Pondicherry
+
+## 1794
+
+- [ ] Martinique
+- [ ] Guadeloupe
+- [ ] Fleurus
+- [ ] Glorious First of June
+- [ ] Calvi and the Corsican campaign
+- [ ] The second battle of Kaiserslautern
+- [ ] Schänzel, Trippstadt and the Palatinate
+- [ ] First Dego
+- [ ] Ostend, Moira and the withdrawal through Ghent
+- [ ] Montagne de Fer and the road past Leuven
+- [ ] Siege of Sluis
+- [ ] Boxtel
+- [ ] Sprimont and the Ourthe
+- [ ] Aldenhoven and the Roer
+- [ ] Siege of Maastricht
+- [ ] Siege of Nijmegen
+
+## 1795
+
+- [ ] Crossing the frozen Waal and the winter retreat
+- [ ] The Dutch fleet at Den Helder
+- [ ] Siege of Luxembourg
+- [ ] Battle of Genoa at sea
+- [ ] Battle of Groix
+- [ ] Quiberon expedition
+- [ ] Hyères Islands
+- [ ] Mannheim and Handschuhsheim
+- [ ] Höchst and the retreat from the Main
+- [ ] Relief of Mainz
+- [ ] Loano
+
+## 1796
+
+- [ ] Voltri and the Monte Negino post
+- [ ] Montenotte
+- [ ] Millesimo and Cosseria
+- [ ] Dego
+- [ ] Ceva
+- [ ] Mondovì
+- [ ] Po crossing and Fombio
+- [ ] Lodi
+- [ ] Borghetto
+- [ ] The siege of Mantua
+- [ ] Lonato
+- [ ] Castiglione
+- [ ] Rovereto
+- [ ] Bassano
+- [ ] San Giorgio and Wurmser’s entry into Mantua
+- [ ] Second Bassano
+- [ ] Caldiero
+- [ ] Arcole
+- [ ] Altenkirchen
+- [ ] Wetzlar
+- [ ] Kehl crossing
+- [ ] Ettlingen
+- [ ] Neresheim
+- [ ] Amberg
+- [ ] Würzburg
+- [ ] Limburg and the retreat to the Rhine
+- [ ] Biberach
+- [ ] Emmendingen
+- [ ] Schliengen
+- [ ] Bantry Bay
+
+## 1797
+
+- [ ] Siege of Kehl
+- [ ] Rivoli
+- [ ] La Favorita and the fall of Mantua
+- [ ] Tagliamento
+- [ ] Tarvis and the retreat from Italy
+- [ ] Neuwied
+- [ ] Diersheim
+- [ ] Cape St Vincent
+- [ ] Camperdown
+
+## 1798
+
+- [ ] Malta
+- [ ] Shubra Khit
+- [ ] Pyramids
+- [ ] The Nile
+- [ ] Castlebar
+- [ ] Ballinamuck
+- [ ] Tory Island
+- [ ] Civita Castellana
+
+## 1799
+
+- [ ] Jaffa
+- [ ] Acre
+- [ ] Mount Tabor
+- [ ] Aboukir on land
+- [ ] Ostrach
+- [ ] Stockach
+- [ ] Feldkirch
+- [ ] Winterthur
+- [ ] First Zürich
+- [ ] Second Zürich
+- [ ] Linth crossing
+- [ ] St Gotthard and the Devil’s Bridge
+- [ ] Muotatal and the withdrawal through Glarus
+- [ ] Magnano
+- [ ] Cassano
+- [ ] Trebbia
+- [ ] Novi
+- [ ] Genola
+- [ ] Landing at Callantsoog
+- [ ] Bergen
+- [ ] Alkmaar
+- [ ] Castricum
+
+## 1800
+
+- [ ] Heliopolis
+- [ ] Siege of Genoa
+- [ ] Great St Bernard and Fort Bard
+- [ ] Montebello
+- [ ] Marengo
+- [ ] Engen and Stockach
+- [ ] Messkirch
+- [ ] Biberach
+- [ ] Höchstädt
+- [ ] Ampfing
+- [ ] Hohenlinden
+- [ ] Crossing of the Mincio
+
+## 1801
+
+- [ ] Aboukir landing
+- [ ] Alexandria and the end of the Egyptian expedition
+- [ ] Copenhagen
+- [ ] First Algeciras
+- [ ] Second Algeciras

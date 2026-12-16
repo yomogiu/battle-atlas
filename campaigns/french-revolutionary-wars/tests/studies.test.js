@@ -2667,6 +2667,15 @@ test('Kléber restores Marchienne and three columns separately cross the lower P
   assert.ok(distance(unit(r, 'ti').pos[6], r.pack.places.Gouy) < 12);
 });
 
+test('Morlot returns from Gosselies while the second column stays north of the Tintia', () => {
+  const b = studies.get('grandchamp');
+  assert.deepEqual([unit(b, 'mo').people, unit(b, 'q').people], [8578, 6447]);
+  assert.ok(unit(b, 'q').pos.every((xy) => xy[1] < b.pack.places['Tintia bridge'][1]));
+  assert.ok(distance(unit(b, 'mo').pos[6], b.pack.places.Gosselies) < 4);
+  assert.deepEqual(unit(b, 'mo').pos[7], b.pack.places['Southern heights']);
+  assert.ok(unit(b, 'db').pos[5][0] > b.pack.places.Wayaux[0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
