@@ -253,6 +253,8 @@ Lyon and Marseille each challenged the authority of the Convention. Support for 
 
 ## Over the Ligurian passes in 1794
 
+Start with the [campaign map from Menton to Limone](battles/1794/saorge-campaign.json). At Garessio, pause on 19 April. The road ahead runs toward Ceva. Watch the next march take Bruslé back through Pieve and Molini instead. His men had crossed to the Tanaro on the way out. Now they were bound for the ridge above the Roya, while Mouret stayed in the Tanaro valley. Compare the [orders of 20–25 April](https://archive.org/details/campagnesdansles02kreb/page/n48/mode/1up) with the projected expedition of 5 April in 794DBP. The first plan gives no reliable count for the five columns on 27 April.
+
 **Two valleys and the coast.** Start in the [Nervia valley](battles/1794/nervia.json) on 5 April. At Ventimiglia, Mouret continues east and Masséna turns into the mountains. A different column from Sospel can see Saorge but the Bendola ravine lies between them. Compare the projected left, centre, right and reserve with the corps actually listed in the army return. Snow, supply delays and detachments quickly changed those groupings.
 
 [Oneglia](battles/1794/oneglia.json) was a Sardinian port in a region largely under Genoese rule. The governor’s report records the fate of the route inland while Mouret’s men enter the town. See [Krebs and Moris, pp. 29–31](https://archive.org/details/campagnesdansles02kreb/page/n38/mode/2up). A separate French detachment went on to Loano. Koch dates that occupation to 9 April. A report in the Breil archives suggests 12 April.

@@ -1385,6 +1385,16 @@ test('at Limone the reserve returns to Roccavione and Belgiojoso goes ahead of t
   assert.deepEqual(unit(b, 'av').pos.at(-1), b.pack.places['Morel spur']);
 });
 
+test('the April expedition turns west from Garessio before the right returns in May', () => {
+  const b = studies.get('saorge-campaign');
+  assert.equal(b.pack.terrain.coasts.length, 1);
+  assert.equal(unit(b, 'br').people, 3500);
+  assert.deepEqual(unit(b, 'br').pos[4], b.pack.places.Garessio);
+  assert.deepEqual(unit(b, 'br').pos[5], b.pack.places.Tenarda);
+  assert.deepEqual(unit(b, 'mo').pos.at(-1), b.pack.places.Garessio);
+  assert.deepEqual(unit(b, 'mc').pos.at(-1), b.pack.places.Limone);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
