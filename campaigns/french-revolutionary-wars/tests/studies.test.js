@@ -1022,6 +1022,25 @@ test('the separate withdrawal past Oiartzun precedes the summons to Hondarribia'
   assert.deepEqual(unit(b, 'town').pos[3], b.pack.places.Hondarribia);
 });
 
+test('Urrutia leaves Lekunberri and Horcasitas passes Ostiz before the march on Eugi', () => {
+  const west = studies.get('lekunberri');
+  assert.deepEqual(unit(west, 'village').pos[2], west.pack.places['Irurtzun road']);
+  assert.deepEqual(unit(west, 'fre').pos[2], west.pack.places.Lekunberri);
+  const east = studies.get('mezkiritz');
+  assert.deepEqual(unit(east, 'bel').pos[2], east.pack.places.Sorauren);
+  assert.deepEqual(unit(east, 'del').pos[2], east.pack.places.Lantz);
+});
+
+test('the two battalions of Princesa arrive separately on Crespo’s wing', () => {
+  const b = studies.get('ostiz');
+  assert(b.pack.places.Olaiz[0] < b.pack.places.Ultzama[0]);
+  assert(b.pack.places.Olabe[0] > b.pack.places.Ultzama[0]);
+  assert(unit(b, 'prin').pos[1][1] < b.pack.places.Olabe[1]);
+  assert(unit(b, 'rear').pos[1][1] > b.pack.places.Sorauren[1]);
+  assert(unit(b, 'rear').pos[2][1] < b.pack.places.Olabe[1]);
+  assert.deepEqual(unit(b, 'bas').pos[2], b.pack.places.Zubiri);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

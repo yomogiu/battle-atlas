@@ -38,6 +38,16 @@
       "Wikipedia · Battle of Orbaizeta",
       "https://en.wikipedia.org/wiki/Battle_of_Orbaitzeta",
       "Alternative 15 October dating and count of thirteen battalions with 640 horse after Lantz."
+    ],
+    [
+      "Gazeta de Madrid · No. 85 · 24 October 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/085/A01273-01279.pdf",
+      "Pp. 1274–75. Horcasitas at Sorauren, 16 October. Names and numbers for the troops around Lantz and Olagüe, Paternò in the Ultzama and the junction at Ostiz."
+    ],
+    [
+      "Gazeta de Madrid · No. 86 · 28 October 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/086/A01286-01290.pdf",
+      "Pp. 1288–90. Osuna reports on 18 October. He places the main encounter on the 17th, hears from a patrol near Viscarret and meets Filangieri before eight at night."
     ]
   ],
   "view": [
@@ -194,6 +204,21 @@
       [
         17,
         43,
+        1
+      ],
+      [
+        -16,
+        27,
+        1
+      ],
+      [
+        -27,
+        43,
+        1
+      ],
+      [
+        -16,
+        57,
         1
       ]
     ],
@@ -410,6 +435,44 @@
           11,
           44
         ]
+      ],
+      [
+        2.6,
+        [
+          -23,
+          14
+        ],
+        [
+          -23,
+          25
+        ],
+        [
+          -23,
+          39
+        ],
+        [
+          -21,
+          54
+        ],
+        [
+          -23,
+          75
+        ]
+      ],
+      [
+        2.2,
+        [
+          -38,
+          24
+        ],
+        [
+          -33,
+          34
+        ],
+        [
+          -23,
+          39
+        ]
       ]
     ]
   },
@@ -485,6 +548,22 @@
     "Pass road": [
       52,
       23
+    ],
+    "Olagüe": [
+      -23,
+      25
+    ],
+    "Ostiz": [
+      -23,
+      39
+    ],
+    "Sorauren": [
+      -21,
+      54
+    ],
+    "Ultzama": [
+      -38,
+      24
     ]
   },
   "orderOfBattle": {
@@ -595,22 +674,44 @@
         "label": "Western approaches to Burguete",
         "flag": "red",
         "commanders": [
+          "Francisco Horcasitas",
           "Duke of Osuna"
         ],
-        "commandNote": "Filangieri led the body retiring from the district of Eugi.",
+        "commandNote": "Horcasitas commanded in the Ultzama and around Lantz on 16 October. Osuna directed the forces around Roncesvalles. Filangieri reported to him from Eugi on the 17th.",
         "units": [
           {
             "id": "bel",
-            "name": "Belate and Lantz posts",
-            "short": "Belate",
-            "kind": "Spanish infantry",
+            "name": "Belate and Lantz force",
+            "short": "Horcasitas",
+            "kind": "Infantry and horse",
             "people": 2000,
             "estimate": true,
-            "note": "About two thousand are driven back during the march on Lantz. They disappear from this account south of the village.",
+            "note": "Beaulac estimates two thousand on this approach. The symbol follows the withdrawal to Olagüe. Horcasitas gives his own list there and reports leaving at two.",
             "at": "Belate",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Francisco Horcasitas"
+            ],
+            "roster": [
+              {
+                "name": "Galicia Chasseurs",
+                "role": "Battalion of the Count of San Román near Lantz"
+              },
+              {
+                "name": "Provincial Grenadiers",
+                "role": "Battalion of the Marquis de Ferrera, covering the retreat"
+              },
+              {
+                "name": "1st Navarre Volunteers",
+                "role": "Eight companies under Nicolás Elío"
+              },
+              {
+                "name": "Montesa Cavalry",
+                "role": "110 horse under Colonel José Benito Zarauz"
+              }
+            ]
           },
           {
             "id": "fil",
@@ -622,7 +723,7 @@
             ],
             "people": 4000,
             "estimate": true,
-            "note": "About four thousand including the escort. Filangieri turns back to help it and loses many men on the heights.",
+            "note": "Beaulac gives about four thousand with the escort. Osuna locates the losses between Zilbeti and Lintzoain and mentions news from near Viscarret. Only a small party reached him with Filangieri before eight.",
             "at": [
               17,
               9
@@ -671,10 +772,447 @@
             "icon": "officer",
             "columns": 2,
             "rows": 1
+          },
+          {
+            "id": "pat",
+            "name": "Ultzama detachment",
+            "short": "Paternò",
+            "kind": "Valley troops",
+            "commanders": [
+              "Gaspar de Paternò"
+            ],
+            "at": "Ultzama",
+            "columns": 3,
+            "rows": 2,
+            "icon": "swiss",
+            "note": "In the valley west of Lantz. Paternò brings his detachment to Ostiz. The two forces spend the night divided between Ostiz and Sorauren."
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Horcasitas distinguishes his four contingents near Olagüe from Paternò’s troops in the Ultzama. Osuna dates the fighting near Viscarret to 17 October and records Filangieri’s arrival before eight. Beaulac gives the troop estimates and traces the detour to Mezkiritz.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri-François Delaborde",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Horcasitas",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Duke of Osuna",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "del": {
+          "name": "Column from Elizondo",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri-François Delaborde",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jean Harispe",
+              "role": "With the mountain troops according to Moncey’s later account",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "done": {
+          "name": "Column from Doneztebe",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "guard": {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "hold": {
+          "name": "Detachment at Lantz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "cas": {
+          "name": "Zubiri detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Castelbert de Castelverd",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "dig": {
+          "name": "Almandoz detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Digonet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dum": {
+          "name": "Brigade at the Eugi works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anne-Joseph Dumas",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "bel": {
+          "name": "Belate and Lantz force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Horcasitas",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Galicia Chasseurs",
+              "role": "Battalion of the Count of San Román near Lantz",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Provincial Grenadiers",
+              "role": "Battalion of the Marquis de Ferrera, covering the retreat",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "1st Navarre Volunteers",
+              "role": "Eight companies under Nicolás Elío",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Montesa Cavalry",
+              "role": "110 horse under Colonel José Benito Zarauz",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "fil": {
+          "name": "Column retiring from Eugi",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Filangieri",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "escort": {
+          "name": "Escort on the Viscarret road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "works": {
+          "name": "Eugi works detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        },
+        "osu": {
+          "name": "Burguete command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro Téllez-Girón, Duke of Osuna",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "pat": {
+          "name": "Ultzama detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspar de Paternò",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -770,8 +1308,8 @@
           ],
           [
             0.88,
-            -19,
-            28
+            -23,
+            25
           ]
         ],
         "del": [
@@ -810,9 +1348,66 @@
         ]
       },
       "locations": {
-        "bel": "South of Lantz",
+        "bel": "Olagüe",
         "del": "Lantz",
         "done": "West of Lantz"
+      }
+    },
+    {
+      "time": "16 Oct PM",
+      "title": "Horcasitas leaves Olagüe",
+      "why": "At two in the afternoon Horcasitas leaves Olagüe with Ferrera covering his retreat. At Ostiz he meets Paternò from the Ultzama valley. The Spanish divide between Ostiz and Sorauren while Delaborde is still at Lantz.",
+      "caption": "The two Spanish routes meet",
+      "focus": "Ostiz",
+      "watch": {
+        "pat": "Arrives from the west",
+        "bel": "Continues to Sorauren",
+        "del": "Spends the evening at Lantz"
+      },
+      "paths": {
+        "pat": [
+          [
+            0,
+            -38,
+            24
+          ],
+          [
+            0.28,
+            -33,
+            34
+          ],
+          [
+            0.5,
+            -27,
+            37
+          ]
+        ],
+        "bel": [
+          [
+            0,
+            -23,
+            25
+          ],
+          [
+            0.25,
+            -23,
+            25
+          ],
+          [
+            0.55,
+            -23,
+            39
+          ],
+          [
+            0.98,
+            -21,
+            54
+          ]
+        ]
+      },
+      "locations": {
+        "pat": "West of Ostiz",
+        "bel": "Sorauren"
       }
     },
     {
@@ -829,7 +1424,8 @@
         "escort": "Takes the road by Zilbeti"
       },
       "exit": [
-        "bel"
+        "bel",
+        "pat"
       ],
       "enter": {
         "hold": [
@@ -1164,7 +1760,7 @@
     {
       "time": "Evening",
       "title": "The column stops short",
-      "why": "Filangieri’s survivors reach Osuna. Delaborde has orders to reach Burguete but bivouacs near Viscarret. Moncey initially cites lost guides and weather. Years later he blames a long halt for a council of war.",
+      "why": "Filangieri reaches Osuna before eight with few men. Delaborde bivouacs near Viscarret. Moncey initially cites lost guides and weather for the delay. Years later he blames a long council of war.",
       "cues": [
         [
           0.0,

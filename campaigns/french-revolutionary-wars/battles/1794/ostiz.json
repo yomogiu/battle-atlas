@@ -11,8 +11,8 @@
     "Moncey had stopped short of Pamplona. As the weather deteriorated he wanted to pull his army back out of Upper Navarre. The representatives with the army initially refused their consent. Marbot’s men remained stretched along the villages north of the city.",
     "On 4 Frimaire the right of Marbot’s division reached Navaz while the left fell back. A battalion marching over the ridge from Zubiri changed the result on the following day."
   ],
-  "review": "Beaulac does not give the commanders of the Spanish columns. Nor does he explicitly name the officer who led the battalion from Zubiri in the field. Harispe is identified in his footnote for the lives he saved.",
-  "accuracy": "Navaz lies west of the Ultzama. Sorauren and Olaiz are downstream from Ostiz. Zubiri is over the divide on the Arga. Beaulac also lists Olagüe among the lost posts, although it lies farther north. Its place in the sequence is unclear. The crossing sector and route across the ridge are inferred. The rear of the Spanish column indicates only the general area.",
+  "review": "Colomera describes 24 November in detail. He is silent here about Beaulac’s second day. The Spanish groups on 25 November represent the continuation in Beaulac, who names Harispe for saving prisoners and leaves command of the battalion from Zubiri uncertain.",
+  "accuracy": "Navaz lies west of the Ultzama. Sorauren and Olaiz are downstream from Ostiz. Zubiri is over the divide on the Arga. Colomera places the action at Olabe and Olaiz on opposite sides of the river. Beaulac writes Olagüe, a village farther north. The routes over the hills and up each bank are inferred. The rear of the Spanish column indicates only the general area.",
   "sources": [
     [
       "Beaulac · Mémoires sur la dernière guerre entre la France et l’Espagne dans les Pyrénées occidentales (1801)",
@@ -33,6 +33,11 @@
       "Wikipedia (es) · Olaiz, la enciclopedia libre",
       "https://es.wikipedia.org/wiki/Ol%C3%A1iz",
       "Position of Olaiz in the Ultzama valley relative to Sorauren and Ostiz."
+    ],
+    [
+      "Gazeta de Madrid · No. 96 · 2 December 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/096/A01417-01425.pdf",
+      "Pp. 1418–20. Colomera’s report of 25 November from Pamplona. Left under Escalante, right under Crespo, separate arrivals and distribution of the reinforcements, pursuit to three in the afternoon."
     ]
   ],
   "view": [
@@ -137,18 +142,23 @@
         1
       ],
       [
-        -3,
-        7,
+        -4,
+        -5,
         1
       ],
       [
-        16,
-        27,
+        -15,
+        23,
         1
       ],
       [
-        17,
-        41,
+        23,
+        31,
+        1
+      ],
+      [
+        18,
+        42,
         1
       ],
       [
@@ -315,6 +325,40 @@
       [
         2.6,
         [
+          -44,
+          45
+        ],
+        [
+          -43,
+          17
+        ]
+      ],
+      [
+        2.6,
+        [
+          -44,
+          45
+        ],
+        [
+          -24,
+          53
+        ],
+        [
+          -7,
+          46
+        ],
+        [
+          -5,
+          32
+        ],
+        [
+          1,
+          21
+        ]
+      ],
+      [
+        2.6,
+        [
           -34,
           -16
         ],
@@ -431,8 +475,24 @@
       -5
     ],
     "Olaiz": [
-      9,
-      23
+      1,
+      21
+    ],
+    "Olabe": [
+      13,
+      24
+    ],
+    "Berrio road": [
+      -44,
+      45
+    ],
+    "Western heights": [
+      -6,
+      19
+    ],
+    "Eastern heights": [
+      20,
+      24
     ],
     "Sorauren": [
       11,
@@ -502,7 +562,7 @@
             "name": "Left of Marbot’s front",
             "short": "Left",
             "kind": "Village detachments",
-            "note": "The troops at Sorauren and Olaiz are represented together. Individual battalions and the exact order of their retirement are unknown.",
+            "note": "The troops at Sorauren and Olabe are represented together. Individual battalions and the exact order of their retirement are unknown.",
             "at": "Sorauren",
             "icon": "guard",
             "columns": 4,
@@ -542,6 +602,17 @@
                 "role": "Officer named in the account of the aftermath"
               }
             ]
+          },
+          {
+            "id": "ola",
+            "name": "Olaiz post",
+            "short": "Olaiz",
+            "kind": "Village detachment",
+            "note": "The division held both villages. The map separates the troops west of the stream to show the loss of the western heights. Their route of retreat is inferred.",
+            "at": "Olaiz",
+            "icon": "guard",
+            "columns": 3,
+            "rows": 1
           }
         ]
       },
@@ -549,6 +620,10 @@
         "name": "Spain",
         "label": "Northern approaches to Pamplona",
         "flag": "red",
+        "commanders": [
+          "Count of Colomera"
+        ],
+        "commandNote": "The count rode first to the Spanish left, then went to Crespo on the right. The Duke of Osuna and Antonio Hurtado accompanied him. Horcasitas went forward with a squadron of Farnesio.",
         "units": [
           {
             "id": "nav",
@@ -562,60 +637,559 @@
             "rows": 2
           },
           {
-            "id": "main",
-            "name": "Main Spanish concentration",
-            "short": "Main body",
-            "kind": "Infantry",
-            "note": "Advances up the valley and renews the attack the next day.",
-            "at": [
-              8,
-              49
+            "id": "esc",
+            "name": "Spanish left",
+            "short": "Escalante",
+            "kind": "Garrison reinforcements",
+            "commanders": [
+              "Ventura Escalante"
             ],
-            "location": "Northeast of Pamplona road",
+            "note": "Colomera leaves Escalante with the troops around the Berrios after the early French attack has been repulsed. The column represents the reinforcements from Pamplona.",
+            "at": "Berrio road",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Royal Walloon Guards",
+                "role": "Two battalions"
+              },
+              {
+                "name": "Príncipe Infantry",
+                "role": "One battalion"
+              }
+            ]
+          },
+          {
+            "id": "main",
+            "name": "Right wing",
+            "short": "Crespo",
+            "kind": "Valley troops",
+            "commanders": [
+              "José Simón de Crespo"
+            ],
+            "note": "Crespo reports the seizure of the heights to Colomera. On 25 November the symbol follows the main body described by Beaulac. He gives no new assignments for the second day.",
+            "at": [
+              11,
+              42
+            ],
+            "location": "South of Sorauren",
             "icon": "swiss",
             "columns": 4,
             "rows": 2
           },
           {
-            "id": "rear",
-            "name": "Following troops",
-            "short": "Rear",
+            "id": "west",
+            "name": "Left of Crespo’s wing",
+            "short": "Ultonia",
             "kind": "Infantry",
-            "note": "Represents the depth of the Spanish movement. The French account places the mountain battalion behind the main attack.",
+            "note": "The first troops ordered to hold the heights on the left while Colomera waited for reinforcements.",
             "at": [
-              5,
-              55
+              -6,
+              36
+            ],
+            "location": "Southwest of Ultzama",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Galicia Chasseurs",
+                "role": "Light troops"
+              },
+              {
+                "name": "Ultonia Infantry",
+                "role": "One battalion"
+              }
+            ]
+          },
+          {
+            "id": "toro",
+            "name": "Toro Provincial Regiment",
+            "short": "Toro",
+            "kind": "Reinforcement",
+            "note": "Reinforces the left of Crespo’s position.",
+            "at": [
+              -9,
+              48
+            ],
+            "location": "Northwest of Pamplona road",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "prin",
+            "name": "Right reinforcement",
+            "short": "Princesa",
+            "kind": "Infantry",
+            "note": "First troops sent up to the opposite height.",
+            "at": [
+              9,
+              49
+            ],
+            "location": "Northeast of Pamplona road",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Galicia Grenadiers",
+                "role": "Remainder of the formation"
+              },
+              {
+                "name": "1st Battalion, Princesa",
+                "role": "Arrives before the second battalion"
+              }
+            ]
+          },
+          {
+            "id": "rear",
+            "name": "One o’clock reinforcement",
+            "short": "Aragón",
+            "kind": "Infantry",
+            "note": "The last named reinforcements. Their symbol follows the rear of the Spanish movement on the second day. The identity of that body is uncertain.",
+            "at": [
+              6,
+              56
             ],
             "location": "Near Pamplona road",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "2nd Battalion, Princesa",
+                "role": "Joins Colomera about one"
+              },
+              {
+                "name": "Volunteers of Aragón",
+                "role": "Arrive in the same phase"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Colomera names the troops on both wings on the 24th and distinguishes the two arrivals of Princesa. He places the action at Olabe, close to Olaiz. The second day follows Beaulac. His account leaves the composition of the renewed Spanish advance uncertain.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Antoine Marbot",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of Colomera",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "pin": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Pinet de Saint-Naixent",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Two battalions",
+              "role": "Infantry at Navaz",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Detachment of dragoons",
+              "role": "Sixty riders",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "left": {
+          "name": "Left of Marbot’s front",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "mar": {
+          "name": "Body on the heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Antoine Marbot",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "bas": {
+          "name": "Battalion from Zubiri",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Jean-Isidore Harispe",
+              "role": "Officer named in the account of the aftermath",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ola": {
+          "name": "Olaiz post",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "nav": {
+          "name": "Navaz post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "esc": {
+          "name": "Spanish left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Escalante",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Royal Walloon Guards",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Príncipe Infantry",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "main": {
+          "name": "Right wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Simón de Crespo",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "west": {
+          "name": "Left of Crespo’s wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Galicia Chasseurs",
+              "role": "Light troops",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Ultonia Infantry",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "toro": {
+          "name": "Toro Provincial Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "prin": {
+          "name": "Right reinforcement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Galicia Grenadiers",
+              "role": "Remainder of the formation",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "1st Battalion, Princesa",
+              "role": "Arrives before the second battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "rear": {
+          "name": "One o’clock reinforcement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "2nd Battalion, Princesa",
+              "role": "Joins Colomera about one",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Volunteers of Aragón",
+              "role": "Arrive in the same phase",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "The roster applies to 24 November only. The route back to the south on the second day represents the rear of the column as a whole."
+        }
+      }
+    }
   },
   "scenes": [
     {
-      "time": "24 Nov",
-      "title": "Pinet enters Navaz",
-      "why": "Marbot orders an advance along his front. On the right Pinet’s two battalions and sixty dragoons take Navaz after a sharp fight. The main Spanish force is across the hills in the Ultzama valley.",
+      "time": "24 Nov AM",
+      "title": "Opposite results on the two wings",
+      "why": "On the French right Pinet takes Navaz with two battalions and sixty dragoons. To the east Crespo reports taking the heights over Sorauren and Olabe. The river runs between the positions on his wing.",
       "cues": [
         [
           0.0,
-          "Pinet comes down from the north",
+          "Pinet holds the village briefly",
           "Navaz"
         ],
         [
           0.5,
-          "The Spanish mass near the left of Marbot’s line",
+          "Crespo advances on the other flank",
           "Sorauren"
         ]
       ],
       "watch": {
-        "pin": "Takes the village",
-        "nav": "Gives ground",
-        "main": "Advances up the valley"
+        "pin": "Takes Navaz",
+        "nav": "Falls back",
+        "main": "Gains the eastern heights",
+        "west": "Moves up the other bank",
+        "left": "Falls back on Olabe"
       },
       "paths": {
         "pin": [
@@ -634,6 +1208,40 @@
             -43,
             17
           ]
+        ],
+        "main": [
+          [
+            0,
+            11,
+            42
+          ],
+          [
+            0.52,
+            14,
+            33
+          ],
+          [
+            0.96,
+            21,
+            24
+          ]
+        ],
+        "west": [
+          [
+            0,
+            -6,
+            36
+          ],
+          [
+            0.5,
+            -10,
+            26
+          ],
+          [
+            0.93,
+            -7,
+            18
+          ]
         ]
       },
       "move": {
@@ -641,26 +1249,111 @@
           -44,
           28
         ],
-        "main": [
-          12,
-          41
+        "left": "Olabe",
+        "esc": [
+          -39,
+          34
         ]
       },
       "locations": {
         "pin": "Navaz",
         "nav": "South of Navaz",
-        "main": "Near Sorauren"
-      }
+        "main": "Near Eastern heights",
+        "west": "Near Western heights",
+        "esc": "Northeast of Berrio road"
+      },
+      "mist": 0.12
     },
     {
-      "time": "24 Nov PM",
-      "title": "The left gives way",
-      "why": "The Spanish drive the French through the villages and follow as far as the heights by Ostiz. Pinet abandons Navaz when he learns of the reverse.",
+      "time": "Late morning",
+      "title": "Colomera joins Crespo",
+      "why": "Colomera leaves Escalante on the Spanish left. The French have fresh troops in the valley. Toro now joins Ultonia and the chasseurs. The Galicia grenadiers and the first battalion of Princesa reach the opposite height.",
       "cues": [
         [
           0.0,
-          "The left withdraws through Olaiz",
-          "Olaiz"
+          "Escalante remains on the western front",
+          "Berrio road"
+        ],
+        [
+          0.5,
+          "The two reinforcements go to different heights",
+          "Olabe"
+        ]
+      ],
+      "watch": {
+        "esc": "Retains the western command",
+        "toro": "Reaches the left height",
+        "west": "Holds above Olaiz",
+        "prin": "Supports Crespo",
+        "main": "Waits for the last reinforcement"
+      },
+      "move": {
+        "esc": [
+          -36,
+          24
+        ]
+      },
+      "paths": {
+        "toro": [
+          [
+            0,
+            -9,
+            48
+          ],
+          [
+            0.36,
+            -5,
+            30
+          ],
+          [
+            0.57,
+            -2,
+            19
+          ],
+          [
+            0.96,
+            -7,
+            13
+          ]
+        ],
+        "prin": [
+          [
+            0,
+            9,
+            49
+          ],
+          [
+            0.45,
+            12,
+            38
+          ],
+          [
+            0.76,
+            17,
+            29
+          ],
+          [
+            0.95,
+            18,
+            19
+          ]
+        ]
+      },
+      "locations": {
+        "esc": "Southeast of Navaz",
+        "toro": "North of Western heights",
+        "prin": "Near Eastern heights"
+      }
+    },
+    {
+      "time": "13:00–15:00",
+      "title": "The left gives way",
+      "why": "The second battalion of Princesa reaches Colomera with the volunteers of Aragón about one. By three his troops have taken both villages. Pinet leaves Navaz on learning of the reverse. Colomera halts his exhausted men.",
+      "cues": [
+        [
+          0.0,
+          "The last Spanish reinforcement arrives",
+          "Sorauren"
         ],
         [
           0.5,
@@ -670,43 +1363,56 @@
       ],
       "watch": {
         "left": "Retires to the heights",
-        "pin": "Gives up the village",
+        "pin": "Gives up Navaz",
         "main": "Pursues as far as Ostiz",
-        "rear": "Comes up from the south"
+        "rear": "Arrives from the south",
+        "west": "Reaches Olaiz"
       },
       "paths": {
         "left": [
           [
             0,
-            11,
-            36
+            13,
+            24
           ],
           [
-            0.26,
-            9,
-            23
-          ],
-          [
-            0.56,
+            0.28,
             12,
-            9
+            10
+          ],
+          [
+            0.83,
+            12,
+            -5
+          ]
+        ],
+        "ola": [
+          [
+            0,
+            1,
+            21
+          ],
+          [
+            0.24,
+            0,
+            12
           ],
           [
             0.95,
-            12,
-            -5
+            -11,
+            5
           ]
         ],
         "main": [
           [
             0,
-            12,
-            41
+            21,
+            24
           ],
           [
-            0.46,
-            10,
-            24
+            0.48,
+            23,
+            13
           ],
           [
             0.97,
@@ -717,12 +1423,12 @@
         "rear": [
           [
             0,
-            5,
-            55
+            6,
+            56
           ],
           [
-            0.46,
-            12,
+            0.25,
+            11,
             36
           ],
           [
@@ -736,19 +1442,31 @@
         "pin": [
           -34,
           -12
+        ],
+        "prin": [
+          15,
+          9
+        ],
+        "west": "Olaiz",
+        "toro": [
+          -3,
+          17
         ]
       },
       "locations": {
         "left": "Near Heights of Ostiz",
+        "ola": "West of Ostiz",
         "pin": "Near Gaskue",
         "main": "South of Heights of Ostiz",
-        "rear": "North of Olaiz"
+        "rear": "North of Olabe",
+        "prin": "East of Ostiz",
+        "toro": "Near Western heights"
       }
     },
     {
       "time": "25 Nov",
       "title": "The attack begins again",
-      "why": "Exhausted after the first day, Marbot’s men lose more ground. From Zubiri a Basque battalion marches over the divide separating the Arga from the Ultzama.",
+      "why": "In Beaulac’s account Marbot’s men lose more ground early next day. From Zubiri a Basque battalion marches over the divide separating the Arga from the Ultzama. The Spanish symbols now represent the whole advance.",
       "caption": "The reinforcement comes from another valley",
       "focus": "Ridge route",
       "watch": {
@@ -757,6 +1475,14 @@
         "bas": "Crosses the ridge",
         "rear": "Moves up the valley"
       },
+      "exit": [
+        "esc",
+        "west",
+        "toro",
+        "prin",
+        "nav",
+        "ola"
+      ],
       "move": {
         "main": [
           13,
@@ -808,7 +1534,7 @@
       "title": "Men from Zubiri appear behind the advance",
       "why": "The battalion comes down behind the Spanish. The renewed advance dissolves. Troops turn back towards Pamplona. Spectators who had come out of the city flee as well.",
       "caption": "The rear of the Spanish column gives way",
-      "focus": "Olaiz",
+      "focus": "Olabe",
       "watch": {
         "bas": "Descends towards the valley",
         "main": "Breaks off the attack",
@@ -880,16 +1606,16 @@
         ]
       },
       "locations": {
-        "bas": "East of Olaiz",
+        "bas": "Near Eastern heights",
         "rear": "Near Sorauren",
-        "main": "Near Olaiz",
+        "main": "Near Olabe",
         "mar": "Southeast of Heights of Ostiz"
       }
     },
     {
       "time": "Afterwards",
       "title": "Many prisoners are killed",
-      "why": "French troops massacre most of the prisoners taken in this fighting. Harispe saves some by calling them deserters. The recovery of the heights brings no advance on Pamplona. Moncey soon has permission to withdraw.",
+      "why": "Beaulac reports that French troops massacred most of the prisoners. Harispe saved some by calling them deserters. The recovery of the heights brings no advance on Pamplona. Moncey soon has permission to withdraw.",
       "caption": "The French position is temporary",
       "focus": "Heights of Ostiz",
       "watch": {
@@ -897,9 +1623,6 @@
         "rear": "Leaves the valley",
         "mar": "Retains the heights"
       },
-      "exit": [
-        "nav"
-      ],
       "paths": {
         "main": [
           [
