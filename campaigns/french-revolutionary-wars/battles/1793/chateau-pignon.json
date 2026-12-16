@@ -11,7 +11,7 @@
     "The road from Roncesvalles to Saint-Jean-Pied-de-Port ran over the heights above the valley of Luzaide. La Genetière’s three battalions camped behind the ruins of Château-Pignon. Moncey kept his twelve advanced companies apart on the ridge to the south.",
     "On 5 June fighting far to the west at La Fonderie drew back reinforcements meant for the camp. The next morning the Spanish attack came along the high road."
   ],
-  "review": "The French memoir compares 1,500 in the advance guard with 8,000 Spanish regulars and 200 horse. That leaves out the three French camp battalions. The militia guarding the Spanish works at Eugi and Orbaizeta were elsewhere.",
+  "review": "Caro reports 4,500 in the attack. Beaulac estimates 8,000 Spanish regulars and 200 horse. His 1,500 for the French advance guard excludes the three camp battalions. Other troops covering the passes and the Spanish factories were away from the ridge.",
   "accuracy": "The old redoubt, Orisson, Urdanazburu, Urdanarre and Leïzar Atheka anchor the ridge. The forward rock is placed in the Urdanarre sector. The bend towards the Spanish support column represents the reach of Moncey’s advance. The paths of Caro’s two lines are diagrammatic. The valley posts and the separate Baztan expedition lie outside this view.",
   "sources": [
     [
@@ -28,6 +28,36 @@
       "IGN · Géoplateforme, géocodage des points d’intérêt",
       "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
       "Positions of the Ancienne Redoute de Château Pignon, Pic d’Orisson and Pic Urdanarre on the ridge."
+    ],
+    [
+      "Gazeta de Madrid · No. 48 · 14 June 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/048/A00554-00556.pdf",
+      "Pp. 554–55. Caro’s first report from Burguete. Three heights, four hours of fighting, the halt at the inn and 4,500 participating on the Spanish side."
+    ],
+    [
+      "Gazeta de Madrid · No. 49 · 18 June 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/049/A00567-00569.pdf",
+      "Pp. 567–68. Return by corps after the fighting. It distinguishes the grenadier companies, the combined companies, battalions and dragoons."
+    ],
+    [
+      "Gazeta de Madrid · No. 54 · 5 July 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/054/A00634-00643.pdf",
+      "Pp. 634–41. Caro’s detailed account. The columns on p. 636, the two supporting battalions on p. 638, the capture on p. 640 and the departure on p. 641."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Boudet, Jean. Wounded in the shoulder at Château-Pignon on 6 June."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Moncey and Marie-Auguste Paris. Command at the forward posts and a second wounded participant from the Gironde."
+    ],
+    [
+      "George F. Nafziger · 793ECT · Spanish Army on the French frontier, 8 May 1793",
+      "https://web.archive.org/web/20161224023605id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECT.pdf",
+      "P. 1. Spanish frontier list for 8 May. Compare Inmemorial del Rey, León, Toledo, América, África and the Queen’s Dragoons with Caro’s subsequent field assignments."
     ]
   ],
   "view": [
@@ -398,16 +428,20 @@
             "rows": 2,
             "roster": [
               {
-                "name": "Chasseurs cantabres",
-                "role": "Part of the advanced command"
+                "name": "Chasseurs cantabres · 5th Light",
+                "role": "Moncey’s original battalion"
               },
               {
                 "name": "Local chasseurs",
-                "role": "Companies from the district"
+                "role": "Companies from the western districts"
               },
               {
                 "name": "Captain Jean Boudet",
-                "role": "Among the officers supporting Moncey"
+                "role": "Led a free company of chasseurs. Wounded at Château-Pignon."
+              },
+              {
+                "name": "Bordeaux Free Company",
+                "role": "Sergeant Marie-Auguste Paris was wounded here. His exact post is unknown."
               }
             ]
           },
@@ -431,7 +465,17 @@
             "at": "French camp",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Three battalions",
+                "role": "Behind the ruins between Orisson and Altobiscar. No firm regimental list."
+              },
+              {
+                "name": "4th Basses-Pyrénées",
+                "role": "Two companies rotated on the separate Arnéguy and Ondarolle posts outside the map."
+              }
+            ]
           },
           {
             "id": "work",
@@ -473,8 +517,8 @@
         "units": [
           {
             "id": "light",
-            "name": "Leading light troops",
-            "short": "Light troops",
+            "name": "Escalante’s advance guard",
+            "short": "Escalante",
             "kind": "Advanced infantry",
             "note": "Make contact at the forward rock. They return on the French left as the main line advances.",
             "at": [
@@ -484,7 +528,28 @@
             "location": "East of Leïzar Atheka",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Ventura Escalante"
+            ],
+            "roster": [
+              {
+                "name": "Aragón volunteers",
+                "role": "300 with Escalante"
+              },
+              {
+                "name": "Marquis de la Romana, Ramón García del Postigo and Rodulfo Gautier",
+                "role": "Five, three and three detached companies respectively"
+              },
+              {
+                "name": "Joseph Laforest",
+                "role": "Six grenadier companies"
+              },
+              {
+                "name": "Queen’s Dragoons",
+                "role": "Mounted grenadier company with the advanced troops"
+              }
+            ]
           },
           {
             "id": "train",
@@ -499,12 +564,13 @@
             "location": "Near Bentarte",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commandNote": "Caro names Jorge Guillelmi at the head of the column on the road. The account of its temporary loss comes from the French side."
           },
           {
             "id": "one",
-            "name": "First line",
-            "short": "First line",
+            "name": "Gil’s first line",
+            "short": "Gil",
             "kind": "Regular infantry",
             "note": "Approaches on the road and supplies the frontal attack on the camp.",
             "at": [
@@ -514,14 +580,31 @@
             "location": "Southwest of Bentarte",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Juan Gil"
+            ],
+            "roster": [
+              {
+                "name": "Inmemorial del Rey and León",
+                "role": "One battalion each. Both came forward to support the advanced troops."
+              },
+              {
+                "name": "Corona",
+                "role": "One battalion on a height to the left"
+              },
+              {
+                "name": "Queen’s Dragoons",
+                "role": "Two squadrons. They appear on their own track in the last phase."
+              }
+            ]
           },
           {
             "id": "two",
-            "name": "Second line",
-            "short": "Second line",
+            "name": "Horcasitas’s second line",
+            "short": "Horcasitas",
             "kind": "Regular infantry",
-            "note": "Deploys with the first as visibility improves. Separation by side of the ridge is illustrative.",
+            "note": "Horcasitas took supporting positions behind the advanced troops. The distance between the lines and the separate track down the western side are approximate.",
             "at": [
               -25,
               47
@@ -529,19 +612,518 @@
             "location": "Northeast of Roncesvalles road",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "commanders": [
+              "Francisco Horcasitas"
+            ],
+            "roster": [
+              {
+                "name": "África, Toledo and Asturias",
+                "role": "One battalion each"
+              }
+            ]
           },
           {
             "id": "queen",
-            "name": "Queen’s regiment",
-            "short": "Queen’s",
+            "name": "Queen’s Dragoons",
+            "short": "Dragoons",
             "kind": "Two squadrons",
-            "note": "The two squadrons arrive in the final phase. Captain Francisco Vásquez receives the general’s surrender.",
-            "icon": "rider"
+            "note": "Two squadrons assigned to the first line came up the last height. The marker follows the end of the pursuit to the Orisson ridge.",
+            "icon": "rider",
+            "commanders": [
+              "Count of Rufiñaco"
+            ],
+            "roster": [
+              {
+                "name": "Francisco Vázquez",
+                "role": "Captain who received the French general’s sword"
+              },
+              {
+                "name": "Manuel de Llano, Antonio Alcázar, Antonio García and Francisco Robles",
+                "role": "Cadet and three grenadiers who cut off La Genetière"
+              }
+            ]
           }
-        ]
+        ],
+        "people": 4500,
+        "estimate": true,
+        "commandNote": "Caro directed the action after coming from Burguete. The figure is his estimate of the troops who attacked."
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "Caro’s first dispatch, the loss return and his full account agree on the participating corps where they overlap. They come from the same army. The earlier return places several units in different provinces. Caro and Beaulac differ by thousands over the number of attackers.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Genetière",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 4500,
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Caro",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "mon": {
+          "name": "Twelve companies of chasseurs",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              8
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Chasseurs cantabres · 5th Light",
+              "role": "Moncey’s original battalion",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Local chasseurs",
+              "role": "Companies from the western districts",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Captain Jean Boudet",
+              "role": "Led a free company of chasseurs. Wounded at Château-Pignon.",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Bordeaux Free Company",
+              "role": "Sergeant Marie-Auguste Paris was wounded here. His exact post is unknown.",
+              "rating": "limited",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "rock": {
+          "name": "Urdanarre post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          }
+        },
+        "camp": {
+          "name": "Three battalions in camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Three battalions",
+              "role": "Behind the ruins between Orisson and Altobiscar. No firm regimental list.",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "4th Basses-Pyrénées",
+              "role": "Two companies rotated on the separate Arnéguy and Ondarolle posts outside the map.",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "The two companies below the camp are listed to distinguish them from the battalions behind it."
+        },
+        "work": {
+          "name": "Party at the ruin",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "gen": {
+          "name": "Wing headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Genetière",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "light": {
+          "name": "Escalante’s advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Escalante",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Aragón volunteers",
+              "role": "300 with Escalante",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Marquis de la Romana, Ramón García del Postigo and Rodulfo Gautier",
+              "role": "Five, three and three detached companies respectively",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Joseph Laforest",
+              "role": "Six grenadier companies",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Queen’s Dragoons",
+              "role": "Mounted grenadier company with the advanced troops",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "train": {
+          "name": "Escorted column on the road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "Moncey’s brief success is clearer in the French account. The Spanish narrative describes a continuous advance."
+        },
+        "one": {
+          "name": "Gil’s first line",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Gil",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Inmemorial del Rey and León",
+              "role": "One battalion each. Both came forward to support the advanced troops.",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Corona",
+              "role": "One battalion on a height to the left",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Queen’s Dragoons",
+              "role": "Two squadrons. They appear on their own track in the last phase.",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "two": {
+          "name": "Horcasitas’s second line",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Horcasitas",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "África, Toledo and Asturias",
+              "role": "One battalion each",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        "queen": {
+          "name": "Queen’s Dragoons",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of Rufiñaco",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Francisco Vázquez",
+              "role": "Captain who received the French general’s sword",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Manuel de Llano, Antonio Alcázar, Antonio García and Francisco Robles",
+              "role": "Cadet and three grenadiers who cut off La Genetière",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -736,7 +1318,7 @@
     {
       "time": "Midday",
       "title": "The camp sees the chasseurs retiring",
-      "why": "The battalions give way instead of joining Moncey. A second stand lasts only a short time. Spanish light troops approach the French left and the first line closes on the front.",
+      "why": "The camp battalions give way as Moncey returns. Escalante’s light infantry reach the French left. Gil brings up Rey and León, leaving Corona on a height to their left.",
       "caption": "Only a few men remain near the ruin",
       "focus": "Château-Pignon",
       "watch": {
@@ -744,7 +1326,8 @@
         "mon": "Falls back through the posts",
         "work": "Stays at the ruin",
         "light": "Reaches the left of the camp",
-        "one": "Follows up"
+        "one": "Follows up",
+        "two": "Follow in support"
       },
       "paths": {
         "camp": [
@@ -823,7 +1406,7 @@
     {
       "time": "About 14:00",
       "title": "The wing commander is taken",
-      "why": "La Genetière rides up as the two squadrons of the Queen’s regiment reach the camp. He surrenders to Captain Vásquez. Moncey and the fugitives continue towards Saint-Jean.",
+      "why": "Two squadrons of the Queen’s Dragoons reach the camp. Their grenadiers surround La Genetière. He surrenders to Captain Vázquez. Moncey and the fugitives continue towards Saint-Jean.",
       "cues": [
         [
           0.0,
@@ -941,13 +1524,13 @@
     {
       "time": "Afternoon",
       "title": "The road stays open to Saint-Jean",
-      "why": "The Spanish hold the camp and most of its tents. They do not follow through to Saint-Jean-Pied-de-Port. Farther west, news of the disaster recalls a separate French column from the Baztan valley.",
-      "caption": "The French survivors rally beyond Orisson",
-      "focus": "Saint-Jean road",
+      "why": "Caro stops the pursuit at the inn of Orisson and camps his men in the French tents. Farther west the news recalls a separate French column from the Baztan valley. The Spanish leave Château-Pignon on 18 June.",
+      "caption": "The dragoons reach the inn. Caro ends the pursuit here.",
+      "focus": "Orisson ridge",
       "watch": {
-        "queen": "Stays above the road",
-        "one": "Holds the captured camp",
-        "mon": "Escapes with the survivors"
+        "queen": "Halt near Orisson",
+        "one": "Keep the captured camp",
+        "mon": "Continue toward Saint-Jean"
       },
       "exit": [
         "gen",
@@ -961,11 +1544,16 @@
         "work": [
           15,
           -42
+        ],
+        "queen": [
+          16,
+          -15
         ]
       },
       "locations": {
         "mon": "Near Saint-Jean road",
-        "work": "Southwest of Saint-Jean road"
+        "work": "Southwest of Saint-Jean road",
+        "queen": "Orisson ridge"
       }
     }
   ],

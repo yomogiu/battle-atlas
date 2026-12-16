@@ -8,11 +8,11 @@
   "date": "25 April – late May 1793",
   "place": "Bidasoa and Nivelle, French Basque country",
   "overview": [
-    "Spain’s western army opened the war at two points along the Basque frontier. At the coast Caro faced the French camps near Hendaye and Jolimont. Inland the hills hid the approaches to a much smaller camp in front of Sare.",
+    "On 25 April Caro led troops out of Bera while men from Irun crossed the Bidasoa at Béhobie. At the coast they faced the French camps near Hendaye and Jolimont. Inland the hills hid the approaches to a much smaller camp in front of Sare.",
     "Watch for the delay between the first crossing of the Bidasoa and the abandonment of Hendaye. The crisis at Sare and the decision to retire to Bidart came between them."
   ],
   "review": "Phipps compresses the loss of the river positions into April. The French memoir gives dates for the counterattack, fighting at Sare on 1 May and Servan’s evacuation order of 2 May. Its sequence is used here. Its figure of 500 Spanish horse at Sare is unconfirmed.",
-  "accuracy": "Regional view. The frontier follows the lower Bidasoa but leaves the river before Bera. The coastline, mouth of the Nivelle and distance between the Hendaye works are schematic. The crossing below San Marcial and passage through the Saint-Pée district represent sectors. Locations of individual companies within the camps are unknown.",
+  "accuracy": "Regional view. The frontier follows the lower Bidasoa but leaves the river before Bera. The coastline, mouth of the Nivelle and distance between the Hendaye works are schematic. The crossing below San Marcial and passage through the Saint-Pée district represent sectors. The Etxalar road represents the mountain route. The exact hill occupied by Caro above Bera and the company positions at the camps are uncertain.",
   "sources": [
     [
       "Beaulac · Mémoires sur la dernière guerre entre la France et l’Espagne dans les Pyrénées occidentales (1801)",
@@ -23,6 +23,26 @@
       "R. W. Phipps · The Armies of the First French Republic, vol. 3",
       "https://archive.org/details/armiesoffirstfre0000phip_o2l4",
       "Pp. 144–46. Caro’s instructions, change of French command, withdrawal beyond the Nivelle and La Tour d’Auvergne at Saint-Pée."
+    ],
+    [
+      "Gazeta de Madrid · No. 35 · 30 April 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/035/A00370-00379.pdf",
+      "Pp. 372–73. Caro’s report of 25 April from Bera separates his column from the men of Irun crossing at Béhobie. It names the Aragón and Catalonia volunteers, cazadores and América."
+    ],
+    [
+      "Gazeta de Madrid · No. 37 · 7 May 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/037/A00401-00404.pdf",
+      "Pp. 401–404. Caro’s letter from Bera on 2 May. The columns of Gil and Moreo, the mountain roads, the advance with six companies, the weather and the withdrawal."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Willot and the 5th Light, formerly the Cantabrian chasseurs. His promotion to chef de brigade followed this action."
+    ],
+    [
+      "George F. Nafziger · 793ECT · Spanish Army on the French frontier, 8 May 1793",
+      "https://web.archive.org/web/20161224023605id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECT.pdf",
+      "P. 1. Spanish frontier list for 8 May. Toledo, América, the Swiss battalions and Catalonia volunteers in Gipuzkoa, Aragón volunteers in Navarre. The Queen’s Dragoons are entered farther east, in Aragón."
     ]
   ],
   "view": [
@@ -180,8 +200,8 @@
         1
       ],
       [
-        -22,
-        24,
+        -24,
+        22,
         1
       ],
       [
@@ -388,6 +408,44 @@
       [
         2.6,
         [
+          -22,
+          29
+        ],
+        [
+          -11,
+          21
+        ],
+        [
+          -1,
+          20
+        ],
+        [
+          14,
+          19
+        ]
+      ],
+      [
+        2.6,
+        [
+          -9,
+          45
+        ],
+        [
+          -6,
+          33
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          14,
+          19
+        ]
+      ],
+      [
+        2.6,
+        [
           -54,
           -10
         ],
@@ -491,6 +549,18 @@
     ]
   },
   "places": {
+    "Etxalar": [
+      -9,
+      45
+    ],
+    "Etxalar road": [
+      -6,
+      33
+    ],
+    "La Rhune": [
+      -9,
+      12
+    ],
     "Hondarribia": [
       -66,
       -11
@@ -619,7 +689,8 @@
                 "name": "5th Light Infantry Battalion",
                 "role": "Willot’s command"
               }
-            ]
+            ],
+            "commandNote": "Renier commanded the camp. Willot led the 5th Light. His appointment as chef de brigade came on 1 June."
           },
           {
             "id": "fort",
@@ -741,6 +812,7 @@
         "commanders": [
           "Ventura Caro"
         ],
+        "commandNote": "Caro marched from Bera on 25 April and accompanied the right column on 1 May. On the second occasion he put Ventura Escalante in charge of the reserve.",
         "units": [
           {
             "id": "town",
@@ -758,26 +830,117 @@
             "name": "San Marcial camp",
             "short": "San Marcial",
             "kind": "River detachment",
-            "note": "Troops from the Spanish left briefly occupy the hill above the crossing.",
+            "note": "Troops from Irun crossed on barges at Béhobie and briefly occupied the hill above the crossing.",
             "at": "San Marcial",
             "icon": "swiss",
             "columns": 4,
             "rows": 2
           },
           {
-            "id": "bera",
-            "name": "Bera camp",
-            "short": "Bera",
-            "kind": "Infantry",
-            "note": "The camp at Vera watches the passes. One column emerges from the gorge at first light.",
+            "id": "apr",
+            "name": "April column out of Bera",
+            "short": "Caro",
+            "kind": "Separate from the crossing",
+            "commanders": [
+              "Ventura Caro"
+            ],
+            "people": 1500,
+            "note": "The detachment took the heights. Its right wing approached an outpost of the Sare camp during the withdrawal. The marker follows this wing after ten in the morning.",
             "at": [
-              -19,
+              -22,
               29
             ],
-            "location": "Southeast of Bera",
+            "location": "Near Bera",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Aragón and Catalonia volunteers",
+                "role": "300 and 250 respectively in the fighting"
+              },
+              {
+                "name": "Seven companies of cazadores",
+                "role": "With the volunteers"
+              },
+              {
+                "name": "América Infantry",
+                "role": "One battalion to the rear, with four grenadier and three cazador companies"
+              }
+            ]
+          },
+          {
+            "id": "bera",
+            "name": "Left column from Bera",
+            "short": "Moreo",
+            "kind": "Bera road",
+            "commanders": [
+              "Gregorio Moreo"
+            ],
+            "note": "Light companies and the advance from Etxalar met near the French posts. Moreo directed the rear guard during the withdrawal.",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Light troops and detached companies",
+                "role": "The latter under an officer of América"
+              },
+              {
+                "name": "Marquis of Ferreras",
+                "role": "His grenadier battalion later moved in a ravine. Its parent column is uncertain."
+              }
+            ]
+          },
+          {
+            "id": "gil",
+            "name": "Right column from Lesaka",
+            "short": "Gil",
+            "kind": "Etxalar road",
+            "commanders": [
+              "Juan Gil"
+            ],
+            "note": "The main body was delayed by the defiles. The marker follows the six companies and their guides who went forward with Caro at three in the morning.",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Marquis de la Romana",
+                "role": "Four detached companies with men from Etxalar as guides"
+              },
+              {
+                "name": "Gerónimo Cifuentes",
+                "role": "Two grenadier companies"
+              }
+            ]
+          },
+          {
+            "id": "cover",
+            "name": "Covering troops near La Rhune",
+            "short": "Horcasitas",
+            "kind": "Hills above Bera",
+            "commanders": [
+              "Francisco Horcasitas"
+            ],
+            "note": "Horcasitas covered the roads leading in from the coast. The separate party of Aragón volunteers was ordered onto the heights near Sare. The marker represents the sector.",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Catalonia volunteers and Toledo Infantry",
+                "role": "With a Swiss battalion of Reding"
+              },
+              {
+                "name": "Santiago, Laredo and Valladolid",
+                "role": "Provincial regiments"
+              },
+              {
+                "name": "Aragón volunteers",
+                "role": "120 ordered separately onto the heights"
+              }
+            ]
           },
           {
             "id": "horse",
@@ -785,11 +948,596 @@
             "short": "Horse",
             "kind": "Cavalry",
             "note": "The French account describes two approaches to Sainte-Barbe, the second with infantry support.",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Queen’s Dragoons",
+                "role": "Arrived at Lesaka before the attack. Caro mentions mounted troops at the camp but does not name those at Sainte-Barbe."
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Caro separates his 1,500 from the party at Béhobie on 25 April. His 2 May letter describes the delayed right column and the six companies that moved ahead. The 8 May return lists regiments by province after these events. It cannot confirm the French estimate of 500 horse at Sare.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duverger",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Joseph Servan",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Caro",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "coast": {
+          "name": "Hendaye camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Renier",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "5th Light Infantry Battalion",
+              "role": "Willot’s command",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "fort": {
+          "name": "Fort of Hendaye",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "joli": {
+          "name": "Jolimont camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "sare": {
+          "name": "Camp facing Zugarramurdi",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lachapelette",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "5th Gers",
+              "role": "Barbazan’s battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd Landes",
+              "role": "Volunteers represented in the loss return",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "pin": {
+          "name": "Bera gorge posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pinsun",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Battalion, Mountain Legion",
+              "role": "Chasseurs at the defile",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "1st Hautes-Pyrénées",
+              "role": "Detachment sent to the post during the night",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "line": {
+          "name": "80th Line detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Théophile-Malo de La Tour d’Auvergne",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "rein": {
+          "name": "18th Dragoons detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "gren": {
+          "name": "Army grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Tour d’Auvergne",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "town": {
+          "name": "Hondarribia works",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "border": {
+          "name": "San Marcial camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "apr": {
+          "name": "April column out of Bera",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 1500,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Caro",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Aragón and Catalonia volunteers",
+              "role": "300 and 250 respectively in the fighting",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Seven companies of cazadores",
+              "role": "With the volunteers",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "América Infantry",
+              "role": "One battalion to the rear, with four grenadier and three cazador companies",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "bera": {
+          "name": "Left column from Bera",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gregorio Moreo",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Light troops and detached companies",
+              "role": "The latter under an officer of América",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Marquis of Ferreras",
+              "role": "His grenadier battalion later moved in a ravine. Its parent column is uncertain.",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "gil": {
+          "name": "Right column from Lesaka",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Gil",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Marquis de la Romana",
+              "role": "Four detached companies with men from Etxalar as guides",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Gerónimo Cifuentes",
+              "role": "Two grenadier companies",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "cover": {
+          "name": "Covering troops near La Rhune",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francisco Horcasitas",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Catalonia volunteers and Toledo Infantry",
+              "role": "With a Swiss battalion of Reding",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Santiago, Laredo and Valladolid",
+              "role": "Provincial regiments",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Aragón volunteers",
+              "role": "120 ordered separately onto the heights",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ],
+          "note": "Several parties are combined. Caro gives Horcasitas the road screen and orders the 120 Aragón volunteers forward separately."
+        },
+        "horse": {
+          "name": "Mounted advance at Sare",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Queen’s Dragoons",
+              "role": "Arrived at Lesaka before the attack. Caro mentions mounted troops at the camp but does not name those at Sainte-Barbe.",
+              "rating": "limited",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -811,7 +1559,7 @@
       "watch": {
         "border": "Crosses the Bidasoa",
         "coast": "Loses the forward position",
-        "town": "Remains across the estuary"
+        "apr": "Advance from Bera separately"
       },
       "paths": {
         "border": [
@@ -841,11 +1589,16 @@
         "coast": [
           -45,
           -12
+        ],
+        "apr": [
+          -16,
+          18
         ]
       },
       "locations": {
         "border": "Louis XIV hill",
-        "coast": "West of Croix des Bouquets"
+        "coast": "West of Croix des Bouquets",
+        "apr": "Southwest of La Rhune"
       },
       "smoke": [
         [
@@ -862,14 +1615,31 @@
       "time": "25–26 Apr",
       "title": "The forward camp moves back",
       "why": "Willot helps drive the detachment back. The French nevertheless retire to the Croix des Bouquets the next day. An attempt on Jolimont makes little headway.",
-      "caption": "The fort remains occupied ahead of the camp",
+      "caption": "Caro orders the inland column back at ten. His right brushes the Sare outposts as it withdraws.",
       "focus": "Croix des Bouquets",
       "watch": {
         "coast": "Returns, then falls back",
         "border": "Recrosses the river",
-        "joli": "Holds east of the camp"
+        "apr": "Brush the outposts near Sare"
       },
       "paths": {
+        "apr": [
+          [
+            0,
+            -16,
+            18
+          ],
+          [
+            0.4,
+            0,
+            15
+          ],
+          [
+            0.94,
+            -20,
+            28
+          ]
+        ],
         "border": [
           [
             0,
@@ -911,6 +1681,7 @@
         ]
       },
       "locations": {
+        "apr": "Near Bera",
         "border": "Near San Marcial",
         "coast": "Croix des Bouquets"
       }
@@ -918,7 +1689,7 @@
     {
       "time": "30 Apr",
       "title": "A warning from the gorge",
-      "why": "French troops have just plundered Zugarramurdi. Pinsun sees movement west of the camp and asks for help. Men from the Hautes-Pyrénées reach the outpost during the night.",
+      "why": "Pinsun sees movement west of Sare. Men from the Hautes-Pyrénées reach him in the night. Moreo gathers on the Bera road. Gil’s column is late at the rendezvous above Etxalar.",
       "cues": [
         [
           0.0,
@@ -927,21 +1698,25 @@
         ],
         [
           0.5,
-          "The danger comes from the Bera side",
-          "Churitéguy"
+          "Caro joins the advance party on the mountain road.",
+          "Etxalar road"
         ]
       ],
       "watch": {
         "pin": "Reports movement",
-        "sare": "Faces the Spanish village",
-        "bera": "Comes up from Bera"
+        "gil": "Assemble on the high road",
+        "bera": "Come up from Bera",
+        "cover": "Watch the roads from the coast"
       },
+      "exit": [
+        "apr"
+      ],
       "paths": {
         "bera": [
           [
             0,
-            -19,
-            29
+            -20,
+            28
           ],
           [
             0.31,
@@ -953,10 +1728,36 @@
             -9,
             21
           ]
+        ],
+        "gil": [
+          [
+            0,
+            -10,
+            43
+          ],
+          [
+            0.91,
+            -6,
+            33
+          ]
+        ],
+        "cover": [
+          [
+            0,
+            -21,
+            18
+          ],
+          [
+            0.93,
+            -13,
+            12
+          ]
         ]
       },
       "locations": {
-        "bera": "West of Churitéguy"
+        "bera": "West of Churitéguy",
+        "gil": "Etxalar road",
+        "cover": "Near La Rhune"
       },
       "mist": 0.14
     },
@@ -970,7 +1771,8 @@
         "pin": "Loses the post",
         "line": "Holds the hill",
         "horse": "Comes up twice",
-        "bera": "Follows the leading detachment"
+        "gil": "Come up on the right with Caro",
+        "bera": "Approach from the west"
       },
       "paths": {
         "pin": [
@@ -988,6 +1790,28 @@
             0.88,
             8,
             10
+          ]
+        ],
+        "gil": [
+          [
+            0,
+            -6,
+            33
+          ],
+          [
+            0.35,
+            0,
+            29
+          ],
+          [
+            0.68,
+            7,
+            26
+          ],
+          [
+            0.95,
+            9,
+            22
           ]
         ],
         "bera": [
@@ -1044,9 +1868,11 @@
       "locations": {
         "pin": "Near Sare",
         "line": "Sainte-Barbe",
+        "gil": "Near Sare camp",
         "bera": "Near Churitéguy",
         "horse": "Near Churitéguy"
       },
+      "mist": 0.14,
       "smoke": [
         [
           0,
@@ -1057,7 +1883,7 @@
     {
       "time": "1 May PM",
       "title": "The camp empties",
-      "why": "Lachapelette cannot restore order. Men escape by the Ainhoa road and rally late at Ustaritz. The Spanish burn the camp and give up the pursuit.",
+      "why": "Rain and fog hide the French withdrawal through Ainhoa. The Spanish burn the empty camp and turn back. Moreo brings away the last troops at five. The French rally at Ustaritz that night.",
       "cues": [
         [
           0.0,
@@ -1073,8 +1899,8 @@
       "watch": {
         "sare": "Retires via Ainhoa",
         "line": "Covers the flight",
-        "bera": "Reaches the camp",
-        "horse": "Goes back toward the gorge"
+        "bera": "Leave with the rear guard",
+        "gil": "Withdraw toward Etxalar"
       },
       "exit": [
         "pin"
@@ -1149,6 +1975,28 @@
             11
           ]
         ],
+        "gil": [
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            0.36,
+            16,
+            23
+          ],
+          [
+            0.84,
+            1,
+            31
+          ],
+          [
+            0.97,
+            -6,
+            38
+          ]
+        ],
         "bera": [
           [
             0,
@@ -1156,14 +2004,19 @@
             24
           ],
           [
-            0.55,
+            0.33,
             8,
             22
           ],
           [
-            0.98,
+            0.57,
             14,
             19
+          ],
+          [
+            0.92,
+            -10,
+            26
           ]
         ]
       },
@@ -1176,9 +2029,11 @@
       "locations": {
         "sare": "Ustaritz",
         "line": "Near Ainhoa",
-        "bera": "Sare camp",
-        "horse": "West of Churitéguy"
-      }
+        "gil": "Near Etxalar road",
+        "bera": "Northwest of Etxalar road",
+        "horse": "South of La Rhune"
+      },
+      "mist": 0.17
     },
     {
       "time": "2 May",
@@ -1205,7 +2060,9 @@
       "exit": [
         "horse",
         "bera",
-        "line"
+        "line",
+        "gil",
+        "cover"
       ],
       "paths": {
         "rein": [

@@ -11,7 +11,7 @@
     "In June Servan sent troops back towards the ruins of Hendaye. By July patrols from both armies were meeting on the hills above the river. On 23 July Caro himself came out from Irun and nearly fell into French hands.",
     "The French still had no permanent hold on the river. In August the Spanish retained a post on the French bank at Biriatou even after another general advance."
   ],
-  "review": "The memoir places La Tour’s unsuccessful attempt at the church in July. Phipps associates the gate episode with the June fighting. The memoir’s sequence is followed. For 23 July both give 4,000 Spanish infantry but the memoir has 400 horse against 500 in Phipps.",
+  "review": "Caro dates the fight for the Biriatou church to 13 July. Beaulac places La Tour’s attack in July. Phipps associates the gate episode with June. On 23 July Beaulac gives 400 horse and Phipps 500. Both give 4,000 infantry.",
   "accuracy": "Series of encounters on the same ground. Locations within the heights in front of Urrugne are approximate. The bridge suggests the Spanish river communication near Behobia, under construction in early July. The June French advance stops at the north bank. Symbols for the successive forces out of Irun represent different detachments.",
   "sources": [
     [
@@ -28,6 +28,31 @@
       "IGN · Géoplateforme, géocodage des points d’intérêt",
       "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
       "Relative positions of the Croix des Bouquets, Redoute Louis XIV near the Bidasoa and Mont du Calvaire (Kalbarioa)."
+    ],
+    [
+      "Gazeta de Madrid · No. 59 · 23 July 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/059/A00708-00717.pdf",
+      "P. 715. Caro’s note from 5 July on the crossing on the 4th. Catalonia and Aragón volunteers, troops from Úbeda, the Marquis de la Romana and the provincial company."
+    ],
+    [
+      "Gazeta de Madrid · No. 60 · 26 July 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/060/A00729-00731.pdf",
+      "Pp. 730–31. Caro describes the events of the 13th at Viriatu, the Úbeda company at the church and fighting for three hours."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Henri-Pierre Darnaudat was wounded at the Montagne de Louis XIV on 22 June."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Willot, commander of the 5th Light from June, at the hill on 22 June. Moncey’s promotion on the 26th."
+    ],
+    [
+      "George F. Nafziger · 793ECT · Spanish Army on the French frontier, 8 May 1793",
+      "https://web.archive.org/web/20161224023605id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ECT.pdf",
+      "P. 1. Spanish frontier list for 8 May. León in Gipuzkoa. No allocation of a particular fraction of its battalion to the Croix des Bouquets."
     ]
   ],
   "view": [
@@ -522,7 +547,13 @@
             "at": "Urrugne",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Amédée Willot",
+                "role": "At the Montagne de Louis XIV on 22 June"
+              }
+            ]
           },
           {
             "id": "dra",
@@ -530,9 +561,9 @@
             "short": "Darnaudat",
             "kind": "Mounted troops",
             "commanders": [
-              "Darnaudat"
+              "Henri-Pierre Darnaudat"
             ],
-            "note": "Darnaudat brings the dragoons up to the height during the advance.",
+            "note": "Darnaudat brought the dragoons up to the height and was badly wounded in the action.",
             "at": [
               21,
               -13
@@ -631,13 +662,23 @@
           },
           {
             "id": "biri",
-            "name": "Biriatou detachment",
-            "short": "Biriatou",
+            "name": "Úbeda company at Biriatou",
+            "short": "Úbeda",
             "kind": "Infantry",
-            "note": "The detachment takes shelter at the church. Biriatou is strengthened after the July action.",
+            "note": "Only part of the company was left at the church. Caro reports the rest had retired from the morning action on a different road.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Úbeda company",
+                "role": "Among the bridge parties on 4 July and defenders of the church on the 13th"
+              },
+              {
+                "name": "Aragón and Catalonia volunteers",
+                "role": "On 4 July at the bridge with companies under the Marquis de la Romana. Not assigned to the church."
+              }
+            ]
           },
           {
             "id": "caro",
@@ -660,7 +701,13 @@
             "note": "A fraction is cut off with the lieutenant colonel. The symbol follows this fraction alone.",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "León Infantry",
+                "role": "One battalion in Gipuzkoa on the May list. Only a portion is shown here in July."
+              }
+            ]
           },
           {
             "id": "horse",
@@ -672,7 +719,394 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8
+        ]
+      },
+      "summary": "The Spanish account confirms the company, church and day in July but does not name La Tour. The French accounts differ over the date of his personal involvement and the strength of Caro’s mounted force. The May list places León in Gipuzkoa well before the July fighting.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Servan",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "D’Elbhecq",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Caro",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "june": {
+          "name": "June expedition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Amédée Willot",
+              "role": "At the Montagne de Louis XIV on 22 June",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "dra": {
+          "name": "Detachment, 18th Dragoons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri-Pierre Darnaudat",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "gren": {
+          "name": "Combined grenadier companies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Tour d’Auvergne",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "five": {
+          "name": "5th Light Infantry Battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "eighteen": {
+          "name": "Dragoons and gendarmes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "18th Dragoons",
+              "role": "Eighty riders in the action",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Gendarmerie",
+              "role": "A smaller mounted party",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "august": {
+          "name": "August expedition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Desprez-Crassier",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "coast": {
+          "name": "Camps beyond the Bidasoa",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "hill": {
+          "name": "Louis XIV position",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "biri": {
+          "name": "Úbeda company at Biriatou",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Úbeda company",
+              "role": "Among the bridge parties on 4 July and defenders of the church on the 13th",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Aragón and Catalonia volunteers",
+              "role": "On 4 July at the bridge with companies under the Marquis de la Romana. Not assigned to the church.",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "caro": {
+          "name": "Main column from Irun",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ventura Caro",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "leon": {
+          "name": "Regiment of León",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "León Infantry",
+              "role": "One battalion in Gipuzkoa on the May list. Only a portion is shown here in July.",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        },
+        "horse": {
+          "name": "Spanish dragoons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -803,14 +1237,14 @@
       }
     },
     {
-      "time": "July",
+      "time": "4–13 Jul",
       "title": "The church at Biriatou holds",
-      "why": "On 4 July two companies of the 1st Mountain Chasseurs are lost near the Spanish bridge works. Later in the month La Tour’s grenadiers follow a Spanish party into Biriatou but fail to take the church.",
+      "why": "Two French mountain companies are lost near the bridge works on 4 July. On the 13th the French follow a Spanish party to Biriatou, where the Úbeda company holds the church for three hours.",
       "caption": "Four companies reach the church before turning back",
       "focus": "Biriatou",
       "watch": {
         "gren": "Follows to the church",
-        "biri": "Holds out until dark"
+        "biri": "Hold the church"
       },
       "exit": [
         "coast",

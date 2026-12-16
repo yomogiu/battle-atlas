@@ -988,6 +988,18 @@ test('Ambert’s overnight march sends Paillard to Huet, and Soult stays between
   assert.equal(unit(g, 'sou').pos[1], null);
 });
 
+test('Caro separates the April crossing from the two May approaches and stops in June at Orisson', () => {
+  const s = studies.get('sare');
+  assert(unit(s, 'border').pos[0][0] < unit(s, 'apr').pos[0][0]);
+  assert.equal(unit(s, 'apr').pos[2], null);
+  assert.equal(unit(s, 'gil').pos[1], null);
+  assert(unit(s, 'gil').pos[2][1] > unit(s, 'bera').pos[2][1]);
+  assert(unit(s, 'gil').pos[3][0] > unit(s, 'bera').pos[3][0]);
+  const b = studies.get('chateau-pignon');
+  assert.deepEqual(unit(b, 'queen').pos.at(-1), b.pack.places['Orisson ridge']);
+  assert(unit(b, 'mon').pos.at(-1)[1] < b.pack.places['Orisson ridge'][1]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
