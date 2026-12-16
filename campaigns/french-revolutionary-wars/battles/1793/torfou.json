@@ -28,6 +28,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=47.01557,-1.22260,47.08043,-1.12740,urn:ogc:def:crs:EPSG::4326",
       "Modern right-bank corridor between Clisson, Boussay and the crossing below Torfou."
+    ],
+    [
+      "Jean-Baptiste Kléber · Kléber en Vendée, ed. Baguenier-Désormeaux",
+      "https://archive.org/details/klberenvende00kl",
+      "Action and reply to the press, especially pp. 168–172. Kléber names the flank commanders, relief and losses, Patris, Gouy and Allier and the volunteer battalions."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Chapter on the September battles. Charette turned back, Lescure’s stand and the arrival of Bonchamps with his arm in a sling."
+    ],
+    [
+      "George F. Nafziger · 793IBV · French Army of Mayenne, 29 September 1793",
+      "https://web.archive.org/web/20161224024042id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IBV.pdf",
+      "Pp. 1–2. Army of Mainz under Aubert du Bayet on 29 September, ten days later. The title reads Mayenne. Compare the advance guard and Vimeux with the action report."
     ]
   ],
   "view": [
@@ -384,7 +399,7 @@
             "commanders": [
               "Jean Fortuné Boüin de Marigny"
             ],
-            "note": "Marigny led the first troops up toward the village. He had served at Mainz.",
+            "note": "Marigny led the light troops. Kléber gives him 500 on the right. The list identifies men in the advance guard. Their distribution between Marigny and the other officers is less clear.",
             "at": [
               -32,
               -14
@@ -396,15 +411,15 @@
             "roster": [
               {
                 "name": "Légion des Francs",
-                "role": "Leading detachment"
+                "role": "With the advance guard"
               },
               {
-                "name": "Chasseurs de Cassel",
-                "role": "With the advance"
+                "name": "Chasseurs de Kastel",
+                "role": "Led by Patris, wounded here"
               },
               {
-                "name": "7th Regiment",
-                "role": "Foot chasseurs mentioned in Kléber’s report"
+                "name": "7th Light Infantry Battalion",
+                "role": "Detachment under Captain Allier"
               }
             ]
           },
@@ -432,7 +447,11 @@
               },
               {
                 "name": "7th and 8th Vosges",
-                "role": "Volunteer battalions"
+                "role": "Both named in Kléber’s account"
+              },
+              {
+                "name": "3rd Nièvre",
+                "role": "Gouy wounded"
               }
             ]
           },
@@ -455,14 +474,19 @@
             "id": "che",
             "name": "Saône-et-Loire chasseurs",
             "short": "Chevardin",
-            "kind": "Rear guard",
+            "kind": "Left flank and rear guard",
             "commanders": [
-              "Commandant Chevardin"
+              "Antoine Chevardin"
             ],
-            "note": "This group separates from the retreating troops on the Boussay road. Chevardin was killed while covering their withdrawal.",
+            "note": "Kléber places Chevardin with 250 chasseurs on his left on the approach. The battalion commander was killed while covering the withdrawal. The precise route from the flank to the road is conjectural.",
             "icon": "veteran",
             "columns": 3,
-            "rows": 1
+            "rows": 1,
+            "at": [
+              -37,
+              -22
+            ],
+            "location": "East of Gétigné"
           },
           {
             "id": "vi",
@@ -567,7 +591,425 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Kléber names the 7th and 8th Vosges. Ten days later the return pairs the 7th with the 13th and places the 8th under Vimeux, along with the chasseurs of Saône-et-Loire. His action report takes precedence. The later table draws on the same volume.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Advance guard of the Army of Mainz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Canclaux",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vendéen field armies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Athanase Charette",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "mar": {
+          "name": "Head of the advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Fortuné Boüin de Marigny",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Légion des Francs",
+              "role": "With the advance guard",
+              "rating": "limited",
+              "sources": [
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Chasseurs de Kastel",
+              "role": "Led by Patris, wounded here",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "7th Light Infantry Battalion",
+              "role": "Detachment under Captain Allier",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "kle": {
+          "name": "Main body of the advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Kléber",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Jura",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "7th and 8th Vosges",
+              "role": "Both named in Kléber’s account",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "3rd Nièvre",
+              "role": "Gouy wounded",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "bat": {
+          "name": "Battalion transferred from the right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "che": {
+          "name": "Saône-et-Loire chasseurs",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Chevardin",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "vi": {
+          "name": "Reinforcements from Clisson",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "limited",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Aubert du Bayet",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Louis Antoine Vimeux",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "can": {
+          "name": "Army cavalry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Canclaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "sc": {
+          "name": "Mounted party near Boussay",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "ch": {
+          "name": "Lower Poitou and Pays de Retz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Athanase Charette",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Joly",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Savin",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "el": {
+          "name": "Anjou and Haut-Poitou",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Charles de Bonchamps",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Army of the Centre",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles de Royrand",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -589,7 +1031,8 @@
       "watch": {
         "mar": "Advance ahead of the line",
         "sc": "Retire from Boussay",
-        "kle": "Follow the narrow road"
+        "kle": "Follow the narrow road",
+        "che": "Cover Kléber’s left"
       },
       "paths": {
         "mar": [
@@ -642,6 +1085,23 @@
             -3,
             4
           ]
+        ],
+        "che": [
+          [
+            0,
+            -37,
+            -22
+          ],
+          [
+            0.6,
+            -15,
+            -6
+          ],
+          [
+            0.96,
+            10,
+            -4
+          ]
         ]
       },
       "move": {
@@ -654,7 +1114,8 @@
         "mar": "West of Plateau",
         "sc": "South of Hedged fields",
         "kle": "Northeast of Boussay",
-        "bat": "Near Boussay"
+        "bat": "Near Boussay",
+        "che": "Northeast of Boussay"
       }
     },
     {
@@ -689,6 +1150,18 @@
             38,
             2
           ]
+        ],
+        "che": [
+          [
+            0,
+            10,
+            -4
+          ],
+          [
+            0.9,
+            27,
+            -7
+          ]
         ]
       },
       "move": {
@@ -709,7 +1182,8 @@
         "mar": "Near Torfou",
         "kle": "Near Plateau",
         "ch": "East of Hedged fields",
-        "bat": "Southwest of Plateau"
+        "bat": "Southwest of Plateau",
+        "che": "North of Plateau"
       },
       "smoke": [
         [
@@ -813,6 +1287,23 @@
             18,
             -11
           ]
+        ],
+        "che": [
+          [
+            0,
+            27,
+            -7
+          ],
+          [
+            0.65,
+            21,
+            -8
+          ],
+          [
+            0.97,
+            13,
+            -9
+          ]
         ]
       },
       "move": {
@@ -831,7 +1322,8 @@
         "bat": "East of Boussay",
         "kle": "Northwest of Plateau",
         "mar": "Near Plateau",
-        "ro": "Northwest of Plateau"
+        "ro": "Northwest of Plateau",
+        "che": "Northwest of Plateau"
       },
       "smoke": [
         [
@@ -926,13 +1418,13 @@
         "che": [
           [
             0,
-            20,
-            7
+            13,
+            -9
           ],
           [
             0.32,
-            15,
-            6
+            12,
+            -4
           ],
           [
             0.61,

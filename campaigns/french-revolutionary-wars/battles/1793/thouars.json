@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=46.92886,-0.27869,47.01714,-0.14931,urn:ogc:def:crs:EPSG::4326",
       "Modern course of the Thouet between Pompois and the bend near the château."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, I",
+      "https://archive.org/details/guerresdesvenden01sava/page/n217/mode/2up",
+      "Pp. 208–211. Quétineau’s 3,000, the note giving 3,150 including officers and Peu’s declaration on the Marseillais and Nièvre at Vrines."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Chapter on the taking of Thouars, pp. 163–166. The assignment of the four approaches and the Var and Nièvre battalions at the bridge."
     ]
   ],
   "view": [
@@ -499,7 +509,7 @@
             "commanders": [
               "Pierre Quétineau"
             ],
-            "note": "Quétineau led about a thousand men toward Vrines and then rallied troops north of the walls.",
+            "note": "Quétineau brings men up towards Vrines and rallies others north of the walls. The first four entries give Savary’s list for the whole force, including troops shown separately.",
             "at": [
               20,
               -6
@@ -511,11 +521,23 @@
             "roster": [
               {
                 "name": "Five National Guard battalions",
-                "role": "In Savary’s garrison return, including men already forward"
+                "role": "2,650 in the return"
+              },
+              {
+                "name": "8th Var, the Marseillais",
+                "role": "325 listed, fewer available at the bridge"
+              },
+              {
+                "name": "Five National Cavalry detachments",
+                "role": "113 listed"
+              },
+              {
+                "name": "National Guard gunners",
+                "role": "62 from Poitiers and Saint-Jean-d’Angély"
               },
               {
                 "name": "Deux-Sèvres and Charente",
-                "role": "Volunteers in the garrison"
+                "role": "Volunteers in accounts of the garrison"
               }
             ]
           },
@@ -643,7 +665,446 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Quétineau reported 3,000. Savary’s figures total 3,150 including officers and the inhabitants gave fewer than 3,500. The memoir places Var and Nièvre at Vrines as Peu does, and names the leaders at all four passages. The strengths of the bridge and ford posts are less secure.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Garrison of Thouars",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Quétineau",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "people": {
+            "value": 25000,
+            "rating": "limited",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Charles de Bonchamps",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ford": {
+          "name": "Gué-au-Riche detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Vienne volunteers",
+              "role": "Detachment",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Airvault National Guard",
+              "role": "Local contingent",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Delivenne",
+              "role": "Mounted National Guard",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "bri": {
+          "name": "Vrines detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "8th Var, the Marseillais",
+              "role": "Volunteers under Peu",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Nièvre",
+              "role": "Volunteer detachment",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "h": {
+          "name": "Republican horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "q": {
+          "name": "Quétineau’s main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Quétineau",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Five National Guard battalions",
+              "role": "2,650 in the return",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "8th Var, the Marseillais",
+              "role": "325 listed, fewer available at the bridge",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Five National Cavalry detachments",
+              "role": "113 listed",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "National Guard gunners",
+              "role": "62 from Poitiers and Saint-Jean-d’Angély",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Deux-Sèvres and Charente",
+              "role": "Volunteers in accounts of the garrison",
+              "rating": "limited",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "south": {
+          "name": "Southern garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "bon": {
+          "name": "Bonchamps’s column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles de Bonchamps",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "dom": {
+          "name": "Vendéen horse",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Louis de Dommaigné",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "les": {
+          "name": "Vrines column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "el": {
+          "name": "Saint-Jacques column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "don": {
+          "name": "Saint-Jean column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guy Joseph de Donnissan",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Gaspard de Marigny",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=47.20995,-0.14437,47.30005,-0.01163,urn:ogc:def:crs:EPSG::4326",
       "The modern Loire and Thouet at Saumur. Only the principal arm of each is drawn."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, I",
+      "https://archive.org/details/guerresdesvenden01sava/page/n267/mode/2up",
+      "Pp. 258–263. Duhoux disabled by his wound, Menou and Berthier, Coustard at Bournan, Santerre at Nantilly, the Ardilliers, Dommaigné’s charge, rally and loss of the town."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Pp. 193–196. Lescure towards the Pont Fouchard, Dommaigné, division of Bonchamps, entry by La Rochejaquelein and Baugé. The memoir dates the attack to the 10th."
     ]
   ],
   "view": [
@@ -608,17 +618,22 @@
             "roster": [
               {
                 "name": "2nd and 4th Orléans",
-                "role": "Two of three volunteer battalions"
+                "role": "Two of the three battalions sent forward"
               },
               {
                 "name": "36th Gendarmerie",
-                "role": "With the field force"
+                "role": "Attribution uncertain. Savary mentions four companies at the rally"
               },
               {
                 "name": "Saumur volunteers",
-                "role": "250 at the chapel of the Ardilliers and two companies at Varrains"
+                "role": "250 at the Ardilliers and two companies at Varrains"
+              },
+              {
+                "name": "Horse",
+                "role": "80 with the three battalions on the Fontevraud road"
               }
-            ]
+            ],
+            "strengthNote": "Some gendarmes at the rally may also be counted at Nantilly."
           },
           {
             "id": "pi",
@@ -762,7 +777,13 @@
             "note": "La Rochejaquelein reportedly entered with one other officer. Several hundred followed them through the streets.",
             "icon": "citizen",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "M. de Baugé",
+                "role": "Rode in with La Rochejaquelein"
+              }
+            ]
           },
           {
             "id": "fl",
@@ -772,7 +793,7 @@
             "commanders": [
               "Jacques-Nicolas de Fleuriot de La Freulière"
             ],
-            "note": "Fleuriot remained with the baggage and prisoners. Bonchamps had been wounded at Fontenay.",
+            "note": "This reconstruction leaves Fleuriot with the baggage and prisoners. The memoir instead has him leading Bonchamps’s men over the heights towards the château with Stofflet and Des Essarts. Bonchamps himself was wounded at Fontenay.",
             "at": [
               30,
               49
@@ -784,7 +805,556 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Savary puts Menou in command with Duhoux wounded and records separate assignments to Coustard, Berthier and Santerre. La Rochejaquelein’s memoir places Fleuriot with the advancing centre and dates the assault a day later. It names Baugé as the second rider into Saumur.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Republican command at Saumur",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Duhoux de Hauterive",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Jacques de Menou",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Louis-Alexandre Berthier",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "cou": {
+          "name": "Bournan command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guy Coustard de Saint-Lo",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Posted troops",
+              "role": "About a thousand already in the sector",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Reinforcements",
+              "role": "About three thousand volunteers, chasseurs and cuirassiers",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ger": {
+          "name": "German Legion and supporting horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Légion germanique",
+              "role": "Infantry and mounted elements",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Cuirassiers",
+              "role": "In the counterattack near the bridge",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "men": {
+          "name": "Town reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques de Menou",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "san": {
+          "name": "Nantilly force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Joseph Santerre",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Dismounted gendarmes",
+              "role": "About four hundred",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "National Guard",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Horse",
+              "role": "About two hundred and fifty",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "be": {
+          "name": "Fontevraud road column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Alexandre Berthier",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd and 4th Orléans",
+              "role": "Two of the three battalions sent forward",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "36th Gendarmerie",
+              "role": "Attribution uncertain. Savary mentions four companies at the rally",
+              "rating": "limited",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Saumur volunteers",
+              "role": "250 at the Ardilliers and two companies at Varrains",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Horse",
+              "role": "80 with the three battalions on the Fontevraud road",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "pi": {
+          "name": "Picardie rear guard",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "fort": {
+          "name": "Château garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Saumur troops",
+              "role": "Core of the garrison",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "German Legion",
+              "role": "Dragoons and infantry inside the château",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "4th Orléans",
+              "role": "Some volunteers who reached the walls",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Duhoux",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ho": {
+          "name": "Cavalry of the left",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Louis de Dommaigné",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "ce": {
+          "name": "Centre column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Des Essarts",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ri": {
+          "name": "Right column",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "la": {
+          "name": "Party entering the town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "M. de Baugé",
+              "role": "Rode in with La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "fl": {
+          "name": "Bonchamps’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Nicolas de Fleuriot de La Freulière",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

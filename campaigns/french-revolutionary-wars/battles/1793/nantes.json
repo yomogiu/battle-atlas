@@ -38,6 +38,16 @@
       "Wikipedia (fr) · Place Viarme",
       "https://fr.wikipedia.org/wiki/Place_Viarme",
       "Position of the square and dates of Cathelineau’s wound and death."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, I",
+      "https://archive.org/details/guerresdesvenden01sava/page/n333/mode/2up",
+      "Pp. 324–327. The Nantes garrison list, Canclaux’s report on the two fronts, Beysser’s command and the National Guard at the bridges."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Chapter on Nantes. Charette and Lyrot, the long delay at Nort, Cathelineau’s entry and the two Republican commanders."
     ]
   ],
   "view": [
@@ -681,7 +691,7 @@
             "commanders": [
               "Jean-Baptiste Canclaux"
             ],
-            "note": "The mark represents the groups that contained the penetration at Viarme. Canclaux directed the whole defence.",
+            "note": "The mark represents troops that contained the advance at Viarme. Canclaux directed the whole defence. The list covers the entire city, including the posts drawn separately.",
             "at": [
               -11,
               -3
@@ -689,7 +699,46 @@
             "location": "Southeast of Place Viarme",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "strengthNote": "Savary reckons about 5,300 in addition to the city guard, giving 9,000 to 10,000 in all.",
+            "roster": [
+              {
+                "name": "City National Guard",
+                "role": "Included in the city total"
+              },
+              {
+                "name": "34th, 39th and 109th Line",
+                "role": "Detachments"
+              },
+              {
+                "name": "La Guerche National Guard",
+                "role": "From Ille-et-Vilaine"
+              },
+              {
+                "name": "3rd and 4th Orne",
+                "role": "Volunteer battalions"
+              },
+              {
+                "name": "8th Seine-Inférieure",
+                "role": "Volunteer battalion"
+              },
+              {
+                "name": "Seine-et-Oise and Côtes-du-Nord",
+                "role": "Battalions listed without numbers"
+              },
+              {
+                "name": "Charente chasseurs",
+                "role": "Light troops"
+              },
+              {
+                "name": "Seine-et-Marne grenadiers",
+                "role": "Grenadiers in the city force"
+              },
+              {
+                "name": "Paris gunners",
+                "role": "Companies"
+              }
+            ]
           }
         ]
       },
@@ -789,7 +838,448 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Canclaux’s report confirms the city guard at the bridges and Beysser as commandant. Savary lists the battalions and the line detachments for the whole city. The memoir confirms the delay at Nort and the advance to Viarme. Precise assignments within the northern suburbs are less certain.",
+      "sources": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Defenders of Nantes",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Canclaux",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Jean-Michel Beysser",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal armies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "François Athanase Charette",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "François de Lyrot",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bridge": {
+          "name": "National Guard at the bridges",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          }
+        },
+        "bey": {
+          "name": "Troops with Beysser",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Michel Beysser",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        "bel": {
+          "name": "Rennes road posts",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Meuris’s detached battalion",
+              "role": "Fought at Nort before retiring toward Nantes",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "11th and 13th Seine-et-Oise",
+              "role": "Volunteers from Rennes who helped the retreat at Nort",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "pav": {
+          "name": "Hauts-Pavés and Miséricorde posts",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "est": {
+          "name": "Eastern posts",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "can": {
+          "name": "City detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Canclaux",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "City National Guard",
+              "role": "Included in the city total",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "34th, 39th and 109th Line",
+              "role": "Detachments",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "La Guerche National Guard",
+              "role": "From Ille-et-Vilaine",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "3rd and 4th Orne",
+              "role": "Volunteer battalions",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "8th Seine-Inférieure",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Seine-et-Oise and Côtes-du-Nord",
+              "role": "Battalions listed without numbers",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Charente chasseurs",
+              "role": "Light troops",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Seine-et-Marne grenadiers",
+              "role": "Grenadiers in the city force",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Paris gunners",
+              "role": "Companies",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Lower Vendée column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Athanase Charette",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "ly": {
+          "name": "Saint-Jacques column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François de Lyrot",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "cat": {
+          "name": "Main northern column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Vannes road column",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "bon": {
+          "name": "Paris road column",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles de Bonchamps",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Fleuriot and Mesnard",
+              "role": "Forward leaders",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Charles d’Autichamp",
+              "role": "Took over after both were disabled",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

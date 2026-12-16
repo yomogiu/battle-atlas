@@ -121,12 +121,24 @@ test('the centre reaches the Geisberg while the outer columns are still held up'
   assert.deepEqual(michaud.at(-1), b.pack.places.Schleithal);
 });
 
-test('Torfou distinguishes the Vendéen junction, rear guard and relief from Clisson', () => {
+test('the local returns for Thouars and Luçon cover men also shown at individual posts', () => {
+  const roll = (id, key, n) => unit(studies.get(id), key).roster.slice(0, n)
+    .reduce((total, { role }) => total + parseInt(role.replace(',', ''), 10), 0);
+  assert.equal(roll('thouars', 'q', 4), 3150);
+  assert.equal(roll('lucon', 'tu', 3), 5988);
+  assert.equal(studies.get('lucon').pack.orderOfBattle.sides[0].people, 6000);
+  assert.equal(unit(studies.get('nantes'), 'can').roster.length, 9);
+});
+
+test('Chevardin moves from the left flank to the rear guard before the relief from Clisson', () => {
   const b = studies.get('torfou');
   for (const id of ['el', 'ro']) assert.equal(unit(b, id).pos.findIndex(Boolean), 2);
   const guard = unit(b, 'che').pos;
-  assert.equal(guard.findIndex(Boolean), 3);
-  assert.equal(guard.filter(Boolean).length, 1);
+  assert(guard[0][1] < unit(b, 'mar').pos[0][1]);
+  assert(guard[3][0] > unit(b, 'kle').pos[3][0]);
+  assert.equal(guard.filter(Boolean).length, 4);
+  assert(unit(b, 'mar').roster.some((u) => u.name === 'Chasseurs de Kastel'));
+  assert(unit(b, 'kle').roster.some((u) => u.name === '7th and 8th Vosges'));
   for (const id of ['vi', 'can']) assert.equal(unit(b, id).pos.findIndex(Boolean), 4);
 });
 

@@ -11,7 +11,7 @@
     "With Nantes still in Republican hands, the Vendéen leaders disagreed over crossing the Loire again. D’Elbée instead brought together the main army, Royrand’s men and the Lower Poitou forces of Charette at Chantonnay for another attempt on Luçon. Bonchamps stayed in Anjou.",
     "A bare plain lay between the three groups and the town. Charette got well ahead of his neighbours. On the other side of the field La Rochejaquelein lost his direction. Tuncq’s return to the centre broke up the main body and left Charette to retire alone."
   ],
-  "review": "One account gives five in the morning for the arrival of the Vendéens and Mortonval says noon. The stages follow the sequence without fixing an hour. Mortonval groups Lescure with Charette. The more detailed disposition separates Lescure’s centre from the Charette–Joly wing. The numbers are approximate, especially for the three armies combined.",
+  "review": "Tuncq reports the attack at half past noon. One account places the Vendéen arrival at five in the morning. The map follows the modern assignments by wing. The memoir puts Charette and Lescure on the left, d’Elbée and Royrand in the centre, La Rochejaquelein and Marigny on the right. Both accounts describe the separation of La Rochejaquelein.",
   "accuracy": "The town edge, roads through Corpe and Sainte-Gemme and fringe of the enclosed country orient the plain. There is very little cover in the middle. The track of La Rochejaquelein shows his separation to the east without claiming a known turning point. The cavalry and the group around Marigny are shown converging where their movements became confused.",
   "sources": [
     [
@@ -23,6 +23,16 @@
       "M. Mortonval · Histoire des guerres de la Vendée, ch. 6",
       "https://www.mediterranee-antique.fr/Auteurs/Fichiers/MNO/Mortonval/G_Vendee/G_Vendee_06.htm",
       "The exposed plain, approximate composition of Tuncq’s division, pursuit and recriminations among the leaders."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, II",
+      "https://archive.org/details/bub_gb_35QFAAAAQAAJ",
+      "Pp. 20–21 for the earlier Luçon strength. August correspondence for the 14th, including Tuncq’s estimate and confirmation by the representatives."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Second battle of Luçon in the memoir. Lescure’s plan, separation of La Rochejaquelein and Marigny and a different assignment of the leaders."
     ]
   ],
   "view": [
@@ -265,7 +275,7 @@
             "commanders": [
               "Augustin Tuncq"
             ],
-            "note": "Mortonval puts the infantry of the whole division at about 5,000. The first line is drawn separately.",
+            "note": "The first three entries give an earlier return for all of Luçon, including men shown in the first line and with the horse. Mortonval puts the infantry at about 5,000.",
             "at": [
               -6,
               19
@@ -276,8 +286,16 @@
             "rows": 3,
             "roster": [
               {
-                "name": "Infantry battalions",
-                "role": "Majority of the division"
+                "name": "Infantry",
+                "role": "5,371 in the earlier return"
+              },
+              {
+                "name": "Cavalry",
+                "role": "414 in the same return"
+              },
+              {
+                "name": "Gunners",
+                "role": "203 in the same return"
               },
               {
                 "name": "Reinforcement of 13 August",
@@ -425,7 +443,351 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Savary’s earlier local return totals 5,988 and the representatives give 6,000 on the day. Republican estimates of the opposing force reach 40,000 or more. The memoir agrees with Mortonval on grouping Lescure with Charette and differs from the map on the positions of the wings.",
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sides": [
+        {
+          "name": "Luçon division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "people": {
+            "value": 6000,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Augustin Tuncq",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Three Vendéen armies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "people": {
+            "value": 35000,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "f": {
+          "name": "Forward infantry",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "tu": {
+          "name": "Main body of Tuncq’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Augustin Tuncq",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Infantry",
+              "role": "5,371 in the earlier return",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Cavalry",
+              "role": "414 in the same return",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Gunners",
+              "role": "203 in the same return",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Reinforcement of 13 August",
+              "role": "Specialists attached to the centre",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "h": {
+          "name": "Divisional horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        },
+        "ch": {
+          "name": "Right wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Athanase Charette",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Jean-Baptiste Joly",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Middle group",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Gaspard de Marigny",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ta": {
+          "name": "Horse under Talmont",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Philippe de La Trémoille, Prince de Talmont",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Army of the Centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles de Royrand",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "el": {
+          "name": "Angevin group",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "la": {
+          "name": "Outer left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

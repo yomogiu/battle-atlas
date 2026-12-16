@@ -28,6 +28,26 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=46.42816,-0.86693,46.50384,-0.75707,urn:ogc:def:crs:EPSG::4326",
       "The river bend and low ground below the town."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, I",
+      "https://archive.org/details/guerresdesvenden01sava/page/n238/mode/2up",
+      "Pp. 228–229. The overnight march, the report sent by Chalbos on 27 May and the cover provided by d’Ayat and Nouvion on the Niort road."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Chapter on Fontenay. Estimate of 10,000 Republicans, the arrival of Bonchamps, the Gironde battalion and the charge by Dommaigné and La Rochejaquelein. Gives the 24th."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Chalbos and Beaufranchet d’Ayat. The date of the second battle and d’Ayat in the retreat."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Nouvion. Covers the retreat on 25 May."
     ]
   ],
   "view": [
@@ -680,7 +700,415 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Chalbos reports 5,500 against 30,000. The memoir estimates 10,000 Republicans and dates the battle a day earlier. Six supports the 25th. The memoir names two leaders of the mounted reserve. The detailed routes around the town depend on the modern account.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Republican field force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "people": {
+            "value": 5500,
+            "rating": "disputed",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Beaufranchet d’Ayat",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Alexis Chalbos",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "people": {
+            "value": 30000,
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles de Bonchamps",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ch": {
+          "name": "Republican left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexis Chalbos",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "gi": {
+          "name": "Gironde chasseurs",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "gen": {
+          "name": "Mounted gendarmes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "no": {
+          "name": "Republican centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Nouvion",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Bataillon du Midi",
+              "role": "Among the troops resisting the advance",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "da": {
+          "name": "Republican right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Beaufranchet d’Ayat",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "bo": {
+          "name": "Vendéen right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles de Bonchamps",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ce": {
+          "name": "Angevin centre",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Duhoux de Hauterive",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Left near the Vendée",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "hor": {
+          "name": "Mounted reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Louis de Dommaigné",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Sapinaud",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Beaurepaire",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "w": {
+          "name": "Western circuit",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Alexis de Verteuil",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Béjarry",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "e": {
+          "name": "Eastern circuit",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

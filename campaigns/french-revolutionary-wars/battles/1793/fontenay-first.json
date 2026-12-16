@@ -28,6 +28,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=46.42816,-0.86693,46.50384,-0.75707,urn:ogc:def:crs:EPSG::4326",
       "Modern course of the Vendée and the location of the main right-bank plain."
+    ],
+    [
+      "Jean-Julien Savary · Guerres des Vendéens et des Chouans, I",
+      "https://archive.org/details/guerresdesvenden01sava/page/n230/mode/2up",
+      "Pp. 221–222. Sandoz in the centre, Dufour of the 84th on the right, d’Ayat on the left and Chalbos’s report of Nouvion and the cavalry."
+    ],
+    [
+      "Victoire de Donnissan de La Rochejaquelein · Mémoires",
+      "https://archive.org/details/memoiresmadam00laro",
+      "Chapter on the two battles of Fontenay. Lescure and La Rochejaquelein on the left, collapse of the centre and d’Elbée’s wound."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
+      "Nouvion. His role under Chalbos on 16 May and in the retreat on 25 May."
     ]
   ],
   "view": [
@@ -460,7 +475,7 @@
         "commanders": [
           "Alexis Chalbos"
         ],
-        "commandNote": "Louis Beaufranchet d’Ayat had gone to Luçon that morning. Chalbos commanded when the battle began and d’Ayat returned while it was under way.",
+        "commandNote": "Chalbos directs the fighting. One account has d’Ayat returning from Luçon after it began. Savary places him with the left without giving an arrival time.",
         "units": [
           {
             "id": "san",
@@ -527,7 +542,13 @@
               21
             ],
             "location": "Near Fontenay",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Constantin Faucher",
+                "role": "Staff officer wounded while riding with Nouvion"
+              }
+            ]
           },
           {
             "id": "cha",
@@ -636,7 +657,349 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Chalbos identifies Nouvion’s two squadrons and the horsemen with him. Savary names Sandoz and Dufour and places d’Ayat on the left. His time of return from Luçon remains uncertain. La Rochejaquelein’s memoir identifies both leaders of the Vendéen left.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Fontenay garrison and reinforcements",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexis Chalbos",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catholic and Royal Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Charles de Royrand",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "san": {
+          "name": "Republican centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude Sandoz",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "gir": {
+          "name": "Chasseurs of the Gironde",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "du": {
+          "name": "Right of the line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Dufour, 84th Infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "nou": {
+          "name": "13th Chasseurs à cheval",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Nouvion",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Constantin Faucher",
+              "role": "Staff officer wounded while riding with Nouvion",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "cha": {
+          "name": "Mounted gendarmes",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexis Chalbos",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "el": {
+          "name": "Vendéen right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maurice d’Elbée",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Jacques Cathelineau",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Jean-Nicolas Stofflet",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ro": {
+          "name": "Army of the Centre",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles de Royrand",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Louis Sapinaud de La Verrie",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Gabriel Baudry d’Asson",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Vendéen left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis de Lescure",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Henri de La Rochejaquelein",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "dom": {
+          "name": "Vendéen horse",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Louis de Dommaigné",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
