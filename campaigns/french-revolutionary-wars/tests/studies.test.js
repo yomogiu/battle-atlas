@@ -648,6 +648,20 @@ test('the crossings at Lyon keep the southern thrust distinct from the change at
   assert.deepEqual(unit(c, 'p').pos.at(-1), c.pack.places['Sainte-Foy']);
 });
 
+test('Dours stays across the Rhône and the Marseille battalion changes sides once on Fabregoules', () => {
+  const a = studies.get('avignon');
+  const b = studies.get('marseille-1793');
+  for (const point of unit(a, 'd').pos) assert.deepEqual(point, a.pack.places.Villeneuve);
+  assert.deepEqual(unit(a, 'm').pos[2], a.pack.places['Le Pontet']);
+  assert.deepEqual(unit(a, 'm').pos.at(-1), a.pack.places.Avignon);
+  assert.deepEqual(unit(b, 'r').pos[2], [15, -12]);
+  assert.equal(unit(b, 'j').pos[2], null);
+  assert.equal(unit(b, 'r').pos[3], null);
+  assert.deepEqual(unit(b, 'j').pos[3], [19, -5]);
+  assert.deepEqual(unit(b, 'a').pos[3], b.pack.places['La Viste']);
+  assert.deepEqual(unit(b, 'c').pos.at(-1), b.pack.places.Marseille);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -712,6 +726,8 @@ const crossings = new Map([
   ['flaut', ['Gordolasque ford', 'Del Vesco crossing']],
   ['gilette', ['Rabinel ford', 'Lower ford']],
   ['forez', ['Roanne passage', 'Feurs passage']],
+  ['avignon', ['Barbentane ferry']],
+  ['cadenet', ['Cadenet ferry']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
