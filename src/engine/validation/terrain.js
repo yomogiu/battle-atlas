@@ -1,8 +1,29 @@
 import { abs } from '../math.js';
 import { check, count, list, num, obj, point, slug, tuple } from './values.js';
 
+function coastCheck(spec) {
+  let vertices = 0;
+  for (const [i, ring] of list(spec.coasts ?? [], 'coasts', 0, 24).entries()) {
+    check(spec.sea, 'Coasts need a sea.');
+    const key = 'coasts[' + i + ']';
+    list(ring, key, 3, 120);
+    vertices += ring.length;
+    check(vertices <= 320, 'Reduce the total number of coast points.');
+    for (const p of ring) point(p, key);
+    let area = 0;
+    let [a, b] = ring.at(-1);
+    for (const [x, z] of ring) {
+      check(Math.hypot(x - a, z - b) > 0.01, key + ' has a repeated point.');
+      area += a * z - b * x;
+      a = x;
+      b = z;
+    }
+    check(abs(area) > 0.01, key + ' must enclose land.');
+  }
+}
+
 function terrainCheck(spec, presets) {
-  obj(spec, 'terrain', 'seed preset sea islands hills rivers roads woods farms bridges walls');
+  obj(spec, 'terrain', 'seed preset sea islands coasts hills rivers roads woods farms bridges walls');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -11,6 +32,7 @@ function terrainCheck(spec, presets) {
     return;
   }
   if ('sea' in spec) check(typeof spec.sea === 'boolean', 'sea must be true or false.');
+  coastCheck(spec);
   for (const island of list(spec.islands ?? [], 'islands', 0, 24)) {
     check(spec.sea, 'Islands need a sea.');
     tuple(island, 'island', 4);

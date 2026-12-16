@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { headcount, isVessel } from '../../../src/engine/index.js';
+import { landDepth } from '../../../src/engine/terrain/coast.js';
 import { loadCatalog } from '../../../scripts/catalog.js';
 
 const { atlas } = loadCatalog(new URL('../', import.meta.url));
@@ -1232,7 +1233,7 @@ test('the last Cerdanya studies distinguish the two capitulations and the Crown 
   assert.deepEqual(b.cr.roster.map((u) => u.name), ['Voluntarios de la Corona', 'Hussars']);
 });
 
-// The renderer draws channels as strips and islands as ellipses. Sample the
+// The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
   const dx = c - a;
@@ -1241,9 +1242,9 @@ function onStrip(x, z, [a, b], [c, d], width) {
   return Math.hypot(x - a - t * dx, z - b - t * dz) < width / 2;
 }
 
-function wet({ sea, islands = [], rivers = [] }, x, z) {
-  if (sea && !islands.some(([a, b, w, d]) => Math.hypot((x - a) / w, (z - b) / d) <= 1))
-    return true;
+function wet(terrain, x, z) {
+  const { sea, rivers = [] } = terrain;
+  if (sea && landDepth(terrain, x, z) < 0) return true;
   return rivers.some(([width, ...line]) =>
     line.some((q, i) => i && onStrip(x, z, line[i - 1], q, width))
   );

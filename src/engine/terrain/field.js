@@ -1,6 +1,7 @@
-import { TAU, clamp, cos, floor, max, min, mix, sin, sqrt } from '../math.js';
+import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
 import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water } from '../rendering/materials.js';
 import { house } from './buildings.js';
+import { coastMesh, landDepth } from './coast.js';
 import { Landscape } from './landscape.js';
 
 // Terrain motifs in atlas coordinates. Each field is generated once per visit.
@@ -12,11 +13,14 @@ function makeField(spec) {
     rivers = spec.rivers || [],
     roads = spec.roads || [],
     bridges = spec.bridges || [];
-  const H = (W.terrain = (x, z) => {
+  function height(x, z, depth) {
     let y = 0.1;
     for (const [a, b, rx, rz, h] of hills) y += h * Math.exp(-(((x - a) / rx) ** 2 + ((z - b) / rz) ** 2));
-    return y;
-  });
+    return depth >= 6 ? y : mix(0.1, y, clamp(depth / 6, 0, 1));
+  }
+  const H = (W.terrain = spec.coasts?.length
+    ? (x, z) => height(x, z, landDepth(spec, x, z))
+    : (x, z) => height(x, z, 6));
   W.hasRelief = hills.length > 0;
   // A fine central mesh and coarse apron keep off-axis views covered.
   const tile = (a, b, c, d, m, dy = 0) => {
@@ -29,10 +33,8 @@ function makeField(spec) {
   const plots = new Map();
   function plot(x, z) {
     if (spec.sea) {
-      let distance = Infinity;
-      for (const [a, b, w, d] of spec.islands || [])
-        distance = min(distance, (Math.hypot((x - a) / w, (z - b) / d) - 1) * min(w, d));
-      return distance > 0 ? water : distance > -3 ? sand : grass;
+      const depth = landDepth(spec, x, z);
+      return depth < 0 ? water : depth < 3 ? sand : grass;
     }
     const k = floor(x / 20) + ':' + floor(z / 16);
     if (!plots.has(k)) plots.set(k, r() < 0.31 ? grass : W.pick(fieldPalette));
@@ -40,14 +42,25 @@ function makeField(spec) {
   }
   const stops = [];
   for (let i = -460; i < 460; i += i < -120 || i >= 120 ? 10 : 2.5) stops.push(i);
-  for (let i = 1; i < stops.length; i++)
-    for (let j = 1; j < stops.length; j++) {
-      const x = stops[i - 1],
-        z = stops[j - 1],
-        u = stops[i],
-        v = stops[j];
-      tile([x, z], [u, z], [u, v], [x, v], spec.sea ? plot((x + u) / 2, (z + v) / 2) : plot(x, z));
-    }
+  if (spec.coasts?.length) {
+    const draw = (polygon, material) => {
+      const corners = polygon.map(([x, z, depth]) => [x, z, height(x, z, depth)]);
+      for (let i = 2; i < corners.length; i++) {
+        const tri = [corners[0], corners[i - 1], corners[i]];
+        W.face(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
+      }
+    };
+    coastMesh(spec, stops, draw, water, sand, grass);
+  } else {
+    for (let i = 1; i < stops.length; i++)
+      for (let j = 1; j < stops.length; j++) {
+        const x = stops[i - 1],
+          z = stops[j - 1],
+          u = stops[i],
+          v = stops[j];
+        tile([x, z], [u, z], [u, v], [x, v], spec.sea ? plot((x + u) / 2, (z + v) / 2) : plot(x, z));
+      }
+  }
   // Joined strips share the bisector at bends. Split their width on slopes.
   function strip([width, ...points], mat, lift) {
     const normals = points.slice(1).map(([x, z], i) => {
@@ -127,11 +140,7 @@ function makeField(spec) {
   }
   // Decorative trees and buildings must not occupy a channel or a ship track.
   function dry(x, z, margin) {
-    if (
-      spec.sea &&
-      !spec.islands?.some(([a, b, w, d]) => (1 - Math.hypot((x - a) / w, (z - b) / d)) * min(w, d) > margin)
-    )
-      return false;
+    if (spec.sea && landDepth(spec, x, z) <= margin) return false;
     for (const channel of rivers) {
       for (let i = 2; i < channel.length; i++) {
         const [a, b] = channel[i - 1],
