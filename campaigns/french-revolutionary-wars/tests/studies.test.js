@@ -2686,6 +2686,27 @@ test('Championnet receives three successive reinforcements before his return to 
   assert.deepEqual(unit(b, 'gr').pos[8], b.pack.places['Saint-Fiacre']);
 });
 
+test('At Copiaux the river crossings precede the loss of La Baraque', () => {
+  const b = studies.get('copiaux');
+  assert.ok(unit(b, 'ba').pos[5][0] > b.pack.places['Tergnée bridge'][0]);
+  assert.ok(unit(b, 'co').pos[5][1] > b.pack.places['Tamines bridge'][1]);
+  assert.ok(distance(unit(b, 'be').pos[6], b.pack.places['La Baraque']) < 4);
+  assert.ok(distance(unit(b, 'so').pos[6], b.pack.places['Wood of Lambusart']) < 6);
+});
+
+test('The fourth column reaches Fleurus before Lefebvre returns to Lambusart with the 80th', () => {
+  const a = studies.get('campinaire-fleurus');
+  const b = studies.get('lambusart-fleurus');
+  assert.equal(unit(a, 'fi').people, 400);
+  assert.deepEqual(unit(a, 'ca').pos[4], a.pack.places.Fleurus);
+  assert.ok(unit(a, 'fi').pos[5][1] > unit(a, 'fi').pos[4][1]);
+  assert.equal(unit(b, 'hu').people, 100);
+  assert.equal(unit(b, 'hu').pos.findIndex(Boolean), 6);
+  assert.ok(distance(unit(b, 'lf').pos[6], b.pack.places.Lambusart) < 3);
+  for (const [id, road] of [['ca', 'Marbais'], ['be', 'Grand-Manil'], ['zo', 'Bossières']])
+    assert.ok(distance(unit(b, id).pos[7], b.pack.places[road + ' road']) < 6);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
