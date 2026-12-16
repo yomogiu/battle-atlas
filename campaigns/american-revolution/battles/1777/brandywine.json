@@ -11,7 +11,7 @@
     "Washington guarded the road to Philadelphia at Chadds Ford. He posted detachments at several crossings farther north, but the Brandywine splits into two branches. Howe knew of a crossing on each branch beyond the American right.",
     "Follow Cornwallis on the long march, then watch how Sullivan’s three divisions try to form a new line at Birmingham. Fighting at the original crossing resumed as the northern line came apart. Greene helped the rest of the army get away to Chester."
   ],
-  "review": "The Trust estimates 14,600 Americans and 15,500 Crown troops. The separate Wikipedia roster lists 15,000 and 18,000. Check detached troops, the New Jersey acting commander and Armstrong’s militia. Marshall describes the American right giving way first. The modern account describes de Borre’s left breaking first.",
+  "review": "The Trust estimates 14,600 and 15,500. The roster gives 15,000 and 18,000. Armstrong was posted below the ford and reported unengaged. Howe’s orders and casualty return support the 37th with Agnew and Du Corps with Stirn. The New Jersey acting commander, detached units and the first brigade to give way remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,51 @@
       "British Battles · Brandywine",
       "https://www.britishbattles.com/war-of-the-revolution-1775-to-1783/battle-of-brandywine-creek/",
       "British regiments, composition of the wings, American divisions and the two marches."
+    ],
+    [
+      "George F. Nafziger · 777IBH · British forces, Battle of Brandywine 10 September 1777",
+      "https://web.archive.org/web/20161222174524id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777IBH.pdf",
+      "The sheet headed Battle of Brandywine bears September 10. Compare the 37th, Erbprinz, Grey and the wing labels with Howe’s actual orders and return of September 11."
+    ],
+    [
+      "George F. Nafziger · 777IAP · British forces under Howe, 10 September 1777",
+      "https://web.archive.org/web/20161223075651id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777IAP.pdf",
+      "September 10 column list from Fortescue and Carrington. Compare Grant and the two columns, especially the allocation of squadrons. Also uses Carrington, as does the battle sheet."
+    ],
+    [
+      "George F. Nafziger · 777XAB · British Army organization, 1777 campaign",
+      "https://web.archive.org/web/20161224021142id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAB.pdf",
+      "Philadelphia expedition. Compare Grey, Agnew, the Hessian reserve, Stirn’s brigade and the distinct New York garrison."
+    ],
+    [
+      "George F. Nafziger · 777KAA · Continental forces under Washington in Pennsylvania, 3 November 1777",
+      "https://web.archive.org/web/20161223075716id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777KAA.pdf",
+      "November 3, brigade totals. Useful only for later brigade names, without proof of September regimental assignments."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "September 10–11 orders and Harrison’s report, Washington to Congress from Chester, pp. 206–208, then correspondence on de Borre. Compare Armstrong’s post and the divisions actually under fire."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "Brandywine returns, pp. 134–137. Howe’s orders of June 24, August 24, September 10 and 13, pp. 446–447, 475, 491–492 and 494. Check which officers belonged to composite battalions."
+    ],
+    [
+      "Charles J. Stillé · Major-General Anthony Wayne and the Pennsylvania Line",
+      "https://archive.org/details/majorgeneralanth01stil",
+      "Wayne’s spring division by regiment. Pages 78–81, including Chambers’s letter, the 3rd Virginia and Stewart’s detachment. Compare the account of Hartley and Humpton at Paoli."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for the first seven North Carolina colonels, Ogden, Dayton, Hall, Hazen, Hartley, Humpton, Stevens and Stewart. Commissions prove assignments but cannot establish field strength."
+    ],
+    [
+      "Connecticut Adjutant General · Record of Service of Connecticut Men in the War of the Revolution",
+      "https://archive.org/details/recordofserviceo00conn",
+      "Connecticut Line, p. 128, note on Brandywine and the company under Captain Jeremiah Parmelee in Hazen’s regiment."
     ]
   ],
   "view": [
@@ -713,7 +758,13 @@
                 ]
               }
             ],
-            "location": "West of Birmingham"
+            "location": "West of Birmingham",
+            "roster": [
+              {
+                "name": "Jeremiah Parmelee",
+                "role": "Hazen’s Connecticut company, wounded"
+              }
+            ]
           },
           {
             "id": "sti",
@@ -801,7 +852,11 @@
                 ]
               }
             ],
-            "location": "Southwest of Birmingham"
+            "location": "Southwest of Birmingham",
+            "commanders": [
+              "William Alexander, Lord Stirling"
+            ],
+            "commandNote": "Maxwell led the separate light corps. His name on the New Jersey establishment does not identify the acting brigade commander."
           },
           {
             "id": "ste",
@@ -955,7 +1010,7 @@
               },
               {
                 "name": "16th Light Dragoons · detachment",
-                "role": "Left wing",
+                "role": "Two squadrons assigned to Cornwallis",
                 "offset": [
                   2.1,
                   2
@@ -1053,14 +1108,20 @@
                 ]
               }
             ],
-            "location": "North of Kennett Square"
+            "location": "North of Kennett Square",
+            "commanders": [
+              "William Medows",
+              "Henry Monckton",
+              "Carl von Donop"
+            ],
+            "commandNote": "Medows and Monckton commanded separate British battalions. Donop led the Hessian brigade."
           },
           {
             "id": "res",
             "name": "Grey and Agnew · Supporting brigades",
             "short": "Grey and Agnew",
             "kind": "Left wing",
-            "note": "Charles Grey and James Agnew followed the leading troops. Agnew’s fresh brigade later joined the action toward Dilworth.",
+            "note": "Grey and Agnew followed the leading troops. The 37th served with Agnew. An officer from the 38th appears separately in the combined light infantry. The extent of Grey’s engagement is uncertain.",
             "at": [
               -61,
               19
@@ -1109,7 +1170,7 @@
                 ]
               },
               {
-                "name": "38th Foot",
+                "name": "37th Foot",
                 "role": "Agnew",
                 "offset": [
                   -2.1,
@@ -1133,7 +1194,11 @@
                 ]
               }
             ],
-            "location": "Southwest of Kennett Square"
+            "location": "Southwest of Kennett Square",
+            "commanders": [
+              "Charles Grey",
+              "James Agnew"
+            ]
           },
           {
             "id": "adv",
@@ -1169,7 +1234,7 @@
               },
               {
                 "name": "16th Light Dragoons · detachment",
-                "role": "Right wing",
+                "role": "One squadron assigned to Knyphausen",
                 "offset": [
                   2.1,
                   0
@@ -1285,7 +1350,7 @@
             "commanders": [
               "Johann Daniel Stirn"
             ],
-            "note": "Major General Johann Daniel Stirn’s Hessians accompanied the direct column.",
+            "note": "Stirn’s landing order includes Du Corps, Donop, Mirbach and Loos. The September 11 return names Du Corps and Mirbach. The published lists disagree on Erbprinz and do not fix every battalion’s position.",
             "at": [
               -34,
               34
@@ -1294,7 +1359,7 @@
             "columns": 2,
             "children": [
               {
-                "name": "Erbprinz Regiment",
+                "name": "Regiment du Corps",
                 "role": "Right wing",
                 "offset": [
                   -4.2,
@@ -1322,7 +1387,1581 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "summary": "The battle sheet is dated September 10. The next day’s casualty return and Howe’s orders put the 37th with Agnew and list Du Corps. A 38th officer served with the light infantry. Howe assigned Grant’s two brigades and one dragoon squadron to Knyphausen. Washington reports Armstrong present without engaging. The Trust totals are estimates and the later American brigade return cannot fill September rolls.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "George Washington’s Continental Army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 14600,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        {
+          "name": "Sir William Howe’s army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 15500,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        }
+      ],
+      "units": {
+        "max": {
+          "name": "Maxwell · Light Infantry Corps",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                10
+              ]
+            }
+          ]
+        },
+        "way": {
+          "name": "Wayne · Pennsylvania division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Wayne",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                10,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Pennsylvania",
+              "role": "Thomas Hartley’s brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "2nd Pennsylvania",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "7th Pennsylvania",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "10th Pennsylvania",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "Hartley’s Additional",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "4th Pennsylvania",
+              "role": "Richard Humpton’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "5th Pennsylvania",
+              "role": "Humpton",
+              "rating": "limited",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "8th Pennsylvania",
+              "role": "Humpton",
+              "rating": "limited",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "11th Pennsylvania",
+              "role": "Humpton",
+              "rating": "documented",
+              "sources": [
+                3,
+                12,
+                13
+              ]
+            }
+          ],
+          "note": "Stillé lists eight line regiments in the spring division. Chambers’s letter places the 1st here. Hartley’s additional regiment requires separate proof from his command of a brigade."
+        },
+        "pro": {
+          "name": "Proctor · Chadds Ford position",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Proctor",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                10,
+                12
+              ]
+            }
+          ]
+        },
+        "arm": {
+          "name": "Armstrong · Pennsylvania militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Armstrong",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "James Potter’s brigade",
+              "role": "Philadelphia, Bucks, Lancaster, Berks, York and Cumberland",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "James Irvine’s brigade",
+              "role": "Philadelphia, Chester, Lancaster and Northampton",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The battle narrative gives about 1,000 and the separate roster 2,000 in this division. Neither establishes the presence of each listed county detachment."
+        },
+        "gre": {
+          "name": "Greene · Virginia division and Pennsylvania troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Virginia",
+              "role": "Peter Muhlenberg’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "5th Virginia",
+              "role": "Muhlenberg",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "9th Virginia",
+              "role": "Muhlenberg",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "13th Virginia",
+              "role": "Muhlenberg",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "German Battalion",
+              "role": "Muhlenberg",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "2nd Virginia",
+              "role": "George Weedon’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "6th Virginia",
+              "role": "Weedon",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "10th Virginia · Edward Stevens",
+              "role": "Weedon",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                13
+              ]
+            },
+            {
+              "name": "14th Virginia",
+              "role": "Weedon",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Pennsylvania State Regiment · Walter Stewart",
+              "role": "Weedon",
+              "rating": "disputed",
+              "sources": [
+                1,
+                3,
+                12
+              ]
+            }
+          ],
+          "note": "Marshall places Stevens and Stewart together in the closing action. Stillé assigns Stewart to Sullivan. Heitman dates the designation 13th Pennsylvania to November."
+        },
+        "nas": {
+          "name": "Nash · North Carolina brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Nash",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st North Carolina · Thomas Clark",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "2nd North Carolina · Alexander Martin",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "3rd North Carolina · Jethro Sumner",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "4th North Carolina · Thomas Polk",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "5th North Carolina · Edward Buncombe",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "6th North Carolina · Gideon Lamb",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "7th North Carolina · James Hogun",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "8th North Carolina",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "9th North Carolina",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The orders name Nash’s brigade. The register supports the colonels’ commissions but does not establish what portion of each regiment reached the field."
+        },
+        "sul": {
+          "name": "Sullivan · Maryland, Delaware and Canadian troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Sullivan",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Maryland",
+              "role": "1st Maryland brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "3rd Maryland",
+              "role": "1st Maryland brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "7th Maryland",
+              "role": "1st Maryland brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "1st Delaware · David Hall",
+              "role": "Detached element",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                13
+              ]
+            },
+            {
+              "name": "2nd Maryland",
+              "role": "De Borre’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "4th Maryland",
+              "role": "De Borre’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "6th Maryland",
+              "role": "De Borre’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "2nd Canadian · Moses Hazen",
+              "role": "Detached element",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                5,
+                13,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jeremiah Parmelee",
+              "role": "Hazen’s Connecticut company, wounded",
+              "rating": "documented",
+              "sources": [
+                14
+              ]
+            }
+          ],
+          "note": "Hall and Hazen are regimental identifications. The detached parties were outside the main division count. De Borre’s brigade and his temporary direction of the division are different commands."
+        },
+        "sti": {
+          "name": "Stirling · New Jersey and Pennsylvania",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Alexander, Lord Stirling",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st New Jersey · Matthias Ogden",
+              "role": "New Jersey brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "2nd New Jersey",
+              "role": "New Jersey brigade",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "3rd New Jersey · Elias Dayton",
+              "role": "New Jersey brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "4th New Jersey",
+              "role": "New Jersey brigade",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "3rd Pennsylvania",
+              "role": "Thomas Conway’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "6th Pennsylvania",
+              "role": "Conway",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "9th Pennsylvania",
+              "role": "Conway",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "12th Pennsylvania",
+              "role": "Conway",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Spencer’s Additional",
+              "role": "Conway",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            }
+          ],
+          "note": "The acting head of the New Jersey brigade is unresolved. Maxwell’s light infantry must not be counted twice."
+        },
+        "ste": {
+          "name": "Stephen · Virginia and additional regiments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Adam Stephen",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd Virginia",
+              "role": "William Woodford’s brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "7th Virginia",
+              "role": "Woodford",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "11th Virginia",
+              "role": "Woodford",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "15th Virginia",
+              "role": "Woodford",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "4th Virginia",
+              "role": "Charles Scott’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "8th Virginia",
+              "role": "Scott",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "12th Virginia",
+              "role": "Scott",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Grayson’s Additional",
+              "role": "Scott",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Patton’s Additional",
+              "role": "Scott",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            }
+          ],
+          "note": "The sources establish the division and the 3rd Virginia more clearly than its entire regimental breakdown."
+        },
+        "lig": {
+          "name": "Light troops · Cornwallis’s advance",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles, Lord Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                7,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Hessian and Ansbach jägers · Ludwig von Wurmb",
+              "role": "Left wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7,
+                11
+              ]
+            },
+            {
+              "name": "Mounted jägers · Richard Lorey",
+              "role": "Left wing",
+              "rating": "limited",
+              "sources": [
+                3,
+                7
+              ]
+            },
+            {
+              "name": "1st Light Infantry · Robert Abercromby",
+              "role": "Left wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            },
+            {
+              "name": "2nd Light Infantry · John Maitland",
+              "role": "Left wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            },
+            {
+              "name": "16th Light Dragoons · detachment",
+              "role": "Two squadrons assigned to Cornwallis",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                11
+              ]
+            }
+          ],
+          "note": "The combined battalions appear in the casualty return. It does not independently identify Lorey’s company."
+        },
+        "gua": {
+          "name": "Mathew · Brigade of Guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Mathew",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Guards Battalion",
+              "role": "Detachments of the three Foot Guards regiments",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            },
+            {
+              "name": "2nd Guards Battalion",
+              "role": "Detachments of the three Foot Guards regiments",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            }
+          ],
+          "note": "Orders name Mathew and the return lists the Guards together. The battalion split follows the roster and British Battles."
+        },
+        "gren": {
+          "name": "Grenadiers · British and Hessian battalions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Medows",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Henry Monckton",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Carl von Donop",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Grenadiers · William Medows",
+              "role": "Left wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "2nd Grenadiers · Henry Monckton",
+              "role": "Left wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Linsing",
+              "role": "Donop’s Hessian brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                11
+              ]
+            },
+            {
+              "name": "Minnigerode",
+              "role": "Donop’s Hessian brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Lengerke",
+              "role": "Donop’s Hessian brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                11
+              ]
+            }
+          ],
+          "note": "The return distinguishes the two British battalions, Linsing and Lengerke. It gives less support for the precise third Hessian battalion."
+        },
+        "res": {
+          "name": "Grey and Agnew · Supporting brigades",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Grey",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "James Agnew",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                8,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "15th Foot",
+              "role": "Grey’s 3rd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "17th Foot",
+              "role": "Grey",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "42nd Foot",
+              "role": "Grey",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "44th Foot",
+              "role": "Grey",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "33rd Foot",
+              "role": "Agnew’s 4th Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "37th Foot",
+              "role": "Agnew",
+              "rating": "disputed",
+              "sources": [
+                3,
+                5,
+                6,
+                11
+              ]
+            },
+            {
+              "name": "46th Foot",
+              "role": "Agnew",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6,
+                11
+              ]
+            },
+            {
+              "name": "64th Foot",
+              "role": "Agnew",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6,
+                11
+              ]
+            }
+          ],
+          "note": "The 38th in the battle article’s separate roster conflicts with the 37th in the orders and casualty return. Nafziger’s battle sheet excludes Grey from the fighting. His place in the marching force is better attested."
+        },
+        "adv": {
+          "name": "Knyphausen · Advance and support",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Knyphausen",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                7,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Queen’s Rangers · James Wemyss",
+              "role": "Right wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            },
+            {
+              "name": "Ferguson’s corps · Patrick Ferguson",
+              "role": "Right wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            },
+            {
+              "name": "16th Light Dragoons · detachment",
+              "role": "One squadron assigned to Knyphausen",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                7,
+                11
+              ]
+            },
+            {
+              "name": "2nd Battalion, 71st Foot",
+              "role": "Right wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6,
+                11
+              ]
+            }
+          ],
+          "note": "The return identifies the Rangers and Ferguson’s corps. The allocation of particular 71st battalions is less secure than the presence of the regiment."
+        },
+        "gra": {
+          "name": "Grant · 1st and 2nd Brigades",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Grant",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                7,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "4th Foot",
+              "role": "1st Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "23rd Foot",
+              "role": "1st Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "28th Foot",
+              "role": "1st Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "49th Foot",
+              "role": "1st Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "5th Foot",
+              "role": "2nd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "10th Foot",
+              "role": "2nd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "27th Foot",
+              "role": "2nd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "40th Foot · Thomas Musgrave",
+              "role": "2nd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "55th Foot",
+              "role": "2nd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                11
+              ]
+            }
+          ],
+          "note": "The June and August lists supply the regiments. The September 10 order assigns both brigades to Grant. The shorter Nafziger listings omit or redistribute several regiments."
+        },
+        "sti2": {
+          "name": "Stirn · Hessian brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Daniel Stirn",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                8,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Regiment du Corps",
+              "role": "Right wing",
+              "rating": "disputed",
+              "sources": [
+                3,
+                6,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Donop Regiment",
+              "role": "Right wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Mirbach Regiment",
+              "role": "Right wing",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                8,
+                11
+              ]
+            }
+          ],
+          "note": "The battle sheet has Erbprinz. The expedition sheet lists it in New York. Howe’s landing order gives Du Corps, Donop, Mirbach and Loos under Stirn. The loss return confirms Du Corps but does not settle Loos’s station."
+        }
+      }
+    }
   },
   "scenes": [
     {

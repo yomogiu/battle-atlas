@@ -11,7 +11,7 @@
     "After the expedition on the Saint John, British officers obtained John Allan’s plans for a much larger campaign. Captain Sir George Collier sailed from Halifax to destroy supplies he expected to find at Machias. Massachusetts had already decided against the expedition.",
     "Jonathan Eddy, whose own attempt against Fort Cumberland had failed, now commanded local militia. Allan was meeting people from three Wabanaki nations at Machias. Some of those present joined in the defence."
   ],
-  "review": "The summary lists five vessels but the narrative names only four. The brig called Blonde may be a misidentification. The Royal Navy had a frigate of that name. Verify the upriver pair, Hope’s identity, Stephen Smith’s duties and the reported losses. The article gives 13–14 August but describes the grounding at dusk and a further morning. The river article extends the action to the 15th. Check Ambrose Bear against records naming Ambroise St. Aubin.",
+  "review": "Allan counted thirty-five with Smith, Stillman and Foster. The journal gives about twenty-eight at the post. It names Long’s sloop and a brig. The British account names Hope upriver and Blonde as a frigate in the squadron. Deserters reported Vulture instead of Blonde. Neither the second vessel’s identity nor the conflicting casualty estimates are resolved.",
   "accuracy": "The upriver route is greatly shortened. The locations of the canoe party and the grounding are illustrative. The second vessel’s identity is disputed. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -48,6 +48,16 @@
       "Wikipedia · HMS Hope",
       "https://en.wikipedia.org/wiki/HMS_Hope",
       "Several vessels of this name served during the war. Check which took the Marines upriver."
+    ],
+    [
+      "George F. Nafziger · 777NXAB · Royal Navy ships in commission, 1777",
+      "https://web.archive.org/web/20170131173512id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/777NXAB.pdf",
+      "North America, pp. 3–4. Compare Rainbow, Blonde, Mermaid and Vulture. The storeship Hope cannot be identified with the river vessel from this list alone."
+    ],
+    [
+      "Frederic Kidder · Military Operations in Eastern Maine and Nova Scotia During the Revolution",
+      "https://archive.org/details/militaryoperatio00kidd",
+      "Journal, August 12–16, pp. 126–129, Allan to Powell, pp. 203–212 including the August 19 addition, and the separate account from Rainbow, pp. 224–228."
     ]
   ],
   "view": [
@@ -297,7 +307,7 @@
             "commanders": [
               "Jonathan Eddy"
             ],
-            "note": "Colonel Jonathan Eddy organised the town’s defence. Some thirty-five militia mustered early on the 13th. The strength of the whole local force by the next evening is uncertain.",
+            "note": "Colonel Jonathan Eddy helped organize the defence. Allan places Smith, Stillman and Foster with the first small party downstream. The total continued to grow.",
             "at": [
               -39,
               -14
@@ -312,7 +322,7 @@
               },
               {
                 "name": "Stephen Smith",
-                "role": "Named among the commanders, specific post uncertain"
+                "role": "Captain, militia officer on the lower river and at White Point"
               }
             ]
           },
@@ -321,10 +331,24 @@
             "name": "First muster · Militia",
             "short": "First muster",
             "kind": "Lower river party",
-            "note": "The first men to respond met the British well below town. The article names Stephen Smith among the commanders without assigning him a station. No separate command is assumed here.",
+            "note": "Allan counts thirty-five with Smith, Stillman and Foster. The journal puts about twenty-eight at the battery that evening. The two counts may cover different moments.",
             "rows": 2,
             "columns": 2,
-            "people": 35
+            "people": 35,
+            "roster": [
+              {
+                "name": "Captain Smith",
+                "role": "Militia, also listed under Eddy"
+              },
+              {
+                "name": "Major Stillman",
+                "role": "Army, later led volunteers"
+              },
+              {
+                "name": "Colonel Foster",
+                "role": "From Eastern River"
+              }
+            ]
           },
           {
             "id": "all",
@@ -339,7 +363,10 @@
             "rows": 1,
             "columns": 2,
             "location": "North of Town landing",
-            "icon": "citizen"
+            "icon": "citizen",
+            "commanders": [
+              "John Allan"
+            ]
           },
           {
             "id": "wab",
@@ -375,14 +402,17 @@
             "short": "Ambrose Bear",
             "kind": "Wolastoqiyik participants",
             "note": "Daniel Tortora identifies Captain Ambrose Bear and dozens of people in canoes during the defence. Their particular route is unknown. No additional headcount is assigned.",
-            "icon": "boat"
+            "icon": "boat",
+            "commanders": [
+              "Ambrose Bear"
+            ]
           },
           {
             "id": "lum",
-            "name": "Lumber sloop · Local shipping",
+            "name": "Long’s sloop · Local shipping",
             "short": "Lumber sloop",
             "kind": "Merchant vessel",
-            "note": "The British took a sloop carrying lumber. The owners and the fate of its crew have yet to be established.",
+            "note": "The journal names Long’s sloop and records her capture on the evening of August 13. The prize then accompanied the brig. The fate of the original crew is unclear.",
             "at": [
               -1,
               4
@@ -433,7 +463,7 @@
             "name": "Hope · Marines embarked",
             "short": "Hope",
             "kind": "Royal Navy vessel",
-            "note": "The battle narrative puts 123 Marines aboard Hope for the passage upriver. It calls her a sloop. The Navy had several vessels called Hope. A precise identification remains uncertain.",
+            "note": "The Rainbow account says that the Marines were transferred from across the squadron to Hope and that she grounded. The American journal describes a stranded brig. The precise identification remains uncertain.",
             "at": [
               6,
               26
@@ -446,7 +476,7 @@
             "name": "Second vessel · Name uncertain",
             "short": "Second vessel",
             "kind": "Reported brig",
-            "note": "The battle article calls the vessel Blonde and describes a brig. The ship history for Blonde describes a frigate. The name is kept for comparison without assuming the frigate went upriver.",
+            "note": "The British journal places the frigate Blonde on the expedition but names only Hope upriver. The American journal pairs a brig with Long’s captured sloop. This marker cannot be securely identified with Blonde.",
             "at": [
               16,
               25
@@ -459,7 +489,7 @@
             "name": "Marines · Party from Hope",
             "short": "Marines",
             "kind": "Landing detachment",
-            "note": "A combined body of Marines went upriver in Hope. The number sent onto land for each part of the operation has not been verified.",
+            "note": "The British account confirms a combined party of Marines aboard Hope. The figure of 123 comes from the battle article. The number who actually landed remains unverified.",
             "people": 123,
             "estimate": true,
             "rows": 3,
@@ -467,7 +497,422 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8
+        ]
+      },
+      "summary": "Allan puts thirty-five with three officers, the journal about twenty-eight at the post. Each names Smith. The Rainbow account distinguishes the frigate Blonde from Hope and smaller craft upriver. An American report from deserters substitutes Vulture. Nafziger lists both ships. Neither the annual list nor a common name proves which vessel grounded or identifies the second river marker.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Machias and Wabanaki allies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jonathan Eddy",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4,
+                9
+              ]
+            },
+            {
+              "name": "John Allan",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Royal Navy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sir George Collier",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "edd": {
+          "name": "Eddy · Local militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jonathan Eddy",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jonathan Eddy",
+              "role": "Militia commander",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                9
+              ]
+            },
+            {
+              "name": "Stephen Smith",
+              "role": "Captain, militia officer on the lower river and at White Point",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "smi": {
+          "name": "First muster · Militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "people": {
+            "value": 35,
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Captain Smith",
+              "role": "Militia, also listed under Eddy",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Major Stillman",
+              "role": "Army, later led volunteers",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Colonel Foster",
+              "role": "From Eastern River",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "note": "The thirty-five include officers and men from several parties. The journal’s lower figure applies to a specific position."
+        },
+        "all": {
+          "name": "Allan · Council at Machias",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Allan",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                9
+              ]
+            }
+          ]
+        },
+        "wab": {
+          "name": "Wabanaki allies · Three nations",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Wolastoqiyik",
+              "role": "Also called Maliseet in the sources",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Passamaquoddy",
+              "role": "At Machias with the allied party",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Penobscot",
+              "role": "At Machias with the allied party",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "bea": {
+          "name": "Ambrose Bear · Canoe party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ambrose Bear",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "Tortora specifically identifies Bear. The references to Ambroise and St. Aubin elsewhere do not prove all the names refer to one participant."
+        },
+        "lum": {
+          "name": "Long’s sloop · Local shipping",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          }
+        },
+        "rai": {
+          "name": "Rainbow · Sir George Collier",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "mer": {
+          "name": "Mermaid · Joined en route",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          }
+        },
+        "hop": {
+          "name": "Hope · Marines embarked",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          }
+        },
+        "sec": {
+          "name": "Second vessel · Name uncertain",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              2,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "note": "A prize sloop is attested alongside the brig. The ship history and British account contradict the description of Blonde as a brig."
+        },
+        "mar": {
+          "name": "Marines · Party from Hope",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "people": {
+            "value": 123,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -475,7 +920,7 @@
       "title": "The squadron reaches the bay",
       "focus": "Machias Bay",
       "caption": "Collier arrives early on 13 August. He puts Marines aboard Hope. Word reaches Machias. Eddy’s militia begin gathering along the river as two vessels approach from the bay.",
-      "why": "The ship count is uncertain. Four names appear in the narrative and five vessels in the summary. Only the four described in the account are shown here.",
+      "why": "The journal first reports five vessels. The Rainbow account names four in the squadron. The river markers are a selection and the identity of the second craft remains uncertain.",
       "watch": {
         "rai": "Collier commands",
         "hop": "Carries the Marines",
@@ -515,7 +960,7 @@
       "time": "Daylight",
       "title": "A pause below the town",
       "focus": "Lower river",
-      "caption": "About thirty-five militia meet the advancing vessels on the lower river. The first day passes without a British landing. In town Allan’s visitors join the defence.",
+      "caption": "Smith, Stillman and Foster have a small mixed party on the lower river. Allan counts thirty-five men. In town his visitors join the defence.",
       "why": "The small number given for the first militia party cannot tell us how many people Collier would encounter farther upriver.",
       "watch": {
         "smi": "At the lower river",
@@ -551,8 +996,8 @@
       "time": "14 Aug",
       "title": "A landing in fog",
       "focus": "Riverside storehouse",
-      "caption": "In the morning fog the Marines land, seize the lumber sloop and burn a storehouse. They take away food, shoes and other stores before returning to the vessels.",
-      "why": "Collier could point to the stores carried away. His larger claim to have prevented a new expedition depends on what the Americans still meant to do after their retreat from the Saint John.",
+      "caption": "The American journal places the capture of Long’s sloop on the previous evening. In the fog the Marines come ashore and stores burn. The accounts differ on what they carry away.",
+      "why": "The Rainbow account says the stores could not be moved. The estimates of losses and the consequences for another expedition to Nova Scotia depend on whose report one follows.",
       "watch": {
         "mar": "Go ashore",
         "lum": "Captured",
@@ -690,7 +1135,7 @@
       "time": "Dusk",
       "title": "A retreat against the tide",
       "focus": "River bend",
-      "caption": "The visitors on shore raise their voices as darkness comes. The British turn downstream against the incoming tide. Hope runs aground during the withdrawal.",
+      "caption": "The visitors on shore raise their voices as darkness comes. The British turn downstream. The British account identifies the stranded vessel as Hope. The Americans describe a brig.",
       "why": "Allan thought the British feared a trap. Whatever their reason, the turn leaves the town in American hands. The retreat proves more costly than the brief pause at anchor.",
       "watch": {
         "sec": "Leads downriver",
@@ -759,7 +1204,7 @@
       "title": "Hope floats clear",
       "focus": "Lower river",
       "caption": "The tide frees Hope after another encounter with the militia. She rejoins the squadron in the bay. Collier goes on to raid other places along the Maine coast.",
-      "why": "The British reported three killed and eighteen wounded, many near the grounding. American estimates were far higher. Even the closing date differs between the article heading and the sequence of events it describes.",
+      "why": "The British account gives three killed and eighteen wounded across the fleet. Allan passed on much higher estimates from deserters. The journal reports the withdrawal before its August 16 entry.",
       "watch": {
         "hop": "Rejoins the squadron",
         "rai": "Continues along the coast",

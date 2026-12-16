@@ -5,13 +5,13 @@
   "campaign": "American Revolution",
   "start": "1777-09-01",
   "theater": "Western frontier",
-  "date": "September 1777",
+  "date": "1–2 September 1777",
   "place": "Wheeling, WV",
   "overview": [
     "Fort Henry overlooked the Ohio near the mouth of Wheeling Creek. It had opened as Fort Fincastle in 1774 during Dunmore’s War. In the summer of 1777 General Edward Hand sent warnings from Fort Pitt. Local companies took turns at the fort and many went home as the weeks passed.",
     "Two companies were still there when a coalition from the Ohio country reached Wheeling. People who lived near the fort hurried inside. The day’s heaviest losses came among men who left it."
   ],
-  "review": "The first is a sorting date. Accounts put the attack on 1 or 21 September. Roosevelt describes an assault and Detroit Rangers. The article describes an investment without a direct assault. Check Dunquat, Buckongahelas, the militia strengths and the rescue stories against contemporary evidence. Claims about Simon Girty and the details of McColloch’s escape are particularly uncertain.",
+  "review": "Shepherd reported the siege on September 3. Gibson and the Ohio County court support September 1 over the later date. Duke’s book lists 38 with Ogle, against 25 in the siege article. Zeisberger supports Wyandot and Mingo participation. Neither the two named leaders nor the claimed arrivals during the siege are securely documented.",
   "accuracy": "No exact station can be assigned to the allied parties. Their movement represents the coalition as a whole. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,11 @@
       "Journal of the American Revolution · Betty Zane and the Siege of Fort Henry",
       "https://allthingsliberty.com/2020/01/betty-zane-and-the-siege-of-fort-henry-september-1782/",
       "The Wheeling settlement and the separate sieges of 1777 and 1782. Confirms the brief action outside, the loss of the original Zane house and the later rebuilding."
+    ],
+    [
+      "Thwaites and Kellogg, eds. · Frontier Defense on the Upper Ohio, 1777–1778",
+      "https://archive.org/details/frontierdefenseo00thwa",
+      "Pages 54–68, Doddridge and other recollections, Duke’s account book in note 8, notes 28 and 30 and the Ohio County court order. Also Shepherd to Hand, September 3, Gibson, September 4, and Zeisberger, September 22."
     ]
   ],
   "view": [
@@ -274,7 +279,7 @@
             "commanders": [
               "David Shepherd"
             ],
-            "note": "Lieutenant Colonel David Shepherd received Hand’s warning. Initial estimates of those available vary from 42 to nearly a hundred, with considerable uncertainty about when families reached the fort.",
+            "note": "David Shepherd received Hand’s warning and reported the attack on September 3. Several companies had gone home before it began. The number of armed residents already in the fort is uncertain.",
             "at": [
               0,
               -3
@@ -318,8 +323,8 @@
             "commanders": [
               "Joseph Ogle"
             ],
-            "note": "Captain Joseph Ogle had remained at Wheeling after other companies left. Twenty-five is the estimate for the company before the alarm.",
-            "people": 25,
+            "note": "Captain Joseph Ogle’s company remained after other relief companies left. Duke’s account book gives a company strength of 38. How many went out to help Mason remains unclear.",
+            "people": 38,
             "estimate": true,
             "at": [
               -4,
@@ -334,7 +339,7 @@
             "name": "Swearingen · Cross Creek relief",
             "short": "Swearingen",
             "kind": "Militia reinforcement",
-            "note": "Captain Van Swearingen came from the north with fourteen men according to the article. It is unclear whether the usual combined count of 54 includes both leaders.",
+            "note": "The siege article reports Captain Van Swearingen and fourteen men from Cross Creek. The material in the Draper collection does not confirm their arrival during the siege.",
             "rows": 3,
             "columns": 4
           },
@@ -346,7 +351,7 @@
             "commanders": [
               "Samuel McColloch"
             ],
-            "note": "Major Samuel McColloch led about forty men. Later accounts make much of his escape along a steep hillside. His route could not be reconstructed with confidence.",
+            "note": "A later account credits Major Samuel McColloch with about forty men. The documentary editors found no evidence of the famous ride during this attack. The marker represents the tradition.",
             "rows": 3,
             "columns": 4
           }
@@ -358,8 +363,8 @@
         "units": [
           {
             "id": "dun",
-            "name": "Dunquat · Wyandot and associated parties",
-            "short": "Dunquat",
+            "name": "Wyandot and associated parties",
+            "short": "Wyandot",
             "kind": "Ohio country allies",
             "note": "The article names the Wyandot leader Dunquat. Wyandot and Mingo participants appear in the account as the largest groups. Between two and three hundred is a rough estimate for the whole force.",
             "at": [
@@ -378,12 +383,15 @@
                 "name": "Shawnee participants",
                 "role": "Leadership and station to verify"
               }
+            ],
+            "commanders": [
+              "Dunquat"
             ]
           },
           {
             "id": "buc",
-            "name": "Buckongahelas · Lenape and associated parties",
-            "short": "Buckongahelas",
+            "name": "Lenape and associated parties",
+            "short": "Lenape",
             "kind": "Ohio country allies",
             "note": "The article names the Lenape leader Buckongahelas and mentions Shawnee participation. These groupings help distinguish the named leaders. The distribution of the other parties between them is unknown.",
             "at": [
@@ -392,11 +400,305 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of Wheeling Hill"
+            "location": "Northeast of Wheeling Hill",
+            "commanders": [
+              "Buckongahelas"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The court record dates the action to September 1. Shepherd’s September 3 letter rules out September 21. The editors use Duke’s account book to correct the company estimate. They reject Girty’s leadership and question the relief story. Zeisberger supports Wyandot and Mingo participation. Individual leaders and a Detroit Ranger detachment are much less certain.",
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sides": [
+        {
+          "name": "Virginia militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "David Shepherd",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ohio country alliance",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          }
+        }
+      ],
+      "units": {
+        "she": {
+          "name": "Shepherd · Fort Henry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "David Shepherd",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Fort Shepherd",
+              "role": "Nearby militia, time of arrival uncertain",
+              "rating": "limited",
+              "sources": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Fort Holliday",
+              "role": "Nearby militia, time of arrival uncertain",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The existence of nearby posts does not establish the arrival of formed companies from them."
+        },
+        "mas": {
+          "name": "Mason · Wheeling company",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Mason",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "ogl": {
+          "name": "Ogle · Buffalo Creek company",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Ogle",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 38,
+            "rating": "disputed",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "note": "Use the 38 on the company account over the article’s 25. Neither is a verified count of the men who left the post."
+        },
+        "swe": {
+          "name": "Swearingen · Cross Creek relief",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "mcc": {
+          "name": "McColloch · Fort Van Meter relief",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel McColloch",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The editors record a different party arriving after the withdrawal. The ride should not be treated as evidence for a 1777 relief column."
+        },
+        "dun": {
+          "name": "Wyandot and associated parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dunquat",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Mingo participants",
+              "role": "Leadership and station to verify",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Shawnee participants",
+              "role": "Leadership and station to verify",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "note": "The printed correspondence names communities without assigning each a field commander."
+        },
+        "buc": {
+          "name": "Lenape and associated parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Buckongahelas",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The editorial account includes a small Delaware contingent. The assignment to Buckongahelas relies on the siege article."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -522,10 +824,10 @@
     },
     {
       "time": "Relief",
-      "title": "Two parties reach Wheeling",
+      "title": "Reports of relief",
       "focus": "Northern approach",
-      "caption": "Swearingen’s party from Cross Creek enters the fort. McColloch brings more men down from Fort Van Meter. The party gets through while the major becomes separated from his men near Wheeling Hill.",
-      "why": "Later tellings describe a remarkable ride down a steep bank. The hill marks the setting of the story. No precise ride is drawn.",
+      "caption": "One account brings Swearingen and McColloch to the fort before the attackers leave. The reminiscence in the Draper collection has Boggs and Virgin arriving after the withdrawal. The timing and identities remain uncertain.",
+      "why": "The two relief markers follow the later story. The editors found no evidence for McColloch’s ride in September 1777.",
       "watch": {
         "swe": "First reported relief",
         "mcc": "Party reaches the post"

@@ -10,7 +10,7 @@
   "overview": [
     "St. Clair’s main body had gone on to Castleton. Six miles behind, Seth Warner halted with three regiments and exhausted men still coming in from Ticonderoga. Simon Fraser’s advance corps caught up the next morning."
   ],
-  "review": "Marshall puts the rear guard just over 1,000 and Fraser at 850. Lossing gives 1,300 and 800. Hale’s withdrawal and the number captured with him remain disputed. His New Hampshire regiment was Continental despite Lossing’s militia label. The company list under Fraser follows Wikipedia and needs a return for July 7.",
+  "review": "St. Clair counted nearly 1,200 including stragglers, Marshall just over 1,000 and Lossing 1,300. Burgoyne gives Fraser 850 before support. The service register identifies Colonel Hale of the 2nd New Hampshire and records his capture. The circumstances and number captured with him remain uncertain, as do the parent regiments of some detached companies.",
   "accuracy": "The retreating Francis marker represents survivors. Hale’s marker leaves the map at the capture. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -42,6 +42,36 @@
       "American Battlefield Trust · Hubbardton",
       "https://www.battlefields.org/learn/revolutionary-war/battles/hubbardton",
       "Warner’s rear guard and the arrival of Brunswick grenadiers and jägers."
+    ],
+    [
+      "George F. Nafziger · 777XAA · Burgoyne's expedition from Canada, 1777",
+      "https://web.archive.org/web/20161223075734id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAA.pdf",
+      "Page 1, Fraser’s advance corps and the reserve under Breymann. No July 7 company return is included."
+    ],
+    [
+      "George F. Nafziger · 777GAA · Continental troops in Northern Department, 26 July 1777",
+      "https://web.archive.org/web/20161223075504id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777GAA.pdf",
+      "Poor’s and Paterson’s brigades, July 26. The note dates their reconstructed organization to December."
+    ],
+    [
+      "John Burgoyne · A State of the Expedition from Canada, 1780",
+      "https://archive.org/details/stateofexpeditio00burg",
+      "Appendix, dispatch of July 11, account of the July 7 action, p. xviii. Grant, Fraser’s 850, Francis and the leading Brunswick troops. Compare the account of Acland in the narrative."
+    ],
+    [
+      "Proceedings of the general court martial of Arthur St. Clair, 1778",
+      "https://archive.org/details/proceedingsofgen00stcl",
+      "St. Clair’s account of the halt short of Castleton and testimony on the 450 men at the start under Francis."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Seth Warner, Ebenezer Francis and Nathan Hale of New Hampshire, including the events of July 7."
+    ],
+    [
+      "Max von Eelking · Memoirs, Letters and Journals of Major General Riedesel, vol. 1",
+      "https://archive.org/details/memoirslettersjo01eelk",
+      "Advance guard from Breymann’s corps, accounts of Geyso and Schottelius in the action and Riedesel’s July 11 letter to Duke Ferdinand."
     ]
   ],
   "view": [
@@ -212,7 +242,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Castleton road"
+            "location": "North of Castleton road",
+            "commanders": [
+              "Nathan Hale"
+            ]
           }
         ]
       },
@@ -299,7 +332,17 @@
                 ]
               }
             ],
-            "location": "Northwest of Western approach"
+            "location": "Northwest of Western approach",
+            "roster": [
+              {
+                "name": "Major Grant",
+                "role": "Advance guard, 24th Foot"
+              },
+              {
+                "name": "Earl of Balcarres",
+                "role": "Light infantry battalion"
+              }
+            ]
           },
           {
             "id": "acl",
@@ -367,17 +410,25 @@
             "children": [
               {
                 "name": "Brunswick grenadiers",
-                "role": "Brunswick advance elements",
+                "role": "Captain Schottelius, leading elements",
                 "offset": [
-                  -2.1,
+                  -4.2,
                   0
                 ]
               },
               {
                 "name": "Brunswick jägers",
-                "role": "Brunswick advance elements",
+                "role": "Captain von Geyso",
                 "offset": [
-                  2.1,
+                  0.0,
+                  0
+                ]
+              },
+              {
+                "name": "Brunswick light infantry",
+                "role": "Part of the advance guard from Breymann’s corps",
+                "offset": [
+                  4.2,
                   0
                 ]
               }
@@ -385,7 +436,446 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "The 450 men leaving under Francis had grown to nearly 1,200 under Warner including stragglers, according to St. Clair. Burgoyne estimated 2,000 opponents and reported 850 of his own before support. The register confirms Hale’s capture and Francis’s death. Nafziger identifies the British battalions but does not enumerate the companies detached that morning.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Continental rear guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Seth Warner",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              10
+            ]
+          }
+        },
+        {
+          "name": "Pursuit from Ticonderoga",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Fraser",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Friedrich Adolf Riedesel",
+              "rating": "documented",
+              "sources": [
+                9,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 850,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9
+            ]
+          }
+        }
+      ],
+      "units": {
+        "war": {
+          "name": "Warner · Green Mountain Boys",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Seth Warner",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "name": "Francis · 11th Massachusetts",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ebenezer Francis",
+              "rating": "corroborated",
+              "sources": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "hale": {
+          "name": "Hale · 2nd New Hampshire",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathan Hale",
+              "rating": "documented",
+              "sources": [
+                5,
+                11
+              ]
+            }
+          ],
+          "note": "The register dates Hale’s promotion in the 2nd New Hampshire to April 2. Lossing’s militia label conflicts with that entry."
+        },
+        "adv": {
+          "name": "Fraser · Advance corps",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Fraser",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                9,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "24th Foot",
+              "role": "Two companies",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "24th light company",
+              "role": "Combined light infantry",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "29th light company",
+              "role": "Combined light infantry",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "34th light company",
+              "role": "Combined light infantry",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "53rd light company",
+              "role": "Combined light infantry",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "62nd light company",
+              "role": "Combined light infantry",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Scouts",
+              "role": "Loyalist and Indigenous parties",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Grant",
+              "role": "Advance guard, 24th Foot",
+              "rating": "documented",
+              "sources": [
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Earl of Balcarres",
+              "role": "Light infantry battalion",
+              "rating": "limited",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "Grant’s advance guard is attested. The army list supports Balcarres’s battalion command but gives no company breakdown for the pursuit."
+        },
+        "acl": {
+          "name": "Acland · Grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Dyke Acland",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "9th Foot",
+              "role": "Grenadier company",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "29th Foot",
+              "role": "Grenadier company",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "34th Foot",
+              "role": "Grenadier company",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "62nd Foot",
+              "role": "Grenadier company",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "ger": {
+          "name": "Riedesel · Relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Adolf Riedesel",
+              "rating": "corroborated",
+              "sources": [
+                9,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Brunswick grenadiers",
+              "role": "Captain Schottelius, leading elements",
+              "rating": "documented",
+              "sources": [
+                9,
+                12
+              ]
+            },
+            {
+              "name": "Brunswick jägers",
+              "role": "Captain von Geyso",
+              "rating": "documented",
+              "sources": [
+                7,
+                12
+              ]
+            },
+            {
+              "name": "Brunswick light infantry",
+              "role": "Part of the advance guard from Breymann’s corps",
+              "rating": "documented",
+              "sources": [
+                7,
+                9,
+                12
+              ]
+            }
+          ],
+          "note": "Burgoyne describes the chasseurs and eighty grenadiers and light infantry. Riedesel’s account puts the eighty in Breymann’s advance guard."
+        }
+      }
+    }
   },
   "scenes": [
     {

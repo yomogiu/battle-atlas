@@ -10,7 +10,7 @@
   "overview": [
     "The survivors of the lake convoy reached Fort Ann, also spelled Fort Anne. They were on the road south to Philip Schuyler at Fort Edward. The British regiment following them soon needed help of its own."
   ],
-  "review": "The Trust emphasizes Captain James Gray and calls Hill a captain. Marshall, Lossing and the Wikipedia narrative put Colonel Pierse Long and Lieutenant Colonel John Hill in command on July 8. Did John Money arrive alone or with others? The role of Lorimier, listed in the infobox, needs confirmation.",
+  "review": "Burgoyne confirms Lieutenant Colonel Hill of the 9th and the capture of Captain Montgomery. The Trust calls Hill a captain. Long escorted the convoy and Gray collected dispersed men. Their numbers concern different groups. The accounts disagree on Money’s companions. There is insufficient evidence to assign Lorimier a separate command here.",
   "accuracy": "The two militia movements follow Forbes’s general description. Neither his testimony nor the roster identifies every man who crossed. No marker represents the late relief column. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -42,6 +42,36 @@
       "American Battlefield Trust · Fort Ann",
       "https://www.battlefields.org/learn/revolutionary-war/battles/fort-ann",
       "Also names Gray, Van Rensselaer and Money, but describes a small group accompanying Money and gives a different rank for Hill."
+    ],
+    [
+      "George F. Nafziger · 777XAA · Burgoyne's expedition from Canada, 1777",
+      "https://web.archive.org/web/20161223075734id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAA.pdf",
+      "Page 1, the deputy quartermaster general and Hill’s command of the 9th. The list gives no size for Money’s party."
+    ],
+    [
+      "John Burgoyne · A State of the Expedition from Canada, 1780",
+      "https://archive.org/details/stateofexpeditio00burg",
+      "Appendix, July 11 dispatch to Germain, July 7–8 entries. Compare Hill’s report, the delayed reinforcements and the capture of Montgomery and the surgeon."
+    ],
+    [
+      "Proceedings of the general court martial of Arthur St. Clair, 1778",
+      "https://archive.org/details/proceedingsofgen00stcl",
+      "St. Clair on Long’s orders for the convoy to Skenesborough and the statement signed Pierse Long."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Pierce Long and James Gray of New Hampshire. Compare the militia and the 3rd New Hampshire."
+    ],
+    [
+      "New York State Comptroller · New York in the Revolution as Colony and State, vol. 1",
+      "https://archive.org/details/newyorkinrevolut01newyuoft",
+      "Albany County Militia, Sixth Regiment, p. 108. Check Henry K. Van Rensselaer against the several other officers of that surname."
+    ],
+    [
+      "Isaac W. Hammond, ed. · New Hampshire Revolutionary Rolls, II",
+      "https://archive.org/details/rollsofsoldiersi02hamm",
+      "Miscellaneous documents, 1777, item 4-303. Additional staff roll for Colonel Pierse Long’s regiment."
     ]
   ],
   "view": [
@@ -200,7 +230,7 @@
             "children": [
               {
                 "name": "Long’s regiment",
-                "role": "New Hampshire Continentals",
+                "role": "New Hampshire, status uncertain",
                 "offset": [
                   -2.1,
                   0
@@ -225,7 +255,7 @@
             "commanders": [
               "Henry K. Van Rensselaer"
             ],
-            "note": "Colonel Henry K. Van Rensselaer served with the reinforcements and was wounded. The marker groups local men and does not assign him every party across Wood Creek.",
+            "note": "Henry K. Van Rensselaer served with the reinforcements and was wounded. The Albany County roll lists him as lieutenant colonel. The marker groups the newcomers without assigning him every party across Wood Creek.",
             "at": [
               -12,
               37
@@ -311,7 +341,287 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "Burgoyne identifies Hill as lieutenant colonel and reports fresh American troops overnight. The Albany County list gives Van Rensselaer the same rank despite later accounts calling him colonel. The return confirms Long’s regiment, while Gray’s 170 on reconnaissance and 220 regrouping describe different stages. Nafziger places Money on the staff. The number coming with him remains disputed.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Fort Ann and reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierse Long",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Advance from Skenesborough",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hill",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "long": {
+          "name": "Long · Fort Ann",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierse Long",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                9,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Long’s regiment",
+              "role": "New Hampshire, status uncertain",
+              "rating": "documented",
+              "sources": [
+                9,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Convoy survivors",
+              "role": "Mixed detachments",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "note": "Long signed as Pierse. Heitman prints Pierce and lists militia service. The staff roll does not establish a Continental designation for July 8."
+        },
+        "van": {
+          "name": "Van Rensselaer · Militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry K. Van Rensselaer",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          }
+        },
+        "gray": {
+          "name": "Gray · Reconnaissance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Gray",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        "hill": {
+          "name": "Hill · 9th Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hill",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "9th Foot",
+              "role": "Hill and Major Forbes",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Forward company",
+              "role": "Captain Montgomery, wounded and captured",
+              "rating": "documented",
+              "sources": [
+                5,
+                8
+              ]
+            }
+          ],
+          "note": "Both Burgoyne and the expedition roster identify Hill as lieutenant colonel. Burgoyne names Montgomery among the prisoners."
+        },
+        "lor": {
+          "name": "Money · Approaching party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Money",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "The Trust gives Money companions. The battle article has him arriving alone. The staff list cannot resolve this."
+        }
+      }
+    }
   },
   "scenes": [
     {

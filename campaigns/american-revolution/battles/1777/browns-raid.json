@@ -11,7 +11,7 @@
     "While Burgoyne moved south toward the American position at Bemis Heights, Benjamin Lincoln gathered more than two thousand men in Vermont. On 12 September he assigned about five hundred each to three colonels. John Brown was to go around to the west side of Lake Champlain, Samuel Johnson toward Mount Independence on the east, and Benjamin Woodbridge to Skenesborough farther south.",
     "The first battle at Freeman’s Farm took place while the Americans were outside Ticonderoga. The two events were connected, but the British had already moved their supplies forward and given up regular communication with Canada. Freeing prisoners at the old posts was a clearer success than interrupting Burgoyne’s march."
   ],
-  "review": "Compare 700 around the forts with 1,000 across Powell’s wider command. Check thirty versus one hundred in the old fort and the dates of the Brunswick relief. Brown reported 293 captured early. A second study gives 330 for the raid. The accounts differ over resistance at the old lines and how severely the raid affected Burgoyne.",
+  "review": "Lincoln’s three detachments had separate tasks. Wilkinson and the German account identify four companies of the 53rd among those surprised. Brown’s early count of 293 prisoners differs from the 330 reported for the raid. The figures of 700 and 1,000 cover different posts. Neither the old fort’s strength nor the timing of relief is settled.",
   "accuracy": "The map begins near the objectives. It compresses the portage and the falls. Skenesborough, the crossing farther south and Diamond Island lie outside the frame. Lake George enters from the lower left. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,26 @@
       "Wikipedia · Benjamin Lincoln",
       "https://en.wikipedia.org/wiki/Benjamin_Lincoln",
       "The force in Vermont, Brown’s detachment and the other operations in Burgoyne’s rear."
+    ],
+    [
+      "George F. Nafziger · 777XAA · Burgoyne's expedition from Canada, 1777",
+      "https://web.archive.org/web/20161223075734id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAA.pdf",
+      "Page 1, Powell’s brigade and Prinz Friedrich. The expedition list cannot locate the detachments in September."
+    ],
+    [
+      "Max von Eelking · Memoirs, Letters and Journals of Major General Riedesel, vol. 1",
+      "https://archive.org/details/memoirslettersjo01eelk",
+      "August 9 dispositions, then the late September reports from Cornet Graef and St. Leger, pp. 157–158. Four companies of the 53rd, the road and the arrival of recruits."
+    ],
+    [
+      "James Wilkinson · Memoirs of My Own Times, I",
+      "https://archive.org/details/memoirsofmyown01wilk",
+      "Account following the September 19 casualty discussion. Lincoln’s orders to Brown, four companies of the 53rd, prisoners released and Johnson at the two posts."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Johnson and Jonathan Warner of Massachusetts and Allen, Herrick and Olcott of Vermont. Distinguish similarly named Wait entries."
     ]
   ],
   "view": [
@@ -380,6 +400,9 @@
                 "name": "Benjamin Whitcomb",
                 "role": "Independent Corps of Rangers, elements with Lincoln"
               }
+            ],
+            "commanders": [
+              "John Brown"
             ]
           },
           {
@@ -405,7 +428,7 @@
             "short": "Wait",
             "kind": "Detached force",
             "commanders": [
-              "Wait"
+              "Major Wait"
             ],
             "note": "Major Wait led men over the bridge by the falls and onward toward the French lines. The Journal also describes men of Seth Warner’s regiment forcing the surrender of a blockhouse.",
             "at": [
@@ -436,7 +459,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Mount Independence"
+            "location": "Southeast of Mount Independence",
+            "commanders": [
+              "Samuel Johnson"
+            ]
           },
           {
             "id": "war",
@@ -591,7 +617,7 @@
             "commanders": [
               "John Starke"
             ],
-            "note": "Lieutenant John Starke commanded the schooner Maria. Vessels in the channel supported the defenders of the Mount. The position of Maria among them is illustrative.",
+            "note": "Lieutenant John Starke commanded Maria. His report indicates limits on the ships’ support. This marker illustrates her presence in the area without claiming an exact station or active role.",
             "at": [
               4,
               -17
@@ -604,12 +630,564 @@
             "name": "Reinforcements · Brunswick troops",
             "short": "Reinforcements",
             "kind": "Troops in boats",
-            "note": "The Journal identifies more than one hundred Brunswickers who arrived by water. The fort article instead calls the reinforcements Hessians. This marker follows the boats.",
+            "note": "The Journal identifies over a hundred Brunswickers arriving by water. A later courier also reported recruits to Powell. Their precise arrival dates and whether the accounts describe the same party are uncertain.",
             "icon": "boat"
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Wilkinson and the German account agree on four companies of the 53rd surprised away from the main posts. Wilkinson rounds the freed prisoners to 100 and the site accounts give 118. Brown’s early 293 captures and the raid total of 330 have different cutoffs. Nafziger establishes parent commands only. The 700 near the forts need not cover Powell’s whole command.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "American detachments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Lincoln",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Brunswick",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Watson Powell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bro": {
+          "name": "Brown · Western detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Brown",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Benjamin Lincoln",
+              "role": "Overall command in Vermont",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Benjamin Woodbridge",
+              "role": "About 500 at Skenesborough, separate from Brown",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "Benjamin Symonds",
+              "role": "Berkshire militia held back near Pawlet",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Samuel Herrick",
+              "role": "Vermont Rangers in Lincoln’s force",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Peter Olcott",
+              "role": "Vermont militia in Lincoln’s force",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Benjamin Whitcomb",
+              "role": "Independent Corps of Rangers, elements with Lincoln",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The 500 include the parties led by Allen and Wait. Woodbridge and the force retained near Pawlet are listed for context."
+        },
+        "all": {
+          "name": "Allen · Vermont Rangers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ebenezer Allen",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                9
+              ]
+            }
+          ]
+        },
+        "wai": {
+          "name": "Wait · Portage party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Wait",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Seth Warner’s regiment",
+              "role": "Green Mountain Boys, party at a blockhouse",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The account calls the officer Major Wait. The register has multiple entries and does not settle his given name here. The blockhouse party served in the same operation."
+        },
+        "joh": {
+          "name": "Johnson · Eastern detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Johnson",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        },
+        "war": {
+          "name": "J. Warner · Senior command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jonathan Warner",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                4,
+                9
+              ]
+            }
+          ],
+          "note": "Jonathan Warner took over the eastern operation. The party from Seth Warner’s regiment was elsewhere."
+        },
+        "fre": {
+          "name": "Prisoners · Released Americans",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              8
+            ]
+          },
+          "note": "These men were released from several posts. Do not add all of them to the strength of a single detachment."
+        },
+        "pow": {
+          "name": "Powell · Mount Independence",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Watson Powell",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "53rd Foot",
+              "role": "Additional men among the western outposts",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Royal Navy sailors",
+              "role": "Detached to posts ashore",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Canadians and artificers",
+              "role": "Posts near Ticonderoga and Lake George",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "bru": {
+          "name": "Prinz Friedrich · Southeastern defenses",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6,
+              7
+            ]
+          }
+        },
+        "reg": {
+          "name": "53rd Foot · Eastern companies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "note": "The eastern three companies should not be confused with the four companies surprised on the road."
+        },
+        "for": {
+          "name": "Ticonderoga · Old fort",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "note": "Strength estimates of thirty and one hundred may describe different limits of the post."
+        },
+        "sug": {
+          "name": "Sugar Hill · Construction party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "lan": {
+          "name": "Landing · Lake George posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          }
+        },
+        "mil": {
+          "name": "Mills · Guards on the portage",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          }
+        },
+        "mar": {
+          "name": "Maria · Lake Champlain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Starke",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "note": "Starke’s letter documents command and limitations. The ship’s plotted role in the channel is illustrative."
+        },
+        "rel": {
+          "name": "Reinforcements · Brunswick troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "note": "Brunswick recruits are attested, but the timing and origin of the party arriving by water are less clear."
+        }
+      }
+    }
   },
   "scenes": [
     {

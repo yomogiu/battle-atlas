@@ -11,7 +11,7 @@
     "On 26 September British soldiers entered Philadelphia. The American ships below the city were still in touch with the river forts. Congress put the Continental vessels there under the orders of John Hazelwood of the Pennsylvania Navy.",
     "Hazelwood sent Charles Alexander upriver to challenge the British presence on the waterfront. The largest ship in that small detachment was Delaware, built in the very yards she would pass on her way into the city."
   ],
-  "review": "Use Charles Alexander, named in the orders and by Abbot. The frigate article gives command to John Barry and then reports Alexander’s surrender. Verify whether Fly, Andrew Doria or four galleys actually accompanied Montgomery. Do not add the observer’s entire Mud Island fleet. The first shot, cause of grounding, reports of mutiny, losses and landing place of the prisoners all need comparison with original returns.",
+  "review": "Hazelwood’s order names Alexander, Montgomery and Fly. Montresor saw two frigates and five galleys approaching, four galleys retiring. He did not identify the other frigate. Abbot names Andrea Doria. Distinguish the original orders, vessels actually seen off the city and later prize crew from Roebuck.",
   "accuracy": "The chart compresses the turn past Mud Island and divides the former river channels at Windmill Island. The boat and prisoner markers show transitions in custody. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,31 @@
       "Wikipedia · USS Fly (1776)",
       "https://en.wikipedia.org/wiki/USS_Fly_(1776)",
       "Service with the Pennsylvania Navy on the river. No specific position in the action is given."
+    ],
+    [
+      "George F. Nafziger · 777NXAB · Royal Navy ships in commission, 1777",
+      "https://web.archive.org/web/20170131173512id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/777NXAB.pdf",
+      "North America, Roebuck on p. 3. The Fly in the British list is not evidence for the Continental sloop."
+    ],
+    [
+      "George F. Nafziger · 777XAB · British Army organization, 1777 campaign",
+      "https://web.archive.org/web/20161224021142id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAB.pdf",
+      "Philadelphia expedition. Compare the grenadiers and 16th Light Dragoons with the occupation entry on September 26."
+    ],
+    [
+      "New-York Historical Society · The Montresor Journals",
+      "https://archive.org/details/montresorjourna01montgoog",
+      "September 26–28, pp. 458–460. The occupation force, five galleys approaching and four returning, Captain Moncrief, carpenters and the sailors from Roebuck."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "Naval Operations in 1777, account of Hazelwood’s fleet, Alexander, the grounding and the loss of the frigate."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "September 29 letter to Lewis Nicola, p. 283 and note 97 identifying Charles Alexander. The letter is not evidence for his location after capture."
     ]
   ],
   "view": [
@@ -427,14 +452,35 @@
             "name": "Troops entering Philadelphia · Cornwallis",
             "short": "Troops entering Philadelphia",
             "kind": "Occupation force",
-            "note": "General William Howe’s army had approached overland after Brandywine. The article places the surrender to troops under Lord Cornwallis. These markers show the occupation, without assigning a regiment to the wharf.",
+            "note": "Montresor names Cornwallis and records two British grenadier battalions, Hessian grenadiers, two dragoon squadrons and artillery. He places the 1st British Grenadiers at the shipyard.",
             "at": [
               -49,
               -31
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of Pennsylvania State House"
+            "location": "Northwest of Pennsylvania State House",
+            "commanders": [
+              "Charles Cornwallis"
+            ],
+            "roster": [
+              {
+                "name": "British grenadiers",
+                "role": "Two battalions with Cornwallis"
+              },
+              {
+                "name": "Hessian grenadiers",
+                "role": "Occupying force"
+              },
+              {
+                "name": "16th Light Dragoons",
+                "role": "Two squadrons"
+              },
+              {
+                "name": "Artillery and engineers",
+                "role": "With the troops entering Philadelphia"
+              }
+            ]
           },
           {
             "id": "wha",
@@ -459,7 +505,7 @@
             "name": "Boat from the city · Boarding party",
             "short": "Boat from the city",
             "kind": "Grenadiers and workmen",
-            "note": "The party included an engineer and carpenters as well as grenadiers. They brought the fire under control and took charge of the prisoners.",
+            "note": "Montresor names Captain Moncrief and the carpenters aboard. The frigate study adds grenadiers. The exact landing point of the prisoners is disputed.",
             "icon": "boat",
             "roster": [
               {
@@ -467,8 +513,8 @@
                 "role": "Took charge of the crew"
               },
               {
-                "name": "One engineer",
-                "role": "Sent by boat"
+                "name": "Captain Moncrief",
+                "role": "Engineer aboard, named by Montresor"
               },
               {
                 "name": "Carpenters",
@@ -481,12 +527,488 @@
             "name": "Delaware · British possession",
             "short": "Delaware",
             "kind": "Captured American frigate",
-            "note": "This is the same ship under new control. Commander James Watt was subsequently given Delaware in Andrew Snape Hamond’s squadron.",
-            "icon": "ship"
+            "note": "This is the same ship under new control. Montresor records men from Roebuck going to the prize the following day. James Watt received the command later.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "Sailors from Roebuck",
+                "role": "Sent to man the prize on September 28"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Hazelwood ordered Alexander upriver with Delaware, Montgomery and Fly. Montresor saw two frigates and five galleys, one galley going ashore and four withdrawing. He names neither the other frigate nor Fly. Abbot adds Andrea Doria. Count the flotilla at Mud Island separately. The Royal Navy list supplies context for the men later sent from Roebuck.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "American river forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hazelwood",
+              "rating": "documented",
+              "sources": [
+                4,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Charles Alexander",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British occupation",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Charles Cornwallis",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "del": {
+          "name": "Delaware · Charles Alexander",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Alexander",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Charles Alexander",
+              "role": "Captain named in the correspondence",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Joseph Greenway",
+              "role": "Third lieutenant, named in May and again at the escape",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The vessel article assigns command to both Alexander and Barry. The order, Allen and Abbot support Alexander. The Barry biography associates him with Effingham."
+        },
+        "mon": {
+          "name": "Montgomery · Pennsylvania Navy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4,
+              8
+            ]
+          }
+        },
+        "fly": {
+          "name": "Fly · Listed in the order",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "note": "The order proves the assignment. A sighting off the city is not established."
+        },
+        "haz": {
+          "name": "Hazelwood · Mud Island fleet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hazelwood",
+              "rating": "documented",
+              "sources": [
+                4,
+                9,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Two large brigs",
+              "role": "Reported near Mud Island on 26 September",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Two xebecs",
+              "role": "Same observer",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Eight smaller armed vessels",
+              "role": "Includes unidentified craft",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Thirteen galleys",
+              "role": "Four reportedly seen withdrawing, identities unknown",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Two floating batteries",
+              "role": "Mud Island force",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Seventeen fire vessels",
+              "role": "Mud Island force",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Andrew Doria",
+              "role": "Called Andrea Doria by Abbot, disputed presence at the city",
+              "rating": "limited",
+              "sources": [
+                1,
+                4,
+                8
+              ]
+            }
+          ],
+          "note": "The first six categories come from a September 26 inventory near Mud Island. They do not establish how many vessels followed Delaware."
+        },
+        "pri": {
+          "name": "Alexander and officers · Prisoners",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "arm": {
+          "name": "Troops entering Philadelphia · Cornwallis",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "British grenadiers",
+              "role": "Two battalions with Cornwallis",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Hessian grenadiers",
+              "role": "Occupying force",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "16th Light Dragoons",
+              "role": "Two squadrons",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Artillery and engineers",
+              "role": "With the troops entering Philadelphia",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "wha": {
+          "name": "Wharf party · British artillery",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          }
+        },
+        "sho": {
+          "name": "Other shore positions · Philadelphia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "note": "The journal records two completed positions and one marked out. The grouped marker does not imply three full detachments."
+        },
+        "boa": {
+          "name": "Boat from the city · Boarding party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Grenadiers",
+              "role": "Took charge of the crew",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Captain Moncrief",
+              "role": "Engineer aboard, named by Montresor",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Carpenters",
+              "role": "Assisted on the captured vessel",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "cap": {
+          "name": "Delaware · British possession",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Sailors from Roebuck",
+              "role": "Sent to man the prize on September 28",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "The prize remains the same hull. The September 28 entry identifies sailors sent from Roebuck after the surrender."
+        }
+      }
+    }
   },
   "scenes": [
     {

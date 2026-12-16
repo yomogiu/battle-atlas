@@ -10,7 +10,7 @@
   "overview": [
     "On April 25 William Tryon landed on the Connecticut coast. His expedition destroyed Continental stores at Danbury. Its march back to the ships put two very different groups of militia in its path."
   ],
-  "review": "The Wikipedia infobox labels two officers Arthur Silliman and John Erskine. Its narrative and the expedition accounts support Gold Selleck Silliman and Sir William Erskine. Marshall gives 300 and 500 for the split at Bethel, Lossing about 200 and 400 before reinforcements. Check the individual British company returns.",
+  "review": "A British officer reports 1,600 regulars and 500 provincials embarking. The Connecticut Journal gives more than 2,000 landing, then 200 with Wooster and about 400 with Arnold and Silliman. Marshall’s split is higher. Case identifies six regular regiments, Browne’s volunteers and twelve dragoons. The returns do not identify every company commander.",
   "accuracy": "The map links three days of marching to the coast. Agnew and Erskine held senior roles throughout, although their markers follow particular episodes. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -32,6 +32,21 @@
       "American Battlefield Trust · Ridgefield",
       "https://www.battlefields.org/learn/revolutionary-war/battles/ridgefield",
       "Dates the landing and embarkation and confirms the breakthrough at Ridgefield."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 8",
+      "https://archive.org/details/navaldocumentsof08unit",
+      "British officer’s account, April 21–28, pp. 455–456. Compare the Connecticut Journal of April 30, pp. 482–484, on the split, reinforcements and wounded."
+    ],
+    [
+      "James Royal Case · An Account of Tryon’s Raid on Danbury",
+      "https://archive.org/details/accountoftryonsr00case",
+      "Pages 9–14, orders and regimental identifications. Compare the inconsistent numbers in the printed orders with the discussion of the 4th and 15th and the twelve dragoons."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Alphabetical entries for Gold Selleck Silliman and Eleazer Oswald. Silliman was brigadier general of Connecticut militia and Oswald a lieutenant colonel from January 1777."
     ]
   ],
   "view": [
@@ -250,9 +265,23 @@
             "commanders": [
               "John Lamb"
             ],
-            "note": "Colonel John Lamb joined the forces pressing Tryon on his way back to the Sound. He was wounded during the pursuit.",
+            "note": "The Connecticut Journal names Oswald over the two partial companies and John Lamb among the wounded. The additional troops assembled on the 28th. The marker groups reinforcements, without placing all of them under Lamb.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Detachment from Lamb’s battalion",
+                "role": "Lt. Col. Eleazer Oswald, elements of two companies"
+              },
+              {
+                "name": "Fairfield company",
+                "role": "Part of the local company, April 28"
+              },
+              {
+                "name": "New Haven volunteers",
+                "role": "Three companies in the April 30 newspaper account"
+              }
+            ]
           }
         ]
       },
@@ -330,7 +359,7 @@
                 ]
               },
               {
-                "name": "Prince of Wales’s American Regiment",
+                "name": "Prince of Wales’s American Volunteers",
                 "role": "Montfort Browne, Loyalists",
                 "offset": [
                   2.1,
@@ -339,7 +368,7 @@
               },
               {
                 "name": "17th Light Dragoons",
-                "role": "Detachment",
+                "role": "Detachment, twelve in Case’s account",
                 "offset": [
                   6.3,
                   2
@@ -393,7 +422,436 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "A British officer names Tryon, Agnew, William Erskine and Montfort Browne and counts 1,600 regulars and 500 provincials embarking. The Connecticut Journal reports more than 2,000 at the landing and a 200 and 400 split before reinforcements. Marshall gives 300 and 500. The register confirms Silliman’s name. Case identifies the regiments, with inconsistent numbers in the transcribed orders.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Connecticut response",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "David Wooster",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Benedict Arnold",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Gold Selleck Silliman",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Danbury expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Tryon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 2000,
+            "rating": "limited",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          }
+        }
+      ],
+      "units": {
+        "woo": {
+          "name": "Wooster · Pursuit",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "David Wooster",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "arn": {
+          "name": "Arnold · Village line",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "sil": {
+          "name": "Silliman · County militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gold Selleck Silliman",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                5,
+                7
+              ]
+            }
+          ],
+          "note": "The article’s heading conflicts with its own account and the service register."
+        },
+        "lamb": {
+          "name": "Lamb · Reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Lamb",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Detachment from Lamb’s battalion",
+              "role": "Lt. Col. Eleazer Oswald, elements of two companies",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Fairfield company",
+              "role": "Part of the local company, April 28",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "New Haven volunteers",
+              "role": "Three companies in the April 30 newspaper account",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "The newspaper distinguishes Lamb, wounded, from Oswald, commanding the detachment."
+        },
+        "try": {
+          "name": "Tryon · Expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Tryon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "4th Foot",
+              "role": "Regulars, detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "15th Foot",
+              "role": "Regulars, detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "23rd Foot",
+              "role": "Regulars, detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "27th Foot",
+              "role": "Regulars, detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "44th Foot",
+              "role": "Regulars, detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "64th Foot",
+              "role": "Regulars, detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Prince of Wales’s American Volunteers",
+              "role": "Montfort Browne, Loyalists",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "17th Light Dragoons",
+              "role": "Detachment, twelve in Case’s account",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "agn": {
+          "name": "Agnew · Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Agnew",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "rear": {
+          "name": "Rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          }
+        },
+        "ers": {
+          "name": "Erskine · Embarkation",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Erskine",
+              "rating": "disputed",
+              "sources": [
+                1,
+                3,
+                5,
+                6
+              ]
+            }
+          ],
+          "note": "The British officer names Sir William. The John in the battle table is inconsistent with that report."
+        }
+      }
+    }
   },
   "scenes": [
     {

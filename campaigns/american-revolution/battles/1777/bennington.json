@@ -10,7 +10,7 @@
   "overview": [
     "Burgoyne sent Friedrich Baum east for supplies and horses. The depot he sought was at Bennington, Vermont. The battle took place across the state line in New York and came in two distinct waves."
   ],
-  "review": "Wikipedia gives 550–650 for Breymann while Drake gives 850. The Trust totals include later arrivals. The comparison uses those whole-day estimates. Verify company strengths, the date of the Loyalist additions and how many of Warner’s men arrived with the regiment.",
+  "review": "The Trust estimates 2,350 and 1,450 over the day. Gilmore lists 1,467 New Hampshire soldiers alone. Coburn estimates 1,800 before Safford arrived. Burgoyne describes about 500 initially with Baum and the park gives about 800. Breymann’s relief varies from 550–650 to 850. Langdon’s company, exact German detachments and the timing of local recruits need firmer returns.",
   "accuracy": "The comparison follows the Trust. The chart compresses the distance to the second engagement. A single symbol groups troops arriving together, including some from different services. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -42,6 +42,41 @@
       "American Battlefield Trust · Bennington",
       "https://www.battlefields.org/learn/revolutionary-war/battles/bennington",
       "Baum’s request for reinforcements, the response of Stark’s militia and Seth Warner’s regiment, and the Trust’s estimates of 2,350 Americans and 1,450 opponents for the action."
+    ],
+    [
+      "George F. Nafziger · 777XAA · Burgoyne's expedition from Canada, 1777",
+      "https://web.archive.org/web/20161223075734id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAA.pdf",
+      "Pages 1–2, advance corps, Brunswick reserve and Hanau company. These are parent formations for the expedition."
+    ],
+    [
+      "John Burgoyne · A State of the Expedition from Canada, 1780",
+      "https://archive.org/details/stateofexpeditio00burg",
+      "Appendix, account of the Bennington expedition. Compare the estimate of 500, Captain Fraser’s men, the Canadians, provincials and later march of Breyman."
+    ],
+    [
+      "Max von Eelking · Memoirs, Letters and Journals of Major General Riedesel, vol. 1",
+      "https://archive.org/details/memoirslettersjo01eelk",
+      "Pages 127–130 on the composition of Baum’s expedition, the extra hundred from Breymann’s corps and subsequent changes. Compare the description of the second action."
+    ],
+    [
+      "Isaac W. Hammond, ed. · New Hampshire Revolutionary Rolls, II",
+      "https://archive.org/details/rollsofsoldiersi02hamm",
+      "Bennington Troops, 1777, introduction and rolls starting at 4-1. The three colonels are Moses Nichols, Thomas Stickney and David Hobart."
+    ],
+    [
+      "George C. Gilmore · Roll of New Hampshire Soldiers at the Battle of Bennington",
+      "https://archive.org/details/rollofnewhampshi00gilmrich",
+      "Introduction and alphabetical roster. Gilmore explains exclusions and distinguishes New Hampshire names from recipients of shares."
+    ],
+    [
+      "Frank W. Coburn · The Centennial History of the Battle of Bennington",
+      "https://archive.org/details/centennialhistor00cobu",
+      "Baum’s instructions and contingent list, pp. 43–46 on Simonds and Stark’s detachments, then the separate march of Safford and Breyman’s leading troops."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Samuel Herrick, Samuel Safford, David Hobart and Thomas Stickney."
     ]
   ],
   "view": [
@@ -332,7 +367,17 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Walloomsac"
+            "location": "East of Walloomsac",
+            "roster": [
+              {
+                "name": "Herrick’s Rangers",
+                "role": "Vermont troops"
+              },
+              {
+                "name": "Nathaniel Brush’s militia",
+                "role": "Part of the Bennington militia joined Herrick"
+              }
+            ]
           },
           {
             "id": "hob",
@@ -340,8 +385,8 @@
             "short": "Hobart and Stickney",
             "kind": "New Hampshire militia",
             "commanders": [
-              "Hobart",
-              "Stickney"
+              "David Hobart",
+              "Thomas Stickney"
             ],
             "note": "The two colonels led parties toward the Loyalist works. Lossing’s printed names differ from the spellings in regimental lists.",
             "at": [
@@ -377,7 +422,16 @@
             "kind": "Additional Continental regiment",
             "note": "Lieutenant Colonel Samuel Safford brought forward men of Colonel Seth Warner’s Green Mountain Boys. Warner himself had been advising Stark.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Samuel Safford"
+            ],
+            "roster": [
+              {
+                "name": "Seth Warner",
+                "role": "Regimental colonel, with Stark before Safford brought up the regiment"
+              }
+            ]
           }
         ]
       },
@@ -449,7 +503,7 @@
               },
               {
                 "name": "Selected marksmen",
-                "role": "British detachment",
+                "role": "Captain Fraser’s British detachment",
                 "offset": [
                   4.2,
                   2
@@ -555,7 +609,586 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "Gilmore counts 1,467 New Hampshire men. Coburn puts about 1,800 with Stark before Safford arrived. Warner was already with Stark. The Trust’s totals cover both actions. Burgoyne’s roughly 500 initially with Baum and the park’s 800 are different stages. Nafziger supplies parent battalions, not the size of each detachment. Breymann’s strength varies from 550–650 to 850.",
+      "sources": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "Stark’s force and reinforcements",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Stark",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 2350,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          }
+        },
+        {
+          "name": "Burgoyne’s two detachments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Baum",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Heinrich von Breymann",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 1450,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          }
+        }
+      ],
+      "units": {
+        "stark": {
+          "name": "Stark · Main force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Stark",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                10,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "New Hampshire militia",
+              "role": "Companies retained with Stark",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Simonds’s regiment",
+              "role": "Massachusetts militia",
+              "rating": "documented",
+              "sources": [
+                5,
+                12
+              ]
+            },
+            {
+              "name": "Langdon’s light horse",
+              "role": "New Hampshire volunteers",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "Langdon’s financing is documented. The presence and size of his mounted company need separate proof."
+        },
+        "nich": {
+          "name": "Nichols · Detached column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Moses Nichols",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                12
+              ]
+            }
+          ],
+          "note": "Coburn describes 200 with Nichols. This is a detachment from the larger regiment in the rolls."
+        },
+        "herr": {
+          "name": "Herrick · Vermont party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Herrick",
+              "rating": "documented",
+              "sources": [
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Herrick’s Rangers",
+              "role": "Vermont troops",
+              "rating": "documented",
+              "sources": [
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Nathaniel Brush’s militia",
+              "role": "Part of the Bennington militia joined Herrick",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ],
+          "note": "Coburn’s 300 include men from Brush’s militia as well as the Rangers."
+        },
+        "hob": {
+          "name": "Hobart and Stickney",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              10,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              10,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "David Hobart",
+              "rating": "documented",
+              "sources": [
+                10,
+                13
+              ]
+            },
+            {
+              "name": "Thomas Stickney",
+              "rating": "documented",
+              "sources": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Hobart’s regiment",
+              "role": "David Hobart",
+              "rating": "documented",
+              "sources": [
+                10,
+                13
+              ]
+            },
+            {
+              "name": "Stickney’s regiment",
+              "role": "Thomas Stickney",
+              "rating": "documented",
+              "sources": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "note": "Coburn’s Hubbard differs from the New Hampshire roll. The latter supplies David Hobart and Thomas Stickney."
+        },
+        "war": {
+          "name": "Warner’s regiment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Safford",
+              "rating": "documented",
+              "sources": [
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Seth Warner",
+              "role": "Regimental colonel, with Stark before Safford brought up the regiment",
+              "rating": "documented",
+              "sources": [
+                10,
+                12
+              ]
+            }
+          ],
+          "note": "Safford brought the regiment forward. The colonel’s prior arrival does not establish the number with Safford."
+        },
+        "baum": {
+          "name": "Baum · Hill position",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Baum",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Prinz Ludwig dragoons",
+              "role": "Brunswick, dismounted",
+              "rating": "documented",
+              "sources": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Breymann grenadiers",
+              "role": "Detachment sent with Baum",
+              "rating": "documented",
+              "sources": [
+                5,
+                9,
+                12
+              ]
+            },
+            {
+              "name": "Barner light infantry",
+              "role": "Detachment sent with Baum",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Riedesel, Specht and Rhetz",
+              "role": "Infantry detachments",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Pausch’s company",
+              "role": "Hesse-Hanau detachment",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                12
+              ]
+            },
+            {
+              "name": "Selected marksmen",
+              "role": "Captain Fraser’s British detachment",
+              "rating": "documented",
+              "sources": [
+                7,
+                8,
+                12
+              ]
+            }
+          ],
+          "note": "The German account reports a hundred from Breymann’s corps. Neither that total nor the expedition list resolves how many came from each infantry regiment."
+        },
+        "pet": {
+          "name": "Peters · Loyalist works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Peters",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Queen’s Loyal Rangers",
+              "role": "John Peters",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                12
+              ]
+            },
+            {
+              "name": "Local Loyalists",
+              "role": "Recruits and guides",
+              "rating": "documented",
+              "sources": [
+                6,
+                8,
+                12
+              ]
+            },
+            {
+              "name": "Canadiens",
+              "role": "Irregular detachment",
+              "rating": "documented",
+              "sources": [
+                8,
+                9,
+                12
+              ]
+            }
+          ],
+          "note": "The Canadian contingent had its own officers. The sources do not establish how many local recruits joined before contact."
+        },
+        "all": {
+          "name": "Allied scouts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              12
+            ]
+          },
+          "note": "Burgoyne estimates 100 and the list in Coburn 150. No precise allocation by community is established."
+        },
+        "bre": {
+          "name": "Breymann · Relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Heinrich von Breymann",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Grenadier battalion",
+              "role": "Heinrich von Breymann",
+              "rating": "documented",
+              "sources": [
+                7,
+                9,
+                12
+              ]
+            },
+            {
+              "name": "Light infantry battalion",
+              "role": "Ferdinand von Barner",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Pausch’s company",
+              "role": "Additional Hesse-Hanau detachment",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "note": "Drake’s 850 exceeds the strength in the article. The company attribution is less secure than the presence of the two battalions."
+        }
+      }
+    }
   },
   "scenes": [
     {

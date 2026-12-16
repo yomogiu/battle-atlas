@@ -10,7 +10,7 @@
   "overview": [
     "Two years after its capture by Allen and Arnold, Ticonderoga faced an army advancing from Canada. A floating bridge linked the fort to Mount Independence on the Vermont shore. It would carry most of the garrison out."
   ],
-  "review": "The NPS gives about 9,400 for the army leaving Canada. The Trust and Wikipedia give 7,800 at the siege. The June council counted fewer than 2,500 American rank and file, compared with 3,000 defenders in July. Check individual regimental stations and the origin of the fire that revealed the retreat.",
+  "review": "The June 20 council reported fewer than 2,500 effective rank and file. The July estimate covers more men. The NPS figure of 9,400 leaving Canada covers a larger force than the 7,800 at the siege. Compare Hay’s list and the testimony on the retreat with the July 26 brigade return. The origin of the fire remains uncertain.",
   "accuracy": "The southern reach ends before Skenesborough. The bridge remains as a geographical reference after the barrier is broken. The infantry lists identify regiments represented in the campaign. Detached companies also served under Fraser and Francis. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -42,6 +42,36 @@
       "American Battlefield Trust · Fall of Ticonderoga",
       "https://www.battlefields.org/learn/revolutionary-war/battles/fort-ticonderoga-1777",
       "St. Clair’s decision to evacuate and the 3,000 to 7,800 force comparison."
+    ],
+    [
+      "George F. Nafziger · 777XAA · Burgoyne's expedition from Canada, 1777",
+      "https://web.archive.org/web/20161223075734id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAA.pdf",
+      "Page 1, advance corps, the two divisions and Breymann’s reserve. Compare the field dispositions of the dragoons on July 1."
+    ],
+    [
+      "George F. Nafziger · 777GAA · Continental troops in Northern Department, 26 July 1777",
+      "https://web.archive.org/web/20161223075504id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777GAA.pdf",
+      "July 26, under Schuyler. Read the warning below the brigades about reconstructing regiments from other months."
+    ],
+    [
+      "Proceedings of the general court martial of Arthur St. Clair, 1778",
+      "https://archive.org/details/proceedingsofgen00stcl",
+      "Council of June 20, Hay’s list on p. 19, St. Clair on Long’s convoy and Warner’s halt, testimony on the three New Hampshire regiments and the order of march."
+    ],
+    [
+      "John Burgoyne · A State of the Expedition from Canada, 1780",
+      "https://archive.org/details/stateofexpeditio00burg",
+      "Appendix, July 11 dispatch to Germain, entries for July 1–6 on Fraser, Phillips, Riedesel and the ships passing the barrier."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Thomas Marshall, Joseph Cilley, Ebenezer Francis, Nathan Hale and Alexander Scammell. Check regiment and date of commission."
+    ],
+    [
+      "Max von Eelking · Memoirs, Letters and Journals of Major General Riedesel, vol. 1",
+      "https://archive.org/details/memoirslettersjo01eelk",
+      "General disposition of the army, p. 106, then the march on July 1. Compare the temporary duties of the dragoons and the corps of Peters and Jessup."
     ]
   ],
   "view": [
@@ -268,15 +298,15 @@
             "columns": 2,
             "children": [
               {
-                "name": "Marshall’s Massachusetts",
-                "role": "Continental detachment",
+                "name": "Thomas Marshall",
+                "role": "10th Massachusetts",
                 "offset": [
                   -6.3,
                   0
                 ]
               },
               {
-                "name": "Hale’s New Hampshire",
+                "name": "Nathan Hale",
                 "role": "2nd New Hampshire",
                 "offset": [
                   -2.1,
@@ -284,7 +314,7 @@
                 ]
               },
               {
-                "name": "Cilley’s New Hampshire",
+                "name": "Joseph Cilley",
                 "role": "1st New Hampshire",
                 "offset": [
                   2.1,
@@ -292,7 +322,7 @@
                 ]
               },
               {
-                "name": "Scammell’s New Hampshire",
+                "name": "Alexander Scammell",
                 "role": "3rd New Hampshire",
                 "offset": [
                   6.3,
@@ -508,7 +538,7 @@
             "children": [
               {
                 "name": "Prinz Ludwig",
-                "role": "Brunswick dragoons",
+                "role": "Brunswick dragoons, temporarily detached",
                 "offset": [
                   -6.3,
                   -2
@@ -606,7 +636,553 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "Hay’s list and the court testimony identify the American regiments. Francis led about 450 in the original rear guard. Long commanded the convoy. Nafziger warns that the July 26 figures cover brigades only and borrows regiments from other months. His invasion list supports the two divisions but the dragoons changed duties. The starting army, siege force and effective rank and file describe three different counts.",
+      "sources": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Northern Department garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Arthur St. Clair",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          }
+        },
+        {
+          "name": "Army from Canada",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Burgoyne",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 7800,
+            "rating": "documented",
+            "sources": [
+              5,
+              6
+            ]
+          }
+        }
+      ],
+      "units": {
+        "st": {
+          "name": "St. Clair · Garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Arthur St. Clair",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Thomas Marshall",
+              "role": "10th Massachusetts",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Nathan Hale",
+              "role": "2nd New Hampshire",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Joseph Cilley",
+              "role": "1st New Hampshire",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Alexander Scammell",
+              "role": "3rd New Hampshire",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "fer": {
+          "name": "De Fermoy · East shore",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Matthias de Fermoy",
+              "rating": "documented",
+              "sources": [
+                5,
+                9
+              ]
+            }
+          ]
+        },
+        "fra": {
+          "name": "Francis · Rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ebenezer Francis",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "long": {
+          "name": "Long · Convoy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierse Long",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        "bur": {
+          "name": "Burgoyne · West shore",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Burgoyne",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "9th Foot",
+              "role": "British main body",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "20th Foot",
+              "role": "British main body",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "21st Foot",
+              "role": "British main body",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "47th Foot",
+              "role": "British main body",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "53rd Foot",
+              "role": "British main body",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "62nd Foot",
+              "role": "British main body",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "King’s Loyal Americans",
+              "role": "Loyalist corps",
+              "rating": "limited",
+              "sources": [
+                5,
+                12
+              ]
+            },
+            {
+              "name": "Queen’s Loyal Rangers",
+              "role": "Loyalist corps",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "note": "The main body includes regiments in two brigades under Phillips. The expedition list puts Peters in the advance corps. The map groups Loyalists with the army without establishing an individual station."
+        },
+        "fraser": {
+          "name": "Fraser · Advance corps",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Fraser",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "24th Foot",
+              "role": "British advance corps",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                12
+              ]
+            },
+            {
+              "name": "Light infantry",
+              "role": "Combined companies",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                12
+              ]
+            },
+            {
+              "name": "Grenadiers",
+              "role": "Combined companies",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                12
+              ]
+            }
+          ]
+        },
+        "rie": {
+          "name": "Riedesel · East shore",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Adolf Riedesel",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Prinz Ludwig",
+              "role": "Brunswick dragoons, temporarily detached",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                12
+              ]
+            },
+            {
+              "name": "Specht",
+              "role": "Brunswick infantry",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Rhetz",
+              "role": "Brunswick infantry",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Riedesel",
+              "role": "Brunswick infantry",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Prinz Friedrich",
+              "role": "Brunswick infantry",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Erbprinz",
+              "role": "Hesse-Hanau infantry",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "note": "Listed in reserve under Breymann, the dragoons also served at headquarters and then ahead of the army on July 1."
+        },
+        "phi": {
+          "name": "Phillips · Height party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Phillips",
+              "rating": "documented",
+              "sources": [
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        "fl": {
+          "name": "Lake squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Royal George",
+              "role": "Lake squadron",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Inflexible",
+              "role": "Lake squadron",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ],
+          "note": "Burgoyne names Royal George and Inflexible among the vessels in pursuit."
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "The Oneida Carry joined the waterways of Lake Ontario and the Mohawk Valley. Barry St. Leger had to pass the rebuilt Fort Stanwix, renamed Fort Schuyler, to move east toward Albany. Oneida messengers had already warned the garrison.",
     "Two relief efforts shaped the siege. Tryon County militia fought at Oriskany on August 6. Benedict Arnold’s separate column was still approaching when the siege broke up."
   ],
-  "review": "The NPS handbook gives 500 defenders. Stone reports 550 before the last convoy and about 200 more arriving. Wikipedia splits the Massachusetts arrivals differently. Check the daily garrison returns and the exact hour of Willett’s sortie.",
+  "review": "Stone’s 550 before the convoy and the Willett account’s 200 escorts reconcile with about 750 including officers and artificers. The park handbook’s 500 is lower. The 250 on the sortie already belong to the garrison. Neither a complete daily return nor the exact departure time is certain.",
   "accuracy": "The east edge stands for the much longer road to Fort Dayton. The allied marker follows the departing parties, then the survivors back at the siege. The Oriskany study follows Herkimer separately. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,31 @@
       "American Battlefield Trust · Siege of Fort Stanwix",
       "https://www.battlefields.org/learn/revolutionary-war/battles/fort-stanwix",
       "Gansevoort and the 3rd New York, the sortie of 250 men and Arnold’s relief march with about 700. The Trust’s summary gives 750 Americans at the siege."
+    ],
+    [
+      "William M. Willett · A Narrative of the Military Actions of Colonel Marinus Willett",
+      "https://archive.org/details/narrativeofmilit00inwill",
+      "The last convoy under Mellon of Weston’s regiment, the garrison total, the August 6 sortie and the journey to meet Learnard and Arnold. Compare the officer spellings with the register."
+    ],
+    [
+      "New York State Comptroller · New York in the Revolution as Colony and State, vol. 1",
+      "https://archive.org/details/newyorkinrevolut01newyuoft",
+      "The Line, Third Regiment. Gansevort and Bleeker are among the variant spellings. The roll covers more than this siege."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "James Wesson, James Mellen and Ezra Badlam, with dated assignments to the 9th Massachusetts and Badlam’s July promotion."
+    ],
+    [
+      "Sir John Johnson · Orderly Book during the Oriskany Campaign, annotated edition, 1882",
+      "https://archive.org/details/orderlybookofsir00john",
+      "Editorial list of St. Leger’s corps beside the November 4, 1776 order, the guard details for the 34th and the October 16, 1777 letter of Daniel Claus. Compare the introduction on Johnson."
+    ],
+    [
+      "Wikipedia · Battle of Oriskany",
+      "https://en.wikipedia.org/wiki/Battle_of_Oriskany",
+      "Reports of the Seneca leaders and other contingents at Oriskany. Positions in the camps are unresolved."
     ]
   ],
   "view": [
@@ -224,7 +249,7 @@
               },
               {
                 "name": "9th Massachusetts",
-                "role": "Detachments from James Wesson’s regiment",
+                "role": "James Wesson’s regiment, including Lt. Col. James Mellen’s detachment",
                 "offset": [
                   2.1,
                   0
@@ -241,7 +266,7 @@
             "commanders": [
               "Marinus Willett"
             ],
-            "note": "Lieutenant Colonel Marinus Willett was second in command. The NPS distinguishes the first 200 from an additional 50. All returned to the garrison.",
+            "note": "Lieutenant Colonel Marinus Willett led the sortie. His narrative gives 200 men and a guard of fifty more, all drawn from the garrison. Stone places Badlam at the rear. The park account associates him with the guard.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -271,7 +296,7 @@
               },
               {
                 "name": "Rear guard",
-                "role": "Major Badlam",
+                "role": "Ezra Badlam, also identified with the added guard",
                 "offset": [
                   6.3,
                   0
@@ -297,15 +322,15 @@
             "children": [
               {
                 "name": "Massachusetts detachment",
-                "role": "4th Massachusetts sent ahead",
+                "role": "Elements of Ebenezer Learned’s brigade",
                 "offset": [
                   -2.1,
                   0
                 ]
               },
               {
-                "name": "Following Continentals",
-                "role": "Reinforcements from the Hudson",
+                "name": "1st New York",
+                "role": "Reported on the march to join Learned",
                 "offset": [
                   2.1,
                   0
@@ -467,11 +492,512 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Oneida Carry"
+            "location": "East of Oneida Carry",
+            "commanders": [
+              "John Butler"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The Willett narrative counts about 750 after 200 arrived, including officers and artificers in the total. The New York list and service register resolve the parent regiments. Willett took 200 plus 50 from the same garrison. The later relief was separate. The expedition list and orders support several besieging corps but cannot locate every party on August 6.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Fort Schuyler and relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Peter Gansevoort",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Benedict Arnold",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Expedition from Oswego",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Barry St. Leger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gan": {
+          "name": "Gansevoort · Garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Peter Gansevoort",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd New York",
+              "role": "Gansevoort’s regiment",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "9th Massachusetts",
+              "role": "James Wesson’s regiment, including Lt. Col. James Mellen’s detachment",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                9
+              ]
+            }
+          ],
+          "note": "The service dates support reading Mellon and Weston in the narrative as Mellen and Wesson. The date and division of the 9th’s arrivals vary."
+        },
+        "wil": {
+          "name": "Willett · Sortie",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marinus Willett",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Advance party",
+              "role": "Captain Van Benschoten and Lieutenant Stockwell",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "New York and Massachusetts companies",
+              "role": "Captains Allen, Bleecker, Johnson and Swartwout",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            },
+            {
+              "name": "Added guard",
+              "role": "50 men in the NPS account",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            },
+            {
+              "name": "Rear guard",
+              "role": "Ezra Badlam, also identified with the added guard",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                9
+              ]
+            }
+          ],
+          "note": "Stone calls Badlam a major in the rear guard. Heitman dates his promotion and transfer to July 7. The NPS places him with the additional fifty."
+        },
+        "arn": {
+          "name": "Arnold · Second relief",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 700,
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "Massachusetts detachment",
+              "role": "Elements of Ebenezer Learned’s brigade",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "1st New York",
+              "role": "Reported on the march to join Learned",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "The narrative places the 1st New York on its way to Learned. The claim that the 4th Massachusetts went ahead rests on the siege article."
+        },
+        "st": {
+          "name": "St. Leger · Main camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Barry St. Leger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "8th Foot",
+              "role": "King’s Regiment, detachment",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                10
+              ]
+            },
+            {
+              "name": "34th Foot",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            },
+            {
+              "name": "Hesse-Hanau jägers",
+              "role": "Detached from the German contingent",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            },
+            {
+              "name": "Canadiens",
+              "role": "Labor and transport parties",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            }
+          ]
+        },
+        "bird": {
+          "name": "Bird · Advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Bird",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "roy": {
+          "name": "Johnson · Royal Yorkers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Johnson",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5,
+                10
+              ]
+            }
+          ],
+          "note": "Johnson’s papers and camp are documented. Accounts place him in different locations during the sortie."
+        },
+        "allies": {
+          "name": "Allied camps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Mohawk parties",
+              "role": "Thayendanegea, Joseph Brant",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "Seneca parties",
+              "role": "Including Sayenqueraghta and Cornplanter",
+              "rating": "limited",
+              "sources": [
+                5,
+                11
+              ]
+            },
+            {
+              "name": "Other allied parties",
+              "role": "Including Cayuga and Onondaga participants",
+              "rating": "limited",
+              "sources": [
+                11
+              ]
+            }
+          ],
+          "note": "The accounts support multiple contingents with distinct leadership. Identifications from the road action do not give precise camp locations."
+        },
+        "but": {
+          "name": "Butler · Rangers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Butler",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            }
+          ],
+          "note": "The later regimental name in the editorial list should not be read as a dated muster."
+        }
+      }
+    }
   },
   "scenes": [
     {
