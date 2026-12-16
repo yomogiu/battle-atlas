@@ -2501,6 +2501,30 @@ test('the fourth crossing extends to Heppignies, with two brigades astride the P
   assert.ok(unit(k, 'd').pos.at(-1)[0] > 0 && unit(k, 'f').pos.at(-1)[0] < -15);
 });
 
+test('Hatry’s renewed investment ends when the relief forces appear behind him', () => {
+  const b = studies.get('charleroi-second');
+  assert.equal(unit(b, 'a').pos[3], null);
+  assert.ok(unit(b, 'a').pos[4] && unit(b, 's').pos[4]);
+  assert.ok(unit(b, 'e').pos.at(-1) && unit(b, 'h').pos.at(-1)[0] < -40);
+  const field = studies.get('lambusart');
+  assert.ok(unit(field, 'kl').pos[5][0] < -35 && unit(field, 'lf').pos[5][1] < 0);
+  assert.ok(unit(field, 'kl').pos.at(-1)[1] > -20 && unit(field, 'lf').pos.at(-1)[1] > 15);
+});
+
+test('Lambusart separates the early eastern losses from the recovery at Pont-à-Migneloux', () => {
+  const e = studies.get('campinaire');
+  assert.ok(unit(e, 'ma').pos[2][1] > 24 && unit(e, 'lf').pos[2][1] < 20);
+  assert.deepEqual(unit(e, 'sk').pos[4], e.pack.places.Fleurus);
+  assert.ok(unit(e, 'lf').pos.at(-1)[1] > 60);
+  const mid = studies.get('heppignies');
+  assert.deepEqual(unit(mid, 'la').pos[3], mid.pack.places.Heppignies);
+  assert.deepEqual(unit(mid, 'ch').pos[4], mid.pack.places['Jumet heights']);
+  const west = studies.get('pont-migneloux');
+  const stream = west.pack.places['Tintia bridge'][1];
+  assert.ok(unit(west, 'mo').pos[1][1] < stream && unit(west, 'mo').pos[3][1] > stream);
+  assert.ok(unit(west, 'ad').pos[3][1] > stream && unit(west, 'mo').pos.at(-1)[1] < stream);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

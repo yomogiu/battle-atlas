@@ -548,6 +548,21 @@ The 12th Fédérés on the heights and 2nd Nord at Auvelais are absent from 794F
 - [The fourth crossing](battles/1794/sambre-june.json) follows [Jourdan’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n308/mode/2up) from the right wing westwards. Hatry turns from Châtelet to the town, Lefebvre comes up to Campinaire and Wangenies, Championnet and Morlot occupy the northern heights and Dubois takes the reserve to Ransart. The positions of Championnet’s advanced guard and his division are distinguished. The Heppignies ridge leads to Wangenies, written Wagnée by Dupuis.
 - [Kléber’s two bridges](battles/1794/kleber-marchienne.json) illustrates [his order issued at Beaudribu on 11 June](https://archive.org/details/lesoprationsmil00histgoog/page/n574/mode/2up). Jourdan describes the left wing coming by Aulne. The order directs the two brigades of Kléber’s former division behind Morlot. Duhesme has Marchienne, the Dampremy mill passage and Jumet. Fuzier has the pontoon opposite the Monceau wood and the ground towards Wilbeau-Roux. The heads and tails of the two mounted regiments are distinct. The precise landing of the pontoon is uncertain.
 
+### The second siege and the battle of Lambusart, 12–16 June 1794
+
+[Hatry’s second investment](battles/1794/charleroi-second.json) opens on 12 June. [His account of the night of 13–14 June](https://archive.org/details/lesoprationsmil00histgoog/page/n311/mode/2up) distinguishes the ten companies under Devaux from the men of the 1st Bas-Rhin. Boisgérard’s sappers and the 200 of the 44th come up later. On 16 June the besiegers must leave.
+
+[The battle of Lambusart](battles/1794/lambusart.json) interleaves the fighting east and west of the Piéton. Follow [the order from Marbais](https://archive.org/details/lesoprationsmil00histgoog/page/n314/mode/2up) to keep the columns straight. Its 39 battalions and 62 squadrons fall into four commands. Jomini counts the two parts of the first separately. Both numbers describe the same advance.
+
+| Order of 15 June | Direction | Result on 16 June |
+| --- | --- | --- |
+| I, Beaulieu and Werneck | Balâtre and the Fleurus road | [Campinaire](battles/1794/campinaire.json). Marceau loses the ground east of Lambusart. Lefebvre holds on until near noon. |
+| II, Latour | Chassart and Wangenies | [Heppignies](battles/1794/heppignies.json). Championnet leaves the woods for Ransart. |
+| III, Quasdanovich | Mellet and Thiméon | [Pont-à-Migneloux](battles/1794/pont-migneloux.json). Morlot loses the village and recovers it after Dubois comes up. |
+| IV, Wartensleben | From the west towards Courcelles | Kléber’s wing wins its own engagement and turns towards the centre. |
+
+[Lefebvre’s report in Soult](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n214/mode/2up) names a grenadier battalion, one battalion of the 13th Light, the 2nd of the 54th, the 19th company and two squadrons of the 1st Chasseurs. Treat the little groups as episodes in the fog. The report supplies neither coordinates nor a minute by minute sequence. [Compare the accounts from Campinaire and Heppignies](https://archive.org/details/lesoprationsmil00histgoog/page/n317/mode/2up). Each commander describes his own withdrawal in terms of what had already happened to the other.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
