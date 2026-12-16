@@ -738,6 +738,34 @@ test('Cap Brun is recovered, O’Hara crosses separately and Mouret turns back s
   for (const p of unit(m, 'f').pos) assert.deepEqual(p, m.pack.places.Malbousquet);
 });
 
+test('Mulgrave changes hands in December and the lower works have a separate evacuation', () => {
+  const first = studies.get('little-gibraltar');
+  const last = studies.get('mulgrave');
+  const shore = studies.get('balaguier');
+  assert(unit(first, 'g').pos.at(-1)[0] < 0);
+  assert(unit(last, 'h').pos.at(-1)[0] > 50);
+  assert(unit(last, 'm').pos[3] == null);
+  assert(distance(unit(last, 'n').pos.at(-1), last.pack.places['Fort Mulgrave']) < 7);
+  assert.deepEqual(unit(shore, 's').pos[0], shore.pack.places['Saint-Louis']);
+  assert.deepEqual(unit(shore, 'r').pos[2], shore.pack.places['Saint-Charles']);
+  assert.deepEqual(unit(shore, 'l').pos[5], shore.pack.places['Towards Toulon']);
+  assert.deepEqual(unit(shore, 'o').pos.at(-1), shore.pack.places['Between the towers']);
+});
+
+test('the December pass is lost hours before the two Faron works', () => {
+  const b = studies.get('faron-dec');
+  const at = (id, i, name) => assert.deepEqual(unit(b, id).pos[i], b.pack.places[name]);
+  at('c', 1, 'Pas de la Masque');
+  at('i', 3, 'Croix-Faron');
+  at('f', 3, 'Fort Faron');
+  at('s', 3, 'Saint-Antoine');
+  at('c', 5, 'Croix-Faron');
+  at('l', 5, 'Fort Faron');
+  at('g', 5, 'Saint-Antoine');
+  at('a', 5, 'Artigues');
+  at('l', 6, 'Artigues');
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
