@@ -1,6 +1,6 @@
 # Battle Atlas study format
 
-Version 2 stores a playable study in one UTF-8 JSON file of up to 512 KiB. Start with [River Crossing](../examples/starter.json). [Concord](../campaigns/american-revolution/battles/1775/concord.json) shows an ordinary field and [Valmy](../campaigns/french-revolution/battles/1792/valmy.json) uses a registered terrain preset.
+Version 2 stores a playable study in one UTF-8 JSON file of up to 512 KiB. Start with [River Crossing](../examples/starter.json). [Concord](../campaigns/american-revolution/battles/1775/concord.json) shows an ordinary field and [Valmy](../campaigns/french-revolutionary-wars/battles/1792/valmy.json) uses a registered terrain preset.
 
 Set `version` to `2`. Give each study a unique ID of up to 48 lowercase letters, digits and hyphens, starting with a letter. Unit IDs follow the same rule and must be unique across both sides of a study. Use plain text for labels and prose. Every study has two sides and 2–32 scenes.
 

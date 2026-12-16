@@ -14,8 +14,11 @@ campaigns/
   french-revolution/
     campaign.json
     battles/1789/bastille.json
-    battles/1792/valmy.json
     extensions/bastille/
+    tests/
+  french-revolutionary-wars/
+    campaign.json
+    battles/1792/valmy.json
     extensions/valmy/
     tests/
 src/
@@ -47,7 +50,7 @@ docs/
 * [Library](../src/library/catalog.js) applies trusted campaign extensions to built-in studies, sorts by date and chooses the opening study. The same functions run in the browser and Node. A [roster report](../src/library/order-of-battle.js) uses only normalized study data.
 * [Viewer](../src/viewer/player.js) owns playback state, input and rendering. It delegates labels, story panels, the order of battle, search, audio and map gestures to separate modules. The [Workshop](../src/workshop/editor.js) works on a draft and sends it through the same compiler before saving or previewing it. Both use shared [UI helpers](../src/ui).
 * [Node tooling](../scripts) reads and checks the repository, runs render verification and bundles the app. The browser never scans directories or loads modules named by an imported study.
-* [Tests](../tests) cover general behavior and integration. Campaign-specific expectations stay with the [American](../campaigns/american-revolution/tests) and [French](../campaigns/french-revolution/tests) studies.
+* [Tests](../tests) cover general behavior and integration. Campaign-specific expectations stay with the [American Revolution](../campaigns/american-revolution/tests), [French Revolution](../campaigns/french-revolution/tests) and [French Revolutionary Wars](../campaigns/french-revolutionary-wars/tests) studies.
 
 ## Loading and rendering
 
@@ -89,7 +92,7 @@ The optional `description` explains coverage. Use `sequence` to give an array of
 
 Place trusted code in `extensions/<study-id>/index.js`. Add that ID to the owning manifest’s `extensions` list and use `"terrain": {"preset": "<study-id>"}` in the corresponding study. Only declared presets are loaded. An imported JSON file cannot supply an executable path.
 
-The default export supplies `build()` to create the terrain and optionally `prepare(battle)` for built-in choreography or labels. Keep generated geometry, per-visit state and random generators local to the preset. The [Valmy module](../campaigns/french-revolution/extensions/valmy/index.js) builds relief around the mill. The [Bastille module](../campaigns/french-revolution/extensions/bastille/index.js) also supplies custom crowd movement, garrison heights and bridge timing. Its narrative, sources, forces and scene references are in [bastille.json](../campaigns/french-revolution/battles/1789/bastille.json).
+The default export supplies `build()` to create the terrain and optionally `prepare(battle)` for built-in choreography or labels. Keep generated geometry, per-visit state and random generators local to the preset. The [Valmy module](../campaigns/french-revolutionary-wars/extensions/valmy/index.js) builds relief around the mill. The [Bastille module](../campaigns/french-revolution/extensions/bastille/index.js) also supplies custom crowd movement, garrison heights and bridge timing. Its narrative, sources, forces and scene references are in [bastille.json](../campaigns/french-revolution/battles/1789/bastille.json).
 
 The built-in Bastille has custom choreography and is excluded from the Workshop template menu. A JSON copy using its terrain gets the ordinary formation sampler. Only the registered catalog entry receives the special behavior.
 

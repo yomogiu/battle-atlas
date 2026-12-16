@@ -14,7 +14,8 @@ export function createLibrary({
   loadReviews,
   chime,
 }) {
-  const libraryFilter = { query: '', theater: '', year: '', water: '', review: false };
+  const empty = { query: '', campaign: '', theater: '', year: '', water: '', review: false };
+  const libraryFilter = { ...empty };
   let revision = 0;
   function renderLibrary() {
     const menu = $('#battleMenu'),
@@ -39,18 +40,14 @@ export function createLibrary({
       '<div class="shelfFilter"><input type="search" id="filterBattles" aria-label="Search battles" value="' +
       attr(state.query) +
       '" placeholder="Battle, commander, regiment or ship">' +
-      '<div class="shelfSelect"><select id="libraryYear" aria-label="Start year"><option value="">All years</option>' +
+      '<div class="shelfSelect"><select id="libraryCampaign" aria-label="Campaign"><option value="">All campaigns</option>' +
       options(
-        rows.map(({ b }) => b.start?.slice(0, 4)),
-        'year'
-      ) +
-      '</select>' +
-      '<select id="libraryTheater" aria-label="Theater"><option value="">All theaters</option>' +
-      options(
-        rows.map(({ b }) => b.theater),
-        'theater'
+        rows.map(({ b }) => b.campaign),
+        'campaign'
       ) +
       '</select></div>' +
+      '<div class="shelfSelect"><select id="libraryYear" aria-label="Start year"></select>' +
+      '<select id="libraryTheater" aria-label="Theater"></select></div>' +
       '<div class="shelfToggles"><select id="libraryWater" aria-label="Naval studies">' +
       '<option value="">All studies</option><option value="sea">Naval charts</option><option value="ships">With ships</option>' +
       '<option value="vessels">Vessel totals</option></select><button id="reviewOnly" aria-pressed="' +
@@ -60,6 +57,16 @@ export function createLibrary({
       (atlas.some((b) => b.local)
         ? '<button id="backup" class="textBtn">Export saved studies</button>'
         : '');
+    // Campaigns can span different years and theaters. Keep a selection
+    // only while it is available in the chosen campaign.
+    function campaignOptions() {
+      const scope = rows.filter(({ b }) => !state.campaign || b.campaign === state.campaign);
+      $('#libraryYear').innerHTML =
+        '<option value="">All years</option>' + options(scope.map(({ b }) => b.start?.slice(0, 4)), 'year');
+      $('#libraryTheater').innerHTML =
+        '<option value="">All theaters</option>' + options(scope.map(({ b }) => b.theater), 'theater');
+    }
+    campaignOptions();
     if ($('#backup'))
       $('#backup').onclick = () =>
         download(
@@ -126,6 +133,7 @@ export function createLibrary({
       const ordered = words[0] ? [...rows.filter(inTitle), ...rows.filter((row) => !inTitle(row))] : rows;
       for (const row of ordered) {
         const { b, i } = row;
+        if (state.campaign && state.campaign !== b.campaign) continue;
         if (state.year && !b.start?.startsWith(state.year)) continue;
         if (state.theater && state.theater !== b.theater) continue;
         if (state.water === 'sea' && !b.sea) continue;
@@ -204,6 +212,11 @@ export function createLibrary({
       state.query = e.target.value;
       filter();
     };
+    $('#libraryCampaign').onchange = (e) => {
+      state.campaign = e.target.value;
+      campaignOptions();
+      filter();
+    };
     $('#libraryYear').onchange = (e) => {
       state.year = e.target.value;
       filter();
@@ -223,7 +236,7 @@ export function createLibrary({
       filter();
     };
     $('#clearLibrary').onclick = () => {
-      Object.assign(state, { query: '', theater: '', year: '', water: '', review: false });
+      Object.assign(state, empty);
       renderLibrary();
       $('#filterBattles').focus();
     };

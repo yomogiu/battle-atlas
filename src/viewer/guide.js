@@ -22,7 +22,7 @@ export function showGuide(battle, notes = false) {
     .join('');
   $('#guideText').innerHTML = [
     '<h3>Find a study</h3>',
-    '<p>Open <b>Battles</b> to look for a commander, regiment, ship or place. Choose a year or theater to narrow the list. Use <b>With ships</b> to include river crossings and landings, <b>Naval charts</b> for open water and island maps, or <b>Vessel totals</b> to compare fleets.</p>',
+    '<p>Open <b>Battles</b> to look for a commander, regiment, ship or place. Choose a campaign to see its years and theaters. Use <b>With ships</b> to include river crossings and landings, <b>Naval charts</b> for open water and island maps, or <b>Vessel totals</b> to compare fleets.</p>',
     '<p>Choose <b>For review</b> to see disputed details and sources together. Export saves the notes for the results on screen. Open <b>Battle overview</b> to find related studies in the campaign.</p>',
     '<h3>Play the battle</h3>',
     '<p>Press Play to follow the whole battle. Choose a time or scene number to watch one scene, or drag the gold marker to move through it. Replay scene repeats that chapter. The return button starts the battle again.</p>',
