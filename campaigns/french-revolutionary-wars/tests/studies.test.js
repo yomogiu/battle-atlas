@@ -1289,6 +1289,38 @@ test('Balegno takes command of the reinforced garrison before the fight and leav
   assert.equal(unit(b, 'ba').pos[5], null);
 });
 
+test('the April return to Authion uses the 1793 ridge and distinguishes the separate actions at Gan and Ventabren', () => {
+  const b = studies.get('authion-1794');
+  assert.deepEqual(b.pack.terrain, studies.get('authion').pack.terrain);
+  assert.equal(unit(b, 'bi').people, 600);
+  assert.deepEqual(unit(b, 'ca').pos[3], b.pack.places.Maune);
+  const g = studies.get('giandola');
+  assert.equal(unit(g, 'bu').people, 30);
+  assert.deepEqual(unit(g, 'bu').pos[2], g.pack.places.Colombier);
+  assert.deepEqual(unit(g, 'bu').pos[3], g.pack.places['Rallying posts']);
+});
+
+test('the evacuation and occupation of Saorge precede the arrival of Masséna', () => {
+  const b = studies.get('saorge-1794');
+  assert.equal(unit(b, 'ba').people + unit(b, 'cl').people, 1000);
+  assert.deepEqual(unit(b, 'le').pos[5], b.pack.places['Fort Saint-Georges']);
+  assert(!unit(b, 'st').pos[5] && !unit(b, 'ma').pos[6]);
+  assert.deepEqual(unit(b, 'ma').pos[7], b.pack.places.Saorge);
+  const c = studies.get('colla-bassa');
+  assert.deepEqual(unit(c, 'ja').pos[5], c.pack.places.Lagouna);
+  assert.equal(c.pack.orderOfBattle.verification.units.ga.roster[0].rating, 'disputed');
+});
+
+test('Pandini reaches Saint-Dalmas before the line breaks and a day before the column from Authion', () => {
+  const b = studies.get('la-brigue');
+  assert.deepEqual(unit(b, 'pa').pos[3], b.pack.places['Saint-Dalmas']);
+  assert.deepEqual(unit(b, 'ch').pos[3], b.pack.places.Arpèse);
+  assert.equal(unit(b, 'de').people, 800);
+  const a = studies.get('authion-retreat');
+  assert.equal(unit(a, 'sc').people, 40);
+  assert.deepEqual(unit(a, 'bo').pos[4], a.pack.places.Tende);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -1357,6 +1389,7 @@ const crossings = new Map([
   ['cadenet', ['Cadenet ferry']],
   ['malbousquet', ['Arènes ford']],
   ['mas-deu-ricardos', ['Western passage', 'Eastern passage', 'Réart', 'Road crossing']],
+  ['saorge-1794', ['Bendola crossing']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {

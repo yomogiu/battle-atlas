@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 193 studies contain 10,087 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 199 studies contain 10,330 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 a
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 42 | 6 | 23 | 13 |
+| [1794](oob/1794.md) | 48 | 6 | 29 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 193 | 36 | 119 | 38 |
+| **Total** | 199 | 36 | 125 | 38 |
 
 ## 1792
 
@@ -165,17 +165,23 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 a
 - [Recapture of Noirmoutier](oob/1794.md#noirmoutier) · 3 January 1794
 - [Battle of the Sans-Culottes camp](oob/1794.md#sans-culottes) · 5 February and 23 June 1794
 - [Masséna crosses into the Nervia valley](oob/1794.md#nervia) · 5–9 April 1794
+- [Bizanet returns to Authion](oob/1794.md#authion-1794) · 6–27 April 1794
 - [The capture of Oneglia](oob/1794.md#oneglia) · 6–11 April 1794
 - [Dagobert’s last expedition](oob/1794.md#montella) · 8–13 April 1794
 - [The post on the Tenarda ridge](oob/1794.md#tenarda) · 9–10 April 1794
+- [The Colombier above La Giandola](oob/1794.md#giandola) · 10–15 April 1794
 - [The outpost above Triora](oob/1794.md#pellegrino) · 14–27 April 1794
 - [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
 - [Ormea and Garessio](oob/1794.md#ormea) · 16–19 April 1794
 - [The withdrawal from Cime de Marta](oob/1794.md#marta) · 24–26 April 1794
 - [Brulé at Cima del Bosco](oob/1794.md#cima-del-bosco) · 27–28 April 1794
+- [The last hours at Colla Bassa](oob/1794.md#colla-bassa) · 27–28 April 1794
 - [The fall of the Fels redoubt](oob/1794.md#fels) · 27 April 1794
+- [La Brigue and the road to Tende](oob/1794.md#la-brigue) · 27–29 April 1794
 - [Augereau in the Aspres](oob/1794.md#oms) · 27–30 April 1794
 - [Saccarello and the Tanarello pass](oob/1794.md#saccarello) · 27 April 1794
+- [The evacuation of Saorge](oob/1794.md#saorge-1794) · 27–29 April 1794
+- [The night march from Authion](oob/1794.md#authion-retreat) · 28–29 April 1794
 - [Second Battle of Le Boulou](oob/1794.md#le-boulou) · 29 April – 1 May 1794
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794
