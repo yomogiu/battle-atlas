@@ -662,6 +662,25 @@ test('Dours stays across the Rhône and the Marseille battalion changes sides on
   assert.deepEqual(unit(b, 'c').pos.at(-1), b.pack.places.Marseille);
 });
 
+test('the Toulon plans keep seventeen ships and the 29 August division leaves four outside', () => {
+  const f = studies.get('toulon-fleet');
+  const ids = [...'abcdefghiklmnopqr'];
+  const outside = 'afil';
+  assert.equal(f.sides[0].vessels, ids.length);
+  assert.ok(unit(f, 'i').pos[0][0] < unit(f, 'a').pos[0][0]);
+  assert.ok(unit(f, 'i').pos[1][0] > unit(f, 'a').pos[1][0]);
+  assert.ok(unit(f, 'r').pos.every((p) => p[1] < -40));
+  assert.deepEqual(ids.filter((k) => unit(f, k).pos.at(-1)[1] > 0), [...outside]);
+  const a = studies.get('toulon-landing');
+  const ps = a.pack.places;
+  assert.deepEqual(unit(a, 'd').pos[1], unit(a, 'd').pos.at(-1));
+  assert.equal(unit(a, 'i').pos[1], null);
+  assert.ok(unit(a, 'i').pos[2][0] > ps['Ste-Marguerite'][0]);
+  assert.ok(unit(a, 'h').pos[4][0] < unit(a, 'l').pos[4][0]);
+  assert.deepEqual(unit(a, 'w').pos.at(-1), ps['Porte de France']);
+  assert.deepEqual(unit(a, 'e').pos.at(-1), ps['Porte d’Italie']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
