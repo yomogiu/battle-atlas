@@ -11,7 +11,7 @@
     "The fort at Cherry Valley enclosed a meetinghouse. The officers of its Massachusetts garrison lodged in nearby homes. When an expedition under Walter Butler reached the settlement, the officers, the troops in the fort and the families across the valley faced different fates.",
     "Earlier in the autumn American forces had destroyed the Haudenosaunee communities at Unadilla and Onaquaga. At Cherry Valley about thirty civilians were killed and dozens taken away. The garrison kept the fort. Its survival tells little about the fate of the surrounding community."
   ],
-  "review": "Check who led the main Seneca contingent. The article names either Cornplanter or Sayenqueraghta. It also gives several strengths inconsistent with McKendry’s journal. The Trust reports 13–16 soldiers killed, about thirty civilians killed and seventy people taken. Reports of individual interventions and responsibility vary.",
+  "review": "McKendry names fourteen regimental dead. Massachusetts pay records agree with him on November 11, despite Heitman giving the 10th for Alden. McKendry’s 442 Indigenous participants and 200 Loyalists differ from Cruikshank’s 321 and 200 Rangers plus some of the 8th. Overall Seneca command and counts of captives remain disputed.",
   "accuracy": "The village and sites outside the wall are illustrative. Markers trace the movement of groups. Individual actions and the locations of victims remain uncertain. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,36 @@
       "American Battlefield Trust · Cherry Valley",
       "https://www.battlefields.org/learn/revolutionary-war/battles/cherry-valley",
       "Checks the destruction of the village, survival of the fort, range for soldiers killed, civilian casualties and the later expedition."
+    ],
+    [
+      "George F. Nafziger · 778KAB · Continental forces, late November 1778",
+      "https://web.archive.org/web/20161223080033id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778KAB.pdf",
+      "Late November, Northern Department. The 7th Massachusetts at Cherry Valley retains Alden’s name."
+    ],
+    [
+      "George F. Nafziger · 778LAB · Continental forces, return for December 1778",
+      "https://web.archive.org/web/20161224021246id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778LAB.pdf",
+      "December, Northern Department. Same designation and station with changed strength."
+    ],
+    [
+      "William McKendry · Journal in Sullivan’s Expedition against the Indians of New York (1886)",
+      "https://archive.org/details/sullivansexped00mckerich",
+      "Journal for November 11–12, pp. 16–17. Attackers, regimental casualty list and prisoners. Compare the editor’s identification of the regiment."
+    ],
+    [
+      "Ernest Cruikshank · The Story of Butler’s Rangers and the Settlement of Niagara (1893)",
+      "https://archive.org/details/storyofbutlersra00crui",
+      "Pages 54–56, Butler’s march, reported garrison strength, a detachment of the 8th and Captain McDonnel’s party of fifty Rangers."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Ichabod Alden, William McKendry and William Stacey. The date in Alden’s entry disagrees with the other two contemporary records of his death."
+    ],
+    [
+      "Massachusetts Secretary of the Commonwealth · Massachusetts Soldiers and Sailors of the Revolutionary War, vol. I",
+      "https://archive.org/details/massachusettssol01mass",
+      "Ichabod Alden, Continental Army pay accounts through November 11 and the explicit date of death."
     ]
   ],
   "view": [
@@ -238,21 +268,35 @@
             "commanders": [
               "William Stacy"
             ],
-            "note": "Lieutenant Colonel William Stacy was captured and later held at Niagara. Contemporary sources also spell his name Stacey.",
+            "note": "Quartermaster McKendry places Lieutenant Colonel William Stacy among the prisoners. Heitman spells his name Stacey and records transfer to the 4th Massachusetts before his capture. The headquarters party describes where he served that day.",
             "at": [
               -10,
               15
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Wells home"
+            "location": "East of Wells home",
+            "roster": [
+              {
+                "name": "Aaron Holden",
+                "role": "Lieutenant listed among the prisoners"
+              },
+              {
+                "name": "Andrew Garret",
+                "role": "Ensign listed among the prisoners"
+              },
+              {
+                "name": "Surgeon’s mate and eleven soldiers",
+                "role": "Other regimental prisoners in McKendry’s list"
+              }
+            ]
           },
           {
             "id": "gar",
             "name": "7th Massachusetts · Fort Alden",
             "short": "7th Massachusetts",
             "kind": "Continental infantry",
-            "note": "The published account puts roughly three hundred soldiers in the garrison. Some were quartered outside it. Quartermaster William McKendry recorded the attack in his journal.",
+            "note": "The late November and December returns identify the 7th Massachusetts at Cherry Valley. Both keep Alden’s name after his death. McKendry’s editor calls it the 6th. The figure of 300 comes from reports about the garrison before the attack.",
             "at": [
               11,
               -9
@@ -305,7 +349,7 @@
             "commanders": [
               "Walter Butler"
             ],
-            "note": "Captain Walter Butler, son of John Butler, commanded the expedition. His attempts to control actions in the village are disputed.",
+            "note": "Cruikshank gives Butler 200 Rangers and identifies McDonnel with a selected party of fifty. The article gives 150 Rangers and names two companies. McKendry counts 200 Loyalists without a company breakdown.",
             "at": [
               -46,
               32
@@ -337,7 +381,7 @@
             "name": "King’s detachment · 8th Foot",
             "short": "King’s detachment",
             "kind": "British regulars",
-            "note": "A small detachment of the King’s Regiment appears in the modern compilation. Its exact station is unconfirmed.",
+            "note": "Cruikshank confirms a small detachment of the 8th Foot. He assigns the number fifty to selected Rangers. The figure of fifty for the 8th comes from the article and needs a separate return.",
             "people": 50,
             "estimate": true,
             "at": [
@@ -377,7 +421,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of Road out of the valley"
+            "location": "Northwest of Road out of the valley",
+            "commanders": [
+              "Little Beard"
+            ]
           },
           {
             "id": "cay",
@@ -391,11 +438,417 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Road out of the valley"
+            "location": "North of Road out of the valley",
+            "commanders": [
+              "Fish Carrier"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      "summary": "Both returns still name Alden at Cherry Valley after his death. The 7th agrees with Heitman, despite the introductory note to McKendry’s journal. McKendry lists fourteen regimental dead and distinguishes civilian captives from military prisoners. Cruikshank confirms a small party of the 8th but supplies no count for it. The chiefs’ individual roles remain less certain than the presence of Brant and Butler.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Alden’s Massachusetts garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ichabod Alden",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Walter Butler and allies",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Walter Butler",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Joseph Brant",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ald": {
+          "name": "Alden · Headquarters at the Wells home",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ichabod Alden",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        "sta": {
+          "name": "Stacy · Headquarters party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Stacy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Aaron Holden",
+              "role": "Lieutenant listed among the prisoners",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Andrew Garret",
+              "role": "Ensign listed among the prisoners",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Surgeon’s mate and eleven soldiers",
+              "role": "Other regimental prisoners in McKendry’s list",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "gar": {
+          "name": "7th Massachusetts · Fort Alden",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Garrison at the meetinghouse",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "Quarters guard",
+              "role": "Detached soldiers",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "William McKendry",
+              "role": "Regimental quartermaster",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "The reported 300 cannot be tested directly against the later returns. These give changed complements after losses and captures."
+        },
+        "but": {
+          "name": "Walter Butler · Two Ranger companies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Walter Butler",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "McDonell’s company",
+              "role": "Capt. John McDonell",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Caldwell’s company",
+              "role": "Capt. William Caldwell",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "kin": {
+          "name": "King’s detachment · 8th Foot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "people": {
+            "value": 50,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "bra": {
+          "name": "Brant · Mohawk volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Brant",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "sen": {
+          "name": "Little Beard · Seneca parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Little Beard",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The local identification does not settle whether Cornplanter or Sayenqueraghta led the larger contingent."
+        },
+        "cay": {
+          "name": "Fish Carrier · Cayuga party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Fish Carrier",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

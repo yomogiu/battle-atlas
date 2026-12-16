@@ -11,7 +11,7 @@
     "The prizes taken by privateers off New Jersey provided work for coastal pilots, boatmen and wagon drivers. Captured goods passed through Chestnut Neck, went up the Mullica in shallow boats and left by wagon for Philadelphia.",
     "Sir Henry Clinton sent a joint expedition from New York to interrupt that trade. Bad weather cost Captain Henry Collins several days. By the time his squadron reached Little Egg Harbor, people on the river knew he was coming."
   ],
-  "review": "The Journal gives about 200 of the 5th Foot and 100 New Jersey Volunteers. A Loyalist newspaper in the same article gives 300 total. The battle article raises the regulars to 300 and the total to 400. Verify the defender estimate of 50, the nine vessels, the number of prizes destroyed and who destroyed them. The article lists Pułaski as commander but places his arrival after the action. The ship entry says Colins died in 1777. Verify identity and command against the newspaper naming Collins of Zebra in 1778.",
+  "review": "The New York report and Kemble give about 300 for the expedition. A Pennsylvania paper estimated 400–500 landing. Neither confirms the split between regulars and Volunteers. The Tuesday landing in the October 9 paper supports October 6 over Beatson’s 8th. The defenders’ strength and losses among the prizes remain uncertain.",
   "accuracy": "The inlet, river and mainland are compressed. The Legion marker shows the approach to Tuckerton after the landing. The number of privateers at the port on 5 October is unknown. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,36 @@
       "John Marshall · The Life of George Washington, III",
       "https://www.gutenberg.org/ebooks/18593",
       "The passage on Egg Harbour following the account of Baylor’s regiment distinguishes the loss of the storehouses and shipping from the later surprise of Pułaski’s men. It supplies no count for the prizes."
+    ],
+    [
+      "George F. Nafziger · 778NXAA · The Royal Navy, 1778",
+      "https://web.archive.org/web/20170210122658id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAA.PDF",
+      "North America station, Nautilus. The annual list cannot reconstruct Collins’s nine vessels. The larger Vigilant elsewhere in the list is a different ship."
+    ],
+    [
+      "George F. Nafziger · 778JAC · British Army organization, October 1778",
+      "https://web.archive.org/web/20161222174714id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778JAC.pdf",
+      "October organization, the 5th Foot under Grant and New Jersey Volunteers in other commands. No breakdown of Ferguson’s temporary force."
+    ],
+    [
+      "New Jersey Archives · Newspaper extracts, second series, vol. II",
+      "https://archive.org/details/ser2newjerseyrev02newjuoft",
+      "Pages 472–473, Pennsylvania Evening Post of October 9. Pages 499–500, New-York Gazette and Weekly Mercury of October 26, expedition complement and destruction of prizes."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 365–368, Collins, Ferguson, named vessels and the movements of the river party. The date differs from the Pennsylvania report."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Appendix, note 88. Compare H. Collins with Zebra, J. Orde with Virginia, Nautilus and the armed ship Vigilant."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "October 19 and 22 journal entries. Initial news contradicted, about 300 under Ferguson and the loss of Zebra."
     ]
   ],
   "view": [
@@ -271,7 +301,7 @@
             "name": "Privateers · Outbound vessels",
             "short": "Privateers",
             "kind": "American private shipping",
-            "note": "The Journal estimates that up to thirty privateers used this port at various times. The outbound marker represents the vessels that left before the British reached Chestnut Neck.",
+            "note": "Beatson reports that three privateers escaped before the flotilla arrived. The Journal’s figure of up to thirty refers to the port’s wider use.",
             "at": [
               -25,
               -6
@@ -334,7 +364,10 @@
             "kind": "Continental legion",
             "note": "Casimir Pułaski and his Legion were on the road from Trenton. They reached the district after the action, establishing their main camp near Tuckerton by 8 October.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Casimir Pułaski"
+            ]
           }
         ]
       },
@@ -354,7 +387,7 @@
             "commanders": [
               "Henry Collins"
             ],
-            "note": "Captain Collins, also spelled Colins, had sailed on 30 September. His other named vessels appear separately. The larger vessels are held near the inlet on this chart.",
+            "note": "The New York newspaper names Collins of Zebra. Beatson lists H. Collins with Zebra and J. Orde with Virginia. The ship article says Henry Colins had died and Orde succeeded him. The contemporary command attribution is preferred.",
             "at": [
               57,
               33
@@ -393,16 +426,24 @@
             "name": "Galleys · River party",
             "short": "Galleys",
             "kind": "Two galleys and small craft",
-            "note": "Two galleys and four other small vessels appear in the Loyalist newspaper. Two boats grounded on the way to Chestnut Neck in the battle account. Their names are unknown.",
+            "note": "Beatson identifies two galleys, a brig, two grounded sloops and two tenders. The New York paper counts two galleys and four smaller vessels besides the warships. A tender need not have been counted separately.",
             "icon": "boat",
             "roster": [
               {
-                "name": "Two galleys",
-                "role": "In the Loyalist newspaper’s list"
+                "name": "Dependence and Cornwallis",
+                "role": "Galleys"
               },
               {
-                "name": "Four smaller armed vessels",
-                "role": "Also named as a group, individual names unverified"
+                "name": "Halifax",
+                "role": "Brig sent into the inlet"
+              },
+              {
+                "name": "Granby and Greenwich",
+                "role": "Sloops grounded near Mincock Island"
+              },
+              {
+                "name": "Tenders of Nautilus and Experiment",
+                "role": "With the river party"
               }
             ]
           },
@@ -414,7 +455,7 @@
             "commanders": [
               "Patrick Ferguson"
             ],
-            "note": "Captain Patrick Ferguson commanded the expedition’s land forces. The estimate of 200 regulars follows the Journal. The regimental detachment is only part of the 5th Foot.",
+            "note": "Ferguson commanded the land forces. Beatson identifies his own regiment as the 70th. The Journal assigns about 200 of the 5th Foot to his expedition. These are separate questions.",
             "people": 200,
             "estimate": true,
             "rows": 3,
@@ -433,7 +474,392 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The fleet and army returns give background only. The contemporary newspaper names Collins of Zebra and gives 300 troops for the expedition. Beatson’s fleet list supports Collins. The Pennsylvania estimate is higher. The accounts disagree on when the ships grounded, the number of prizes and who destroyed them. Pułaski’s Legion belongs to the relief movement.",
+      "sources": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Chestnut Neck and relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "British expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Collins",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Patrick Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "pri": {
+          "name": "Privateers · Outbound vessels",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          }
+        },
+        "prz": {
+          "name": "Prizes · Captured merchant ships",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Venus of London",
+              "role": "Named in a Loyalist paper among the vessels lost",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "def": {
+          "name": "Local defenders · Chestnut Neck",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              8,
+              9
+            ]
+          },
+          "note": "No roll establishes fifty or names the local commander."
+        },
+        "res": {
+          "name": "Residents · Storehouses and homes",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          }
+        },
+        "pul": {
+          "name": "Pułaski · Approaching relief",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Casimir Pułaski",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "zeb": {
+          "name": "Zebra · Henry Collins",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Collins",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "nau": {
+          "name": "Nautilus · Squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          }
+        },
+        "vig": {
+          "name": "Vigilant · Squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          }
+        },
+        "gal": {
+          "name": "Galleys · River party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Dependence and Cornwallis",
+              "role": "Galleys",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Halifax",
+              "role": "Brig sent into the inlet",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Granby and Greenwich",
+              "role": "Sloops grounded near Mincock Island",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Tenders of Nautilus and Experiment",
+              "role": "With the river party",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "reg": {
+          "name": "Ferguson · 5th Foot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 200,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              8
+            ]
+          },
+          "note": "The regiment appears in the October organization under Grant. It cannot furnish the strength of this earlier detachment."
+        },
+        "nj": {
+          "name": "New Jersey Volunteers · 3rd Battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -497,7 +923,7 @@
       "time": "6 Oct",
       "title": "The boats come upriver",
       "focus": "Mullica River",
-      "caption": "Galleys and boats carry the troops through the inlet. Two boats run aground according to the local battle article. Fog and shallow water delay the landing until late afternoon.",
+      "caption": "Galleys and boats carry the troops through the inlet. Granby and Greenwich run aground, according to Beatson. Shallow water delays the landing until late afternoon.",
       "why": "The flotilla left New York with several hundred soldiers. A contemporary Loyalist account puts the number at three hundred. The article gives an extra hundred regulars.",
       "watch": {
         "gal": "Brings the troops in",
@@ -552,7 +978,7 @@
       "title": "The settlement is lost",
       "focus": "Chestnut Neck",
       "caption": "Patrick Ferguson lands with British regulars and New Jersey Volunteers. The defenders withdraw. Houses and stores burn. Several of the prizes left at the settlement are destroyed.",
-      "why": "A Loyalist newspaper credited the expedition with the destruction of eleven ships. The Journal says Americans had sunk or burned the prizes themselves. The privateers had already escaped.",
+      "why": "The Pennsylvania report describes vessels already scuttled when burned. The New York paper credits the expedition with eleven destroyed. Beatson records ten, mostly prizes.",
       "watch": {
         "reg": "Enters the settlement",
         "nj": "Lands with the regulars",

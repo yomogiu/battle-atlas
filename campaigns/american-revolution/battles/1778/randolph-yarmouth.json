@@ -11,7 +11,7 @@
     "Nicholas Biddle, who had commanded Andrew Doria off Block Island, now sailed in Randolph with four vessels furnished by South Carolina. An expedition intended to reopen Charleston’s trade became a Caribbean cruise when the squadron found no British ships outside the harbor.",
     "A large stranger appeared east of Barbados. Two ships stayed behind while the others continued. Within a short time Biddle’s frigate had vanished. Four men survived on wreckage until Yarmouth found them five days later."
   ],
-  "review": "Paullin’s South Carolina chapter prints 1779 for the departure. Abbot puts the five vessels together in early 1778, consistent with the loss on 7 March. Check the departure day, the captured tender and General Moultrie’s involvement. Compare Abbot’s four days before rescue with the 12 March date. The cause of the explosion remains uncertain.",
+  "review": "Allen and Smith put the departure on February 12, 1778. Paullin prints 1779. Moultrie names Sullivan with General Moultrie. Earlier commissions differ. Vincent counted six sails with the prize and reported rescuing four men on March 12. The explosion’s cause remains uncertain.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -38,6 +38,26 @@
       "Willis J. Abbot · The Naval History of the United States, I",
       "https://www.gutenberg.org/ebooks/22305",
       "Nicholas Biddle chapter. The 1778 cruise of Randolph with General Moultrie, Polly, Notre Dame and Fair American, the four surviving men and the pursuit. His four-day rescue interval differs from the dates shown here."
+    ],
+    [
+      "George F. Nafziger · 778NXAA · The Royal Navy, 1778",
+      "https://web.archive.org/web/20170210122658id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAA.PDF",
+      "The 1778 Royal Navy list includes Yarmouth. Compare the dated report for command and employment."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "Pages 295–298, South Carolina squadron, Hall’s letter and Vincent’s March 17 report on six sails and rescue on March 12."
+    ],
+    [
+      "Charles R. Smith · Marines in the Revolution, U.S. Marine Corps History and Museums Division",
+      "https://archive.org/details/marinesinrevolut00wash",
+      "Pages 163–166, early commissions, Volunteer’s withdrawal, January assignments, February 12 departure, Ioor and Gray, Samuel Shaw and the separation of the ships."
+    ],
+    [
+      "William Moultrie · Memoirs of the American Revolution, vols. 1–2",
+      "https://archive.org/details/memoirsofamerica12moul",
+      "Volume I, pp. 193 and 198–199, five ships and captains. The initial estimate of survivors is lower than Vincent’s report."
     ]
   ],
   "view": [
@@ -111,7 +131,17 @@
               -6
             ],
             "icon": "ship",
-            "location": "North of East of Barbados"
+            "location": "North of East of Barbados",
+            "roster": [
+              {
+                "name": "Samuel Shaw",
+                "role": "Continental Marine officer"
+              },
+              {
+                "name": "Joseph Ioor and George Gray",
+                "role": "Captain and lieutenant of the 1st South Carolina detachment"
+              }
+            ]
           },
           {
             "id": "mou",
@@ -121,7 +151,7 @@
             "commanders": [
               "Sullivan"
             ],
-            "note": "This vessel remained with Randolph when most of the squadron went on, then escaped after the loss of the frigate.",
+            "note": "Moultrie and Paullin name Sullivan. Smith’s account of the earlier commissions places Sullivan with Volunteer and Johnston with General Moultrie. Volunteer was withdrawn. Allen reports that General Moultrie took part.",
             "at": [
               4,
               6
@@ -134,7 +164,7 @@
             "name": "State vessels · Remainder of the squadron",
             "short": "State vessels",
             "kind": "South Carolina service",
-            "note": "Paullin distinguishes Notre Dame from three privateers temporarily in public service. He lists the captains by surname.",
+            "note": "The three other consorts went clear. Vincent reported six sails in all, counting the prize schooner with the five ships in the expedition.",
             "at": [
               -27,
               14
@@ -150,7 +180,7 @@
                 ]
               },
               {
-                "name": "Polly · Anthony",
+                "name": "Polly · Hezekiah Anthony",
                 "role": "South Carolina service",
                 "offset": [
                   0,
@@ -158,7 +188,7 @@
                 ]
               },
               {
-                "name": "Fair American · Morgan",
+                "name": "Fair American · Charles Morgan",
                 "role": "South Carolina service",
                 "offset": [
                   8,
@@ -167,7 +197,13 @@
               }
             ],
             "location": "Southwest of East of Barbados",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Unidentified schooner",
+                "role": "Prize, sixth sail seen by Vincent"
+              }
+            ]
           }
         ]
       },
@@ -197,14 +233,294 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Moultrie lists five American vessels. Vincent saw six sails including a prize schooner. Allen and Smith place only Randolph and General Moultrie in the immediate encounter. Both date the departure February 12, 1778. Paullin prints 1779. Vincent’s March 17 report dates the rescue of four survivors to March 12.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Nicholas Biddle’s American squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholas Biddle",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 2,
+            "rating": "documented",
+            "sources": [
+              7,
+              8
+            ]
+          }
+        },
+        {
+          "name": "Nicholas Vincent’s ship",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholas Vincent",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                7,
+                8
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "documented",
+            "sources": [
+              7,
+              8
+            ]
+          }
+        }
+      ],
+      "units": {
+        "ran": {
+          "name": "Randolph · Nicholas Biddle",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholas Biddle",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Samuel Shaw",
+              "role": "Continental Marine officer",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Joseph Ioor and George Gray",
+              "role": "Captain and lieutenant of the 1st South Carolina detachment",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "mou": {
+          "name": "General Moultrie · Captain Sullivan",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sullivan",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ],
+          "note": "Sullivan follows Moultrie’s sailing list. Smith’s earlier privateer commissions assign him to Volunteer before the reorganization."
+        },
+        "sca": {
+          "name": "State vessels · Remainder of the squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Notre Dame · Hall",
+              "role": "South Carolina service",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Polly · Hezekiah Anthony",
+              "role": "South Carolina service",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Fair American · Charles Morgan",
+              "role": "South Carolina service",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Unidentified schooner",
+              "role": "Prize, sixth sail seen by Vincent",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "The three consorts and the schooner are excluded from the count in contact."
+        },
+        "yar": {
+          "name": "Yarmouth · Nicholas Vincent",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholas Vincent",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "About 5 pm",
       "title": "A sail to the east",
       "focus": "East of Barbados",
-      "caption": "The American squadron sights an unfamiliar ship. Biddle lets the other vessels go on while he remains with General Moultrie.",
+      "caption": "Biddle’s squadron sights an unfamiliar ship. General Moultrie stays with Randolph. The other three consorts and a small prize pass out of the encounter.",
       "why": "The expedition included five named ships, but only Randolph and General Moultrie stayed to meet the stranger.",
       "watch": {
         "ran": "Waits with Moultrie",

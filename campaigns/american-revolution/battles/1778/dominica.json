@@ -11,7 +11,7 @@
     "Dominica lay between two French islands. News of the widening war had reached Martinique, where François Claude Amour de Bouillé was preparing to cross the channel. On Dominica, Lieutenant Governor William Stuart had only a small regular garrison. His predecessor Thomas Shirley was in England.",
     "The names and counts in the surrender agreement tell us more about that garrison than the dramatic descriptions of the landing. They also help distinguish British army personnel from islanders who turned out on the day."
   ],
-  "review": "Article II of the capitulation lists 100 regulars. Atwood adds at most 100 militia in Roseau. The article’s French total of 2,000 differs from the 1,800 plus 1,000 it attributes to Bouillé and the approximately 4,500 implied by Atwood. Check the three landing totals and the names of the ships. Bouillé claimed no losses. Atwood reports a death at Loubière and the article gives casualties at Pointe Michel.",
+  "review": "Article II counts 100 regulars. Atwood describes at most 100 militia at Roseau. Chevalier names the four vessels and gives 2,200 embarked. Beatson gives over 2,000 and names two regiments. The three landing estimates total 2,500, while Atwood implies about 4,500. Losses and the division by landing remain uncertain.",
   "accuracy": "The west coast is enlarged and the northern part of Dominica is omitted. Reported landing parties share the same broad advance. The Pointe Michel marker later represents part of the new garrison. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Wikipedia · Invasion of Dominica (1778)",
       "https://en.wikipedia.org/wiki/Invasion_of_Dominica_(1778)",
       "Names the vessels, locates the first landing, estimates three further parties and distinguishes claims by Stuart and Bouillé about casualties."
+    ],
+    [
+      "George F. Nafziger · 778NXAB · The French Navy, 1778",
+      "https://web.archive.org/web/20170128111731id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAB.PDF",
+      "Annual list, Tourtourelle, Diligente and Etourdie. The station and the identification of Amphitrite depend on the expedition account."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "West Indies chapter, capture of Dominica. Four named vessels and the number and composition of those embarked on September 6."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 385–386, troops from Martinique, volunteers and sailors, three frigates, Roseau militia and the council."
     ]
   ],
   "view": [
@@ -191,7 +206,7 @@
             "name": "Frigates · From Martinique",
             "short": "Frigates",
             "kind": "French Navy",
-            "note": "The account names three frigates and a corvette. Atwood confirms three frigates and describes more than thirty smaller vessels. The arrival of Concorde with news from Europe was a separate voyage.",
+            "note": "Chevalier identifies all three frigates and the corvette. Atwood counts three frigates, another ship and more than thirty smaller vessels. Concorde’s arrival with news from Europe was separate.",
             "at": [
               -38,
               37
@@ -230,13 +245,31 @@
             "name": "Étourdie · Small craft",
             "short": "Étourdie",
             "kind": "Corvette and transports",
-            "note": "The marker includes the crossing by French regulars and volunteers. The accounts disagree by thousands on the combined force. The landing counts below are the article’s estimates.",
+            "note": "Chevalier reports 1,200 soldiers and 1,000 volunteers embarked on September 6. Beatson names two regiments and additional parties. These are expedition-wide identifications. No complete company list by landing place has been found.",
             "at": [
               -17,
               33
             ],
             "icon": "ship",
-            "location": "Southern channel"
+            "location": "Southern channel",
+            "roster": [
+              {
+                "name": "Viennois Regiment",
+                "role": "Detachment from Martinique"
+              },
+              {
+                "name": "Colonial regiment",
+                "role": "Detachment in the expedition"
+              },
+              {
+                "name": "Creole volunteers",
+                "role": "White volunteers and volunteers of colour"
+              },
+              {
+                "name": "Sailors",
+                "role": "Included in Beatson’s expedition force"
+              }
+            ]
           },
           {
             "id": "sou",
@@ -354,7 +387,7 @@
             "name": "Cachacrou · 48th Foot",
             "short": "Cachacrou",
             "kind": "Southern detachment",
-            "note": "A detachment defended Cachacrou, called Cashacrou by Atwood. The battle article identifies two soldiers of the 48th killed at the fall of this position.",
+            "note": "The surrender terms give an island total. The identification of two of the 48th at Cachacrou and the circumstances of their deaths depend on the invasion article.",
             "at": [
               15,
               29
@@ -419,7 +452,488 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Chevalier names three frigates and a corvette. Beatson distinguishes the Viennois and colonial detachments. Chevalier’s 2,200 embarked, the article’s three landings totalling 2,500 and Atwood’s much larger estimate remain separate. The signed British terms count six officers and 94 others. The 800 under Duchilleau are a later garrison.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marquis de Bouillé",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British garrison and islanders",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Stuart",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "fri": {
+          "name": "Frigates · From Martinique",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Tourterelle",
+              "role": "Frigate",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Diligente",
+              "role": "Frigate",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Amphitrite",
+              "role": "Frigate",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Étourdie · Small craft",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Viennois Regiment",
+              "role": "Detachment from Martinique",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Colonial regiment",
+              "role": "Detachment in the expedition",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Creole volunteers",
+              "role": "White volunteers and volunteers of colour",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Sailors",
+              "role": "Included in Beatson’s expedition force",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "sou": {
+          "name": "Cachacrou · First landing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "mic": {
+          "name": "Pointe Michel · Main landing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 1400,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Marquis de Duchilleau",
+              "role": "Commands the occupation force afterward",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "700 French regulars",
+              "role": "Post-surrender garrison",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "100 free men of colour",
+              "role": "Militia in the post-surrender garrison",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "bou": {
+          "name": "Bouillé · Loubière",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marquis de Bouillé",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 600,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "François Claude Amour de Bouillé",
+              "role": "Commanding the expedition",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Doublé",
+              "role": "French countersignature",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "nor": {
+          "name": "Northern landing · Above Roseau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 500,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "stu": {
+          "name": "Stuart · Government House",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "William Stuart",
+              "role": "Lieutenant governor, signatory",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Hawkes",
+              "role": "British countersignature",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Six officers",
+              "role": "Regulars in article II",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Ninety-four other ranks",
+              "role": "Includes noncommissioned officers, soldiers and artillerymen",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "sou48": {
+          "name": "Cachacrou · 48th Foot",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "note": "The two-company identification applies to the island. Hannay supplies no local breakdown."
+        },
+        "reg": {
+          "name": "48th Foot · Roseau positions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "note": "The marker collects the troops remaining around Roseau. Individual company stations are uncertain."
+        },
+        "art": {
+          "name": "Hill positions · Artillerymen",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "mil": {
+          "name": "Roseau militia · Town and suburbs",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "Atwood gives an upper bound for the town and suburbs."
+        },
+        "fam": {
+          "name": "Roseau households · Families",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -519,7 +1033,7 @@
       "title": "Three more landings",
       "focus": "Pointe Michel",
       "caption": "The main body lands near Pointe Michel. Bouillé comes ashore at Loubière. A third body lands north of Roseau. The frigates stand off the town as the island’s defenders head for their assigned posts.",
-      "why": "The article gives 1,400, 600 and 500 for these landings. Those figures already exceed its summary total. They are retained as separate estimates whose coverage still needs checking.",
+      "why": "The three estimates add to 2,500. Chevalier gives 2,200 embarked. The article gives 2,000 in its summary and 2,800 in the narrative. These estimates cannot be combined into a reliable total.",
       "watch": {
         "mic": "Largest reported party",
         "bou": "At Loubière",

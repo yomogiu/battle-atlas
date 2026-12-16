@@ -11,7 +11,7 @@
     "The news of war between Britain and France reached Calcutta on 7 July. The East India Company sent an army south from Madras. Its destination was the port from which the French governed their settlements in India.",
     "The French squadron held the anchorage after the first encounter. Follow the two fleets for another eleven days to see how little that first success meant to the people inside the town."
   ],
-  "review": "Hannay gives 16 October for the surrender and Mahan the 17th. The article distinguishes a flag of truce on the 16th and signatures on the 18th, with the siege ending on the 19th. Check these stages, the fate of Brisson and the identity of a reported sixth British ship. The listed British and Company forces total 10,500 against nearly 20,000 in the narrative. The larger figure may include followers. A unit return is needed.",
+  "review": "Nafziger leaves two French ships unnamed. Chevalier identifies both. Wilson’s army list covers the campaign and cannot reconcile 10,500 in two troop categories with wider estimates of 16,000 or nearly 20,000. Beatson, Wilson and Chevalier support capitulation on October 17. The flag of truce came a day earlier.",
   "accuracy": "The coastline represents mainland India. Land contingents indicate sectors and the sortie track stands for both parties. The Lawriston group leaves Brisson behind on departure. Later movements of Elizabeth and Pourvoyeuse are omitted. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -58,6 +58,41 @@
       "Wikipedia · Sir Edward Vernon, born 1723",
       "https://en.wikipedia.org/wiki/Edward_Vernon_(Royal_Navy_officer,_born_1723)",
       "Command in the East Indies and the date of his promotion."
+    ],
+    [
+      "George F. Nafziger · 778NHAB · Action in the East Indies, 10 August 1778",
+      "https://web.archive.org/web/20170210122639id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NHAB.PDF",
+      "August 10 encounter. Five ships each. Compare Ripon, Cormoorant, Brillante, Tranjollie, Prevoyance and the unnamed pair of Indiamen."
+    ],
+    [
+      "George F. Nafziger · 778NXAA · The Royal Navy, 1778",
+      "https://web.archive.org/web/20170210122658id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAA.PDF",
+      "East Indies station. The annual list gives Rippon, Cormorant, Coventry and Seahorse. The Company vessel requires the action list."
+    ],
+    [
+      "George F. Nafziger · 778NXAB · The French Navy, 1778",
+      "https://web.archive.org/web/20170128111731id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAB.PDF",
+      "French list, Brillant and Pourvoyeuse. The annual and action lists use different names for the frigate."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "Indian operations in 1778, immediately after the discussion of Ushant. Five named ships off Pondicherry, 16,000 with Munro, Bellecombe and the capitulation on October 17."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 407–410, the two squadrons, Sartine, the approaches, the naval party and de Villette’s mission on October 16."
+    ],
+    [
+      "W. J. Wilson · History of the Madras Army, vol. I",
+      "https://archive.org/details/in.ernet.dli.2015.91261",
+      "Chapter IX, p. 347 and note 1 on the force assembled and companies at Karikal. Compare the engineer entry for Stevens and the subsequent cavalry summary."
+    ],
+    [
+      "P. J. Begbie · History of the Services of the Madras Artillery",
+      "https://archive.org/details/madrasartillerybegbie",
+      "Chapter X, force ordered out June 29 and operations from August 8. Compare the opening of siege work and the Madras artillery."
     ]
   ],
   "view": [
@@ -314,7 +349,7 @@
             "commanders": [
               "Hector Munro"
             ],
-            "note": "Sir Hector Munro commanded the army, including the Company’s Indian troops. The number attached here represents the regulars in the siege summary, a fraction of the force approaching the city.",
+            "note": "Hector Munro commanded a mixed force. The article gives 1,500 regulars and 9,000 sepoys but nearly 20,000 in its narrative. Chevalier estimates 16,000. Wilson’s campaign list includes other parties without a complete count.",
             "people": 1500,
             "estimate": true,
             "at": [
@@ -323,14 +358,32 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of North road"
+            "location": "North of North road",
+            "roster": [
+              {
+                "name": "1st European Regiment",
+                "role": "Both battalions in the campaign force"
+              },
+              {
+                "name": "2nd European Regiment",
+                "role": "Both battalions in the campaign force"
+              },
+              {
+                "name": "Bengal recruits",
+                "role": "Party listed by Wilson"
+              },
+              {
+                "name": "Nawab’s troops",
+                "role": "Attached forces including cavalry, precise numbers unknown"
+              }
+            ]
           },
           {
             "id": "sep",
             "name": "Sepoys · Company army",
             "short": "Sepoys",
             "kind": "Indian infantry",
-            "note": "The article counts about six sepoys to each British regular on the besieging side. The individual battalions and their commanders still need a return.",
+            "note": "Wilson’s campaign list names eleven battalions and additional detached companies. It includes men serving elsewhere, including Karikal. The repeated 16th is left as printed. The 9,000 remains an estimate.",
             "people": 9000,
             "estimate": true,
             "at": [
@@ -339,17 +392,53 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of North road"
+            "location": "West of North road",
+            "roster": [
+              {
+                "name": "2nd, 8th, 9th and 10th",
+                "role": "Sepoy battalions in the assembled force"
+              },
+              {
+                "name": "12th and 13th",
+                "role": "Five companies of the 12th sent to Karikal"
+              },
+              {
+                "name": "16th through 19th and 21st",
+                "role": "Sepoy battalions in the assembled force"
+              },
+              {
+                "name": "Grenadier companies",
+                "role": "From the 1st, 3rd through 7th, 11th, 14th, 16th and 20th"
+              },
+              {
+                "name": "Circar contingent",
+                "role": "Sixteen grenadier companies from eight battalions"
+              }
+            ]
           },
           {
             "id": "eng",
             "name": "Engineers · Siege parties",
             "short": "Engineers",
             "kind": "Engineers and escort",
-            "note": "About three hundred men reportedly covered the first night of work. Later parties on the northwest and southern approaches are shown as groups. Personnel could come from the forces already on the map.",
+            "note": "The marker covers successive work parties. Beatson and Begbie place the main work in the first week of September. The early covering detail and the later naval landing are separate.",
             "rows": 2,
             "columns": 2,
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Major W. Stevens",
+                "role": "Chief engineer, killed at the siege"
+              },
+              {
+                "name": "Madras artillery",
+                "role": "Part of the force at the siege"
+              },
+              {
+                "name": "Naval party",
+                "role": "260 men landed later according to Beatson"
+              }
+            ]
           },
           {
             "id": "sou",
@@ -399,7 +488,10 @@
               16
             ],
             "icon": "ship",
-            "location": "Southeast of Off Pondicherry"
+            "location": "Southeast of Off Pondicherry",
+            "commanders": [
+              "Saint-Orens"
+            ]
           },
           {
             "id": "sa",
@@ -473,7 +565,13 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "Pondicherry"
+            "location": "Pondicherry",
+            "roster": [
+              {
+                "name": "De Villette",
+                "role": "Aide sent to Munro on October 16"
+              }
+            ]
           },
           {
             "id": "ind",
@@ -525,7 +623,768 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          10,
+          11,
+          12
+        ]
+      },
+      "summary": "The August 10 list gives five per side, leaving the two French Indiamen unnamed. Chevalier gives Lawriston and Brisson and identifies Pourvoyeuse where the compilation has Prevoyance. Wilson lists campaign battalions and detachments without settling the divergent army totals. Beatson puts the first offer on October 16 and signature on the 17th, consistent with Wilson and Chevalier.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "sides": [
+        {
+          "name": "Britain and East India Company",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hector Munro",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                13,
+                14,
+                15,
+                16
+              ]
+            },
+            {
+              "name": "Edward Vernon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                10,
+                13,
+                14
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 5,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              14
+            ]
+          }
+        },
+        {
+          "name": "French settlement",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guillaume de Bellecombe",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                13,
+                14,
+                16
+              ]
+            },
+            {
+              "name": "Tronjoli",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                10,
+                13,
+                14
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 5,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              14
+            ]
+          }
+        }
+      ],
+      "units": {
+        "rip": {
+          "name": "Rippon · Sir Edward Vernon",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Vernon",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            }
+          ]
+        },
+        "frig": {
+          "name": "Coventry · Royal Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              10,
+              11,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              10,
+              14
+            ]
+          },
+          "children": [
+            {
+              "name": "Coventry",
+              "role": "Royal Navy",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "Seahorse",
+              "role": "Royal Navy",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                10,
+                11,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Panton",
+              "role": "Seahorse from June 1777, check date of relief",
+              "rating": "limited",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "aux": {
+          "name": "Cormorant · Company ship alongside",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Cormorant",
+              "role": "Royal Navy",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Valentine",
+              "role": "East India Company",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                10
+              ]
+            }
+          ]
+        },
+        "mun": {
+          "name": "Munro · British regulars",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hector Munro",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                13,
+                14,
+                15,
+                16
+              ]
+            }
+          ],
+          "people": {
+            "value": 1500,
+            "rating": "limited",
+            "sources": [
+              3,
+              15
+            ]
+          },
+          "roster": [
+            {
+              "name": "1st European Regiment",
+              "role": "Both battalions in the campaign force",
+              "rating": "documented",
+              "sources": [
+                15,
+                16
+              ]
+            },
+            {
+              "name": "2nd European Regiment",
+              "role": "Both battalions in the campaign force",
+              "rating": "documented",
+              "sources": [
+                15,
+                16
+              ]
+            },
+            {
+              "name": "Bengal recruits",
+              "role": "Party listed by Wilson",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "Nawab’s troops",
+              "role": "Attached forces including cavalry, precise numbers unknown",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            }
+          ],
+          "note": "Wilson includes the Nawab’s forces without numbers. The two displayed categories cannot account for the entire camp."
+        },
+        "sep": {
+          "name": "Sepoys · Company army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              15
+            ]
+          },
+          "people": {
+            "value": 9000,
+            "rating": "limited",
+            "sources": [
+              3,
+              15
+            ]
+          },
+          "roster": [
+            {
+              "name": "2nd, 8th, 9th and 10th",
+              "role": "Sepoy battalions in the assembled force",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "12th and 13th",
+              "role": "Five companies of the 12th sent to Karikal",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "16th through 19th and 21st",
+              "role": "Sepoy battalions in the assembled force",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "Grenadier companies",
+              "role": "From the 1st, 3rd through 7th, 11th, 14th, 16th and 20th",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "Circar contingent",
+              "role": "Sixteen grenadier companies from eight battalions",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            }
+          ]
+        },
+        "eng": {
+          "name": "Engineers · Siege parties",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              14,
+              15,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              14,
+              15,
+              16
+            ]
+          },
+          "roster": [
+            {
+              "name": "Major W. Stevens",
+              "role": "Chief engineer, killed at the siege",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "Madras artillery",
+              "role": "Part of the force at the siege",
+              "rating": "documented",
+              "sources": [
+                16
+              ]
+            },
+            {
+              "name": "Naval party",
+              "role": "260 men landed later according to Beatson",
+              "rating": "documented",
+              "sources": [
+                14
+              ]
+            }
+          ]
+        },
+        "sou": {
+          "name": "South · Investment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              14
+            ]
+          },
+          "note": "The two approaches are documented. Successive duty parties cannot be assigned by battalion here."
+        },
+        "br": {
+          "name": "Brillant · Tronjoli",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Tronjoli",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                10,
+                13
+              ]
+            }
+          ]
+        },
+        "po": {
+          "name": "Pourvoyeuse · Saint-Orens",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Saint-Orens",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ],
+          "note": "The battle sheet differs from the French account and the annual list. Saint-Orens follows the two ship histories."
+        },
+        "sa": {
+          "name": "Sartine · Du Chayla",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              10,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              10,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Du Chayla",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "la": {
+          "name": "Lawriston · Brisson",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              7,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              13
+            ]
+          },
+          "children": [
+            {
+              "name": "Lawriston",
+              "role": "Former company ship",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "Brisson",
+              "role": "Requisitioned",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                13
+              ]
+            }
+          ]
+        },
+        "el": {
+          "name": "Elizabeth · New arrival",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "note": "A later arrival. The August 10 total excludes Elizabeth."
+        },
+        "bel": {
+          "name": "Bellecombe · French regulars",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guillaume de Bellecombe",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                13,
+                14,
+                16
+              ]
+            }
+          ],
+          "people": {
+            "value": 700,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "De Villette",
+              "role": "Aide sent to Munro on October 16",
+              "rating": "documented",
+              "sources": [
+                14
+              ]
+            }
+          ]
+        },
+        "ind": {
+          "name": "Pondicherry · Sepoys",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              15
+            ]
+          },
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "kar": {
+          "name": "Karikal · Reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "note": "Wilson records the British detachment that took Karikal. That does not confirm how many of the defenders had reached Pondicherry."
+        },
+        "inh": {
+          "name": "Residents · The town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -813,10 +1672,10 @@
       }
     },
     {
-      "time": "1–3 Sep",
+      "time": "Early Sep",
       "title": "No relief from Mauritius",
       "focus": "Northwest approach",
-      "caption": "The British begin work under cover of darkness. Parties approach from the northwest and south. On 2 September Bellecombe learns that Tronjoli has gone back to Île de France, now Mauritius.",
+      "caption": "Bellecombe learns on September 2 that Tronjoli has left. British work begins on the approaches from the northwest and south. Accounts differ on the first day.",
       "why": "The ships that remain near the city cannot lift the blockade. The siege is now a contest over time, with civilians inside the city sharing the cost.",
       "watch": {
         "eng": "Begins work",
@@ -961,7 +1820,7 @@
       "title": "A council and a flag of truce",
       "focus": "Pondicherry",
       "caption": "Heavy rain has delayed the siege. Two bastions are in ruins. Bellecombe calls a council on 15 October and sends a flag of truce the next day. The garrison receives permission to march out with its colours.",
-      "why": "Hannay dates the surrender to 16 October and Mahan to the 17th. The siege account puts the signing on the 18th. A truce, an agreement and the occupation of the town could each carry a different date.",
+      "why": "Beatson places de Villette’s approach on October 16 and signature on the 17th. Wilson and Chevalier agree on the 17th. The siege article gives the 18th for signature and the 19th for the end of the siege.",
       "watch": {
         "bel": "Seeks terms",
         "mun": "Accepts surrender",

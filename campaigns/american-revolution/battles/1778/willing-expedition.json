@@ -11,7 +11,7 @@
     "Before Spain entered the war, Congress sent a former Natchez merchant back to British West Florida with a naval commission. Captain James Willing was to keep the Mississippi open to American trade and obtain promises of neutrality from settlers.",
     "Willing started at Fort Pitt with a small group of Continental soldiers enlisted for river service. More people joined as the expedition moved downriver. Its followers plundered plantations and carried away enslaved people. The widening raids put American and Spanish cooperation in New Orleans under strain."
   ],
-  "review": "The January start is for sorting only. The Journal prints 10 January 1777 after a December 1777 arrival at Fort Pitt. The biography gives 11 January 1778 and 29 Virginians. The Journal gives 20 Virginians plus 14 from other regiments. Check the place of Rebecca’s capture, dates of the neutrality pledges, size of the British response and identities of those who returned upriver. The claim that Clark was following with 5,000 men is not an order of battle.",
+  "review": "The December 22 return names 29 volunteers. Smith gives a later company of 20 Virginians and 14 others, setting departure on January 10, 1778. He places Rebecca at Manchac. The Journal gives a different location and prints 1777 for the start. Estimates of informal followers are separate from the crew.",
   "accuracy": "The Ohio, Mississippi and Gulf approaches are compressed. The Natchez and Manchac districts occupy most of the view. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,21 @@
       "Wikipedia · James Willing",
       "https://en.wikipedia.org/wiki/James_Willing",
       "Supplies the alternative recruiting figure, departure date, Natchez signatories and sequence of the return to New Orleans."
+    ],
+    [
+      "Thwaites and Kellogg, eds. · Frontier Defense on the Upper Ohio, 1777–1778",
+      "https://archive.org/details/frontierdefenseo00thwa",
+      "Editorial note, pp. 191–192, and the signed December 22 volunteer return, pp. 302–303. Four groups of 15, 5, 6 and 3 precede Willing’s signature."
+    ],
+    [
+      "Charles R. Smith · Marines in the Revolution, U.S. Marine Corps History and Museums Division",
+      "https://archive.org/details/marinesinrevolut00wash",
+      "Pages 182–191, recruiting, the January 10 departure, the February 23 capture at Manchac, Pollock’s appointments, British reinforcements and the return party."
+    ],
+    [
+      "James A. James, ed. · George Rogers Clark Papers, 1771–1781",
+      "https://archive.org/details/georgerogersclar0008clar",
+      "Robert George to Daniel Brodhead, September 25, 1779, pp. 367–368, reporting orders to join Clark and dispersal of Willing’s former company."
     ]
   ],
   "view": [
@@ -232,7 +247,7 @@
             "commanders": [
               "James Willing"
             ],
-            "note": "Willing obtained the boat at Fort Pitt. General Edward Hand helped recruit Continental soldiers for service as marines. Robert George and Robert Elliott were Willing’s lieutenants.",
+            "note": "Willing and Edward Hand recruited at Fort Pitt. The December 22 list contains 29 names from four companies. Smith reports 20 men from the 13th Virginia and 14 from other regiments in the later company.",
             "at": [
               55,
               -35
@@ -246,11 +261,11 @@
               },
               {
                 "name": "Robert George",
-                "role": "Lieutenant"
+                "role": "First lieutenant"
               },
               {
                 "name": "Robert Elliott",
-                "role": "Lieutenant"
+                "role": "Second lieutenant"
               },
               {
                 "name": "13th Virginia Regiment",
@@ -259,6 +274,14 @@
               {
                 "name": "Other Continental regiments",
                 "role": "14 in the Journal account"
+              },
+              {
+                "name": "Thomas Love",
+                "role": "Captain in the December 22 volunteer return"
+              },
+              {
+                "name": "John Marney and Thomas Beard",
+                "role": "Sergeants in the volunteer return"
               }
             ]
           },
@@ -268,7 +291,13 @@
             "short": "Canoes",
             "kind": "Two boats",
             "note": "About ten more men and two canoes joined as the expedition approached the Mississippi. Their names and division between craft are uncertain.",
-            "icon": "boat"
+            "icon": "boat",
+            "roster": [
+              {
+                "name": "George Girty",
+                "role": "River volunteer, later a second lieutenant"
+              }
+            ]
           },
           {
             "id": "vol",
@@ -284,8 +313,26 @@
             "name": "Rebecca · Prize",
             "short": "Rebecca",
             "kind": "Captured British vessel",
-            "note": "This is the same vessel that appears under British colors earlier. Oliver Pollock purchased her for Congress. Paullin calls her Morris by the summer of 1779, when William Pickles commanded her.",
-            "icon": "ship"
+            "note": "The captured Rebecca reappears here under American control. Smith identifies the advance party and subsequent officers of Morris. The projected crew for the refitted vessel is excluded.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "Lieutenants McIntyre and Harrison",
+                "role": "Advance party of 18 Marines at Manchac"
+              },
+              {
+                "name": "William Pickles",
+                "role": "Command of the renamed Morris"
+              },
+              {
+                "name": "Robert Elliott",
+                "role": "Captain of Marines from April 1"
+              },
+              {
+                "name": "Daniel Longstreet",
+                "role": "First lieutenant of Marines"
+              }
+            ]
           },
           {
             "id": "pol",
@@ -307,8 +354,17 @@
             "name": "Return party · Toward Illinois",
             "short": "Return party",
             "kind": "Detached personnel",
-            "note": "In August Pollock arranged the departure of about 60 of Willing’s men for the Illinois country. The boat stands for the movement upriver. Their subsequent assignments require verification.",
-            "icon": "ship"
+            "note": "Pollock arranged for about 60 men to leave. George later reported that he followed orders to join Clark. His letter describes the detachment splitting up, and other soldiers remaining in hospital or serving on a vessel.",
+            "icon": "ship",
+            "commanders": [
+              "Robert George"
+            ],
+            "roster": [
+              {
+                "name": "Lieutenant Harrison",
+                "role": "Took the oath for the return party with George"
+              }
+            ]
           }
         ]
       },
@@ -334,25 +390,443 @@
             "name": "Natchez · British troops",
             "short": "Natchez",
             "kind": "Reinforcement",
-            "note": "British troops moved to Natchez in response to the raids. The marker shows the later British response. Residents negotiated neutrality before those troops arrived.",
+            "note": "Smith puts 200 at Natchez after the raids. This estimate applies to the later British response. The initial pledge of neutrality preceded the reinforcements.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "people": 200,
+            "estimate": true
           },
           {
             "id": "pat",
             "name": "Lower river · British pressure",
             "short": "Lower river",
             "kind": "Naval patrols",
-            "note": "The British pressed the Spanish authorities and moved to check traffic near New Orleans. Names and stations for the ships involved remain uncertain.",
-            "icon": "ship"
+            "note": "Smith separates Sylph on the river from troops sent to Manchac from Pensacola. Their position at any particular moment is uncertain.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "Sylph",
+                "role": "River patrol, 150 crew reported"
+              },
+              {
+                "name": "Manchac garrison",
+                "role": "40 regulars, 60 rangers and Carolina refugees"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The December 22 list names 29 volunteers. Smith gives 34 recruits and January 10, 1778 for the departure. The Journal draws on Smith but prints 1777. Smith locates the seizure of Rebecca at Manchac, unlike the Journal. George’s own report confirms the transfer to Clark and later dispersal. The later British reinforcements belong to a separate phase.",
+      "sources": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Continental expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Willing",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British West Florida · River posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          }
+        }
+      ],
+      "units": {
+        "rat": {
+          "name": "Rattletrap · James Willing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Willing",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "James Willing",
+              "role": "Captain, Continental Navy",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Robert George",
+              "role": "First lieutenant",
+              "rating": "documented",
+              "sources": [
+                4,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Robert Elliott",
+              "role": "Second lieutenant",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            },
+            {
+              "name": "13th Virginia Regiment",
+              "role": "20 men in the Journal account, 29 in the biography",
+              "rating": "disputed",
+              "sources": [
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Other Continental regiments",
+              "role": "14 in the Journal account",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            },
+            {
+              "name": "Thomas Love",
+              "role": "Captain in the December 22 volunteer return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "John Marney and Thomas Beard",
+              "role": "Sergeants in the volunteer return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "can": {
+          "name": "Canoes · River recruits",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "George Girty",
+              "role": "River volunteer, later a second lieutenant",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "vol": {
+          "name": "Followers · Shore parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "note": "Informal followers varied along the river. They cannot be added to the departure list."
+        },
+        "prz": {
+          "name": "Rebecca · Prize",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Lieutenants McIntyre and Harrison",
+              "role": "Advance party of 18 Marines at Manchac",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "William Pickles",
+              "role": "Command of the renamed Morris",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Robert Elliott",
+              "role": "Captain of Marines from April 1",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Daniel Longstreet",
+              "role": "First lieutenant of Marines",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "pol": {
+          "name": "Pollock · Congressional agent",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8
+            ]
+          },
+          "note": "Pollock acted for Congress in New Orleans. No command of field troops is implied."
+        },
+        "ret": {
+          "name": "Return party · Toward Illinois",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert George",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Harrison",
+              "role": "Took the oath for the return party with George",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "reb": {
+          "name": "Rebecca · British vessel",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "note": "The identity and loss of the vessel are better established than the exact site of capture."
+        },
+        "nat": {
+          "name": "Natchez · British troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          }
+        },
+        "pat": {
+          "name": "Lower river · British pressure",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Sylph",
+              "role": "River patrol, 150 crew reported",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Manchac garrison",
+              "role": "40 regulars, 60 rangers and Carolina refugees",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
-      "time": "January",
+      "time": "10 January",
       "title": "A naval officer at Fort Pitt",
       "focus": "Ohio River",
       "caption": "General Hand helps Willing gather men at Fort Pitt. They descend the Ohio in Rattletrap. Two canoes and more volunteers join near the Mississippi.",
@@ -466,7 +940,7 @@
       "time": "Downriver",
       "title": "The raids spread",
       "focus": "West Florida bank",
-      "caption": "Parties seize livestock and take enslaved people from plantations. Some settlers seek safety on the Spanish bank. Willing’s expedition captures Rebecca on the lower Mississippi.",
+      "caption": "Raiding parties take livestock and enslaved people from plantations. Some settlers seek safety on the Spanish bank. Smith places the capture of Rebecca at Manchac on February 23.",
       "why": "A promise of protection at Natchez has not prevented raids elsewhere. The exact point where the vessel changed hands is disputed. Her later sale at New Orleans is better documented.",
       "watch": {
         "vol": "Raids plantations",

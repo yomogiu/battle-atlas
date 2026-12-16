@@ -11,7 +11,7 @@
     "John Paul Jones took Ranger from Brest into the Irish Sea. After the raid on Whitehaven and an unsuccessful attempt to find the Earl of Selkirk in Scotland, he returned to the approaches to Belfast Lough.",
     "Drake came out from Carrickfergus with extra volunteers. The two ships met in the North Channel between Ireland and Scotland. The captured British ship became a test of authority between Jones and his own first lieutenant."
   ],
-  "review": "The published durations differ. Abbott gives 64 minutes, Wikipedia gives 65 and Paullin gives 74. Check Drake’s muster after the volunteers joined, the timing of the Whitehaven warning and when Dobbs came aboard. The two ocean tracks after capture are highly compressed. Green places the boat’s capture about noon and the action near six to five past seven. Compare his named casualties with aggregate returns. The diary does not clearly tie Nathaniel Wells’s later death to the duel.",
+  "review": "Jones reports 64 minutes, the diary suggests about 65, and Paullin prints 74. Green and Jones differ in spelling Dangle or Dougall and Wells or Wills. Jones connects the latter death to the action. Drake’s final muster, the timing of the warning and Walsh’s succession need independent confirmation.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Ezra Green · Diary aboard Ranger, 1777–78",
       "https://www.gutenberg.org/ebooks/36204",
       "Entries for 24–25 April, 4–9 May and 27 July. The boat party, times, named casualties, burial of Burdon, hospital admissions at Brest and the change of command."
+    ],
+    [
+      "George F. Nafziger · 777NXAB · Royal Navy ships in commission, 1777",
+      "https://web.archive.org/web/20170131173512id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/777NXAB.pdf",
+      "The preceding year’s home list includes Drake. Use only for service context. It gives no April 1778 crew return."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "Pages 348–351, Jones’s account naming Dougall and Wills, comparison of British crew figures and arrest of Lieutenant Simpson while commanding the prize."
+    ],
+    [
+      "Charles R. Smith · Marines in the Revolution, U.S. Marine Corps History and Museums Division",
+      "https://archive.org/details/marinesinrevolut00wash",
+      "Biographical entries for Samuel Wallingford and William Morris, including the temporary succession of Sergeant John Ricker."
     ]
   ],
   "view": [
@@ -142,7 +157,7 @@
               },
               {
                 "name": "John W. Dangle",
-                "role": "Killed, spelling as printed in Green’s diary"
+                "role": "Killed, printed as Dougall in Jones’s report"
               },
               {
                 "name": "Pierce Powers",
@@ -158,7 +173,11 @@
               },
               {
                 "name": "Nathaniel Wells",
-                "role": "Died of wounds on 4 May, connection to this action uncertain"
+                "role": "Died May 4, probably the Wills in Jones’s report"
+              },
+              {
+                "name": "John Ricker",
+                "role": "Sergeant, took temporary command of the Marines after Wallingford’s death"
               }
             ]
           },
@@ -193,7 +212,7 @@
               "John Walsh"
             ],
             "commandNote": "John Walsh took charge after George Burdon died.",
-            "note": "An estimated 100 aboard rose to about 160 with local volunteers. Lieutenant William Dobbs came from shore. With George Burdon dead and Dobbs wounded, master John Walsh took charge and signalled surrender.",
+            "note": "Green records Burdon’s death and Dobbs’s mortal wound. The battle article reports about 160 aboard after reinforcements and names Walsh as successor. Allen gives a range of 150 to 190.",
             "at": [
               -36,
               14
@@ -236,7 +255,355 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Green records a midshipman and five men taken about noon. Jones reports 64 minutes in action. Green’s times imply about 65, and Paullin gives 74. Jones names Dougall and Wills where the printed diary has Dangle and Wells. His letter links the later death to the action. Allen’s 150–190 aboard Drake is a range, not a muster.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Ranger on the Irish coast",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Paul Jones",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          }
+        },
+        {
+          "name": "Drake from Carrickfergus",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Burdon",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          }
+        }
+      ],
+      "units": {
+        "ran": {
+          "name": "Ranger · Captain John Paul Jones",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Paul Jones",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Thomas Simpson",
+              "role": "Lieutenant, commands the prize after surrender",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Dr. Ezra Green",
+              "role": "Surgeon and keeper of the shipboard diary",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Samuel Wallingford",
+              "role": "Lieutenant of Marines, killed",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "John W. Dangle",
+              "role": "Killed, printed as Dougall in Jones’s report",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Pierce Powers",
+              "role": "Wounded, sent to hospital at Brest on 9 May",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "James Falls",
+              "role": "Wounded, sent to hospital at Brest on 9 May",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Thomas Taylor",
+              "role": "Wounded, sent to hospital at Brest on 9 May",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Nathaniel Wells",
+              "role": "Died May 4, probably the Wills in Jones’s report",
+              "rating": "limited",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "John Ricker",
+              "role": "Sergeant, took temporary command of the Marines after Wallingford’s death",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "The names in the diary are retained. The two differing spellings probably refer to the same casualties. Ricker took over the Marines after the fight."
+        },
+        "prz": {
+          "name": "Drake as prize · Thomas Simpson",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Simpson",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "dra": {
+          "name": "Drake · Commander George Burdon",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Burdon",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            },
+            {
+              "name": "John Walsh",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Dobbs",
+              "role": "Volunteer lieutenant, mortally wounded",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            },
+            {
+              "name": "John Walsh",
+              "role": "Master, succeeded to command and signalled surrender",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "John Mott",
+              "role": "Prisoner from Drake sent to hospital on 13 May",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "Green names the two disabled officers. The succession and role of master John Walsh follow the later battle account."
+        },
+        "boa": {
+          "name": "Ship’s boat · Drake’s scouting party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "people": {
+            "value": 6,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "One midshipman",
+              "role": "Taken aboard Ranger",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Five men",
+              "role": "Taken with the midshipman according to Green",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

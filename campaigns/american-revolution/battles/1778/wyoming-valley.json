@@ -11,7 +11,7 @@
     "The name Wyoming here means a stretch of the Susquehanna in northeastern Pennsylvania where many settlers had come from Connecticut. Men from the valley were away serving in the Continental Army. Those still at home gathered at a chain of forts with their families.",
     "Two unrelated officers named Butler led opposing forces here. John Butler brought Loyalists south with Haudenosaunee and other allies. Zebulon Butler led the defenders out of Forty Fort. Joseph Brant had been at the planning meeting at Tioga but went back to New York."
   ],
-  "review": "Marshall places Brant at the battle. Stone disputes this with testimony from participants and the modern article separates the expeditions. Do not add Brant. Check the difference between 360 and 375 defenders, the identity of Hewitt’s company, the split between Seneca and Cayuga and the reported deaths in the pursuit.",
+  "review": "Miner lists six companies and estimates 230 enrolled men plus 70 volunteers. His 40 for Hewitt differs from Stone’s 60. Durkee and Ransom returned ahead of Spalding’s company. Testimony in Stone and Miner challenges Marshall’s inclusion of Brant. The numbers and composition of allied parties remain uncertain.",
   "accuracy": "The chart turns the upstream axis toward the top. The positions of the smaller allied parties and the scouting officers are illustrative. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Wikipedia · Battle of Wyoming",
       "https://en.wikipedia.org/wiki/Battle_of_Wyoming",
       "The Tioga council, June 27 departure, principal nations, company count, July capitulation and reported deaths. The infobox and narrative differ on the Patriot total."
+    ],
+    [
+      "Charles Miner · History of Wyoming, 1845",
+      "https://archive.org/details/historyofwyoming00mine",
+      "Pages 219–223, six companies, leaders, right and left assignments, Pittston and the estimate of 230 plus 70. Compare the later note discussing testimony on Brant."
+    ],
+    [
+      "Connecticut Adjutant General · Record of Service of Connecticut Men in the War of the Revolution",
+      "https://archive.org/details/recordofserviceo00conn",
+      "Page 263, introduction to the Wyoming independent companies and their consolidation under Spalding. Compare the annotated service entries for losses on July 3."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 12",
+      "https://archive.org/details/writingsofgeorge012wash",
+      "June correspondence with Congress on the detached Wyoming companies, including note 1 on Durkee, Ransom and their consolidation."
     ]
   ],
   "view": [
@@ -298,21 +313,39 @@
             "commanders": [
               "Zebulon Butler"
             ],
-            "note": "Lieutenant Colonel Zebulon Butler, home on leave, took overall command. His right faced the Rangers nearest the river.",
+            "note": "Lieutenant Colonel Zebulon Butler took overall command and led the right. Miner puts Bidlack at the river end. The Upper Wilkes-Barre and Kingston entries belong to the field force without a precise position here.",
             "at": [
               20,
               26
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Forty Fort"
+            "location": "Forty Fort",
+            "roster": [
+              {
+                "name": "John Garrett",
+                "role": "Major, with Butler on the right"
+              },
+              {
+                "name": "Lower Wilkes-Barre",
+                "role": "James Bidlack Jr., 38 men in Miner"
+              },
+              {
+                "name": "Upper Wilkes-Barre",
+                "role": "Rezin Geer, company in the field"
+              },
+              {
+                "name": "Kingston",
+                "role": "Aholiab Buck, with Lieutenant Elijah Shoemaker"
+              }
+            ]
           },
           {
             "id": "hew",
-            "name": "Hewitt · Continental company",
+            "name": "Hewitt · Valley recruits",
             "short": "Hewitt",
-            "kind": "Regulars and local recruits",
-            "note": "Stone calls the officer Hewett and gives about sixty regulars. Lossing puts the locally raised component lower. Some returning Continentals fought beside the militia.",
+            "kind": "New company",
+            "note": "Stone calls the captain Hewett and gives about sixty regulars. Miner identifies Dethic Hewitt and about forty new recruits. Their status differed from that of veterans who came home from the army.",
             "people": 60,
             "estimate": true,
             "at": [
@@ -321,7 +354,16 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Forty Fort"
+            "location": "Forty Fort",
+            "commanders": [
+              "Dethic Hewitt"
+            ],
+            "roster": [
+              {
+                "name": "Daniel Gore",
+                "role": "Lieutenant named by Miner"
+              }
+            ]
           },
           {
             "id": "den",
@@ -364,14 +406,24 @@
                 ]
               }
             ],
-            "location": "West of Forty Fort"
+            "location": "West of Forty Fort",
+            "roster": [
+              {
+                "name": "Plymouth",
+                "role": "Asaph Whittlesey, 44 men in Miner"
+              },
+              {
+                "name": "Hanover",
+                "role": "Lazarus Stewart in place of William McKarrican, about 40 in Miner"
+              }
+            ]
           },
           {
             "id": "sc",
             "name": "Durkee and Ransom · Reconnaissance",
             "short": "Durkee and Ransom",
             "kind": "Officers detached before deployment",
-            "note": "Lossing names four officers sent ahead to examine the ground. This party came from the main force and is already counted there.",
+            "note": "These officers returned ahead of their former companies. Lossing names four scouts. Miner later places Durkee on the right with Bidlack and Ransom on the left with Whittlesey.",
             "at": [
               12,
               36
@@ -412,7 +464,11 @@
                 ]
               }
             ],
-            "location": "South of Forty Fort"
+            "location": "South of Forty Fort",
+            "commanders": [
+              "Robert Durkee",
+              "Samuel Ransom"
+            ]
           },
           {
             "id": "pit",
@@ -422,14 +478,20 @@
             "commanders": [
               "Jeremiah Blanchard"
             ],
-            "note": "Captain Jeremiah Blanchard and Lieutenant Timothy Keyes held a separate post across the river. The company did not march with Zebulon Butler.",
+            "note": "Jeremiah Blanchard remained across the river. Miner estimates thirty or forty at the fort. This post is excluded from the six companies in the field.",
             "at": [
               48,
               -27
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Fort Pittston"
+            "location": "Fort Pittston",
+            "roster": [
+              {
+                "name": "Timothy Keyes",
+                "role": "Lieutenant at Pittston in the battle account"
+              }
+            ]
           }
         ]
       },
@@ -448,7 +510,7 @@
             "commanders": [
               "John Butler"
             ],
-            "note": "Major John Butler’s provincial contingent took the river side of the line. His report distinguishes his men from the larger body of allied warriors.",
+            "note": "John Butler led the expedition. The battle article gives 110 Rangers, a figure for the provincial contingent alone. The older histories differ on its composition.",
             "people": 110,
             "estimate": true,
             "at": [
@@ -547,7 +609,545 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Miner identifies six companies and counts about 230 enrolled men and 70 other volunteers, below the totals in later accounts. Connecticut confirms that Durkee and Ransom returned without the companies then consolidated under Spalding. Testimony collected by Stone and Miner weighs against Marshall’s inclusion of Brant. The breakdown by nation is less secure.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Zebulon Butler and the valley companies",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Zebulon Butler",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "John Butler’s expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Butler",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "zeb": {
+          "name": "Zebulon Butler · River flank",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Zebulon Butler",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Garrett",
+              "role": "Major, with Butler on the right",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Lower Wilkes-Barre",
+              "role": "James Bidlack Jr., 38 men in Miner",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Upper Wilkes-Barre",
+              "role": "Rezin Geer, company in the field",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Kingston",
+              "role": "Aholiab Buck, with Lieutenant Elijah Shoemaker",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "hew": {
+          "name": "Hewitt · Valley recruits",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dethic Hewitt",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 60,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "Daniel Gore",
+              "role": "Lieutenant named by Miner",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "den": {
+          "name": "Denison · Inland flank",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathan Denison",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Nathan Denison",
+              "role": "Colonel",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "George Dorrance",
+              "role": "Lieutenant colonel",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Lazarus Stewart",
+              "role": "Militia officer",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Plymouth",
+              "role": "Asaph Whittlesey, 44 men in Miner",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Hanover",
+              "role": "Lazarus Stewart in place of William McKarrican, about 40 in Miner",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "sc": {
+          "name": "Durkee and Ransom · Reconnaissance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Durkee",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Samuel Ransom",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Captain Durkee",
+              "role": "Officers detached before deployment",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Captain Ransom",
+              "role": "Officers detached before deployment",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Lieutenant Ross",
+              "role": "Officers detached before deployment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Lieutenant Wells",
+              "role": "Officers detached before deployment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The reconnaissance follows Lossing. The state record establishes the captains’ return and deaths."
+        },
+        "pit": {
+          "name": "Blanchard · Fort Pittston",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jeremiah Blanchard",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Timothy Keyes",
+              "role": "Lieutenant at Pittston in the battle account",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "joh": {
+          "name": "John Butler · Butler’s Rangers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Butler",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 110,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "sen": {
+          "name": "Sayenqueraghta and Cornplanter · Seneca",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "children": [
+            {
+              "name": "Sayenqueraghta",
+              "role": "Seneca leader",
+              "rating": "limited",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Cornplanter",
+              "role": "Seneca leader",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "Presence of the Seneca is more secure than the command of individual parties. The wider coalition was not a single national contingent."
+        },
+        "cay": {
+          "name": "Fish Carrier · Cayuga",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "note": "The leader and route follow a modern reconstruction."
+        },
+        "all": {
+          "name": "Other allied parties · Reported contingents",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "children": [
+            {
+              "name": "Lenape party",
+              "role": "Allied warriors",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Onondaga party",
+              "role": "Allied warriors",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Tuscarora party",
+              "role": "Allied warriors",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

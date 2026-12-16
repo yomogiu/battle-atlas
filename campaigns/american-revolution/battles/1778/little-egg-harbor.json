@@ -11,7 +11,7 @@
     "The British squadron had left Chestnut Neck but contrary winds kept it inside Little Egg Harbor. Across the bay, Casimir Pułaski had quartered his Legion at two farms. The men at Ridgeway Farm formed a small infantry outpost. The main camp lay about a mile away.",
     "A junior officer named Gustav Juliat deserted to the British ships on 13 October. Two nights later Patrick Ferguson crossed the bay. The heavy loss of life at the outpost gave the encounter its other name, the Little Egg Harbor massacre."
   ],
-  "review": "Ferguson’s detachment is estimated at 150 in the Journal, 250 in the battle article and 400 by Pułaski. Check its regimental split, the allegations about quarter, the death toll, the hour and the timing of the cavalry’s arrival. Compare Bose, Bosen and Botzen, and Juliat, Juliet and Julien. The Zebra article dates the ship’s loss to the 22nd, after the 19 October departure in the Journal.",
+  "review": "Pułaski names both dead officers and puts total losses at 25–30 dead, wounded or absent. The October 26 Gazette claims 60 killed and puts the landing party at 250. The accounts also differ on the hour, the deserter, the cavalry’s arrival and the loss of Zebra. Claims about orders to refuse quarter remain unconfirmed.",
   "accuracy": "The farms and former crossing are approximate. The island and much longer voyage across the bay are compressed. The cavalry troops share one movement. The ship sequence follows the Journal. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,41 @@
       "Wikipedia · Pulaski’s Legion",
       "https://en.wikipedia.org/wiki/Pulaski%27s_Legion",
       "The Legion’s raising as a mixed unit and later service at Savannah and Charleston."
+    ],
+    [
+      "George F. Nafziger · 778NXAA · The Royal Navy, 1778",
+      "https://web.archive.org/web/20170210122658id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAA.PDF",
+      "North America station, Nautilus. The station list cannot establish the transfer after Zebra stranded."
+    ],
+    [
+      "George F. Nafziger · 778JAC · British Army organization, October 1778",
+      "https://web.archive.org/web/20161222174714id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778JAC.pdf",
+      "October organization. The 5th Foot is with Grant in this listing. No separate Egg Harbor return or count of the two detachments."
+    ],
+    [
+      "New Jersey Archives · Newspaper extracts, second series, vol. II",
+      "https://archive.org/details/ser2newjerseyrev02newjuoft",
+      "Pages 486–488, Pułaski’s letter to Congress of October 16. Pages 499–500, New-York Gazette and Weekly Mercury, October 26. Compare strength and losses."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 366–369. Squadron, intelligence, Legion organization, 250 embarked and five prisoners. Treat the account of orders about quarter with caution."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Appendix, note 88, Collins and Zebra in the North America fleet, also Nautilus and Vigilant."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "October 22 entry on news of the engagement and the loss of Zebra."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "De Boze and Julius de Montfort entries, Legion appointments and date of De Boze’s death."
     ]
   ],
   "view": [
@@ -316,7 +351,7 @@
             "name": "Infantry · Main camp",
             "short": "Infantry",
             "kind": "Legion infantry",
-            "note": "The Legion included three infantry companies in the history cited by the Journal. About fifty men from this arm served at the outpost. Their parent companies have not been identified.",
+            "note": "Both the expedition account and Lee’s history give three infantry companies. Pułaski names a rifle company among those crossing the damaged bridge. The outpost’s parent companies are unknown.",
             "at": [
               -48,
               -15
@@ -332,6 +367,10 @@
               {
                 "name": "Major Montfort",
                 "role": "Sent to the Forks to gather militia, absent from the encounter"
+              },
+              {
+                "name": "Rifle company",
+                "role": "Part of Pułaski’s infantry, mentioned in the pursuit"
               }
             ]
           },
@@ -357,7 +396,7 @@
             "commanders": [
               "Charles August Baron von Bose"
             ],
-            "note": "Lieutenant Colonel Charles August Baron von Bose, also called Bosen, headed the Legion infantry. He and Lieutenant Joseph de la Borderie died here. About fifty men were at the outpost.",
+            "note": "Pułaski’s October 16 letter names Lieutenant Colonel Baron de Bose and Lieutenant de la Borderie among the dead. Heitman lists the colonel as De Boze. The outpost estimate is uncertain.",
             "people": 50,
             "estimate": true,
             "at": [
@@ -426,13 +465,16 @@
             "name": "Zebra · Command ship",
             "short": "Zebra",
             "kind": "Royal Navy sloop",
-            "note": "The ship later stranded as the squadron tried to leave the inlet. Accounts differ on the date. The newspaper names Collins of Zebra but the vessel article questions that identification.",
+            "note": "The newspaper and Beatson’s list support Collins of Zebra. The vessel history conflicts on the captain and gives two dates for the loss. Kemble recorded news of the wreck on October 22.",
             "at": [
               53,
               24
             ],
             "icon": "ship",
-            "location": "Southwest of Harbour bar"
+            "location": "Southwest of Harbour bar",
+            "commanders": [
+              "Henry Collins"
+            ]
           },
           {
             "id": "esc",
@@ -500,14 +542,491 @@
             "name": "Gustav Juliat · Former Legion officer",
             "short": "Gustav Juliat",
             "kind": "Deserter",
-            "note": "Juliat had left the Hessian Landgraf Regiment and joined Pułaski. He and five others went out to the British ships on 13 October. The Journal says he returned with Ferguson. His assertions about orders to refuse quarter are unverified.",
+            "note": "Pułaski names Juliet and five men. The Journal gives Gustav Juliat. Beatson calls the informant Bromville and gives a larger party. The sources disagree on date and identity. The reported order about quarter is unverified.",
             "rows": 1,
             "columns": 1,
             "icon": "officer"
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Pułaski names the two dead officers, reports a rifle company in pursuit and estimates his total casualties at 25–30. The New York newspaper claims 60 killed. Both it and Beatson give 250 in the landing party, between the Journal’s 150 and Pułaski’s 400. The monthly listings cannot resolve those estimates or establish the outpost’s starting strength.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Pułaski’s Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Casimir Pułaski",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Loyalist force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "pul": {
+          "name": "Pułaski · Willets Farm",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Casimir Pułaski",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Light horse",
+              "role": "One of three troops, order unknown",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Light horse",
+              "role": "One of three troops, order unknown",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Light horse",
+              "role": "One of three troops, order unknown",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            }
+          ],
+          "note": "Three troops are reported. No return assigns each troop a position at Willets Farm."
+        },
+        "leg": {
+          "name": "Infantry · Main camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Three light infantry companies",
+              "role": "Overall Legion organisation, includes men at Ridgeway",
+              "rating": "documented",
+              "sources": [
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Major Montfort",
+              "role": "Sent to the Forks to gather militia, absent from the encounter",
+              "rating": "documented",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "Rifle company",
+              "role": "Part of Pułaski’s infantry, mentioned in the pursuit",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "art": {
+          "name": "Light artillery · Attached party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              3,
+              9
+            ]
+          }
+        },
+        "bos": {
+          "name": "Von Bose · Ridgeway Farm",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles August Baron von Bose",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 50,
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Charles August Baron von Bose",
+              "role": "Lieutenant colonel, infantry commandant, killed",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                12
+              ]
+            },
+            {
+              "name": "Joseph de la Borderie",
+              "role": "Lieutenant, killed",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        "sur": {
+          "name": "Survivors · Men from Ridgeway",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "note": "The five prisoners are reported by Beatson. The loss returns do not permit a dependable count of all those who escaped."
+        },
+        "osb": {
+          "name": "Osborn family · Island farm",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Richard Osborn Jr.",
+              "role": "Father, released after examination",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Thomas Osborn",
+              "role": "Son, released with Richard",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "zeb": {
+          "name": "Zebra · Command ship",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Collins",
+              "rating": "disputed",
+              "sources": [
+                3,
+                4,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "esc": {
+          "name": "Nautilus and Vigilant · Consorts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "children": [
+            {
+              "name": "Nautilus",
+              "role": "Receiver of crew",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Vigilant",
+              "role": "Receiver of crew",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "row": {
+          "name": "Boats · Expedition party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              9
+            ]
+          }
+        },
+        "fer": {
+          "name": "Ferguson · Party from the ships",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "5th Foot",
+              "role": "Two fatalities in the Journal’s account",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "3rd Battalion, New Jersey Volunteers",
+              "role": "One fatality in the same account",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "jul": {
+          "name": "Gustav Juliat · Former Legion officer",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "note": "The identification of the deserter with Ferguson’s guide depends on the Journal. Pułaski identifies a deserter without placing him in the landing party."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -545,7 +1064,7 @@
       "title": "A crossing to Osborn Island",
       "focus": "Osborn farm",
       "caption": "Ferguson lands at the farm of Richard Osborn. Thomas Osborn, his son, later says he was compelled to show the way. The party crosses Big Creek and reaches the vicinity of Ridgeway Farm.",
-      "why": "The Journal estimates 150 in the crossing. The battle article gives 250. From the other camp Pułaski later judged the force to have been as large as 400.",
+      "why": "The New York newspaper and Beatson give 250 in the landing party. Pułaski estimated 400. The Journal gives about 150. These totals refer to the second action.",
       "watch": {
         "fer": "Moves toward Ridgeway",
         "jul": "Returns with the British",
@@ -607,7 +1126,7 @@
       "time": "15 Oct",
       "title": "Heavy losses at the outpost",
       "focus": "Ridgeway Farm",
-      "caption": "The infantry are surprised before dawn. Von Bose and Lieutenant Joseph de la Borderie are killed with most of the men at Ridgeway. A few reach the trees. Five are taken prisoner.",
+      "caption": "The infantry are surprised before dawn. Von Bose, Lieutenant Joseph de la Borderie and a disputed number of soldiers die. Some men escape. Beatson reports five prisoners.",
       "why": "Pułaski reported an attack at three. The Journal narrative places it nearer four and the article says first light. Claims about orders to refuse quarter rest partly on the deserter’s testimony.",
       "watch": {
         "fer": "At the outpost",
@@ -655,7 +1174,7 @@
       "title": "The cavalry reaches Big Creek",
       "focus": "Big Creek",
       "caption": "Pułaski brings his mounted troops from Willets Farm. In the Journal account Ferguson has already left Ridgeway. At the creek the bridge is gone. Some infantry get across but the pursuit ends.",
-      "why": "The battle article credits the cavalry with driving Ferguson off. The Journal separates the withdrawal from Pułaski’s arrival. The map retains the bridge as a landmark for the former crossing.",
+      "why": "Pułaski credited his cavalry with checking the attack. The Journal puts Ferguson’s departure from Ridgeway earlier. Pułaski reports that some infantry crossed the damaged bridge.",
       "watch": {
         "pul": "Stops at the creek",
         "fer": "Back on the island",
@@ -786,7 +1305,7 @@
       "title": "The squadron loses Zebra",
       "focus": "Harbour bar",
       "caption": "Zebra grounds and her crew transfer to Nautilus and Vigilant. The remaining ships sail for New York. Pułaski’s men move up the coast before returning to Trenton. The judges there clear the Osborns on 30 October.",
-      "why": "The Journal places the squadron’s departure on 19 October. Zebra’s ship article dates her destruction three days later. The exact sequence of the transfer and departure needs a check against naval records.",
+      "why": "The Journal places departure on October 19. The ship entry gives October 18 and 22 for the loss. Kemble recorded the news on the 22nd. His entry cannot date the wreck.",
       "watch": {
         "zeb": "Abandoned after grounding",
         "esc": "Receive the crew",
