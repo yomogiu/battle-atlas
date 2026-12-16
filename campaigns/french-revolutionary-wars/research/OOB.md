@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 278 studies contain 13,767 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 281 studies contain 13,851 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 108 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 110 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 125 | 14 | 98 | 13 |
+| [1794](oob/1794.md) | 128 | 14 | 101 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 278 | 44 | 196 | 38 |
+| **Total** | 281 | 44 | 199 | 38 |
 
 ## 1792
 
@@ -244,6 +244,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 108 
 - [The delay at Wervik](oob/1794.md#wervik-1794) · 17–18 May 1794
 - [York’s march to Roubaix](oob/1794.md#york-march) · 17 May 1794
 - [Bousbecque and the pursuit to Halluin](oob/1794.md#bousbecque) · 18 May 1794
+- [Curfoz and the Camp des Montagnards](oob/1794.md#curfoz) · 18–22 May 1794
 - [Fox’s march to Leers](oob/1794.md#fox-leers) · 18 May 1794
 - [The gap at Le Fresnoy](oob/1794.md#fresnoy) · 18 May 1794
 - [The garrison of Lannoy](oob/1794.md#lannoy) · 18 May 1794
@@ -251,8 +252,10 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 108 
 - [Clerfayt at Linselles](oob/1794.md#linselles-1794) · 18–19 May 1794
 - [The Guards leave Mouvaux](oob/1794.md#mouvaux-retreat) · 18 May 1794
 - [The passage of Roubaix](oob/1794.md#roubaix) · 18 May 1794
+- [Sedan and the relief of Bouillon](oob/1794.md#sedan-1794) · 18–22 May 1794
 - [The fighting in Tourcoing](oob/1794.md#tourcoing-town) · 18 May 1794
 - [Battle of Wattrelos](oob/1794.md#wattrelos) · 18 May 1794
+- [The castle of Bouillon](oob/1794.md#bouillon) · 19–20 May 1794
 - [The boat bridge at Pecq](oob/1794.md#pecq) · 22 May 1794
 - [The fight for Pont-à-Chin](oob/1794.md#pont-a-chin) · 22 May 1794
 - [Templeuve and Blandain](oob/1794.md#templeuve-1794) · 22 May 1794

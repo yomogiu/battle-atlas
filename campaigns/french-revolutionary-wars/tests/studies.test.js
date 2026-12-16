@@ -2120,6 +2120,31 @@ test('Beaulieu holds the centre at Colpach until Welsch reaches the Sandberg', (
   assert.ok(unit(b, 'g').pos[7][1] > p['Messancy bridge'][1]);
 });
 
+test('the Bouillon garrison stays in place as the field troops leave the loop', () => {
+  const camp = studies.get('curfoz');
+  assert.deepEqual(unit(camp, 'm').pos[2], camp.pack.places['Liberté redoubt']);
+  assert.deepEqual(unit(camp, 'm').pos[4], camp.pack.places['Sedan heights']);
+  for (const b of [camp, studies.get('bouillon')]) {
+    const garrison = unit(b, 'h');
+    assert.equal(garrison.people, 160);
+    assert.deepEqual(garrison.pos.at(-1), b.pack.places.Castle);
+  }
+  const town = studies.get('bouillon');
+  for (const point of unit(town, 'h').pos) assert.deepEqual(point, town.pack.places.Castle);
+  assert.ok(unit(town, 'a').pos[3][0] < town.pack.places['East bridge'][0]);
+  assert.ok(unit(town, 'a').pos[4][0] > town.pack.places['East bridge'][0]);
+});
+
+test('Sedan keeps its relief south of the Semois while the three camps are reported', () => {
+  const b = studies.get('sedan-1794');
+  const p = b.pack.places;
+  for (const [id, place] of [['a', 'Paliseul'], ['p', 'Plainevaux'], ['f', 'Fays-les-Veneurs']]) {
+    assert.deepEqual(unit(b, id).pos[5], p[place]);
+  }
+  assert.deepEqual(unit(b, 'r').pos[5], p['Bouillon heights']);
+  assert.ok(unit(b, 'r').pos.at(-1)[1] > p.Bouillon[1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
