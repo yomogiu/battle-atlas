@@ -286,6 +286,8 @@ const crossings = new Map([
   ['villelongue', ['Brouilla ford']],
   ['oms', ['Riucerdà passage']],
   ['le-boulou', ['Brouilla ford', 'Trompettes ford', 'St Jean ford', 'Ortaffa passage']],
+  ['olette', ['Crossing near Olette']],
+  ['montella', ['Valira crossing']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
