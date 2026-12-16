@@ -681,6 +681,20 @@ test('the Toulon plans keep seventeen ships and the 29 August division leaves fo
   assert.deepEqual(unit(a, 'e').pos.at(-1), ps['Porte d’Italie']);
 });
 
+test('Mouret retreats to Le Beausset on 31 August, then returns by the Reppe and takes Ollioules', () => {
+  const a = studies.get('ollioules-1');
+  const b = studies.get('ollioules');
+  assert.deepEqual(unit(a, 'm').pos.at(-1), a.pack.places['Le Beausset road']);
+  assert.deepEqual(unit(a, 's').pos[3], a.pack.places.Ollioules);
+  assert.equal(unit(a, 'r').pos[3], null);
+  assert.deepEqual(unit(b, 'a').pos[1], b.pack.places['Évenos']);
+  assert.deepEqual(unit(b, 'a').pos[2], b.pack.places['Cap Gros']);
+  assert.ok(unit(b, 'd').pos[3]);
+  assert.equal(unit(b, 'd').pos.at(-1), null);
+  assert.deepEqual(unit(b, 'm').pos.at(-1), b.pack.places.Ollioules);
+  assert.deepEqual(unit(b, 'b').pos.at(-1), b.pack.places['Le Broussan']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
