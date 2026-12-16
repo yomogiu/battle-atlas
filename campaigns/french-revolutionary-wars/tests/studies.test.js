@@ -2819,6 +2819,36 @@ test('Hammerstein returns to Sint-Oedenrode and Ochs crosses the Aa before the b
   assert.equal(bridgeType(aa, 8), 'broken');
 });
 
+test('Sprimont keeps the approach from Esneux distinct from the Amblève columns and the late mounted bodies', () => {
+  const b = studies.get('sprimont');
+  const p = b.pack.places;
+  const bonnet = unit(b, 'bo');
+  assert.ok(bonnet.pos[1][0] < p['Esneux crossing'][0]);
+  assert.ok(bonnet.pos[2][0] > p['Esneux crossing'][0]);
+  assert.ok(unit(b, 'ma').pos[2][1] < p['Halleux passage'][1]);
+  assert.ok(unit(b, 'my').pos[2][1] < p['Aywaille bridge'][1]);
+  assert.deepEqual(unit(b, 'ha').pos[4], p['Sougné wood']);
+  for (const id of ['mc', 'bc']) {
+    assert.equal(unit(b, id).pos[4], null);
+    assert.ok(unit(b, id).pos[5]);
+  }
+  assert.ok(unit(b, 'rs').pos[7][1] < p['Trooz crossing'][1]);
+});
+
+test('Aywaille shows both passages of the Sougné ford and a different party at Hautregard', () => {
+  const b = studies.get('aywaille');
+  const p = b.pack.places;
+  const bank = p['Sougné ford'][1];
+  const first = unit(b, 'ha').pos;
+  assert.ok(first[1][1] < bank);
+  assert.deepEqual(first[2], p['Left bank']);
+  assert.ok(unit(b, 'ba').pos[3][1] > bank && unit(b, 'ba').pos[4][1] < bank);
+  assert.ok(distance(first[5], p['Sougné']) < 4);
+  assert.ok(distance(unit(b, 'no').pos[5], p.Hautregard) <= 5);
+  assert.deepEqual(unit(b, 'po').pos[4], p.Hautregard);
+  assert.equal(unit(b, 'po').pos[5], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -2850,6 +2880,8 @@ function* track(path) {
 const crossings = new Map([
   ['cadzand', ['Left passage', 'Right passage']],
   ['sluis', ['Low tide passage']],
+  ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
+  ['aywaille', ['Sougné ford', 'Nonceveux passage']],
   ['boxtel', ['Upstream sector']],
   ['boxtel-bridges', ['Western passage', 'Upstream crossing', 'Northern passage']],
   ['montcheutin', ['Termes', 'Mouron ford']],
