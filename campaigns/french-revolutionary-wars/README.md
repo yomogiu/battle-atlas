@@ -527,6 +527,27 @@ The next two views follow [Cacault’s own report to the minister, pp. 489–494
 
 The library catalogue and the heading of Nafziger’s **794FBM** give 9 June 1794. The source he cites has two different conversions of the Republican date. [Dupuis, p. 273, note 2](https://archive.org/details/lesoprationsmil00histgoog/page/n297/mode/2up) identifies the fortnightly return signed by Tharreau at Philippeville as 1 Messidor, 19 June. [The heading on p. 274](https://archive.org/details/lesoprationsmil00histgoog/page/n298/mode/2up) gives the same Republican date and prints 9 June. **1 Messidor II fell on 19 June.** Dupuis argues that the locations describe positions held over much of the preceding fortnight. The studies use the June list for roster comparisons and cite dated reports for movements. The original catalogue title is retained for lookup.
 
+### The combined armies and the fourth passage, 4–12 June 1794
+
+[Orange’s return to Rouveroy](battles/1794/rouveroy.json) follows Werneck by Courcelles and the second body by Viesville. The four Imperial stations on 9 June account for 27,580 men. The Dutch entry at Rouveroy adds 2,850. Riese near Balâtre and Beaulieu near Namur have separate commands. See [Dupuis, pp. 280–283](https://archive.org/details/lesoprationsmil00histgoog/page/n304/mode/2up).
+
+[At Nalinnes](battles/1794/nalinnes.json), Jourdan takes immediate command of three contingents under Pichegru’s overall direction. Read the [decree of 8 June](https://archive.org/details/lesoprationsmil00histgoog/page/n288/mode/2up) alongside [the positions on that date](https://archive.org/details/lesoprationsmil00histgoog/page/n292/mode/2up) and the [table of the combined force](https://archive.org/details/lesoprationsmil00histgoog/page/n303/mode/2up). The two groups of 33,789 and 62,703 total **96,492**. The latter includes 42,411 from the Moselle. For the different total of 42,441 printed for 3 June see [Stave](battles/1794/stave.json). The markers at Dinant show the change of guard. Their numbers already belong to the parent formations.
+
+[The Ardennes post by post](battles/1794/ardennes-june.json) follows the [printed roster](https://archive.org/details/lesoprationsmil00histgoog/page/n298/mode/2up). The station names give a more useful picture of the men available to Marceau than the two division totals alone.
+
+| Station | Marceau | Mayer | Total |
+| --- | ---: | ---: | ---: |
+| Dinant | 7,067 | 0 | 7,067 |
+| Insemont heights | 821 | 6,537 | 7,358 |
+| Auvelais | 1,850 | 721 | 2,571 |
+| Tamines | 0 | 1,751 | 1,751 |
+| Total | 9,738 | 9,009 | 18,747 |
+
+The 12th Fédérés on the heights and 2nd Nord at Auvelais are absent from 794FBM. The roster uses 828 for the 2nd National Volunteers, 767 for the 3rd of the 9th and 760 for the 19th National Volunteers. Those figures reconcile the printed subtotals. Insemont is shown provisionally on the plateau near Aisemont and Arsimont, on the approach from Fosses to Auvelais. Its identification is uncertain. The three stations away from Dinant contain 11,680 men. The narrative gives about 11,500 for the force crossing.
+
+- [The fourth crossing](battles/1794/sambre-june.json) follows [Jourdan’s account](https://archive.org/details/lesoprationsmil00histgoog/page/n308/mode/2up) from the right wing westwards. Hatry turns from Châtelet to the town, Lefebvre comes up to Campinaire and Wangenies, Championnet and Morlot occupy the northern heights and Dubois takes the reserve to Ransart. The positions of Championnet’s advanced guard and his division are distinguished. The Heppignies ridge leads to Wangenies, written Wagnée by Dupuis.
+- [Kléber’s two bridges](battles/1794/kleber-marchienne.json) illustrates [his order issued at Beaudribu on 11 June](https://archive.org/details/lesoprationsmil00histgoog/page/n574/mode/2up). Jourdan describes the left wing coming by Aulne. The order directs the two brigades of Kléber’s former division behind Morlot. Duhesme has Marchienne, the Dampremy mill passage and Jumet. Fuzier has the pontoon opposite the Monceau wood and the ground towards Wilbeau-Roux. The heads and tails of the two mounted regiments are distinct. The precise landing of the pontoon is uncertain.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

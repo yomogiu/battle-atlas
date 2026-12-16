@@ -2463,6 +2463,44 @@ test('Marceau recalls Duhesme before the two roads divide at Leernes', () => {
   assert.deepEqual(unit(b, 'l').pos.at(-1), b.pack.places['Wood edge']);
 });
 
+test('Rouveroy and Nalinnes distinguish army stations from detachments', () => {
+  const r = studies.get('rouveroy');
+  assert.ok(unit(r, 'w').pos[2] && !unit(r, 'w').pos[3]);
+  assert.equal(unit(r, 'o').people + unit(r, 'h').people, 19424);
+  const b = studies.get('nalinnes');
+  const s = b.sides[0];
+  assert.equal(s.people, 96492);
+  assert.equal(s.units.reduce((n, u) => n + (u.separate ? 0 : u.people ?? 0), 0), s.people);
+  assert.ok(unit(b, 'dt').separate && unit(b, 'da').separate);
+  assert.ok(unit(b, 'dt').pos[4][0] < 101 && unit(b, 'da').pos[4][0] > 101);
+});
+
+test('Tharreau’s Ardennes figures balance by division and station', () => {
+  const b = studies.get('ardennes-june');
+  const sum = (...ids) => ids.reduce((n, id) => n + unit(b, id).people, 0);
+  assert.equal(sum('d', 'f', 'a'), 9738);
+  assert.equal(sum('m', 'n', 't'), 9009);
+  assert.equal(sum('m', 'f'), 7358);
+  assert.equal(sum('n', 'a'), 2571);
+  assert.equal(b.sides[0].people - sum('d'), 11680);
+  for (const id of ['d', 'm', 'a', 't']) {
+    const u = unit(b, id);
+    assert.equal(u.roster.reduce((n, e) => n + Number(e.role.split(' · ').at(-1)), 0), u.people);
+  }
+});
+
+test('the fourth crossing extends to Heppignies, with two brigades astride the Piéton', () => {
+  const b = studies.get('sambre-june');
+  for (const [id, key] of [['c', 'Windmill of Ransart'], ['m', 'Pont-à-Migneloux'], ['o', 'Heppignies']])
+    assert.deepEqual(unit(b, id).pos.at(-1), b.pack.places[key]);
+  assert.equal(unit(b, 't').children.length, 2);
+  const k = studies.get('kleber-marchienne');
+  assert.deepEqual(unit(k, 'w').pos[0], unit(k, 'w').pos.at(-1));
+  assert.ok(unit(k, 'h').pos[4][1] < 27 && unit(k, 'hb').pos[4][1] > 27);
+  assert.ok(unit(k, 'c').pos[4][0] < -18 && unit(k, 'cb').pos[4][1] > 50);
+  assert.ok(unit(k, 'd').pos.at(-1)[0] > 0 && unit(k, 'f').pos.at(-1)[0] < -15);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 321 studies contain 15,602 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 326 studies contain 15,864 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 168 | 15 | 140 | 13 |
+| [1794](oob/1794.md) | 173 | 16 | 144 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 321 | 45 | 238 | 38 |
+| **Total** | 326 | 46 | 242 | 38 |
 
 ## 1792
 
@@ -305,10 +305,15 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 - [The return to Leernes](oob/1794.md#leernes) · 3 June 1794
 - [The last wagon at Monceau](oob/1794.md#monceau) · 3 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794
+- [Orange returns to Rouveroy](oob/1794.md#rouveroy) · 4–9 June 1794
 - [The last road into Ypres](oob/1794.md#sint-jan) · 4–8 June 1794
 - [Roeselare and Westrozebeke](oob/1794.md#roeselare-june) · 6–11 June 1794
 - [Combat of the Llobregat](oob/1794.md#llobregat) · 7 June 1794
+- [Two divisions and four stations](oob/1794.md#ardennes-june) · 8–12 June 1794
 - [The defence of Bellver](oob/1794.md#bellver-1794) · 8–26 June 1794
+- [Jourdan takes command at Nalinnes](oob/1794.md#nalinnes) · 8–11 June 1794
+- [Kléber’s order for two bridges](oob/1794.md#kleber-marchienne) · 11–12 June 1794
+- [Fourth crossing of the Sambre](oob/1794.md#sambre-june) · 12 June 1794
 - [Beveren and the third column](oob/1794.md#beveren-1794) · 13 June 1794
 - [Gits and the mill height](oob/1794.md#gits) · 13 June 1794
 - [Battle of Hooglede](oob/1794.md#hooglede) · 13 June 1794
