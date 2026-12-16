@@ -395,6 +395,22 @@ test('the garrison leaves San Sebastián for Oiartzun after the signed agreement
   assert(distance(unit(b, 'occ').pos[4], b.pack.places['San Sebastián']) < 3);
 });
 
+test('the two commanders named Dumas are distinguished at Eugi and Burguete stays open', () => {
+  const b = studies.get('mezkiritz');
+  assert.deepEqual(unit(b, 'dum').commanders, ['Anne-Joseph Dumas']);
+  assert(unit(b, 'del').pos.every((p) => distance(p, b.pack.places.Burguete) > 20));
+  assert(distance(unit(b, 'fil').pos.at(-1), b.pack.places.Burguete) < 7);
+});
+
+test('Osuna goes through Arce before the Orbaizeta garrison leaves its works', () => {
+  const b = studies.get('orbaizeta');
+  assert.deepEqual(unit(b, 'osu').pos[3], b.pack.places.Burguete);
+  assert.deepEqual(unit(b, 'osu').pos[4], b.pack.places['Aoiz road']);
+  assert.deepEqual(unit(b, 'fab').pos[4], b.pack.places['Orbaizeta works']);
+  assert.deepEqual(unit(b, 'rou').pos[5], b.pack.places['Orbaizeta works']);
+  assert(unit(b, 'fab').pos[5][1] > b.pack.places['Arce valley'][1]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
