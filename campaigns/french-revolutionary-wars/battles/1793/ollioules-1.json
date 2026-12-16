@@ -48,6 +48,11 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.09495,5.78627,43.18505,5.90973,urn:ogc:def:crs:EPSG::4326",
       "Course of the Reppe from the gorges through Ollioules."
+    ],
+    [
+      "George F. Nafziger · 793HBH · Allied forces, Siege of Toulon, August - December 1793",
+      "https://web.archive.org/web/20161224023918id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793HBH.pdf",
+      "The landing at Toulon the previous week. Its English and Spanish figures cover much more than the party sent to Ollioules."
     ]
   ],
   "view": [
@@ -696,7 +701,357 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8
+        ]
+      },
+      "summary": "Allardyce and Cottin give 300 British and 300 Spanish troops. James doubles both figures. The promised 600 National Guards are a further contingent. Neither the siege table nor Carteaux’s earlier marching orders establish the strength in the vineyards.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "people": {
+            "value": 750,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "André Mouret",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Britain, Spain and Toulon",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Keith Elphinstone",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "m": {
+          "name": "Mouret’s advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "André Mouret",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Infantry marching on Aubagne",
+              "role": "300 initially sent with Mouret",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Aix gunners",
+              "role": "One company in the original column",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Chasseurs of the 59th",
+              "role": "Two companies sent on the 29th",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Côte-d’Or chasseurs",
+              "role": "A further company escorting the train",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "Bridge detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "k": {
+          "name": "Party in the ruins",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "v": {
+          "name": "Skirmishers above the road",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "u": {
+          "name": "Skirmishers below the road",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "e": {
+          "name": "British contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Keith Elphinstone",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captain Moncrieff",
+              "role": "British party at the wall and bridge",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Captain Douglas",
+              "role": "11th Foot",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Spanish contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Montero de Espinosa",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "n": {
+          "name": "Party on the upper slope",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "l": {
+          "name": "Party below the road",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "r": {
+          "name": "Toulon National Guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

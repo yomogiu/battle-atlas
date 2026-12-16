@@ -42,6 +42,11 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.09843,5.83136,43.23357,6.01664,urn:ogc:def:crs:EPSG::4326",
       "Lower course of the Rivière Neuve, the diverted Las. The mouth is placed on the historic shore."
+    ],
+    [
+      "George F. Nafziger · 793HBH · Allied forces, Siege of Toulon, August - December 1793",
+      "https://web.archive.org/web/20161224023918id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793HBH.pdf",
+      "October reinforcements at Toulon. The strength of this sortie comes from the report printed by Cottin."
     ]
   ],
   "view": [
@@ -954,7 +959,280 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "Mulgrave’s report distinguishes the patrol from the main body. The figure for the operation includes the men sent ahead. The projected parties on the lower heights represent a disposition, and the Allied arrivals cover the entire siege.",
+      "sources": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Allies and Toulon",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Phipps, Lord Mulgrave",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "v": {
+          "name": "Guard of the Arènes plateau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "w": {
+          "name": "Posts on the southern heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "c": {
+          "name": "Camp on the Ollioules road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Carteaux",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Reserve brought forward",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Alméras",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Napoléon Bonaparte",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "p": {
+          "name": "Patrol towards Les Arènes",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "s": {
+          "name": "Piedmontese chasseurs",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "m": {
+          "name": "Main Allied body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Phipps, Lord Mulgrave",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Prince Pignatelli",
+              "role": "Neapolitans, including grenadiers",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Izquierdo",
+              "role": "Spanish troops",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "British and Piedmontese",
+              "role": "Also engaged",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "l": {
+          "name": "Parties on the lower plateaux",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
