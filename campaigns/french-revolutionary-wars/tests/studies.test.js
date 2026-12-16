@@ -766,6 +766,18 @@ test('the December pass is lost hours before the two Faron works', () => {
   at('l', 6, 'Artigues');
 });
 
+test('the siege uses the 4 December commands without adding later rolls to the field army', () => {
+  const b = studies.get('toulon');
+  const totals = ['r', 'm', 'a', 'e'].map((id) => unit(b, id).people);
+  assert.deepEqual(totals, [6054, 5558, 6339, 12042]);
+  assert.equal(totals.reduce((sum, count) => sum + count, 0), b.sides[0].people);
+  assert.equal(b.sides[1].people, undefined);
+  assert.equal(unit(b, 'e').roster.length, 42);
+  assert.deepEqual(unit(b, 'p').pos[7], b.pack.places['Fort Mulgrave']);
+  assert.deepEqual(unit(b, 'm').pos[9], b.pack.places.Malbousquet);
+  assert.deepEqual(unit(b, 'm').pos.at(-1), b.pack.places.Arsenal);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
