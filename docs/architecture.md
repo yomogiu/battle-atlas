@@ -85,6 +85,8 @@ A minimal manifest needs only its ID and name.
 
 The optional `description` explains coverage. Use `sequence` to give an array of study IDs for a date with more than one event, as in the [April 19 sequence](../campaigns/american-revolution/campaign.json). Other ties use study ID. One manifest may set `opening` to a local ID. The offline command can override that default.
 
+To include a campaign in `npm run audit:oob`, add a `research/nafziger.json` inventory and a source assessment to every study. Use `{}` for the inventory if the campaign has no applicable records. The [review guide](oob-review.md#maintaining-the-review) explains how to check citations and generate the campaign and year reports.
+
 ## Campaign extensions
 
 Place trusted code in `extensions/<study-id>/index.js`. Add that ID to the owning manifest’s `extensions` list and use `"terrain": {"preset": "<study-id>"}` in the corresponding study. Only declared presets are loaded. An imported JSON file cannot supply an executable path.

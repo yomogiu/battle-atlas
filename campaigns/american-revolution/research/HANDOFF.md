@@ -27,18 +27,20 @@ The scope includes the Canadian expedition, the Hudson and Philadelphia campaign
 
 ## Reading the order of battle
 
-The 2,691 groups, 2,594 selectable subdivisions and 1,721 additional roster entries are counts of entries across studies. A commander, company or ship may recur. A marker may represent a whole formation, an advance party, a staff, a group of civilians or a single vessel.
+The 2,691 groups, 2,585 selectable subdivisions and 2,635 additional roster entries are counts of entries across studies. A commander, company or ship may recur. A marker may represent a whole formation, an advance party, a staff, a group of civilians or a single vessel.
 
 * Each [order of battle](../../../docs/study-format.md#order-of-battle) records named leaders in `commanders` when the study supports an attribution. Read `commandNote` and the formation notes for changes of command, shared authority or conflicting accounts.
 * Follow a **group** for its movement between scenes. A **subdivision** has a position relative to that group. Internal spacing and individual stations are illustrative.
 * A **roster** records names and roles without assigning unsupported individual positions. A service roll may cover several days. Do not infer simultaneous attendance from the number of names.
-* The **People** comparison gives both sides at a stated time in 64 studies. Six others record only one side’s total. Estimates carry an ≈ sign. A detached force outside the comparison has a separate entry. Missing totals indicate insufficient comparable evidence.
+* The **People** comparison gives both sides at a stated time in 65 studies. Nine others record only one side’s total. Estimates carry an ≈ sign. A detached force outside the comparison has a separate entry. Missing totals indicate insufficient comparable evidence.
 * Troop and vessel figures use separate units. One vessel can appear under successive commands. Check the scene and count reference before comparing the roster to a headline total.
 * Terrain, spacing, flags, tracks and timing are teaching aids. Geographic relationships have been simplified to keep groups visible. The maps cannot establish exact routes, times, national affiliations or numbers from the artwork alone.
 
 ## Where to start historical review
 
-Each study cites Wikipedia and at least two other URLs. The 1,357 citations point to 820 distinct URLs. Several links can draw on the same account. Some cover only the surrounding campaign, and some names or assignments rely on a single detailed narrative. The review notes identify conflicts, estimates and gaps. Independent corroboration of every regiment, captain and individual is still incomplete.
+Start with the [orders of battle by year](OOB.md) and the [review guide](../../../docs/oob-review.md). All 240 studies have evidence for each listed group. Fifty-one have a Nafziger return for the action, 120 use a related return and 69 have no matching return in this search. The [inventory](nafziger.json) records which files could be read.
+
+Each study cites Wikipedia and at least two other URLs. The 2,611 citations point to 1,237 distinct URLs. Several links can draw on the same account. Some cover only the surrounding campaign, and some names or assignments rely on a single detailed narrative. The review notes identify conflicts, estimates and gaps. Independent corroboration of every regiment, captain and individual is still incomplete.
 
 | Study | Evidence to compare |
 | --- | --- |
@@ -52,7 +54,7 @@ Each study cites Wikipedia and at least two other URLs. The 1,357 citations poin
 | [Arkansas Post](../battles/1783/arkansas-post-1783.json) | Clark’s declaration, Bearss’s reconstruction and Du Breuil’s letter count different groups. Check the names, affiliations and size of each party separately. |
 | [New York evacuation](../battles/1783/new-york-evacuation.json) | Compare the two inspection registers for Black evacuees with the Bowler family’s entry aboard Nisbet. The 25 November handover of the city is one event in a longer sequence of departures. |
 
-Two inherited Concord PDFs could not be retrieved in the research environment. The Library of Congress scan on `tile.loc.gov` and the landscape inventory on `irma.nps.gov` remain in the source list for follow-up. The [text edition of Coburn](https://www.gutenberg.org/files/49742/49742-h/49742-h.htm#Page_11_11), the park’s [North Bridge account](https://www.nps.gov/mima/north-bridge-questions.htm) and [Muster Field account](https://www.nps.gov/places/the-muster-field.htm) were available. The scan pagination and the inventory’s detailed field boundaries still need checking.
+At Concord, compare the [Library of Congress scan](https://tile.loc.gov/storage-services/public/gdcmassbookdig/battleofapril19101cobu/battleofapril19101cobu.pdf#page=170), printed pp. 80–85, with the [text edition of Coburn](https://www.gutenberg.org/files/49742/49742-h/49742-h.htm#Page_11_11). These are two editions of the same work. The park’s [North Bridge account](https://www.nps.gov/mima/north-bridge-questions.htm) and [Muster Field account](https://www.nps.gov/places/the-muster-field.htm) were available. The separate NPS landscape inventory was unavailable. The field boundaries need checking and no roster assessment cites that inventory.
 
 Coverage is selective. Smaller local encounters, independent cruises, convoy escorts and privateering are unevenly represented. Many Indigenous participants, militia members, sailors and people attached to the armies appear only in collective descriptions. Muster rolls, individual ships’ logs, community histories and records in the participants’ own languages are priorities for further work.
 
@@ -63,8 +65,10 @@ The version 2 JSON studies in [battles](../battles/) are authoritative. Edit the
 Run these commands from the project root after editing a study.
 
 ```sh
+npm run audit:oob -- --write
 npm run audit:revolution -- --write
 npm test
+npm run audit:oob
 npm run audit:revolution
 npm run build
 npm run test:browser

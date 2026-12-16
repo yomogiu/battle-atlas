@@ -108,6 +108,21 @@ For a vessel comparison, supply `vessels` as a positive integer on each side and
 
 The sum of known, included units cannot exceed a supplied side total. Smaller sums are valid when some unit counts are unknown. Personnel and vessel totals remain independent. [Ranger and Drake](../campaigns/american-revolution/battles/1778/ranger-drake.json) demonstrates a ship changing hands without increasing the fleet count.
 
+### Source assessments
+
+Published reviews live in `orderOfBattle.verification`. It is optional for new drafts and legacy imports. The [review guide](oob-review.md) describes the historical tests and the distinction between a campaign list and a dated return.
+
+| Key | Meaning |
+| --- | --- |
+| `checked`, `summary`, `sources` | Review date in YYYY-MM-DD form, the comparison and a list of one-based positions in the study’s `sources` array |
+| `nafziger` | A `coverage` value of `direct`, `context` or `none`, with a `sources` list pointing to the actual returns. Use an empty list for `none` |
+| `sides` | Two assessments in the same order as the sides |
+| `units` | One assessment per unit, keyed by its stable unit ID |
+
+Each assessment repeats the subject’s `name`. It evaluates `identity` and `participation` separately. Include corresponding `commanders`, `people`, `vessels`, `children` and `roster` assessments wherever those fields occur on the subject. A group can have a short explanatory `note`. Use the same list order, repeat commander names and copy each entry’s name and role. Numeric assessments repeat the integer as `value`. The compiler rejects a missing, extra or mismatched assessment.
+
+Each claim has a `rating` and `sources`. For example, `{"value":96,"rating":"documented","sources":[3]}` associates a count of 96 with the third source. Recheck every number when editing or reordering the bibliography. A copied study or a draft changed through the Workshop forms loses its previous review. A raw JSON edit can retain it, so check the citations before publication.
+
 ## Scenes
 
 ```json
