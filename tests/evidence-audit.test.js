@@ -10,7 +10,7 @@ const inventoryFor = (id) => readJson(path.join(campaignsDir, id, 'research', 'n
 const copy = (id) => structuredClone(catalog.packs.find((pack) => pack.id === id));
 
 test('the published indexes match the reviewed sources, orders and campaign chronology', () => {
-  for (const id of ['american-revolution', 'french-revolution']) {
+  for (const id of ['american-revolution', 'french-revolution', 'french-revolutionary-wars']) {
     const campaign = catalog.manifests.find((m) => m.id === id);
     const dir = path.join(campaignsDir, id, 'research');
     const inventory = inventoryFor(id);

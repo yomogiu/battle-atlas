@@ -1,6 +1,6 @@
 # Reading an order of battle
 
-The 16 December 2026 review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md) and [the Bastille](../campaigns/french-revolution/research/OOB.md) and [Valmy](../campaigns/french-revolutionary-wars/research/oob/1792.md#valmy). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
+The review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md), [the Bastille](../campaigns/french-revolution/research/OOB.md) and [183 French Revolutionary Wars studies](../campaigns/french-revolutionary-wars/research/OOB.md). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
 
 In the atlas, expand **Order of battle evidence** to see the comparison and the two sides. Select a formation and open **Formation evidence** to see its people, commanders, mapped entries and roster. Numbers in brackets identify sources in the study. Each link has a note about the passage, table or date used. The same numbers travel with **Export order of battle** and the command-line export.
 
@@ -10,28 +10,28 @@ In the atlas, expand **Order of battle evidence** to see the comparison and the 
 
 | Rating | Claims | Interpretation |
 | --- | ---: | --- |
-| Corroborated | 5,332 | Multiple accounts agree. At least two supporting works remain after setting aside Wikipedia and Nafziger. Some accounts may share earlier evidence. |
-| Documented | 7,385 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
-| Limited | 1,260 | The source covers only part of the claim, a different date, a wider force or a detail still dependent on Wikipedia. |
-| Disputed | 337 | The evidence conflicts. Read the note before using the displayed name, role or number. |
-| Illustrative | 80 | A map grouping or representation is a reconstruction. |
+| Corroborated | 5,809 | Multiple accounts agree. At least two supporting works remain after setting aside Wikipedia and Nafziger. Some accounts may share earlier evidence. |
+| Documented | 15,872 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
+| Limited | 1,656 | The source covers only part of the claim, a different date, a wider force or a detail still dependent on Wikipedia. |
+| Disputed | 477 | The evidence conflicts. Read the note before using the displayed name, role or number. |
+| Illustrative | 174 | A map grouping or representation is a reconstruction. |
 | Unverified | 0 | Reserved for a claim with no adequate citation. |
 
-Of the **14,394 assessments**, 6,370 concern identity or participation, 2,343 concern command, 454 concern people or vessels and 5,227 concern named subdivisions or roster entries. There are 622 limited claims with Wikipedia as their only cited source. Another eight such entries are illustrative. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
+Of the **23,988 assessments**, 11,426 concern identity or participation, 4,250 concern command, 832 concern people or vessels and 7,480 concern named subdivisions or roster entries. Wikipedia is the sole source for 871 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
 
 ## The Nafziger comparison
 
 | Coverage | Studies | How to use it |
 | --- | ---: | --- |
-| Same action | 52 | A return concerns this engagement or an episode within the study. Check which side, date and echelon it covers. |
-| Related forces only | 120 | The comparison uses a related army, station, campaign, expedition or adjacent date. It cannot establish attendance by itself. |
-| No matching return located | 70 | No usable match was found in the material screened. The study cites other evidence. New records may change this assessment. |
+| Same action | 85 | A return concerns this engagement or an episode within the study. Check which side, date and echelon it covers. |
+| Related forces only | 231 | The comparison uses a related army, station, campaign, expedition or adjacent date. It cannot establish attendance by itself. |
+| No matching return located | 108 | No usable match was found in the material screened. The study cites other evidence. New records may change this assessment. |
 
 The search used the [U.S. Army Combined Arms Research Library collection](https://auls.primo.exlibrisgroup.com/discovery/collectionDiscovery?vid=01AULS_INST%3ACARL&inst=01AULS_INST&collectionId=81240848620009191) and its [2012 finding aid](https://archive.org/details/NafzigerOrdersOfBattleCollectionFindingAid). The [Napoleon Series directory](https://www.napoleon-series.org/nafzigger/) presented a verification challenge. The comparisons use archived copies of the Army’s own PDFs. The catalog offers a second way to find a work if an archive link stops working.
 
-The [American inventory](../campaigns/american-revolution/research/nafziger.json) screens 223 records from 1775–83, including naval and overseas operations. The [French inventory](../campaigns/french-revolutionary-wars/research/valmy.json) lists the four Valmy tables. The 1789 search yielded no applicable Bastille return. Of 227 records, 223 archived PDFs were available, totaling 395 pages. The studies cite 143 distinct PDFs. The other files help distinguish overlapping titles, related forces and irrelevant returns. The repository stores links and checksums, without copies of the documents.
+The [American inventory](../campaigns/american-revolution/research/nafziger.json) screens 223 records from 1775–83, including naval and overseas operations. The [French Revolutionary Wars inventory](../campaigns/french-revolutionary-wars/research/nafziger.json) screens 727 catalog records in the period 1792–1802. The 1789 search yielded no applicable Bastille return. Of 950 records, 916 archived PDFs were available, totaling 1,705 pages. The studies cite 224 distinct PDFs. The other files help distinguish overlapping titles, related forces and irrelevant returns. The repository stores links and checksums, without copies of the documents.
 
-Four catalog records lacked a usable copy in this search. They are marked with `"pdf": null`. A catalog title supplies no evidence for a unit, commander or count.
+Four American Revolution records and [30 French Revolutionary Wars records](../campaigns/french-revolutionary-wars/README.md#archive-gaps) lacked a usable copy in this search. The table lists the four American records. All unavailable files are marked with `"pdf": null`. A catalog title supplies no evidence for a unit, commander or count.
 
 | Code | Catalog title |
 | --- | --- |

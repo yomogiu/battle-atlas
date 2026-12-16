@@ -4,6 +4,8 @@ France declared war on the Habsburg ruler on 20 April 1792. Britain and France s
 
 Open **Battles** and choose **French Revolutionary Wars** in the campaign list. Choose a year or theater to narrow the selection. **Battle overview** links the maps in the player. The links below open the editable study files. Each file name is also a player address. For instance, append `#neerwinden/0` to the atlas address to play the first scene at Neerwinden.
 
+The [order of battle index](research/OOB.md) links every study to a comparison of the sources. Use the [review guide](../../docs/oob-review.md) to tell a return for the action from a list for the same army on a different date.
+
 ## Reading the maps
 
 - **Order of battle** lists the two sides, their commanders, formations and the evidence for individual assignments. Select a formation to follow it. Named subunits can move together under a parent. A roster entry alone places a unit with the command without assigning an independent route.
@@ -254,3 +256,40 @@ Lyon and Marseille each challenged the authority of the Convention. Support for 
 The individual study files carry the source titles, links and the use made of each reference. For the early campaigns, Arthur Chuquet’s theater histories and his biography of Dugommier provide locations, named formations and comparisons of reports from different commands. Mortonval’s history of the Vendée contains substantial extracts from participants. Its judgments on participants and responsibility require particular care. For Spain, J. N. Fervel reconstructs the eastern front in detail. On the western front, Beaulac’s 1801 account includes a [folding map](https://archive.org/details/mmoiressurladern00beau/page/n11/mode/1up) with symbols for camps and routes. The place search at [IGN Géoplateforme](https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage) helps match French names with modern locations. R. W. Phipps traces commanders and formations across theaters. Georges Six’s biographical dictionary helps distinguish officers with the same surname. Dates in its entries sometimes differ from those in the campaign accounts. For Savoy, Nice and Sardinia, Léonce Krebs and Henri Moris compare the French and Austro-Sardinian archives. The appendices to [their first volume](https://archive.org/details/campagnesdansles01kreb) include the proposed deployment at Nice, the 27 September fleet return, Casabianca’s report and the signed terms of 25 May at Carloforte. Later syntheses and local histories supply alternative chronologies and place identifications.
 
 Modern location checks use [GeoNames](https://www.geonames.org/) place data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected French river courses were cross-checked against **BD TOPAGE 2024**, IGN and Office français de la biodiversité, via [SANDRE](https://www.sandre.eaufrance.fr/) under the [Open Licence 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/). [HydroRIVERS v1.0](https://www.hydrosheds.org/products/hydrorivers) helped check drainage patterns beyond France. See B. Lehner and G. Grill, *Global river hydrography and network routing*, Hydrological Processes 27 (2013), 2171–2186. The maps use hand-placed, rescaled points. Modern river engineering, reclaimed land and changes in place names limit direct comparison with the eighteenth century. Historical accounts take precedence for the crossing used on the day.
+
+## Archive gaps
+
+The [inventory](research/nafziger.json) includes records from the period that could be ruled out by date, army or theater. Where the archived document was unavailable, the library record alone gives no support for a unit or a strength. The following records have no verified PDF.
+
+| Code | Library title |
+| --- | --- |
+| [793CBT](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008215209191&context=L&vid=01AULS_INST:CARL&lang=en) | French Division of General d'Harville, 1 March 1793 |
+| [793CCP](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008636009191&context=L&vid=01AULS_INST:CARL&lang=en) | French Army of the Rhine, March 1793 |
+| [793NCAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008569209191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron sailing to the West Indies, 24 March 1793 |
+| [793NDAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008823909191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron sailing from Spithead, April 1793 |
+| [793NEAB](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008798009191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron sailing from Spithead, 22 May 1793 |
+| [793NIAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008656409191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron sailing to Genoa and the French squadron there, 30 September 1793 |
+| [793NXAB](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008847009191&context=L&vid=01AULS_INST:CARL&lang=en) | French ships built 1793-1801 |
+| [793NXAF](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008506409191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron at Newfoundland, 1793 |
+| [794NCAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008646909191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron in the Channel, 20 March 1794 |
+| [794NIAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008284609191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy Fleet cruising through the winter and the Portuguese squadron with it, 3 September 1794 |
+| [794NXAE](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008740809191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron at Martinique, 1794 |
+| [795NCAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008811809191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron leaving the Nore, 2 March 1795 |
+| [795NGAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006009072009191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron out of Cawsand Bay, July 1795 |
+| [796DAH](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008394509191&context=L&vid=01AULS_INST:CARL&lang=en) | Battle of Dego, 14 April 1796 |
+| [796NBAC](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006009125509191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron sailing from Spithead, 29 February 1796 |
+| [796NLAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008360809191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron off Brest, Winter 1796 |
+| [796NXAB](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008546609191&context=L&vid=01AULS_INST:CARL&lang=en) | Other Royal Navy ships in use, 1796 |
+| [796NXAD](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008979709191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy ships cruising off the French coast, 1796 |
+| [796NXAJ](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006009124409191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron at Newfoundland, 1796 |
+| [796NXAK](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006009113509191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy Fleet in the Leewards, 1796 |
+| [796NXAM](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008600709191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron at the Cape, 1796 |
+| [797NBAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008250809191&context=L&vid=01AULS_INST:CARL&lang=en) | Battle of St. Vincent, 14 February 1797 |
+| [797NDAB](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008157709191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron at Porto Rico, April 1797 |
+| [797NXAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008769009191&context=L&vid=01AULS_INST:CARL&lang=en) | Other Royal Navy ships used in the Channel, off the coasts of France and Ireland and in the North Sea, 1797 |
+| [797NXAD](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008170809191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron in North America, 1797 |
+| [798NJAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008608909191&context=L&vid=01AULS_INST:CARL&lang=en) | Battle off the North West Irish coast, 13 October 1798 |
+| [799NDAB](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008443109191&context=L&vid=01AULS_INST:CARL&lang=en) | French Fleet out of Brest, 26 April 1799 |
+| [799NGAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008622009191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron with prizes, 13 July 1799 |
+| [800DBN](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008253509191&context=L&vid=01AULS_INST:CARL&lang=en) | French Army of the Reserve, 30 April 1800 |
+| [800NXAG](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008531209191&context=L&vid=01AULS_INST:CARL&lang=en) | Royal Navy squadron at the Cape of Good Hope, 1800 |
