@@ -235,6 +235,7 @@ const crossings = new Map([
   ['ceret', ['River bank']],
   ['mas-deu', ['Western passage', 'Eastern passage', 'Road crossing']],
   ['perpignan', ['Canal de Perpignan', 'Canal passage']],
+  ['villelongue', ['Brouilla ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
