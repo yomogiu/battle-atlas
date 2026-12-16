@@ -11,7 +11,7 @@
     "After the loss of Berdaritz, survivors of the Zamora regiment and the royalist legion camped high above the approaches to Eugi. They lay between the new French posts and the southern routes out of the Baztan valley.",
     "Moncey had replaced Mauco at Saint-Jean. His detachment came from Les Aldudes and Berdaritz before dawn on 22 Messidor. The surviving royalists eventually reached Irurita."
   ],
-  "review": "The reported 4,000 include both columns. Beaulac identifies 49 prisoners specifically as French royalists. Losses from the remaining contingents are less clear.",
+  "review": "The Spanish report agrees with 22 Messidor II, 10 July, against Phipps’s 16 July. It describes three French columns. The map follows Beaulac’s two columns and intervening posts. The 49 prisoners in the French account concern only the émigrés.",
   "accuracy": "The summit, Irurita and the two French starting points establish the scale. The wood, rock face and rear of the camp follow the sequence in Beaulac. The side chosen for La Tour’s longer circuit is conjectural. His route and the pursuit in the woods are diagrammatic.",
   "sources": [
     [
@@ -28,6 +28,16 @@
       "Wikipedia · War of the Pyrenees",
       "https://en.wikipedia.org/wiki/War_of_the_Pyrenees",
       "Western Pyrenees, 10 July. Argintzu coordinates, Digonet’s command, Zamora and Saint-Simon’s legion."
+    ],
+    [
+      "Gazeta de Madrid · No. 63 · 8 August 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/063/A00943-00947.pdf",
+      "P. 943. Report sent on 25 July by Colomera. Date and command of the camp, ceiling of 700 men, the Zamora contingent and succession after Saint-Simon was wounded."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Digonet. Puts him with Moncey on 10 July but uses the name Berdaritz for the camp."
     ]
   ],
   "view": [
@@ -319,17 +329,19 @@
             "columns": 3,
             "rows": 1
           }
-        ]
+        ],
+        "people": 4000,
+        "estimate": true
       },
       {
         "name": "Spain and French royalists",
         "label": "Argintzu camp",
         "flag": "red",
-        "commandNote": "The Marquis de Saint-Simon commanded the émigré legion. His authority over Zamora is uncertain.",
+        "commandNote": "The Spanish report puts the whole camp at no more than 700. The figure includes the 240 men of Zamora.",
         "units": [
           {
             "id": "leg",
-            "name": "Légion royale",
+            "name": "Légion royale des Pyrénées",
             "short": "Saint-Simon",
             "kind": "French royalists",
             "commanders": [
@@ -339,14 +351,24 @@
             "at": "Camp rock",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Garro’s Basque company",
+                "role": "Attached to the legion"
+              },
+              {
+                "name": "Baron de Linx",
+                "role": "Sergeant major who took command when Saint-Simon fell wounded"
+              }
+            ]
           },
           {
             "id": "zam",
             "name": "Zamora regiment",
             "short": "Zamora",
             "kind": "Spanish infantry",
-            "note": "Remnants of the regiment engaged in June at Berdaritz. Their separate destination after the camp breaks up is uncertain.",
+            "note": "First Lieutenant Díaz led the detachment. The Spanish return lists 95 killed, wounded or captured. The route of those who escaped is uncertain.",
             "at": [
               -16,
               26
@@ -354,7 +376,11 @@
             "location": "Near Argintzu",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "people": 240,
+            "commanders": [
+              "Luis Díaz"
+            ]
           },
           {
             "id": "cap",
@@ -367,9 +393,276 @@
             "columns": 2,
             "rows": 1
           }
-        ]
+        ],
+        "commanders": [
+          "Claude-Anne, Marquis de Saint-Simon"
+        ],
+        "people": 700,
+        "estimate": true
       }
-    ]
+    ],
+    "strengthAt": "French march and Spanish upper limit for the camp, 10 July",
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Colomera’s report puts the entire camp under Saint-Simon and names Díaz with 240 men of Zamora. It records three French columns. Beaulac and Phipps describe two, with Beaulac also identifying connecting posts. Six places Digonet with Moncey on 10 July.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain and French royalists",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "people": {
+            "value": 700,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude-Anne, Marquis de Saint-Simon",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "dig": {
+          "name": "Main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Digonet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ],
+          "note": "Beaulac names both column leaders. The assignment of their individual starting posts is inferred."
+        },
+        "tour": {
+          "name": "Second column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "La Tour d’Auvergne",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "post": {
+          "name": "Connecting detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "leg": {
+          "name": "Légion royale des Pyrénées",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude-Anne, Marquis de Saint-Simon",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Garro’s Basque company",
+              "role": "Attached to the legion",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Baron de Linx",
+              "role": "Sergeant major who took command when Saint-Simon fell wounded",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "zam": {
+          "name": "Zamora regiment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "people": {
+            "value": 240,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis Díaz",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "cap": {
+          "name": "Captured legionaries",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 49,
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "note": "The Spanish loss list and the French prisoner figure cover different groups and cannot be added."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -525,7 +818,7 @@
     {
       "time": "Retreat",
       "title": "The camp breaks up",
-      "why": "Saint-Simon is wounded. The defenders scatter into the woods and La Tour follows. The French take the camp and its stores.",
+      "why": "Saint-Simon is wounded and the Baron de Linx takes command. The defenders scatter into the woods and La Tour follows. The French take the camp.",
       "caption": "Part of the legion escapes towards the Baztan",
       "focus": "Western shoulder",
       "watch": {

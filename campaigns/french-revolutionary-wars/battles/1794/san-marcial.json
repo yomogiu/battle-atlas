@@ -43,6 +43,21 @@
       "Wikipedia · Battle of the Baztan Valley",
       "https://en.wikipedia.org/wiki/Battle_of_the_Baztan_Valley",
       "Alternative attribution of the two thousand prisoners to the governor’s surrender alone."
+    ],
+    [
+      "Gazeta de Madrid · No. 63 · 8 August 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/063/A00943-00947.pdf",
+      "Pp. 943–44. Colomera on the crossings and the retreat of 1 August. The three bodies he singles out and the stages to Tolosa."
+    ],
+    [
+      "Gazeta de Madrid · No. 72 · 9 September 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/072/A01082-01088.pdf",
+      "P. 1085. Irun losses. Reding, Ultonia and Tui appear separately, along with the other troops of the sector."
+    ],
+    [
+      "Gazeta de Madrid · No. 66 · 19 August 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/066/A00978-00985.pdf",
+      "P. 982. Colomera to the Biscay assembly on leaving Irun, Hernani and news from the two fortresses."
     ]
   ],
   "view": [
@@ -624,7 +639,7 @@
         "commanders": [
           "Count of Colomera"
         ],
-        "commandNote": "Army command. The separate governor of Hondarribia commanded the troops inside its walls.",
+        "commandNote": "Colomera commanded the field army. Spain’s return also names Asturias, volunteers of Aragón, Catalonia and Gipuzkoa, several provincial regiments, Farnesio Cavalry and Queen’s Dragoons at Irun. Reyes held Hondarribia separately.",
         "units": [
           {
             "id": "aya",
@@ -677,11 +692,417 @@
             "at": "Hondarribia",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Regimental depots",
+                "role": "Men from several regiments. Beaulac does not enumerate them."
+              }
+            ]
+          },
+          {
+            "id": "tui",
+            "name": "Troops retiring in order",
+            "short": "Tui",
+            "kind": "Infantry",
+            "at": [
+              6,
+              -5
+            ],
+            "location": "South of Irun",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 2,
+            "note": "Colomera distinguishes three bodies that kept their order during the retreat. Their marker represents part of the force around Irun. Their starting point and spacing on the road are uncertain.",
+            "roster": [
+              {
+                "name": "Tui Provincial Regiment",
+                "role": "Tuy in the Spanish report"
+              },
+              {
+                "name": "Ultonia Infantry",
+                "role": "Withdrew under heavy losses"
+              },
+              {
+                "name": "Reding Swiss Regiment",
+                "role": "Only part retained its order. Many men of the regiment were captured."
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Colomera distinguishes Tui, Ultonia and part of Reding during the retreat. His account confirms the crossing away from the first contact. Beaulac supplies Dessein’s four battalions and the three that followed. The fortress depots are distinct from the bodies leaving Irun.",
+      "sources": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Léonard Muller",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of Colomera",
+              "rating": "documented",
+              "sources": [
+                7,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "mon": {
+          "name": "Baztan division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "people": {
+            "value": 6000,
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "del": {
+          "name": "Centre division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri-François Delaborde",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "beh": {
+          "name": "Behobia detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "des": {
+          "name": "First body at the ford",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard Dessein",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "fre": {
+          "name": "Following body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Henry-Guy-Nicolas de Frégeville",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "lam": {
+          "name": "Party from Irun",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Garrau",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Jean-Maximilien Lamarque",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "aya": {
+          "name": "Aya camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "san": {
+          "name": "San Marcial camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          }
+        },
+        "river": {
+          "name": "Lower river line",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7
+            ]
+          }
+        },
+        "town": {
+          "name": "Hondarribia garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Vicente de los Reyes",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Regimental depots",
+              "role": "Men from several regiments. Beaulac does not enumerate them.",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Beaulac puts the garrison around 600 and combines the prisoners from Irun and Hondarribia in a larger figure of 2,000."
+        },
+        "tui": {
+          "name": "Troops retiring in order",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Tui Provincial Regiment",
+              "role": "Tuy in the Spanish report",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Ultonia Infantry",
+              "role": "Withdrew under heavy losses",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Reding Swiss Regiment",
+              "role": "Only part retained its order. Many men of the regiment were captured.",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ],
+          "note": "The three names come from Colomera’s report. They do not constitute a formal brigade."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -910,15 +1331,15 @@
     {
       "time": "Retreat",
       "title": "The Spanish leave San Marcial",
-      "why": "The river force breaks away towards Oiartzun. Moncey and Delaborde see the retreat from the heights. By the time they descend the leading Spanish troops are already beyond the village.",
+      "why": "Most troops leave Irun in disorder. Tui, Ultonia and part of Reding hold together on the retreat towards Oiartzun. By the time the mountain columns descend, the leading Spanish troops are beyond the village.",
       "caption": "The retreat passes west of the mountain",
       "focus": "Oiartzun",
       "watch": {
+        "tui": "Retires in order",
         "san": "Leaves the height",
         "river": "Evacuates Irun",
         "des": "Follows through the town",
-        "fre": "Continues the pursuit",
-        "del": "Descends too late"
+        "fre": "Continues the pursuit"
       },
       "exit": [
         "aya"
@@ -1065,6 +1486,28 @@
             -19,
             23
           ]
+        ],
+        "tui": [
+          [
+            0,
+            6,
+            -5
+          ],
+          [
+            0.27,
+            -11,
+            2
+          ],
+          [
+            0.55,
+            -30,
+            16
+          ],
+          [
+            0.94,
+            -51,
+            16
+          ]
         ]
       },
       "locations": {
@@ -1073,7 +1516,8 @@
         "des": "Irun",
         "fre": "West of Oiartzun",
         "mon": "Near Oiartzun",
-        "del": "Southeast of Oiartzun"
+        "del": "Southeast of Oiartzun",
+        "tui": "West of Oiartzun"
       }
     },
     {
@@ -1100,7 +1544,8 @@
       },
       "exit": [
         "san",
-        "river"
+        "river",
+        "tui"
       ],
       "paths": {
         "lam": [

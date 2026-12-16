@@ -11,13 +11,13 @@
     "Four French columns descended on the valley in July. Moncey travelled with the largest, coming from Maya. The smaller force working down from Izpegi fought the sharpest action. A third approached between them, while the fourth came over the heights from Berdaritz.",
     "The river changes its name from Baztan to Bidasoa near Oronoz. Moncey’s main body left it at Elizondo for a march across the hills. Other battalions followed the valley road to Doneztebe, then known as Santesteban."
   ],
-  "review": "Beaulac places the movement in the night of 6 Thermidor and Delaborde’s advance on 7 Thermidor. Phipps has Moncey marching on the night of 24 July and occupying the valley on 25 July. The scenes use the night of 24–25 July without imposing an exact hour. Caro had asked to be relieved. The valley command is attributed to Urrutia.",
+  "review": "The Spanish return gives 23–24 July. Beaulac dates the start to the night of 6 Thermidor, 24 July. Phipps and Six place the occupation on the 25th. The map follows the night of 24–25 July. Madrid had announced Colomera’s appointment to succeed Caro on 22 July.",
   "accuracy": "Valley view. Erratzu and Arizkun are enlarged to show the changes of position. The bridge symbols stand for passage through the two village sectors. The precise track from Arriete is uncertain. The force for Lesaka leaves the map before the later occupation of Doneztebe. The two groups shown on the valley road come from the forces already present.",
   "sources": [
     [
       "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
       "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
-      "Castelbert de Castelverd, here rendered Castelvert in the narrative. Assigned to Moncey and present during the descent into the valley."
+      "Castelbert de Castelverd at the descent into the Baztan with Moncey. Digonet’s service in the valley, dated 25 July."
     ],
     [
       "Beaulac · Mémoires sur la dernière guerre entre la France et l’Espagne dans les Pyrénées occidentales (1801)",
@@ -33,6 +33,16 @@
       "Wikipedia · Battle of the Baztan Valley",
       "https://en.wikipedia.org/wiki/Battle_of_the_Baztan_Valley",
       "Wider dating of the offensive and alternative attribution of Spanish command. The early loss of the valley is distinguished from the collapse on the coast."
+    ],
+    [
+      "Gazeta de Madrid · No. 71 · 5 September 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/071/A01064-01072.pdf",
+      "P. 1066. Losses at the attack and withdrawal in the valley. Both Navarre battalions, grenadiers, light troops, line, militia and horse. The heading gives 23 and 24 July."
+    ],
+    [
+      "Gazeta de Madrid · No. 58 · 22 July 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/058/A00868-00875.pdf",
+      "P. 868. Appointment of Colomera to succeed Caro in Navarre and Gipuzkoa."
     ]
   ],
   "view": [
@@ -662,16 +672,18 @@
             "columns": 4,
             "rows": 2
           }
-        ]
+        ],
+        "people": 10000,
+        "estimate": true
       },
       {
         "name": "Spain",
         "label": "Baztan defences",
         "flag": "red",
         "commanders": [
-          "José de Urrutia"
+          "Count of Colomera"
         ],
-        "commandNote": "Beaulac estimates some four thousand men for the entire valley and describes the population leaving many villages.",
+        "commandNote": "Beaulac gives 4,000 in the entire valley. The Spanish return includes the 3rd Castile Grenadiers, Galicia Grenadiers and Chasseurs, África, Zamora, Asturias and the Burgos Provincial Regiment. It places none at a particular post. Colomera had army command. The local commander is uncertain.",
         "units": [
           {
             "id": "post",
@@ -719,13 +731,23 @@
             "name": "Cavalry screen",
             "short": "Horse",
             "kind": "Cavalry",
-            "note": "Covers the withdrawal on the road to Santesteban.",
+            "note": "Horsemen cover the withdrawal on the road to Santesteban. The roster lists mounted units in the valley return. Which of them furnished the screen is uncertain.",
             "at": [
               12,
               26
             ],
             "location": "Southwest of Elizondo",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Farnesio Cavalry",
+                "role": "Losses in the valley, exact place unknown"
+              },
+              {
+                "name": "Queen’s Dragoons",
+                "role": "Losses in the valley, exact place unknown"
+              }
+            ]
           },
           {
             "id": "nav",
@@ -747,9 +769,395 @@
               }
             ]
           }
-        ]
+        ],
+        "people": 4000,
+        "estimate": true
       }
-    ]
+    ],
+    "strengthAt": "Estimates for the opening of the valley operations",
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The Spanish return confirms both Navarre volunteer battalions in the valley but gives no station for either. Beaulac distinguishes four approaches within Moncey’s force. Phipps’s three columns refer to the wider offensive. The six thousand marching west were part of the original force.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "people": {
+            "value": 10000,
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of Colomera",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "iz": {
+          "name": "Izpegi column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Mounted detachment",
+              "role": "300 horse with the three battalions",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "maya": {
+          "name": "Maya column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Mounted detachment",
+              "role": "500 horse with this column",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "arr": {
+          "name": "Arriete column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "ber": {
+          "name": "Berdaritz column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "cast": {
+          "name": "Etxalar detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Castelbert de Castelverd",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "march": {
+          "name": "Main body to Lesaka",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "people": {
+            "value": 6000,
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Moncey",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "four": {
+          "name": "Valley expedition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "two": {
+          "name": "Detachment for Almandoz",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "post": {
+          "name": "Erratzu posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "house": {
+          "name": "Houses beyond the river",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "high": {
+          "name": "Defenders of the narrow ground",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "cav": {
+          "name": "Cavalry screen",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Farnesio Cavalry",
+              "role": "Losses in the valley, exact place unknown",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Queen’s Dragoons",
+              "role": "Losses in the valley, exact place unknown",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "nav": {
+          "name": "Santesteban rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Volunteers of Navarre",
+              "role": "Town detachment",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Provincial grenadiers",
+              "role": "Retire towards Donamaria",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Beaulac identifies the troops in the town. The Spanish return covers earlier losses and gives no battalion number for the later rear guard."
+        }
+      }
+    }
   },
   "scenes": [
     {

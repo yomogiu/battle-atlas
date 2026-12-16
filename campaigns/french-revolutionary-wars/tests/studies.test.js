@@ -1013,6 +1013,15 @@ test('Escalante changes wings in June and Urrutia keeps the second line until th
   assert(second.at(-1)[0] > i.pack.places.Arizkun[0]);
 });
 
+test('the separate withdrawal past Oiartzun precedes the summons to Hondarribia', () => {
+  const b = studies.get('san-marcial');
+  const troops = unit(b, 'tui');
+  assert(troops.pos[2][0] > b.pack.places.Oiartzun[0]);
+  assert(troops.pos[3][0] < b.pack.places.Oiartzun[0]);
+  assert.equal(troops.pos[4], null);
+  assert.deepEqual(unit(b, 'town').pos[3], b.pack.places.Hondarribia);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

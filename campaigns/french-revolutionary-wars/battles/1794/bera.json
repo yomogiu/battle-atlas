@@ -43,6 +43,11 @@
       "IGN · Géoplateforme, géocodage des points d’intérêt",
       "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
       "Mandale, the Redoute de la Baïonnette and Col d’Ibardin on the present frontier."
+    ],
+    [
+      "Gazeta de Madrid · No. 71 · 5 September 1794",
+      "https://www.boe.es/datos/pdfs/BOE//1794/071/A01064-01072.pdf",
+      "P. 1067. Return headed “retirada de Vera” for 25 July. Regiments reporting losses across the sector, including grenadiers, provincial troops and Ugarte’s company."
     ]
   ],
   "view": [
@@ -652,7 +657,7 @@
         "name": "Spain",
         "label": "Frontier posts above Bera",
         "flag": "red",
-        "commandNote": "Beaulac describes the garrisons by position. The total of 320 prisoners, including twelve officers, is for the action as a whole.",
+        "commandNote": "Spain’s 25 July return names the King’s Immemorial, Príncipe, Corona, África, Zamora, León, Toledo, Asturias and América, provincial troops of Tui, Trujillo and Toro and Ugarte’s company. It gives no allocation to individual posts. Beaulac’s 320 prisoners cover the whole action.",
         "units": [
           {
             "id": "west",
@@ -710,7 +715,283 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The Spanish casualty return corroborates the withdrawal from Bera on 25 July and identifies the formations involved. It gives no garrison list for either redoubt. Beaulac places Frère and the 148th with Dessein. The six thousand from Elizondo join after the engagement.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henri-François Delaborde",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7
+            ]
+          }
+        }
+      ],
+      "units": {
+        "des": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard Dessein",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "148th Demi-Brigade",
+              "role": "Principal losses reported here",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Adjutant General Frère",
+              "role": "Killed in the first attack",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "name": "Middle column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "pin": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Pinet de Saint-Naixent",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "part": {
+          "name": "Party from the barracks",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "mon": {
+          "name": "Reinforcement from Elizondo",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "people": {
+            "value": 6000,
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        "west": {
+          "name": "Western redoubt",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "star": {
+          "name": "Star redoubt",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "guard": {
+          "name": "Detached posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Marie-Louise",
+              "role": "Covers the route up from Olhette",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Sainte-Barbe",
+              "role": "On the Sare approach",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "bir": {
+          "name": "Biriatou post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
