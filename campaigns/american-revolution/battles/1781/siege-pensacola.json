@@ -12,7 +12,7 @@
     "John Campbell commanded British regulars, troops of Waldeck, American Loyalists and local forces. Choctaw, Creek and Chickasaw parties came and went under their own leaders. Some Creek communities also traded with the Spanish. Their decisions changed the course of the siege and cannot be read from a single garrison return.",
     "The comparison uses the American Battlefield Trust’s narrative estimates after the April reinforcements. The ships carried thousands of sailors as well as the men who landed. Their crews are not added to the land totals."
   ],
-  "review": "The Trust narrative gives 7,800 to 2,000, its table 7,000 to 3,500. Wikipedia gives 7,400 and 1,300 plus about 500 Native allies. Verify the Havana convoy size, Mobile route, French landing strength, command assignments and the changing numbers with Campbell. The Trust map puts nearly half of 103 killed in the explosion, its article about 100 killed. Use Queen’s Redoubt for the explosion. One account says Fort George. The town and remaining naval post surrendered on different days.",
+  "review": "The Trust narrative gives 7,800 to 2,000 and its table 7,000 to 3,500. March landings, April arrivals and personnel still afloat have different scopes. The garrison journal places sailors and Pennsylvania Loyalists in the advanced redoubt when it exploded. Published counts of the dead conflict. The lower bay post held beyond the town’s surrender.",
   "accuracy": "The map enlarges the harbor entrance and shortens the passage to the city. Markers on the Gulf represent ships farther offshore. The garrison rotates through the outworks. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -79,6 +79,46 @@
       "American Battlefield Trust · Pensacola · Spain takes West Florida",
       "https://www.battlefields.org/learn/revolutionary-war/battles/siege-pensacola",
       "The narrative supplies the comparison for the later siege and locates the decisive explosion at the Queen’s Redoubt. Its table gives different army sizes. The town passed to Spain on 10 May."
+    ],
+    [
+      "George F. Nafziger · 781NBAA · Combined Franco-Spanish squadrons off Cape Francois February 1781",
+      "https://web.archive.org/web/20170210122827id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781NBAA.PDF",
+      "February squadrons off Cape François. Palmier, Intrépide, Triton and Andromache overlap Troude’s list. The location and date differ from the April relief."
+    ],
+    [
+      "Journal of the Siege of Pensacola, March 9 to May 10, 1781",
+      "https://archive.org/details/journalofsiegeof00farm",
+      "Garrison journal. March 10–23, April 4 and 9, April 27–28, and May 8. Naval crews, 16th, 60th, Waldeck, provincial troops and Indigenous arrivals. The digitized typescript has damaged passages."
+    ],
+    [
+      "Wilbur H. Siebert · The Loyalists in West Florida and the Natchez District",
+      "https://archive.org/details/jstor-1886907",
+      "Page 476. Separate February and April strengths of the provincial corps, the garrison regiments, local Foresters and Chester at capitulation."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Pages 102–103. Monteil under Solano, names of seven French vessels and 800 men supplied by the division."
+    ],
+    [
+      "Charles Gayarré · History of Louisiana, The Spanish Domination (1854)",
+      "https://archive.org/details/historylouisian04gayagoog",
+      "Pages 138–144. Calvo’s refusal, Rousseau, four Louisiana vessels, Espeleta, Miró and the communications with Campbell and Chester."
+    ],
+    [
+      "Manuel Olmedo Checa, Real Academia de Bellas Artes de San Telmo · Bernardo de Gálvez, In memoriam (2009)",
+      "https://archive.org/details/2009bernardodegalvez",
+      "Reproduced Spanish notes 8–14 and 19–26, pp. 93–94. Calvo, the brig, Espeleta, Solano, Caxigal, 700 French, Girón, Hibernia and the loss at the advanced work."
+    ],
+    [
+      "Max von Eelking, trans. J. G. Rosengarten · The German Allied Troops in the North American War of Independence",
+      "https://archive.org/details/germanalliedtroo00eelk",
+      "Pages 223–225. Waldeck service at Pensacola and a different estimate of lives lost. The author distinguishes a diarist’s totals from his own."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Governor Chester’s letter, capitulation and garrison returns, May 10–11, pp. 275–281. Lists staff, regulars, Loyalists, Waldeck, the naval post and losses by ship."
     ]
   ],
   "view": [
@@ -473,7 +513,17 @@
             ],
             "icon": "ship",
             "location": "Southwest of Santa Rosa Island",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Capt. Rousseau",
+                "role": "Brig · in Gayarré’s account"
+              },
+              {
+                "name": "Bernardo de Gálvez",
+                "role": "On board during the passage"
+              }
+            ]
           },
           {
             "id": "lou",
@@ -487,7 +537,17 @@
             ],
             "icon": "ship",
             "location": "Southeast of Santa Rosa Island",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Schooner",
+                "role": "Louisiana flotilla"
+              },
+              {
+                "name": "Two gunboats",
+                "role": "Louisiana flotilla"
+              }
+            ]
           },
           {
             "id": "tra",
@@ -530,6 +590,9 @@
                 "name": "Felipe O’Reilly",
                 "role": "Sublieutenant, wounded 24 April"
               }
+            ],
+            "commanders": [
+              "Arturo O’Neill"
             ]
           },
           {
@@ -567,7 +630,7 @@
             "commanders": [
               "José de Ezpeleta"
             ],
-            "note": "José de Ezpeleta, governor of Mobile, commanded in the field after Gálvez was wounded. The Trust map gives 926 from Mobile. Campbell and the journal accounts mention an overland march. The route on this map represents that part of the movement.",
+            "note": "José de Ezpeleta led the Mobile contingent and took field command after Gálvez was wounded. Gayarré puts him near the Perdido on March 16. The Trust map counts 926 on March 22.",
             "rows": 2,
             "columns": 3
           },
@@ -578,7 +641,13 @@
             "kind": "Spanish colonial force",
             "note": "The Trust map gives about 1,400 from New Orleans arriving by water on 23 March. The marker represents troops ashore. Men of the New Orleans militia were among the casualties of 7 May.",
             "rows": 2,
-            "columns": 3
+            "columns": 3,
+            "roster": [
+              {
+                "name": "Esteban Miró",
+                "role": "Louisiana forces · at the Perdido in Gayarré"
+              }
+            ]
           },
           {
             "id": "eng",
@@ -587,7 +656,13 @@
             "kind": "Allied siege personnel",
             "note": "Soldiers and workers from the army took turns on the siege lines. The Trust describes rotations of 1,500 at the end of April. These were details from the existing army.",
             "rows": 2,
-            "columns": 3
+            "columns": 3,
+            "roster": [
+              {
+                "name": "Jerónimo Girón",
+                "role": "Opening of the trenches · Spanish account"
+              }
+            ]
           },
           {
             "id": "sol",
@@ -596,7 +671,10 @@
             "kind": "Spanish naval command",
             "note": "José Solano y Bote brought further troops from Cuba with the French squadron. Forewarned of a possible British fleet, the authorities in Havana had acted to strengthen Gálvez.",
             "icon": "ship",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "José Solano y Bote"
+            ]
           },
           {
             "id": "mon",
@@ -608,7 +686,17 @@
             ],
             "note": "François-Aymar de Monteil commanded the French squadron. The fleet was first sighted in April. The troops who disembarked are shown separately.",
             "icon": "ship",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Palmier, Destin, Intrépide, Triton, Actionnaire",
+                "role": "Ships with Monteil in Troude"
+              },
+              {
+                "name": "Andromaque and Serpent",
+                "role": "French frigate and corvette"
+              }
+            ]
           },
           {
             "id": "cag",
@@ -623,6 +711,9 @@
                 "name": "Francisco de Miranda",
                 "role": "Spanish officer, source on the April landing and camps"
               }
+            ],
+            "commanders": [
+              "Juan Manuel de Cagigal"
             ]
           },
           {
@@ -630,7 +721,7 @@
             "name": "French contingent · From Havana",
             "short": "French contingent",
             "kind": "French troops ashore",
-            "note": "The Trust map counts 700 French troops among the reinforcements. The siege article gives 750 soldiers as well as 1,500 French sailors. The latter are outside the land comparison.",
+            "note": "The Trust map and a Spanish account give 700. The siege article gives 750 and Troude describes a detachment of 800 from the squadron. The larger shipboard complement is excluded here.",
             "rows": 2,
             "columns": 3
           },
@@ -682,6 +773,18 @@
               {
                 "name": "Black participants",
                 "role": "Reported in the Journal study, unit affiliations uncertain"
+              },
+              {
+                "name": "Capt. James Campbell",
+                "role": "Major of brigade"
+              },
+              {
+                "name": "Henry Stuart",
+                "role": "Deputy quartermaster general"
+              },
+              {
+                "name": "Andrew Rainsford",
+                "role": "Fort adjutant and barrack master"
               }
             ]
           },
@@ -708,7 +811,7 @@
               },
               {
                 "name": "60th Foot",
-                "role": "Royal Americans, one battalion listed",
+                "role": "3rd Battalion · Royal Americans",
                 "offset": [
                   2.1,
                   0
@@ -742,7 +845,7 @@
             "name": "Provincials · Loyalist battalions",
             "short": "Provincials",
             "kind": "British provincial corps",
-            "note": "The Maryland and Pennsylvania Loyalists were organized provincial troops. West Florida’s mounted Foresters belonged to a different local establishment. The troops moved between posts.",
+            "note": "Siebert gives 310 rank and file for the two provincial battalions together on February 1 and 43 Royal Foresters on April 1. The two returns have different dates.",
             "at": [
               27,
               -20
@@ -782,7 +885,7 @@
             "name": "Royal Artillery · Garrison",
             "short": "Royal Artillery",
             "kind": "British artillery",
-            "note": "The online roster identifies Johnstone’s company, No. 7 of the 4th Battalion. Campbell also used sailors ashore. They are shown under their naval command.",
+            "note": "The Fort George return counts 32 in the Royal Artillery, including sick and wounded. A separate return names four at the naval redoubt. The company number comes from the later roster.",
             "at": [
               25,
               -14
@@ -803,7 +906,17 @@
             ],
             "rows": 2,
             "columns": 3,
-            "location": "Queen’s Redoubt"
+            "location": "Queen’s Redoubt",
+            "roster": [
+              {
+                "name": "Sailors",
+                "role": "Mentor and Port Royal"
+              },
+              {
+                "name": "Pennsylvania Loyalists",
+                "role": "Advanced redoubt, May 8"
+              }
+            ]
           },
           {
             "id": "prn",
@@ -824,14 +937,32 @@
             "name": "Barrancas · Lower bay",
             "short": "Barrancas",
             "kind": "British entrance post",
-            "note": "The post near the mouth of the bay opposed the Spanish passage. The Trust map records the last naval position giving up on 11 May, a day after the main handover.",
+            "note": "The Royal Navy redoubt surrendered on May 11. The return counts 139 people, including a lieutenant, two midshipmen and 49 seamen, plus soldiers and support personnel. They should not be added to an earlier garrison estimate.",
             "at": [
               -15,
               16
             ],
             "rows": 2,
             "columns": 3,
-            "location": "Barrancas"
+            "location": "Barrancas",
+            "roster": [
+              {
+                "name": "Royal Navy",
+                "role": "One lieutenant, two midshipmen and 49 seamen"
+              },
+              {
+                "name": "Royal Artillery",
+                "role": "Four men at the naval post"
+              },
+              {
+                "name": "16th Foot",
+                "role": "Detachment"
+              },
+              {
+                "name": "3rd Waldeck",
+                "role": "Detachment"
+              }
+            ]
           },
           {
             "id": "men",
@@ -845,7 +976,13 @@
             ],
             "icon": "ship",
             "location": "Northeast of Bay entrance",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "David Christie",
+                "role": "Midshipman · reported killed"
+              }
+            ]
           },
           {
             "id": "por",
@@ -855,7 +992,7 @@
             "commanders": [
               "Timothy Kelly"
             ],
-            "note": "Commander Timothy Kelly received orders to send his crew ashore on 23 March. The vessel’s history puts her capture on 1 April. Sailors from this same crew continued to serve on land.",
+            "note": "Kelly received orders to bring the crew ashore on March 23. The ship history dates the capture to April 1. The garrison journal reports it in the April 4 entry as the previous night.",
             "at": [
               32,
               10
@@ -869,7 +1006,7 @@
             "name": "Sailors · Shore detachments",
             "short": "Sailors",
             "kind": "Royal Navy personnel",
-            "note": "Men from Port Royal served at the works. Lieutenant William Hargood is named in the ship history for service at a naval redoubt. The sites of the parties shown here are approximate.",
+            "note": "The returns distinguish men in the town from those at the naval redoubt. They name John Blair and David Christie among the dead and list losses separately by ship.",
             "rows": 2,
             "columns": 3,
             "roster": [
@@ -925,22 +1062,1267 @@
             "commanders": [
               "Alexander McGillivray"
             ],
-            "note": "Alexander McGillivray led about eighty further Creek participants to Pensacola in the second week of April. Participants came and went. Do not add all the arrivals to a single day’s return.",
+            "note": "The April 9 journal entry names John and Alexander McGillivray with 70 Creeks. The Journal of the American Revolution gives about 80 with Alexander. These reports may cover the same arrivals.",
             "rows": 2,
-            "columns": 3
+            "columns": 3,
+            "roster": [
+              {
+                "name": "John McGillivray",
+                "role": "Also named in the April 9 entry"
+              }
+            ]
           },
           {
             "id": "chi",
             "name": "Chickasaw · Late April arrivals",
             "short": "Chickasaw",
             "kind": "Independent allied party",
-            "note": "Robert Farmar’s journal records 54 Chickasaws arriving on 27 April. Their appearance illustrates how much the composition of the defending force changed during the siege.",
+            "note": "The journal records Colbert with 54 Chickasaws around April 27–28. The later study gives April 27. The parties present changed throughout the siege.",
             "rows": 2,
             "columns": 3
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          14
+        ]
+      },
+      "summary": "The Trust’s narrative and table differ on both armies. Its map gives Spanish and French reinforcements of 3,000 and 700. The Spanish notes report 3,700 soldiers and naval personnel, including a French element listed at 700. Troude gives 800 supplied by Monteil’s division. Nafziger’s February list is for Cape François. Beatson prints separate May 10 and 11 returns for Fort George and the naval redoubt. Farmar records successive Indigenous arrivals. No single return covers all these groups.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "sides": [
+        {
+          "name": "Allied army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              13,
+              17,
+              18,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              13,
+              17,
+              18,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernardo de Gálvez",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                6,
+                13,
+                17,
+                18,
+                19
+              ]
+            },
+            {
+              "name": "José de Ezpeleta",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                18,
+                19
+              ]
+            }
+          ],
+          "people": {
+            "value": 7800,
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              13
+            ]
+          }
+        },
+        {
+          "name": "British West Florida",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              13,
+              15,
+              16,
+              18,
+              20
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              13,
+              15,
+              16,
+              18,
+              20
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Campbell",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                7,
+                13,
+                15,
+                16,
+                18
+              ]
+            }
+          ],
+          "people": {
+            "value": 2000,
+            "rating": "disputed",
+            "sources": [
+              2,
+              5,
+              13
+            ]
+          }
+        }
+      ],
+      "units": {
+        "cal": {
+          "name": "San Ramón · José Calvo de Irazábal",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              18,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              18,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Calvo de Irazábal",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                18,
+                19
+              ]
+            }
+          ]
+        },
+        "brg": {
+          "name": "Gálveztown · Gálvez aboard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10,
+              18,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10,
+              18,
+              19
+            ]
+          },
+          "roster": [
+            {
+              "name": "Capt. Rousseau",
+              "role": "Brig · in Gayarré’s account",
+              "rating": "documented",
+              "sources": [
+                18
+              ]
+            },
+            {
+              "name": "Bernardo de Gálvez",
+              "role": "On board during the passage",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                18,
+                19
+              ]
+            }
+          ],
+          "note": "The brig’s name is secure. Paullin’s evidence for West Florida counsels against equating the two ships."
+        },
+        "lou": {
+          "name": "Louisiana · Three other vessels",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              18
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              18
+            ]
+          },
+          "roster": [
+            {
+              "name": "Schooner",
+              "role": "Louisiana flotilla",
+              "rating": "documented",
+              "sources": [
+                18
+              ]
+            },
+            {
+              "name": "Two gunboats",
+              "role": "Louisiana flotilla",
+              "rating": "documented",
+              "sources": [
+                18
+              ]
+            }
+          ]
+        },
+        "tra": {
+          "name": "Main convoy · From Havana",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              18
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              18
+            ]
+          }
+        },
+        "gal": {
+          "name": "Gálvez · Spanish headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              13,
+              18,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              13,
+              18,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernardo de Gálvez",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                5,
+                13,
+                18,
+                19
+              ]
+            }
+          ]
+        },
+        "one": {
+          "name": "O’Neill · Hibernia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Arturo O’Neill",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "people": {
+            "value": 319,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "roster": [
+            {
+              "name": "Felipe O’Reilly",
+              "role": "Sublieutenant, wounded 24 April",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The Spanish notes confirm Hibernia’s participation. The exact contingent and O’Reilly’s identification remain dependent on the siege article."
+        },
+        "cub": {
+          "name": "Havana · Initial force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              19
+            ]
+          },
+          "children": [
+            {
+              "name": "Mallorca",
+              "role": "Spanish regulars",
+              "rating": "limited",
+              "sources": [
+                2,
+                19
+              ]
+            },
+            {
+              "name": "Havana militia",
+              "role": "Including free Black and mixed-race Cubans",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The Spanish account mentions Hibernia and a second grenadier company. The digital text of that company’s name is unclear."
+        },
+        "ezp": {
+          "name": "Ezpeleta · Mobile column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              18,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              18,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José de Ezpeleta",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                18,
+                19
+              ]
+            }
+          ]
+        },
+        "new": {
+          "name": "New Orleans · Relief from Louisiana",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              18
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              18
+            ]
+          },
+          "roster": [
+            {
+              "name": "Esteban Miró",
+              "role": "Louisiana forces · at the Perdido in Gayarré",
+              "rating": "documented",
+              "sources": [
+                18
+              ]
+            }
+          ],
+          "note": "Gayarré describes an earlier rendezvous. The Trust counts arrivals by sea."
+        },
+        "eng": {
+          "name": "Engineers · Working parties",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              13,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              13,
+              19
+            ]
+          },
+          "roster": [
+            {
+              "name": "Jerónimo Girón",
+              "role": "Opening of the trenches · Spanish account",
+              "rating": "documented",
+              "sources": [
+                19
+              ]
+            }
+          ]
+        },
+        "sol": {
+          "name": "Solano · Relief from Havana",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              17,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              17,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Solano y Bote",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                17,
+                19
+              ]
+            }
+          ]
+        },
+        "mon": {
+          "name": "Monteil · French squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              11,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              11,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Aymar de Monteil",
+              "rating": "documented",
+              "sources": [
+                2,
+                11,
+                17
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Palmier, Destin, Intrépide, Triton, Actionnaire",
+              "role": "Ships with Monteil in Troude",
+              "rating": "documented",
+              "sources": [
+                17
+              ]
+            },
+            {
+              "name": "Andromaque and Serpent",
+              "role": "French frigate and corvette",
+              "rating": "documented",
+              "sources": [
+                17
+              ]
+            }
+          ]
+        },
+        "cag": {
+          "name": "Cagigal · Spanish reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan Manuel de Cagigal",
+              "rating": "documented",
+              "sources": [
+                2,
+                19
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Francisco de Miranda",
+              "role": "Spanish officer, source on the April landing and camps",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "fra": {
+          "name": "French contingent · From Havana",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              17,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              17,
+              19
+            ]
+          },
+          "note": "Totals of 700, 750 and 800 may count different service categories."
+        },
+        "light": {
+          "name": "Spanish light infantry · Forward party",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              15
+            ]
+          },
+          "note": "The garrison journal describes occupation of the ruins without identifying all the Spanish participants."
+        },
+        "camp": {
+          "name": "Campbell · Fort George",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              13,
+              15,
+              16,
+              18,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              7,
+              13,
+              15,
+              16,
+              18,
+              21
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Campbell",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                7,
+                13,
+                15,
+                16,
+                18,
+                21
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Peter Chester",
+              "role": "Civil governor of British West Florida",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                16,
+                18,
+                21
+              ]
+            },
+            {
+              "name": "Alexander Cameron",
+              "role": "British Indian Department",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Black participants",
+              "role": "Reported in the Journal study, unit affiliations uncertain",
+              "rating": "limited",
+              "sources": [
+                5,
+                15
+              ]
+            },
+            {
+              "name": "Capt. James Campbell",
+              "role": "Major of brigade",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            },
+            {
+              "name": "Henry Stuart",
+              "role": "Deputy quartermaster general",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            },
+            {
+              "name": "Andrew Rainsford",
+              "role": "Fort adjutant and barrack master",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            }
+          ]
+        },
+        "foot": {
+          "name": "Regulars · British line",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              21
+            ]
+          },
+          "children": [
+            {
+              "name": "16th Foot",
+              "role": "British line",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                15,
+                16,
+                21
+              ]
+            },
+            {
+              "name": "60th Foot",
+              "role": "3rd Battalion · Royal Americans",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                15,
+                16,
+                21
+              ]
+            }
+          ]
+        },
+        "wal": {
+          "name": "Waldeck · German contingent",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              20,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              20,
+              21
+            ]
+          },
+          "roster": [
+            {
+              "name": "Konrad von Horn",
+              "role": "Officer listed in the siege article, precise station uncertain",
+              "rating": "limited",
+              "sources": [
+                2,
+                20
+              ]
+            }
+          ],
+          "note": "Eelking records von Horn in the West Florida theater. His particular station in the siege remains uncertain."
+        },
+        "loy": {
+          "name": "Provincials · Loyalist battalions",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              21
+            ]
+          },
+          "children": [
+            {
+              "name": "Maryland Loyalists",
+              "role": "1st Battalion",
+              "rating": "documented",
+              "sources": [
+                2,
+                16,
+                21
+              ]
+            },
+            {
+              "name": "Pennsylvania Loyalists",
+              "role": "Provincial infantry",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                15,
+                16,
+                21
+              ]
+            },
+            {
+              "name": "West Florida Foresters",
+              "role": "Mounted troops",
+              "rating": "documented",
+              "sources": [
+                2,
+                16,
+                21
+              ]
+            }
+          ]
+        },
+        "art": {
+          "name": "Royal Artillery · Garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              21
+            ]
+          },
+          "note": "The journal names Johnstone and Siebert lists a company. Its number rests on the compiled list."
+        },
+        "que": {
+          "name": "Queen’s Redoubt · Advanced post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              15,
+              16,
+              20
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              15,
+              16,
+              20
+            ]
+          },
+          "roster": [
+            {
+              "name": "Sailors",
+              "role": "Mentor and Port Royal",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            },
+            {
+              "name": "Pennsylvania Loyalists",
+              "role": "Advanced redoubt, May 8",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            }
+          ],
+          "note": "The garrison journal identifies naval personnel and provincials at the advanced post. Counts of the dead differ substantially."
+        },
+        "prn": {
+          "name": "Prince of Wales · Middle post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        },
+        "bar": {
+          "name": "Barrancas · Lower bay",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              18,
+              19,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              18,
+              19,
+              21
+            ]
+          },
+          "roster": [
+            {
+              "name": "Royal Navy",
+              "role": "One lieutenant, two midshipmen and 49 seamen",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Four men at the naval post",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            },
+            {
+              "name": "16th Foot",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            },
+            {
+              "name": "3rd Waldeck",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            }
+          ]
+        },
+        "men": {
+          "name": "Mentor · Royal Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              15,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              15,
+              21
+            ]
+          },
+          "roster": [
+            {
+              "name": "David Christie",
+              "role": "Midshipman · reported killed",
+              "rating": "documented",
+              "sources": [
+                21
+              ]
+            }
+          ]
+        },
+        "por": {
+          "name": "Port Royal · Timothy Kelly",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              8,
+              15,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              8,
+              15,
+              21
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Timothy Kelly",
+              "rating": "limited",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "The date of the ship’s capture differs between source 8 and the early April journal."
+        },
+        "sai": {
+          "name": "Sailors · Shore detachments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              8,
+              9,
+              15,
+              21
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              8,
+              9,
+              15,
+              21
+            ]
+          },
+          "roster": [
+            {
+              "name": "William Hargood",
+              "role": "Lieutenant, Port Royal, credited with command at a naval redoubt",
+              "rating": "limited",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "John Blair",
+              "role": "Midshipman, Port Royal, lost in the advanced redoubt",
+              "rating": "documented",
+              "sources": [
+                8,
+                21
+              ]
+            }
+          ],
+          "note": "The journal confirms that sailors from both ships served in the advanced post."
+        },
+        "cho": {
+          "name": "Choctaw parties · Around the camps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "cre": {
+          "name": "Creek parties · Early arrivals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          },
+          "roster": [
+            {
+              "name": "Tallapoosa Creek leaders",
+              "role": "Separate contacts with the Spanish over provisions, no single allegiance implied",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "mcg": {
+          "name": "McGillivray · Creek arrivals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander McGillivray",
+              "rating": "documented",
+              "sources": [
+                5,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John McGillivray",
+              "role": "Also named in the April 9 entry",
+              "rating": "documented",
+              "sources": [
+                15
+              ]
+            }
+          ],
+          "note": "Farmar and the later study differ by ten. The men in these reports are counted once."
+        },
+        "chi": {
+          "name": "Chickasaw · Late April arrivals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              15
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "As the British prepared to leave Charleston, General Alexander Leslie still needed provisions, wood and water. Nathanael Greene’s army watched the approaches. A small encounter at James Island and an agreement about entry into the city belong to the same final month of occupation.",
     "One story recorded by Major Keating Simons has Francis Marion deliberately leaving a British watering party alone. In the same letter Simons remembers the deaths in an action against another party on James Island."
   ],
-  "review": "Verify Captain William Wilmot’s company, Lieutenant Moore, William Smith, William Dansey, the 70 and 300-plus estimates and losses. The battle article relies heavily on one source. Lossing gives September and mentions John’s Island. Simons and Simms locate the fighting on James Island and the Journal supports November. Check the entry detachment, the reported exclusion of militia, fleet size and civilian totals.",
+  "review": "Johnson dates the James Island action to 14 November, distinguishing the earlier watch on John’s Island. Heitman confirms Wilmot’s transfer to the 2nd Maryland but gives 4 November on John’s Island. Moore’s spelling, Smith’s identity and the opposing detachment remain uncertain. Moultrie describes Wayne’s entry and his own place in the later procession. The escort totals differ slightly.",
   "accuracy": "The islands and peninsula are diagrammatic. The approach across the Ashley represents a longer route. The map separates two provisioning parties and condenses the harbor traffic into one ship. Civilian figures follow routes of travel. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -63,6 +63,26 @@
       "Journal of the American Revolution · Loyalist Slave-Owning Refugees in Postwar Jamaica",
       "https://allthingsliberty.com/2021/04/loyalist-slave-owning-refugees-in-postwar-jamaica/",
       "Loyalist households moving through Charleston and Savannah, continued enslavement on the transports and Jamaican destinations."
+    ],
+    [
+      "William Moultrie · Memoirs of the American Revolution, vols. 1–2",
+      "https://archive.org/details/memoirsofamerica12moul",
+      "Memoirs, vol. II, p. 343 and the section Evacuation. James Island, the agreement with Leslie, Wayne’s three contingents, the hour of entry and Moultrie’s own position with Gist behind Greene and Mathews."
+    ],
+    [
+      "William Johnson · Sketches of the Life and Correspondence of Nathanael Greene, vol. II",
+      "https://archive.org/details/SketchesOfTheLifeAndCorrespondenceOfNathanaelGreeneVol.ii",
+      "Final campaign, Wilmot on 14 November and Lieutenant More, then the evacuation, pp. 566–567. Wayne’s column and the later mounted escort. The account of the November action overlaps Simms."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entry for William Wilmot. Promoted to captain, transferred to the 2nd Maryland on 1 January 1781. The entry dates his death on John’s Island to 4 November."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, II",
+      "https://archive.org/details/memoirsofwarin02leeh",
+      "Final campaign after the Combahee. Terms under discussion between Mathews and Leslie, the movements of the army and the evacuation."
     ]
   ],
   "view": [
@@ -298,7 +318,7 @@
             "name": "Wilmot · Maryland party",
             "short": "Wilmot",
             "kind": "Captain",
-            "note": "The Journal places William Wilmot in the 2nd Maryland. Simms describes a command watching the Stono from the John’s Island area. His men form part of the James Island episode.",
+            "note": "Johnson puts Wilmot at the Stono, crossing to James Island. Moultrie names Wilmot near Fort Johnson. Johnson calls his second Lieutenant More and reports another wounded prisoner without naming him. An identification with Smith is possible but unproved.",
             "at": [
               -44,
               24
@@ -313,8 +333,11 @@
               },
               {
                 "name": "Lieutenant Moore",
-                "role": "Wounded and captured according to Simms"
+                "role": "Second in command, wounded and captured · More in Johnson"
               }
+            ],
+            "commanders": [
+              "William Wilmot"
             ]
           },
           {
@@ -333,23 +356,62 @@
           },
           {
             "id": "ent",
-            "name": "Advance · City detachment",
-            "short": "Advance",
+            "name": "Wayne · City detachment",
+            "short": "Wayne",
             "kind": "Continental troops",
-            "note": "Lossing places an American detachment in charge of the city at about eleven. The exact composition is unverified. Kościuszko’s biography includes him in the returning army.",
+            "note": "Moultrie lists 300 light infantry, 80 of Lee’s cavalry and 20 artillerymen. Johnson agrees on the infantry and the other arms. Wayne followed the British into town and took post about eleven. The separate afternoon escort may include men already counted.",
             "rows": 2,
-            "columns": 2
+            "columns": 2,
+            "commanders": [
+              "Anthony Wayne"
+            ],
+            "people": 400,
+            "roster": [
+              {
+                "name": "Light infantry",
+                "role": "300 in both accounts"
+              },
+              {
+                "name": "Lee’s cavalry",
+                "role": "80 according to Moultrie"
+              },
+              {
+                "name": "Artillery",
+                "role": "20 according to Moultrie"
+              }
+            ]
           },
           {
             "id": "gov",
             "name": "State officers · Civil government",
             "short": "State officers",
             "kind": "Public officials",
-            "note": "Governor John Mathews entered with the civil officers, escorted by Greene. William Dobein James reports that militia were excluded from the ceremony.",
+            "note": "Moultrie places himself and Gist behind the governor and Greene at three. He puts 30 dragoons with an officer in front and 180 cavalry behind. Johnson gives the escort as 200. Keep both estimates separate from Wayne’s morning command.",
             "rows": 2,
             "columns": 2,
             "icon": "citizen",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "John Mathews"
+            ],
+            "roster": [
+              {
+                "name": "Mordecai Gist",
+                "role": "In the procession with Moultrie"
+              },
+              {
+                "name": "William Moultrie",
+                "role": "Participant and memoirist"
+              },
+              {
+                "name": "Lee’s dragoons",
+                "role": "Officer and 30 in front according to Moultrie"
+              },
+              {
+                "name": "Rear escort",
+                "role": "180 according to Moultrie"
+              }
+            ]
           }
         ]
       },
@@ -400,7 +462,10 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "East of James Island"
+            "location": "East of James Island",
+            "commanders": [
+              "William Dansey"
+            ]
           },
           {
             "id": "rei",
@@ -457,7 +522,636 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "No Nafziger table located for these actions. Moultrie and Johnson both identify Wayne at the head of the first detachment. The count of 400 adds Moultrie’s three categories. His account separates this from the civil entry with Greene at three. Johnson’s 14 November account is followed for Wilmot’s last action, despite conflicts in Heitman and Lossing. The names of Dansey and Smith and the two November strength estimates lack a second return.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "Continental and South Carolina forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British garrison and evacuation",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Leslie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gre": {
+          "name": "Greene · Main army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                11,
+                12,
+                14
+              ]
+            }
+          ]
+        },
+        "kos": {
+          "name": "Kościuszko · Detached force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              6,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              6,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Tadeusz Kościuszko",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Smith",
+              "role": "Assisted the Americans, capture reported in the battle article",
+              "rating": "limited",
+              "sources": [
+                5,
+                12
+              ]
+            }
+          ]
+        },
+        "wil": {
+          "name": "Wilmot · Maryland party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              9,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              9,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Wilmot",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                9,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Wilmot",
+              "role": "Captain, 2nd Maryland, killed",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                9,
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Lieutenant Moore",
+              "role": "Second in command, wounded and captured · More in Johnson",
+              "rating": "documented",
+              "sources": [
+                3,
+                12
+              ]
+            }
+          ]
+        },
+        "mari": {
+          "name": "Marion · Militia outside the city",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        },
+        "ent": {
+          "name": "Wayne · City detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Wayne",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 400,
+            "rating": "documented",
+            "sources": [
+              11,
+              12
+            ]
+          },
+          "roster": [
+            {
+              "name": "Light infantry",
+              "role": "300 in both accounts",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Lee’s cavalry",
+              "role": "80 according to Moultrie",
+              "rating": "documented",
+              "sources": [
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Artillery",
+              "role": "20 according to Moultrie",
+              "rating": "documented",
+              "sources": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "gov": {
+          "name": "State officers · Civil government",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Mathews",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Mordecai Gist",
+              "role": "In the procession with Moultrie",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "William Moultrie",
+              "role": "Participant and memoirist",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Lee’s dragoons",
+              "role": "Officer and 30 in front according to Moultrie",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Rear escort",
+              "role": "180 according to Moultrie",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "les": {
+          "name": "Leslie · Charleston",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              7,
+              8,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              7,
+              8,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Leslie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                7,
+                8,
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Alexander Leslie",
+              "role": "Commander in Charleston",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                7,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "William Dansey",
+              "role": "Command at James Island per battle article",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "dan": {
+          "name": "Dansey · James Island",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Dansey",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "rei": {
+          "name": "Reinforcements · James Island",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "wat": {
+          "name": "Water party · Lamprere’s Point",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "civ": {
+          "name": "Evacuees · Households and displaced people",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              8,
+              10,
+              11,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              8,
+              10,
+              11,
+              14
+            ]
+          }
+        },
+        "shi": {
+          "name": "Shipping · Evacuation fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              10,
+              11,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              10,
+              11,
+              14
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -620,7 +1314,7 @@
       "time": "13 Dec",
       "title": "The army approaches the Neck",
       "focus": "Charleston Neck",
-      "caption": "An agreement sets the sequence of departure and entry. Greene’s army crosses the Ashley on 13 December. British troops finish their preparations to sail. Militia remain outside the coming ceremony.",
+      "caption": "Wayne’s advance crosses the Ashley on 13 December. Leslie and Wayne agree on the sequence of departure and entry. Militia remain outside the coming ceremony.",
       "why": "James and Simms say civil officials excluded militia. Their exclusion changes who appears in accounts of the formal entry, even though militia had served throughout the campaign.",
       "watch": {
         "gre": "Crosses the Ashley",
@@ -716,7 +1410,7 @@
       "time": "11 am",
       "title": "Continental troops take possession",
       "focus": "Charleston",
-      "caption": "By about eleven an American detachment takes formal possession of the city. Kościuszko is among the troops returning to Charleston. It is more than two and a half years since the surrender to the British.",
+      "caption": "Wayne’s detachment takes possession of the city at about eleven. Kościuszko is among the returning Americans. It has been more than two and a half years since the British took Charleston.",
       "why": "The detachment reaches the city before the ceremonial arrival of Greene and the state officers. An account of all the Americans who eventually enter would overstate the size of that first party.",
       "watch": {
         "ent": "In the city",

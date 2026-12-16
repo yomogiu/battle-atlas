@@ -11,7 +11,7 @@
     "In South Carolina’s New Acquisition District, Patriot militia continued to assemble after the fall of Charleston. Lieutenant Colonel George Turnbull sent Christian Huck out from Rocky Mount to look for their leaders. Raids on local families helped draw men to the militia.",
     "On 11 July Huck’s party took prisoners at the McClure home on Fishing Creek and questioned Martha Bratton at her farm. That night the party stopped at the nearby plantation of James Williamson. Word of the camp reached the local militia."
   ],
-  "review": "Lossing and two state encyclopedia entries support 133 militia. Wikipedia gives about 150 arriving in its narrative and 250 in its summary. Check the number of attacking parties, officer assignments and losses. Fore names James McClure in the command list, while the Bratton biography identifies John. Many details of civilian involvement rest on later family accounts.",
+  "review": "The encyclopedia gives 133 militia. McCrady applies that figure to an earlier march by Hill and Neel. He describes no more than 260 men remaining on the approach. The two groups on the map are approximate. The early and revised British loss reports disagree.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "South Carolina Encyclopedia · William Bratton",
       "https://www.scencyclopedia.org/sce/entries/bratton-william/",
       "Names John McClure among the local officers and gives independent biographical context for Bratton’s rank and service."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Page 93 on Huck’s three contingents. Compare Turnbull’s initial report as transmitted on p. 121 with the later revision of the losses."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 593–598, Hill and Neel, James McClure’s capture, John and Hugh receiving the news, Bratton’s party and the two approaches."
+    ],
+    [
+      "Elizabeth F. Ellet · The Women of the American Revolution, vol. I",
+      "https://archive.org/details/womenofamericanr01elleuoft",
+      "Martha Bratton, pp. 237–244. Local tradition on Turnbull’s orders, Bratton, McClure and the family’s role."
     ]
   ],
   "view": [
@@ -174,7 +189,11 @@
         "name": "Bratton and fellow district officers",
         "label": "Patriot militia",
         "commanders": [
-          "Bratton"
+          "William Bratton",
+          "William Hill",
+          "Andrew Neel",
+          "Edward Lacey",
+          "John McClure"
         ],
         "people": 133,
         "estimate": true,
@@ -185,7 +204,7 @@
             "short": "Bratton",
             "kind": "South Carolina militia",
             "commanders": [
-              "Bratton"
+              "William Bratton"
             ],
             "note": "William Bratton was among several officers who agreed on the march. The roster groups officers by party for clarity. The surviving accounts differ on command.",
             "at": [
@@ -222,7 +241,7 @@
             "commanders": [
               "Andrew Neel"
             ],
-            "note": "Andrew Neel appears as Neil in Lossing. Edward Lacey also took part. The two groups on the map represent men approaching opposite ends of the lane.",
+            "note": "Andrew Neel appears as Neil in Lossing. McCrady places him with Bratton and gives the other party to Lacey. The markers represent the two approaches. The exact distribution of the men is uncertain.",
             "at": [
               -42,
               -12
@@ -257,7 +276,7 @@
             "commanders": [
               "John McClure"
             ],
-            "note": "John McClure’s men joined the attack. Lossing describes them following the fugitives toward Rocky Mount. They form part of the district total.",
+            "note": "McCrady distinguishes Captain John McClure, who rode with Bratton, from James, a prisoner. The Bratton biography also gives John. Lossing describes McClure’s pursuit toward Rocky Mount.",
             "at": [
               -55,
               -18
@@ -266,7 +285,8 @@
             "columns": 4,
             "location": "Northwest of Fishing Creek approach"
           }
-        ]
+        ],
+        "commandNote": "Several district officers brought parties to the action. Their joint listing does not establish a sole commander or the division of the two wings."
       },
       {
         "name": "Huck’s detachment from Rocky Mount",
@@ -285,7 +305,7 @@
             "commanders": [
               "Christian Huck"
             ],
-            "note": "Captain Christian Huck led the expedition. Wikipedia estimates that he brought about 35 dragoons, 20 New York Volunteers and 60 militia. The state accounts round this to 120.",
+            "note": "Tarleton gives 35 Legion dragoons, 20 mounted New York Volunteers and about 60 militia. The earlier report gives 30 to 40 from the Legion. Both fit an estimate near 120.",
             "at": [
               -24,
               11
@@ -324,7 +344,386 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The British report gives 30 to 40 from the Legion, 20 mounted New York Volunteers and 60 militia. Tarleton uses 35 for the Legion. The resulting 110–120 supports the estimate for Huck. The militia figure of 133 may describe Hill and Neel before the parties joined. McCrady names James McClure among the prisoners and Captain John McClure with Bratton. The sources agree more closely on who took part than on party sizes.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Bratton and fellow district officers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Bratton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "William Hill",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Andrew Neel",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Edward Lacey",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "John McClure",
+              "rating": "disputed",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 133,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          }
+        },
+        {
+          "name": "Huck’s detachment from Rocky Mount",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Christian Huck",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 120,
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          }
+        }
+      ],
+      "units": {
+        "bra": {
+          "name": "Bratton · District militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Bratton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "William Bratton",
+              "role": "South Carolina militia",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "William Hill",
+              "role": "South Carolina militia",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "nee": {
+          "name": "Neel · Second party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Neel",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Andrew Neel",
+              "role": "South Carolina militia",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Edward Lacey",
+              "role": "South Carolina militia",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            }
+          ],
+          "note": "McCrady pairs Bratton and Neel in one of the two parties. These two marker groups are illustrative."
+        },
+        "mcc": {
+          "name": "McClure · Mounted party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John McClure",
+              "rating": "disputed",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            }
+          ],
+          "note": "The biographical and family accounts favor John. The Williamson’s Plantation entry gives James in the command list."
+        },
+        "huc": {
+          "name": "Huck · British Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Christian Huck",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "ny": {
+          "name": "New York Volunteers · Detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          }
+        },
+        "mil": {
+          "name": "Local Loyalists · Militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

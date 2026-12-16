@@ -11,7 +11,7 @@
     "At Sag Harbor in May, Samuel Holden Parsons had stayed in Connecticut and sent Meigs across the Sound. In August Parsons crossed in person with a Connecticut regiment under Samuel Blachley Webb. At Setauket a Loyalist detachment had taken over the Presbyterian meeting house.",
     "The landing succeeded. The attempt to take the post failed. The time available before the return crossing now weighed on every decision."
   ],
-  "review": "The Journal confirms Parsons, the date and outcome. The landing site, the 500 and 260 estimates, the three-hour engagement and the captured horses rest mainly on the battle article. Check Webb’s report, the identity of the Loyalist companies in Hewlett’s detachment and the strength of the boat guard. The December crossing is a separate expedition.",
+  "review": "Hall gives about 500 with Parsons and 260 with Hewlett. Onderdonk prints the surrender correspondence and names three captains. The Queens militia turned back. Hall places the landing at Crane’s Neck and Onderdonk at Mount Misery. The exact boat guard and Webb’s casualty report remain uncertain.",
   "accuracy": "The Sound is narrowed. Fairfield and Crane’s Neck represent the two shores. The meeting house stands for the entire post. The headquarters marker travels with Webb’s troops. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -38,6 +38,16 @@
       "Journal of the American Revolution · Maintaining Normalcy in British-Occupied Brookhaven",
       "https://allthingsliberty.com/2018/07/maintaining-normalcy-in-british-occupied-brookhaven-eastern-long-island-new-york/",
       "Caroline Church and the fortified Presbyterian meeting house stood across the green from one another. The account reports a hospital at Caroline after the summer action."
+    ],
+    [
+      "Charles S. Hall · Life and Letters of Samuel Holden Parsons",
+      "https://archive.org/details/lifelettersofsam01hall",
+      "Pages 108–110. Putnam and Parsons, August 16 orders, the Fairfield order of August 21, the landing, horses and August 29 directions to Webb."
+    ],
+    [
+      "Henry Onderdonk, Jr. · Revolutionary Incidents of Suffolk and Kings Counties",
+      "https://archive.org/details/revolutionaryinc00onde",
+      "Item 634, pp. 65–68. Gaine’s August 25 account, the surrender correspondence, Onderdonk’s annotation naming the three captains and Kemble’s commendation."
     ]
   ],
   "view": [
@@ -236,10 +246,10 @@
           },
           {
             "id": "boa",
-            "name": "Whaleboats · From Fairfield",
+            "name": "Crossing · From Fairfield",
             "short": "Whaleboats",
             "kind": "Transport",
-            "note": "The expedition crossed in open boats. Their number, crews and the guard that remained by them are uncertain. The men at the meeting house come from the force carried in these boats.",
+            "note": "Putnam authorized boats for four or five hundred. Parsons later ordered Webb to guard whaleboats. The accounts also mention privateers and sloops. The number and crews are uncertain.",
             "at": [
               -17,
               -26
@@ -274,11 +284,272 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Presbyterian meeting house"
+            "location": "Presbyterian meeting house",
+            "roster": [
+              {
+                "name": "Captain Lister",
+                "role": "Garrison officer named in Onderdonk’s annotation"
+              },
+              {
+                "name": "Captain Hewlett",
+                "role": "Garrison officer named in Onderdonk’s annotation"
+              },
+              {
+                "name": "Captain Allison",
+                "role": "Garrison officer named in Onderdonk’s annotation"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Putnam authorized transport for 400–500. Hall and the Loyalist press give about 500 on the expedition. Hall and Onderdonk give 260 at the post. The separate Queens militia turned back. Three captains are named but company strengths are missing. Accounts differ on the landing place and vessels. Hall reports twelve or thirteen horses.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Continental expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Holden Parsons",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          }
+        },
+        {
+          "name": "Loyalists at Setauket",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Hewlett",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 260,
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          }
+        }
+      ],
+      "units": {
+        "par": {
+          "name": "Parsons · Expedition command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Holden Parsons",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "web": {
+          "name": "Webb · Additional Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Blachley Webb",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Samuel Blachley Webb",
+              "role": "Colonel",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Zachariah Greene",
+              "role": "Refugee on the expedition according to the battle account",
+              "rating": "limited",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "Parsons’s order names Webb. It does not establish that all 500 belonged to the same regiment or place Greene in a particular company."
+        },
+        "boa": {
+          "name": "Crossing · From Fairfield",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "note": "The August 29 order mentions whaleboats. The contemporary newspaper reports three privateers. Neither gives a guard roster."
+        },
+        "hew": {
+          "name": "Hewlett · Meeting house",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Hewlett",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captain Lister",
+              "role": "Garrison officer named in Onderdonk’s annotation",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Captain Hewlett",
+              "role": "Garrison officer named in Onderdonk’s annotation",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Captain Allison",
+              "role": "Garrison officer named in Onderdonk’s annotation",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "The return of the approaching militia is distinct from the garrison of Queens County Loyalists. Its company organization is less clear than the names of the officers."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -311,7 +582,7 @@
       "time": "Night",
       "title": "A crossing from Fairfield",
       "focus": "Long Island Sound",
-      "caption": "The expedition rows across the Sound. Before morning the boats reach Crane’s Neck, west of Setauket. The troops march toward the village.",
+      "caption": "The expedition crosses the Sound before dawn. This view follows Hall to Crane’s Neck, west of Setauket. Onderdonk’s annotation puts the landing at Mount Misery, northeast of the post.",
       "why": "The boats are also needed for the return. Parsons has no assurance that the Sound will remain clear of British shipping throughout the day.",
       "watch": {
         "boa": "Reaches the north shore"
@@ -348,7 +619,7 @@
       "time": "22 Aug",
       "title": "Hewlett declines to surrender",
       "focus": "Presbyterian meeting house",
-      "caption": "Parsons sends a demand for surrender. Hewlett refuses. An exchange lasting about three hours leaves his detachment in possession of the meeting house. Webb reports one man wounded.",
+      "caption": "Parsons demands surrender. Hewlett refuses. After two or three hours his detachment still holds the meeting house. The American wounded figure attributed to Webb differs from the Loyalist newspaper report.",
       "why": "The battle account places Zachariah Greene, a refugee from Long Island, with the expedition. He later served as minister to this same congregation. His company and station are unknown.",
       "watch": {
         "web": "Outside the post",

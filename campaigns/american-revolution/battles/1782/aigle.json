@@ -11,7 +11,7 @@
     "Two French frigates brought money, dispatches, supplies and passengers across the Atlantic for the French forces in America. Louis-René de Latouche commanded Aigle. Vallongue commanded Gloire. Earlier in September they had met Hector, a former French ship captured at the Saintes.",
     "One of the passengers was the duc de Lauzun. Ill with fever, he remembered seeing seven British ships under full sail. His account of what came ashore helps explain how a voyage that ended with the loss of a frigate still delivered much of its cargo."
   ],
-  "review": "Lauzun saw seven ships. The action article counts four in its table and mentions five with the prize Sophie in its narrative. Check the 12–13 September sightings, the pilot, Racoon’s fate, prisoner exchanges and the reported 600 captives. The account naming Rochambeau himself as a passenger conflicts with Lauzun’s memoir. He received a summons from Rochambeau in camp. Other passenger names are provisional.",
+  "review": "Elphinstone reports Sophie’s capture and the transfer of 150 men from Warwick and Lion under Lieutenant Lock. This accounts for five pursuing vessels. Lauzun recalls seven sail in sight. Elphinstone’s 600 describes those aboard before the evacuation, not a count of prisoners. He names Vioménil, Montmorency, Lauzun and Fleury among those ashore. The remaining passenger names need a manifest.",
   "accuracy": "Cape Henlopen is on the western shore. The landing side is conjectural. A halt in open water represents the shoals. No precise channel or grounding coordinates are known here. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -58,6 +58,26 @@
       "Wikipedia · George Elphinstone",
       "https://en.wikipedia.org/wiki/George_Elphinstone,_1st_Viscount_Keith",
       "Command aboard Warwick and the capture of the frigate in Delaware Bay."
+    ],
+    [
+      "George F. Nafziger · 782NXAA · Royal Navy squadrons in North America, 1782",
+      "https://web.archive.org/web/20170126225132id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/782NXAA.pdf",
+      "Pages 1–2, Digby’s North American station. Lion, Warwick, Bonetta and Vestal. No account of temporary prizes or of the chase."
+    ],
+    [
+      "The Remembrancer, or Impartial Repository of Public Events, vol. XIV (1782)",
+      "https://archive.org/details/TheRemembrancerOrImpartialRepositoryOfPublicEventsvol.14",
+      "Pigot, 9 October, enclosure from Warwick, pp. 376–378. Elphinstone on Sophie, Lock, Keats, Fox, the four passengers, the pilot and recovery on 17 September."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 548–551. Names Fooks in Lion. The rest follows Elphinstone closely and does not constitute a second witness to his orders."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Pages 209–210. French captains, Nagle, the five pursuing vessels including a prize, passengers put ashore, Gloire’s escape and Aigle’s recovery."
     ]
   ],
   "view": [
@@ -195,11 +215,11 @@
               },
               {
                 "name": "Vioménil",
-                "role": "Passenger list, identity to verify"
+                "role": "Passenger named in Elphinstone’s report, given name unresolved"
               },
               {
                 "name": "Montmorency-Laval",
-                "role": "Passenger list"
+                "role": "Passenger named in Elphinstone’s report"
               },
               {
                 "name": "Chabannes",
@@ -227,7 +247,7 @@
               },
               {
                 "name": "Fleury",
-                "role": "Passenger list"
+                "role": "Passenger named in Elphinstone’s report"
               },
               {
                 "name": "Maj. Porter",
@@ -301,7 +321,7 @@
             "commanders": [
               "Edmund Nagle"
             ],
-            "note": "Recently commissioned. The brig met the French after separating from the British squadron. Reports differ over when Nagle was released. Most of his men remained aboard Aigle until her surrender.",
+            "note": "Troude confirms Nagle in the brig. Elphinstone’s postscript says the company was recovered in Aigle except for the pilot, who went away with French officers. The timing of Nagle’s release remains uncertain.",
             "at": [
               29,
               7
@@ -328,39 +348,663 @@
           },
           {
             "id": "lio",
-            "name": "Lion · Outer squadron",
+            "name": "Lion · Captain Fooks",
             "short": "Lion",
             "kind": "Ship of the line",
-            "note": "Named in the accounts of the ships present. The frigate and smaller vessels went farther into the bay. The captain on the day needs confirmation.",
-            "icon": "ship"
+            "note": "Beatson names Captain Fooks. Elphinstone’s return credits Lion’s captain with the recovery of Aigle on the 17th. Lion also contributed men to Sophie.",
+            "icon": "ship",
+            "commanders": [
+              "Fooks"
+            ]
           },
           {
             "id": "ves",
-            "name": "Vestal · Pursuing frigate",
+            "name": "Vestal · Captain Fox",
             "short": "Vestal",
             "kind": "Royal Navy frigate",
-            "note": "One of the vessels that followed Latouche over the banks. The action narrative places her aground near Aigle. Her captain’s identity here is still under review.",
-            "icon": "ship"
+            "note": "Elphinstone identifies Captain Fox in Vestal. She went aground close to Aigle.",
+            "icon": "ship",
+            "commanders": [
+              "Fox"
+            ]
           },
           {
             "id": "sop",
-            "name": "Sophie · British prize",
+            "name": "Sophie · Lieutenant Lock",
             "short": "Sophie",
             "kind": "Small vessel with the pursuit",
-            "note": "Listed alongside Vestal and Bonetta in the chase. The action account is ambiguous about her individual commander. Her inclusion helps explain the different squadron totals.",
-            "icon": "ship"
+            "note": "Captured from the French on 12 September. Elphinstone put Warwick’s first lieutenant in command, with 150 men drawn from Warwick and Lion. Count them only once.",
+            "icon": "ship",
+            "commanders": [
+              "Lock"
+            ]
           },
           {
             "id": "new",
             "name": "Aigle · Recovered by the British",
             "short": "Aigle",
             "kind": "Captured frigate",
-            "note": "The British got the hull afloat after the surrender. She retained her name in Royal Navy service. Latouche remained a prisoner until the peace.",
+            "note": "Elphinstone reports Aigle recovered under Lion’s captain on 17 September. This marker follows the captured frigate. Her earlier French crew is outside the British squadron count.",
             "icon": "ship"
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          10
+        ]
+      },
+      "summary": "The station list in 782NXAA has the four British warships. Elphinstone’s report adds Sophie, his newly captured prize with a crew drawn from two of them. Troude also has five. The number seen by Lauzun can include other ships. Elphinstone identifies four passengers who escaped. Beatson repeats his report, and the two Journal articles quote the same passenger. The rest of the online passenger list is provisional.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "French frigates",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-René de Latouche",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Royal Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Capt. George Elphinstone",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                9,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "aig": {
+          "name": "Aigle · Louis-René de Latouche",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-René de Latouche",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Duc de Lauzun",
+              "role": "Passenger and memoirist, evacuated with the French mission",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Vioménil",
+              "role": "Passenger named in Elphinstone’s report, given name unresolved",
+              "rating": "documented",
+              "sources": [
+                4,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Montmorency-Laval",
+              "role": "Passenger named in Elphinstone’s report",
+              "rating": "documented",
+              "sources": [
+                4,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Chabannes",
+              "role": "Passenger list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Vauban",
+              "role": "Passenger list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Melfort",
+              "role": "Passenger list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Talleyrand-Périgord",
+              "role": "Passenger list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Champcenetz",
+              "role": "Passenger list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Mac-Mahon",
+              "role": "Passenger list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Fleury",
+              "role": "Passenger named in Elphinstone’s report",
+              "rating": "documented",
+              "sources": [
+                4,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Maj. Porter",
+              "role": "American officer in the ship article, identity to verify",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "glo": {
+          "name": "Gloire · Capt. de Vallongue",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "de Vallongue",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                13
+              ]
+            }
+          ]
+        },
+        "pri": {
+          "name": "Racoon · French prize crew",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              11,
+              12,
+              13
+            ]
+          }
+        },
+        "pas": {
+          "name": "Passengers · Duc de Lauzun and others",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              11,
+              12,
+              13
+            ]
+          }
+        },
+        "bon": {
+          "name": "Bonetta · Richard Goodwin Keats",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Goodwin Keats",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "rac": {
+          "name": "Racoon · Lt. Edmund Nagle",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edmund Nagle",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Unnamed pilot",
+              "role": "Reported to have helped Latouche and left with the French",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "war": {
+          "name": "Warwick · George Elphinstone",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Elphinstone",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8,
+                9,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "lio": {
+          "name": "Lion · Captain Fooks",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Fooks",
+              "rating": "documented",
+              "sources": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "ves": {
+          "name": "Vestal · Captain Fox",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Fox",
+              "rating": "documented",
+              "sources": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "sop": {
+          "name": "Sophie · Lieutenant Lock",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lock",
+              "rating": "documented",
+              "sources": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "new": {
+          "name": "Aigle · Recovered by the British",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              8,
+              9,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              8,
+              9,
+              11,
+              12,
+              13
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -469,7 +1113,7 @@
       "title": "The larger ships fall behind",
       "focus": "Mouth of the bay",
       "caption": "Elphinstone follows the French into the bay. Vestal, Bonetta and the prize Sophie press on as the water grows shallower. Latouche and Vallongue face a series of sandbanks.",
-      "why": "Lauzun recalls seven ships under sail. British ship histories name four regular warships in the pursuit, and other accounts include Sophie. A precise comparison would obscure the uncertainty.",
+      "why": "Elphinstone had four British warships. Sophie joined the pursuit after her capture, bringing the count to five. Lauzun recalled seven sail in sight.",
       "watch": {
         "war": "Directs the pursuit",
         "bon": "Goes on into the bay",

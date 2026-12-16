@@ -11,7 +11,7 @@
     "Before the loss of Philadelphia, Thomas Read and John Barry had taken two unfinished frigates upriver. In November 1777 the Americans sank both vessels near White Hill. Parts remained exposed. As the British prepared to leave Philadelphia the following spring, a flotilla came upriver to destroy the shipping.",
     "The Americans had argued for months about whether they could save the frigates. For a time Barry took small boats back through Philadelphia and captured British supply vessels below town. He returned to White Hill just as the British approached."
   ],
-  "review": "The 8 May destruction follows Paullin, Lossing and the vessel histories. Abbot gives an earlier departure, a stop at Bristol, a different flotilla and American responsibility for the first fires. Griffin says the frigates had been raised. Check counts by place and type. Abbot says nearly twenty vessels, Griffin at least twenty-one and Paullin about forty-five. Also check Major Maitland’s rank, command and the dates of the two November sinkings.",
+  "review": "Captain Henry’s report, quoted by Allen, places the loss of the frigates at White Hill and distinguishes later losses upriver. Allen counts 44 vessels over the whole expedition. Montresor gives several different totals. Accounts also differ on transports, the condition of the hulls and the date of return.",
   "accuracy": "The river bend, White Hill and creek mouths are simplified. The chart follows Lossing’s approach by water. Maxwell’s marker indicates a delayed relief column, with no claim for its exact location. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -53,6 +53,31 @@
       "Wikipedia · USS Washington (1776 frigate)",
       "https://en.wikipedia.org/wiki/USS_Washington_(1776_frigate)",
       "November sinking, burning on 8 May and later salvage of the lower hull."
+    ],
+    [
+      "George F. Nafziger · 778NXAA · The Royal Navy, 1778",
+      "https://web.archive.org/web/20170210122658id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAA.PDF",
+      "Compare the separate listings of Hussar, Ferret, Ferrett and Viper. These names and ship types do not identify Abbot’s Delaware galleys and schooner."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "Pages 310–311, Captain Henry’s report at White Hill and Bordentown. The 44 vessels cover multiple stops. The total of 18 flatboats is separate."
+    ],
+    [
+      "New-York Historical Society · The Montresor Journals",
+      "https://archive.org/details/montresorjourna01montgoog",
+      "May 7–10, pp. 490–491. Compare successive reports of the galleys, light battalions, ships and houses lost and May 10 return of the 2nd Battalion."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 11",
+      "https://archive.org/details/writingsofgeorge011wash",
+      "Washington to Dickinson, May 13, on the frigates, private vessels, Maxwell’s arrival at the crossroads and earlier instructions for sinking the ships."
+    ],
+    [
+      "New Jersey Archives · Newspaper extracts, second series, vol. II",
+      "https://archive.org/details/ser2newjerseyrev02newjuoft",
+      "Pages 217–218, Pennsylvania Ledger of May 13 on four galleys, one brig, a schooner, the loss at White Hill and Sunday return."
     ]
   ],
   "view": [
@@ -323,7 +348,7 @@
             "name": "John Barry · Visiting White Hill",
             "short": "John Barry",
             "kind": "Continental Navy captain",
-            "note": "Barry had hoped to see Read. He learned that Read was already gone and left after a warning. His brief presence should not be mistaken for command of a fleet ready to sail.",
+            "note": "Barry visited White Hill after Thomas Read had left for Baltimore. A warning prompted his departure. Neither officer is treated as commanding the two hulls that day.",
             "at": [
               27,
               -3
@@ -345,7 +370,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of Biles Island"
+            "location": "Northeast of Biles Island",
+            "commanders": [
+              "Philemon Dickinson"
+            ]
           },
           {
             "id": "max",
@@ -394,6 +422,7 @@
         "name": "British expedition",
         "label": "British expedition",
         "commanders": [
+          "Captain Henry",
           "Major Maitland"
         ],
         "units": [
@@ -402,7 +431,7 @@
             "name": "Galleys · River flotilla",
             "short": "Galleys",
             "kind": "Royal Navy and supporting craft",
-            "note": "Lossing gives two galleys, three other vessels and 24 flatboats. Abbot gives four galleys, two schooners, four smaller boats and 18 flatboats. The roster records his names as disputed.",
+            "note": "Allen names Henry and lists four galleys, a brig, a schooner and four smaller boats besides transports. Montresor gives two galleys in one entry and three in another. Abbot supplies the individual names.",
             "at": [
               -57,
               25
@@ -434,6 +463,9 @@
                 "name": "Philadelphia",
                 "role": "Galley in Abbot’s list"
               }
+            ],
+            "commanders": [
+              "Captain Henry"
             ]
           },
           {
@@ -457,11 +489,17 @@
             "commanders": [
               "Major Maitland"
             ],
-            "note": "Griffin identifies Major Maitland. Lossing gives six to seven hundred soldiers overall. Abbot says seven hundred light infantry and describes a different route to the ships.",
+            "note": "Griffin identifies Major Maitland. Montresor mentions two light battalions leaving and the 2nd on return. The estimate covers the expedition’s soldiers. Henry commanded the vessels.",
             "people": 700,
             "estimate": true,
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "2nd Light Infantry Battalion",
+                "role": "Montresor’s return entry on May 10"
+              }
+            ]
           },
           {
             "id": "slo",
@@ -473,14 +511,454 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "Henry’s account in Allen separates White Hill from Bordentown and gives 44 vessels for the excursion. Montresor names both frigates but varies the number of escorts. He records a May 10 return, Allen May 9. Washington confirms that Maxwell arrived too late. The station list gives no reliable match for the six names in Abbot.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "Continental Navy and New Jersey",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7,
+              10,
+              11,
+              12
+            ]
+          }
+        },
+        {
+          "name": "British expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Henry",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Major Maitland",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "eff": {
+          "name": "Effingham · Unfinished frigate",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        "was": {
+          "name": "Washington · Unfinished frigate",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        "cro": {
+          "name": "Creek shipping · Sturdy Beggar",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              13
+            ]
+          }
+        },
+        "bar": {
+          "name": "John Barry · Visiting White Hill",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          }
+        },
+        "dic": {
+          "name": "Dickinson · New Jersey militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philemon Dickinson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                12
+              ]
+            }
+          ]
+        },
+        "max": {
+          "name": "Maxwell · Marching to assist",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                12
+              ]
+            }
+          ],
+          "note": "Maxwell was ordered to help but did not reach the scene in time to intervene."
+        },
+        "res": {
+          "name": "Residents · Bordentown",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              11
+            ]
+          }
+        },
+        "mil": {
+          "name": "Downriver party · Dickinson’s militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "gal": {
+          "name": "Galleys · River flotilla",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Henry",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Viper",
+              "role": "Schooner in Abbot’s list",
+              "rating": "limited",
+              "sources": [
+                4,
+                9
+              ]
+            },
+            {
+              "name": "Pembroke",
+              "role": "Schooner in Abbot’s list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Hussar",
+              "role": "Galley in Abbot’s list",
+              "rating": "limited",
+              "sources": [
+                4,
+                9
+              ]
+            },
+            {
+              "name": "Cornwallis",
+              "role": "Galley in Abbot’s list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Ferret",
+              "role": "Galley in Abbot’s list",
+              "rating": "limited",
+              "sources": [
+                4,
+                9
+              ]
+            },
+            {
+              "name": "Philadelphia",
+              "role": "Galley in Abbot’s list",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "Abbot’s names remain provisional. The British lists and journal do not establish the same set of names and classes."
+        },
+        "flt": {
+          "name": "Flatboats · Troop transports",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              10,
+              11
+            ]
+          },
+          "note": "Lossing’s 24 flatboats exceed the 18 reported by Abbot and Allen."
+        },
+        "mai": {
+          "name": "Maitland · Landing party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Maitland",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 700,
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "2nd Light Infantry Battalion",
+              "role": "Montresor’s return entry on May 10",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ],
+          "note": "An estimate for the troops overall. Maitland’s rank and responsibility are based on Griffin."
+        },
+        "slo": {
+          "name": "Sloop · Taken by militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "Before May",
       "title": "The ships that could not sail",
       "focus": "White Hill",
-      "caption": "Washington and Effingham lie near Bordentown. Their crews had sunk the hulls the previous November. Thomas Read has since gone to Baltimore. When John Barry comes to visit he finds his friend already gone.",
+      "caption": "The unfinished Washington and Effingham lie near White Hill. Accounts differ on how much of the hulls is exposed. John Barry arrives to find that Thomas Read has left for Baltimore.",
       "why": "One account suggests the hulls had been raised by May. The history of Washington says her lower hull survived. The two markers record the sites of the ships through these changes.",
       "watch": {
         "eff": "Under Barry in 1777",

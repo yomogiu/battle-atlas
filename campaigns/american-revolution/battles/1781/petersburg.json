@@ -11,7 +11,7 @@
     "William Phillips took command at Portsmouth in March. In April his troops moved up the James, striking the Chickahominy shipyard and reassembling at City Point. The next objective was Petersburg, a depot on the Appomattox where tobacco and other supplies awaited shipment.",
     "Baron von Steuben wanted to resist without losing his militia. Peter Muhlenberg brought four battalions into two successive lines east of Pocahontas Bridge. Frederick Geon, a Black soldier, recalled frightened residents fleeing as the troops formed."
   ],
-  "review": "Use the 76th with the 80th under Dundas. The Trust, the Petersburg study and the Green Spring study’s note citing Ewald support that pairing against Wikipedia’s 78th. The National Army Museum places the 78th at Porto Praya in Cape Verde on 16 April, nine days earlier. Sources disagree on which light battalion led and on Abercromby’s given name. Check Arnold’s role, the reserve, and losses. Marshall reports very few casualties, while other estimates vary widely.",
+  "review": "Steuben and Muhlenberg both give about 1,000 available. Simcoe prints the orders pairing the 76th with the 80th and puts Boyd’s 2nd Light Infantry with the Rangers. British accounts resolve several names but disagree with the battle article on the Highland regiment. The two American letters give different hours and neither has a final casualty return.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -48,6 +48,36 @@
       "National Army Museum · The Duke of Albany’s Own Highlanders",
       "https://www.nam.ac.uk/explore/72nd-regiment-foot-duke-albanys-own-highlanders",
       "The regiment still numbered 78 served as marines at Porto Praya in April 1781. This helps distinguish it from MacDonald’s 76th in Virginia."
+    ],
+    [
+      "George F. Nafziger · 781FAY · British forces under Cornwallis, 1 June 1781",
+      "https://web.archive.org/web/20161222175710id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781FAY.pdf",
+      "June 1. After the junction with Cornwallis, lists both light battalions, the 76th and 80th, Rangers, artillery and a Jäger company. The numbers postdate this action."
+    ],
+    [
+      "George F. Nafziger · 781IBE · Yorktown Campaign, 29 September - 19 October 1781",
+      "https://web.archive.org/web/20161223081228id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781IBE.pdf",
+      "Yorktown campaign. Identifies R. Abercrombie with the light infantry and E. Fage in the artillery. Later assignments and rank require caution."
+    ],
+    [
+      "John Graves Simcoe · Military Journal of the Queen’s Rangers",
+      "https://archive.org/details/simcoesmilitaryj00simc",
+      "Pages 194–198. Phillips’s orders, Gordon’s reserve, Althause and Fage. Simcoe describes Boyd’s 2nd Light Infantry supporting him and Abercrombie in front."
+    ],
+    [
+      "Friedrich Kapp · Life of Frederick William von Steuben (1859)",
+      "https://archive.org/details/lifefrederick00kapprich",
+      "Pages 425–426. Steuben’s report, his dispositions, the thousand left, eleven boats, the bridge and Muhlenberg."
+    ],
+    [
+      "Henry A. Muhlenberg · The Life of Major-General Peter Muhlenberg (1849)",
+      "https://archive.org/details/lifemajorgenera02muhlgoog",
+      "Pages 249–251. Peter Muhlenberg’s letter to Frederick and Steuben’s acknowledgment. About 1,000 militia, a reported 3,000 landing and the fighting at the bridge."
+    ],
+    [
+      "A List of All the Officers of the Army (1781)",
+      "https://archive.org/details/listofallofficer00grea",
+      "War Office, July. Robert Abercromby, lieutenant colonel, 37th Foot, and Edward Fage, Royal Artillery."
     ]
   ],
   "view": [
@@ -321,7 +351,13 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "North of Blandford bluffs"
+            "location": "North of Blandford bluffs",
+            "roster": [
+              {
+                "name": "Capt. Epperson",
+                "role": "River fighting · battalion uncertain"
+              }
+            ]
           },
           {
             "id": "dic",
@@ -543,7 +579,7 @@
             "name": "Abercromby · River wing",
             "short": "Abercromby",
             "kind": "British light infantry",
-            "note": "The British right followed the river road. Robert Abercromby appears in the online battle and Yorktown lists. The Petersburg article says James Abercrombie. This reconstruction uses its battalion assignment.",
+            "note": "Simcoe calls the officer Abercrombie. The Petersburg study gives James. Robert was lieutenant colonel of the 37th and the later Yorktown campaign table names R. Abercrombie with the light infantry. The first name here is provisional.",
             "at": [
               47,
               -7
@@ -560,7 +596,10 @@
                 ]
               }
             ],
-            "location": "Southeast of Point of Rocks"
+            "location": "Southeast of Point of Rocks",
+            "commanders": [
+              "Robert Abercromby"
+            ]
           },
           {
             "id": "jae",
@@ -621,7 +660,7 @@
             "commanders": [
               "John Graves Simcoe"
             ],
-            "note": "Lieutenant Colonel John Graves Simcoe went south around the American right. The Journal attaches the 2nd Light Infantry and some jägers. The Trust puts the 2nd with the main attack.",
+            "note": "Simcoe places Captain Boyd’s 2nd Light Infantry with the Rangers. The Trust assigns it elsewhere. Phillips’s orders also identify a Jäger detachment and Althause’s company with the advance.",
             "at": [
               62,
               26
@@ -639,14 +678,24 @@
               },
               {
                 "name": "2nd Light Infantry",
-                "role": "Assignment disputed",
+                "role": "Captain Boyd · supports Simcoe in his journal",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "Southeast of Wells Hill"
+            "location": "Southeast of Wells Hill",
+            "roster": [
+              {
+                "name": "Althause’s company",
+                "role": "Advanced guard in the orders"
+              },
+              {
+                "name": "Jäger detachment",
+                "role": "Advanced guard in the orders"
+              }
+            ]
           },
           {
             "id": "fag",
@@ -667,17 +716,34 @@
           },
           {
             "id": "pro",
-            "name": "Provincials · Reserve",
-            "short": "Provincials",
+            "name": "Gordon · Reserve",
+            "short": "Reserve",
             "kind": "Loyalist infantry",
-            "note": "The Journal mentions New York Loyalists and the online article lists Arnold’s American Legion. A single reserve marker avoids treating the two labels as separate confirmed battalions.",
+            "note": "Phillips’s orders place Major Gordon over the reserve. The grenadiers and light infantry of the 80th are part of the regiment already counted with Dundas. The American Legion appears by name.",
             "at": [
               62,
               15
             ],
             "rows": 2,
             "columns": 2,
-            "location": "East of Wells Hill"
+            "location": "East of Wells Hill",
+            "commanders": [
+              "Maj. Gordon"
+            ],
+            "roster": [
+              {
+                "name": "American Legion",
+                "role": "Reserve"
+              },
+              {
+                "name": "80th Foot",
+                "role": "Grenadier and light companies"
+              },
+              {
+                "name": "Queen’s Rangers horse",
+                "role": "With reserve until called forward"
+              }
+            ]
           },
           {
             "id": "boa",
@@ -694,7 +760,857 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8,
+          9
+        ]
+      },
+      "summary": "Steuben reports at most 1,000 left after detachments and eleven approaching boats. Muhlenberg confirms 1,000. His 3,000 refers to a reported landing, the Trust’s 2,500 to the field force. Simcoe’s orders pair the 76th and 80th and name the American Legion in Gordon’s reserve. Nafziger’s June list is consistent with those two numbered regiments. The museum places the 78th off Cape Verde nine days earlier. The battalion commanders on the American side depend mainly on the Petersburg study.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "Virginia militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Wilhelm von Steuben",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Peter Muhlenberg",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                11,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 1000,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              11,
+              12
+            ]
+          }
+        },
+        {
+          "name": "James River expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Phillips",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                10,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 2500,
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "note": "Estimates for the landing cover a different stage."
+        }
+      ],
+      "units": {
+        "ste": {
+          "name": "Steuben · Command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Wilhelm von Steuben",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "muh": {
+          "name": "Muhlenberg · Field command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Peter Muhlenberg",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "mer": {
+          "name": "Merriweather · First left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Merriweather",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Epperson",
+              "role": "River fighting · battalion uncertain",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "dic": {
+          "name": "Dick · First right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Dick",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "fau": {
+          "name": "Faulkner · Second left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ralph Faulkner",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "sla": {
+          "name": "Slaughter · Second right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Slaughter",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "nor": {
+          "name": "North bank · Pickets",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "children": [
+            {
+              "name": "Outlying pickets",
+              "role": "Point of Rocks",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Culpeper militia",
+              "role": "Farther upstream",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The identity of the Culpeper party with Slaughter’s detached company is uncertain."
+        },
+        "wel": {
+          "name": "Advanced company · Wells Hill",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              10
+            ]
+          }
+        },
+        "goo": {
+          "name": "Goode and the heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "children": [
+            {
+              "name": "Goode’s battalion",
+              "role": "Supporting militia",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Baker’s Hill",
+              "role": "Artillery party",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Horse",
+              "role": "Small detachment",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "bri": {
+          "name": "Pocahontas · Bridge guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              12
+            ]
+          },
+          "children": [
+            {
+              "name": "South end",
+              "role": "Three companies",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Crossing parties",
+              "role": "Rear guard",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "phi": {
+          "name": "Phillips · Field command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Phillips",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                10,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Overall command",
+              "role": "William Phillips",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Second in command",
+              "role": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                12
+              ]
+            }
+          ],
+          "note": "Arnold is present in the accounts. Specific movements during the engagement are uncertain."
+        },
+        "abe": {
+          "name": "Abercromby · River wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Abercromby",
+              "rating": "disputed",
+              "sources": [
+                2,
+                4,
+                6,
+                9,
+                10,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Light Infantry",
+              "role": "Composite battalion",
+              "rating": "disputed",
+              "sources": [
+                3,
+                4,
+                10
+              ]
+            }
+          ]
+        },
+        "jae": {
+          "name": "Jägers · Advanced company",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10
+            ]
+          },
+          "people": {
+            "value": 50,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "note": "The 50 is a reported estimate. The later 57 under Cornwallis is not evidence of the April count."
+        },
+        "dun": {
+          "name": "Dundas · Inland wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Dundas",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                4
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "76th Foot",
+              "role": "MacDonald’s Highlanders",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                4,
+                5,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "80th Foot",
+              "role": "Edinburgh",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                5,
+                10
+              ]
+            }
+          ]
+        },
+        "sim": {
+          "name": "Simcoe · Rangers and support",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Graves Simcoe",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                5,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Queen’s Rangers",
+              "role": "John Graves Simcoe",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                5,
+                10
+              ]
+            },
+            {
+              "name": "2nd Light Infantry",
+              "role": "Captain Boyd · supports Simcoe in his journal",
+              "rating": "disputed",
+              "sources": [
+                3,
+                4,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Althause’s company",
+              "role": "Advanced guard in the orders",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Jäger detachment",
+              "role": "Advanced guard in the orders",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "fag": {
+          "name": "Fage · Royal Artillery",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              10,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              10,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Fage",
+              "rating": "documented",
+              "sources": [
+                4,
+                10,
+                13
+              ]
+            }
+          ],
+          "note": "Simcoe gives Captain Fage in the orders. The army list supplies Edward. The later campaign table uses lieutenant."
+        },
+        "pro": {
+          "name": "Gordon · Reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maj. Gordon",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "American Legion",
+              "role": "Reserve",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "80th Foot",
+              "role": "Grenadier and light companies",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Queen’s Rangers horse",
+              "role": "With reserve until called forward",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "boa": {
+          "name": "Flotilla · Appomattox",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "note": "Steuben confirms the number. The assignments aboard rely on the Petersburg study."
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "How could an expedition from Machias affect the siege of Boston hundreds of miles away? The British garrison in Boston relied on sea transport. In the Saint John River valley, farmers and boatmen had spent days gathering livestock for a single brig.",
     "At the river mouth, Fort Frederick stood on the west bank. The stores of a trading company lay across the channel at Portland Point. The arrival of Stephen Smith’s sloop would affect both shores."
   ],
-  "review": "The date of the raid, 40 men, Loyal Briton and the names aboard her follow the raid article. Fisher places the brig’s dispatch in May, Raymond places the raid in August and quotes Fisher. Check the interval, the captain’s role and the fate of the families. Raymond counts four male prisoners in the fort, the article lists three soldiers. Its 120 tonnes of cargo may confuse cargo weight with the vessel’s tonnage.",
+  "review": "The Machias committee names Stephen Smith as the commander and Frederick Sterling as the captured master. It distinguishes three soldiers from two women and five children. Raymond reports four men in the fort. The Nova Scotia council records the brig’s size as 120 tons. A September 5 letter gives 40 aboard the sloop. The exact raid date is less certain.",
   "accuracy": "The harbour is shown as a narrow channel. The three voyages beyond its mouth are abbreviated. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,11 @@
       "Wikipedia · St. John River expedition",
       "https://en.wikipedia.org/wiki/St._John_River_expedition",
       "Withdrawal of the earlier garrison, the Smith raid and the subsequent expeditions on the river. Its opening year conflicts with the raid article and the local histories."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 2",
+      "https://archive.org/details/navaldocumentsof02unit",
+      "Nova Scotia council minutes, September 4, pp. 4–5. Halifax letter of September 5, p. 19. Machias committee to the Massachusetts General Court, October 14, pp. 445–447."
     ]
   ],
   "view": [
@@ -268,7 +273,7 @@
             "name": "Smith’s sloop · Machias party",
             "short": "Smith’s sloop",
             "kind": "Sloop and militia",
-            "note": "The article calls the vessel a privateer and puts 40 militia with Smith. The Machias Committee of Safety had sent him across the Bay of Fundy. The figure may omit the sailing crew.",
+            "note": "The Machias committee commissioned Stephen Smith. A Halifax letter reports 40 aboard the sloop. The number of militiamen within that total is unknown.",
             "people": 40,
             "estimate": true,
             "at": [
@@ -276,7 +281,10 @@
               38
             ],
             "icon": "ship",
-            "location": "Bay of Fundy"
+            "location": "Bay of Fundy",
+            "commanders": [
+              "Stephen Smith"
+            ]
           },
           {
             "id": "lan",
@@ -309,7 +317,7 @@
             "commanders": [
               "Frederick Sterling"
             ],
-            "note": "The livestock came mainly from Maugerville. Raymond describes a 120-ton brig, a measure of the ship. The article gives the same figure as the weight of the animals.",
+            "note": "The Nova Scotia council gives the brig’s size as 120 tons. The Machias committee identifies the master, mate, pilot, a co-owner and a passenger. Semple and Ross escaped. Anderson was released.",
             "at": [
               4,
               5
@@ -319,19 +327,23 @@
             "roster": [
               {
                 "name": "Frederick Sterling",
-                "role": "Captain in the raid article"
+                "role": "Master · sent to the Massachusetts authorities"
               },
               {
                 "name": "John Sempill or Semple",
-                "role": "Owner, reported to have escaped"
+                "role": "Co-owner · escaped"
               },
               {
                 "name": "David Ross",
-                "role": "Navigator, reported to have escaped"
+                "role": "Mate · escaped"
               },
               {
                 "name": "John Anderson",
-                "role": "Reported aboard, role uncertain"
+                "role": "Passenger · released"
+              },
+              {
+                "name": "William Miller",
+                "role": "Pilot · permitted to join the privateer"
               }
             ]
           },
@@ -340,7 +352,7 @@
             "name": "Fort party · West bank",
             "short": "Fort party",
             "kind": "Men remaining at the fort",
-            "note": "Reports of withdrawal to Boston can coexist with a small party left behind. A corporal and two privates appear in the raid article. Raymond counts four men taken in the fort.",
+            "note": "The Machias committee reports taking a corporal and two privates as well as two women and five children. The soldiers’ families and the two privates returned to Saint John. The corporal was sent to the Massachusetts authorities.",
             "at": [
               -27,
               1
@@ -351,11 +363,11 @@
             "roster": [
               {
                 "name": "One corporal",
-                "role": "Listed in the raid article"
+                "role": "Machias committee report of October 14"
               },
               {
                 "name": "Two privates",
-                "role": "Listed in the raid article"
+                "role": "Machias committee report of October 14"
               }
             ]
           },
@@ -384,7 +396,286 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The Nova Scotia minutes identify Semple and Ross as witnesses and give Loyal Briton’s tonnage. The Machias committee identifies Sterling as master, Smith as the party leader and Anderson as a passenger. The Halifax letter gives forty aboard the sloop and three soldiers captured. The committee’s breakdown also gives three soldiers. Raymond counts four men at the fort.",
+      "sources": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Machias expedition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Capt. Stephen Smith",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British supply and settlement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          }
+        }
+      ],
+      "units": {
+        "slo": {
+          "name": "Smith’s sloop · Machias party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Stephen Smith",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 40,
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "note": "This is the reported number aboard, including any crew counted by the correspondent."
+        },
+        "lan": {
+          "name": "Shore party · Smith’s men",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          }
+        },
+        "prz": {
+          "name": "Loyal Briton · Prize crew",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "note": "The supply brig changed hands. The return does not identify a prize master."
+        },
+        "bri": {
+          "name": "Loyal Briton · Capt. Frederick Sterling",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Frederick Sterling",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Frederick Sterling",
+              "role": "Master · sent to the Massachusetts authorities",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "John Sempill or Semple",
+              "role": "Co-owner · escaped",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "David Ross",
+              "role": "Mate · escaped",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "John Anderson",
+              "role": "Passenger · released",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "William Miller",
+              "role": "Pilot · permitted to join the privateer",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "The council and Machias committee agree on Semple and Ross. The committee supplies the pilot and the distinction between the passenger and owners."
+        },
+        "gua": {
+          "name": "Fort party · West bank",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "One corporal",
+              "role": "Machias committee report of October 14",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Two privates",
+              "role": "Machias committee report of October 14",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "Two private soldiers and a corporal are specified in the committee report. Dependants are excluded from this list."
+        },
+        "sto": {
+          "name": "Simonds and Leavitt · Portland Point",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "note": "Raymond attributes the report to Simonds and Leavitt with some reservation."
+        },
+        "rep": {
+          "name": "Whaleboat · Report to Windsor",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "note": "Raymond attributes the report to Simonds and Leavitt with some reservation."
+        }
+      }
+    }
   },
   "scenes": [
     {

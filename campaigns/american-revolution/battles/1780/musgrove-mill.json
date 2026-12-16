@@ -11,7 +11,7 @@
     "The mill on the Enoree River supplied grain and stood near a crossing. James Williams, Isaac Shelby and Elijah Clarke rode toward the Loyalist post expecting to meet a force about their own size. A patrol encountered their scouts, and a local farmer told them provincial reinforcements had arrived.",
     "The parties included Georgians, South Carolinians and men from the western settlements of North Carolina, some in what is now Tennessee. Their separate paths through the war converged here for about an hour."
   ],
-  "review": "The Trust and the battle article give 19 August and about 200 against 500. Lossing and the NPS handbook give the 18th. Lossing credits Williams with the movement at the ford and counts about 300 opponents. Verify Inman’s role, the listed detachments, the casualty figures and whether Ferguson immediately pursued the victors.",
+  "review": "The Trust gives August 19. Lossing and the NPS handbook give August 18. Compare Draper’s 200 Patriots with Mackenzie’s estimate of 500. McCrady’s 500 opponents include the original post and reinforcements. The allocation of district parties, command in the center and the sequence of the pursuit remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,21 @@
       "American Battlefield Trust · Musgrove Mill · The ford on the Enoree",
       "https://www.battlefields.org/learn/revolutionary-war/battles/musgrove-mill",
       "Checks the three militia commands, the warning, Inman’s crossing, the critical movement of Clarke and news from Camden."
+    ],
+    [
+      "Lyman C. Draper · King’s Mountain and Its Heroes",
+      "https://archive.org/details/kingsmountain00drapgoog",
+      "Pages 103–112, patrols, named participants, Innes’s reinforcement, the three commanders’ positions and Inman’s detachment."
+    ],
+    [
+      "Roderick Mackenzie · Strictures on Lt. Col. Tarleton’s History",
+      "https://archive.org/details/stricturesonltco00mack",
+      "Pages 25–26, the British detachments, the wounded officers and Kerr’s assumption of command. His figure for the Americans is explicitly an estimate."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 687–691, Williams and the parties from the post and Ninety Six. Compares Draper and Mackenzie."
     ]
   ],
   "view": [
@@ -180,7 +195,7 @@
         "name": "Patriot militia",
         "label": "Patriot militia",
         "commanders": [
-          "Williams",
+          "James Williams",
           "Isaac Shelby",
           "Elijah Clarke"
         ],
@@ -236,9 +251,9 @@
             "short": "Williams",
             "kind": "South Carolina militia",
             "commanders": [
-              "Williams"
+              "James Williams"
             ],
-            "note": "Lossing gives James Williams overall command. The Trust describes three cooperating colonels. Samuel Hammond also appears in the roster. The district labels represent parties of men from those commands.",
+            "note": "Lossing gives James Williams overall command. Draper places him in the center without a separate command and puts Samuel Hammond with Clarke. The district labels are proposed affiliations. The strength of each party is unknown.",
             "at": [
               -29,
               -35
@@ -287,7 +302,17 @@
                 ]
               }
             ],
-            "location": "Northwest of Western end of the ridge"
+            "location": "Northwest of Western end of the ridge",
+            "roster": [
+              {
+                "name": "Thomas Brandon",
+                "role": "With Williams"
+              },
+              {
+                "name": "James Steen",
+                "role": "With Williams"
+              }
+            ]
           },
           {
             "id": "cla",
@@ -314,7 +339,17 @@
                 ]
               }
             ],
-            "location": "North of Western end of the ridge"
+            "location": "North of Western end of the ridge",
+            "roster": [
+              {
+                "name": "James McCall",
+                "role": "With Clarke in Draper"
+              },
+              {
+                "name": "Samuel Hammond",
+                "role": "Placed with Clarke by Draper, elsewhere with Williams"
+              }
+            ]
           },
           {
             "id": "inm",
@@ -353,7 +388,7 @@
             "commanders": [
               "Alexander Innes"
             ],
-            "note": "Alexander Innes commanded the reinforced force. Wikipedia names Abraham de Peyster among his officers, while Lossing also names a Major Fraser. The list identifies the parent regiments of the reported detachments.",
+            "note": "Mackenzie reports a company of New Jersey Volunteers, a captain’s command of De Lancey’s and about a hundred mounted South Carolinians. Kerr led the withdrawal after Innes, Fraser, Campbell, Chew and Camp were wounded.",
             "at": [
               12,
               24
@@ -363,7 +398,7 @@
             "children": [
               {
                 "name": "South Carolina Royalists",
-                "role": "Provincial infantry",
+                "role": "Mounted detachment",
                 "offset": [
                   -4.2,
                   0
@@ -371,7 +406,7 @@
               },
               {
                 "name": "New Jersey Volunteers",
-                "role": "Provincial infantry",
+                "role": "Light company, Captain Campbell",
                 "offset": [
                   0,
                   0
@@ -379,14 +414,24 @@
               },
               {
                 "name": "DeLancey’s Brigade",
-                "role": "1st Battalion detachment",
+                "role": "Captain Kerr’s party",
                 "offset": [
                   4.2,
                   0
                 ]
               }
             ],
-            "location": "South of Musgrove Mill"
+            "location": "South of Musgrove Mill",
+            "roster": [
+              {
+                "name": "Major Fraser",
+                "role": "Associated with the garrison, wounded"
+              },
+              {
+                "name": "Abraham De Peyster",
+                "role": "King’s American Regiment, reported present"
+              }
+            ]
           },
           {
             "id": "clr",
@@ -439,7 +484,594 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Mackenzie identifies three provincial detachments under Innes and names Kerr as the officer who brought them back. Draper adds the original garrison under Fraser and describes Clary’s local following. McCrady derives about 500 from a reported 200 already at the post and 300 reinforcements. Mackenzie’s estimate of 500 refers to the Americans. Draper counts 200 on that side and assigns Williams a place in the center without a separate command.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Patriot militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Williams",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Isaac Shelby",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Elijah Clarke",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 200,
+            "rating": "disputed",
+            "sources": [
+              3,
+              5,
+              6,
+              7
+            ]
+          }
+        },
+        {
+          "name": "Alexander Innes and local Loyalists",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Innes",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              8
+            ]
+          }
+        }
+      ],
+      "units": {
+        "she": {
+          "name": "Shelby · Right wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Shelby",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Sullivan County",
+              "role": "North Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Burke County",
+              "role": "North Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Washington County",
+              "role": "North Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The county roster comes from the participant list. Draper identifies men from the western settlements without confirming a complete roll for each county."
+        },
+        "wil": {
+          "name": "Williams · South Carolinians",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Williams",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Spartan",
+              "role": "South Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "2nd Spartan",
+              "role": "South Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Roebuck’s battalion",
+              "role": "South Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Lower District",
+              "role": "South Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Little River District",
+              "role": "South Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Thomas Brandon",
+              "role": "With Williams",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "James Steen",
+              "role": "With Williams",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "His presence is well attested. Lossing and Draper disagree about his authority."
+        },
+        "cla": {
+          "name": "Clarke · Georgians",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Elijah Clarke",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Wilkes County",
+              "role": "Georgia",
+              "rating": "limited",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "James McCall",
+              "role": "With Clarke in Draper",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Samuel Hammond",
+              "role": "Placed with Clarke by Draper, elsewhere with Williams",
+              "rating": "disputed",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "inm": {
+          "name": "Inman · Advance party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Shadrach Inman",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "inn": {
+          "name": "Innes · Provincial detachments",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Innes",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "South Carolina Royalists",
+              "role": "Mounted detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "New Jersey Volunteers",
+              "role": "Light company, Captain Campbell",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "DeLancey’s Brigade",
+              "role": "Captain Kerr’s party",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Fraser",
+              "role": "Associated with the garrison, wounded",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Abraham De Peyster",
+              "role": "King’s American Regiment, reported present",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "The sources agree on a party of De Lancey’s. The battalion designation has weaker support."
+        },
+        "clr": {
+          "name": "Clary · Loyalist contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Daniel Clary",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Dutch Fork militia",
+              "role": "South Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Fanning’s militia",
+              "role": "South Carolina militia",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "Fanning’s presence is better supported than command of a distinct South Carolina formation."
+        },
+        "pat": {
+          "name": "Patrol · Men at the ford",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              8
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

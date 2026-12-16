@@ -11,7 +11,7 @@
     "The surrender at Yorktown had not ended the struggle over food and transport in South Carolina. At Charleston, British commander Alexander Leslie wanted to buy provisions. Greene could not agree to the proposed exchange. British expeditions went out to collect rice and other supplies from the Lowcountry.",
     "Mordecai Gist brought light troops to the Combahee. John Laurens, a former aide to Washington who had served in France and at Yorktown, left his sickbed to join them. He had recently made another unsuccessful appeal to South Carolina’s legislature to enlist enslaved men in return for freedom."
   ],
-  "review": "The Trust gives 300 in Gist’s command and 150 in the relief party, variously described as mixed or all mounted. Wikipedia’s 200 and 150 are narrower estimates. The 140 British ashore belong to a larger expedition. Check the date of the first landing, the two uses of the 140 figure, Captain Smith’s fate and the first contact. McKennan’s criticism is one officer’s judgment.",
+  "review": "Heitman records the death of James Smith on 27 August and confirms McKennan’s rank in the Delaware regiment. Johnson reports fifty infantry with Laurens, then Gist arriving with cavalry and ordering his infantry to follow. Estimates of the whole brigade and the later relief differ in scope. The British landing parties may overlap. Their exact numbers and first contact are less certain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "American Battlefield Trust · Combahee River · The loss of John Laurens",
       "https://www.battlefields.org/learn/revolutionary-war/battles/combahee-river",
       "Names Brereton, McKennan, Smith and elements of the 17th and 64th. Gives the mixed relief column, river craft and Port Royal sequel."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, II",
+      "https://archive.org/details/memoirsofwarin02leeh",
+      "Closing campaign, pp. 447–448. Gist, Laurens with the advance, transport vessels and Page’s Point. Lee reports a vessel taken, unlike the other accounts."
+    ],
+    [
+      "William Johnson · Sketches of the Life and Correspondence of Nathanael Greene, vol. II",
+      "https://archive.org/details/SketchesOfTheLifeAndCorrespondenceOfNathanaelGreeneVol.ii",
+      "Combahee, pp. 539–541. Major Call’s cavalry, fifty infantry with Laurens, the two Smiths and the order for the rest of the infantry to follow."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Laurens, McKennan of Delaware and Smith, James of Maryland, with the 27 August date. McKennan’s service confirms rank, not his presence on that day."
     ]
   ],
   "view": [
@@ -222,7 +237,7 @@
             "commanders": [
               "Mordecai Gist"
             ],
-            "note": "Brigadier General Mordecai Gist came to the ferry with a mixed command. The Trust estimates about 300 in all. His return to the fighting is represented by this marker with part of the brigade.",
+            "note": "Gist approached the ferry with a mixed brigade. Johnson distinguishes the cavalry sent around the river under Major Call, Gist riding to support Laurens and infantry ordered to follow. The Trust estimates about 300 in all.",
             "at": [
               -48,
               -27
@@ -247,7 +262,13 @@
                 ]
               }
             ],
-            "location": "North of Combahee Ferry"
+            "location": "North of Combahee Ferry",
+            "roster": [
+              {
+                "name": "Major Call",
+                "role": "Cavalry sent to join militia before the relief"
+              }
+            ]
           },
           {
             "id": "lau",
@@ -284,9 +305,12 @@
             "name": "Smith · With Laurens",
             "short": "Smith",
             "kind": "Continental artillery party",
-            "note": "Captain James Smith accompanied Laurens to the lower river and fell in the first fighting. The Trust reports the loss of his party’s equipment to the 64th Foot.",
+            "note": "Heitman records James Smith, formerly in Brown’s Maryland artillery company, killed at Combahee Ferry on 27 August. Johnson also mentions a Lieutenant Smith. He was a separate officer.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "James Smith"
+            ]
           }
         ]
       },
@@ -351,7 +375,7 @@
             "name": "Detachment · Lower landing",
             "short": "Detachment",
             "kind": "British and Provincial infantry",
-            "note": "Approximately 140 British troops are placed near the route to the point. The early covering force leaves the display as this party appears to avoid counting the same men twice.",
+            "note": "The Trust identifies elements of the 17th, 64th and Provincials at the lower landing. Its earlier 140 at the ferry and the estimate of 140 here could include some of the same men.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -414,7 +438,413 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "No Nafziger order located for this detachment. Lee confirms Gist and Laurens. Johnson reports fifty infantry with Laurens and separates the movement of Gist’s cavalry from his following infantry. Heitman identifies the Maryland officer killed. The Trust is the principal source for British regiments. Its 140 at the ferry and the later figure are not added together.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Light troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mordecai Gist",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Foraging expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Brereton",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gis": {
+          "name": "Gist · Light brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mordecai Gist",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Relief column",
+              "role": "About 150 in accounts",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Other detachments",
+              "role": "Near the ferry and river",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Call",
+              "role": "Cavalry sent to join militia before the relief",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "lau": {
+          "name": "Laurens · Detached party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Laurens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Delaware Continentals",
+              "role": "Captain William McKennan",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Virginia horse",
+              "role": "Detachment reported by the Trust",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "smi": {
+          "name": "Smith · With Laurens",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Smith",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "bre": {
+          "name": "Brereton · Landing parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Brereton",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "cov": {
+          "name": "Covering force · Ferry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "64th Foot",
+              "role": "Covering detachment",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "17th Foot",
+              "role": "Volunteers",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "amb": {
+          "name": "Detachment · Lower landing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "17th Foot",
+              "role": "Detached infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "64th Foot",
+              "role": "Detached infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Provincials",
+              "role": "Unspecified detachment",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ship": {
+          "name": "Flotilla · Combahee River",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "Troop carriers",
+              "role": "Sloop, galleys and brigantines",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Supply craft",
+              "role": "Ten empty vessels reported",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "John Allan left Machias in eight small boats. He wanted to establish a post on the Saint John and persuade people in the valley to join a new expedition to Fort Cumberland. Recruiting was only part of his task. The price of furs and the safety of families were central questions at the council upriver.",
     "At the river mouth, local traders and militia awaited help from Halifax. News that the British had landed there reached Allan at Aukpaque, far beyond the falls. The two parts of his expedition would come home by different routes."
   ],
-  "review": "Francklin puts Allan’s larger party near 120, the article near 100. Check the identity of the prisoners, the Fairville casualties and the supporting ships. Raymond names Mermaid and Hope, Wikipedia names Milford and Ambuscade. Both identify Vulture. Use Francklin’s own 1 July arrival and separate route for Allan pending comparison with the ships’ records. The 128 canoes carried families.",
+  "review": "The expedition journal identifies White and Hazen as the first prisoners and places Lieutenant Scott with West. It reports Ambuscade and a possible Milford. Raymond names Mermaid and Hope. The annual list cannot settle the ships present. Allan’s correspondence supports 120 in the landing force. Francklin reports arriving in a civil capacity with about 150 the following day.",
   "accuracy": "The mouth of the river uses the same orientation as the 1775 raid. The upper valley and western landing are compressed. West’s initial party marker follows him as command changes. The final move to the future Fort Howe skips several months. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,16 @@
       "Wikipedia · Wolastoqiyik",
       "https://en.wikipedia.org/wiki/Wolastoqiyik",
       "The name of the nation and the alternative Maliseet spelling in historical accounts."
+    ],
+    [
+      "George F. Nafziger · 777NXAB · Royal Navy ships in commission, 1777",
+      "https://web.archive.org/web/20170131173512id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/777NXAB.pdf",
+      "Pages 3–4, North America. Vulture, Mermaid, Milford and Ambuscade are listed. The entry for Hope is a storeship, so its identification with a reported sloop is uncertain."
+    ],
+    [
+      "Frederic Kidder · Military Operations in Eastern Maine and Nova Scotia During the Revolution",
+      "https://archive.org/details/militaryoperatio00kidd",
+      "Allan’s papers, pp. 86–96, including the appointments and capture of White and Hazen. Compare the June 21–July 1 journal, pp. 105–111, and the landing report at pp. 197–198."
     ]
   ],
   "view": [
@@ -277,13 +287,19 @@
             "short": "West",
             "kind": "Initial detachment",
             "commanders": [
-              "West"
+              "Jabez West"
             ],
-            "note": "Captain West led the party that crossed above the falls. He and Captain Dyer later commanded about sixty near the harbour. Raymond puts roughly forty under West at Fairville.",
+            "note": "The journal names Captain West and Lieutenant Scott with twelve men and a separate canoeist. The expedition article gives sixteen. West and Dyer later shared the lower post.",
             "people": 16,
             "estimate": true,
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Lieutenant Scott",
+                "role": "With West at the capture of White and Hazen"
+              }
+            ]
           },
           {
             "id": "all",
@@ -299,12 +315,12 @@
                 "role": "Expedition commander"
               },
               {
-                "name": "Frederick Delesderniers",
-                "role": "Lieutenant and diarist"
+                "name": "Lewis Frederick Delesdernier",
+                "role": "Secretary to Allan, with the pay of a first lieutenant. Spelling varies."
               },
               {
-                "name": "Capt. John Preble",
-                "role": "Escorted the prisoners and named for the proposed trading post"
+                "name": "John Preble",
+                "role": "Escorted prisoners. Rank varies in the sources."
               }
             ],
             "icon": "citizen"
@@ -315,7 +331,7 @@
             "short": "Dyer",
             "kind": "Joint harbour command",
             "commanders": [
-              "Dyer"
+              "Henry Dyer"
             ],
             "note": "Captain Dyer shared responsibility with West. The guard used buildings on the west bank and crossed daily. Its division into separate posts here is illustrative.",
             "rows": 3,
@@ -406,7 +422,7 @@
             "name": "Other ships · Names disputed",
             "short": "Other ships",
             "kind": "Support from Halifax",
-            "note": "A single marker groups the later arrivals. The two accounts give different pairs of ship names. No total has been inferred from combining the lists.",
+            "note": "The expedition journal reports Ambuscade and tentatively identifies Milford by description. Raymond names Mermaid and Hope. The annual Navy list contains a storeship called Hope, which does not establish her identity with the sloop in this account.",
             "icon": "ship",
             "roster": [
               {
@@ -468,7 +484,11 @@
             "people": 150,
             "estimate": true,
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Michael Francklin"
+            ],
+            "commandNote": "Francklin said he came in a civil capacity. This marker distinguishes his party from Studholme’s military command."
           },
           {
             "id": "det",
@@ -481,7 +501,554 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The journal names West and Scott and records two initial prisoners, White and Hazen. It reports a possible Milford and news of Ambuscade, supporting part of the alternative to Raymond’s Mermaid and Hope. Nafziger lists all three frigates and Vulture on the station, which cannot settle individual arrivals. Allan’s papers report 120 landed and Francklin records about 150 with his separate party.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Machias expedition and allies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Allan",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British response and residents",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gilfred Studholme",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "boa": {
+          "name": "Machias boats · John Allan",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Allan",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 43,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "wes": {
+          "name": "West · Portland Point party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jabez West",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 16,
+            "rating": "limited",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Lieutenant Scott",
+              "role": "With West at the capture of White and Hazen",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "The dispatch mentions West, Scott, twelve men and a canoeist. The count of sixteen in the later article is uncertain."
+        },
+        "all": {
+          "name": "Allan · Upriver party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "John Allan",
+              "role": "Expedition commander",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Lewis Frederick Delesdernier",
+              "role": "Secretary to Allan, with the pay of a first lieutenant. Spelling varies.",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "John Preble",
+              "role": "Escorted prisoners. Rank varies in the sources.",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "dye": {
+          "name": "Dyer · Lower river",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Dyer",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "wol": {
+          "name": "St. Aubin · Wolastoqiyik",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Ambroise St. Aubin",
+              "role": "Supported the retreat to Machias",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Delegates of Medoctec",
+              "role": "At the council",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Delegates of Madawaska",
+              "role": "At the council",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "fam": {
+          "name": "Families · Leaving Medoctec",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "note": "A movement of families. The estimate is not included in military strength."
+        },
+        "tra": {
+          "name": "Portland Point · Traders",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "William Hazen",
+              "role": "Named in both accounts",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "James White",
+              "role": "Named by Raymond and in Allan’s order of 18 June",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "James Simonds",
+              "role": "Named in the expedition article, absent at first in Raymond’s account",
+              "rating": "disputed",
+              "sources": [
+                1,
+                3,
+                7
+              ]
+            }
+          ],
+          "note": "The contemporary journal names White and Hazen. Raymond places Simonds away when the first party arrived."
+        },
+        "vul": {
+          "name": "Vulture · First arrival",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7
+            ]
+          }
+        },
+        "sup": {
+          "name": "Other ships · Names disputed",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Mermaid",
+              "role": "Named with Vulture and Hope in Raymond",
+              "rating": "limited",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Hope",
+              "role": "Named by Raymond",
+              "rating": "limited",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Milford",
+              "role": "Named with Vulture and Ambuscade in the expedition article",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Ambuscade",
+              "role": "Named by the expedition article",
+              "rating": "documented",
+              "sources": [
+                3,
+                7
+              ]
+            }
+          ],
+          "note": "The journal marks Milford as an inference from a description and reports Ambuscade secondhand. The names must not be combined into a single verified squadron."
+        },
+        "bar": {
+          "name": "Landing boats · Eight barges",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "stu": {
+          "name": "Studholme · Landing force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gilfred Studholme",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "people": {
+            "value": 120,
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Royal Fencible Americans",
+              "role": "Provincial detachment, expedition article",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "84th Foot",
+              "role": "Royal Highland Emigrants in the same account",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "fra": {
+          "name": "Francklin · From Windsor",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Michael Francklin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "det": {
+          "name": "Aukpaque · British detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

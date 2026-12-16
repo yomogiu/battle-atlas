@@ -33,6 +33,31 @@
       "Journal of the American Revolution · Aggressive-Minded Gamblers: Washington, Howe, and the Days Between Battles, September 12–16, 1777",
       "https://allthingsliberty.com/2020/03/aggressive-minded-gamblers-washington-howe-and-the-days-between-battles-september-12-16-1777/",
       "Routes to the Schuylkill and Wayne’s letter to Mifflin on 15 September. Weighs the alternatives open to both commanders."
+    ],
+    [
+      "George F. Nafziger · 777IAP · British forces under Howe, 10 September 1777",
+      "https://web.archive.org/web/20161223075651id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777IAP.pdf",
+      "September 10 distribution between Cornwallis and Knyphausen. The assignments changed after Brandywine."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "Washington to Congress, September 16 and 17, camp between the taverns and Yellow Springs. Compare the September 21 general orders on Pulaski."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "Howe’s September 15 evening order for the next morning, including jägers and Hessian grenadiers, and the September 16 headquarters entry at Goshen."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Clement Biddle, commissary general of forage from July 1, and Casimer Pulaski, chief of dragoons from September 15."
+    ],
+    [
+      "Charles J. Stillé · Major-General Anthony Wayne and the Pennsylvania Line",
+      "https://archive.org/details/majorgeneralanth01stil",
+      "Pages 80–82, Wayne’s division in the advance, the rain and the later separation of Wayne and Smallwood."
     ]
   ],
   "view": [
@@ -254,7 +279,7 @@
             "commanders": [
               "Casimir Pulaski"
             ],
-            "note": "Casimir Pulaski’s cavalry reported the British approach from the south.",
+            "note": "Congress appointed Pulaski chief of dragoons on September 15. Washington announced it on the 21st. The account of the patrol report on the 16th is less secure.",
             "at": [
               7,
               11
@@ -272,7 +297,7 @@
             "commanders": [
               "Anthony Wayne"
             ],
-            "note": "Anthony Wayne was sent ahead of the main body. His division’s later assignment near Paoli is better documented than the identities of these advance parties.",
+            "note": "Wayne’s division had been in the advance. One account assigns the militia to him. The study of Biddle’s letter associates the Boot Tavern encounter with Potter. The scene groups reports from separate roads.",
             "at": [
               13,
               0
@@ -289,8 +314,8 @@
                 ]
               },
               {
-                "name": "Pennsylvania militia · reported",
-                "role": "Pennsylvania troops",
+                "name": "Pennsylvania militia",
+                "role": "Association with Wayne disputed, Potter also reported",
                 "offset": [
                   2.1,
                   0
@@ -301,12 +326,15 @@
           },
           {
             "id": "bid",
-            "name": "Biddle · Col. Clement Biddle and the wagons",
+            "name": "Biddle · Commissary general of forage",
             "short": "Biddle",
             "kind": "Continental wagon train",
             "note": "Clement Biddle wrote to Thomas Mifflin from Howell’s Tavern, then to Washington from Valley Forge at nine that night. The marker shows the movement of baggage under his care.",
             "rows": 1,
-            "columns": 3
+            "columns": 3,
+            "commanders": [
+              "Clement Biddle"
+            ]
           }
         ]
       },
@@ -329,7 +357,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "South of Warren Tavern"
+            "location": "South of Warren Tavern",
+            "commanders": [
+              "Charles, Lord Cornwallis"
+            ]
           },
           {
             "id": "kny",
@@ -378,18 +409,346 @@
                 ]
               }
             ],
-            "location": "Southwest of South Valley Hills"
+            "location": "Southwest of South Valley Hills",
+            "commanders": [
+              "Johann Ewald"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Biddle’s letters place him with the wagons. They cannot assign the sound he heard to a specific encounter. Stillé supports Wayne’s advance and Howe’s orders name the jägers. The attribution of the Pennsylvania militia to Wayne or Potter, and Pulaski’s own role in reporting the approach, are less secure. Nafziger’s columns predate the storm by six days.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "George Washington’s army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sir William Howe’s two columns",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "was": {
+          "name": "Washington · Main body",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "pul": {
+          "name": "Pulaski · Mounted patrols",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Casimir Pulaski",
+              "rating": "limited",
+              "sources": [
+                2,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "The commission preceded the encounter by a day. The announcement in general orders came five days later."
+        },
+        "way": {
+          "name": "Wayne · Advance parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Wayne",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Advance detachment",
+              "role": "Pennsylvania troops",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Pennsylvania militia",
+              "role": "Association with Wayne disputed, Potter also reported",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "note": "The Boot Tavern interpretation identifies Potter with the militia. The action article associates militia with Wayne on a different road. The marker cannot locate each party."
+        },
+        "bid": {
+          "name": "Biddle · Commissary general of forage",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Clement Biddle",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Cornwallis · British column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles, Lord Cornwallis",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        "kny": {
+          "name": "Knyphausen · Hessian column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Knyphausen",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "ewa": {
+          "name": "Ewald · Jäger detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ewald",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Jägers · Johann Ewald",
+              "role": "Hessian light troops",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Carl von Donop’s party",
+              "role": "Hessian light troops",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "note": "The Hessian contingent and the two incidents are better attested than the assignment of either road to the sounds in Biddle’s postscript."
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "Morning",
       "title": "News from the south",
       "focus": "Lancaster road",
-      "caption": "Washington moves west from the vicinity of Warren Tavern. Pulaski reports that Howe is drawing near in two columns.",
+      "caption": "Washington moves west from the vicinity of Warren Tavern. One account credits Pulaski with reporting the approach of Howe’s two columns.",
       "why": "The American army has crossed the Schuylkill a second time in search of an opportunity to meet Howe.",
       "watch": {
         "pul": "Reports to Washington",
@@ -489,7 +848,7 @@
       "time": "2.15–2.30 pm",
       "title": "Two reports from Howell’s Tavern",
       "focus": "Howell’s Tavern",
-      "caption": "The wagons reach Howell’s Tavern. At 2.15 Biddle reports little fighting. At 2.30 he adds that he has heard a brief, heavy exchange. On the roads farther west, Wayne’s parties and the leading troops of Howe’s columns are in contact.",
+      "caption": "At Howell’s Tavern at 2.15 Biddle reports little fighting. At 2.30 he adds that he has heard a brief, heavy exchange. Advance parties meet on roads farther west.",
       "why": "Biddle saw the American line. He could only hear the distant fighting. His letter cannot tell us whether the sound came from the action near Goshen Meetinghouse or from Boot Tavern.",
       "watch": {
         "bid": "Times his letter and postscript",

@@ -38,6 +38,36 @@
       "National Park Service · Lieutenant Colonel Banastre Tarleton",
       "https://www.nps.gov/articles/000/lieutenant-colonel-banastre-tarleton.htm",
       "Confirms the April 14 defeat of Huger and the connection to Charleston’s communications."
+    ],
+    [
+      "George F. Nafziger · 780CAA · Siege and capture of Charleston, South Carolina, 7 March to 12 May 1780",
+      "https://web.archive.org/web/20161222175053id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780CAA.pdf",
+      "Page 2, Tarleton and Ferguson in the siege forces. The campaign totals are broader than the party at the camp."
+    ],
+    [
+      "George F. Nafziger · 780XAI · General Clinton's forces for the assault on Charleston, 1780",
+      "https://web.archive.org/web/20161224021829id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780XAI.pdf",
+      "The 33rd, 64th, Legion and Ferguson’s corps in the campaign. The approximate numbers do not count the forward party."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Chapter I, pp. 13–15, and Clinton’s dispatch on pp. 40–41. See the separate arrivals, bridge party, cavalry officers and Major Cochrane."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 466–471, mounted corps, the meeting house and bridge, Vernier and eyewitness testimony on the conduct of the Legion."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Webster’s 1,400 and the junction with Tarleton and Ferguson, pp. 19–20."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for John Jameson of Virginia and William Washington. The service register establishes ranks and regiments."
     ]
   ],
   "view": [
@@ -222,7 +252,7 @@
             "commanders": [
               "William Washington"
             ],
-            "note": "Lieutenant Colonel William Washington and other cavalry officers got away on foot. A portion of the mounted force later reassembled on the Santee.",
+            "note": "Washington and the officer Tarleton calls Jamieson escaped on foot. Heitman records John Jameson in the 2nd Continental Dragoons. Their exact detachment strengths here are uncertain.",
             "at": [
               -27,
               2
@@ -239,8 +269,8 @@
                 ]
               },
               {
-                "name": "Jamieson",
-                "role": "Mounted detachment",
+                "name": "Jameson",
+                "role": "Mounted detachment · Jamieson in Tarleton",
                 "offset": [
                   2.1,
                   0
@@ -377,7 +407,13 @@
                 ]
               }
             ],
-            "location": "Southwest of Road from Charleston"
+            "location": "Southwest of Road from Charleston",
+            "roster": [
+              {
+                "name": "Major Cochrane",
+                "role": "Led the Legion infantry toward the bridge"
+              }
+            ]
           },
           {
             "id": "fer",
@@ -387,7 +423,7 @@
             "commanders": [
               "Patrick Ferguson"
             ],
-            "note": "Major Patrick Ferguson joined Tarleton on April 13 according to the Trust.",
+            "note": "Tarleton dates the arrival of Ferguson’s men at the Quarter House to April 12 and Webster’s at Goose Creek to April 13. The Trust dates the reinforcement by Ferguson to April 13.",
             "at": [
               -55,
               23
@@ -431,7 +467,497 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Tarleton specifies the 33rd and 64th with Webster and puts 1,400 under his orders. His account and Clinton’s distinguish the much smaller forward party. The American estimate includes militia. Tarleton gives 400 captured horses and describes Cochrane leading the Legion infantry toward the bridge. Ferguson’s date of joining differs by a day between the Trust and Tarleton. The siege lists confirm the corps at campaign level.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Huger’s field force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Huger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          }
+        },
+        {
+          "name": "Webster’s column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Webster",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 1400,
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              10
+            ]
+          }
+        }
+      ],
+      "units": {
+        "hug": {
+          "name": "Huger · Field command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Huger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "was": {
+          "name": "Washington · Continental horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Washington",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "William Washington",
+              "role": "3rd Continental Light Dragoons",
+              "rating": "documented",
+              "sources": [
+                4,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Jameson",
+              "role": "Mounted detachment · Jamieson in Tarleton",
+              "rating": "documented",
+              "sources": [
+                8,
+                11
+              ]
+            }
+          ],
+          "note": "The service register supports the spelling Jameson. The corresponding officer’s first name is absent from Tarleton’s account."
+        },
+        "ver": {
+          "name": "Vernier · Pulaski’s Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre-François Vernier",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Militia · Bridge and church",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "Bridge party",
+              "role": "Local militia",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Church party",
+              "role": "Local militia",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "web": {
+          "name": "Webster · Reserve",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Webster",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "33rd Foot",
+              "role": "British infantry",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "64th Foot",
+              "role": "British infantry",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "tar": {
+          "name": "Tarleton · British Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Legion dragoons",
+              "role": "Provincial corps",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            },
+            {
+              "name": "Mounted infantry",
+              "role": "Provincial corps",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Cochrane",
+              "role": "Led the Legion infantry toward the bridge",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "fer": {
+          "name": "Ferguson · Volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "American Volunteers",
+              "role": "Provincial troops",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                8
+              ]
+            },
+            {
+              "name": "North Carolina Loyalists",
+              "role": "Provincial troops",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "dra": {
+          "name": "17th Light Dragoons · Detachment",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "note": "The cited operational accounts do not independently identify a party of the 17th."
+        }
+      }
+    }
   },
   "scenes": [
     {

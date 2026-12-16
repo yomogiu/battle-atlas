@@ -11,7 +11,7 @@
     "The British frontier north of Camden rested on a chain of outposts. A raid by William Richardson Davie near Hanging Rock and an unsuccessful Patriot attack on Rocky Mount preceded Thomas Sumter’s decision to try the main camps at Hanging Rock.",
     "Men from both Carolinas came together for the night march. Their accounts preserve several incompatible descriptions of the columns. Davie’s division into a right, center and left guides this reconstruction."
   ],
-  "review": "The Trust uses 800 against 1,400 but notes that perhaps only 500 were in the garrison that morning. The location of Bryan’s camp relative to the other two, the assignment of individual companies, who attacked first and the extent of Carden’s loss of command need review. Compare Davie with William Dobein James.",
+  "review": "Davie’s account gives about 500 North Carolinians and 300 South Carolinians against 500 in the garrison. The Trust’s summary gives 1,400 defenders, but its narrative also reports the lower estimate. Compare the columns in Davie with the alternative cited by the Trust. Carden’s role after the fighting began remains uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,31 @@
       "American Battlefield Trust · Hanging Rock · Three camps on the Camden road",
       "https://www.battlefields.org/learn/revolutionary-war/battles/hanging-rock",
       "Gives upper strength estimates, quotes rival descriptions of the columns, and describes Davie meeting the relief party."
+    ],
+    [
+      "John H. Wheeler · Historical Sketches of North Carolina",
+      "https://archive.org/details/historicalsketch00whee",
+      "Halifax County, pp. 192–194. Davie’s own account gives the strength of both forces, the three camps, Hamilton’s detachment and the three column commanders."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Pages 92–95, Bryan, Brown, 160 Legion infantry under McCullock and the return of Captains Stewart and McDonald from Rocky Mount."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 626–631, comparison of Davie with the British accounts and the losses of McClure, Winn, Hill and several provincial units."
+    ],
+    [
+      "Roderick Mackenzie · Strictures on Lt. Col. Tarleton’s History",
+      "https://archive.org/details/stricturesonltco00mack",
+      "Pages 26–27, Lieutenant Brown and the North Carolina casualties omitted from Tarleton’s account."
+    ],
+    [
+      "George Hanger · An Address to the Army",
+      "https://archive.org/details/cihm_20705",
+      "Reply on Hanging Rock, the estimate for the Prince of Wales’ regiment and the transfer of Legion command from McCullock to Rousselet."
     ]
   ],
   "view": [
@@ -203,7 +228,7 @@
   ],
   "fitScenes": true,
   "orderOfBattle": {
-    "strengthAt": "Trust estimates for the camps and columns, garrison present disputed",
+    "strengthAt": "Davie’s estimates for the two forces, including the garrison present that morning",
     "sides": [
       {
         "name": "Thomas Sumter’s force",
@@ -378,7 +403,7 @@
         "commanders": [
           "John Carden"
         ],
-        "people": 1400,
+        "people": 500,
         "estimate": true,
         "units": [
           {
@@ -473,7 +498,7 @@
             "commanders": [
               "John Rousselet"
             ],
-            "note": "Captain John Rousselet was a leading figure in the stand on open ground. Banastre Tarleton was absent. The Trust reports 160 Legion infantry at the post.",
+            "note": "Tarleton credits Captain McCullock with the Legion infantry. Hanger says Captain Rousselet succeeded him when he was mortally wounded. The 160 Legion infantry are included in the garrison. Tarleton himself was absent.",
             "at": [
               11,
               3
@@ -490,8 +515,8 @@
                 ]
               },
               {
-                "name": "McCulloch’s company",
-                "role": "British Legion",
+                "name": "McCulloch",
+                "role": "Initial command of Legion infantry, also spelled McCullock",
                 "offset": [
                   2.1,
                   0
@@ -505,22 +530,653 @@
             "name": "Rocky Mount · Relief party",
             "short": "Rocky Mount",
             "kind": "Mounted detachment",
-            "note": "George Turnbull sent mounted men from Rocky Mount. The state encyclopedia reports forty. They appear separately from the garrison strength.",
+            "note": "Tarleton says Captains Stewart and McDonald brought back forty mounted infantry from Rocky Mount. The state encyclopedia calls them dragoons. This party is separate from the opening garrison.",
             "rows": 2,
             "columns": 2,
             "separate": true,
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Captain Stewart",
+                "role": "British Legion"
+              },
+              {
+                "name": "Captain McDonald",
+                "role": "British Legion"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Davie gives about 500 North Carolinians and 300 South Carolinians against a garrison of 500. The Trust also reports 1,400. Davie and Tarleton agree on 160 Legion infantry. Hanger describes Rousselet succeeding the wounded McCullock and places about 80 to 90 in the Prince of Wales’ regiment. The transfer of Legion command does not establish a transfer of Carden’s entire command. Davie and the alternative account quoted by the Trust disagree on the order of the columns.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Thomas Sumter’s force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Sumter",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 800,
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          }
+        },
+        {
+          "name": "John Carden’s garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Carden",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "disputed",
+            "sources": [
+              4,
+              5,
+              7
+            ]
+          },
+          "note": "The lower estimate is for the morning garrison in Davie’s account. The forty later arrivals are separate."
+        }
+      ],
+      "units": {
+        "dav": {
+          "name": "Davie · Right column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Richardson Davie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Davie’s corps",
+              "role": "North Carolina",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Major Bryan’s volunteers",
+              "role": "Militia and mounted corps",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "South Carolina detachments",
+              "role": "Militia and mounted corps",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "note": "The right column follows Davie’s own account."
+        },
+        "irw": {
+          "name": "Irwin · Center",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Irwin",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Mecklenburg militia",
+              "role": "Robert Irwin",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "hil": {
+          "name": "Hill · Left column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Hill",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "York militia",
+              "role": "William Hill",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "note": "Hill’s assignment follows Davie. The alternative puts North Carolinians on the left."
+        },
+        "sum": {
+          "name": "Sumter · District parties",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Sumter",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Fairfield",
+              "role": "Richard Winn",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                7
+              ]
+            },
+            {
+              "name": "Chester",
+              "role": "Edward Lacey",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "York contingent",
+              "role": "William Bratton",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Hawthorne’s party",
+              "role": "James Hawthorne",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "McClure’s party",
+              "role": "John McClure",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        "bry": {
+          "name": "Bryan · Outer camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Bryan",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        "ham": {
+          "name": "Provincials · Middle camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "North Carolina Volunteers",
+              "role": "John Hamilton’s corps",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Brown’s corps",
+              "role": "Detachment reported",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Camden militia",
+              "role": "Rugeley’s corps",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Some accounts identify Hamilton’s and others Brown’s men. The shared middle marker does not prove identical posts."
+        },
+        "car": {
+          "name": "Carden · Main camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Carden",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Prince of Wales’ American Regiment",
+              "role": "Provincial infantry",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        "leg": {
+          "name": "Rousselet · British Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Rousselet",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Legion infantry",
+              "role": "John Rousselet",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                9
+              ]
+            },
+            {
+              "name": "McCulloch",
+              "role": "Initial command of Legion infantry, also spelled McCullock",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7,
+                9
+              ]
+            }
+          ],
+          "note": "McCulloch’s position in the company list represents his earlier role. The two officers served in succession."
+        },
+        "rei": {
+          "name": "Rocky Mount · Relief party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Captain Stewart",
+              "role": "British Legion",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Captain McDonald",
+              "role": "British Legion",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "Tarleton calls the forty mounted infantry. The state account calls them dragoons."
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "5–6 Aug",
       "title": "Across Hanging Rock Creek",
       "focus": "Creek crossing",
-      "caption": "Sumter’s columns approach from the northwest after a night march. They cross Hanging Rock Creek early on the sixth. A guide takes the columns farther to the right than planned.",
+      "caption": "Sumter’s columns approach after a night march. They cross Hanging Rock Creek early on the sixth. The guides lead the columns off their intended routes.",
       "why": "The garrison occupies separate camps along the road. The wooded slope near the outer camp screens the other two.",
       "watch": {
         "irw": "Crosses with the center",
@@ -649,7 +1305,7 @@
       "title": "A rally in the woods",
       "focus": "Central houses",
       "caption": "The fight spreads through the second camp. Carden’s men return from the trees. The Prince of Wales’ regiment suffers heavily as the Legion gathers survivors on the open field.",
-      "why": "The original camps no longer identify where the individual corps are fighting. Rousselet takes a prominent part as Carden’s authority breaks down.",
+      "why": "Units become intermingled. Hanger says Rousselet takes over the Legion infantry after McCulloch falls. Whether Carden gave up command of the entire post is less certain.",
       "watch": {
         "car": "Comes back from the trees",
         "leg": "Rallies in the open"

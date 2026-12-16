@@ -11,7 +11,7 @@
     "After the action off Fort Royal the French fleet was free to sail south from Martinique. One division headed for Tobago. The larger force landed men on Saint Lucia but withdrew after a few days. The question for both admirals was how quickly they could bring their scattered ships together again.",
     "While the governor of Tobago waited for help, François Joseph Paul de Grasse returned to sea. In Barbados, George Rodney initially knew of only the smaller French division at Tobago."
   ],
-  "review": "The landing is near Scarborough in the article, Great Courland Bay in Hannay. Check whether these describe separate movements, the division under Albert de Rions and the date Bouillé joined. Drake has six ships of the line in Mahan but only three, with six smaller vessels, in Hannay’s naval history. Hannay gives opposing descriptions of the planters’ conduct in his two books. The fleet comparison applies only to 9 June.",
+  "review": "Beatson describes two unsuccessful attempts before the landing at Great Courland Bay. Troude names the same bay. The advance strength, Bouillé’s arrival date and planters’ contribution remain uncertain. Rodney’s dispatch supports six ships of the line for Drake. The fleet comparison applies only to 9 June.",
   "accuracy": "The island and the passages to and from Barbados and Martinique are compressed. The first attack on Saint Lucia falls outside this view. Fleet markers represent whole commands. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -53,6 +53,31 @@
       "Wikipedia · HMS Experiment (1774)",
       "https://en.wikipedia.org/wiki/HMS_Experiment_(1774)",
       "The section on French service links Tobago with later service in Virginia waters."
+    ],
+    [
+      "George F. Nafziger · 781NDAB · Battle of Martinique, 29 April 1781",
+      "https://web.archive.org/web/20170126224740id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/781NDAB.pdf",
+      "Fort Royal in April. Pluton, Experiment, de Grasse, Hood and Drake before the Tobago expedition."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Expedition against Tabago after Choc Bay, the two named ships, Courland Bay, reinforcement, Drake’s six ships and three frigates and Rodney’s 20."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Expeditions to St Lucia and Tobago, then the account of the landing. Blanchelande’s force, Pluton, Ferguson’s breakdown, Hamilton and Great Courland Bay."
+    ],
+    [
+      "Godfrey Basil Mundy · The Life and Correspondence of the Late Admiral Lord Rodney, vol. II (1830)",
+      "https://archive.org/details/lifecorresponden02munduoft",
+      "Pages 125–127. Rodney on the earlier reinforcement, his estimate of the garrison, the ships sent under Drake and the three contingents under Skeene."
+    ],
+    [
+      "Navy Records Society · Letters Written by Sir Samuel Hood in 1781–2–3, ed. David Hannay",
+      "https://archive.org/details/letterswrittenby00hooduoft",
+      "Letters concerning the delayed sailing of the main fleet and the attempt to relieve Tobago."
     ]
   ],
   "view": [
@@ -174,7 +199,7 @@
             "name": "First convoy · Blanchelande",
             "short": "First convoy",
             "kind": "Landing troops afloat",
-            "note": "Mahan describes 1,300 troops with the advance division. They are shown ashore next. The two named ships are drawn individually, the transports together.",
+            "note": "Mahan gives 1,300 with the advance division. Beatson counts about 1,500 regulars and enough other men to bring the force to about 2,000. The two named ships are shown separately.",
             "people": 1300,
             "estimate": true,
             "at": [
@@ -258,14 +283,28 @@
             "commanders": [
               "George Ferguson"
             ],
-            "note": "Governor George Ferguson drew his remaining troops inland. The article gives 300 to 400 regulars. Hannay describes about four hundred men and additional Black defenders whose numbers he does not establish.",
+            "note": "Beatson gives Ferguson’s breakdown of 467 defenders, including seamen. Rodney assumed nearly 300 regulars and more than 500 militia could serve. His larger estimate preceded the relief attempt.",
             "at": [
               -9,
               23
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Western Tobago"
+            "location": "Southeast of Western Tobago",
+            "roster": [
+              {
+                "name": "Regulars, militia and seamen",
+                "role": "427 white defenders in Ferguson’s count"
+              },
+              {
+                "name": "Black defenders",
+                "role": "40 counted separately by Ferguson"
+              },
+              {
+                "name": "Two engineers and 40 of the train",
+                "role": "Earlier reinforcement reported by Rodney · overlap uncertain"
+              }
+            ]
           },
           {
             "id": "mil",
@@ -279,7 +318,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Tobago ridge"
+            "location": "Tobago ridge",
+            "roster": [
+              {
+                "name": "Maj. Hamilton",
+                "role": "Militia officer at Black Rock"
+              }
+            ]
           },
           {
             "id": "dra",
@@ -289,13 +334,31 @@
             "commanders": [
               "Francis Samuel Drake"
             ],
-            "note": "Rear Admiral Francis Samuel Drake sailed on 29 May. The number of ships of the line is disputed. He turned back after finding the main French fleet already off Tobago.",
+            "note": "Rodney reports sending Drake with six ships of the line, three frigates and troops under Skeene. Troude agrees on the ships. The squadron turned back, so these troops are excluded from the island garrison.",
             "at": [
               56,
               -20
             ],
             "icon": "ship",
-            "location": "Northeast of Off Tobago"
+            "location": "Northeast of Off Tobago",
+            "roster": [
+              {
+                "name": "Brig. Gen. Skeene",
+                "role": "Troops embarked for relief"
+              },
+              {
+                "name": "69th Regiment",
+                "role": "Relief contingent"
+              },
+              {
+                "name": "60th Regiment",
+                "role": "One flank company"
+              },
+              {
+                "name": "Volunteers",
+                "role": "One company"
+              }
+            ]
           },
           {
             "id": "rod",
@@ -325,7 +388,612 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "The April list places both named French ships in the region. Troude connects them to Courland Bay. Mahan’s 1,300 in the advance differs from Beatson’s roughly 2,000. Both Mahan and Troude give 3,000 in reinforcement. Rodney and Troude resolve Drake’s force as six ships of the line and three frigates. Beatson reports 427 white and 40 Black defenders from Ferguson’s account. The two fleet totals refer to the later sighting on 9 June.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "French expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Grasse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Bouillé",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 23,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        {
+          "name": "British defence",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            },
+            {
+              "name": "George Rodney",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 20,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "Troude gives 20 as Rodney sailed after Drake’s return. Mahan gives 20 at the meeting on 9 June."
+        }
+      ],
+      "units": {
+        "plu": {
+          "name": "Pluton · Albert de Rions",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Albert de Rions",
+              "rating": "limited",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "note": "Albert de Rions is associated with the ship before and after this expedition. Command on the landing date is less certain."
+        },
+        "exp": {
+          "name": "Experiment · Detached escort",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              10
+            ]
+          }
+        },
+        "tro": {
+          "name": "First convoy · Blanchelande",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              10,
+              11
+            ]
+          },
+          "people": {
+            "value": 1300,
+            "rating": "disputed",
+            "sources": [
+              1,
+              11
+            ]
+          }
+        },
+        "bla": {
+          "name": "Blanchelande · First landing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philibert François Rouxel de Blanchelande",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                11
+              ]
+            }
+          ]
+        },
+        "gra": {
+          "name": "De Grasse · Main fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Grasse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "François Joseph Paul de Grasse",
+              "role": "Fleet commander",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Marquis de Bouillé",
+              "role": "Land forces, returns from Saint Lucia",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                11
+              ]
+            }
+          ]
+        },
+        "bou": {
+          "name": "Bouillé · Reinforcing troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bouillé",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 3000,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10
+            ]
+          }
+        },
+        "rei": {
+          "name": "Bouillé ashore · Second landing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              11
+            ]
+          }
+        },
+        "fer": {
+          "name": "Ferguson · Tobago garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Ferguson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                11,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Regulars, militia and seamen",
+              "role": "427 white defenders in Ferguson’s count",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Black defenders",
+              "role": "40 counted separately by Ferguson",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Two engineers and 40 of the train",
+              "role": "Earlier reinforcement reported by Rodney · overlap uncertain",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Militia · Tobago",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              12
+            ]
+          },
+          "roster": [
+            {
+              "name": "Maj. Hamilton",
+              "role": "Militia officer at Black Rock",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "dra": {
+          "name": "Drake · Relief squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              9,
+              10,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              9,
+              10,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Samuel Drake",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                9,
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Brig. Gen. Skeene",
+              "role": "Troops embarked for relief",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "69th Regiment",
+              "role": "Relief contingent",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "60th Regiment",
+              "role": "One flank company",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Volunteers",
+              "role": "One company",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ]
+        },
+        "rod": {
+          "name": "Rodney · Main British fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Rodney",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "George Brydges Rodney",
+              "role": "Commander in the Leeward Islands",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Samuel Hood",
+              "role": "Flag officer who pressed for an earlier sailing",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                13
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

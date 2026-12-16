@@ -11,7 +11,7 @@
     "On 2 September George Washington gave Captain Nicholson Broughton of John Glover’s Massachusetts regiment command of Hannah. The schooner sailed from Beverly under army orders. Congress did not vote for its first naval expedition until October. Private vessels and the colonies’ own craft were already at sea.",
     "Broughton’s first prize raised a legal question. The British had taken Unity from an American owner. What share, if any, did the sailors who recovered her deserve? A month later a chase in Beverly waters showed how closely a small vessel’s fortunes depended on the people ashore."
   ],
-  "review": "The early cruise and army commission are well supported. Verify Unity’s ownership and the reported crew protest, Lively’s companion and the sequence at Gloucester. Abbot describes Nautilus and an unnamed privateer near Beverly. The ship article identifies Hannah, while accounts of the schooner’s disposal differ. Confirm the October master, the British commander, the grounding sites and militia officers. Exclude the later identification with Lynch pending better evidence.",
+  "review": "Broughton reported two pursuing ships without naming them. Lively’s journal records the seizure of Unity, a brig, with a petty officer and three men put aboard. The naval editors identify Langdon as owner. Collins confirms the October pursuit by Nautilus. His own report does not name the schooner. The crew protest still needs evidence.",
   "accuracy": "The chart compresses the distance from Beverly to Cape Ann. The second voyage begins offshore. Tracks during both chases and the grounding positions are illustrative. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -43,6 +43,21 @@
       "Journal of the American Revolution · Massachusetts Privateers During the Siege of Boston",
       "https://allthingsliberty.com/2019/09/massachusetts-privateers-during-the-siege-of-boston/",
       "Separate privateering activity by the ports north and south of Boston during the siege."
+    ],
+    [
+      "George F. Nafziger · 775AAB · British North American squadron, 1 January 1775",
+      "https://web.archive.org/web/20161224020514id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/775AAB.PDF",
+      "Page 1 places Lively under Bishop off Salem and Marblehead in January. The station list precedes both autumn cruises."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 1",
+      "https://archive.org/details/navaldocumentsof01unit",
+      "Washington’s instructions of September 2, pp. 1287–1289. Broughton was an army captain commanding a detachment aboard Hannah."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 2",
+      "https://archive.org/details/navaldocumentsof02unit",
+      "Lively’s log, p. 19, Broughton’s reports, pp. 36 and 56–57, and the Glover and Moylan letter, p. 368. For Nautilus see pp. 386–387 and 416–418, including Collins’s October 12 report."
     ]
   ],
   "view": [
@@ -173,14 +188,24 @@
               3
             ],
             "icon": "ship",
-            "location": "Southwest of Beverly shore"
+            "location": "Southwest of Beverly shore",
+            "roster": [
+              {
+                "name": "John Glover, Jr.",
+                "role": "First lieutenant · identified in the naval editors’ notes"
+              },
+              {
+                "name": "Richard James",
+                "role": "Sailing master · identified in the naval editors’ notes"
+              }
+            ]
           },
           {
             "id": "prz",
-            "name": "Unity · Recovered sloop",
+            "name": "Unity · Recovered brig",
             "short": "Unity",
             "kind": "American property under a prize claim",
-            "note": "Reportedly owned by John Langdon of New Hampshire. The marker changes hands when Hannah recovers the sloop. The crew’s expectations conflicted with the owner’s claim.",
+            "note": "The naval editors identify John Langdon of Portsmouth as owner. Lively’s September 5 log calls the vessel a brig. Broughton and Washington use the broader term ship.",
             "icon": "ship"
           },
           {
@@ -212,7 +237,7 @@
             "name": "Lively · Reported pursuer",
             "short": "Lively",
             "kind": "Royal Navy ship",
-            "note": "Named in the schooner’s service history with an unidentified consort. Lively had been at Nantasket Road in July. The identity of the September patrol needs confirmation. The second vessel shares the patrol marker.",
+            "note": "Bishop’s log confirms that Lively took Unity on September 5. Broughton records two ships in pursuit that day without naming either. The identification of this particular pursuer remains uncertain.",
             "at": [
               62,
               22
@@ -224,27 +249,296 @@
                 "name": "Unnamed consort",
                 "role": "Described in the account of the September pursuit"
               }
+            ],
+            "commanders": [
+              "Thomas Bishop"
             ]
           },
           {
             "id": "uni",
             "name": "Unity · In British hands",
             "short": "Unity",
-            "kind": "Previously captured sloop",
-            "note": "British possession of an American vessel, prior to Broughton’s recovery. The crew’s names and number are unknown.",
-            "icon": "ship"
+            "kind": "Previously captured brig",
+            "note": "Bishop’s journal records a petty officer and three men put aboard. The names of the prize crew are unknown.",
+            "icon": "ship",
+            "people": 4,
+            "estimate": true
           },
           {
             "id": "nau",
             "name": "Nautilus · British sloop",
             "short": "Nautilus",
             "kind": "October pursuit",
-            "note": "Abbot identifies the British vessel, the grounding and the eventual withdrawal on the tide. The exact sequence and command need checking.",
-            "icon": "ship"
+            "note": "Collins’s report of October 12 describes his pursuit of a schooner on October 10. The naval editors identify her as Hannah. The Beverly and Salem accounts also place Nautilus there.",
+            "icon": "ship",
+            "commanders": [
+              "John Collins"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The January squadron list and September log agree on Bishop in Lively. The log describes Unity as a brig and gives her prize crew. Broughton confirms two pursuers without naming them. In October the naval editors identify Hannah as Collins’s quarry. A contemporary newspaper and Collins both describe help from the shore.",
+      "sources": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Washington’s army and local militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholson Broughton",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "Broughton’s army appointment applies to the ship. Local responders retained separate authority."
+        },
+        {
+          "name": "Royal Navy off Massachusetts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              9
+            ]
+          }
+        }
+      ],
+      "units": {
+        "han": {
+          "name": "Hannah · Capt. Nicholson Broughton",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholson Broughton",
+              "rating": "documented",
+              "sources": [
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Glover, Jr.",
+              "role": "First lieutenant · identified in the naval editors’ notes",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Richard James",
+              "role": "Sailing master · identified in the naval editors’ notes",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "note": "The naval editors identify the lieutenant and sailing master in notes to the Glover and Moylan letter. The October ship identification is editorial."
+        },
+        "prz": {
+          "name": "Unity · Recovered brig",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "note": "The owner’s name comes from the editors of Lively’s log. The recovery is in Broughton’s report."
+        },
+        "bev": {
+          "name": "Beverly militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "note": "The local accounts support the presence of townspeople. Officers and exact company strengths are unknown."
+        },
+        "sal": {
+          "name": "Salem militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "note": "The local accounts support the presence of townspeople. Officers and exact company strengths are unknown."
+        },
+        "liv": {
+          "name": "Lively · Reported pursuer",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Bishop",
+              "rating": "documented",
+              "sources": [
+                7,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Unnamed consort",
+              "role": "Described in the account of the September pursuit",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "note": "The ship’s involvement in taking Unity is secure. The attribution of the earlier chase is less certain."
+        },
+        "uni": {
+          "name": "Unity · In British hands",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "people": {
+            "value": 4,
+            "rating": "documented",
+            "sources": [
+              9
+            ]
+          },
+          "note": "The journal counts one petty officer and three men transferred on September 5."
+        },
+        "nau": {
+          "name": "Nautilus · British sloop",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Collins",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -342,7 +636,7 @@
       "time": "7 Sept",
       "title": "Whose prize is Unity?",
       "focus": "Off Cape Ann",
-      "caption": "Hannah encounters Unity, a sloop already taken by the British. Broughton claims the recovered vessel. The sailors and the original American owner have competing claims.",
+      "caption": "Hannah encounters Unity, a brig already taken by the British. Broughton claims the recovered vessel. The sailors and the original American owner have competing claims.",
       "why": "Washington had offered shares in enemy cargo. Recovering a neighbor’s vessel raised a different question. Unity appears on each side of the roster because it changed hands.",
       "watch": {
         "han": "Finds a prize",

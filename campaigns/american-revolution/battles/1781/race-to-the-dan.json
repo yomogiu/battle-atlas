@@ -11,7 +11,7 @@
     "The Yadkin delayed Cornwallis after the crossing of the Catawba. By 9 February Greene’s divisions had joined at Guilford Court House. His council advised against battle. The Dan River and the prospect of supplies in Virginia lay to the north.",
     "Quartermaster Edward Carrington helped organize boats for the lower ferries. Ill health prevented Daniel Morgan from leading a new light corps. Otho Holland Williams took about seven hundred selected troops on the road between the armies. Henry Lee’s Legion watched the rear."
   ],
-  "review": "Compare the dates and assignment of columns to Irwin’s and Boyd’s. Lossing reports a message saying Greene crossed on the 13th. Marshall dates the passage to the 14th. At Summerfield, check the age and spelling of James Gillis or Gillies, Miller’s rank and cavalry losses. Do not equate the 9 February army estimates with a headcount aboard the boats.",
+  "review": "Johnson and Schenck give 2,036 American rank and file, present and detached. The British total is from February 1. Lee and Tarleton agree on completion of the retreat on the 14th. Lee calls Miller a captain, the Summerfield article a cornet. The young bugler’s name and age are less certain.",
   "accuracy": "A campaign diagram connecting the roads to the Dan. Ferry intervals and daily marches are compressed independently. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,41 @@
       "Wikipedia · Pyle’s Massacre, background",
       "https://en.wikipedia.org/wiki/Pyle%27s_Massacre",
       "Identifies the lower crossings and Lee as the final cavalry commander over the river."
+    ],
+    [
+      "George F. Nafziger · 781BAU · British forces under Cornwallis, 1 February 1781",
+      "https://web.archive.org/web/20161222175609id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781BAU.pdf",
+      "February 1 return under Cornwallis. The eight entries give 2,440 a week before the council at Guilford."
+    ],
+    [
+      "George F. Nafziger · 781BAA · Continental forces, return for February 1781",
+      "https://web.archive.org/web/20161223080609id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781BAA.pdf",
+      "February Continental return. Four Southern Department entries give 1,858 rank and file present under arms, excluding several mobile elements from separate enumeration."
+    ],
+    [
+      "William Johnson · Sketches of the Life and Correspondence of Nathanael Greene, vol. I",
+      "https://archive.org/details/nathanaelgreene01johnrich",
+      "Pages 426–429, returns of those fit for duty, composition of the light corps and criticism of Lee’s account of Carrington. See also the earlier survey of the ferries with Captain Smith."
+    ],
+    [
+      "David Schenck · North Carolina, 1780–81",
+      "https://archive.org/details/northcarolina00scheiala",
+      "Page 256, council and 2,036 rank and file including 1,426 regulars. This follows Johnson closely."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, I",
+      "https://archive.org/details/memoirsofwarin01leeh",
+      "Pages 274–290, Carrington, selection of the light corps, Armstrong, Miller, the bugler and the last boats."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Pages 228–229, composition of the American screen, loss of an officer and three followers, and passage on the 14th."
+    ],
+    [
+      "Joseph Brown Turner, ed. · The Journal and Order Book of Captain Robert Kirkwood of the Delaware Regiment",
+      "https://archive.org/details/journalorderbook61kirk",
+      "Pages 13–14, entry for the Dan, called Ewings Ferry in this text."
     ]
   ],
   "view": [
@@ -251,7 +286,7 @@
   ],
   "fitScenes": true,
   "orderOfBattle": {
-    "strengthAt": "Army estimates for 9 February, including the detached light corps",
+    "strengthAt": "American rank and file at Guilford, February 9 · British army return of February 1",
     "sides": [
       {
         "name": "Southern Army",
@@ -305,14 +340,20 @@
             "commanders": [
               "Edward Carrington"
             ],
-            "note": "Lieutenant Colonel Edward Carrington advised using the lower ferries. His marker represents the parties sent to gather boats on the river, without claiming his personal route.",
+            "note": "Carrington supervised preparations for transport across the Dan. Johnson says that the work began earlier than Lee implies and gives Carrington a command with the light troops as well.",
             "at": [
               -12,
               5
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of Summerfield"
+            "location": "Northeast of Summerfield",
+            "roster": [
+              {
+                "name": "Capt. Smith",
+                "role": "Maryland line · assisted Carrington at the crossings"
+              }
+            ]
           },
           {
             "id": "wil",
@@ -487,11 +528,589 @@
             "rows": 2,
             "columns": 2,
             "location": "Southwest of Summerfield",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Miller",
+                "role": "British advance party · rank disputed"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Johnson counts American rank and file fit for duty, present and detached. Schenck gives 2,036, including 1,426 regulars. Nafziger’s February departmental entries cover a different population. The 2,440 British figure matches the February 1 return. Johnson estimates 2,500–3,000 in pursuit. Neither side’s count describes those at a single ferry. Lee and Tarleton put completion of the crossing on February 14.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Southern Army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 2036,
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "Pursuing army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 2440,
+            "rating": "limited",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "note": "The return and this pursuit have different dates."
+        }
+      ],
+      "units": {
+        "gre": {
+          "name": "Greene · Main army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Nathanael Greene",
+              "role": "Army command",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                8,
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Isaac Huger",
+              "role": "Division command",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "car": {
+          "name": "Carrington · Ferry parties",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Carrington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Smith",
+              "role": "Maryland line · assisted Carrington at the crossings",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "Lee credits Carrington with proposing the plan. Johnson distinguishes a prior survey and an assignment with the light corps from advice at the council."
+        },
+        "wil": {
+          "name": "Williams · Light corps",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Otho Holland Williams",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "how": {
+          "name": "Howard · Light corps infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Eager Howard",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "cam": {
+          "name": "Campbell · Virginians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Campbell",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Lee and Tarleton include riflemen. Lossing’s specific attribution to Major Campbell lacks confirmation in those accounts."
+        },
+        "was": {
+          "name": "Washington · Horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "lee": {
+          "name": "Lee · Rear guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Legion cavalry",
+              "role": "James Armstrong’s party",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                10
+              ]
+            },
+            {
+              "name": "Legion infantry",
+              "role": "Rear guard",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                10
+              ]
+            },
+            {
+              "name": "James Gillis",
+              "role": "Bugler",
+              "rating": "limited",
+              "sources": [
+                2,
+                3,
+                10
+              ]
+            }
+          ],
+          "note": "Lee describes the young bugler without giving his name. The local account supplies Gillis."
+        },
+        "cor": {
+          "name": "Cornwallis · Main army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "oha": {
+          "name": "O’Hara · Advanced troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles O’Hara",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "tar": {
+          "name": "Tarleton · Mounted parties",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                10,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Miller",
+              "role": "British advance party · rank disputed",
+              "rating": "disputed",
+              "sources": [
+                3,
+                10
+              ]
+            }
+          ],
+          "note": "Tarleton confirms the capture of an officer without naming him. Lee calls him Captain Miller, the Summerfield account a cornet."
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "In 1775 the struggle for South Carolina already divided the backcountry. In July a dispute near Ninety Six had ended without bloodshed. A September truce broke down after Loyalists seized a shipment that the Council of Safety intended for the Cherokee.",
     "Two Patriot forces responded. Major Andrew Williamson moved to Ninety Six with a local following. Colonel Richard Richardson was still assembling a much larger force when the fighting began on John Savage’s plantation. These were early encounters between neighbors, years before the siege of Cruger’s Star Fort."
   ],
-  "review": "The state history has Williamson gathering his force on 18 November. Wikipedia dates his arrival to the 19th and the investment to the next day. Lossing reports Patrick Cunningham captured before the siege. Wikipedia lists him as a commander. His presence, the exact truce date, the disposition of the shipment and the North Carolina commanders need checking.",
+  "review": "The November 19 return gives 562 on duty. Mayson estimated at most 500 before fortification. Contemporary accounts name both majors and place Cunningham at the truce on November 22, contradicting a reading of Lossing that would exclude him. The state encyclopedia gives 1,800 besiegers, Drayton 1,890 and Mayson about 2,000.",
   "accuracy": "The last two scenes expand from the plantation to a regional diagram. The stockade was to be dismantled under the truce. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,16 @@
       "South Carolina Encyclopedia · American Revolution",
       "https://www.scencyclopedia.org/sce/entries/revolutionary-war/",
       "Provides context for the first bloodshed in the state and an expedition of over 4,000."
+    ],
+    [
+      "John Drayton · Memoirs of the American Revolution, vol. 2",
+      "https://archive.org/details/memoirsofamerica02dray",
+      "Chapter XII, pp. 117–132, and Appendix II, p. 150. Return of the fortified camp, November 19, then Richardson’s and Thomson’s expeditions."
+    ],
+    [
+      "R. W. Gibbes, ed. · Documentary History of the American Revolution, vol. 1",
+      "https://archive.org/details/documentaryhisto01gibb",
+      "Agreement and letters from Mayson and Williamson, November 22–25, pp. 214–219. Compare the signatories, those present and Mayson’s earlier estimate."
     ]
   ],
   "view": [
@@ -182,33 +192,129 @@
   ],
   "fitScenes": true,
   "orderOfBattle": {
-    "strengthAt": "Approximate November siege forces only, before Richardson’s campaign",
+    "strengthAt": "November 19 camp return and estimated besiegers, excluding December reinforcements.",
     "sides": [
       {
         "name": "Stockade",
         "label": "Patriot force",
         "commanders": [
-          "Andrew Williamson"
+          "Andrew Williamson",
+          "James Mayson"
         ],
-        "people": 560,
-        "estimate": true,
+        "people": 562,
+        "estimate": false,
         "units": [
           {
             "id": "wil",
-            "name": "Williamson · Main body",
+            "name": "Williamson and Mayson · Stockade",
             "short": "Williamson",
             "kind": "South Carolina Patriots",
             "commanders": [
-              "Andrew Williamson"
+              "Andrew Williamson",
+              "James Mayson"
             ],
-            "note": "Major Andrew Williamson raised men in the backcountry. The siege strength represents his whole force at Ninety Six. In December he joined Richardson on the Enoree.",
+            "note": "The two majors negotiated for the stockade. The selected company commanders below come from the November 19 return. The list omits two names whose readings are uncertain. It covers the whole camp, including the outlying men.",
             "at": [
               18,
               17
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Stockade gate"
+            "location": "Southeast of Stockade gate",
+            "roster": [
+              {
+                "name": "George Reed",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Andrew Pickens",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Aaron Smith",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Benjamin Tutt",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Andrew Hamilton",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Thomas Langdon",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Adam Crane Jones",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Charles Williams",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Francis Logan",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Alexander Noble",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "John Anderson",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "James Williams",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "John Rodgers",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Jacob Colson",
+                "role": "Company commander · Georgia volunteers"
+              },
+              {
+                "name": "Hugh Middleton",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Francis Sinquefield",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "James M’Call",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "David Hunter",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "John Erwin",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Robert Anderson",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Nathaniel Abney",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "William Wilson",
+                "role": "Company commander · November 19 return"
+              },
+              {
+                "name": "Joseph Hamilton",
+                "role": "Company commander · November 19 return"
+              }
+            ]
           },
           {
             "id": "mil",
@@ -260,10 +366,14 @@
             "name": "Rutherford · North Carolina arrivals",
             "short": "Rutherford",
             "kind": "Reinforcing militia",
-            "note": "Griffith Rutherford appears in both accounts. The Snow Campaign article also lists William Graham. Lossing names Thomas Polk, with regulars under James Martin. These are not matched company returns.",
+            "note": "Drayton places Rutherford and Graham with about five hundred North Carolinians joining Richardson. He later lists Rutherford, Martin and Polk among the volunteers under Thomson. These are successive stages of the campaign.",
             "rows": 3,
             "columns": 4,
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Griffith Rutherford",
+              "William Graham"
+            ]
           },
           {
             "id": "tho",
@@ -273,12 +383,13 @@
             "commanders": [
               "William Thomson"
             ],
-            "note": "Colonel William Thomson took a detachment from Richardson’s enlarged force to the Loyalist camp. The estimate of 1,300 comes from the online campaign history.",
+            "note": "Drayton puts about 1,300 volunteers under Thomson on December 21. They included Williamson and Rutherford. Count them once within Richardson’s expedition.",
             "rows": 3,
             "columns": 4,
             "separate": true
           }
-        ]
+        ],
+        "commandNote": "The November 19 return names Williamson. Both majors signed the November 22 agreement for the garrison."
       },
       {
         "name": "Backcountry Loyalists",
@@ -309,13 +420,13 @@
           },
           {
             "id": "cun",
-            "name": "Cunningham · Reported command",
+            "name": "Cunningham · Loyalist leader",
             "short": "Cunningham",
             "kind": "Backcountry militia",
             "commanders": [
               "Patrick Cunningham"
             ],
-            "note": "Captain Patrick Cunningham, also spelled Cuningham, appears in the online account. The marker represents his following. Lossing’s account raises a question about his personal presence.",
+            "note": "The agreement lists Patrick Cunningham as present. Drayton places him at the negotiations and at the later camp on the Reedy River. A separate strength for his following is unknown.",
             "at": [
               36,
               -11
@@ -349,7 +460,568 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The November 19 camp return records 562 on duty under Williamson. Mayson’s estimate of at most 500 refers to the earlier gathering. Both majors signed the November 22 agreement with Robinson. It explicitly lists Patrick Cunningham as present. The besiegers’ estimates range from 1,800 to about 2,000. Richardson’s expedition belongs to December.",
+      "sources": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Stockade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Williamson",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            },
+            {
+              "name": "James Mayson",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 562,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          }
+        },
+        {
+          "name": "Backcountry Loyalists",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Robinson",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Patrick Cunningham",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 1800,
+            "rating": "limited",
+            "sources": [
+              4,
+              6,
+              7
+            ]
+          },
+          "note": "The displayed estimate follows the South Carolina Encyclopedia. Neither a full muster nor a dependable split by leader is available."
+        }
+      ],
+      "units": {
+        "wil": {
+          "name": "Williamson and Mayson · Stockade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Williamson",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            },
+            {
+              "name": "James Mayson",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "George Reed",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Andrew Pickens",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Aaron Smith",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Benjamin Tutt",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Andrew Hamilton",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Thomas Langdon",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Adam Crane Jones",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Charles Williams",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Francis Logan",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Alexander Noble",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "John Anderson",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "James Williams",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "John Rodgers",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Jacob Colson",
+              "role": "Company commander · Georgia volunteers",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Hugh Middleton",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Francis Sinquefield",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "James M’Call",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "David Hunter",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "John Erwin",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Robert Anderson",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Nathaniel Abney",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "William Wilson",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Joseph Hamilton",
+              "role": "Company commander · November 19 return",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "Selected commanders of 23 of the 25 companies. Drayton’s appendix counts the garrison as a whole."
+        },
+        "mil": {
+          "name": "Outlying men · Two seized",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "note": "The two men are included in the local force. Names remain open."
+        },
+        "ric": {
+          "name": "Richardson · Later expedition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Richardson",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Camden militia",
+              "role": "Richard Richardson",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "South Carolina reinforcements",
+              "role": "Additional militia and regulars",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "car": {
+          "name": "Rutherford · North Carolina arrivals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Griffith Rutherford",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "William Graham",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "tho": {
+          "name": "Thomson · Reedy River expedition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Thomson",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "rob": {
+          "name": "Robinson · Loyalist militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Robinson",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "cun": {
+          "name": "Cunningham · Loyalist leader",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Cunningham",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "Cunningham attended. Robinson signed for the Loyalists."
+        },
+        "fle": {
+          "name": "Fletchall · District leadership",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Fletchall",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "His capture dates to the later expedition."
+        },
+        "ree": {
+          "name": "Reedy River · Later camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "note": "Drayton estimates 200 at this camp in December. They cannot all be traced to the siege."
+        }
+      }
+    }
   },
   "scenes": [
     {

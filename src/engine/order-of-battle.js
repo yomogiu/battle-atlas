@@ -46,7 +46,7 @@ function checkEntries(unit, key) {
 }
 
 function compileOrderOfBattle(order, resolve) {
-  obj(order, 'orderOfBattle', 'strengthAt fleetAt sides');
+  obj(order, 'orderOfBattle', 'strengthAt fleetAt sides verification');
   if ('strengthAt' in order) str(order.strengthAt, 'Strength reference', 90);
   if ('fleetAt' in order) str(order.fleetAt, 'Fleet reference', 90);
   const ids = new Map(),

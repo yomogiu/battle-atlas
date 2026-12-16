@@ -11,7 +11,7 @@
     "Orders to withdraw from Ninety Six failed to reach Lieutenant Colonel John Harris Cruger. By the time Nathanael Greene arrived from the east, Cruger’s Loyalists had a fortified village, a strong position at the Star Fort and a smaller post across the stream that supplied the village with water.",
     "Greene began on the Star Fort side. The return of troops from Augusta enabled him to open a second siege on the west. Lord Rawdon’s approach from Charleston gave Greene very little time to bring either to a conclusion."
   ],
-  "review": "Lossing quotes 984 fit Continental rank and file at the opening. The Trust’s 1,500 is the larger siege figure. The Carolina contingent appears as a battalion in the return and as militia in the online list. Check the Hawes–Snead succession, the smaller post’s garrison and when Cruger heard of relief. Wikipedia implies 12 June, the state history gives 17 June.",
+  "review": "Lossing’s four opening counts sum to 984. The Trust gives 1,500 across the siege. Nafziger differs on Virginia and North Carolina and retains Benjamin Ford, who had died after Hobkirk’s Hill. The NJ and New York counts agree with Stedman, while the militia estimates differ. The timing of news reaching Cruger remains disputed.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,46 @@
       "American Battlefield Trust · Ninety Six · The Star Fort and the stockade",
       "https://www.battlefields.org/learn/revolutionary-war/battles/ninety-six",
       "Gives 1,500 against 550, the 22 May to 19 June span, and Greene’s 11 June news of Rawdon."
+    ],
+    [
+      "George F. Nafziger · 781FAC · Siege of Ninety Six, 22 May - 19 June 1781",
+      "https://web.archive.org/web/20161224021958id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781FAC.pdf",
+      "Both forces. Compare Maryland 427, Virginia 421, Delaware 60 and a North Carolina militia company of 60. The table retains Ford after his death. Garrison components total 570."
+    ],
+    [
+      "Charles Stedman · History of the Origin, Progress, and Termination of the American War, vol. II",
+      "https://archive.org/details/historyoforiginp02sted",
+      "Pages 366 onward. Approximately 150 of De Lancey’s, 200 New Jersey and 200 under King. Footnote on Roney and the two parties under Campbell and French."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, II",
+      "https://archive.org/details/memoirsofwarin02leeh",
+      "June 18 assault. Campbell and Lee, the detachments under Duval and Seldon, Kirkwood’s Delawares, Rudolph, Campbell and French."
+    ],
+    [
+      "Joseph Brown Turner, ed. · The Journal and Order Book of Captain Robert Kirkwood of the Delaware Regiment",
+      "https://archive.org/details/journalorderbook61kirk",
+      "Entries for May and June at Ninety Six. Lee’s infantry, Kirkwood’s own party, Harrison and the separate attacks on the two works."
+    ],
+    [
+      "William S. Stryker · The New Jersey Volunteers (Loyalists) in the Revolutionary War",
+      "https://archive.org/details/newjerseyvolunt00strygoog",
+      "Second Battalion at Ninety Six and Patrick Campbell’s biography. Thirty men under Campbell. Names Barbarie and Hatton as wounded."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Benjamin Ford, death on April 27. Isaac Duval and Samuel Selden, wounds at Ninety Six. Smith Snead and Samuel Hawes, Virginia service."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1780–1783",
+      "https://archive.org/details/historyofsouthca00mccr_0",
+      "Garrison at the opening, Kościuszko’s assignment, June approaches and the two British parties of 30. The garrison figures follow Stedman."
+    ],
+    [
+      "William Johnson · Sketches of the Life and Correspondence of Nathanael Greene, vol. II",
+      "https://archive.org/details/SketchesOfTheLifeAndCorrespondenceOfNathanaelGreeneVol.ii",
+      "Siege chapter, Kosciusko, Greene’s headquarters and the June 18 columns under Campbell and Lee."
     ]
   ],
   "view": [
@@ -413,7 +453,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Eastern approaches"
+            "location": "North of Eastern approaches",
+            "roster": [
+              {
+                "name": "Col. Harrison",
+                "role": "Supporting the western attack in Kirkwood’s account"
+              }
+            ]
           },
           {
             "id": "kos",
@@ -427,7 +473,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Eastern approaches"
+            "location": "North of Eastern approaches",
+            "commanders": [
+              "Tadeusz Kościuszko"
+            ]
           },
           {
             "id": "md",
@@ -437,7 +486,7 @@
             "commanders": [
               "Otho Holland Williams"
             ],
-            "note": "Colonel Otho Holland Williams’s Marylanders provided part of the party directed against the Star Fort. The number is for fit rank and file on arrival.",
+            "note": "The Maryland total is agreed at 427. Nafziger lists Howard and Ford, but Heitman records Ford’s death on April 27 after Hobkirk’s Hill. The command of the second regiment is left open.",
             "people": 427,
             "estimate": true,
             "at": [
@@ -449,7 +498,7 @@
             "children": [
               {
                 "name": "1st Maryland",
-                "role": "Detached men in the assault",
+                "role": "John Eager Howard in the compiled return",
                 "offset": [
                   -2.1,
                   0
@@ -457,7 +506,7 @@
               },
               {
                 "name": "2nd Maryland",
-                "role": "Maryland line",
+                "role": "Command at the siege unresolved",
                 "offset": [
                   2.1,
                   0
@@ -474,7 +523,7 @@
             "commanders": [
               "Isaac Huger"
             ],
-            "note": "Brigadier General Isaac Huger’s brigade included Richard Campbell’s regiment. The later change of command in the 2nd Virginia needs checking.",
+            "note": "Lossing gives 431, Nafziger 421 and the designations 4th and 5th. Lee calls Campbell’s unit the 1st Virginia. Heitman confirms Major Snead’s service but does not date a transfer of field command.",
             "people": 431,
             "estimate": true,
             "at": [
@@ -494,7 +543,7 @@
               },
               {
                 "name": "2nd Virginia",
-                "role": "Samuel Hawes, then Smith Snead",
+                "role": "Samuel Hawes · succession by Smith Snead uncertain",
                 "offset": [
                   2.1,
                   0
@@ -594,7 +643,7 @@
             "children": [
               {
                 "name": "Maryland advance",
-                "role": "Lieutenant Duval",
+                "role": "Isaac Duval",
                 "offset": [
                   -2.1,
                   0
@@ -602,7 +651,7 @@
               },
               {
                 "name": "Virginia advance",
-                "role": "Lieutenant Selden",
+                "role": "Samuel Selden",
                 "offset": [
                   2.1,
                   0
@@ -636,7 +685,17 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Spring valley"
+            "location": "East of Spring valley",
+            "roster": [
+              {
+                "name": "De Lancey’s 1st Battalion",
+                "role": "About 150 · included in garrison"
+              },
+              {
+                "name": "2nd New Jersey Volunteers",
+                "role": "About 200 · included in garrison"
+              }
+            ]
           },
           {
             "id": "ny",
@@ -661,7 +720,7 @@
               },
               {
                 "name": "French’s party",
-                "role": "Detached on 18 June",
+                "role": "Captain French · 30 men",
                 "offset": [
                   2.1,
                   0
@@ -693,28 +752,45 @@
               },
               {
                 "name": "Campbell’s party",
-                "role": "Detached on 18 June",
+                "role": "Captain Patrick Campbell · 30 men",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "Star Fort"
+            "location": "Star Fort",
+            "roster": [
+              {
+                "name": "Maj. J. Greene",
+                "role": "Battalion officer in Nafziger"
+              },
+              {
+                "name": "Capt. John Barbarie",
+                "role": "Reported wounded"
+              },
+              {
+                "name": "Lt. John Hatton",
+                "role": "Reported wounded"
+              }
+            ]
           },
           {
             "id": "sco",
             "name": "District militia · Village",
             "short": "District militia",
             "kind": "South Carolina Loyalists",
-            "note": "The Ninety Six district supplied Loyalist militia. The sources do not assign the whole militia to the jail or to the smaller stockade.",
+            "note": "Stedman counts about 200 under King, Nafziger gives 220. The district militia share the garrison total with the two provincial battalions.",
             "at": [
               -10,
               1
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of Spring valley"
+            "location": "Northeast of Spring valley",
+            "commanders": [
+              "Col. King"
+            ]
           },
           {
             "id": "sto",
@@ -735,9 +811,12 @@
             "name": "Roney · Sortie",
             "short": "Roney",
             "kind": "Garrison detachment",
-            "note": "Lossing names Lieutenant Roney as the officer who drove back the first working party. He was mortally wounded. These men were drawn from the garrison.",
+            "note": "Stedman identifies Roney as an officer of De Lancey’s second battalion although his main garrison list names the first. His party is shown as part of the existing garrison.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Lt. Roney"
+            ]
           },
           {
             "id": "raw",
@@ -754,7 +833,937 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Lossing’s opening rank and file sum to 984. Nafziger agrees on 427 Marylanders and 60 Delaware men but gives 421 Virginians against 431, and 60 North Carolina militia against a battalion of 66. His list also includes later arrivals. Heitman dates Ford’s death before this siege. Stedman’s garrison of about 550 matches the Trust. Nafziger’s components give 570, with 220 instead of about 200 district militia. Rawdon arrived after the withdrawal.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "Besieging force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                12,
+                13
+              ]
+            }
+          ],
+          "people": {
+            "value": 1500,
+            "rating": "limited",
+            "sources": [
+              3,
+              5,
+              6
+            ]
+          },
+          "note": "The 1,500 represents a wider period than the opening return."
+        },
+        {
+          "name": "Ninety Six",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Harris Cruger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                10,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 550,
+            "rating": "disputed",
+            "sources": [
+              3,
+              5,
+              6,
+              7,
+              12
+            ]
+          }
+        }
+      ],
+      "units": {
+        "gre": {
+          "name": "Greene · Headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Col. Harrison",
+              "role": "Supporting the western attack in Kirkwood’s account",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "kos": {
+          "name": "Kościuszko · Siege works",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              5,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Tadeusz Kościuszko",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                4,
+                5,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "md": {
+          "name": "Williams · Maryland Brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Otho Holland Williams",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 427,
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "1st Maryland",
+              "role": "John Eager Howard in the compiled return",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "2nd Maryland",
+              "role": "Command at the siege unresolved",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "Nafziger’s second commander cannot have served here. Heitman dates his fatal wound to April 25 and death to April 27."
+        },
+        "va": {
+          "name": "Huger · Virginia Brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Huger",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 431,
+            "rating": "disputed",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "1st Virginia",
+              "role": "Richard Campbell",
+              "rating": "disputed",
+              "sources": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "name": "2nd Virginia",
+              "role": "Samuel Hawes · succession by Smith Snead uncertain",
+              "rating": "disputed",
+              "sources": [
+                3,
+                6,
+                11
+              ]
+            }
+          ],
+          "note": "Lee uses 1st for Campbell. Heitman places Snead in the 2nd. The reported May 30 succession was not established independently."
+        },
+        "nc": {
+          "name": "North Carolina · Battalion",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "people": {
+            "value": 66,
+            "rating": "disputed",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "note": "The sources may be counting different organizations."
+        },
+        "kir": {
+          "name": "Kirkwood · Delaware company",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Kirkwood",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                6,
+                8,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 60,
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          }
+        },
+        "pic": {
+          "name": "Pickens · South Carolina militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6
+              ]
+            }
+          ],
+          "note": "The 400 in Nafziger is for the broader siege. Pickens was at Augusta earlier."
+        },
+        "lee": {
+          "name": "Lee · Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Legion infantry",
+              "role": "Michael Rudolph’s advanced party",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Legion horse",
+              "role": "No assault role assigned",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "cam": {
+          "name": "Campbell · Star Fort detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              8,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              8,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Campbell",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                3,
+                8,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Maryland advance",
+              "role": "Isaac Duval",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Virginia advance",
+              "role": "Samuel Selden",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                8,
+                11,
+                13
+              ]
+            }
+          ],
+          "note": "Heitman dates the wounds on successive days. Kirkwood and Lee describe the coordinated assault."
+        },
+        "cru": {
+          "name": "Cruger · Village",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Harris Cruger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                10,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "De Lancey’s 1st Battalion",
+              "role": "About 150 · included in garrison",
+              "rating": "documented",
+              "sources": [
+                6,
+                7,
+                12
+              ]
+            },
+            {
+              "name": "2nd New Jersey Volunteers",
+              "role": "About 200 · included in garrison",
+              "rating": "documented",
+              "sources": [
+                6,
+                7,
+                10,
+                12
+              ]
+            }
+          ]
+        },
+        "ny": {
+          "name": "De Lancey’s · 1st Battalion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              7,
+              8,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              7,
+              8,
+              12
+            ]
+          },
+          "children": [
+            {
+              "name": "De Lancey’s battalion",
+              "role": "New York",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                6,
+                7,
+                12
+              ]
+            },
+            {
+              "name": "French’s party",
+              "role": "Captain French · 30 men",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                12
+              ]
+            }
+          ]
+        },
+        "nj": {
+          "name": "New Jersey · 2nd Battalion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              7,
+              8,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              7,
+              8,
+              10,
+              12
+            ]
+          },
+          "children": [
+            {
+              "name": "2nd New Jersey Volunteers",
+              "role": "Provincial battalion",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                6,
+                7,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Campbell’s party",
+              "role": "Captain Patrick Campbell · 30 men",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                10,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Maj. J. Greene",
+              "role": "Battalion officer in Nafziger",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Capt. John Barbarie",
+              "role": "Reported wounded",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Lt. John Hatton",
+              "role": "Reported wounded",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "sco": {
+          "name": "District militia · Village",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              7,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              6,
+              7,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Col. King",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "The two estimates for King’s command differ by 20."
+        },
+        "sto": {
+          "name": "Stockade · Detached guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              8,
+              9
+            ]
+          }
+        },
+        "ron": {
+          "name": "Roney · Sortie",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lt. Roney",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "note": "The battalion in Stedman’s note is not a further garrison battalion."
+        },
+        "raw": {
+          "name": "Rawdon · Relief from Charleston",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lord Rawdon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                9
+              ]
+            }
+          ],
+          "note": "The relief is a separate column outside the comparison."
+        }
+      }
+    }
   },
   "scenes": [
     {

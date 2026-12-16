@@ -11,13 +11,13 @@
     "Peace came to the city in stages. George Washington and Sir Guy Carleton met in May to discuss the preliminary terms. On 3 September the definitive treaty was signed in Paris. British ships were already taking soldiers and civilians away from New York.",
     "For people who had escaped slavery, American demands for their return threatened the freedom they had found behind British lines. Follow one family aboard a transport before following the two armies through the city on 25 November."
   ],
-  "review": "Compare the inspection registers for Black evacuees. The evacuation article gives 1,136 men and the Journal gives 1,336, both with 914 women and 750 children. Check ship lists, dates, Riker’s sequence of the flag ceremony, names in Knox’s command, the upper island handover and the reported 3 and 5 December departures. The 25th dates the main city transfer only.",
+  "review": "The 13 October memorial names William Armstrong and Nathaniel Philips, differing from the Journal. Cook’s appointment remains open. Compare the British and American inspection registers before accepting 2,800 or 3,000. The order of march dated 26 November gives six elements. Riker supplies Stakes and Burnet and a disputed flag account. Duncan scheduled the island withdrawal for 3 December. Carleton hoped to leave by the 4th, and the evacuation article reports the 5th.",
   "accuracy": "The chart expands lower Manhattan and greatly shortens the road from Harlem. Boats and shipping combine several embarkation points. Civilian markers identify people travelling with each procession or vessel. The flag sequence follows Riker. The date index uses 25 November, the central event. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
       "James Riker · Evacuation Day, 1783",
       "https://www.gutenberg.org/ebooks/33419",
-      "November 21–25, Knox’s march, Stakes, Burnet, Delavan, Clinton and the returning citizens. Compare the account of Van Arsdale at the Battery with the 24 November orders in note 2."
+      "Knox’s march, Stakes, Burnet, Delavan, Clinton and the citizens. Compare the flag account with the order in note 2. Note 8 places the island handover on 3 December and identifies Hawkins and Ceres."
     ],
     [
       "John Marshall · The Life of George Washington, IV",
@@ -53,6 +53,51 @@
       "Journal of the American Revolution · The \"Western Forts\" of the 1783 Treaty of Paris",
       "https://allthingsliberty.com/2023/01/the-western-forts-of-the-1783-treaty-of-paris/",
       "The treaty and the longer dispute over evacuation of the western forts."
+    ],
+    [
+      "George F. Nafziger · 783NAAB · Royal Navy ships in commission, 1783",
+      "https://web.archive.org/web/20170126225154id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/783NAAB.pdf",
+      "North America section, 20 January. Centurion, Amphion and Ceres were already on the list. Their November and December roles require later sources."
+    ],
+    [
+      "State of New York · Public Papers of George Clinton, VIII",
+      "https://archive.org/details/publicpapersgeor08newy",
+      "Volume VIII, no. 5247 and pp. 297–299 for Delavan and the two processions. Compare the farewell at Whitehall, Digby’s letters and pp. 318–321 for Carleton and Duncan, the guard, hospital, Lieutenant Graham and the keys."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 26",
+      "https://archive.org/details/writingsofgeorge26wash",
+      "Volume XXVI, 8 May, pp. 412–414. Washington’s instructions appoint Benson, William S. Smith and Parker to inspect embarkations."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 27",
+      "https://archive.org/details/writingsofgeorge27wash",
+      "Volume XXVII, pp. 248–249 and 254–255. Carleton on 24 November and 1 December, and Washington to Congress, 3 December. The weather delayed the city transfer to the 25th."
+    ],
+    [
+      "Historical Manuscripts Commission · Report on American Manuscripts in the Royal Institution, vol. IV",
+      "https://archive.org/details/reportonamerican04grea",
+      "Volume IV, pp. 36, 73, 411–412, 465, 469 and 471. Birch, commissioners, Digby’s request to keep the island, Ceres and the inspection register. The memorial and expense account identify three British captains."
+    ],
+    [
+      "New York · Report of the Joint Committee on the Centennial Celebration of the Evacuation of New York (1885)",
+      "https://archive.org/details/reportofjointcom00join",
+      "Pages 20–21 for the six parts of the first column, main guard, Fort George and escort. Compare the dated New York account in Clinton’s papers and the later farewell."
+    ],
+    [
+      "Francis S. Drake · Life and Correspondence of Henry Knox (1873)",
+      "https://archive.org/details/lifecorresponden00drakuoft",
+      "Pages 83–84. Knox headed the troops taking possession on the 25th and attended Washington’s farewell on 4 December."
+    ],
+    [
+      "Edmund Banks Smith · Governors Island, Its Military History under Three Flags",
+      "https://archive.org/details/governorsislandi00smit_0",
+      "Pages 62–63. Extracts from Digby and Duncan, including Graham’s duty. These reproduce the correspondence in Clinton’s papers."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for John Stake of Pennsylvania and John Burnett of New York. Neither entry proves Riker’s reported rank and duty at the evacuation."
     ]
   ],
   "view": [
@@ -278,8 +323,8 @@
         "name": "United States and New York",
         "label": "United States and New York",
         "commanders": [
-          "Washington",
-          "Clinton",
+          "George Washington",
+          "George Clinton",
           "Henry Knox"
         ],
         "units": [
@@ -289,7 +334,7 @@
             "short": "Washington",
             "kind": "General",
             "commanders": [
-              "Washington"
+              "George Washington"
             ],
             "note": "George Washington came to Harlem with Governor George Clinton. Their public procession followed the detachment that first took possession of the streets. He left the city on 4 December.",
             "rows": 1,
@@ -329,7 +374,10 @@
               }
             ],
             "icon": "citizen",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "George Clinton"
+            ]
           },
           {
             "id": "knx",
@@ -349,19 +397,36 @@
             "name": "Stakes · Dragoons",
             "short": "Stakes",
             "kind": "Captain",
-            "note": "Riker names John Stakes with the dragoons in Knox’s force. The Westchester Light Horse escorting the later procession are listed separately.",
+            "note": "The 26 November account lists a corps of dragoons first. Riker names Captain John Stakes. Heitman lists a Cornet John Stake with Von Heer’s dragoons. The two names cannot yet be confidently linked.",
             "rows": 2,
             "columns": 2,
-            "icon": "rider"
+            "icon": "rider",
+            "commanders": [
+              "John Stakes"
+            ]
           },
           {
             "id": "inf",
             "name": "Infantry · Occupation detachment",
             "short": "Infantry",
             "kind": "Several battalions",
-            "note": "Riker mentions several battalions without providing a complete regimental return. The 24 November orders specified a company from the light infantry to furnish the main guard.",
+            "note": "The account dated 26 November in Clinton’s papers identifies light infantry and Massachusetts troops. A company drawn from the light infantry was ordered to furnish the main guard. The individual regiments are uncertain.",
             "rows": 2,
-            "columns": 2
+            "columns": 2,
+            "roster": [
+              {
+                "name": "Light infantry advance guard",
+                "role": "Followed the dragoons"
+              },
+              {
+                "name": "Light infantry battalion",
+                "role": "Followed the artillery"
+              },
+              {
+                "name": "Massachusetts battalion",
+                "role": "Preceded the rear guard"
+              }
+            ]
           },
           {
             "id": "art",
@@ -409,7 +474,10 @@
             "rows": 2,
             "columns": 2,
             "separate": true,
-            "icon": "rider"
+            "icon": "rider",
+            "commanders": [
+              "Captain Delavan"
+            ]
           },
           {
             "id": "ret",
@@ -452,7 +520,13 @@
             "note": "Sir Guy Carleton was responsible for the evacuation. He maintained that earlier British promises of freedom to people who had escaped slavery must be honored. The final marker shows his reported place of departure.",
             "rows": 1,
             "columns": 1,
-            "icon": "officer"
+            "icon": "officer",
+            "roster": [
+              {
+                "name": "Ceres",
+                "role": "Captain Hawkins, identified with Carleton’s departure by Riker"
+              }
+            ]
           },
           {
             "id": "cit",
@@ -462,7 +536,7 @@
             "commanders": [
               "Samuel Birch"
             ],
-            "note": "Samuel Birch commanded in the city and signed certificates for Black evacuees. British and American commissioners recorded departures and heard disputed claims. They are listed by office, without fixed positions.",
+            "note": "Brigadier General Birch was city commandant. A memorial dated 13 October names Captains Thomas Gilfillan, William Armstrong and Nathaniel Philips as British commissioners. The Journal gives Richard Armstrong, calls Phillips a major and adds Wilbur Cook. Their work extended over months.",
             "at": [
               -4,
               -2
@@ -476,7 +550,7 @@
                 "role": "City commander"
               },
               {
-                "name": "Richard Armstrong",
+                "name": "William Armstrong",
                 "role": "Captain, British commissioner"
               },
               {
@@ -484,12 +558,12 @@
                 "role": "Captain, British commissioner"
               },
               {
-                "name": "Nathaniel Phillips",
-                "role": "Major, British commissioner"
+                "name": "Nathaniel Philips",
+                "role": "Captain in the October memorial, also spelled Phillips"
               },
               {
                 "name": "Wilbur Cook",
-                "role": "Captain, British commissioner"
+                "role": "Reported by the Journal, absent from the three signers of the October memorial"
               },
               {
                 "name": "Oliver DeLancey",
@@ -512,14 +586,35 @@
             "name": "Duncan · Governors Island",
             "short": "Duncan",
             "kind": "Captain",
-            "note": "The evacuation article gives Captain James Duncan command of the party that left Governors Island on 3 December under orders of Rear Admiral Robert Digby.",
+            "note": "On 3 December Captain James Duncan scheduled the departure of the guard and naval hospital for 11 a.m. Lieutenant Graham stayed to turn over the keys. Duncan’s second letter that morning was written aboard Centurion.",
             "at": [
               10,
               29
             ],
             "rows": 2,
             "columns": 2,
-            "location": "Governors Island"
+            "location": "Governors Island",
+            "commanders": [
+              "James Duncan"
+            ],
+            "roster": [
+              {
+                "name": "Island guard",
+                "role": "Ordered to withdraw on 3 December"
+              },
+              {
+                "name": "Naval hospital",
+                "role": "To be withdrawn with the guard"
+              },
+              {
+                "name": "Lieutenant Graham",
+                "role": "Navy officer remaining to deliver the keys"
+              },
+              {
+                "name": "Centurion",
+                "role": "Duncan wrote his second letter from this ship at 11 a.m."
+              }
+            ]
           },
           {
             "id": "fam",
@@ -595,13 +690,942 @@
             "commanders": [
               "Robert Digby"
             ],
-            "note": "Robert Digby’s command oversaw later movements in the harbor. The marker represents naval authority and the last crossings. His personal ship and precise position are not assigned.",
+            "note": "Digby requested continued access to Governors Island. He wrote to Clinton from Amphion off Staten Island on 30 November and promised notice of the withdrawal. The marker shows his authority in the harbor.",
             "icon": "ship",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Amphion",
+                "role": "Digby’s letter to Clinton dated 30 November"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "The 26 November account printed in Clinton’s papers distinguishes the six parts of Knox’s column from the later mounted escort. The British commissioners’ October memorial disagrees with the Journal over Armstrong and Philips. Duncan’s letters date the Governors Island handover to 3 December. Nafziger’s January station list confirms three ship names only. The British register is described in the manuscript calendar. The Bowler entries and aggregate passenger counts have not been checked against both originals.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "sides": [
+        {
+          "name": "United States and New York",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "George Clinton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                10,
+                14
+              ]
+            },
+            {
+              "name": "Henry Knox",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                10,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British command and departing vessels",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guy Carleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                10,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Robert Digby",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                10,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "was": {
+          "name": "Washington · Commander in chief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Daniel Parker",
+              "role": "American commissioner, army contractor",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Egbert Benson",
+              "role": "American commissioner, New York attorney general",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "William S. Smith",
+              "role": "American commissioner, lieutenant colonel",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                11,
+                13
+              ]
+            }
+          ]
+        },
+        "cli": {
+          "name": "Clinton · New York government",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Clinton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                10,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pierre Van Cortlandt",
+              "role": "Lieutenant governor",
+              "rating": "documented",
+              "sources": [
+                1,
+                10,
+                14
+              ]
+            },
+            {
+              "name": "Council for the Southern District",
+              "role": "Temporary civil government",
+              "rating": "documented",
+              "sources": [
+                1,
+                10,
+                14
+              ]
+            }
+          ]
+        },
+        "knx": {
+          "name": "Knox · First entry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Knox",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                10,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        "dra": {
+          "name": "Stakes · Dragoons",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              14,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Stakes",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "Riker gives the name. The printed order of march supplies the corps. The service entry for a similar name has a different rank."
+        },
+        "inf": {
+          "name": "Infantry · Occupation detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "roster": [
+            {
+              "name": "Light infantry advance guard",
+              "role": "Followed the dragoons",
+              "rating": "documented",
+              "sources": [
+                10,
+                14
+              ]
+            },
+            {
+              "name": "Light infantry battalion",
+              "role": "Followed the artillery",
+              "rating": "documented",
+              "sources": [
+                10,
+                14
+              ]
+            },
+            {
+              "name": "Massachusetts battalion",
+              "role": "Preceded the rear guard",
+              "rating": "documented",
+              "sources": [
+                10,
+                14
+              ]
+            }
+          ]
+        },
+        "art": {
+          "name": "Artillery · Knox’s column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          }
+        },
+        "rea": {
+          "name": "Burnet · Rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Burnet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "Riker names Burnet. The 26 November account confirms the rear guard without identifying its officer."
+        },
+        "gua": {
+          "name": "Main guard · Fort George",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              14
+            ]
+          },
+          "roster": [
+            {
+              "name": "John Van Arsdale",
+              "role": "Veteran in the flag account, company unknown",
+              "rating": "disputed",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "note": "The 24 November order assigns the raising of the standard to an artillery officer. Van Arsdale’s role comes from later recollections."
+        },
+        "esc": {
+          "name": "Delavan · Westchester Light Horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Delavan",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                10,
+                14
+              ]
+            }
+          ]
+        },
+        "ret": {
+          "name": "Citizens · Returning New Yorkers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              10,
+              14
+            ]
+          }
+        },
+        "bar": {
+          "name": "Barge · Washington departs",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10,
+              14
+            ]
+          }
+        },
+        "car": {
+          "name": "Carleton · British commander",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guy Carleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Ceres",
+              "role": "Captain Hawkins, identified with Carleton’s departure by Riker",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                13
+              ]
+            }
+          ],
+          "note": "Riker names Ceres for the departure. The British calendar identifies Hawkins aboard her. The date promised in advance depended on the weather."
+        },
+        "cit": {
+          "name": "Birch · City command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Birch",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Samuel Birch",
+              "role": "City commander",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                13
+              ]
+            },
+            {
+              "name": "William Armstrong",
+              "role": "Captain, British commissioner",
+              "rating": "disputed",
+              "sources": [
+                5,
+                13
+              ]
+            },
+            {
+              "name": "Thomas Gilfillan",
+              "role": "Captain, British commissioner",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                13
+              ]
+            },
+            {
+              "name": "Nathaniel Philips",
+              "role": "Captain in the October memorial, also spelled Phillips",
+              "rating": "disputed",
+              "sources": [
+                5,
+                13
+              ]
+            },
+            {
+              "name": "Wilbur Cook",
+              "role": "Reported by the Journal, absent from the three signers of the October memorial",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Oliver DeLancey",
+              "role": "Adjutant general, hearing orders",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "The memorial gives 15 April as the appointment date of the three signers. It cannot exclude other people serving at other times."
+        },
+        "col": {
+          "name": "Garrison · Withdrawing column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              10,
+              12,
+              14
+            ]
+          }
+        },
+        "isl": {
+          "name": "Duncan · Governors Island",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              10,
+              13,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Duncan",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                16
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Island guard",
+              "role": "Ordered to withdraw on 3 December",
+              "rating": "documented",
+              "sources": [
+                10,
+                16
+              ]
+            },
+            {
+              "name": "Naval hospital",
+              "role": "To be withdrawn with the guard",
+              "rating": "documented",
+              "sources": [
+                10,
+                16
+              ]
+            },
+            {
+              "name": "Lieutenant Graham",
+              "role": "Navy officer remaining to deliver the keys",
+              "rating": "documented",
+              "sources": [
+                10,
+                16
+              ]
+            },
+            {
+              "name": "Centurion",
+              "role": "Duncan wrote his second letter from this ship at 11 a.m.",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "fam": {
+          "name": "Bowler family · Passengers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Arthur Bowler",
+              "role": "Recorded as Boler, passenger on Nisbet",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Phebe Bowler",
+              "role": "Passenger, born free in Rhode Island",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Betsy Bowler",
+              "role": "Daughter of Arthur and Phebe, born free",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "The family and the clerk’s spelling follow the Journal’s reading of the register. No passenger is counted as a soldier."
+        },
+        "nis": {
+          "name": "Nisbet · Nova Scotia transport",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          }
+        },
+        "boa": {
+          "name": "Boats · Last embarkation",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12
+            ]
+          },
+          "note": "A composite for the boats, with no claim to individual craft names or a total."
+        },
+        "flt": {
+          "name": "Shipping · Harbor transports",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              10,
+              12,
+              13
+            ]
+          }
+        },
+        "dig": {
+          "name": "Digby · Remaining naval forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              10,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              10,
+              13,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Digby",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                10,
+                13,
+                16
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Amphion",
+              "role": "Digby’s letter to Clinton dated 30 November",
+              "rating": "documented",
+              "sources": [
+                9,
+                10,
+                16
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -632,10 +1656,10 @@
     },
     {
       "time": "November",
-      "title": "Two readings of the same register",
+      "title": "Different totals for the registers",
       "focus": "New York Harbor",
       "caption": "Nisbet is one of many ships in the evacuation. The inspection rolls later called the Book of Negroes run from April through November. Counts drawn from them are sometimes quoted as if everyone sailed on one day.",
-      "why": "The Journal reports 1,336 men, 914 women and 750 children, or 3,000 people. The Evacuation Day article gives 1,136 men, or 2,800 in all. The count of men needs checking against the rolls. The family’s ship illustrates one voyage within those totals.",
+      "why": "The Journal reports 1,336 men, 914 women and 750 children, or 3,000 people. The evacuation article gives 1,136 men, or 2,800 in all. The surviving American and British registers differ. The British calendar describes the register without settling the totals.",
       "watch": {
         "nis": "Bound for Port Mattoon",
         "flt": "Other departures"
@@ -1182,8 +2206,8 @@
       "time": "3 Dec",
       "title": "Another post remains",
       "focus": "Governors Island",
-      "caption": "A detachment under Captain James Duncan leaves Governors Island on Rear Admiral Robert Digby’s orders, according to the evacuation article. Sir Guy Carleton is still in the harbor area.",
-      "why": "The date repeated as the end of British occupation applies first to Manhattan. This later movement needs comparison with naval orders and the records of the island command.",
+      "caption": "Captain James Duncan writes to Governor Clinton at seven on 3 December. Digby has ordered the guard and naval hospital off Governors Island at eleven. Lieutenant Graham is to stay long enough to deliver the keys.",
+      "why": "Digby asked Carleton to retain the island. On 30 November he wrote to Clinton from Amphion off Staten Island. Duncan’s two letters on the 3rd document a separate transfer after the city changed hands.",
       "watch": {
         "isl": "Last day at the post",
         "dig": "Naval command",

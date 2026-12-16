@@ -11,7 +11,7 @@
     "Three generals named Clinton took part here. The brothers George and James held neighboring forts on the west bank of the Hudson. Sir Henry Clinton sailed north from British-held New York, hoping to draw American troops away from Burgoyne.",
     "Orders, reinforcements and news all had to travel across difficult country or cross the river. British troops gained the forts on the eve of Bemis Heights, too late to change the outcome at Saratoga."
   ],
-  "review": "Check the strength of the southern column. Marshall gives Vaughan 1,200. Lossing gives about 900 under Sir Henry. Confirm the separate militia and Continental returns, Campbell’s regimental detachments and the names of the vessels burned above the forts.",
+  "review": "Kemble counts 500 regulars and 400 provincials with Campbell and 1,200 with Vaughan. He lists Tryon separately. Clinton’s report distinguishes Jackson’s scouts, Bruyn’s Continentals and McLaughry’s militia, and names both frigates. The chasseurs’ assignment and the exact breakdown of the two garrisons remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,31 @@
       "American Battlefield Trust · Forts Clinton and Montgomery",
       "https://www.battlefields.org/learn/revolutionary-war/battles/forts-clinton-and-montgomery",
       "The diversion that drew Putnam to the east bank, an estimated 2,000 British troops landing on the west bank, and the commands of the brothers George and James Clinton."
+    ],
+    [
+      "George F. Nafziger · 777XAB · British Army organization, 1777 campaign",
+      "https://web.archive.org/web/20161224021142id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAB.pdf",
+      "Page 2. New York and New Jersey station lists include the 63rd, Trümbach, 7th and 26th. Use the dated account to distinguish the rear guard."
+    ],
+    [
+      "State of New York · Public Papers of George Clinton, II",
+      "https://archive.org/details/publicpapers02newy",
+      "New Windsor, October 7 and 9, pp. 381–383 and 391–395. Jackson, Bruyn, McLaughry, Lamb and DuBois, the late 500, the frigates and the escape."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "Journal, October 1777 account of the October 6 operations, pp. 138–139. Campbell’s 500 regulars and 400 provincials, Vaughan’s 1,200 and Tryon’s separate rear guard."
+    ],
+    [
+      "Connecticut Adjutant General · Record of Service of Connecticut Men in the War of the Revolution",
+      "https://archive.org/details/recordofserviceo00conn",
+      "Connecticut Line, p. 129, Putnam on the Hudson. Identifies the regiments of Parsons’s brigade retained on the east bank."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "Note on the capture of the forts, p. 326, and correspondence with Putnam and Governor Clinton. The two Continental frigates were burned."
     ]
   ],
   "view": [
@@ -284,7 +309,7 @@
   ],
   "fitScenes": true,
   "orderOfBattle": {
-    "strengthAt": "Both garrisons and the British landing force on 6 October. Excludes relief and crews.",
+    "strengthAt": "Two American garrisons and two British attack columns, excluding crews and relief",
     "sides": [
       {
         "name": "The Clinton brothers and Hudson troops",
@@ -329,7 +354,17 @@
                 ]
               }
             ],
-            "location": "Fort Montgomery"
+            "location": "Fort Montgomery",
+            "roster": [
+              {
+                "name": "DuBois’s regiment",
+                "role": "Continental survivors mentioned by Clinton"
+              },
+              {
+                "name": "John Lamb",
+                "role": "Artillery, ordered out from Montgomery"
+              }
+            ]
           },
           {
             "id": "jam",
@@ -364,7 +399,21 @@
                 ]
               }
             ],
-            "location": "Fort Clinton"
+            "location": "Fort Clinton",
+            "roster": [
+              {
+                "name": "Lieutenant Jackson",
+                "role": "First party sent toward Doodletown"
+              },
+              {
+                "name": "Lieutenant Colonel Bruyn",
+                "role": "Fifty Continental troops"
+              },
+              {
+                "name": "Lieutenant Colonel McLaughry",
+                "role": "Fifty militia"
+              }
+            ]
           },
           {
             "id": "put",
@@ -382,14 +431,24 @@
             "rows": 3,
             "columns": 4,
             "location": "Peekskill",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Parsons’s brigade",
+                "role": "Eastern bank, five regiments in the Connecticut account"
+              },
+              {
+                "name": "Relief party",
+                "role": "500 men at the river, excluded from both garrisons"
+              }
+            ]
           },
           {
             "id": "boa",
             "name": "American vessels · Above the forts",
             "short": "American vessels",
             "kind": "River flotilla",
-            "note": "Lossing reports two frigates, two galleys and a sloop. The crews could not get them away upriver after dark.",
+            "note": "George Clinton’s October 9 report distinguishes the loss of Montgomery at the chain from the loss of Congress farther upriver. Lossing also lists two galleys and an armed sloop.",
             "at": [
               16,
               -33
@@ -397,16 +456,16 @@
             "icon": "ship",
             "children": [
               {
-                "name": "First frigate",
-                "role": "River flotilla",
+                "name": "Montgomery",
+                "role": "Frigate, Captain Hodge, near the chain",
                 "offset": [
                   -8,
                   -4.5
                 ]
               },
               {
-                "name": "Second frigate",
-                "role": "River flotilla",
+                "name": "Congress",
+                "role": "Frigate, stranded near Fort Constitution",
                 "offset": [
                   0,
                   -4.5
@@ -474,7 +533,7 @@
             "short": "Campbell",
             "kind": "British, German and Loyalist troops",
             "commanders": [
-              "Campbell"
+              "Lieutenant Colonel Campbell"
             ],
             "note": "Lieutenant Colonel Campbell led the longer march. Loyalist colonel Beverley Robinson led a substantial part of the column.",
             "people": 900,
@@ -514,6 +573,12 @@
                   0
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "Major Grant’s New York Volunteers",
+                "role": "Provincials with Campbell"
+              }
             ]
           },
           {
@@ -524,7 +589,7 @@
             "commanders": [
               "John Vaughan"
             ],
-            "note": "Major General John Vaughan’s column included Sir Henry Clinton in person. The 63rd made a separate approach by the lake.",
+            "note": "Vaughan and Sir Henry Clinton took the southern route. Kemble reports about 1,200. He separately names Tryon’s rear guard with the 7th and Trümbach. The latter group is excluded from the two-column comparison.",
             "people": 1200,
             "estimate": true,
             "rows": 2,
@@ -570,11 +635,619 @@
                   2
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "Highlanders",
+                "role": "One company reported by Kemble"
+              },
+              {
+                "name": "Hessian chasseurs",
+                "role": "Placed here by Kemble, with Campbell in the battle article"
+              }
             ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Clinton’s October 9 report names Congress and Montgomery, separates scouts from reinforcements and places Putnam’s 500 across the river. Kemble and Marshall give 900 with Campbell and 1,200 with Vaughan. Lossing gives two equal columns. The 2,100 comparison excludes Tryon’s rear guard as well as the ships’ crews. Nafziger’s garrison sheet cannot divide those columns.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "The Clinton brothers and Hudson troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Clinton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "James Clinton",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 600,
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "name": "Sir Henry Clinton’s landing force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Clinton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 2100,
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              7
+            ]
+          }
+        }
+      ],
+      "units": {
+        "geo": {
+          "name": "George Clinton · Fort Montgomery",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Clinton",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                6,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Fort Montgomery garrison",
+              "role": "New York militia and Continentals",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "John Lamb’s detachment",
+              "role": "Artillery",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "DuBois’s regiment",
+              "role": "Continental survivors mentioned by Clinton",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "John Lamb",
+              "role": "Artillery, ordered out from Montgomery",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "The October 9 letter distinguishes the survivors from DuBois and Lamb. They are not a complete garrison return."
+        },
+        "jam": {
+          "name": "James Clinton · Fort Clinton",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Clinton",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Fort Clinton garrison",
+              "role": "New York militia and Continentals",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Scouts toward Doodletown",
+              "role": "New York militia and Continentals",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Jackson",
+              "role": "First party sent toward Doodletown",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Lieutenant Colonel Bruyn",
+              "role": "Fifty Continental troops",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Lieutenant Colonel McLaughry",
+              "role": "Fifty militia",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "Clinton places Jackson near Doodletown first, then fifty Continentals and fifty militia under separate officers."
+        },
+        "put": {
+          "name": "Putnam · Peekskill command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Israel Putnam",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Parsons’s brigade",
+              "role": "Eastern bank, five regiments in the Connecticut account",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Relief party",
+              "role": "500 men at the river, excluded from both garrisons",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "boa": {
+          "name": "American vessels · Above the forts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              6,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "Montgomery",
+              "role": "Frigate, Captain Hodge, near the chain",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Congress",
+              "role": "Frigate, stranded near Fort Constitution",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Armed sloop",
+              "role": "River flotilla",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "First galley",
+              "role": "River flotilla",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Second galley",
+              "role": "River flotilla",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The frigates are named in the governor’s letter. Lossing identifies the smaller craft by type only."
+        },
+        "nav": {
+          "name": "Wallace · Royal Navy transports and escorts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Wallace",
+              "rating": "limited",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "note": "The narratives support Wallace’s river service. The exact list of transports and command of the landing boats remain uncertain."
+        },
+        "cam": {
+          "name": "Campbell · Northern column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Colonel Campbell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 900,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "52nd Foot",
+              "role": "British, German and Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                7
+              ]
+            },
+            {
+              "name": "57th Foot",
+              "role": "British, German and Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Hessian chasseurs",
+              "role": "British, German and Loyalist troops",
+              "rating": "disputed",
+              "sources": [
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Loyalists · Beverley Robinson",
+              "role": "British, German and Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Grant’s New York Volunteers",
+              "role": "Provincials with Campbell",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "Kemble identifies Robinson’s and Grant’s provincials. He includes chasseurs with Vaughan, while the battle article puts a detachment with Campbell."
+        },
+        "vau": {
+          "name": "Vaughan · Southern column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Vaughan",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 1200,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "7th Foot · light company",
+              "role": "British and German troops",
+              "rating": "limited",
+              "sources": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "26th Foot and its light company",
+              "role": "British and German troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "63rd Foot",
+              "role": "British and German troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Ansbach grenadiers",
+              "role": "British and German troops",
+              "rating": "limited",
+              "sources": [
+                3,
+                7
+              ]
+            },
+            {
+              "name": "17th Light Dragoons · detachment",
+              "role": "British and German troops",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Highlanders",
+              "role": "One company reported by Kemble",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Hessian chasseurs",
+              "role": "Placed here by Kemble, with Campbell in the battle article",
+              "rating": "disputed",
+              "sources": [
+                3,
+                7
+              ]
+            }
+          ],
+          "note": "The journal counts the 7th in the rear guard without ruling out a detached light company. The Highland company and the 17th Light Dragoon party have different levels of support."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -764,7 +1437,7 @@
       "time": "Dark",
       "title": "No time to cross",
       "focus": "Fort Montgomery",
-      "caption": "Both forts fall. Campbell is killed. George escapes by boat and James gets away wounded. American crews abandon and burn their vessels above the forts.",
+      "caption": "Both forts fall. Campbell is killed. George escapes by boat and James gets away wounded. The Americans burn Montgomery near the chain and Congress near Fort Constitution.",
       "why": "The British can move farther up the Hudson, but the junction with Burgoyne never takes place.",
       "watch": {
         "cam": "Enters Fort Montgomery",

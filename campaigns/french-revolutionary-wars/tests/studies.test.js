@@ -6,6 +6,15 @@ import { loadCatalog } from '../../../scripts/catalog.js';
 const { atlas } = loadCatalog(new URL('../', import.meta.url));
 const valmy = atlas.find((b) => b.id === 'valmy');
 
+test('Valmy distinguishes the four returns', () => {
+  const french = valmy.pack.orderOfBattle.verification.nafziger;
+  assert.equal(french.coverage, 'direct');
+  assert.deepEqual(
+    french.sources.map((n) => valmy.pack.sources[n - 1][0].split(' · ')[1]),
+    ['792IAC', '792IAD', '792IAI', '792IAJ']
+  );
+});
+
 test('Valmy preserves its effect timing and replay', () => {
   const b = valmy,
     world = b.build();

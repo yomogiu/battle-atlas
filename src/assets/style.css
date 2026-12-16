@@ -2701,3 +2701,50 @@ main[inert]:has(#mast:empty) {
   margin-top: 3px;
   font-weight: 480;
 }
+
+/* Evidence stays alongside the roster and follows its source numbering. */
+.evidence {
+  margin: 8px 0 12px;
+  border-block: 1px solid var(--line);
+  font-size: 0.88rem;
+  line-height: 1.43;
+  overflow-wrap: anywhere;
+}
+.evidence summary {
+  cursor: pointer;
+  color: #714314;
+  padding: 9px 0;
+  font-weight: 720;
+}
+.evidence details {
+  border-top: 1px solid var(--line);
+}
+.evidence .checked {
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.evidence p {
+  margin: 6px 0 12px;
+  font: inherit;
+}
+.assessment {
+  display: flex;
+  gap: 4px 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 5px 0;
+}
+.assessment span {
+  color: #61441d;
+}
+.evidenceLinks a {
+  display: block;
+  padding: 10px 0 4px;
+  border-top: 1px solid var(--line);
+  color: #68400f;
+  font-weight: 700;
+}
+.evidenceLinks span {
+  display: block;
+  margin-bottom: 10px;
+}

@@ -11,7 +11,7 @@
     "Robert Morris wanted James Nicholson to take flour and dispatches to Havana. A convoy headed out from the Delaware under his protection. A sudden squall separated Trumbull from the merchants and disabled her as British vessels closed in.",
     "The two principal ships had both begun life in Continental service. Iris had been Hancock, taken off Nova Scotia in 1777. She was the first of the original thirteen frigates captured by the British. Trumbull was the last of the thirteen still serving the Americans."
   ],
-  "review": "Use 8 August after Paullin and Chadwick. The Trumbull and Hancock articles say 28 August, incompatible with a New York arrival letter dated the 11th quoted by Paullin. Check whether the surrender fell after midnight. Compare two casualty totals in Trumbull’s history. Confirm the unnamed escorts, third pursuer, crew refusals and Rogers’s presence aboard General Monk. The 28 merchantmen are a reported convoy count.",
+  "review": "Nicholson’s departure on 8 August and the 11 August arrival letter rule out 28 August. The action may have continued into the 9th. Check command of Iris, the third lieutenant’s name, Rogers’s presence and the unidentified sails. Separate the 28 merchantmen from the escorts.",
   "accuracy": "New York is beyond the northern edge. The positions of the other escorts and the third sighted ship are conjectural. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -53,6 +53,36 @@
       "Wikipedia · James Nicholson",
       "https://en.wikipedia.org/wiki/James_Nicholson_(naval_officer)",
       "Confirms the loss of his command to Iris, though its description of the crew is too sweeping."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 2",
+      "https://archive.org/details/navalhistoryofam02alleuoft",
+      "Pages 556–558. Dale, Murray, three sails and the convoy, Nicholson’s report on the crew and the wounded, General Monk and the tow."
+    ],
+    [
+      "Charles R. Smith · Marines in the Revolution, U.S. Marine Corps History and Museums Division",
+      "https://archive.org/details/marinesinrevolut00wash",
+      "Trumbull’s last voyage immediately after Alliance’s prizes. The convoy, sighting of three vessels, Nicholson’s account and the tow by Iris."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 304–305. Gives Hawker aboard Iris, 200 aboard Trumbull and a different casualty total."
+    ],
+    [
+      "George F. Nafziger · 781NCAD · Battle off Cape Henry, 16 March 1781",
+      "https://web.archive.org/web/20170128112201id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781NCAD.PDF",
+      "Iris in the same theater in March. No identification of the August pursuers from this earlier list."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "British list for Cape Henry, note 222. George Dawson in Iris in March, five months before this action."
+    ],
+    [
+      "French Ensor Chadwick, ed. · The Graves Papers (Naval History Society, 1916)",
+      "https://archive.org/details/gravespapersand00chadrich",
+      "August report on Trumbull and Captain Duncan’s account for 6–7 September naming Dawson in Iris after the action."
     ]
   ],
   "view": [
@@ -134,7 +164,7 @@
             "commanders": [
               "James Nicholson"
             ],
-            "note": "The captain and his officers remained with a small part of the crew in the final action. The number refusing duty is uncertain. Reports blame the shortage of willing, experienced sailors.",
+            "note": "Nicholson reports a crew of 180 including 45 former prisoners, with at most 40 men on deck during the action. Beatson estimates 200 aboard. The smaller group is part of the crew.",
             "at": [
               -31,
               1
@@ -147,10 +177,15 @@
                 "role": "First lieutenant, wounded and captured"
               },
               {
-                "name": "Second wounded lieutenant",
-                "role": "Paullin reports two wounded lieutenants, other name unverified"
+                "name": "Third lieutenant",
+                "role": "Wounded · name unresolved"
+              },
+              {
+                "name": "Capt. Alexander Murray",
+                "role": "Volunteer · wounded"
               }
-            ]
+            ],
+            "people": 180
           },
           {
             "id": "pri",
@@ -203,13 +238,13 @@
         "units": [
           {
             "id": "iri",
-            "name": "Iris · Capt. George Dawson",
+            "name": "Iris · Captain disputed",
             "short": "Iris",
             "kind": "Former Continental frigate Hancock",
             "commanders": [
               "George Dawson"
             ],
-            "note": "Taken by Rainbow in July 1777. Paullin identifies George Dawson as her commander at Trumbull’s capture. Iris herself would be taken by the French in September.",
+            "note": "Paullin names Dawson. Beatson’s March list places him in Iris, but his August narrative names Hawker. Command during this encounter remains disputed.",
             "at": [
               56,
               -19
@@ -228,7 +263,10 @@
               8
             ],
             "icon": "ship",
-            "location": "East of Storm"
+            "location": "East of Storm",
+            "commanders": [
+              "Josias Rogers"
+            ]
           },
           {
             "id": "thi",
@@ -255,7 +293,397 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          12
+        ]
+      },
+      "summary": "Nafziger places Iris off Cape Henry in March. Beatson’s list gives Dawson then, his August narrative Hawker. Paullin names Dawson for the capture and Captain Duncan places him in Iris again on 7 September. Allen quotes Nicholson’s report of 180 men and identifies Dale and Murray. The first and third lieutenants and Murray were wounded. Three sails were sighted, two joined the action and the third remains unnamed. Allen and the Marine Corps history quote the same captain.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "Continental convoy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Nicholson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 1,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          }
+        },
+        {
+          "name": "British pursuers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              9,
+              10,
+              11
+            ]
+          },
+          "vessels": {
+            "value": 2,
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              9,
+              10
+            ]
+          }
+        }
+      ],
+      "units": {
+        "tru": {
+          "name": "Trumbull · Capt. James Nicholson",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Nicholson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 180,
+            "rating": "disputed",
+            "sources": [
+              9,
+              10,
+              11
+            ]
+          },
+          "roster": [
+            {
+              "name": "Richard Dale",
+              "role": "First lieutenant, wounded and captured",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Third lieutenant",
+              "role": "Wounded · name unresolved",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            },
+            {
+              "name": "Capt. Alexander Murray",
+              "role": "Volunteer · wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "pri": {
+          "name": "Privateer · Unnamed escort",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          }
+        },
+        "let": {
+          "name": "Letter of marque · Unnamed escort",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          }
+        },
+        "con": {
+          "name": "Merchant convoy · From the Delaware",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              9,
+              10
+            ]
+          }
+        },
+        "iri": {
+          "name": "Iris · Captain disputed",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9,
+              10,
+              11,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Dawson",
+              "rating": "disputed",
+              "sources": [
+                1,
+                11,
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        "mon": {
+          "name": "General Monk · Josias Rogers, probable",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Josias Rogers",
+              "rating": "limited",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "thi": {
+          "name": "Third sail · Identity unknown",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "note": "A third sail is reported. Nationality and identity are uncertain."
+        },
+        "prz": {
+          "name": "Trumbull · In British custody",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              9,
+              10,
+              11
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -394,8 +822,8 @@
       "time": "Night",
       "title": "Two former American ships close",
       "focus": "Isolated frigate",
-      "caption": "Dawson brings Iris alongside. Many of Trumbull’s crew do not answer the call to duty. Nicholson, Richard Dale and a smaller group remain on deck. General Monk is still approaching.",
-      "why": "Paullin describes two wounded lieutenants. Dale’s biography records his return to British captivity. Neither report establishes precisely how many of the crew refused to serve.",
+      "caption": "Iris comes alongside. Many of Trumbull’s crew do not answer the call to duty. Nicholson, Richard Dale and a smaller group remain on deck. General Monk is still approaching.",
+      "why": "Nicholson identifies his first and third lieutenants and Captain Murray among the wounded. He reports no more than 40 men on deck during the encounter.",
       "watch": {
         "iri": "Draws alongside",
         "tru": "Loses the help of much of the crew"

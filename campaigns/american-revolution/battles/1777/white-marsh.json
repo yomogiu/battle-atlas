@@ -11,7 +11,7 @@
     "With supplies coming up the Delaware and winter near, Howe marched out of Philadelphia once more. Washington’s army occupied a line of hills north of the city. Men newly arrived from the Saratoga campaign included Daniel Morgan’s corps.",
     "The two sides exchanged a series of sharp blows around the edges of the camp. Neither commander committed his entire army. On December 19 Washington’s men entered winter quarters at Valley Forge. Thousands of soldiers and hundreds of women and children shared the hardships of the encampment."
   ],
-  "review": "Wikipedia’s 9,500 Americans and 10,000 British differ sharply from Marshall’s 12,161 Continentals plus 3,241 militia and 12,000 to 14,000 opponents. Check effective versus present strength, the date of McLane’s first contact and the Connecticut detachment’s post.",
+  "review": "Marshall counts 12,161 Continentals and 3,241 militia against 12,000 to 14,000 British. The battle article gives 9,500 against 10,000. The December 4 march list gives no army total. Connecticut’s record differs internally on the action date. Washington confirms Irvine’s capture and the service of Morgan and Gist.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,36 @@
       "Wikipedia · Valley Forge",
       "https://en.wikipedia.org/wiki/Valley_Forge",
       "Chronology and size of the encampment, distinct from returns at White Marsh."
+    ],
+    [
+      "George F. Nafziger · 777LAQ · British near Philadelphia, 4 December 1777",
+      "https://web.archive.org/web/20161222174545id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777LAQ.pdf",
+      "December 4 march order near Philadelphia, after Archibald Robertson. Cornwallis’s vanguard and Knyphausen’s main column, including the initial position of the Queen’s Rangers."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 10",
+      "https://archive.org/details/writingsofgeorge010wash",
+      "General orders, December 8, and report to Congress, December 10, pp. 143–144. See Irvine, Morgan, Gist and the parties sent after the retreat."
+    ],
+    [
+      "John Graves Simcoe · Military Journal of the Queen’s Rangers",
+      "https://archive.org/details/simcoesmilitaryj00simc",
+      "Pages 24 and 30–32, Twisleton’s Guards, escort of the baggage, Lord Cathcart and the change to Grey’s column."
+    ],
+    [
+      "Connecticut Adjutant General · Record of Service of Connecticut Men in the War of the Revolution",
+      "https://archive.org/details/recordofserviceo00conn",
+      "Whitemarsh summary and 2nd Connecticut regimental introduction dated December 8. Compare the December 7 casualty entries in the same roll."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Allen McLane, Isaac Sherman, Charles Webb, James Potter and Joseph Morris. Compare commission in the regiment with command in the field."
+    ],
+    [
+      "Richard Cannon · Historical Record of the Fourth or the King’s Own Regiment of Foot (1839)",
+      "https://archive.org/details/india.history.resource.105940",
+      "Pages 72–73. Chestnut Hill, Edgehill and the return on December 8. Losses of the King’s Own include Lieutenant West. The casualties cover multiple skirmishes."
     ]
   ],
   "view": [
@@ -291,10 +321,10 @@
           },
           {
             "id": "pot",
-            "name": "Potter and Webb · Screening force",
-            "short": "Potter and Webb",
+            "name": "Potter and Sherman · Screening force",
+            "short": "Potter and Sherman",
             "kind": "Militia and Continentals",
-            "note": "James Potter’s troops first accompanied Irvine and later encountered Grey near Edge Hill.",
+            "note": "The Connecticut record identifies Charles Webb’s regiment. The battle account places Lieutenant Colonel Isaac Sherman in charge in the field. The state narrative dates the fight December 8, several casualty entries December 7.",
             "at": [
               -38,
               -21
@@ -311,15 +341,19 @@
                 ]
               },
               {
-                "name": "2nd Connecticut · Charles Webb",
-                "role": "Militia and Continentals",
+                "name": "2nd Connecticut",
+                "role": "Charles Webb’s regiment under Isaac Sherman",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "West of White Marsh"
+            "location": "West of White Marsh",
+            "commanders": [
+              "James Potter",
+              "Isaac Sherman"
+            ]
           },
           {
             "id": "mor",
@@ -351,7 +385,17 @@
                 ]
               }
             ],
-            "location": "East of White Marsh"
+            "location": "East of White Marsh",
+            "commanders": [
+              "Daniel Morgan",
+              "Mordecai Gist"
+            ],
+            "roster": [
+              {
+                "name": "Major Morris",
+                "role": "Mortally wounded with Morgan’s corps"
+              }
+            ]
           }
         ]
       },
@@ -395,7 +439,25 @@
                 ]
               }
             ],
-            "location": "South of Three Mile Run"
+            "location": "South of Three Mile Run",
+            "roster": [
+              {
+                "name": "British grenadiers",
+                "role": "Two battalions in the December 4 vanguard"
+              },
+              {
+                "name": "Hessian grenadiers",
+                "role": "Two battalions in the vanguard"
+              },
+              {
+                "name": "4th Brigade",
+                "role": "British infantry in the vanguard"
+              },
+              {
+                "name": "16th Light Dragoons",
+                "role": "Two squadrons in the vanguard"
+              }
+            ]
           },
           {
             "id": "kny",
@@ -412,7 +474,29 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Old York Road"
+            "location": "West of Old York Road",
+            "roster": [
+              {
+                "name": "Du Corps and Donop",
+                "role": "Hessian units in the main column"
+              },
+              {
+                "name": "Guards",
+                "role": "Two battalions"
+              },
+              {
+                "name": "5th, 27th, 26th and 7th Foot",
+                "role": "Named regiments in the march list"
+              },
+              {
+                "name": "2nd Battalion, 71st Foot",
+                "role": "By the wagons"
+              },
+              {
+                "name": "16th and 17th Light Dragoons",
+                "role": "Squadrons with the column and transport"
+              }
+            ]
           },
           {
             "id": "gry",
@@ -428,7 +512,7 @@
             "children": [
               {
                 "name": "Queen’s Rangers",
-                "role": "Light troops and Loyalists",
+                "role": "Major John Graves Simcoe",
                 "offset": [
                   -4.2,
                   0
@@ -450,17 +534,23 @@
                   0
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "Lord Cathcart’s dragoons",
+                "role": "With Simcoe before the move to join Grey"
+              }
             ]
           },
           {
             "id": "how",
-            "name": "Howe · Main column",
+            "name": "Howe · Army command",
             "short": "Howe",
             "kind": "British regulars",
             "commanders": [
               "William Howe"
             ],
-            "note": "General Sir William Howe studied both ends of Washington’s line before returning to the city. The regiments shown are among those reported near Edge Hill.",
+            "note": "Howe directed the army. Knyphausen led the main column in the march order. The regiments listed here appear at Edge Hill in the battle account. Their presence there does not place them at Howe’s headquarters.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -484,7 +574,586 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The December 4 march order puts Cornwallis in front and Knyphausen over the main column. Simcoe confirms the Rangers began beside the baggage and joined Grey later. Washington identifies Irvine, Morgan and Gist. Connecticut records confirm Webb’s regiment and give two dates for its losses. The march order cannot resolve the conflicting army totals.",
+      "sources": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Washington at White Marsh",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sir William Howe from Philadelphia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "was": {
+          "name": "Washington · Main camp",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        "mcl": {
+          "name": "McLane · Mounted patrol",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Allen McLane",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                9
+              ]
+            }
+          ],
+          "note": "Marshall names Captain M’Lane and describes his December 4 warning. Heitman identifies Allen McLane’s commission. The patrol’s exact itinerary is less certain."
+        },
+        "irv": {
+          "name": "Irvine · Pennsylvania militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Irvine",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 600,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "pot": {
+          "name": "Potter and Sherman · Screening force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Potter",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Isaac Sherman",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Pennsylvania militia · James Potter",
+              "role": "Militia and Continentals",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "2nd Connecticut",
+              "role": "Charles Webb’s regiment under Isaac Sherman",
+              "rating": "documented",
+              "sources": [
+                2,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "mor": {
+          "name": "Morgan and Gist · Eastern detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Daniel Morgan",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Mordecai Gist",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Morgan’s Continental rifle corps",
+              "role": "Continental and militia troops",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Maryland militia · Mordecai Gist",
+              "role": "Continental and militia troops",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Morris",
+              "role": "Mortally wounded with Morgan’s corps",
+              "rating": "documented",
+              "sources": [
+                1,
+                9
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Cornwallis · Advance column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lord Cornwallis",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Light Infantry · Robert Abercromby",
+              "role": "British troops",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "2nd Light Infantry",
+              "role": "British troops",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "British grenadiers",
+              "role": "Two battalions in the December 4 vanguard",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Hessian grenadiers",
+              "role": "Two battalions in the vanguard",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "4th Brigade",
+              "role": "British infantry in the vanguard",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "16th Light Dragoons",
+              "role": "Two squadrons in the vanguard",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "kny": {
+          "name": "Knyphausen · Second column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Knyphausen",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Du Corps and Donop",
+              "role": "Hessian units in the main column",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Guards",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "5th, 27th, 26th and 7th Foot",
+              "role": "Named regiments in the march list",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "2nd Battalion, 71st Foot",
+              "role": "By the wagons",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "16th and 17th Light Dragoons",
+              "role": "Squadrons with the column and transport",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "gry": {
+          "name": "Grey · Detached troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Grey",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Queen’s Rangers",
+              "role": "Major John Graves Simcoe",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "German jägers",
+              "role": "Light troops and Loyalists",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Guards light infantry · Twisleton",
+              "role": "Light troops and Loyalists",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lord Cathcart’s dragoons",
+              "role": "With Simcoe before the move to join Grey",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "how": {
+          "name": "Howe · Army command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "4th Foot",
+              "role": "British regulars",
+              "rating": "documented",
+              "sources": [
+                2,
+                10
+              ]
+            },
+            {
+              "name": "23rd Foot",
+              "role": "British regulars",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Neither the 4th nor the 23rd is individually named in the march order, which also lists whole brigades."
+        }
+      }
+    }
   },
   "scenes": [
     {

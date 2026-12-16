@@ -11,7 +11,7 @@
     "After ten months of siege, George Washington’s army still held the roads into Boston and the Royal Navy still had the harbor. A council in February favored occupying the heights at Dorchester, southeast of the town. Henry Knox had brought the heavy train from Lake Champlain to Massachusetts that winter.",
     "Two different Putnams appear in the story. Rufus Putnam helped the army prepare for work on frozen ground. Major General Israel Putnam waited at Cambridge with troops whose orders depended on the British response."
   ],
-  "review": "Washington’s letter to Joseph Reed says 2,000 with Thomas. Another park account describes over 1,200 transporting materials. Wikipedia gives about 2,500. Check the scope of these figures and Percy’s proposed force, given as 2,000–2,400 in the heights article and 3,000 by Marshall. A count of 120 departing vessels and Abigail Adams’s 170 in the harbor can cover different moments. A park timeline quotes the March 21 order for Cary’s regiment. An earlier relief is implied in the monument history. Verify the companies on March 5 before placing Luther Jotham there.",
+  "review": "Washington describes 2,000 under Thomas and a separate reserve of 4,000 under Putnam. His report of 3,000 under Percy exceeds the 2,000–2,400 estimate. Five embarking regiments are named in the March 5 list, which gives no total. The March 21 orders name both Cary and Learned. Jotham’s presence that day remains an inference.",
   "accuracy": "The shoreline is compressed. The Castle Island passage ends in the harbor. A single transport marker represents many vessels. Headquarters and the siege lines are reference points. The initial and relieving parties on the heights overlap. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -63,6 +63,31 @@
       "Journal of the American Revolution · Jedediah Huntington of Connecticut",
       "https://allthingsliberty.com/2018/04/jedediah-huntington-of-connecticut/",
       "Attributes a Dorchester assignment to Huntington’s regiment. The park dates discovery of the work to March 5, a day later than the biography suggests."
+    ],
+    [
+      "George F. Nafziger · 776CAA · American Army of the United Colonies, March 1776",
+      "https://web.archive.org/web/20161222173935id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776CAA.pdf",
+      "Page 1, remaining forces around Boston. Simeon Cary’s militia appears among the regiments about to be discharged. This is a monthly return, without a roll for the first night on the heights."
+    ],
+    [
+      "George F. Nafziger · 776CAP · British forces embarked from Boston, 5 March 1776",
+      "https://web.archive.org/web/20161222174005id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776CAP.pdf",
+      "Page 1, five regiments and their transports on March 5, from John Barker’s diary. This embarkation is distinct from the March 17 departure."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 4",
+      "https://archive.org/details/writingsofgeorge004wash",
+      "March correspondence reporting 2,000 with Thomas, 4,000 under Putnam and 3,000 under Percy. Compare Howe’s report in note 19, the March 17 newspaper account and the March 21 orders on pp. 411–412."
+    ],
+    [
+      "William Howe · General Sir William Howe’s Orderly Book, ed. Benjamin Franklin Stevens",
+      "https://archive.org/details/howesorderlybook00howerich",
+      "Boston orders, p. 103. Percy’s promotion to major general in America was effective June 22, 1775."
+    ],
+    [
+      "Charles K. Bolton · Brookline (1897)",
+      "https://archive.org/details/brooklinehistory00bolt",
+      "Account of John Goddard’s work carting stores to the fortifications around Boston. It does not enumerate his teams at Dorchester."
     ]
   ],
   "view": [
@@ -520,7 +545,7 @@
             "name": "Goddard · Transport",
             "short": "Goddard",
             "kind": "Civilian and army teams",
-            "note": "John Goddard helped organize the movement of materials. The park describes 360 carts. The number in Lossing is 300. The park credits Colonel Richard Gridley and General Thomas with carrying out the work.",
+            "note": "John Goddard transported stores for the Boston fortifications. His role on this particular night is less certain. The park describes 360 carts and credits Colonel Richard Gridley and General Thomas with the work. Lossing gives 300.",
             "at": [
               -36,
               36
@@ -541,6 +566,9 @@
                 "name": "John Goddard",
                 "role": "Transport"
               }
+            ],
+            "commanders": [
+              "John Goddard"
             ]
           },
           {
@@ -601,7 +629,10 @@
               }
             ],
             "people": 4000,
-            "estimate": true
+            "estimate": true,
+            "commanders": [
+              "Israel Putnam"
+            ]
           },
           {
             "id": "rel",
@@ -629,11 +660,12 @@
           },
           {
             "id": "cary",
-            "name": "Cary · Massachusetts militia",
+            "name": "Cary and Learned · March 21 relief",
             "short": "Cary",
             "kind": "Roxbury garrison",
             "commanders": [
-              "Simeon Cary"
+              "Simeon Cary",
+              "Ebenezer Learned"
             ],
             "at": [
               -37,
@@ -642,7 +674,7 @@
             "rows": 2,
             "columns": 3,
             "location": "Roxbury",
-            "note": "Colonel Simeon Cary’s militia regiment was serving in Roxbury. Washington ordered it to relieve the troops on the heights four days after the evacuation. Luther Jotham’s individual march with his regiment is inferred from his service dates.",
+            "note": "Washington’s March 21 order sends both Learned’s 3rd Continental and Cary’s Massachusetts militia to relieve the Dorchester garrison. Luther Jotham’s march with Cary is inferred from service dates.",
             "roster": [
               {
                 "name": "Elisha Mitchell",
@@ -651,6 +683,10 @@
               {
                 "name": "Luther Jotham",
                 "role": "Private · Mitchell’s company"
+              },
+              {
+                "name": "3rd Continental Regiment",
+                "role": "Ebenezer Learned · ordered to the heights with Cary"
               }
             ]
           }
@@ -685,14 +721,39 @@
             "name": "Percy · Proposed expedition",
             "short": "Percy",
             "kind": "Selected detachments",
-            "note": "Brigadier General Hugh, Earl Percy, was to command the proposed landing. The men were assembled for a move by water. The storm prevented the landing.",
+            "note": "Major General Hugh, Earl Percy, was to command the proposed landing. The men were assembled for a move by water. The storm prevented the landing.",
             "at": [
               10,
               -13
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of Boston"
+            "location": "Northeast of Boston",
+            "commanders": [
+              "Hugh Percy"
+            ],
+            "roster": [
+              {
+                "name": "40th Foot",
+                "role": "March 5 embarkation · Goodintent"
+              },
+              {
+                "name": "44th Foot",
+                "role": "March 5 embarkation · Sea Venture"
+              },
+              {
+                "name": "49th Foot",
+                "role": "March 5 embarkation · Venus"
+              },
+              {
+                "name": "52nd Foot",
+                "role": "March 5 embarkation · Spy"
+              },
+              {
+                "name": "55th Foot",
+                "role": "March 5 embarkation · Success"
+              }
+            ]
           },
           {
             "id": "north",
@@ -730,7 +791,10 @@
             "short": "Percy’s boats",
             "kind": "Harbor craft",
             "note": "The Castle Island staging point lay beyond the tidal flats. The park and Marshall differ on how far the men got. The trace stops short of the island.",
-            "icon": "boat"
+            "icon": "boat",
+            "commanders": [
+              "Hugh Percy"
+            ]
           },
           {
             "id": "fleet",
@@ -747,7 +811,689 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          11,
+          12
+        ]
+      },
+      "summary": "Washington distinguishes Thomas’s 2,000 from Putnam’s 4,000 in reserve. He reports 3,000 embarked under Percy. Nafziger names five regiments with transports for March 5, without a headcount. His monthly return lists Cary. Washington’s March 21 orders send both Cary’s militia and Learned’s 3rd Continental to relieve the garrison.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sides": [
+        {
+          "name": "Continental Army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                11,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British army and evacuation fleet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "wash": {
+          "name": "Washington · Headquarters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                13
+              ]
+            }
+          ]
+        },
+        "ward": {
+          "name": "Ward · Roxbury lines",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Artemas Ward",
+              "rating": "documented",
+              "sources": [
+                2,
+                13
+              ]
+            }
+          ]
+        },
+        "thom": {
+          "name": "Thomas · Night column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Thomas",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                13
+              ]
+            }
+          ],
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              4,
+              13
+            ]
+          },
+          "roster": [
+            {
+              "name": "Jedediah Huntington’s regiment",
+              "role": "Connecticut · assignment in the Journal, precise timing to check",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ],
+          "note": "Washington’s figure covers the night column. The Journal associates Huntington’s regiment with the operation without giving a complete duty roll."
+        },
+        "cart": {
+          "name": "Goddard · Transport",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Goddard",
+              "rating": "limited",
+              "sources": [
+                7,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Rufus Putnam",
+              "role": "Engineering plan",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Richard Gridley",
+              "role": "Chief engineer",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "John Goddard",
+              "role": "Transport",
+              "rating": "documented",
+              "sources": [
+                7,
+                15
+              ]
+            }
+          ],
+          "note": "The attribution to Goddard concerns transport. The engineers had separate duties."
+        },
+        "knox": {
+          "name": "Knox · Siege lines",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Knox",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lechmere’s Point",
+              "role": "Cambridge side",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Cobble Hill",
+              "role": "Northern line",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Lamb’s Dam",
+              "role": "Roxbury line",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "note": "The three sites are named by Lossing. The marker groups multiple positions."
+        },
+        "isr": {
+          "name": "I. Putnam · Cambridge reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Israel Putnam",
+              "rating": "documented",
+              "sources": [
+                2,
+                13
+              ]
+            }
+          ],
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              13
+            ]
+          },
+          "children": [
+            {
+              "name": "Sullivan’s division",
+              "role": "John Sullivan",
+              "rating": "documented",
+              "sources": [
+                2,
+                13
+              ]
+            },
+            {
+              "name": "Greene’s division",
+              "role": "Nathanael Greene",
+              "rating": "documented",
+              "sources": [
+                2,
+                13
+              ]
+            }
+          ],
+          "note": "Washington describes a contingent plan. The divisions did not make this crossing on March 5."
+        },
+        "rel": {
+          "name": "Relief · Dorchester garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              9,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              9,
+              13
+            ]
+          },
+          "roster": [
+            {
+              "name": "Isaac Bangs",
+              "role": "Second lieutenant · diary, precise tour to check",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "Bangs describes a relief. His entry cannot place Jotham there with him."
+        },
+        "nook": {
+          "name": "Nook’s Hill · Forward party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3,
+              13
+            ]
+          },
+          "note": "Repeated activity at the site preceded the final occupation."
+        },
+        "cary": {
+          "name": "Cary and Learned · March 21 relief",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              9,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              9,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simeon Cary",
+              "rating": "documented",
+              "sources": [
+                9,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Ebenezer Learned",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Elisha Mitchell",
+              "role": "Captain · Bridgewater company",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Luther Jotham",
+              "role": "Private · Mitchell’s company",
+              "rating": "limited",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "3rd Continental Regiment",
+              "role": "Ebenezer Learned · ordered to the heights with Cary",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            }
+          ]
+        },
+        "howe": {
+          "name": "Howe · Boston",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                13
+              ]
+            }
+          ]
+        },
+        "perc": {
+          "name": "Percy · Proposed expedition",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hugh Percy",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "40th Foot",
+              "role": "March 5 embarkation · Goodintent",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "44th Foot",
+              "role": "March 5 embarkation · Sea Venture",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "49th Foot",
+              "role": "March 5 embarkation · Venus",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "52nd Foot",
+              "role": "March 5 embarkation · Spy",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "55th Foot",
+              "role": "March 5 embarkation · Success",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ],
+          "note": "The March 5 list establishes the regiments and transport names. Their movement was interrupted."
+        },
+        "north": {
+          "name": "Charlestown · Garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              13
+            ]
+          }
+        },
+        "nav": {
+          "name": "Shuldham · Royal Navy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Molyneux Shuldham",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "perboats": {
+          "name": "Percy’s boats · Attempted passage",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hugh Percy",
+              "rating": "documented",
+              "sources": [
+                1,
+                13
+              ]
+            }
+          ],
+          "note": "The same five embarkations are represented in Percy’s group. No landing is inferred."
+        },
+        "fleet": {
+          "name": "Transports · Halifax convoy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              13
+            ]
+          },
+          "note": "The evacuation count excludes vessels in the harbor at other times. The March 5 list is not a fleet return for March 17."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1079,7 +1825,7 @@
       "time": "21 March",
       "title": "A garrison after the siege",
       "focus": "Dorchester Heights",
-      "caption": "Washington orders Cary’s regiment up from Roxbury to relieve the men guarding the heights. Private Luther Jotham of Bridgewater is serving in Captain Elisha Mitchell’s company. The British fleet is still visible offshore.",
+      "caption": "Washington orders the regiments of Cary and Learned to relieve the men guarding the heights. Private Luther Jotham of Bridgewater is serving in Captain Elisha Mitchell’s company. The British fleet is still visible offshore.",
       "why": "Only later does the convoy sail for Halifax. The American focus shifts to New York. Jotham returns to service with Cary in the summer and fights on Manhattan.",
       "watch": {
         "cary": "Take over the watch",

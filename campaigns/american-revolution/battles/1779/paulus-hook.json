@@ -11,7 +11,7 @@
     "Major Henry Lee watched British movements on the west bank of the Hudson. At Paulus Hook he found a small post facing Manhattan, a long march from the American camp at New Bridge.",
     "Washington wanted to know how Lee would bring his men back. With the Hudson on one side and the Hackensack on the other, the journey north with prisoners could be more difficult than reaching the post."
   ],
-  "review": "The article’s text gives an August 8 departure and four hundred infantry, though its summary gives 300. Marshall places the expedition on August 18–19 and gives Lee 300. His count of 159 prisoners agrees with the narrative but differs by one from the infobox. Check McCallister’s spelling and Buskirk’s route. Carrington gives 150 prisoners and places the crossing earlier in the morning. Lee was a major despite Carrington’s title of colonel.",
+  "review": "Lee dates departure to August 18. His original command included 400 infantry. Parties were separated en route. Kemble’s 300 refers to the attack. Forsyth’s list totals 158 prisoners including ten inhabitants, against 159 in Marshall and 150 in Carrington. The number with Van Buskirk varies.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,31 @@
       "Henry Beebee Carrington · Washington the Soldier",
       "https://www.gutenberg.org/ebooks/65380",
       "New York operations in August. Carrington puts Lee at the post at about 2.30 in the morning of 19 August at low tide and reports 150 prisoners."
+    ],
+    [
+      "George F. Nafziger · 779HAA · Continental forces, return for August 1779",
+      "https://web.archive.org/web/20161222174809id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779HAA.pdf",
+      "August return, Lee’s Partizan Corps, Virginia and Maryland regiments. The corps figure is only part of the composite command."
+    ],
+    [
+      "New Jersey Archives · Newspaper extracts, second series, vol. III",
+      "https://archive.org/details/ser2newjerseyrev03newjuoft",
+      "Pages 564–568, Loyalist reports on Van Buskirk and Sutherland. Pages 621–629, Lee’s dispatch and Forsyth’s return of 158, published by order of Congress."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 16",
+      "https://archive.org/details/writingsofgeorge16wash",
+      "Pages 149 and 155–156, general orders on the Virginia and Maryland parties, dispatch to Congress and note on Michael Rudolph. See also the later court proceedings on Forsyth."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "Pages 182–183, August 19. Estimate of the attacking force, Sutherland’s Hessians, the reinforcement and Buskirk’s 120."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Archibald McCallister and Michael Rudolph quoting the September 24 resolution. Compare Thomas Catlett of the 2nd Virginia."
     ]
   ],
   "view": [
@@ -299,7 +324,7 @@
         "name": "Lee and the covering force",
         "label": "American",
         "commanders": [
-          "Lee"
+          "Henry Lee"
         ],
         "units": [
           {
@@ -308,9 +333,9 @@
             "short": "Lee",
             "kind": "Continental detachment",
             "commanders": [
-              "Lee"
+              "Henry Lee"
             ],
-            "note": "Major Henry Lee III, known as Light Horse Harry, took a detachment south from Lord Stirling’s division. The figure includes the advance and Forsyth’s party.",
+            "note": "Lee reports taking command on August 18 of 400 infantry from Virginia and Maryland and one troop of dismounted dragoons. Some parties became separated. The marker uses Kemble’s estimate of about 300 at the post.",
             "people": 300,
             "estimate": true,
             "at": [
@@ -322,7 +347,7 @@
             "children": [
               {
                 "name": "Continental infantry",
-                "role": "Continental detachment",
+                "role": "Detachments from Virginia and Maryland",
                 "offset": [
                   -2.1,
                   0
@@ -337,7 +362,21 @@
                 ]
               }
             ],
-            "location": "East of New Bridge"
+            "location": "East of New Bridge",
+            "roster": [
+              {
+                "name": "Major Clarke",
+                "role": "Right column"
+              },
+              {
+                "name": "Captain Forsyth",
+                "role": "Center column"
+              },
+              {
+                "name": "Captain Handy",
+                "role": "Rear column"
+              }
+            ]
           },
           {
             "id": "rud",
@@ -345,16 +384,16 @@
             "short": "Rudolph and McCallister",
             "kind": "Detached volunteers",
             "commanders": [
-              "Rudolph",
-              "McCallister"
+              "Michael Rudolph",
+              "Archibald McCallister"
             ],
-            "note": "Lieutenants Rudolph and McCallister led the first party. Both received congressional recognition after the expedition.",
+            "note": "The printed dispatch spells the lieutenants’ names Rudulph and M’Callister. The register gives Michael Rudolph and Archibald McCallister, both awarded the brevet of captain on September 24.",
             "rows": 2,
             "columns": 2,
             "children": [
               {
                 "name": "Lieutenant Rudolph",
-                "role": "Detached volunteers",
+                "role": "Lee’s dragoons",
                 "offset": [
                   -2.1,
                   0
@@ -362,7 +401,7 @@
               },
               {
                 "name": "Lieutenant McCallister",
-                "role": "Detached volunteers",
+                "role": "Maryland line",
                 "offset": [
                   2.1,
                   0
@@ -376,11 +415,17 @@
             "short": "Forsyth",
             "kind": "Detached troops",
             "commanders": [
-              "Forsyth"
+              "Robert Forsyth"
             ],
-            "note": "Captain Forsyth assembled men at Prior’s Mill to cover the return. He drew them from Lee’s own command.",
+            "note": "Forsyth led the center before Lee sent him to Prior’s Mill. His signed prisoner list totals 158, including ten inhabitants. The covering party is drawn from Lee’s original command.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Lieutenant Armstrong",
+                "role": "Led the advance of the center column"
+              }
+            ]
           },
           {
             "id": "sti",
@@ -394,7 +439,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northeast of New Bridge"
+            "location": "Northeast of New Bridge",
+            "commanders": [
+              "William Alexander, Lord Stirling"
+            ]
           },
           {
             "id": "cat",
@@ -402,9 +450,9 @@
             "short": "Catlett",
             "kind": "Continental detachment",
             "commanders": [
-              "Catlett"
+              "Thomas Catlett"
             ],
-            "note": "Captain Catlett met the returning column near Weehawken. The figure follows the modern article.",
+            "note": "Lee reports that Captain Catlett of the 2nd Virginia joined him with fifty men opposite Weehawken. Heitman places Thomas Catlett in the regiment as captain that August.",
             "people": 50,
             "estimate": true,
             "rows": 3,
@@ -418,7 +466,7 @@
             "commanders": [
               "Ball"
             ],
-            "note": "Colonel Ball moved out after the expected boats failed to appear. His force came from Stirling.",
+            "note": "Lee confirms Colonel Ball’s relief detachment on the Fort Lee road. Marshall gives 200. Lee’s printed account does not give the number there.",
             "people": 200,
             "estimate": true,
             "rows": 3,
@@ -448,14 +496,28 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Paulus Hook"
+            "location": "Paulus Hook",
+            "roster": [
+              {
+                "name": "Garrison Regiment",
+                "role": "Six sergeants and 67 rank and file on the prisoner return"
+              },
+              {
+                "name": "64th Foot",
+                "role": "One captain on the prisoner return"
+              },
+              {
+                "name": "Artillery",
+                "role": "Thirteen names by rank on the prisoner return"
+              }
+            ]
           },
           {
             "id": "hes",
             "name": "Hessians · Smaller work",
             "short": "Hessians",
             "kind": "German detachment",
-            "note": "Marshall puts forty or fifty Hessians with Sutherland in the smaller work. Their parent unit remains to be checked.",
+            "note": "Kemble distinguishes a captain and fifty Hessians sent as reinforcements from about thirty with Sutherland. Marshall puts forty or fifty with him. The parent regiment is uncertain.",
             "at": [
               40,
               21
@@ -466,24 +528,557 @@
           },
           {
             "id": "bus",
-            "name": "Buskirk · Patrol",
-            "short": "Buskirk",
+            "name": "Van Buskirk · Patrol",
+            "short": "Van Buskirk",
             "kind": "Loyalist detachment",
             "commanders": [
-              "Buskirk"
+              "Abraham Van Buskirk"
             ],
-            "note": "Major Buskirk led a party north on the evening of August 18. It passed Lee’s column without contact.",
+            "note": "Lieutenant Colonel Van Buskirk left with part of the 4th New Jersey Volunteers and men of the garrison battalion. Kemble estimates 120. The Loyalist press gives more than 130.",
             "at": [
               30,
               16
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of Paulus Hook"
+            "location": "Northwest of Paulus Hook",
+            "roster": [
+              {
+                "name": "4th New Jersey Volunteers",
+                "role": "Part of Van Buskirk’s battalion"
+              },
+              {
+                "name": "Garrison Battalion",
+                "role": "About thirty according to a Loyalist account"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4
+        ]
+      },
+      "summary": "Lee took command on August 18. His dispatch gives 400 infantry and one troop of dismounted dragoons, then reports losing touch with some parties. Kemble estimates 300 at the attack. The August return for Lee’s own corps excludes the other detachments. Forsyth’s prisoner list totals 158. The printed reports identify Lieutenant Colonel Van Buskirk and parts of two battalions on his separate march.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Lee and the covering force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sutherland’s garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Sutherland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "lee": {
+          "name": "Lee · Expedition from New Bridge",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 300,
+            "rating": "limited",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Continental infantry",
+              "role": "Detachments from Virginia and Maryland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Dismounted dragoons",
+              "role": "Lee’s corps",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Major Clarke",
+              "role": "Right column",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Captain Forsyth",
+              "role": "Center column",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Captain Handy",
+              "role": "Rear column",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "rud": {
+          "name": "Rudolph and McCallister · Advance",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Michael Rudolph",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Archibald McCallister",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Lieutenant Rudolph",
+              "role": "Lee’s dragoons",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Lieutenant McCallister",
+              "role": "Maryland line",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                8
+              ]
+            }
+          ]
+        },
+        "for": {
+          "name": "Forsyth · Bergen Heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Forsyth",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Armstrong",
+              "role": "Led the advance of the center column",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "sti": {
+          "name": "Stirling · New Bridge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Alexander, Lord Stirling",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "cat": {
+          "name": "Catlett · Reinforcement",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Catlett",
+              "rating": "documented",
+              "sources": [
+                5,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 50,
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          }
+        },
+        "bal": {
+          "name": "Ball · Covering force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ball",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "sut": {
+          "name": "Sutherland · Main post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Sutherland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Garrison Regiment",
+              "role": "Six sergeants and 67 rank and file on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "64th Foot",
+              "role": "One captain on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Artillery",
+              "role": "Thirteen names by rank on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "hes": {
+          "name": "Hessians · Smaller work",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              7
+            ]
+          }
+        },
+        "bus": {
+          "name": "Van Buskirk · Patrol",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Abraham Van Buskirk",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "4th New Jersey Volunteers",
+              "role": "Part of Van Buskirk’s battalion",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Garrison Battalion",
+              "role": "About thirty according to a Loyalist account",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "Thomas Brown and the King’s Rangers occupied Augusta after the fall of Charleston. In September, Elijah Clarke returned from the Carolinas to challenge him. Many of the men Clarke recruited had recently sworn allegiance to the Crown.",
     "The fighting centered on Mackay House, a trading post west of town also called the White House. Edward Cashin places the construction of Fort Cornwallis after this raid. That fort belongs to the return to Augusta in 1781."
   ],
-  "review": "Cashin estimates 600 with Clarke. Lossing gives 350 with Clarke and 80 with McCall at Soap Creek. His description uses the names of the later forts. Check the positions held in town and the identity and size of the Indigenous parties. Accounts disagree over whether Brown or the senior officer Cruger ordered the execution of thirteen prisoners.",
+  "review": "Cashin estimates 600 with Clarke. McCall gives 350 plus 80 from Carolina at Soap Creek. Jones and McCrady follow much of his narrative. The post names used by later historians, the size and composition of the Indigenous parties, and responsibility for ordering thirteen executions remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,21 @@
       "Wikipedia · Siege of Augusta, background",
       "https://en.wikipedia.org/wiki/Siege_of_Augusta",
       "Provides the September dates and distinguishes the 1780 withdrawal from the final investment in 1781."
+    ],
+    [
+      "Hugh McCall · The History of Georgia, vol. II",
+      "https://archive.org/details/historyofgeorgia02mcca",
+      "Pages 321–326, Soap Creek, three divisions, Johnston’s company, the river crossing and Houstoun’s mission. A later historical narrative."
+    ],
+    [
+      "Charles C. Jones Jr. · History of Georgia, vol. II",
+      "https://archive.org/details/historyofgeorgia02jone",
+      "Pages 455–459, relief of Johnston, Grierson, the post, Cruger and the aftermath. Compare Hugh McCall."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 733–736, McCall’s party from Carolina and the three column commanders. Repeats much of the Georgia account."
     ]
   ],
   "view": [
@@ -290,7 +305,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Augusta"
+            "location": "Augusta",
+            "roster": [
+              {
+                "name": "Sir Patrick Houstoun",
+                "role": "Messenger from Brown to Cruger"
+              }
+            ]
           },
           {
             "id": "gri",
@@ -308,13 +329,13 @@
           },
           {
             "id": "joh",
-            "name": "Johnson · Rangers company",
-            "short": "Johnson",
+            "name": "Johnston · Rangers company",
+            "short": "Johnston",
             "kind": "Provincial detachment",
             "commanders": [
-              "Johnson"
+              "Johnston"
             ],
-            "note": "Lossing distinguishes a company commanded by Captain Johnson from Brown’s main body. Its strength is uncertain.",
+            "note": "Hugh McCall, Jones and McCrady give Captain Johnston, spelled Johnson in Lossing. They distinguish the company at the trading post from Brown’s main body. Its strength is uncertain.",
             "at": [
               -4,
               4
@@ -342,7 +363,7 @@
             "name": "Cherokee · Relief attempt",
             "short": "Cherokee",
             "kind": "Cherokee allies",
-            "note": "Lossing reports that a party of about fifty Cherokee crossed the Savannah on the night of 15 September. The figure and the extent of their participation require confirmation.",
+            "note": "Hugh McCall reports fifty Cherokee crossing the Savannah on the night of September 15 and joining the defense. Lossing places the party on the river. The number who reached the post remains uncertain.",
             "rows": 3,
             "columns": 4
           },
@@ -354,20 +375,428 @@
             "commanders": [
               "John Harris Cruger"
             ],
-            "note": "Lieutenant Colonel John Harris Cruger led New York Loyalists from the South Carolina post of Ninety Six. His force was separate from Brown’s original garrison.",
+            "note": "Clarke’s scouts reported 500 regulars and militia with Cruger. Cashin identifies the New York Loyalists coming from Ninety Six. The relief column is separate from Brown’s original garrison.",
             "rows": 3,
             "columns": 4
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Hugh McCall counts 350 with Clarke and 80 with James McCall at Soap Creek. Cashin estimates 600. The first figure concerns the rendezvous, and neither account supplies a daily return. McCall distinguishes Captain Johnston’s company, Brown’s reinforcements and the later relief from Ninety Six. The spies’ report of 500 with Cruger cannot establish the strength of Brown’s earlier post. The later retellings share much of McCall’s account.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Elijah Clarke’s raiding force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Elijah Clarke",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Brown’s post and Cruger’s relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Brown",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "John Harris Cruger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "cla": {
+          "name": "Clarke · Center",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Elijah Clarke",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "mcc": {
+          "name": "McCall · Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James McCall",
+              "rating": "documented",
+              "sources": [
+                2,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "tay": {
+          "name": "Taylor · Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Taylor",
+              "rating": "documented",
+              "sources": [
+                2,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "bro": {
+          "name": "Brown · King’s Rangers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Brown",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Sir Patrick Houstoun",
+              "role": "Messenger from Brown to Cruger",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "gri": {
+          "name": "Grierson · Augusta Loyalists",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8
+            ]
+          }
+        },
+        "joh": {
+          "name": "Johnston · Rangers company",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johnston",
+              "rating": "documented",
+              "sources": [
+                2,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "all": {
+          "name": "Allied party · West of Augusta",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              7,
+              8,
+              9
+            ]
+          },
+          "note": "The trading post accounts do not identify the entire first party by community."
+        },
+        "che": {
+          "name": "Cherokee · Relief attempt",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "note": "McCall describes the party joining the defense. The precise arrival sequence is less secure."
+        },
+        "cru": {
+          "name": "Cruger · Relief from Ninety Six",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Harris Cruger",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "14 Sep",
       "title": "Three parties approach Augusta",
       "focus": "Hawk’s Creek vicinity",
-      "caption": "Taylor’s party encounters Indigenous allies of the British west of Augusta. The men fall back toward Mackay House. Brown and Grierson move out to join Johnson’s company.",
+      "caption": "Taylor’s party encounters Indigenous allies of the British west of Augusta. The men fall back toward Mackay House. Brown and Grierson move out to join Johnston’s company.",
       "why": "The fight draws men away from the town. Clarke and McCall approach on separate roads while Taylor remains near the trading post.",
       "watch": {
         "tay": "Encounters a party west of town",

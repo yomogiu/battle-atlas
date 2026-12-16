@@ -11,7 +11,7 @@
     "In March 1781 a large convoy sailed from Brest. Five ships under Suffren separated for the Cape and one sailed for North America. Twenty ships of the line continued with the Comte de Grasse to Martinique.",
     "Samuel Hood had been left off the island while Sir George Rodney remained at the newly captured Dutch island of St Eustatius. Four French ships were already inside Fort Royal. Follow the two separate movements Hood hoped to prevent, the arrival of the convoy and the union of the French fleets."
   ],
-  "review": "The British table has seventeen names including Prince William but omits Russell. Captain Sutherland’s account puts Russell there. Mahan’s two works support eighteen after one reinforcement. Hannay’s Rodney gives nineteen. Check Russell’s place, the transports’ arrival and Hood’s route after 29 April.",
+  "review": "Hood reports 18 British against 23 French. Troude names 20 French ships plus four joining. Nafziger’s table gives 18 British, including Russell and Prince William, and also names Sagitaire and Experiment on the French side. The comparison uses Troude’s definition. Treat positions within the line and exact captain assignments as provisional.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -38,6 +38,31 @@
       "David Hannay · A Short History of the Royal Navy, II",
       "https://www.gutenberg.org/ebooks/58814",
       "The April 1781 passage around southern Martinique and the four ships that came out of Fort Royal on the 29th."
+    ],
+    [
+      "George F. Nafziger · 781NDAB · Battle of Martinique, 29 April 1781",
+      "https://web.archive.org/web/20170126224740id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/781NDAB.pdf",
+      "Martinique, April 29. Both fleets, including Russell and Prince William on the British side, with asterisks for French arrivals. Based on Schomberg."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. IV",
+      "https://archive.org/details/navalchronologyo04schoiala",
+      "Appendix 213. Hood’s eighteen, captains and casualties. Gives Sutherland with Russell between Centaur and Torbay, and Inglefield with Barfleur."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Pages 100–102. Twenty French ships, officers, the four additions from Fort Royal, the convoy and damage to Russell."
+    ],
+    [
+      "Navy Records Society · Letters Written by Sir Samuel Hood in 1781–2–3, ed. David Hannay",
+      "https://archive.org/details/letterswrittenby00hooduoft",
+      "Hood to Jackson, May 21 aboard Barfleur. Eighteen British against an estimated twenty-three. Russell left the line on the evening of the 29th."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. V",
+      "https://archive.org/details/navalmilitarymem05beatuoft",
+      "Pages 181 onward. Arrival of Prince William the next morning after orders, Russell’s condition, Sutherland and the ships damaged."
     ]
   ],
   "view": [
@@ -184,7 +209,7 @@
             "commanders": [
               "François Joseph Paul de Grasse"
             ],
-            "note": "François Joseph Paul de Grasse commanded the fleet from Ville de Paris with Pierre de Vaugiraud on his staff.",
+            "note": "De Grasse commanded from Ville de Paris. The comparison follows Troude’s twenty ships and four reinforcements. Additional entries from Nafziger are retained in the roster.",
             "at": [
               39,
               32
@@ -247,6 +272,20 @@
                   5.6,
                   3.8
                 ]
+              }
+            ],
+            "roster": [
+              {
+                "name": "Pierre de Vaugiraud",
+                "role": "Fleet staff"
+              },
+              {
+                "name": "Sagitaire",
+                "role": "Additional ship in Nafziger · outside this comparison"
+              },
+              {
+                "name": "Experiment",
+                "role": "Marked as joining in Nafziger · outside this comparison"
               }
             ]
           },
@@ -403,7 +442,7 @@
             "name": "Alfred group · Northern end",
             "short": "Alfred group",
             "kind": "British section",
-            "note": "Five ships listed ahead of Barfleur. The ends of the British line exchanged leading and trailing roles during the day.",
+            "note": "The five ships are grouped before Barfleur. Schomberg also lists Prince William between Belliqueux and Alcide. Her marker is separate here to show her arrival.",
             "at": [
               -49,
               -30
@@ -470,7 +509,7 @@
             "children": [
               {
                 "name": "Barfleur",
-                "role": "John Knight",
+                "role": "J. N. Inglefield in Schomberg · John Knight in the article",
                 "offset": [
                   -12,
                   0
@@ -594,16 +633,19 @@
           },
           {
             "id": "rus",
-            "name": "Russell · Damage reported to Rodney",
+            "name": "Russell · Alexander Sutherland",
             "short": "Russell",
             "kind": "British ship of the line",
-            "note": "Russell struggled to stay afloat. Hood sent her north to St Eustatius with news of the engagement. Her exact place in line remains open.",
+            "note": "Hood reported Russell leaving the line that evening. Schomberg and Nafziger list her between Centaur and Torbay. The exact spacing and time of departure are approximate.",
             "at": [
               -38,
               13
             ],
             "icon": "ship",
-            "location": "Southwest of West of Martinique"
+            "location": "Southwest of West of Martinique",
+            "commanders": [
+              "Alexander Sutherland"
+            ]
           },
           {
             "id": "pri",
@@ -623,7 +665,901 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Hood reports eighteen, then seventeen after Russell left. Both Nafziger and Schomberg list Russell and Prince William, resolving the omitted ship in the article’s table. Hood estimated twenty-three French. Troude identifies twenty ships plus four coming out of the bay. Nafziger’s list also includes Sagitaire and Experiment. The atlas compares Troude’s twenty-four and Hood’s eighteen. Exact ship order is less secure than presence.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "French",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Joseph Paul de Grasse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Albert de Saint-Hippolyte",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 24,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              9
+            ]
+          },
+          "note": "The second commander led the vessels in port."
+        },
+        {
+          "name": "Hood’s blockading squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Hood",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 18,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              9
+            ]
+          }
+        }
+      ],
+      "units": {
+        "bou": {
+          "name": "Bougainville · First squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Antoine de Bougainville",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Languedoc",
+              "role": "Jean-François d'Arros d'Argelos",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Citoyen",
+              "role": "Alexandre de Thy",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Glorieux",
+              "role": "Jacques François de Pérusse des Cars",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Auguste",
+              "role": "Pierre-Joseph de Castellan",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Souverain",
+              "role": "Jean-Baptiste de Glandevès du Castellet",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Diadème",
+              "role": "Louis Augustin de Monteclerc",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "gra": {
+          "name": "De Grasse · Middle squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François Joseph Paul de Grasse",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                6,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Zélé",
+              "role": "Charles-René de Gras-Préville",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Scipion",
+              "role": "Antoine Pierre de Clavel",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Northumberland",
+              "role": "Bon Chrétien de Briqueville",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Ville de Paris",
+              "role": "Antoine Cresp",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Sceptre",
+              "role": "Louis de Rigaud de Vaudreuil",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Hector",
+              "role": "Laurent-Emmanuel de Renaud d'Aleins",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Magnanime",
+              "role": "Jean Antoine Le Bègue de Germiny",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pierre de Vaugiraud",
+              "role": "Fleet staff",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Sagitaire",
+              "role": "Additional ship in Nafziger · outside this comparison",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Experiment",
+              "role": "Marked as joining in Nafziger · outside this comparison",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "Troude gives the title Sainte-Césaire for the captain of Ville de Paris. The last two roster entries explain the broader comparison list."
+        },
+        "cha": {
+          "name": "Chabert · Following squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph-Bernard de Chabert-Cogolin",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Bourgogne",
+              "role": "Charles de Charritte",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Vaillant",
+              "role": "Augustin Etienne Gaspard Bernard de Marigny",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Marseillais",
+              "role": "Henri-César de Castellane-Majastre",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "César",
+              "role": "Charles Régis de Coriolis d'Espinouse",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Saint-Esprit",
+              "role": "Joseph-Bernard de Chabert-Cogolin",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Hercule",
+              "role": "Jean-Baptiste Turpin du Breuil",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Pluton",
+              "role": "François Hector d'Albert de Rions",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "hip": {
+          "name": "Saint-Hippolyte · Four ships in port",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Albert de Saint-Hippolyte",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Victoire",
+              "role": "Joseph François Auguste Jules d'Albert de Saint-Hippolyte",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Caton",
+              "role": "Georges-François de Framond",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Réfléchi",
+              "role": "Armand-François Cillart de Suville",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            },
+            {
+              "name": "Solitaire",
+              "role": "Louis-Toussaint Champion de Cicé",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "tra": {
+          "name": "Convoy · From Brest",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              8
+            ]
+          }
+        },
+        "alf": {
+          "name": "Alfred group · Northern end",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6,
+              7,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Alfred",
+              "role": "William Bayne",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Belliqueux",
+              "role": "James Brine",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Alcide",
+              "role": "Charles Thompson",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Invincible",
+              "role": "Richard Bickerton",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Monarch",
+              "role": "Francis Reynolds",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "hoo": {
+          "name": "Hood · Barfleur group",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Hood",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Barfleur",
+              "role": "J. N. Inglefield in Schomberg · John Knight in the article",
+              "rating": "disputed",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Terrible",
+              "role": "James Ferguson",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Princessa",
+              "role": "Thomas Rich",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Ajax",
+              "role": "John Symons",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "note": "Captain assignments are from the ship lists. The discrepancy on Barfleur is unresolved."
+        },
+        "dra": {
+          "name": "Drake · Gibraltar group",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Samuel Drake",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Resolution",
+              "role": "Lord Robert Manners",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Montagu",
+              "role": "John Houlton",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Gibraltar",
+              "role": "Charles Knatchbull",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Centaur",
+              "role": "J. N. Pleydell Nott",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "end": {
+          "name": "Shrewsbury group · Southern end",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Torbay",
+              "role": "John Lewis Gidoin",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Intrepid",
+              "role": "A. J. Pye Molloy",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Shrewsbury",
+              "role": "Mark Robinson",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "rus": {
+          "name": "Russell · Alexander Sutherland",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Sutherland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                10
+              ]
+            }
+          ],
+          "note": "Hood’s letter, Sutherland’s account cited by Mahan, and the British table document Russell."
+        },
+        "pri": {
+          "name": "Prince William · Stair Douglas",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Stair Douglas",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -761,7 +1697,7 @@
       "title": "The four ships join",
       "focus": "Fort Royal Bay",
       "caption": "The British turn south near the shore north of the bay. De Grasse turns as well. The ships waiting in port come out and join the French rear.",
-      "why": "There are now twenty-four French ships of the line to eighteen British. The turn has placed the southern ships of both fleets in front.",
+      "why": "Troude’s lists give twenty-four French ships of the line. Hood reckoned twenty-three against his eighteen. The turn has placed the southern ships of both fleets in front.",
       "watch": {
         "hip": "Joins the fleet",
         "gra": "Turns with the convoy secure"

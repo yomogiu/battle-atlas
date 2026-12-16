@@ -11,7 +11,7 @@
     "The British held Philadelphia but could not supply it freely from the sea. Fort Mercer on the New Jersey bank and Fort Mifflin on Mud Island still commanded the river below the city.",
     "Christopher Greene’s Rhode Islanders faced an expedition from the opposite shore. At the same time John Hazelwood’s galleys supported the garrison. The next day the contest moved out onto the river."
   ],
-  "review": "The Trust estimates 500 Americans against 1,200 Hessians. Wikipedia’s summary counts about 600 against 2,300, while its text gives 1,200 for the attack. Distinguish the full expedition from those who reached the fort. The cause of Augusta’s fire and exact direction of the Hessian groups remain disputed.",
+  "review": "Mifflin and the Trust give 1,200 attacking. The Red Bank article also gives 2,300 without a matching breakdown. Garrison estimates range from 500 to 600. Orders for both Rhode Island regiments do not prove full attendance. The division of the Hessian force and the origin of Augusta’s fire are uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,56 @@
       "American Battlefield Trust · Red Bank · Fort Mercer",
       "https://www.battlefields.org/learn/revolutionary-war/battles/fort-mercer",
       "Greene and von Donop, the abandoned section of the fort and the Hessian withdrawal. The Trust estimates 500 defenders against 1,200 attackers."
+    ],
+    [
+      "George F. Nafziger · 777XAB · British Army organization, 1777 campaign",
+      "https://web.archive.org/web/20161224021142id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAB.pdf",
+      "Philadelphia expedition, Mirbach and reserve. Compare the three Hessian grenadier battalions and the light battalions with the October embarkations."
+    ],
+    [
+      "George F. Nafziger · 777NXAB · Royal Navy ships in commission, 1777",
+      "https://web.archive.org/web/20170131173512id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/777NXAB.pdf",
+      "North American station, pp. 2–3, Augusta, Isis, Roebuck, Pearl and Liverpool. Merlin requires separate evidence."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "October 7, Washington’s orders to Varnum concerning Greene and Angell at Red Bank."
+    ],
+    [
+      "Edwin M. Stone, ed. · The Invasion of Canada in 1775, including the Journal of Captain Simeon Thayer",
+      "https://archive.org/details/invasionofcanada00thaye",
+      "Appendix, p. 54, letters from Jonathan Mifflin and John Hazlewood printed under October 24. Biographical sketch of Thayer’s return to Red Bank and Donop’s capture."
+    ],
+    [
+      "New-York Historical Society · The Montresor Journals",
+      "https://archive.org/details/montresorjourna01montgoog",
+      "Journal, October 21–23, pp. 469–470. Embarkation, Mirbach, the October 23 supports and the losses of Augusta and Merlin."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "Pages 244–245, reports from the flotilla. Compare the distribution on October 22 and the force assembled on the 23rd."
+    ],
+    [
+      "W. Laird Clowes et al. · The Royal Navy, A History, vol. III",
+      "https://archive.org/details/royalnavyhistory03clowuoft",
+      "Volume III, pp. 391–392, 22–23 October. Reynolds and Reeve, the grounding and the loss of both ships."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Appendix, notes 60–61. Howe’s 1777 escort and North American station list, including Augusta under Reynolds and Merlin under Reeve."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Volume IV, pp. 269–271, Reynolds, Merlin and the October loss of both vessels. Compare the later November operation."
+    ],
+    [
+      "Edward J. Lowell · The Hessians and the Other German Auxiliaries of Great Britain in the Revolutionary War",
+      "https://archive.org/details/hessiansandothe00lowegoog",
+      "Red Bank chapter and Appendix A. Minnigerode, Linsingen and Mirbach have Red Bank in their service lists. Compare von Block’s successor Lengerke."
     ]
   ],
   "view": [
@@ -320,7 +370,21 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Red Bank"
+            "location": "Red Bank",
+            "roster": [
+              {
+                "name": "1st Rhode Island",
+                "role": "Christopher Greene, ordered to Red Bank"
+              },
+              {
+                "name": "2nd Rhode Island",
+                "role": "Israel Angell, ordered to Red Bank"
+              },
+              {
+                "name": "Simeon Thayer",
+                "role": "Returned from Mud Island before the assault"
+              }
+            ]
           },
           {
             "id": "mil",
@@ -366,7 +430,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Mud Island"
+            "location": "Mud Island",
+            "commanders": [
+              "Samuel Smith"
+            ]
           },
           {
             "id": "haz",
@@ -376,7 +443,7 @@
             "commanders": [
               "John Hazelwood"
             ],
-            "note": "Commodore John Hazelwood commanded the galleys. These three markers sample a force that Paullin numbers at twelve galleys and two floating batteries.",
+            "note": "John Hazelwood had only part of his flotilla here on October 22. Other galleys were at Billingsport. The next day he reported twelve galleys and two floating batteries. The markers represent selected craft.",
             "at": [
               -3,
               -13
@@ -463,14 +530,24 @@
               },
               {
                 "name": "Donop’s staff",
-                "role": "Hessian grenadiers",
+                "role": "Brigade major among the wounded",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "Northwest of Haddonfield"
+            "location": "Northwest of Haddonfield",
+            "roster": [
+              {
+                "name": "Third Hessian battalion",
+                "role": "In Montresor’s embarkation account, assignment uncertain"
+              },
+              {
+                "name": "27th Foot and a light battalion",
+                "role": "October 23 covering force, separate from the assault"
+              }
+            ]
           },
           {
             "id": "min",
@@ -497,8 +574,8 @@
                 ]
               },
               {
-                "name": "Mirbach Regiment · Werner von Mirbach",
-                "role": "Hessian infantry",
+                "name": "Mirbach Regiment",
+                "role": "Hessian infantry, field commander uncertain",
                 "offset": [
                   2.1,
                   0
@@ -571,11 +648,596 @@
                   0
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "HMS Isis",
+                "role": "Came to the assistance of Augusta"
+              }
             ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Mifflin reports 1,200 at the fort. The Red Bank account also lists 2,300 without distinguishing who came forward. Montresor identifies three Hessian battalions, Mirbach and chasseurs, then a separate covering force the next day. Only part of Hazelwood’s flotilla was present on the 22nd. The campaign lists support these formations and five of the named ships.",
+      "sources": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sides": [
+        {
+          "name": "Christopher Greene and the Delaware forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Christopher Greene",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Carl von Donop and Richard Howe’s squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Carl von Donop",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Richard Howe",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                13,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gre": {
+          "name": "Greene · 1st Rhode Island Regiment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Christopher Greene",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Rhode Island",
+              "role": "Christopher Greene, ordered to Red Bank",
+              "rating": "documented",
+              "sources": [
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "2nd Rhode Island",
+              "role": "Israel Angell, ordered to Red Bank",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Simeon Thayer",
+              "role": "Returned from Mud Island before the assault",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "note": "The order covers both regiments. Actual attendance by company remains uncertain."
+        },
+        "mil": {
+          "name": "New Jersey militia · Approaches",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "children": [
+            {
+              "name": "Salem County militia",
+              "role": "County militia",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Cape May County militia",
+              "role": "County militia",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "smi": {
+          "name": "Smith · Fort Mifflin",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Smith",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "haz": {
+          "name": "Hazelwood · Pennsylvania Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hazelwood",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                9,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Pennsylvania galley",
+              "role": "River flotilla",
+              "rating": "illustrative",
+              "sources": [
+                2,
+                11
+              ]
+            },
+            {
+              "name": "Second galley",
+              "role": "River flotilla",
+              "rating": "illustrative",
+              "sources": [
+                2,
+                11
+              ]
+            },
+            {
+              "name": "Floating battery",
+              "role": "River flotilla",
+              "rating": "illustrative",
+              "sources": [
+                2,
+                11
+              ]
+            }
+          ]
+        },
+        "ew": {
+          "name": "Ewald · Jäger detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ewald",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "don": {
+          "name": "Donop · Southern group",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              9,
+              10,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              9,
+              10,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Carl von Donop",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                9,
+                10,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Linsing Grenadier Battalion",
+              "role": "Hessian grenadiers",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                15
+              ]
+            },
+            {
+              "name": "Donop’s staff",
+              "role": "Brigade major among the wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Third Hessian battalion",
+              "role": "In Montresor’s embarkation account, assignment uncertain",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "27th Foot and a light battalion",
+              "role": "October 23 covering force, separate from the assault",
+              "rating": "documented",
+              "sources": [
+                6,
+                10
+              ]
+            }
+          ],
+          "note": "The brigade major was left wounded. The third battalion in the embarkation account is not assigned to either end of the fort here."
+        },
+        "min": {
+          "name": "Minnigerode · Northern group",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              10,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich Ludwig von Minnigerode",
+              "rating": "limited",
+              "sources": [
+                3,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Minnigerode Grenadier Battalion",
+              "role": "Hessian infantry",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                15
+              ]
+            },
+            {
+              "name": "Mirbach Regiment",
+              "role": "Hessian infantry, field commander uncertain",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                10,
+                15
+              ]
+            }
+          ],
+          "note": "The Red Bank narrative supplies the subdivision and direction of advance. The journal establishes Mirbach’s regiment on the expedition."
+        },
+        "aug": {
+          "name": "Augusta · Captain Francis Reynolds",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              7,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis Reynolds",
+              "rating": "documented",
+              "sources": [
+                4,
+                12,
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        "mer": {
+          "name": "Merlin · Commander Samuel Reeve",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Reeve",
+              "rating": "documented",
+              "sources": [
+                4,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "frig": {
+          "name": "River squadron · Other Royal Navy ships",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9
+            ]
+          },
+          "children": [
+            {
+              "name": "HMS Roebuck · Andrew Snape Hamond",
+              "role": "Supporting ships",
+              "rating": "documented",
+              "sources": [
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "HMS Pearl · Wilkinson",
+              "role": "Supporting ships",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            },
+            {
+              "name": "HMS Liverpool · Henry Bellew",
+              "role": "Supporting ships",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "HMS Isis",
+              "role": "Came to the assistance of Augusta",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "note": "The named captains follow the siege narrative. The station list is not a muster for October 22."
+        }
+      }
+    }
   },
   "scenes": [
     {

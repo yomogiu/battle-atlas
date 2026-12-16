@@ -9,10 +9,13 @@ export function showGuide(battle, notes = false) {
   const modal = $('#manual');
   const sources = battle.sources
     .map(
-      ([title, link, scope]) =>
+      ([title, link, scope], i) =>
         '<a href="' +
         attr(link) +
         '" target="_blank" rel="noopener noreferrer">' +
+        '[' +
+        (i + 1) +
+        '] ' +
         attr(title) +
         icon('link', 16) +
         '</a><small>' +
@@ -33,6 +36,9 @@ export function showGuide(battle, notes = false) {
     '<h3>Reading the roster</h3>',
     '<p>The ≈ sign marks estimates. Side totals include their listed formations. Separate detachments fall outside the comparison. The reference time stays fixed as you play. A vessel total may count only ships of the line, even when the roster includes smaller escorts.</p>',
     '<p>Export the order of battle as JSON to keep the roster with its sources. Choose a formation or squadron to find its companies, captains and ships. Select a mapped entry to focus on it. A list headed Roster records people or groups whose individual positions remain uncertain. Some names come from service records that cover several days.</p>',
+    battle.pack?.orderOfBattle.verification
+      ? '<p>Open <b>Order of battle evidence</b> for the comparison of sources. Select a group and expand <b>Formation evidence</b> to check individual claims. Numbers in brackets refer to the sources below.</p>'
+      : '',
     '<h3 id="notes">' +
       attr(battle.name) +
       (battle.pack?.theater ? ' · ' + attr(battle.pack.theater) : '') +

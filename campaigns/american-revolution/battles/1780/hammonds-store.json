@@ -11,7 +11,7 @@
     "Daniel Morgan’s army was near the Pacolet when reports came in of Loyalists plundering settlements. He sent Lieutenant Colonel William Washington with Continental dragoons and mounted militia. The Loyalists were falling back toward Ninety Six.",
     "The pursuit ended in two separate encounters. Many of the men near Hammond’s Store were killed or wounded as they fled. On the following day a smaller party went on to a fort at the Williams plantation."
   ],
-  "review": "Verify whether Thomas Waters was present, the militia list and strength, the 28 December date on the Park Service map against 30 December in the Trust and Wikipedia, and the breakdown of losses. Compare Young’s memory of resistance with the article’s account. At the second post compare the names of the Cunninghams, James Simons or Simon, the reported fighting and the later losses.",
+  "review": "Morgan’s report gives the 29th for departure and the next day for the action. The park map marks December 28. The display combines 75 cavalry with 200 mounted militia. The Loyalist estimate is from Fair Forest. Waters’s presence, the district rosters, the precise losses and fighting at Fort Williams remain uncertain.",
   "accuracy": "Distances between the Pacolet, the Bush River hills and the fort are shortened. Young’s description informs the hills. Positions of the fort and Long Canes contingent only indicate the wider movement. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,31 @@
       "American Battlefield Trust · Hammond’s Store",
       "https://www.battlefields.org/learn/revolutionary-war/battles/hammonds-store",
       "Date, Waters uncertainty, 75 from the 3rd, a few from the 1st, 200 mounted men, Young’s account, losses and the smaller party at Williams’ Fort."
+    ],
+    [
+      "George F. Nafziger · 781AAL · Battle of Cowpens, 17 January 1781",
+      "https://web.archive.org/web/20161223080559id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781AAL.pdf",
+      "Cowpens, January 17. Lists Washington’s cavalry, McCall’s militia and Pickens’s contingent for a later battle. Separate the later strengths from this mission."
+    ],
+    [
+      "James Graham · The Life of General Daniel Morgan",
+      "https://archive.org/details/gendanielmorgan00grahrich",
+      "Pages 265–268 and Morgan to Greene, January 4. The December report’s printed year is inconsistent with the sequence. It gives the 27th, 29th and following day, 200 militia horse, de Glaubec and the losses. The January letter gives the fort party."
+    ],
+    [
+      "William Johnson · Sketches of the Life and Correspondence of Nathanael Greene, vol. I",
+      "https://archive.org/details/nathanaelgreene01johnrich",
+      "Formation of Morgan’s command after Charleston and pp. 362–364, Pickens, the 75 cavalry, McCall, the report of 250 Loyalists and the two detachments."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1780–1783",
+      "https://archive.org/details/historyofsouthca00mccr_0",
+      "Pages 23–25, composition of the mounted force and notes on Hayes and Simons. Uses Johnson. The fort is called Williamson’s plantation."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "James Simons, cornet of South Carolina dragoons. Confirms the spelling and rank, not the party size."
     ]
   ],
   "view": [
@@ -240,7 +265,7 @@
     "ninety-six"
   ],
   "orderOfBattle": {
-    "strengthAt": "Estimates at the store, excluding the fort garrison and Pickens’s returning party",
+    "strengthAt": "Morgan’s report for the field, plus Johnson’s cavalry estimate, excluding later parties",
     "sides": [
       {
         "name": "Morgan’s detachment",
@@ -248,7 +273,7 @@
         "commanders": [
           "William Washington"
         ],
-        "people": 280,
+        "people": 275,
         "estimate": true,
         "units": [
           {
@@ -259,7 +284,7 @@
             "commanders": [
               "William Washington"
             ],
-            "note": "William Washington commanded the whole detachment. The Trust identifies seventy-five dragoons from the 3rd and a few from the 1st. The two regiments were represented by detachments.",
+            "note": "William Washington commanded the expedition. Johnson gives 75 cavalry drawn from the remains of the 1st and 3rd. The Trust gives 75 from the 3rd and adds a few from the 1st. Morgan does not divide the cavalry by regiment.",
             "at": [
               38,
               -30
@@ -269,7 +294,7 @@
             "children": [
               {
                 "name": "3rd Continental Light Dragoons",
-                "role": "About 75",
+                "role": "Main contingent, exact number uncertain",
                 "offset": [
                   -2.1,
                   0
@@ -285,14 +310,20 @@
               }
             ],
             "location": "Grindal Shoals",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Baron de Glaubec",
+                "role": "Volunteer, reported the result to Morgan"
+              }
+            ]
           },
           {
             "id": "mil",
-            "name": "Mounted militia · South Carolina",
+            "name": "Mounted militia · McCall’s party",
             "short": "Mounted militia",
             "kind": "State and militia troops",
-            "note": "The Trust puts about two hundred mounted South Carolinians with Washington and quotes Thomas Young of the Fairforest Regiment. The longer district list from the battle article is provisional and may use overlapping names.",
+            "note": "Morgan gives two hundred militia horse. Johnson and McCrady name McCall. McCrady includes Georgians under John Cunningham. Young recalled serving with the Fairforest men. The district lists may overlap.",
             "people": 200,
             "estimate": true,
             "at": [
@@ -326,9 +357,16 @@
               {
                 "name": "Wilkes County refugee militia",
                 "role": "Georgia, battle article, verify presence"
+              },
+              {
+                "name": "John Cunningham",
+                "role": "Georgians in McCrady’s account"
               }
             ],
-            "icon": "rider"
+            "icon": "rider",
+            "commanders": [
+              "James McCall"
+            ]
           },
           {
             "id": "hay",
@@ -338,7 +376,7 @@
             "commanders": [
               "Joseph Hayes"
             ],
-            "note": "Joseph Hayes commanded the Little River contingent sent on to Williams’ Fort. Its strength is unknown. These men come out of the larger mounted command.",
+            "note": "Morgan’s January 4 report gives Colonel Hays about forty militia horse at Fort Williams. McCrady and the Trust identify him as Joseph Hayes. These men came from the earlier mounted command.",
             "rows": 2,
             "columns": 2,
             "separate": true
@@ -348,17 +386,20 @@
             "name": "Simons · Continental party",
             "short": "Simons",
             "kind": "Cornet",
-            "note": "The Trust names Cornet James Simons. The battle article gives Simon with ten dragoons. His detachment belongs to Washington’s cavalry.",
+            "note": "Morgan calls the officer Mr Simmonds and gives him ten dragoons. McCrady and the Trust give Cornet James Simons. Heitman confirms his rank and spelling.",
             "rows": 2,
             "columns": 2,
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "James Simons"
+            ]
           },
           {
             "id": "pic",
             "name": "Pickens · Long Canes men",
             "short": "Pickens",
             "kind": "Colonel",
-            "note": "The National Park Service history places roughly seventy with Andrew Pickens joining the cavalry on the ride back to Morgan. Their presence in the actual engagement is unproven.",
+            "note": "The park history gives about seventy who turned out. Morgan reports sixty with Pickens at camp and others temporarily away. These men are outside the comparison at the store.",
             "people": 70,
             "estimate": true,
             "rows": 2,
@@ -371,7 +412,7 @@
         "name": "Loyalist forces",
         "label": "Loyalist forces",
         "commandNote": "The attribution to Thomas Waters is disputed.",
-        "people": 260,
+        "people": 250,
         "estimate": true,
         "units": [
           {
@@ -379,7 +420,7 @@
             "name": "Loyalists · Retreating party",
             "short": "Loyalists",
             "kind": "Militia, mainly from Georgia",
-            "note": "The Trust questions whether Lieutenant Colonel Thomas Waters was personally present. The initial report of about 250 at Fair Forest and the later estimate of 260 at the store refer to the same force.",
+            "note": "Morgan reports about 250 Georgia Loyalists at Fair Forest and later refers to Waters’s defeat. The Trust questions his presence at the store. There is no separate confirmed return of 260 there.",
             "at": [
               -4,
               -1
@@ -411,7 +452,7 @@
             "name": "Cunningham · Williams’ Fort",
             "short": "Cunningham",
             "kind": "Separate Loyalist post",
-            "note": "The Trust places Robert and Patrick Cunningham here. Lossing names Bill Cunningham in a subsequent action. The marker represents the original post and the people who reached it after the first encounter.",
+            "note": "Morgan says General Cunningham had just left Fort Williams with the last of his garrison. McCrady names Robert. The Trust adds Patrick. The roles of other Cunninghams and any losses here are less certain.",
             "at": [
               -51,
               30
@@ -433,11 +474,514 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Morgan sent Washington with 200 militia horse on December 29 and reports the action the following day. Johnson gives 75 cavalry in all. The Trust gives 75 from the 3rd plus a few from the 1st. Morgan’s earlier intelligence gave about 250 Loyalists. His January 4 letter gives about forty militia horse and ten dragoons for the later visit to Fort Williams. It calls the action Waters’s defeat without stating that he saw Waters. Nafziger’s 80 dragoons at Cowpens are a later count.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Morgan’s detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 275,
+            "rating": "documented",
+            "sources": [
+              6,
+              7,
+              8
+            ]
+          },
+          "note": "The display adds Johnson’s cavalry number to Morgan’s militia. The 280 in the battle article may include additional dragoons."
+        },
+        {
+          "name": "Loyalist forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "note": "The count at Fair Forest is the closest reported estimate from Morgan. Lossing gives 200 at the store."
+        }
+      ],
+      "units": {
+        "was": {
+          "name": "Washington · Continental dragoons",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Washington",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd Continental Light Dragoons",
+              "role": "Main contingent, exact number uncertain",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            },
+            {
+              "name": "1st Continental Light Dragoons",
+              "role": "Small party",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Baron de Glaubec",
+              "role": "Volunteer, reported the result to Morgan",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Mounted militia · McCall’s party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James McCall",
+              "rating": "documented",
+              "sources": [
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 200,
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Fairforest Regiment",
+              "role": "Thomas Brandon, named by the Trust",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Thomas Young",
+              "role": "Participant who recalled the hills",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Little River Regiment",
+              "role": "Joseph Hayes",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            },
+            {
+              "name": "2nd Spartan Regiment",
+              "role": "Battle article, possible overlap",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Lower Ninety-Six Regiment",
+              "role": "Battle article, verify contingent",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Wilkes County refugee militia",
+              "role": "Georgia, battle article, verify presence",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "John Cunningham",
+              "role": "Georgians in McCrady’s account",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "McCrady identifies Georgians under Cunningham. The Georgia county identification is less secure."
+        },
+        "hay": {
+          "name": "Hayes · Little River men",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Hayes",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "sim": {
+          "name": "Simons · Continental party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Simons",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "pic": {
+          "name": "Pickens · Long Canes men",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "people": {
+            "value": 70,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "Pickens’s men joined in the return and assembly. Their presence at the store is unconfirmed."
+        },
+        "wat": {
+          "name": "Loyalists · Retreating party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Thomas Waters",
+              "role": "Lieutenant colonel, presence disputed",
+              "rating": "disputed",
+              "sources": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Wilkes County militia",
+              "role": "Reported in battle article",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Spartan District militia",
+              "role": "Reported in battle article",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Ninety-Six militia",
+              "role": "Reported in battle article",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "Waters is named by Morgan in a later report. The Trust explicitly questions the identification on the field."
+        },
+        "cun": {
+          "name": "Cunningham · Williams’ Fort",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Robert Cunningham",
+              "role": "Brigadier general in the Trust account",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Patrick Cunningham",
+              "role": "Major in the Trust account",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The name Robert has support in the histories. The January 4 letter gives the surname and rank alone."
+        }
+      }
+    }
   },
   "scenes": [
     {
-      "time": "25 Dec",
+      "time": "27 Dec",
       "title": "An order from Morgan",
       "focus": "Grindal Shoals",
       "caption": "Morgan hears of a force at Fair Forest accused of plundering Patriot settlements. He sends William Washington from the Pacolet. Reports put about 250 Loyalists in the field.",
@@ -530,7 +1074,7 @@
       "time": "30 Dec",
       "title": "A rout and a disputed toll",
       "focus": "Hammond’s Store",
-      "caption": "The dragoons cross the hollow and the Loyalists scatter. The pursuit turns into a killing of fleeing men. The Trust gives over a hundred Loyalists killed or wounded and forty prisoners. Some survivors reach Williams’ Fort.",
+      "caption": "The Loyalists scatter. Morgan reports 150 killed or wounded and about forty prisoners, citing news from a volunteer. Thomas Young’s recollection differs over how much resistance the Loyalists offered.",
       "why": "The battle article separates a hundred killed and fifty wounded. These are competing descriptions of the same losses. Some accounts call the episode a massacre. A precise total and the conduct of individual parties still need investigation.",
       "watch": {
         "was": "Reaches the store",
@@ -601,7 +1145,7 @@
       "title": "A second, smaller expedition",
       "focus": "Williams’ Fort",
       "caption": "Colonel Joseph Hayes takes the Little River men and Cornet James Simons leads a few dragoons to the Williams plantation. The Loyalist officers and men leave their post.",
-      "why": "The Trust reports an abandonment. The battle article adds fighting and further casualties. The Park Service confirms a second post was abandoned without settling those details.",
+      "why": "Morgan reports that about forty militia horse and ten dragoons arrived as Cunningham’s men were leaving. He mentions the demolition of the post. Johnson and McCrady also report losses.",
       "watch": {
         "hay": "Little River men",
         "sim": "Detached dragoons",

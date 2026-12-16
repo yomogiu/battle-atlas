@@ -11,7 +11,7 @@
     "Three days before the landing, Washington and his officers decided to give up New York City. Moving thousands of men, patients and supplies up Manhattan took time. When the main army reached the heights of Harlem, Israel Putnam still had about four thousand men near the southern end of the island.",
     "British boats could cross the East River from Long Island and land between the two American forces. Follow the British troops coming ashore at Kip’s Bay, then look west for Putnam’s column on the road to Bloomingdale."
   ],
-  "review": "Compare the strength of the Connecticut work in Marshall and the landing article. Marshall and Wikipedia give five ships covering the landing, Lossing ten. Four names are documented on the East River approach. Check the fifth, the exact brigade assignments on 15 September, and the scale of losses. Treat stories about Mary Murray delaying Howe with caution.",
+  "review": "The journal of Carysfort and Howe’s report identify five covering ships including Rose. Lossing gives ten. Washington names Parsons and Fellows as supports. The September return is too broad to determine Douglas’s strength at the works. Treat the Murray story as a later tradition.",
   "accuracy": "North is up. The long march to Harlem is compressed, and the flatboats represent the trips made by the troops shown crossing. Putnam’s marker follows him until he rejoins his column. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,36 @@
       "Wikipedia · Mary Lindley Murray",
       "https://en.wikipedia.org/wiki/Mary_Lindley_Murray",
       "Distinguishes the account of a pause near the estate from the tradition that Mrs. Murray intentionally delayed the British."
+    ],
+    [
+      "George F. Nafziger · 776NIAA · Royal Navy squadron at New York, September 1776",
+      "https://web.archive.org/web/20170125180728id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776NIAA.pdf",
+      "Page 1, New York squadron after Schomberg. Includes Asia, Roebuck, Phoenix, Orpheus, Carysfort and Rose. The list alone does not locate them in either river."
+    ],
+    [
+      "George F. Nafziger · 776IAA · American Army of the United Colonies, September 1776",
+      "https://web.archive.org/web/20161224020930id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776IAA.pdf",
+      "Pages 1–2, Harlem Heights. Compare Parsons, Fellows and Glover and the 5th Connecticut State Regiment in Wadsworth’s brigade with the September 15 positions."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 6",
+      "https://archive.org/details/navaldocumentsof06unit",
+      "September 15, Mackenzie’s diary and the Carysfort journal, pp. 848–849. The journal identifies the other four ships. The editors correct Mackenzie’s Renown to Roebuck."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 2",
+      "https://archive.org/details/s5americanarchiv02forcuoft",
+      "William Howe to Germain, York Island, September 21, cols. 378–379. The footnote names the five ships. Clinton’s division and the occupation appear in the text."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 6",
+      "https://archive.org/details/writingsofgeorge006wash",
+      "Washington to the president of Congress, September 16, pp. 57–59. He names the supporting brigades and reports the movement in each river."
+    ],
+    [
+      "Henry P. Johnston · The Campaign of 1776 around New York and Brooklyn",
+      "https://www.gutenberg.org/ebooks/21990",
+      "Kip’s Bay and the retreat from the city, especially notes 180–183 and 187–188. Compare Douglas’s brigade, Knox and Burr, Selden and the occupation by Robertson."
     ]
   ],
   "view": [
@@ -308,13 +338,13 @@
           },
           {
             "id": "dou",
-            "name": "Douglas · Connecticut 5th Battalion",
+            "name": "Douglas · Connecticut troops",
             "short": "Douglas",
             "kind": "Connecticut state troops",
             "commanders": [
               "William Douglas"
             ],
-            "note": "Colonel William Douglas’s men guarded Kip’s Bay. The landing account calls them militia. Douglas held a commission in the state troops. His command of the 6th Connecticut belongs to 1777.",
+            "note": "Johnston places William Douglas with his own battalion and militia regiments under Cooke, Pettibone and Talcott. The figure of 500 refers to the men at the works in the landing account. It is not a brigade return.",
             "people": 500,
             "estimate": true,
             "at": [
@@ -323,7 +353,21 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Kip’s Bay"
+            "location": "Kip’s Bay",
+            "roster": [
+              {
+                "name": "Cooke",
+                "role": "Connecticut militia, in Douglas’s brigade according to Johnston"
+              },
+              {
+                "name": "Pettibone",
+                "role": "Connecticut militia, in Douglas’s brigade according to Johnston"
+              },
+              {
+                "name": "Talcott",
+                "role": "Connecticut militia, in Douglas’s brigade according to Johnston"
+              }
+            ]
           },
           {
             "id": "par",
@@ -371,7 +415,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Bloomingdale road"
+            "location": "Southeast of Bloomingdale road",
+            "commanders": [
+              "John Glover"
+            ]
           },
           {
             "id": "put",
@@ -453,7 +500,7 @@
             "name": "East River · Covering ships",
             "short": "East River",
             "kind": "Royal Navy",
-            "note": "Five ships supported the crossing in the accounts of Marshall and the landing. Four are named in the earlier movement to Bushwick Creek. Their order off Kip’s Bay is uncertain.",
+            "note": "The journal of Carysfort names four other ships off the bay on September 15. Howe’s report names the same five. Mackenzie wrote Renown, corrected by the Navy editors to Roebuck.",
             "at": [
               18,
               19
@@ -463,19 +510,23 @@
             "roster": [
               {
                 "name": "Roebuck",
-                "role": "East River on 13 September"
+                "role": "Off Kip’s Bay, September 15"
               },
               {
                 "name": "Phoenix",
-                "role": "East River on 13 September"
+                "role": "Off Kip’s Bay, September 15"
               },
               {
                 "name": "Orpheus",
-                "role": "East River on 13 September"
+                "role": "Off Kip’s Bay, September 15"
               },
               {
                 "name": "Carysfort",
-                "role": "East River on 13 September"
+                "role": "Off Kip’s Bay, September 15"
+              },
+              {
+                "name": "Rose",
+                "role": "Off Kip’s Bay, September 15"
               }
             ]
           },
@@ -484,7 +535,7 @@
             "name": "Flatboats · Newtown Creek",
             "short": "Flatboats",
             "kind": "Landing craft",
-            "note": "More than eighty flatboats are reported in the first crossing from Long Island. The marker stands for the first group. Other crossings continued through the afternoon.",
+            "note": "The landing account and the diary of Frederick Mackenzie give different counts for the flatboats. Both distinguish the first crossing from subsequent arrivals.",
             "at": [
               39,
               1
@@ -572,7 +623,633 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "The squadron list includes all five covering ships. The Carysfort journal and Howe’s account establish their stations on September 15 and identify Rose as the fifth. Lossing counts ten. Washington identifies Parsons and Fellows. The September return groups the 5th Connecticut under Wadsworth. Johnston places Douglas with additional militia at the bay. The estimate of 500 cannot stand for the entire brigade.",
+      "sources": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "American forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Hessian forces",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Richard Howe",
+              "rating": "documented",
+              "sources": [
+                3,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "was": {
+          "name": "Washington · Harlem Heights",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "James Wadsworth",
+              "role": "Connecticut brigade including Douglas in the August list",
+              "rating": "documented",
+              "sources": [
+                5,
+                8
+              ]
+            },
+            {
+              "name": "Samuel Selden",
+              "role": "Connecticut colonel taken in the retreat",
+              "rating": "documented",
+              "sources": [
+                5,
+                12
+              ]
+            },
+            {
+              "name": "Jonathan Latimer",
+              "role": "Succeeded Selden",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "dou": {
+          "name": "Douglas · Connecticut troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Douglas",
+              "rating": "documented",
+              "sources": [
+                4,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Cooke",
+              "role": "Connecticut militia, in Douglas’s brigade according to Johnston",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Pettibone",
+              "role": "Connecticut militia, in Douglas’s brigade according to Johnston",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Talcott",
+              "role": "Connecticut militia, in Douglas’s brigade according to Johnston",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ]
+        },
+        "par": {
+          "name": "Parsons · Continental brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Holden Parsons",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                11
+              ]
+            }
+          ]
+        },
+        "fel": {
+          "name": "Fellows · Massachusetts brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Fellows",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                11
+              ]
+            }
+          ]
+        },
+        "glo": {
+          "name": "Glover · Advance party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Glover",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ],
+          "note": "Lossing identifies the advance of Glover’s brigade. The return cannot establish its route or Glover’s personal presence at the encounter."
+        },
+        "put": {
+          "name": "Putnam · Lower Manhattan",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Israel Putnam",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                12
+              ]
+            }
+          ],
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Aaron Burr",
+              "role": "Aide to Putnam, assisted the march",
+              "rating": "documented",
+              "sources": [
+                2,
+                12
+              ]
+            },
+            {
+              "name": "Henry Knox",
+              "role": "Artillery commander, made a separate return to camp",
+              "rating": "documented",
+              "sources": [
+                2,
+                12
+              ]
+            }
+          ]
+        },
+        "ham": {
+          "name": "Hamilton · Rear of the column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Hamilton",
+              "rating": "documented",
+              "sources": [
+                3,
+                12
+              ]
+            }
+          ],
+          "note": "Johnston places Hamilton in the retreat. The detail about the rear comes from the landing narrative."
+        },
+        "wes": {
+          "name": "Hudson ships · Demonstration",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7,
+              10,
+              11
+            ]
+          },
+          "roster": [
+            {
+              "name": "Asia",
+              "role": "Hudson group according to Lossing",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        "eas": {
+          "name": "East River · Covering ships",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Roebuck",
+              "role": "Off Kip’s Bay, September 15",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Phoenix",
+              "role": "Off Kip’s Bay, September 15",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Orpheus",
+              "role": "Off Kip’s Bay, September 15",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Carysfort",
+              "role": "Off Kip’s Bay, September 15",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Rose",
+              "role": "Off Kip’s Bay, September 15",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "note": "Five ships can be identified at the station. Lossing’s higher total may include ships elsewhere."
+        },
+        "boa": {
+          "name": "Flatboats · Newtown Creek",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "note": "Mackenzie estimates about thirty flatboats with troops where the landing article counts more than eighty. Their counting points may differ."
+        },
+        "cli": {
+          "name": "Clinton · First division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Clinton",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "adv": {
+          "name": "Advance · Light troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Light infantry",
+              "role": "British detachments",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Grenadiers",
+              "role": "British detachments",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            },
+            {
+              "name": "Jäger",
+              "role": "Hesse-Cassel",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "how": {
+          "name": "Howe · Headquarters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "rob": {
+          "name": "Robertson · Southern column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Robertson",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

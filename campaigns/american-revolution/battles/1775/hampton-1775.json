@@ -11,7 +11,7 @@
     "In September a tender belonging to HMS Otter had gone ashore in a storm. After local people stripped the vessel, Captain Matthew Squire threatened the town of Hampton. In October he appeared with a small flotilla. Otter herself remained off Norfolk.",
     "This was part of Governor Dunmore’s campaign in Virginia. It brought together local militia, a company of newly raised Virginia regulars, and minutemen from other counties. Several of their officers would serve together again at Great Bridge in December."
   ],
-  "review": "Use 26–27 October and five tenders following the letters and newspaper account quoted by the Journal. Lossing gives 24–25 and six. Dunmore and local observers differ on the first shot. The capture reports count Otter’s men, wounded people and others aboard differently. Verify Wright’s fate and the assignments of Nicholas’s company officers.",
+  "review": "The letter from Hampton dated November 1 names Lyne, Smith and Nicholas and counts five tenders on October 27. Other accounts differ on their number and the opening shots. One report names Hawk and has Wright reaching shore. The November 1 letter doubts that he reached the other tenders. Commissions alone do not confirm attendance.",
   "accuracy": "The markers show the five tenders named by type in the newspaper, with representative spacing. Wright’s marker stays at the capture site. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,11 @@
       "Journal of the American Revolution · Eleven Patriot Company Commanders at Great Bridge",
       "https://allthingsliberty.com/2022/11/eleven-patriot-company-commanders-at-great-bridge-december-9-1775/",
       "Nicholas’s October commission and district, the names of his company officers and Buford’s recruitment. These details do not establish the presence of each officer at Hampton."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 2",
+      "https://archive.org/details/navaldocumentsof02unit",
+      "Contemporary accounts of Hampton on pp. 630–631 and 842–843. The November 1 letter enumerates the five vessels. Compare p. 992 on the captured pilot boat Hawk and its commander."
     ]
   ],
   "view": [
@@ -186,8 +191,8 @@
         "name": "Virginia",
         "label": "Virginia",
         "commanders": [
-          "Nicholas",
-          "Lyne",
+          "George Nicholas",
+          "George Lyne",
           "William Woodford"
         ],
         "commandNote": "Nicholas and Lyne, then William Woodford",
@@ -198,7 +203,7 @@
             "short": "Nicholas",
             "kind": "Virginia regular company",
             "commanders": [
-              "Nicholas"
+              "George Nicholas"
             ],
             "note": "Captain George Nicholas of Williamsburg had raised his company in the Elizabeth City district. About twenty-five joined him in one account of the opening exchange. That is a partial count.",
             "at": [
@@ -229,7 +234,7 @@
             "short": "Lyne",
             "kind": "Local minute company",
             "commanders": [
-              "Lyne"
+              "George Lyne"
             ],
             "note": "Captain Lyne led a company present on the first day. Local accounts disagree with Dunmore on the order of the opening shots. On the second day Lyne went to the crossroads.",
             "at": [
@@ -238,7 +243,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Main street"
+            "location": "Southeast of Main street",
+            "roster": [
+              {
+                "name": "Lieutenant Smith",
+                "role": "With 30 men sent across to Lyne on October 26"
+              }
+            ]
           },
           {
             "id": "tow",
@@ -336,16 +347,19 @@
           },
           {
             "id": "wri",
-            "name": "Wright · Pilot boat",
+            "name": "Hawk · Wright’s pilot boat",
             "short": "Wright",
             "kind": "Tender",
-            "note": "Lieutenant Wright is named in reports of the vessel taken. Witnesses disagree over the number of people found aboard and what became of him after he left it.",
+            "note": "The account printed on p. 992 of the naval collection names the captured pilot boat Hawk and identifies Wright as commander. The November 1 letter and this report differ about his fate.",
             "at": [
               -8,
               29
             ],
             "icon": "ship",
-            "location": "Southwest of Hampton River mouth"
+            "location": "Southwest of Hampton River mouth",
+            "commanders": [
+              "Lieutenant Wright"
+            ]
           },
           {
             "id": "plt",
@@ -362,7 +376,385 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "The Hampton correspondent identifies Nicholas and Lyne, then Woodford and Buford, spelled Bluford. The letter counts a schooner, two sloops and two pilot boats, while Lossing gives six vessels. A separate report names Hawk under Wright. The commissioned officers of Nicholas’s company cannot all be placed in the action individually.",
+      "sources": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Virginia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Nicholas",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "George Lyne",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "William Woodford",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Otter’s tenders",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Matthew Squire",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "nic": {
+          "name": "Nicholas · 2nd Virginia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Nicholas",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lt. Beverley Dickenson",
+              "role": "Commissioned 3 October, presence to verify",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Lt. Thomas Russell",
+              "role": "Commissioned 3 October, presence to verify",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Ens. Merrit Moore",
+              "role": "Commissioned 3 October, presence to verify",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "The October 3 commissions establish the officers’ association with the company."
+        },
+        "lyn": {
+          "name": "Lyne · Minutemen",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Lyne",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Smith",
+              "role": "With 30 men sent across to Lyne on October 26",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "tow": {
+          "name": "Town company · Hampton",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          }
+        },
+        "woo": {
+          "name": "Woodford · Virginia command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Woodford",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "buf": {
+          "name": "Buford · Culpeper Minutemen",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Abraham Buford",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "sq": {
+          "name": "Squire · Large schooner",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Matthew Squire",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "slo": {
+          "name": "Two sloops · Tenders",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "First sloop",
+              "role": "Name unverified",
+              "rating": "limited",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Second sloop",
+              "role": "Name unverified",
+              "rating": "limited",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "The count of two comes from the November 1 letter. Individual names remain unknown."
+        },
+        "wri": {
+          "name": "Hawk · Wright’s pilot boat",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Wright",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "plt": {
+          "name": "Second pilot boat · Tender",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "note": "The letter counts a second pilot boat without giving its name."
+        }
+      }
+    }
   },
   "scenes": [
     {

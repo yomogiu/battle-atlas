@@ -28,6 +28,31 @@
       "Journal of the American Revolution · Jim Piecuch on Pyle’s Massacre",
       "https://allthingsliberty.com/2013/06/light-horse-harry-lee-and-pyles-massacre/",
       "Compares reports, memoirs and pension accounts, including those of Graham, Philip Higdon and Samuel Findley. Basis for the date and disputed sequence."
+    ],
+    [
+      "George F. Nafziger · 781BAU · British forces under Cornwallis, 1 February 1781",
+      "https://web.archive.org/web/20161222175609id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781BAU.pdf",
+      "The Legion and Hessian Jägers on February 1. The return does not describe the later detachment."
+    ],
+    [
+      "George F. Nafziger · 781CAV · British forces under Cornwallis, 1 March 1781",
+      "https://web.archive.org/web/20161224021912id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781CAV.pdf",
+      "March 1 return, after the encounter. British Legion 174, Jägers 97. Neither entry gives the number reaching the lane."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, I",
+      "https://archive.org/details/memoirsofwarin01leeh",
+      "Pages 306–314. Lee’s later account of the two messengers, the ride down Pyle’s column and the encounter."
+    ],
+    [
+      "William A. Graham, ed. · General Joseph Graham and His Papers on North Carolina Revolutionary History",
+      "https://archive.org/details/generaljosephgra00grah",
+      "Section 4, Pyle’s Massacre. Graham’s corrections to Lee and his account of the following parties, including the late arrival of Catawba allies."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Chapter IV, February 23 detachment, requests for a junction and the account of Pyle’s losses. Tarleton was elsewhere."
     ]
   ],
   "view": [
@@ -214,7 +239,7 @@
             "commanders": [
               "Joseph Graham"
             ],
-            "note": "Captain Joseph Graham rode behind the Legion horse. His later account is an important source for both the confusion and violence. William Moore had reported British movements earlier that day.",
+            "note": "Graham followed the Legion horse. The two people listed here helped the column find its way. They are recorded as informants and guides, without implying service in Graham’s company.",
             "at": [
               -50,
               -13
@@ -282,7 +307,7 @@
             "name": "Catawba · Allied party",
             "short": "Catawba",
             "kind": "Catawba allies",
-            "note": "Piecuch lists Catawba men among Pickens’s force. Graham reported that a party arrived near the end and killed wounded men. That attribution rests on testimony from a participant.",
+            "note": "Piecuch includes Catawba allies with Pickens. Graham says that a party under Captain Oldham arrived near the end. His allegation about the treatment of wounded men is a single participant’s account.",
             "rows": 3,
             "columns": 4
           }
@@ -325,7 +350,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Holt’s lane"
+            "location": "East of Holt’s lane",
+            "roster": [
+              {
+                "name": "Philip Higdon",
+                "role": "Prisoner held by Pyle’s party"
+              }
+            ]
           },
           {
             "id": "mes",
@@ -347,7 +378,7 @@
             "name": "Tarleton · Separate column",
             "short": "Tarleton",
             "kind": "British and allied detachment",
-            "note": "Tarleton was close by but never joined Pyle on the lane. Piecuch lists 200 cavalry, 150 British foot and 100 Hessian light troops with the separate expedition.",
+            "note": "Tarleton describes a detachment of 200 cavalry, 150 men from Webster’s brigade and 100 Jägers. He failed to join Pyle and was absent from the encounter.",
             "at": [
               -42,
               32
@@ -381,11 +412,464 @@
               }
             ],
             "location": "Southeast of O’Neal’s Plantation",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Banastre Tarleton"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      "summary": "Piecuch compares the early reports with Lee’s memoir, Graham, Higdon and Findley. Their accounts agree on a meeting between Lee’s men and Pyle’s recruits but differ over the opening and numbers. Tarleton describes a separate detachment of 200 cavalry, 150 from Webster’s brigade and 100 Jägers. Nafziger’s returns bracket it. None of those British troops should be counted among Pyle’s men in the lane.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Continental and allied troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "John Pyle’s recruits and the absent British column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Pyle",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "lee": {
+          "name": "Lee · Legion horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Legion vanguard",
+              "role": "Mounted scouts",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Legion cavalry",
+              "role": "Henry Lee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "gra": {
+          "name": "Graham · Carolina horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Graham",
+              "rating": "documented",
+              "sources": [
+                3,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Moore",
+              "role": "North Carolina militia · Reported British movements",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Samuel Findley",
+              "role": "Civilian guide with Lee",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "pic": {
+          "name": "Pickens · Militia following",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "North Carolina militia",
+              "role": "Carolina and Georgia militia",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "South Carolina militia",
+              "role": "Carolina and Georgia militia",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Georgia militia",
+              "role": "Carolina and Georgia militia",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The state contingents describe Pickens’s larger following. The membership of each party in the lane is less certain."
+        },
+        "cat": {
+          "name": "Catawba · Allied party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "note": "The attribution in Piecuch draws on Graham. These are not two independent eyewitness accounts."
+        },
+        "pyl": {
+          "name": "Pyle · Mounted recruits",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Pyle",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Head of column · Recruits",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Philip Higdon",
+              "role": "Prisoner held by Pyle’s party",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "Higdon is included as a captive. No place in the marching order is established for him."
+        },
+        "mes": {
+          "name": "Messengers · Advance pair",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          }
+        },
+        "tar": {
+          "name": "Tarleton · Separate column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "British Legion horse",
+              "role": "British and allied detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "British infantry",
+              "role": "British and allied detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "German Jäger",
+              "role": "British and allied detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ],
+          "note": "The marker follows Tarleton nearby. Both sides describe a missed junction."
+        }
+      }
+    }
   },
   "scenes": [
     {

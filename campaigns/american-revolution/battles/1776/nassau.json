@@ -11,7 +11,7 @@
     "Ice kept the new Continental squadron in the Delaware for weeks. Eight vessels sailed in February. Two became separated. When the other six reached the Bahamas, Esek Hopkins had left the Chesapeake and the Carolina coast behind without carrying out the operations Congress had expected there.",
     "Hopkins wanted the stores at Nassau. Two local sloops taken near Abaco gave him pilots and transport. A warning from Abaco and the appearance of vessels in the morning light compromised the first attempt to enter the harbor."
   ],
-  "review": "Paullin and Wikipedia give 200 Marines and 50 sailors. The 2019 Journal article gives about 230 Marines and 50 sailors. Check Weaver’s and Jones’s roles on the approach, the passage dates, conflicting inventories and the timing of the removal by sea. The 2019 account’s January departure from the Chesapeake conflicts with Paullin’s February 17 departure from the Delaware.",
+  "review": "Hopkins reported leaving Cape Henlopen on February 17. He named Nicholas and Weaver as leaders of 250 ashore. Nicholas gives 270 and the Journal about 280. Jones’s larger figure is for the first embarkation. The January watch list favors Hallock for Wasp, while other records give Alexander. Hopkins’s account of one departing sloop differs from the later two-vessel account.",
   "accuracy": "New Providence forms the south shore of the chart. The anchorage, settlement and forts are close together here. The chart follows the movement between entrances. The outbound tracks end in local waters. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -48,6 +48,26 @@
       "Wikipedia · USS Fly",
       "https://en.wikipedia.org/wiki/USS_Fly_(1776)",
       "Hacker, collision with Hornet, the date the vessel rejoined and the subsequent return to New England."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 5",
+      "https://archive.org/details/americanarchives05forcuoft",
+      "Hopkins to Hancock, April 9, cols. 823–824. Compare Jones to Hewes, April 14, and the congressional election of captains for Hornet and Wasp."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 3",
+      "https://archive.org/details/navaldocumentsof03unit",
+      "Continental vessel list on p. 672 and the January 18 watch list of Wasp on p. 849. The latter names William Hallock as captain."
+    ],
+    [
+      "Edward Field · Esek Hopkins, Commander-in-Chief of the Continental Navy",
+      "https://archive.org/details/esekhopkinscomma00fieled",
+      "Chapters on the first cruise, especially the landing led by Nicholas and Weaver and the acquisition of Endeavor."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "New Providence expedition, pp. 94–101. Compare the passages quoted from Hopkins, John Paul Jones and Samuel Nicholas and the account of Hinman’s command."
     ]
   ],
   "view": [
@@ -267,7 +287,7 @@
             "commanders": [
               "William Hallock"
             ],
-            "note": "Captain William Hallock brought Wasp from Baltimore in company with Hornet. Wasp supported the second approach. Her ship history sends her separately back to the Delaware.",
+            "note": "A January 18 watch list names William Hallock as captain of Wasp. A congressional election record and Allen’s narrative give Alexander. Jones confirms the schooner’s presence in March without identifying her captain.",
             "at": [
               28,
               -27
@@ -312,9 +332,10 @@
             "short": "Nicholas",
             "kind": "Marines and sailors",
             "commanders": [
-              "Samuel Nicholas"
+              "Samuel Nicholas",
+              "Thomas Weaver"
             ],
-            "note": "Captain Samuel Nicholas commanded the Marines. Paullin assigns fifty seamen to Lieutenant Thomas Weaver of Cabot. A subordinate role for John Paul Jones aboard Alfred is secure, his direction of the landing is disputed.",
+            "note": "Hopkins reports 200 Marines under Samuel Nicholas and 50 sailors under Thomas Weaver of Cabot. Nicholas’s letter gives 270 landed. Jones gives at least 300 embarked in the sloops, an earlier stage. Jones was an officer aboard Alfred.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -354,8 +375,11 @@
             "name": "Endeavour · Local carrier",
             "short": "Endeavour",
             "kind": "Additional transport",
-            "note": "Hopkins used a local sloop to carry part of the cargo on the passage home. Paullin confirms the extra vessel. The name follows the raid article.",
-            "icon": "ship"
+            "note": "Hopkins describes a local sloop hired for the cargo. Allen calls it Endeavor and places Lieutenant Hinman of Cabot in command. The name is also spelled Endeavour.",
+            "icon": "ship",
+            "commanders": [
+              "Lieutenant Hinman"
+            ]
           }
         ]
       },
@@ -405,7 +429,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Fort Montagu"
+            "location": "Fort Montagu",
+            "commanders": [
+              "Lieutenant Burke"
+            ]
           },
           {
             "id": "esc",
@@ -440,7 +467,546 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Hopkins reports leaving Cape Henlopen on February 17 and landing 200 Marines under Nicholas and 50 sailors under Weaver. Nicholas gives 270 ashore and the Journal about 280. Jones reports at least 300 embarked in two sloops before the first approach failed. The January watch list and the congressional election differ on Wasp’s captain.",
+      "sources": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Continental Navy and Marines",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Esek Hopkins",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                8,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bahamas colonial government",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Montfort Browne",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "hop": {
+          "name": "Hopkins · Main squadron",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Esek Hopkins",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                8,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Alfred",
+              "role": "Dudley Saltonstall",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Columbus",
+              "role": "Abraham Whipple",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Andrew Doria",
+              "role": "Nicholas Biddle",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Cabot",
+              "role": "John Burroughs Hopkins",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Esek Hopkins",
+              "role": "Commodore · Alfred",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "John Paul Jones",
+              "role": "First lieutenant · Alfred",
+              "rating": "documented",
+              "sources": [
+                3,
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Hornet · William Stone",
+              "role": "Separated before the raid and absent from Nassau",
+              "rating": "documented",
+              "sources": [
+                8,
+                9,
+                11
+              ]
+            }
+          ],
+          "note": "The January ship list and the later account confirm the parent squadron. Hornet was separated before Nassau."
+        },
+        "pro": {
+          "name": "Providence · John Hazard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              8,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hazard",
+              "rating": "documented",
+              "sources": [
+                5,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "was": {
+          "name": "Wasp · William Hallock",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              8,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              8,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Hallock",
+              "rating": "disputed",
+              "sources": [
+                6,
+                8,
+                9,
+                11
+              ]
+            }
+          ],
+          "note": "Hallock heads the ship’s own watch list. Allen and the congressional election name Alexander. Neither report of the landing identifies the captain by name."
+        },
+        "boats": {
+          "name": "Local sloops · Landing transports",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "First sloop",
+              "role": "Gideon Lowe associated with the voyage",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Second sloop",
+              "role": "Name to check",
+              "rating": "illustrative",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "Jones confirms two sloops. Separate names have not been established."
+        },
+        "nic": {
+          "name": "Nicholas · Landing party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Nicholas",
+              "rating": "documented",
+              "sources": [
+                8,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Thomas Weaver",
+              "rating": "documented",
+              "sources": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 250,
+            "rating": "disputed",
+            "sources": [
+              3,
+              8,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "Continental Marines",
+              "role": "Samuel Nicholas",
+              "rating": "documented",
+              "sources": [
+                8,
+                11
+              ]
+            },
+            {
+              "name": "Sailors",
+              "role": "Thomas Weaver",
+              "rating": "documented",
+              "sources": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "note": "Nicholas’s independent letter is quoted in Allen. His tally differs from Hopkins’s breakdown."
+        },
+        "fly": {
+          "name": "Fly · Hoysted Hacker",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hoysted Hacker",
+              "rating": "documented",
+              "sources": [
+                7,
+                11
+              ]
+            }
+          ],
+          "note": "Hopkins confirms the reunion at Providence, without the specific March 11 date."
+        },
+        "end": {
+          "name": "Endeavour · Local carrier",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              8,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Hinman",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "gov": {
+          "name": "Browne · Fort Nassau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Montfort Browne",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Samuel Gambier",
+              "role": "Councillor · discussion of removal by sea",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "George Dorsett",
+              "role": "Local captain · warning from Abaco",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "mont": {
+          "name": "Burke · Fort Montagu",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Burke",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Jones names Fort Montagu. The account of Burke’s mission depends on the raid article."
+        },
+        "esc": {
+          "name": "Western passage · Outbound vessels",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Mississippi Packet",
+              "role": "Packet",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "St. John",
+              "role": "Guard vessel",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ],
+          "note": "Hopkins mentions a single sloop. The Journal gives two vessel names and a different total."
+        }
+      }
+    }
   },
   "scenes": [
     {

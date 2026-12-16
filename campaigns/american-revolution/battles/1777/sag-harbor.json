@@ -11,7 +11,7 @@
     "Weeks after the British march on Danbury, Brigadier General Samuel Holden Parsons organized a crossing from Connecticut to eastern Long Island. He chose Return Jonathan Meigs, a veteran of the march to Quebec. His men had to cross two bodies of water with a stretch of land between them.",
     "Parsons’s report, as summarized in the raid article, gives a different head count at each stage. Follow the boats from New Haven to Guilford, across Long Island Sound and over the North Fork to the inner bay."
   ],
-  "review": "The reports distinguish 234 assembled, 170 across the Sound and 130 on the last crossing. Marshall puts the landing at 2 am, while the article gives midnight and puts the arrival in town at 2. Check the portage distance, the schooner’s fate and whether it is included among twelve vessels lost. Verify Raymond’s command, the parent battalion and the division of prisoners.",
+  "review": "Washington credits Parsons with planning and Meigs with execution. The editor distinguishes 234, 170 and 130 at separate stages. Vail describes a second portage and reports 99 prisoners, against 90 in the printed return. The armed vessel offshore is called both brig and schooner. Its fate and the transport count remain disputed.",
   "accuracy": "The North Fork is shown as a narrow strip between two local crossings. The two landing parties are shown separately only after they come ashore. The schooner leaves the chart at the end of the action. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -43,6 +43,21 @@
       "Wikipedia · Return J. Meigs Sr.",
       "https://en.wikipedia.org/wiki/Return_J._Meigs_Sr.",
       "Gives 220 men without the three stages. Places the 6th Connecticut appointment after the raid."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 8",
+      "https://archive.org/details/writingsofgeorge008wash",
+      "Washington to Parsons, May 29, pp. 139–140. The account in note 23 distinguishes the three stages of the expedition and two armed sloops."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 8",
+      "https://archive.org/details/navaldocumentsof08unit",
+      "Christopher Vail’s journal, May 23–25, p. 1028. Two portages, thirteen coasting vessels, an armed brig offshore and a claim of 99 prisoners."
+    ],
+    [
+      "Frank Moore, ed. · Diary of the American Revolution from Newspapers and Original Documents, vol. 1",
+      "https://archive.org/details/diaryofamericanr01moor",
+      "Connecticut Journal account and appended prisoner return under the attack on Sag Harbor. The newspaper distinguishes the schooner from an armed vessel destroyed."
     ]
   ],
   "view": [
@@ -212,7 +227,7 @@
         "name": "Connecticut expedition",
         "label": "Connecticut expedition",
         "commanders": [
-          "Parsons",
+          "Samuel Holden Parsons",
           "Return Jonathan Meigs"
         ],
         "units": [
@@ -222,7 +237,7 @@
             "short": "Parsons",
             "kind": "Brigadier general",
             "commanders": [
-              "Parsons"
+              "Samuel Holden Parsons"
             ],
             "note": "Samuel Holden Parsons arranged the expedition and remained in Connecticut. The return associated with his report covers men from several regiments.",
             "at": [
@@ -317,7 +332,7 @@
             "short": "Meigs",
             "kind": "Detachment from the landing party",
             "commanders": [
-              "Meigs"
+              "Return Jonathan Meigs"
             ],
             "note": "The final crossing involved about 130 men in all. Those at the hill are only part of that force. Marshall gives Meigs the rank of lieutenant colonel.",
             "rows": 2,
@@ -375,7 +390,7 @@
             "name": "Schooner · At anchor",
             "short": "Schooner",
             "kind": "Armed escort",
-            "note": "Marshall describes the schooner as secured. Carrington includes an armed vessel among the twelve lost. The raid article leaves the schooner’s fate open. No crew figure is assigned.",
+            "note": "Marshall says the schooner was secured. Christopher Vail calls the vessel offshore a brig and says it escaped. The contemporary newspaper distinguishes the schooner from an armed vessel destroyed near the wharf.",
             "at": [
               33,
               12
@@ -400,7 +415,410 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Washington credits Parsons and Meigs. His editor gives 234 at departure, 170 across the Sound and 130 on the last leg. Vail reports thirteen coasters and a brig that escaped. The newspaper distinguishes a schooner offshore from the armed vessel lost. Its printed prisoner total is 90, against Vail’s 99. Neither total establishes the size of a single company.",
+      "sources": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Connecticut expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Holden Parsons",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Return Jonathan Meigs",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Loyalist garrison and shipping",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Raymond",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "par": {
+          "name": "Parsons · New Haven",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Holden Parsons",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "row": {
+          "name": "Whaleboats · Meigs",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Return Jonathan Meigs",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Return Jonathan Meigs",
+              "role": "Leader of the expedition",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                8
+              ]
+            },
+            {
+              "name": "234 men, 13 boats",
+              "role": "New Haven in the raid article",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            },
+            {
+              "name": "170 men",
+              "role": "From Guilford to the North Fork",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                7
+              ]
+            },
+            {
+              "name": "130 men, 11 boats",
+              "role": "Final crossing of the bay",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        "ret": {
+          "name": "Return · Whaleboats",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        "slo": {
+          "name": "Escort · Two armed sloops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Armed sloop",
+              "role": "Name unverified",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Armed sloop",
+              "role": "Name unverified",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "note": "The escort is described collectively without either name."
+        },
+        "por": {
+          "name": "North Fork · Portage",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              7,
+              8,
+              9
+            ]
+          },
+          "note": "Vail describes two separate carries."
+        },
+        "mei": {
+          "name": "Meigs · Meeting House Hill",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Return Jonathan Meigs",
+              "rating": "corroborated",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "wha": {
+          "name": "Wharf party · Stores",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              8,
+              9
+            ]
+          }
+        },
+        "ray": {
+          "name": "Raymond · Meeting House Hill",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Raymond",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 70,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Stephen De Lancey",
+              "role": "Parent battalion in the raid article",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "James Raymond",
+              "role": "Captain of the local detachment",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The sources support a local company. The captain’s name and the connection with De Lancey’s battalion rely on the raid article."
+        },
+        "sch": {
+          "name": "Schooner · At anchor",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "note": "The type and fate of the vessel offshore differ between accounts."
+        },
+        "boa": {
+          "name": "Forage boats · Wharf",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          "people": {
+            "value": 40,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "note": "A count of crew members and masters in captivity is not a full complement."
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "The Continental Navy sent two of its new frigates to sea together in May 1777. The senior captain, John Manley of Hancock, and Hector McNeill of Boston had already disagreed over orders and signals before leaving Massachusetts. A storm scattered their privateer companions.",
     "Three ships sailed west after the capture of the British frigate Fox. Only one of the three reached an American harbor. Watch the change of command aboard Fox and the different courses taken by the two Continental captains. Manley and McNeill later faced separate judgments over the losses."
   ],
-  "review": "Use 7 June for Fox after the three ship histories, against 8 June in the Manley study. Check how soon Boston joined, American Tartar’s separation, the sequence off Cape Sable and Victor’s distance from Hancock. The Fox and Hancock entries put 229 and 239 Americans aboard Hancock at capture. Keep prisoners and prize crews separate. Manley’s biography on Wikipedia incorrectly includes Boston among the losses. Verify the court dates before fixing them.",
+  "review": "McNeill dates the encounter with Fox to June 7 and describes Boston arriving before the surrender. Fotheringham also records the second ship. Collier gives 229 aboard Hancock and says Victor fell behind. The later Hancock account gives 239. Separate the prize crew, prisoners and original crew strength. The annual Navy list does not locate all participants in July.",
   "accuracy": "The coast from Massachusetts to the Grand Banks is heavily compressed. The boats of the fishermen who received prisoners are omitted. The two later British prizes are the same hulls named earlier. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -53,6 +53,21 @@
       "Wikipedia · John Manley",
       "https://en.wikipedia.org/wiki/John_Manley_(naval_officer)",
       "Earlier service with Lee. The account contradicts the evidence that Boston escaped in July 1777."
+    ],
+    [
+      "George F. Nafziger · 777NXAB · Royal Navy ships in commission, 1777",
+      "https://web.archive.org/web/20170131173512id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/777NXAB.pdf",
+      "Pages 3–4, North America and Newfoundland. Rainbow and Flora are under North America, Fox under Newfoundland. The station list is not a sailing order for July."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 1",
+      "https://archive.org/details/navalhistoryofam01alleuoft",
+      "Volume 1, pp. 203–213. McNeill on June 7 and the July 6 tow, Fotheringham on the second ship, Collier on Victor and Hancock’s complement, Brisbane on Flora."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 8",
+      "https://archive.org/details/navaldocumentsof08unit",
+      "May sailing records and journal entries, pp. 1006–1007, 1018, 1023–1024 and the later encounter with Somerset. See the American Tartar index entry for Grimes."
     ]
   ],
   "view": [
@@ -197,14 +212,17 @@
             "name": "American Tartar · Massachusetts privateer",
             "short": "American Tartar",
             "kind": "Privateer accompanying the departure",
-            "note": "The frigate histories identify this privateer. Other privateers were reported with Manley at departure, but they dispersed. Their course and participation are uncertain.",
+            "note": "The Navy volume identifies John Grimes as captain of American Tartar. The May entries place him with the expedition. Later attention centers on Hancock and Boston.",
             "at": [
               -53,
               22
             ],
             "icon": "ship",
             "location": "Southeast of Boston",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "John Grimes"
+            ]
           },
           {
             "id": "pri",
@@ -281,7 +299,7 @@
             "name": "Victor · Brig",
             "short": "Victor",
             "kind": "Third pursuing vessel",
-            "note": "The account of Fox calls her too slow to play much part. Abbot puts her near Hancock when Manley surrendered. The chart leaves her further behind.",
+            "note": "Collier reports that Victor briefly came near Hancock, then fell behind and could not close again. This differs from Abbot’s description of the brig near Hancock at the surrender.",
             "icon": "ship"
           },
           {
@@ -304,7 +322,405 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9
+        ]
+      },
+      "summary": "The station list separates Fox from Rainbow and Flora. McNeill and Fotheringham both describe the two American frigates at the surrender of Fox. McNeill dates it to June 7. For the July chase he distinguishes the three American ships from the tow. Collier reports 229 aboard Hancock and says Victor fell behind. The later figure of 239 conflicts with that report.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "Manley’s squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Manley",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 3,
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          }
+        },
+        {
+          "name": "British ships on station",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "documented",
+              "sources": [
+                4,
+                10
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 3,
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          }
+        }
+      ],
+      "units": {
+        "han": {
+          "name": "Hancock · Capt. John Manley",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Manley",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Patrick Fotheringham",
+              "role": "Captain of Fox, aboard as a prisoner after the June surrender",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                10
+              ]
+            },
+            {
+              "name": "About 40 men from Fox",
+              "role": "Prisoners held with their captain, outside Hancock’s crew",
+              "rating": "limited",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "note": "The two later ship accounts agree on forty prisoners. They differ on the crew count. Collier’s 229 is preferable to 239."
+        },
+        "bos": {
+          "name": "Boston · Capt. Hector McNeill",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hector McNeill",
+              "rating": "corroborated",
+              "sources": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "tar": {
+          "name": "American Tartar · Massachusetts privateer",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Grimes",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "pri": {
+          "name": "Fox · American prize crew",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              10
+            ]
+          },
+          "note": "McNeill says he withdrew his lieutenant after Manley refused him command. No assignment of that officer to the later cruise is implied."
+        },
+        "col": {
+          "name": "Coal sloop · Prize off Cape Sable",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              10
+            ]
+          },
+          "note": "McNeill identifies a sloop from Louisbourg. The cargo is supplied by the secondary vessel account."
+        },
+        "som": {
+          "name": "Somerset · Escort of transports",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              10,
+              11
+            ]
+          }
+        },
+        "fox": {
+          "name": "Fox · Capt. Patrick Fotheringham",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              4,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Patrick Fotheringham",
+              "rating": "documented",
+              "sources": [
+                4,
+                10
+              ]
+            }
+          ],
+          "note": "The Manley biography dates capture to June 8. McNeill explicitly says Saturday, June 7."
+        },
+        "rai": {
+          "name": "Rainbow · Capt. Sir George Collier",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "documented",
+              "sources": [
+                4,
+                10
+              ]
+            }
+          ]
+        },
+        "flo": {
+          "name": "Flora · Capt. John Brisbane",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Brisbane",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        "vic": {
+          "name": "Victor · Brig",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "note": "The disagreement concerns Victor’s proximity at surrender. Collier places her close briefly and then astern."
+        },
+        "ret": {
+          "name": "Fox · Restored to the Royal Navy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              4,
+              10
+            ]
+          }
+        },
+        "iri": {
+          "name": "Hancock · British prize, later HMS Iris",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              2,
+              4,
+              10
+            ]
+          },
+          "note": "The two changes of control do not create additional vessels."
+        }
+      }
+    }
   },
   "scenes": [
     {

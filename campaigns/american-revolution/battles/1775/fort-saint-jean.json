@@ -11,7 +11,7 @@
     "The Richelieu runs north from Lake Champlain toward the St. Lawrence. Major Charles Preston held two works on its west bank at Saint-Jean, often called St. John’s in English accounts. The Continental army could reach him by water from Île aux Noix. To move on Montreal in strength it needed to secure that river route.",
     "Two September approaches ended in retreat. The siege that began on the 17th lasted into November. The fall of Chambly, a second post farther north, and the failure of two relief columns persuaded Preston to surrender. The time the garrison had held out left Richard Montgomery little campaigning weather before winter."
   ],
-  "review": "Separate the opening approaches from the formal siege. Compare 1,200 advancing with 1,500 at the staging point and nearly 2,000 later, including many sick. Check the identities of the 6 September party, the arrival of individual companies and numbers at Chambly. The broad count of about 700 prisoners exceeds the published breakdown. Terms were settled by 2 November, the march out came on the 3rd.",
+  "review": "The Chambly list distinguishes 82 army personnel from three additional entries. James Livingston proposed action from Pointe Olivier. The naval edition supplies Henry Beekman in brackets for Livingston in Montgomery’s October 20 report, a separate attribution requiring caution. Preston signed at Saint-Jean on November 2. The garrison marched out on November 3.",
   "accuracy": "The St. Lawrence, Longueuil, Sorel and Chambly are compressed to the northern edge. The two small works at center form one post. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,21 @@
       "Journal of the American Revolution · Canadian Participation",
       "https://allthingsliberty.com/2026/08/american-whig-ideology-and-canadian-participation-in-the-american-revolution/",
       "Livingston’s recruits at Pointe Olivier and their part at Fort Chambly."
+    ],
+    [
+      "George F. Nafziger · 775GAA · American Army of the United Colonies, July 1775",
+      "https://web.archive.org/web/20161223074955id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/775GAA.pdf",
+      "Page 2 places the New York army under Schuyler in July and lists separated Connecticut contingents. It precedes the siege and the arrival of later companies."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 2",
+      "https://archive.org/details/navaldocumentsof02unit",
+      "Schuyler to Ritzema, pp. 66–67. James Livingston’s letter, p. 217. Montgomery’s report and Chambly prisoner list, pp. 531–535. Saint-Jean terms, pp. 846–849, and Montgomery to Schuyler, p. 866."
+    ],
+    [
+      "Justin H. Smith · Our Struggle for the Fourteenth Colony, vol. I (1907)",
+      "https://archive.org/details/ourstruggleforfo01smituoft",
+      "Volume I, pp. 342–343, 361–362 and 426–428. Royal Artillery and Hunter at St. Johns, Jeremiah Dugan and James Livingston, Hunter and the schooner, Stopford and the Fusilier colours at Chambly."
     ]
   ],
   "view": [
@@ -345,7 +360,7 @@
               },
               {
                 "name": "Rudolphus Ritzema",
-                "role": "Colonel in the second approach, verify rank"
+                "role": "Lieutenant colonel · addressed by Schuyler in the September instructions"
               }
             ]
           },
@@ -381,21 +396,27 @@
             "kind": "New Hampshire detachment",
             "note": "Timothy Bedel helped Brown on the 17th. Montgomery gave him responsibility for operations outside the lines, including arranging supplies and watching the approaches from the St. Lawrence.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Timothy Bedel"
+            ]
           },
           {
             "id": "liv",
             "name": "Livingston · Canadien volunteers",
             "short": "Livingston",
             "kind": "Locally raised companies",
-            "note": "James Livingston recruited at Pointe Olivier and proposed taking Chambly. Local support was divided. Some Canadiens served with Preston while others helped the besiegers.",
+            "note": "James Livingston recruited at Pointe Olivier and proposed taking Chambly. Local support was divided. Some Canadiens served with Preston while others helped the besiegers. His September letter names the proposed action. The October report gives a surname whose editorial expansion differs.",
             "rows": 3,
             "columns": 4,
             "roster": [
               {
-                "name": "Jeremy Duggan",
-                "role": "Captain, associated with the move on Chambly"
+                "name": "Jeremiah Dugan",
+                "role": "Assisted Livingston at Chambly · also Jeremy Duggan"
               }
+            ],
+            "commanders": [
+              "James Livingston"
             ]
           },
           {
@@ -429,7 +450,17 @@
             ],
             "note": "Seth Warner commanded at the St. Lawrence crossing opposite Montreal. His party stopped the governor from moving south to relieve Preston.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Green Mountain Boys",
+                "role": "Warner’s detachment at Longueuil"
+              },
+              {
+                "name": "2nd New York",
+                "role": "With Warner at the crossing in Montgomery’s report"
+              }
+            ]
           },
           {
             "id": "woo",
@@ -539,7 +570,7 @@
             "commanders": [
               "William Hunter"
             ],
-            "note": "Lieutenant William Hunter commanded the schooner on the Richelieu. The Americans later raised her. She appears on the Continental side at Valcour Island in 1776.",
+            "note": "Lieutenant Hunter was detached to Saint-Jean and is associated with the schooner by Smith. The Americans later raised Royal Savage. She appears on the Continental side at Valcour Island in 1776.",
             "at": [
               14,
               -9
@@ -555,7 +586,7 @@
             "commanders": [
               "Joseph Stopford"
             ],
-            "note": "Major Joseph Stopford held Chambly farther down the Richelieu. The article gives 82 men, mostly from the 7th Foot. These are separate from Preston’s garrison.",
+            "note": "Major Stopford held Chambly. The prisoner list names him and five other army officers plus 76 privates. It also records a schooner captain, a commissary and a surgeon. Keep these prisoners separate from the Saint-Jean surrender.",
             "at": [
               -5,
               -30
@@ -573,7 +604,29 @@
               }
             ],
             "location": "Northeast of Montreal road",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Price",
+                "role": "Captain · Chambly prisoner list"
+              },
+              {
+                "name": "Goodwin",
+                "role": "Captain · Chambly prisoner list"
+              },
+              {
+                "name": "Hamen",
+                "role": "Lieutenant · Chambly prisoner list"
+              },
+              {
+                "name": "Shuttleworth",
+                "role": "Lieutenant · Chambly prisoner list"
+              },
+              {
+                "name": "Harrison",
+                "role": "Lieutenant · Chambly prisoner list"
+              }
+            ]
           },
           {
             "id": "car",
@@ -583,7 +636,10 @@
             "note": "Guy Carleton tried to cross from Montreal with about a thousand men, many of them militia. He hoped to join Maclean and march against Montgomery.",
             "rows": 3,
             "columns": 4,
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Guy Carleton"
+            ]
           },
           {
             "id": "mac",
@@ -618,7 +674,696 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The July return establishes Schuyler’s earlier command. His September instructions name Ritzema as lieutenant colonel. Montgomery identifies Warner’s Green Mountain Boys and 2nd New York at Longueuil. The Chambly list accounts for 76 privates, six army officers and three additional men. These prisoners belong to a separate capitulation from Preston’s at Saint-Jean.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Continental and Canadian",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philip Schuyler",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Richard Montgomery",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Preston and provincial relief forces",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Preston",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "sch": {
+          "name": "Schuyler · Northern command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philip Schuyler",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "mon": {
+          "name": "Montgomery · Main camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Montgomery",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Ethan Allen",
+              "role": "Recruiting in Canada, captured on 25 September",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Rudolphus Ritzema",
+              "role": "Lieutenant colonel · addressed by Schuyler in the September instructions",
+              "rating": "documented",
+              "sources": [
+                5,
+                8
+              ]
+            }
+          ],
+          "note": "The earlier rank follows the heading of Schuyler’s letter."
+        },
+        "bat": {
+          "name": "River flotilla · Île aux Noix",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "note": "One symbol groups craft from the approaches to the fort."
+        },
+        "bro": {
+          "name": "Brown · Montreal road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Brown",
+              "rating": "documented",
+              "sources": [
+                2,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "bed": {
+          "name": "Bedel · New Hampshire Rangers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Timothy Bedel",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "liv": {
+          "name": "Livingston · Canadien volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Livingston",
+              "rating": "documented",
+              "sources": [
+                6,
+                8,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jeremiah Dugan",
+              "role": "Assisted Livingston at Chambly · also Jeremy Duggan",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "note": "James’s September letter establishes him at Pointe Olivier. The editors supply a different given name for Livingston in the October report. Specific leadership at Chambly remains uncertain."
+        },
+        "gof": {
+          "name": "Goforth · 4th Company",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Goforth",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "est": {
+          "name": "East bank · Siege detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "note": "Montgomery confirms a position on the eastern side. The personnel assignment is unknown."
+        },
+        "war": {
+          "name": "Warner · Longueuil",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Seth Warner",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Green Mountain Boys",
+              "role": "Warner’s detachment at Longueuil",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "2nd New York",
+              "role": "With Warner at the crossing in Montgomery’s report",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "woo": {
+          "name": "Wooster · Late arrivals",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "David Wooster",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        "pre": {
+          "name": "Preston · Saint-Jean",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Preston",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "7th Foot",
+              "role": "Royal Fusiliers",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "26th Foot",
+              "role": "Cameronians",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Garrison detachment",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            },
+            {
+              "name": "Royal Highland Emigrants",
+              "role": "About twenty reported",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Preston signs as major of the 26th. Smith puts the Royal Artillery near forty. The Emigrants detachment is less certain."
+        },
+        "vol": {
+          "name": "Volunteers · Saint-Jean",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          }
+        },
+        "pat": {
+          "name": "Lorimier and Tice · Patrols",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "note": "The precise patrol leadership rests on one secondary reconstruction."
+        },
+        "roy": {
+          "name": "Royal Savage · William Hunter",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Hunter",
+              "rating": "limited",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "note": "Smith associates Lieutenant Hunter with the schooner but gives no first name in these passages."
+        },
+        "sto": {
+          "name": "Stopford · Fort Chambly",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Stopford",
+              "rating": "documented",
+              "sources": [
+                2,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "7th Foot at Chambly",
+              "role": "Garrison detachment",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Price",
+              "role": "Captain · Chambly prisoner list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Goodwin",
+              "role": "Captain · Chambly prisoner list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Hamen",
+              "role": "Lieutenant · Chambly prisoner list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Shuttleworth",
+              "role": "Lieutenant · Chambly prisoner list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Harrison",
+              "role": "Lieutenant · Chambly prisoner list",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "The heading of the return covers all prisoners at Chambly. Preserve the names as printed and avoid treating everyone as part of the same regiment."
+        },
+        "car": {
+          "name": "Carleton · Montreal relief",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Guy Carleton",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        "mac": {
+          "name": "Maclean · Column from Quebec",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Allan Maclean",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Royal Highland Emigrants",
+              "role": "Maclean’s column",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Militia on the St. Lawrence",
+              "role": "Strength fluctuated",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

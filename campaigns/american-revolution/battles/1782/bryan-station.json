@@ -11,7 +11,7 @@
     "William Caldwell first expected to move toward Wheeling. News that George Rogers Clark might be marching into Shawnee country drew a large assembly to meet him. When the report proved false most of those assembled went home. A smaller force crossed the Ohio into Kentucky.",
     "The first settlement it reached was Bryan Station near Lexington. Compare the expedition that arrived here with the force that met the pursuing militia at Blue Licks. Nearly a hundred people left the column between the two actions, according to Caldwell."
   ],
-  "review": "Use 16–17 August following the Kentucky reports as compared by Roosevelt. Caldwell says 15–16, McKee 18–19, Wikipedia 15–17. The Trust puts the opening fire a day later than the arrival. Verify the Craigs’ roles, the number fetching water, and the mounted and foot strengths. McKee saw about 20 on the approach. The Kentucky account describes 40.",
+  "review": "Use 16–17 August following Todd and Boone. Caldwell and McKee disagree. Todd wrote his brother that seventeen horsemen entered. Todd himself was on foot and retreated with the others, some of them mounted. A second letter gives much the same numbers. McKee saw about twenty approaching. The station commander and the number fetching water remain uncertain.",
   "accuracy": "The spring is indicated by a stream. The tracks show the approach and withdrawal in relation to Lexington. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,26 @@
       "American Battlefield Trust · Blue Licks",
       "https://www.battlefields.org/learn/revolutionary-war/battles/blue-licks",
       "Destruction of livestock, the withdrawal toward the Licking, and the pursuit on 18 August."
+    ],
+    [
+      "Reuben T. Durrett et al. · Bryant’s Station and the Memorial Proceedings (1897)",
+      "https://archive.org/details/bryantsstationme00durr",
+      "Pages 46–47 on the Craigs. See the appendix to The Battle of the Blue Licks, especially Levi Todd to Robert Todd on 26 August and to Harrison on 11 September. Letters from Caldwell, McKee and Boone. The book includes Ranck’s address."
+    ],
+    [
+      "Michigan Historical Collections · Vol. XX",
+      "https://archive.org/details/michiganhistoric20mich_0",
+      "Haldimand papers, McKee to De Peyster, 28 August, pp. 49–50, and De Peyster’s caution about Caldwell’s dates. Another printing of the same British correspondence."
+    ],
+    [
+      "George W. Ranck · The Story of Bryan’s Station (1896)",
+      "https://archive.org/details/storybryansstat00rancgoog",
+      "The alarm, Captain Elijah Craig, water party, messengers, Ellis at Boone’s Station and Reynolds. The address gives sixteen mounted and thirty on foot."
+    ],
+    [
+      "John Filson · Discovery, Settlement and Present State of Kentucke (1784)",
+      "https://archive.org/details/discoverysettlem00fils",
+      "Adventures of Daniel Boon, August 1782. Compare his account of the siege and denial of a surrender demand with the later narratives."
     ]
   ],
   "view": [
@@ -218,7 +238,7 @@
             "name": "Station militia · Bryan Station",
             "short": "Station militia",
             "kind": "Fayette County",
-            "note": "The table names Elijah Craig and John Craig. The cited narratives do not establish their individual commands. The estimate of ninety settlers should not be read as a militia return.",
+            "note": "Ranck names Captain Elijah Craig. The memorial volume’s discussion on p. 46 favors his father John and also considers Jeremiah. The Reverend Elijah Craig, who arrived later, was a different man.",
             "at": [
               0,
               1
@@ -229,15 +249,19 @@
             "roster": [
               {
                 "name": "Elijah Craig",
-                "role": "Listed as a leader, role to verify"
+                "role": "Captain, station leader in Ranck"
               },
               {
                 "name": "John Craig",
-                "role": "Listed as a leader, role to verify"
+                "role": "Captain, preferred in the Craig family account"
+              },
+              {
+                "name": "Jeremiah Craig",
+                "role": "Captain, also proposed as commander"
               },
               {
                 "name": "Aaron Reynolds",
-                "role": "Credited with replying to Girty"
+                "role": "Credited with replying to Girty, exact words uncertain"
               }
             ]
           },
@@ -267,24 +291,31 @@
           },
           {
             "id": "lev",
-            "name": "Levi Todd · Mounted relief",
-            "short": "Levi Todd",
+            "name": "Seventeen riders · Inside the station",
+            "short": "Riders",
             "kind": "Lexington militia",
-            "commanders": [
-              "Levi Todd"
-            ],
-            "note": "Major Levi Todd led the relief from Lexington. Roosevelt gives seventeen mounted men among forty. Colonel John Todd would later lead the pursuit.",
+            "note": "Levi Todd reported seventeen horsemen reaching the fort. This counts only the riders who got in. His letter to Robert Todd says some mounted men fell back too.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "people": 17
           },
           {
             "id": "foo",
-            "name": "Foot party · Lexington relief",
-            "short": "Foot party",
-            "kind": "Militia on foot",
-            "note": "The remainder of Levi Todd’s party failed to reach the stockade. One killed and three wounded are reported for the withdrawal.",
+            "name": "Levi Todd · Relief forced back",
+            "short": "Levi Todd",
+            "kind": "Lexington relief",
+            "note": "Levi Todd led about thirty from Lexington, joined by ten from Boone’s Station. In his letter to his brother he places himself and ten others on foot among those forced back, along with some horsemen. He reported one killed and three wounded, one mortally.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Levi Todd"
+            ],
+            "roster": [
+              {
+                "name": "William Ellis",
+                "role": "Led the Boone’s Station party according to Ranck"
+              }
+            ]
           },
           {
             "id": "joh",
@@ -294,7 +325,7 @@
             "commanders": [
               "John Todd"
             ],
-            "note": "Colonel John Todd assumed command as contingents assembled from the Kentucky settlements. Some arrived only after the attacking parties had withdrawn.",
+            "note": "Levi Todd places his brother Colonel John Todd and Trigg at the station on the evening of 17 August. They arrived after the withdrawal.",
             "rows": 3,
             "columns": 4,
             "separate": true
@@ -378,7 +409,422 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "No Nafziger return for the station. Levi Todd’s own letters put about thirty from Lexington and ten more from Boone’s Station on the road. Seventeen rode in. His letter to Robert Todd puts Levi with those forced back. Ranck gives a different division of the relief, and the two contributions to the memorial volume disagree on who commanded inside. Caldwell’s 300 includes the Rangers.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Bryan Station and Lexington militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          }
+        },
+        {
+          "name": "Caldwell and allied leaders",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Caldwell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "cra": {
+          "name": "Station militia · Bryan Station",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ]
+          },
+          "roster": [
+            {
+              "name": "Elijah Craig",
+              "role": "Captain, station leader in Ranck",
+              "rating": "disputed",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "John Craig",
+              "role": "Captain, preferred in the Craig family account",
+              "rating": "disputed",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Jeremiah Craig",
+              "role": "Captain, also proposed as commander",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Aaron Reynolds",
+              "role": "Credited with replying to Girty, exact words uncertain",
+              "rating": "disputed",
+              "sources": [
+                1,
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "wat": {
+          "name": "Women of the station · Water party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6
+            ]
+          }
+        },
+        "run": {
+          "name": "Messengers · Lexington road",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          }
+        },
+        "lev": {
+          "name": "Seventeen riders · Inside the station",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6
+            ]
+          },
+          "people": {
+            "value": 17,
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "foo": {
+          "name": "Levi Todd · Relief forced back",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Levi Todd",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Ellis",
+              "role": "Led the Boone’s Station party according to Ranck",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "joh": {
+          "name": "John Todd · Gathering militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Todd",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        "cal": {
+          "name": "Caldwell · Butler’s Rangers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Caldwell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "mck": {
+          "name": "McKee · Indian Department",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander McKee",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Simon Girty",
+              "role": "Indian Department, attributed demand for surrender",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "lak": {
+          "name": "Wyandot and lake parties · Main force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        "adv": {
+          "name": "Outlying party · Lexington road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -513,10 +959,10 @@
       "time": "Afternoon",
       "title": "Only the horsemen get through",
       "focus": "Lexington road",
-      "caption": "Levi Todd turns back from another march to help the station. His mounted men reach the gate from the Lexington road. Those on foot withdraw toward Lexington.",
-      "why": "McKee saw a smaller party than Todd described. Both accounts divide the relief force into people who reached the stockade and people forced back along the road.",
+      "caption": "Seventeen horsemen reach the gate. Levi Todd and ten others on foot fall back with some of the riders.",
+      "why": "Levi Todd’s letter of 26 August distinguishes the riders who entered from the larger relief party of about forty. McKee reported seeing about twenty approach the post.",
       "watch": {
-        "lev": "Reaches the garrison",
+        "lev": "Reach the garrison",
         "foo": "Forced back",
         "adv": "Near the road"
       },
@@ -653,7 +1099,7 @@
       "why": "The force of about 182 that rides after Caldwell is a different body from the first relief under Levi Todd. Its advance ends at Blue Licks on the 19th.",
       "watch": {
         "joh": "Leads the pursuit",
-        "lev": "With the militia",
+        "lev": "Join the militia",
         "cra": "Keeps the station"
       },
       "exit": [

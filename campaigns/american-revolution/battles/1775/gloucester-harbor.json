@@ -11,7 +11,7 @@
     "In May, a crew from Dartmouth had recovered two vessels taken by men from Falcon. In August the same British sloop, under John Linzee, met two schooners bound for Salem off Cape Ann. Linzee took one and chased the other into Gloucester Harbor.",
     "Local residents saw Falcon arrive with the prize. Someone rang the meetinghouse bell to summon the militia. Some of the men in Falcon’s boats had been forced into naval service in the same part of Massachusetts."
   ],
-  "review": "Use 8 August from the Journal, which cites Linzee’s 10 August report. The article allows the 9th. Verify militia captains, the lieutenant’s identity, the timing of the boats and the recovery of the first prize. Lossing links a brig and John Manly to this episode. The other accounts give two schooners. Separate the 24 sent to Cambridge from all those taken or released locally.",
+  "review": "Falcon’s journal and Linzee’s report date the encounter to August 8. The Gloucester letter gives August 9 and describes two barges and a whaleboat. Use the ship’s boat list and the prisoner return for the master and his party. The letter distinguishes 35 taken from 24 sent to headquarters. The local captains’ assignments remain uncertain.",
   "accuracy": "The inlet shows the passage from outer to inner harbor. Island names locate the nearby flats, with no outlines of the shoals. The second schooner’s marker stays with the hull during the brief boarding. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,11 @@
       "Journal of the American Revolution · The Misadventures of Captain John Linzee",
       "https://allthingsliberty.com/2021/11/falcon-fans-the-flames-of-revolution-the-misadventures-of-captain-john-linzee/",
       "Quotes Linzee and local reports. Names the pilot, impressed sailor and Gloucester dead. Distinguishes men taken from those sent to Cambridge."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 1",
+      "https://archive.org/details/navaldocumentsof01unit",
+      "Falcon’s journal on August 8, p. 1093, and Linzee to Graves, pp. 1110–1111. The August 11 prisoner list, p. 1114, names the master and Marines. Compare the Gloucester letter, pp. 1132–1133."
     ]
   ],
   "view": [
@@ -307,35 +312,70 @@
           },
           {
             "id": "boa",
-            "name": "First lieutenant · Boats",
-            "short": "First lieutenant",
+            "name": "Thornborough · Boats",
+            "short": "Thornborough",
             "kind": "Sailors and marines",
-            "note": "A lieutenant commanded roughly 36 men in three boats. Among them were men forced into service, including several from Gloucester. Falcon’s master took over after the lieutenant was wounded.",
+            "note": "Falcon’s log and Linzee’s report agree on the names of the three boats. The Gloucester letter describes two barges and a whaleboat. The master first came to assist in another vessel.",
             "icon": "boat",
             "children": [
               {
-                "name": "Cutter",
-                "role": "Boat party",
+                "name": "Pinnace",
+                "role": "Boat listed by Linzee",
                 "offset": [
                   -8,
                   0
                 ]
               },
               {
-                "name": "Barge",
-                "role": "Boat party",
+                "name": "Longboat",
+                "role": "Boat listed by Linzee",
                 "offset": [
                   0,
                   0
                 ]
               },
               {
-                "name": "Third boat",
-                "role": "Type to verify",
+                "name": "Jolly boat",
+                "role": "Boat listed by Linzee",
                 "offset": [
                   8,
                   0
                 ]
+              }
+            ],
+            "commanders": [
+              "Lieutenant Thornborough",
+              "Robert Arnold"
+            ],
+            "commandNote": "Linzee identifies the lieutenant and the transfer of responsibility to Falcon’s master after the wounding. The prisoner list names Robert Arnold as master.",
+            "roster": [
+              {
+                "name": "Robert Arnold",
+                "role": "Master of Falcon · prisoner return of August 11"
+              },
+              {
+                "name": "Hugh Hughes",
+                "role": "Marine · named on the prisoner return"
+              },
+              {
+                "name": "Thomas Nash",
+                "role": "Marine · named on the prisoner return"
+              },
+              {
+                "name": "Jonathan Ellis",
+                "role": "Marine · named on the prisoner return"
+              },
+              {
+                "name": "Abraham Elliot",
+                "role": "Marine · named on the prisoner return"
+              },
+              {
+                "name": "Gyles Jones",
+                "role": "Marine · named on the prisoner return"
+              },
+              {
+                "name": "John Mechum",
+                "role": "Marine · named on the prisoner return"
               }
             ]
           },
@@ -356,7 +396,389 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Linzee and the Gloucester correspondent describe two schooners. The ship’s journal gives August 8 and names the three boats. The American letter dates the action a day later and describes the boats differently. The prisoner return identifies the master who succeeded the wounded lieutenant. Twenty-four forwarded to headquarters are only part of those taken.",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "sides": [
+        {
+          "name": "Crews and Gloucester militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Foster",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Bradbury Sanders",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The contemporaneous accounts establish local opposition without confirming the two company commands."
+        },
+        {
+          "name": "Royal Navy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Linzee",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "esc": {
+          "name": "Second schooner · Salem bound",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          }
+        },
+        "fos": {
+          "name": "Foster · Gloucester militia",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Foster",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Benjamin Rowe",
+              "role": "Gloucester resident killed, company unknown",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Peter Lurvey",
+              "role": "Gloucester resident killed, company unknown",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The Journal names the two local dead. Their specific company is unknown."
+        },
+        "san": {
+          "name": "Sanders · Gloucester militia",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bradbury Sanders",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Sanders’s independent route is uncertain."
+        },
+        "rec": {
+          "name": "First schooner · Recovered",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "note": "The first prize changes hands again in Gloucester."
+        },
+        "fal": {
+          "name": "Falcon · John Linzee",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Linzee",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Babson",
+              "role": "Local fisherman compelled to act as pilot",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "pri": {
+          "name": "First schooner · Prize",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          }
+        },
+        "boa": {
+          "name": "Thornborough · Boats",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Thornborough",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Robert Arnold",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Pinnace",
+              "role": "Boat listed by Linzee",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Longboat",
+              "role": "Boat listed by Linzee",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Jolly boat",
+              "role": "Boat listed by Linzee",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Robert Arnold",
+              "role": "Master of Falcon · prisoner return of August 11",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Hugh Hughes",
+              "role": "Marine · named on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Thomas Nash",
+              "role": "Marine · named on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Jonathan Ellis",
+              "role": "Marine · named on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Abraham Elliot",
+              "role": "Marine · named on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Gyles Jones",
+              "role": "Marine · named on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "John Mechum",
+              "role": "Marine · named on the prisoner return",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "The names follow the ship’s log and the August 10 letter. The roster selects men from the prisoner return. Their individual boat assignments are unknown."
+        },
+        "lan": {
+          "name": "Landing party · At the town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Duncan Piper",
+              "role": "Impressed seaman, identified himself ashore",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "note": "The return lists Piper among former Cape Ann men. The account of his landing comes from the Journal."
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "John Paul Jones commanded a squadron fitted out in France and sailing under American commissions. Off Yorkshire the squadron encountered a Baltic convoy. Richard Pearson and Thomas Piercy stayed between the merchant ships and the approaching strangers.",
     "Two separate fights followed. Follow Pallas and Countess of Scarborough away from the better-known pair. Both British escorts surrendered, but the convoy escaped. Jones had to leave his own ship and sail on in the captured Serapis."
   ],
-  "review": "Compare the entry printed in Appendix A under September 24 with Henry Lunt’s account and Paullin. The log credits Alliance with the smaller prize. Paullin and the modern reconstruction favor Pallas. Check the times of surrender and Alliance’s passes. Landais’s intentions cannot be inferred from his track.",
+  "review": "Henry Lunt and Beatson date the encounter to September 23. Compare the entry headed September 24 in Appendix A with Piercy’s account. The evidence favors Pallas for the capture of Countess of Scarborough. Landais’s intentions and exact times remain uncertain.",
   "accuracy": "The chart separates ships that lay in contact so that both names remain visible. The last scene compresses the transfer and departure. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "American Battlefield Trust · Flamborough Head",
       "https://www.battlefields.org/learn/articles/battle-flamborough-head",
       "Jones’s departure from Lorient with Pallas, Vengeance and Alliance, the meeting with Pearson and the disputed intervention of Alliance that evening."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 2",
+      "https://archive.org/details/navalhistoryofam02alleuoft",
+      "Accounts by Jones, Pearson and Piercy. Distinguish Henry Lunt’s pilot boat from Cutting Lunt’s earlier absence and compare the two accounts of Vengeance and Alliance."
+    ],
+    [
+      "Charles R. Smith · Marines in the Revolution, U.S. Marine Corps History and Museums Division",
+      "https://archive.org/details/marinesinrevolut00wash",
+      "Chapter on Jones’s cruise, pp. 219–234, French officers, ships at the encounter, the separation of the two actions and Piercy’s surrender."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Account off Flamborough Head, September 23. Names Pearson and Piercy with the Baltic convoy, and describes the arrival of a further frigate after Pallas."
     ]
   ],
   "view": [
@@ -134,7 +149,17 @@
               25
             ],
             "icon": "ship",
-            "location": "East of Bridlington Bay"
+            "location": "East of Bridlington Bay",
+            "roster": [
+              {
+                "name": "Richard Dale",
+                "role": "First lieutenant"
+              },
+              {
+                "name": "Henry Lunt",
+                "role": "Second lieutenant, away with the pilot boat"
+              }
+            ]
           },
           {
             "id": "all",
@@ -160,7 +185,7 @@
             "commanders": [
               "Denis Nicolas Cottineau de Kerloguen"
             ],
-            "note": "Cottineau initially followed Jones. His separate encounter with Piercy accounts for the second British surrender.",
+            "note": "Piercy’s report describes his long encounter with Pallas before another frigate came up. The Marine Corps history and Paullin credit Cottineau. One entry in the American log instead attributes the prize to Alliance.",
             "at": [
               8,
               35
@@ -176,7 +201,7 @@
             "commanders": [
               "Philippe Nicolas Ricot"
             ],
-            "note": "Ricot’s vessel appears in the pursuit in the log. Accounts provide less detail about her place in the fighting.",
+            "note": "The log places Vengeance in the chase. Jones’s account as printed by Allen and the Marine Corps history place her apart when the escorts were engaged. The chart shows her membership in the squadron.",
             "at": [
               28,
               31
@@ -192,7 +217,7 @@
             "commanders": [
               "Henry Lunt"
             ],
-            "note": "The small captured schooner carried Lunt and marines after a brig. The recall came too late for his party to get back before the main engagement.",
+            "note": "Lunt’s account and the ship’s log put the second lieutenant and his party in the captured pilot boat. Allen reports sixteen men under Henry Lunt and distinguishes the earlier absence of Cutting Lunt.",
             "at": [
               -17,
               28
@@ -290,7 +315,479 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Beatson and Henry Lunt support September 23. The log entry in Appendix A credits Alliance with the smaller prize. The Marine Corps history and Paullin credit Pallas. Piercy’s account describes the arrival of a further frigate as he was about to surrender. Ricot was present in the squadron but remained apart during the main fighting. No matching naval list was located in the collection.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "John Paul Jones’s Franco-American squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Paul Jones",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Richard Pearson’s Baltic convoy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Pearson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bon": {
+          "name": "Bonhomme Richard · John Paul Jones",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Paul Jones",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Richard Dale",
+              "role": "First lieutenant",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Henry Lunt",
+              "role": "Second lieutenant, away with the pilot boat",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "all": {
+          "name": "Alliance · Pierre Landais",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Landais",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "pal": {
+          "name": "Pallas · Denis Nicolas Cottineau de Kerloguen",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Denis Nicolas Cottineau de Kerloguen",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                5,
+                6
+              ]
+            }
+          ],
+          "note": "The vessel and officer are well attested. Credit for the capture is disputed."
+        },
+        "ven": {
+          "name": "Vengeance · Philippe Nicolas Ricot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philippe Nicolas Ricot",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "sch": {
+          "name": "Pilot boat · Lieutenant Henry Lunt",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lunt",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "prz": {
+          "name": "Serapis as prize · Jones and the survivors",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          }
+        },
+        "ser": {
+          "name": "Serapis · Captain Richard Pearson",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Pearson",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "cou": {
+          "name": "Countess of Scarborough · Thomas Piercy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Piercy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "mer": {
+          "name": "Baltic convoy · Merchantmen",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Leading merchants",
+              "role": "Merchant ships",
+              "rating": "illustrative",
+              "sources": [
+                2,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Center of convoy",
+              "role": "Merchant ships",
+              "rating": "illustrative",
+              "sources": [
+                2,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Trailing merchants",
+              "role": "Merchant ships",
+              "rating": "illustrative",
+              "sources": [
+                2,
+                5,
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -476,7 +973,7 @@
       "title": "The smaller escort gives in",
       "focus": "Second encounter",
       "caption": "The flagship and Serapis lie locked together. Pallas draws alongside Countess of Scarborough farther out. As Alliance approaches, Piercy surrenders.",
-      "why": "The modern account credits Cottineau. One log entry aboard Jones’s ship instead attributes the prize to Landais.",
+      "why": "An entry aboard Jones’s ship credits Alliance. The Marine Corps history credits Pallas. Piercy describes another frigate coming up after his long encounter with Cottineau.",
       "watch": {
         "pal": "Takes the smaller escort",
         "all": "Returns toward the fighting"

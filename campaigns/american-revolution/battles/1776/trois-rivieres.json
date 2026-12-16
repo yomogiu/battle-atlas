@@ -11,7 +11,7 @@
     "The first relief ships reached Quebec in May. As reinforcements continued to arrive, Governor Carleton gathered men at Trois-Rivières. The Continental army, falling back up the St. Lawrence, received news that the post was weak. Colonel Arthur St. Clair stopped at Nicolet and asked for more men.",
     "John Sullivan sent Brigadier General William Thompson to take command. The journey by boat brought nearly two thousand Americans to the north bank. A wet stretch of ground then separated the columns from one another and from their landing. Troops on the ships could reach the field as the fighting developed."
   ],
-  "review": "Compare 600 and 1,600 sent with the roughly 2,000 who crossed. Marshall gives the second body as nearly 1,400. Distinguish 1,000 ashore on the 7th from men who landed on the 8th. Confirm Brunswick participation, Nesbitt’s command, the guide’s intentions and the bridge episode. Use the 1776 list for Pennsylvania numbering. Irvine’s biography misdates his capture to 16 June.",
+  "review": "A June 12 letter from Sorel gives about 1,500 rank and file besides officers for the crossing, compared with later totals near 2,000. It names four division commanders and Hartley in reserve, with 250 guarding the boats. The June 13 postscript already reports Irvine a prisoner. The precise Brunswick contribution and the guide’s intentions remain open.",
   "accuracy": "The marsh is represented by low woods. The bridge west of the battlefield is brought close to the landing. Groups cross the St. Lawrence in boats. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -48,6 +48,21 @@
       "Wikipedia · William Irvine",
       "https://en.wikipedia.org/wiki/William_Irvine_(general)",
       "Confirms the 6th Pennsylvania and the capture. Compare the inconsistent 16 June date with the two battle histories and the June 8 narrative."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fourth series, vol. 6",
+      "https://archive.org/details/americanarchives06forcuoft",
+      "Letter from Sorel dated June 12, cols. 825–828, and June 13 postscript. The writer gives five division commanders, the boat guard, and names officers reported captured. Carleton’s May report and the Admiralty extracts from Douglas, cols. 455–458. Martin was sent upriver after the relief. This is earlier evidence only."
+    ],
+    [
+      "George F. Nafziger · 776FAB · American Army of the United Colonies, June 1776",
+      "https://web.archive.org/web/20161224020842id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776FAB.pdf",
+      "Page 1, forces in Canada as of June 12. The 2nd, 4th and 6th Pennsylvania battalions and the 2nd New Jersey appear together. This is a post-battle departmental return."
+    ],
+    [
+      "George F. Nafziger · 776NXAA · Royal Navy forces, 1776",
+      "https://web.archive.org/web/20170125180806id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776NXAA.pdf",
+      "Page 2 lists Martin under Newfoundland. The station is broader than the ship’s reported June service on the St. Lawrence."
     ]
   ],
   "view": [
@@ -245,6 +260,10 @@
               {
                 "name": "Antoine Gautier",
                 "role": "Local guide, motives uncertain"
+              },
+              {
+                "name": "Thomas Hartley",
+                "role": "Lieutenant colonel, commander of the fifth division in reserve"
               }
             ]
           },
@@ -422,7 +441,7 @@
             "name": "Martin · River patrol",
             "short": "Martin",
             "kind": "Royal Navy",
-            "note": "Martin was among the ships that encountered Thompson’s men near the river road. She also appears by name in the account of McCalla’s service.",
+            "note": "The action account identifies Martin on the river. The ship had accompanied the May relief, but the annual station list does not place her on this date.",
             "at": [
               20,
               15
@@ -450,7 +469,10 @@
             "kind": "Reinforcements",
             "note": "Marshall credits General Nesbit with reaching the rear. The Journal confirms that men came ashore between the Americans and their boats. The exact command and regiments need verification.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "General Nesbitt"
+            ]
           },
           {
             "id": "gra",
@@ -459,7 +481,10 @@
             "kind": "British detachment",
             "note": "A Major Grant is credited with reaching the bridge on the Rivière du Loup, farther west. Carleton subsequently allowed the retreat to continue.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Major Grant"
+            ]
           },
           {
             "id": "car",
@@ -472,7 +497,524 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9,
+          10
+        ]
+      },
+      "summary": "A June 12 letter from Sorel names Maxwell, St. Clair, Wayne, Irvine and Hartley in reserve. It gives about 1,500 rank and file plus officers and 250 left with the boats. The Journal estimates about 2,000. Nafziger’s June 12 list confirms the four parent regiments in Canada. The June 13 prisoner report rules out a capture on June 16.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Continental army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Thompson",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and allied",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Fraser",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Guy Carleton",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "tho": {
+          "name": "Thompson · Expedition command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Thompson",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Antoine Gautier",
+              "role": "Local guide, motives uncertain",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Thomas Hartley",
+              "role": "Lieutenant colonel, commander of the fifth division in reserve",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "The guide’s name comes from the later account. The Sorel writer mentions poor guidance without assigning a motive."
+        },
+        "stc": {
+          "name": "St. Clair · 2nd Pennsylvania Battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Arthur St. Clair",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8
+              ]
+            }
+          ]
+        },
+        "way": {
+          "name": "Wayne · 4th Pennsylvania Battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Wayne",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8
+              ]
+            }
+          ]
+        },
+        "irv": {
+          "name": "Irvine · 6th Pennsylvania Battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Irvine",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Daniel McCalla",
+              "role": "Chaplain with Irvine when captured, attached to St. Clair’s men",
+              "rating": "documented",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Four enlisted men",
+              "role": "With the captured group, identities to verify",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "McCauley is the spelling in the postscript. The Journal identifies the chaplain as McCalla."
+        },
+        "max": {
+          "name": "Maxwell · 2nd New Jersey",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "gua": {
+          "name": "Landing guard · Pointe-du-Lac",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          }
+        },
+        "fra": {
+          "name": "Fraser · Main position",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Fraser",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "reg": {
+          "name": "Detachments · Near the town",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "children": [
+            {
+              "name": "47th Foot",
+              "role": "Including Craig’s light company",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "29th Foot",
+              "role": "Reported with Maclean",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "James Henry Craig",
+              "role": "Captain, 47th Foot, light infantry",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "Craig’s light company is more firmly identified than the station of the 29th."
+        },
+        "mil": {
+          "name": "Local militia · Report to Fraser",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "note": "A report from the district and the later capture of stragglers are separate activities."
+        },
+        "mar": {
+          "name": "Martin · River patrol",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "note": "The other records establish service on the river without confirming the ship’s exact position on June 8."
+        },
+        "tra": {
+          "name": "Ships in the river · Reinforcements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "note": "The specific vessels carrying the reinforcements have not been matched to their passengers."
+        },
+        "nes": {
+          "name": "Nesbitt · Landing in the rear",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General Nesbitt",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "Marshall uses Nesbit. The Journal supports the arrival of troops in the rear."
+        },
+        "gra": {
+          "name": "Grant · Bridge detachment",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Grant",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "car": {
+          "name": "Carleton · Army command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

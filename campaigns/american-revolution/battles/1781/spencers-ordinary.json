@@ -11,7 +11,7 @@
     "Lafayette followed Cornwallis toward Williamsburg. A British foraging party under John Graves Simcoe had gone toward the Chickahominy to destroy boats and gather provisions. As the party returned with cattle, Anthony Wayne sent a detachment under Richard Butler to intercept it.",
     "An ordinary was a tavern. At the road junction by Spencer’s the head and rear of Simcoe’s column had come together, but some of the mounted men had gone to a nearby farm. Neither commander knew how close the other’s main army was."
   ],
-  "review": "Hatch and the modern article favor Richard Butler. Lossing says Percival and other sources have John. The 570 and 400 are summary figures. Reconcile McPherson’s rank and party size, Althaus’s affiliation, the location of Lee’s farm and the very different British and American loss claims. The online article’s count is not a return agreed by both sides.",
+  "review": "Lafayette’s report names Colonel Butler, Major McPherson, Call and Willis. The National Park Service identifies Richard Butler. Heitman records Richard as colonel and Percival as lieutenant. The estimates of 570 and 400 are provisional. Simcoe’s and Lafayette’s accounts of losses differ sharply.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,31 @@
       "Wikipedia · Battle of Spencer's Ordinary",
       "https://en.wikipedia.org/wiki/Battle_of_Spencer%27s_Ordinary",
       "Source for the two estimates, the cattle convoy, Armstrong, details of the advance guard and discussion of competing identifications of Butler."
+    ],
+    [
+      "George F. Nafziger · 781FAY · British forces under Cornwallis, 1 June 1781",
+      "https://web.archive.org/web/20161222175710id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781FAY.pdf",
+      "The strength of the Rangers and the Hessian jäger company on 1 June. North Carolina Volunteers listed separately."
+    ],
+    [
+      "John Graves Simcoe · Military Journal of the Queen’s Rangers",
+      "https://archive.org/details/simcoesmilitaryj00simc",
+      "Pages 225–235. Armstrong, Shank, Barney, Ewald, Althause and Branson, the convoy, Rangers’ losses and the estimate of opposing numbers."
+    ],
+    [
+      "Lafayette · Memoirs, Correspondence and Manuscripts, 1837",
+      "https://archive.org/details/memoirscorrespon00lafarich",
+      "Additional correspondence, pp. 524–525. Lafayette on Colonel Butler, McPherson’s 50 and 50, Call, Willis and support under Hamilton."
+    ],
+    [
+      "Benjamin Franklin Stevens, ed. · The Campaign in Virginia, 1781, vol. II",
+      "https://archive.org/details/campaigninvirgin02stevuoft",
+      "Cornwallis to Clinton, Williamsburg, on the 26 June action. Simcoe, the Rangers, the jägers and casualties."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Service entries for Richard and Percival Butler, William Macpherson, Richard Call and John Willis. Commissions do not establish the day’s command."
     ]
   ],
   "view": [
@@ -194,7 +219,7 @@
             "commanders": [
               "Richard Butler"
             ],
-            "note": "Colonel Richard Butler led the detached force, leaving part of the Continentals in support. The identity of the commander is disputed in older histories.",
+            "note": "Hatch identifies Richard Butler. His commission fits Lafayette’s reference to Colonel Butler. Lossing names Percival, whose service record shows him as a lieutenant at the time.",
             "at": [
               -41,
               -26
@@ -211,7 +236,7 @@
             "commanders": [
               "William McPherson"
             ],
-            "note": "William McPherson led the foremost men. The article gives about fifty horse and fifty infantry in the forward party. Lossing describes about 120 horse in the wider detachment.",
+            "note": "Lafayette reports Major McPherson with 50 light infantry mounted behind 50 dragoons. Lossing’s larger count describes the horse in the wider detachment.",
             "at": [
               -27,
               -16
@@ -221,7 +246,7 @@
             "children": [
               {
                 "name": "Pennsylvania horse",
-                "role": "William McPherson",
+                "role": "50 dragoons · Pennsylvania affiliation less certain",
                 "offset": [
                   -2.1,
                   0
@@ -229,7 +254,7 @@
               },
               {
                 "name": "Light infantry",
-                "role": "Forward detachment",
+                "role": "50 riding with the dragoons",
                 "offset": [
                   2.1,
                   0
@@ -246,7 +271,7 @@
             "commanders": [
               "Richard Call"
             ],
-            "note": "Major Richard Call and Major John Willis brought two Virginia parties to the fighting near the tavern. Which company took which path through the woods is uncertain.",
+            "note": "Lafayette calls the two leaders Major Call and Major Willis. Heitman dates Richard Call’s Continental majority to 1782. Whether he held a separate Virginia appointment in June 1781 is uncertain.",
             "at": [
               -44,
               -16
@@ -393,32 +418,563 @@
             "name": "Althaus · Attached party",
             "short": "Althaus",
             "kind": "Light troops",
-            "note": "The online article groups Captain Johann Althaus with the jägers. Lossing’s plan distinguishes Althouse’s riflemen from Ewald’s jägers. The two markers keep that distinction without fixing his regiment.",
+            "note": "Simcoe distinguishes Captain Althause’s mounted rifle company from Ewald’s jägers. The name also appears as Althaus or Althouse.",
             "at": [
               16,
               11
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Spencer’s Ordinary"
+            "location": "Southeast of Spencer’s Ordinary",
+            "commanders": [
+              "Capt. Althause"
+            ]
           },
           {
             "id": "esc",
             "name": "Cattle escort · Road party",
             "short": "Cattle escort",
             "kind": "Detached men",
-            "note": "A party went ahead toward Williamsburg with the cattle. Its number and precise parent corps are unknown. It is included in the foraging column.",
+            "note": "Simcoe names Branson and North Carolina Loyalists as the collectors. He sent Branson, the drivers and cattle on toward Williamsburg. The number of escorts is unknown.",
             "at": [
               30,
               10
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Williamsburg road"
+            "location": "North of Williamsburg road",
+            "commanders": [
+              "Capt. Branson"
+            ],
+            "roster": [
+              {
+                "name": "North Carolina Loyalists",
+                "role": "Collected cattle with Branson"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The monthly return gives 317 Rangers and 57 Hessian jägers. It cannot fix the foraging strength. Lafayette’s Colonel Butler and Hatch’s Richard fit the commissions in Heitman. Lafayette specifies 50 light infantry and 50 dragoons for McPherson. Simcoe separates Ewald and Althause and names Branson with the drivers. His estimate of at least 1,200 opponents exceeds the modern figure of 570.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Advance guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Butler",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2,
+                4,
+                7,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 570,
+            "rating": "disputed",
+            "sources": [
+              4,
+              6
+            ]
+          }
+        },
+        {
+          "name": "Returning column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Graves Simcoe",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 400,
+            "rating": "limited",
+            "sources": [
+              4,
+              5,
+              6
+            ]
+          }
+        }
+      ],
+      "units": {
+        "but": {
+          "name": "Butler · Continentals",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Butler",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2,
+                4,
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        "mcp": {
+          "name": "McPherson · Forward party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William McPherson",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                7,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Pennsylvania horse",
+              "role": "50 dragoons · Pennsylvania affiliation less certain",
+              "rating": "limited",
+              "sources": [
+                2,
+                4,
+                7
+              ]
+            },
+            {
+              "name": "Light infantry",
+              "role": "50 riding with the dragoons",
+              "rating": "documented",
+              "sources": [
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        "cal": {
+          "name": "Call · Virginians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Call",
+              "rating": "limited",
+              "sources": [
+                4,
+                7,
+                9
+              ]
+            }
+          ],
+          "note": "The surname and the major’s role occur in Lafayette. Heitman’s rank date complicates the full identification."
+        },
+        "wil": {
+          "name": "Willis · Virginians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              7,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Willis",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        "sim": {
+          "name": "Simcoe · Queen’s Rangers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Graves Simcoe",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "arm": {
+          "name": "Armstrong · Infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Armstrong",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Rangers infantry",
+              "role": "Richard Armstrong",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Light companies",
+              "role": "Detached toward the woods",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "sha": {
+          "name": "Shank · Horse at Lee’s",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Shank",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Horse at Lee’s",
+              "role": "Captain Shank",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            },
+            {
+              "name": "Outlying watch",
+              "role": "Trumpeter Barney",
+              "rating": "documented",
+              "sources": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        "ewa": {
+          "name": "Ewald · Jägers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              5,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ewald",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "alt": {
+          "name": "Althaus · Attached party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Capt. Althause",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "esc": {
+          "name": "Cattle escort · Road party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Capt. Branson",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "North Carolina Loyalists",
+              "role": "Collected cattle with Branson",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

@@ -11,7 +11,7 @@
     "With Savannah in British hands, Augustine Prévost sent a small force by sea to Port Royal Island. The garrison abandoned Fort Lyttelton as the ships approached. Benjamin Lincoln sent William Moultrie south to hold Beaufort.",
     "The opponents came onto the island by different routes. Moultrie crossed from the mainland by ferry. The British landed on the western shore. They met inland at Gray’s Hill on February 3."
   ],
-  "review": "Marshall and Lossing spell the British commander’s name Gardiner. The modern article gives William Gardner. Lossing has about two hundred men with Moultrie against the article’s 300 militia and twenty regulars. Verify the two British regimental detachments and how many of the men overtaken in the pursuit were held.",
+  "review": "Moultrie counted nearly 300 crossing the ferry, nine Continentals in the action and about fifteen light horse. Barnwell brought off seven prisoners after the British recovered eight. One company of the 16th and two of the 60th are identified. The commander’s surname appears as Gardner or Gardiner.",
   "accuracy": "The island outline is simplified. The boat marker shows the approach by sea. The road and both landings are approximate. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -28,6 +28,26 @@
       "Wikipedia · Battle of Beaufort",
       "https://en.wikipedia.org/wiki/Battle_of_Beaufort",
       "Names the two British regiments, DeTreville, the artillery company leaders and the two arrivals. Identifies the ferry, landing site, hill and differing prisoner counts."
+    ],
+    [
+      "George F. Nafziger · 779NXAC · Battle of Savannah, 1779",
+      "https://web.archive.org/web/20170125181113id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779NXAC.PDF",
+      "British list for the later Savannah operation, Vigilant. Evidence of service in the region only."
+    ],
+    [
+      "William Moultrie · Memoirs of the American Revolution, vols. 1–2",
+      "https://archive.org/details/memoirsofamerica12moul",
+      "Pages 291–297, February 4 report to Lincoln, Chehaw postscript, Bull’s orders and Moultrie’s order acknowledging the previous day’s action."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, I",
+      "https://archive.org/details/memoirsofwarin01leeh",
+      "Page 77, Port Royal, Major Gardner and 200 men."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 339–341. General Bull, nine regulars, Charlestown battalion and the January call for volunteers."
     ]
   ],
   "view": [
@@ -204,14 +224,16 @@
             "commanders": [
               "John DeTreville"
             ],
-            "note": "Captain John DeTreville commanded the company at the fort. He abandoned it on learning of the approaching force. Its later strength in the field is uncertain.",
+            "note": "The fort marker ends with the withdrawal. Moultrie counts Captain De Treville, two officers and six privates as the only Continentals in the action. Their marker returns with the field force.",
             "at": [
               33,
               24
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Fort Lyttelton"
+            "location": "Fort Lyttelton",
+            "people": 9,
+            "estimate": false
           },
           {
             "id": "mou",
@@ -221,14 +243,24 @@
             "commanders": [
               "William Moultrie"
             ],
-            "note": "Brigadier General William Moultrie came from the mainland at Lincoln’s direction. The modern account places a few Continentals alongside the militia.",
+            "note": "Moultrie reported nearly 300 across the ferry by sunset. His postscript excludes the Chehaw company sent back before the action. The crossing figure cannot be read as a roll for the field.",
             "at": [
               -2,
               -39
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Mainland ferry"
+            "location": "North of Mainland ferry",
+            "roster": [
+              {
+                "name": "General Bull",
+                "role": "With Moultrie at Beaufort"
+              },
+              {
+                "name": "Mr. Kinlock",
+                "role": "Aide in Moultrie’s report"
+              }
+            ]
           },
           {
             "id": "mil",
@@ -246,10 +278,10 @@
           },
           {
             "id": "art",
-            "name": "Charleston · Two artillery companies",
+            "name": "Charlestown artillery · Volunteers",
             "short": "Charleston",
             "kind": "South Carolina artillery",
-            "note": "The modern account names two former members of Congress among the officers.",
+            "note": "A detachment from the town battalion served under Captains Heyward and Rutledge. McCrady records eighty volunteers accepted in January. The number present on February 3 is uncertain.",
             "at": [
               -14,
               -39
@@ -274,17 +306,28 @@
                 ]
               }
             ],
-            "location": "Northwest of Mainland ferry"
+            "location": "Northwest of Mainland ferry",
+            "roster": [
+              {
+                "name": "Benjamin Wilkins",
+                "role": "Lieutenant, died the following day according to Moultrie"
+              }
+            ]
           },
           {
             "id": "hor",
-            "name": "Light horse · Pursuing party",
+            "name": "Barnwell · Light horse",
             "short": "Light horse",
             "kind": "Mounted militia",
-            "note": "A small company of mounted militia followed Gardner toward the boats. It could not hold all the prisoners taken.",
+            "note": "Moultrie reports about fifteen riders with Barnwell. They took a captain, two sergeants and twelve privates. The British recovered the captain, one sergeant and six privates, leaving seven in Barnwell’s custody.",
             "rows": 2,
             "columns": 2,
-            "icon": "rider"
+            "icon": "rider",
+            "commanders": [
+              "John Barnwell"
+            ],
+            "people": 15,
+            "estimate": true
           }
         ]
       },
@@ -316,7 +359,7 @@
             "commanders": [
               "William Gardner"
             ],
-            "note": "Major William Gardner, also recorded as Gardiner, brought detachments from two regiments. The detachment at the ferry came from this force.",
+            "note": "Lee gives 200 under Major Gardner. Marshall and McCrady use Gardiner. Moultrie identifies one company of the 16th and two of the 60th. The ferry party was drawn from this force.",
             "people": 200,
             "estimate": true,
             "rows": 2,
@@ -324,7 +367,7 @@
             "children": [
               {
                 "name": "16th Foot",
-                "role": "Detachment",
+                "role": "One light infantry company",
                 "offset": [
                   -2.1,
                   0
@@ -332,7 +375,7 @@
               },
               {
                 "name": "60th Foot",
-                "role": "Royal Americans",
+                "role": "Two light infantry companies",
                 "offset": [
                   2.1,
                   0
@@ -351,7 +394,398 @@
           }
         ]
       }
-    ]
+    ],
+    "strengthAt": "Forces in the February 3 action, with British strength estimated for the expedition",
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4
+        ]
+      },
+      "summary": "No battle return in the collection. Vigilant appears again at Savannah. Moultrie reports nearly 300 over the ferry, then explicitly counts nine Continentals in the action. He gives one company of the 16th and two of the 60th. His listed prisoners and recaptures leave one sergeant and six privates with Captain Barnwell.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Moultrie’s detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Moultrie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Gardner’s expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Gardner",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "det": {
+          "name": "DeTreville · Fort Lyttelton",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John DeTreville",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 9,
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "note": "This count applies to the later action. The size of the former fort garrison may have differed."
+        },
+        "mou": {
+          "name": "Moultrie · South Carolina force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Moultrie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "General Bull",
+              "role": "With Moultrie at Beaufort",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Mr. Kinlock",
+              "role": "Aide in Moultrie’s report",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Lowcountry · South Carolina militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          }
+        },
+        "art": {
+          "name": "Charlestown artillery · Volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Edward Rutledge",
+              "role": "Company commander",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Thomas Heyward Jr.",
+              "role": "Company commander",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Benjamin Wilkins",
+              "role": "Lieutenant, died the following day according to Moultrie",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "hor": {
+          "name": "Barnwell · Light horse",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Barnwell",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 15,
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          }
+        },
+        "vig": {
+          "name": "Vigilant · Escort and flotilla",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "note": "The ship represents the approach by sea. The exact composition of the flotilla is unconfirmed."
+        },
+        "gar": {
+          "name": "Gardner · Infantry detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Gardner",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 200,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "16th Foot",
+              "role": "One light infantry company",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "60th Foot",
+              "role": "Two light infantry companies",
+              "rating": "documented",
+              "sources": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        "fer": {
+          "name": "Ferry party · Detached infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "note": "Moultrie learned that the British had changed direction toward the ferry. The article describes a detached party."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -398,7 +832,7 @@
       "time": "1–2 Feb",
       "title": "Two arrivals",
       "focus": "Deveaux plantation",
-      "caption": "Moultrie crosses on February 1 and occupies Beaufort. The next day Gardner lands at the Deveaux plantation. His party sent toward the ferry encounters Americans and returns.",
+      "caption": "Moultrie crosses with the militia and occupies Beaufort. Gardner lands at the Deveaux plantation. A party heading toward the ferry encounters Americans and returns.",
       "why": "The two columns are converging from different parts of the island. Gray’s Hill stands between the ferry and Beaufort.",
       "watch": {
         "gar": "Lands on the western shore",
@@ -521,6 +955,10 @@
         "hor": [
           20,
           4
+        ],
+        "det": [
+          9,
+          -13
         ]
       },
       "locations": {
@@ -528,7 +966,8 @@
         "mou": "Southeast of Gray’s Hill",
         "mil": "South of Gray’s Hill",
         "art": "East of Gray’s Hill",
-        "hor": "North of Beaufort"
+        "hor": "North of Beaufort",
+        "det": "East of Gray’s Hill"
       }
     },
     {
@@ -565,6 +1004,10 @@
         "vig": [
           -46,
           19
+        ],
+        "det": [
+          17,
+          -7
         ]
       },
       "locations": {
@@ -573,7 +1016,8 @@
         "mou": "West of Beaufort",
         "mil": "South of Gray’s Hill",
         "art": "North of Beaufort",
-        "vig": "Southwest of Western landing"
+        "vig": "Southwest of Western landing",
+        "det": "Northwest of Beaufort"
       }
     }
   ]

@@ -11,7 +11,7 @@
     "Howe occupied Philadelphia on September 26. Much of his army camped to the north in Germantown. Washington tried to bring four separate columns together there at first light.",
     "The two Continental columns came by different roads, with militia on the outside of each. Fog and the stand at Benjamin Chew’s house, Cliveden, left the men ahead unsure of what was happening behind them."
   ],
-  "review": "Check the strength of Musgrave’s party at Cliveden, the exact route by which Stephen met Wayne and the time Cornwallis reached the field. Some lists include late reinforcements in the garrison total. The separate roster has 11,200 Americans including cavalry. Verify acting command in Woodford’s absence.",
+  "review": "The Trust counts about 11,000 Americans and 9,000 British. Nafziger adds 200 cavalry to 11,000 infantry and militia. Connecticut identifies four regiments with McDougall. The British return lists Du Corps. Trussell gives six companies and 120 men with Musgrave, Marshall five companies. Woodford was absent. Acting command remains uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -38,6 +38,51 @@
       "British Battles · Germantown",
       "https://www.britishbattles.com/war-of-the-revolution-1775-to-1783/battle-of-germantown/",
       "American and British formations, the fighting at Cliveden and the course of Greene’s column."
+    ],
+    [
+      "George F. Nafziger · 777JAI · Battle of Germantown, 4 October 1777",
+      "https://web.archive.org/web/20161224021103id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777JAI.pdf",
+      "Pages 1–2, militia, columns, reserve, cavalry, British wings and reinforcements. Note the repeated Guards entry, the two unengaged regiments and the separate 200 cavalry."
+    ],
+    [
+      "George F. Nafziger · 777XAB · British Army organization, 1777 campaign",
+      "https://web.archive.org/web/20161224021142id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAB.pdf",
+      "Philadelphia expedition and New York garrison. Check the 42nd and compare Stirn’s brigade with the October casualty return."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "October 3 order of march, report to Congress of October 5, pp. 307–310, and October correspondence on the loss of Nash and Woodford’s absence, pp. 319–322."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "October 4 return at German Town, p. 137 and following, and October 5 orders on Musgrove and the 40th. Compare the June 24 brigades with the October returns."
+    ],
+    [
+      "John B. B. Trussell, Jr. · The Battle of Germantown",
+      "https://archive.org/details/battleofgermanto00penn",
+      "British dispositions, p. 2 on Musgrave and six companies, and the account of the 9th Virginia, the Guards, Cornwallis and the death of Agnew."
+    ],
+    [
+      "Connecticut Adjutant General · Record of Service of Connecticut Men in the War of the Revolution",
+      "https://archive.org/details/recordofserviceo00conn",
+      "Connecticut Line, pp. 127–129. Regimental table, McDougall’s four colonels, an officer’s report to Trumbull, the late arrival of Prentice and the regiments retained by Parsons."
+    ],
+    [
+      "William S. Stryker, ed. · Official Register of the Officers and Men of New Jersey",
+      "https://archive.org/details/officialregister00newjuoft",
+      "Official roster, entries for William Alexander, Maxwell, Dayton, Ogden and Shreve. Compare the reserve assignment with the dates of the regimental commissions."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Regimental entries for Stone, Hall, Hazen, Harmar, the Virginia officers, McDougall’s four colonels and the North Carolina officers. Compare Gibson’s transfer date with Mathews’s capture."
+    ],
+    [
+      "Charles J. Stillé · Major-General Anthony Wayne and the Pennsylvania Line",
+      "https://archive.org/details/majorgeneralanth01stil",
+      "Spring organization, Stewart’s attachment and chapter on Germantown, pp. 94–97, including Wayne’s account of Conway."
     ]
   ],
   "view": [
@@ -336,7 +381,13 @@
                 ]
               }
             ],
-            "location": "West of Chestnut Hill"
+            "location": "West of Chestnut Hill",
+            "roster": [
+              {
+                "name": "James Irvine’s brigade",
+                "role": "Pennsylvania militia in the Nafziger roster, precise attendance uncertain"
+              }
+            ]
           },
           {
             "id": "sul",
@@ -419,7 +470,21 @@
                 ]
               }
             ],
-            "location": "Chestnut Hill"
+            "location": "Chestnut Hill",
+            "roster": [
+              {
+                "name": "Allen McLane’s horse",
+                "role": "Attached in Nafziger’s right column"
+              },
+              {
+                "name": "Moylan’s light dragoons",
+                "role": "Detachment assigned to the right"
+              },
+              {
+                "name": "Bland’s light dragoons",
+                "role": "Detachment assigned to the right"
+              }
+            ]
           },
           {
             "id": "way",
@@ -615,7 +680,9 @@
             "short": "Stirling",
             "kind": "Reserve",
             "commanders": [
-              "Lord Stirling"
+              "William Alexander, Lord Stirling",
+              "Francis Nash",
+              "Henry Knox"
             ],
             "note": "Lord Stirling directed the reserve. Francis Nash was mortally wounded. Henry Knox favored reducing Cliveden before going on.",
             "rows": 2,
@@ -711,7 +778,7 @@
             "commanders": [
               "Nathanael Greene"
             ],
-            "note": "Major General Nathanael Greene brought his division, Adam Stephen’s and Alexander McDougall’s brigade down the Limekiln road. The 9th Virginia has a separate marker.",
+            "note": "Greene led the inner left. The 9th Virginia has a separate marker. The roster names John Gibson with the 6th, but Heitman dates his promotion there to October 25. Acting command on October 4 remains uncertain.",
             "at": [
               30,
               -34
@@ -752,7 +819,7 @@
                 ]
               },
               {
-                "name": "6th Virginia · John Gibson",
+                "name": "6th Virginia",
                 "role": "Weedon",
                 "offset": [
                   -6.3,
@@ -784,7 +851,13 @@
                 ]
               }
             ],
-            "location": "North of Luken’s Mill"
+            "location": "North of Luken’s Mill",
+            "roster": [
+              {
+                "name": "Sheldon’s light dragoons",
+                "role": "With Pulaski, assigned to the left in Nafziger"
+              }
+            ]
           },
           {
             "id": "nin",
@@ -793,7 +866,10 @@
             "kind": "Muhlenberg’s brigade",
             "note": "Part of Greene’s division. Mathews and many of his men were captured after advancing well beyond their supports.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "George Mathews"
+            ]
           },
           {
             "id": "ste",
@@ -878,7 +954,7 @@
             "commanders": [
               "Alexander McDougall"
             ],
-            "note": "Alexander McDougall’s brigade moved on the outside of Greene’s column.",
+            "note": "Connecticut’s service record and the officer’s report identify four regiments. Prentice’s 1st arrived later. The 2nd, under Charles Webb, remained with Parsons in the Hudson district.",
             "at": [
               44,
               -26
@@ -887,43 +963,35 @@
             "columns": 2,
             "children": [
               {
-                "name": "1st Connecticut",
-                "role": "Continental infantry",
-                "offset": [
-                  -4.2,
-                  -2
-                ]
-              },
-              {
-                "name": "2nd Connecticut",
-                "role": "Continental infantry",
-                "offset": [
-                  0,
-                  -2
-                ]
-              },
-              {
                 "name": "4th Connecticut",
-                "role": "Continental infantry",
+                "role": "John Durkee’s regiment",
                 "offset": [
-                  4.2,
-                  -2
+                  -6.3,
+                  0
                 ]
               },
               {
-                "name": "5th Connecticut · Philip Burr Bradley",
-                "role": "Continental infantry",
+                "name": "5th Connecticut",
+                "role": "Philip Burr Bradley’s regiment",
                 "offset": [
                   -2.1,
-                  2
+                  0
                 ]
               },
               {
                 "name": "7th Connecticut",
-                "role": "Continental infantry",
+                "role": "Heman Swift’s regiment",
                 "offset": [
                   2.1,
-                  2
+                  0
+                ]
+              },
+              {
+                "name": "8th Connecticut",
+                "role": "John Chandler’s regiment",
+                "offset": [
+                  6.3,
+                  0
                 ]
               }
             ],
@@ -959,7 +1027,11 @@
                 ]
               }
             ],
-            "location": "Northeast of Luken’s Mill"
+            "location": "Northeast of Luken’s Mill",
+            "commanders": [
+              "William Smallwood",
+              "David Forman"
+            ]
           }
         ]
       },
@@ -1032,7 +1104,7 @@
             "commanders": [
               "Wilhelm von Knyphausen"
             ],
-            "note": "Wilhelm von Knyphausen held the western wing toward the Schuylkill. Carl von Donop’s grenadiers were among the supports.",
+            "note": "The October 4 casualty return names Du Corps. The campaign roster places Erbprinz in New York despite its appearance in the two battle lists. The strength and timing of Donop’s reinforcements remain uncertain.",
             "at": [
               -38,
               16
@@ -1049,7 +1121,7 @@
                 ]
               },
               {
-                "name": "Erbprinz Regiment",
+                "name": "Regiment du Corps",
                 "role": "Johann Daniel Stirn’s brigade",
                 "offset": [
                   0,
@@ -1153,7 +1225,11 @@
                 ]
               }
             ],
-            "location": "West of Market Square"
+            "location": "West of Market Square",
+            "commanders": [
+              "Charles Grey",
+              "James Agnew"
+            ]
           },
           {
             "id": "gra",
@@ -1163,7 +1239,7 @@
             "commanders": [
               "James Grant"
             ],
-            "note": "Major General James Grant’s two brigades occupied ground east of the main road.",
+            "note": "Grant’s brigades held the right. Nafziger specifically excludes the 28th and 27th from the fighting. A later account disagrees about the 27th.",
             "at": [
               16,
               19
@@ -1227,7 +1303,7 @@
             "name": "Guards and Rangers · Howe’s right",
             "short": "Guards and Rangers",
             "kind": "British and Loyalist troops",
-            "note": "Edward Mathew’s Guards and the Queen’s Rangers met McDougall. The Guards battalions combined companies from three regiments.",
+            "note": "The Guards and Rangers were involved on Howe’s right. Trussell places the Guards in reserve. Count the brigade once despite its repetition in the battle sheet.",
             "at": [
               37,
               17
@@ -1268,7 +1344,11 @@
                 ]
               }
             ],
-            "location": "South of Luken’s Mill"
+            "location": "South of Luken’s Mill",
+            "commanders": [
+              "Edward Mathew",
+              "James Wemyss"
+            ]
           },
           {
             "id": "cor",
@@ -1276,7 +1356,7 @@
             "short": "Cornwallis",
             "kind": "Reinforcements",
             "commanders": [
-              "Lord Cornwallis"
+              "Charles, Lord Cornwallis"
             ],
             "note": "Lord Cornwallis marched from the city. The grenadiers under Henry Monckton belong to the reinforcement column.",
             "rows": 2,
@@ -1302,7 +1382,1606 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Washington’s report supports the four columns and reserve. Connecticut’s record identifies four regiments with McDougall. The 1st arrived later and Webb’s 2nd remained on the Hudson. Nafziger counts 200 cavalry separately and repeats the Guards. His sheet marks the 27th and 28th unengaged. The October casualty return names Du Corps rather than Erbprinz. Musgrave’s party is estimated at 120, with five or six companies.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "George Washington’s four columns",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 11000,
+            "rating": "documented",
+            "sources": [
+              4,
+              6
+            ]
+          }
+        },
+        {
+          "name": "William Howe’s army and reinforcements",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                9
+              ]
+            }
+          ],
+          "people": {
+            "value": 9000,
+            "rating": "documented",
+            "sources": [
+              4,
+              6,
+              10
+            ]
+          }
+        }
+      ],
+      "units": {
+        "arm": {
+          "name": "Armstrong · Right militia column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Armstrong",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "James Potter’s Pennsylvania militia",
+              "role": "Pennsylvania militia",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "1st Philadelphia City Troop",
+              "role": "Pennsylvania militia",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "James Irvine’s brigade",
+              "role": "Pennsylvania militia in the Nafziger roster, precise attendance uncertain",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "The city troop appears as a detachment. The Irvine entry in the battle sheet has no separate number or firm location."
+        },
+        "sul": {
+          "name": "Sullivan · Main column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Sullivan",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Maryland",
+              "role": "John Hoskins Stone’s brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "3rd Maryland",
+              "role": "Stone",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "7th Maryland",
+              "role": "Stone",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "1st Delaware · David Hall",
+              "role": "Stone",
+              "rating": "documented",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "2nd Maryland",
+              "role": "Moses Hazen’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "4th Maryland · Josias Hall",
+              "role": "Hazen",
+              "rating": "documented",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "6th Maryland",
+              "role": "Hazen",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "2nd Canadian · Moses Hazen",
+              "role": "Hazen",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Allen McLane’s horse",
+              "role": "Attached in Nafziger’s right column",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Moylan’s light dragoons",
+              "role": "Detachment assigned to the right",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Bland’s light dragoons",
+              "role": "Detachment assigned to the right",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "The service register prints John Hawkins Stone and records his wound here. The battle roster uses Hoskins. The cavalry entries are column attachments."
+        },
+        "way": {
+          "name": "Wayne · Pennsylvania division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Wayne",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                8,
+                14
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Pennsylvania",
+              "role": "Thomas Hartley’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                14
+              ]
+            },
+            {
+              "name": "2nd Pennsylvania",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                14
+              ]
+            },
+            {
+              "name": "7th Pennsylvania",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                14
+              ]
+            },
+            {
+              "name": "10th Pennsylvania",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                14
+              ]
+            },
+            {
+              "name": "Hartley’s Additional",
+              "role": "Hartley",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "4th Pennsylvania",
+              "role": "Richard Humpton’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                14
+              ]
+            },
+            {
+              "name": "5th Pennsylvania",
+              "role": "Humpton",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                14
+              ]
+            },
+            {
+              "name": "8th Pennsylvania",
+              "role": "Humpton",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                14
+              ]
+            },
+            {
+              "name": "11th Pennsylvania",
+              "role": "Humpton",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                13,
+                14
+              ]
+            }
+          ],
+          "note": "Nafziger names only the 2nd Pennsylvania Brigade under Wayne. The roster and earlier division table are broader than this entry."
+        },
+        "con": {
+          "name": "Conway · 3rd Pennsylvania brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Conway",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                8,
+                14
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd Pennsylvania",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "6th Pennsylvania · Josiah Harmar",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "9th Pennsylvania",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "12th Pennsylvania",
+              "role": "Continental infantry",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "Washington identifies the brigade as the source of Sullivan’s advance party."
+        },
+        "max": {
+          "name": "Maxwell · New Jersey brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6,
+              8,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6,
+              8,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                6,
+                8,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st New Jersey · Matthias Ogden",
+              "role": "Reserve",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "2nd New Jersey · Israel Shreve",
+              "role": "Reserve",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "3rd New Jersey · Elias Dayton",
+              "role": "Reserve",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "4th New Jersey",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "The brigade began in reserve. That assignment does not put every company at Cliveden."
+        },
+        "nas": {
+          "name": "Stirling · Reserve with Nash and Knox",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Alexander, Lord Stirling",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                8,
+                12
+              ]
+            },
+            {
+              "name": "Francis Nash",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Henry Knox",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st North Carolina · Thomas Clark",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "2nd North Carolina",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "3rd North Carolina · Jethro Sumner",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "4th North Carolina",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "5th North Carolina",
+              "role": "Reserve",
+              "rating": "documented",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "6th North Carolina",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "7th North Carolina · James Hogun",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "8th North Carolina",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "9th North Carolina",
+              "role": "Reserve",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Continental artillery · Henry Knox",
+              "role": "Reserve",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "Nash’s brigade and Maxwell’s formed the reserve. The register records Buncombe wounded here. A brigade entry alone does not prove the attendance of all nine regiments."
+        },
+        "gre": {
+          "name": "Greene · Inner left column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nathanael Greene",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                8,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Virginia · James Hendricks",
+              "role": "Peter Muhlenberg’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "5th Virginia · Josiah Parker",
+              "role": "Muhlenberg",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "13th Virginia · William Russell",
+              "role": "Muhlenberg",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "2nd Virginia · Richard Parker",
+              "role": "George Weedon’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "6th Virginia",
+              "role": "Weedon",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "10th Virginia · Edward Stevens",
+              "role": "Weedon",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "14th Virginia · Charles Lewis",
+              "role": "Weedon",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "Pennsylvania State Regiment · Walter Stewart",
+              "role": "Weedon",
+              "rating": "disputed",
+              "sources": [
+                3,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Sheldon’s light dragoons",
+              "role": "With Pulaski, assigned to the left in Nafziger",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "Stillé associates Stewart with Sullivan. The roster places him with Weedon. Gibson’s October 25 commission does not establish who led the 6th here."
+        },
+        "nin": {
+          "name": "9th Virginia · Colonel George Mathews",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              10,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              10,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Mathews",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                10,
+                13
+              ]
+            }
+          ]
+        },
+        "ste": {
+          "name": "Stephen · Virginia division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Adam Stephen",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd Virginia · William Heth",
+              "role": "3rd Virginia brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "7th Virginia · Alexander McClanachan",
+              "role": "3rd Virginia brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "11th Virginia · Christian Febiger",
+              "role": "3rd Virginia brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "15th Virginia",
+              "role": "3rd Virginia brigade",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "4th Virginia · Robert Lawson",
+              "role": "Charles Scott’s brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "8th Virginia · Abraham Bowman",
+              "role": "Scott",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "12th Virginia · James Wood",
+              "role": "Scott",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                13
+              ]
+            }
+          ],
+          "note": "Washington confirms Woodford’s absence. The battle roster calls his brigade the 3rd Virginia and the sheet calls it the 1st. The acting commander is unresolved."
+        },
+        "mc": {
+          "name": "McDougall · Connecticut brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander McDougall",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                8,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "4th Connecticut",
+              "role": "John Durkee’s regiment",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            },
+            {
+              "name": "5th Connecticut",
+              "role": "Philip Burr Bradley’s regiment",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            },
+            {
+              "name": "7th Connecticut",
+              "role": "Heman Swift’s regiment",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            },
+            {
+              "name": "8th Connecticut",
+              "role": "John Chandler’s regiment",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            }
+          ],
+          "note": "The Connecticut account names Durkee, Bradley, Swift and Chandler. It distinguishes their arrival from the subsequent October 16 reorganization."
+        },
+        "sma": {
+          "name": "Smallwood · Left militia column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Smallwood",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "David Forman",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Maryland militia · William Smallwood",
+              "role": "Maryland and New Jersey militia",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            },
+            {
+              "name": "New Jersey militia · David Forman",
+              "role": "Maryland and New Jersey militia",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "lig": {
+          "name": "Erskine · Forward posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Erskine",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Light Infantry · Robert Abercromby",
+              "role": "Light infantry",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "2nd Light Infantry · John Maitland",
+              "role": "Light infantry",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9,
+                10
+              ]
+            }
+          ],
+          "note": "The battalions covered different roads. The return confirms losses in both."
+        },
+        "mus": {
+          "name": "Musgrave · Part of the 40th Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Musgrave",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                9,
+                10
+              ]
+            }
+          ],
+          "note": "Trussell gives six companies and some 120 men, the Trust gives 120 and Marshall gives five companies. Howe names the 40th without a headcount."
+        },
+        "kny": {
+          "name": "Knyphausen · German left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Knyphausen",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Jägers · Ludwig von Wurmb",
+              "role": "Hessian corps",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Regiment du Corps",
+              "role": "Johann Daniel Stirn’s brigade",
+              "rating": "disputed",
+              "sources": [
+                3,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Donop Regiment",
+              "role": "Stirn",
+              "rating": "limited",
+              "sources": [
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Minnigerode Grenadiers",
+              "role": "Donop’s reinforcements",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Linsing Grenadiers",
+              "role": "Donop’s reinforcements",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "The return records losses in Du Corps. The Philadelphia list has the Leib regiment and places Erbprinz in New York. The identification of all reinforcements remains tentative."
+        },
+        "gry": {
+          "name": "Grey and Agnew · British left",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Grey",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "James Agnew",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "15th Foot",
+              "role": "Grey’s 3rd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "17th Foot",
+              "role": "Grey",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "44th Foot",
+              "role": "Grey",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "33rd Foot",
+              "role": "Agnew’s 4th Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "37th Foot",
+              "role": "Agnew",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "46th Foot",
+              "role": "Agnew",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "64th Foot",
+              "role": "Agnew",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            }
+          ],
+          "note": "The loss return includes all seven regiments. Agnew was killed and Grey was ordered to assume responsibility for the 4th Brigade."
+        },
+        "gra": {
+          "name": "Grant · British right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Grant",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "4th Foot",
+              "role": "1st Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "28th Foot",
+              "role": "1st Brigade",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "49th Foot",
+              "role": "1st Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "5th Foot",
+              "role": "2nd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "27th Foot",
+              "role": "2nd Brigade",
+              "rating": "disputed",
+              "sources": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "55th Foot",
+              "role": "2nd Brigade",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9
+              ]
+            }
+          ],
+          "note": "The 28th and 27th are on the establishment. Neither appears in the losses. British Battles brings the 27th into the counterattack despite the explicit exclusion on the sheet."
+        },
+        "gua": {
+          "name": "Guards and Rangers · Howe’s right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Mathew",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "James Wemyss",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Guards Battalion",
+              "role": "British and Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                10
+              ]
+            },
+            {
+              "name": "2nd Guards Battalion",
+              "role": "British and Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                10
+              ]
+            },
+            {
+              "name": "Queen’s Rangers · James Wemyss",
+              "role": "British and Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Light dragoons",
+              "role": "British and Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                10
+              ]
+            }
+          ],
+          "note": "Trussell places two Guards battalions in reserve. The return records one brigade. Do not double it for Nafziger’s reinforcement entry."
+        },
+        "cor": {
+          "name": "Cornwallis · From Philadelphia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles, Lord Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Grenadier Battalion",
+              "role": "Reinforcements",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "2nd Grenadier Battalion · Henry Monckton",
+              "role": "Reinforcements",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "note": "Reinforcements from Philadelphia are attested. The lists differ on which troops accompanied Cornwallis and when they reached the fight."
+        }
+      }
+    }
   },
   "scenes": [
     {

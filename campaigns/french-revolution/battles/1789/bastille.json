@@ -38,7 +38,7 @@
     [
       "Auguste Coeuret · La Bastille, 1889",
       "https://www.gutenberg.org/cache/epub/23484/pg23484-images.html#DESCRIPTION_DE_LA_BASTILLE_EN_1789",
-      "Architecture, positions and sequence of entry"
+      "Coeuret, pp. 76–77 on the garrison and the Swiss lieutenant, then the delegations, arrival of the French Guards with Hullin and the surrender."
     ],
     [
       "Élysée · Bastille Day, 14 July",
@@ -48,7 +48,7 @@
     [
       "Louis Blanc · Histoire de la Révolution française, vol. II",
       "https://www.mediterranee-antique.fr/Fichiers_PdF/ABC/Blanc/Revolution_1789_02.pdf#page=200",
-      "Garrison strength, p. 200"
+      "Chapter on 14 July. See p. 200 for 82 Invalides and 32 Swiss from Salis-Samade and p. 206 for Louis de Flüe."
     ]
   ],
   "terrain": {
@@ -135,12 +135,13 @@
             "at": [
               -14,
               -12
-            ]
+            ],
+            "commandNote": "De Launay was governor of the fortress. His authority covered both contingents. A separate commander for the veterans is unconfirmed."
           },
           {
             "id": "swiss",
             "lift": 4,
-            "name": "Swiss infantry",
+            "name": "Swiss infantry · Salis-Samade",
             "kind": "Salis-Samade",
             "commanders": [
               "Louis de Flüe"
@@ -155,7 +156,190 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Blanc and Coeuret both distinguish 82 veterans and 32 Swiss, giving 114 across the two contingents. Coeuret also gives a different count for an incoming reinforcement. The Élysée account confirms the French Guards joined the Parisians. Neither the crowd nor the Guards have a reliable total here. The 1789 Nafziger listings have no Bastille entry.",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "sides": [
+        {
+          "name": "Revolutionaries",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4
+            ]
+          },
+          "note": "This side combines civilians, militia and soldiers who joined them. No single field command is implied."
+        },
+        {
+          "name": "Royal garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard-René de Launay",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 114,
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "note": "The sum excludes the governor and other staff."
+        }
+      ],
+      "units": {
+        "crowd": {
+          "name": "Parisian crowd",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "note": "The crowd changed over the day. Figures represent participants at different times."
+        },
+        "guards": {
+          "name": "French Guards",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4
+            ]
+          },
+          "note": "Coeuret’s account names Hullin and the Guards. The number he gives cannot be applied to every phase."
+        },
+        "veterans": {
+          "name": "Invalides",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard-René de Launay",
+              "rating": "limited",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 82,
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "note": "The sources establish the governor’s authority over the garrison, without specifying direct command of each post."
+        },
+        "swiss": {
+          "name": "Swiss infantry · Salis-Samade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis de Flüe",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 32,
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "note": "Both breakdowns give 32. Coeuret’s separate account of reinforcements gives 30 and an officer."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -564,5 +748,6 @@
         "swiss": "Disarmed in the great court"
       }
     }
-  ]
+  ],
+  "review": "Blanc counts 82 Invalides and 32 Swiss. Coeuret repeats the breakdown but also describes a reinforcement of 30 men and a lieutenant. Count the contingents once and leave the governor and staff outside the comparison. Coeuret and Blanc use Hullin for Hulin."
 }

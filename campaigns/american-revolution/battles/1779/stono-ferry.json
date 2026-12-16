@@ -9,9 +9,9 @@
   "place": "Stono River, west of Charleston, SC",
   "overview": [
     "Augustine Prévost’s advance through South Carolina had brought his army to Charleston in May. When Benjamin Lincoln hurried back, Prévost withdrew across the coastal islands. A small post under John Maitland remained on the mainland at Stono Ferry.",
-    "Lincoln marched at night from the Ashley River. William Moultrie was expected to divert the force on the islands. The lack of boats meant that part of the plan never went ahead."
+    "Lincoln marched at night from the Ashley River. William Moultrie’s planned diversion was delayed by a shortage of boats."
   ],
-  "review": "For the American right and left the Trust names Butler and Sumner. Wikipedia names Sumner and Huger and gives Henderson’s first name as John. The Trust gives William. This display follows the Trust provisionally. Marshall and Lossing confirm the reinforcement and withdrawal but do not settle the wing commands. Compare Marshall’s 1,000 and 800 with the 1,200 and 900 used here.",
+  "review": "Lee and the Trust place Butler and Sumner on the right and left. McCrady gives Sumner and Huger. The account in Moultrie names Huger with the Continentals and Sumner with militia but prints “left” twice. Strengths vary widely. Lee and McCrady say Pulaski was absent when the horse advanced.",
   "accuracy": "The eastern margin represents Moultrie’s distant command. The island chain is compressed to a single bank. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,36 @@
       "American Battlefield Trust · Stono Ferry · Maitland’s rear guard",
       "https://www.battlefields.org/learn/revolutionary-war/battles/stono-ferry",
       "Checks the wing assignments used on the map, Henderson, Malmedy, Hamilton, Roberts, the reserve, Thunder and the June 23 departure."
+    ],
+    [
+      "George F. Nafziger · 779FAA · Continental forces, return for June 1779",
+      "https://web.archive.org/web/20161223080150id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779FAA.pdf",
+      "Partial June 30 return at Stono, Thompson, Armstrong, Williamson, Butler and Virginia militia. The return postdates the battle by ten days."
+    ],
+    [
+      "William Moultrie · Memoirs of the American Revolution, vols. 1–2",
+      "https://archive.org/details/memoirsofamerica12moul",
+      "Volume I, pp. 496–499, Lincoln’s march, the account naming Huger and Sumner, Henderson and the two companies of the 71st."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 496–497, Maitland, estimated strengths, vessels, reinforcements and departure."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 386–391, timing of Moultrie’s movement, Huger, Sumner, Mason, Hamilton and the horse, including Davie."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Register entries for William Henderson of South Carolina, Isaac Huger and Owen Roberts, including the last two officers’ casualties at Stono."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, I",
+      "https://archive.org/details/memoirsofwarin01leeh",
+      "Pages 90–92, June 20, Butler on the right, Sumner on the left, the flanks, Hamilton, Mason and Pulaski’s absence during the withdrawal."
     ]
   ],
   "view": [
@@ -279,31 +309,51 @@
           },
           {
             "id": "but",
-            "name": "Butler · Right wing",
-            "short": "Butler",
-            "kind": "North Carolina militia",
-            "note": "The Trust assigns the right to Brigadier General John Butler. The article has Sumner in this position.",
+            "name": "Militia · Right wing",
+            "short": "Militia",
+            "kind": "Carolina militia",
+            "note": "Lee names Butler on the right. McCrady gives Sumner the right with North and South Carolina militia. The June 30 return places Butler’s brigade at Stono ten days later.",
             "at": [
               -25,
               -28
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Road from Ashley Ferry"
+            "location": "West of Road from Ashley Ferry",
+            "roster": [
+              {
+                "name": "John Butler",
+                "role": "Right in Lee and the Trust"
+              },
+              {
+                "name": "Jethro Sumner",
+                "role": "Right in McCrady, militia in the account printed by Moultrie"
+              }
+            ]
           },
           {
             "id": "sum",
-            "name": "Sumner · Left wing",
-            "short": "Sumner",
+            "name": "Continentals · Left wing",
+            "short": "Regulars",
             "kind": "Continental infantry",
-            "note": "The regulars appear here under Brigadier General Jethro Sumner following the Trust. Isaac Huger is the alternative in the article.",
+            "note": "The account in Moultrie assigns the Continentals to Huger. McCrady agrees. Lee and the Trust instead place Sumner with the regulars. Both general officers were in the campaign.",
             "at": [
               12,
               -28
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Road from Ashley Ferry"
+            "location": "East of Road from Ashley Ferry",
+            "roster": [
+              {
+                "name": "Isaac Huger",
+                "role": "Continental commander in Moultrie and McCrady, wounded here"
+              },
+              {
+                "name": "Jethro Sumner",
+                "role": "Left in Lee and the Trust"
+              }
+            ]
           },
           {
             "id": "mal",
@@ -324,14 +374,17 @@
             "name": "Henderson · Light troops",
             "short": "Henderson",
             "kind": "Detached infantry",
-            "note": "The Trust gives Lieutenant Colonel William Henderson. He is shown on the approach to the Highlanders.",
+            "note": "The register places William Henderson in the 6th South Carolina and the June return lists Henderson with it. The encounter on the left is described in Moultrie. The reference to John in the article appears to be mistaken.",
             "at": [
               28,
               -18
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Eastern work"
+            "location": "North of Eastern work",
+            "commanders": [
+              "William Henderson"
+            ]
           },
           {
             "id": "rob",
@@ -352,13 +405,13 @@
           },
           {
             "id": "pul",
-            "name": "Pulaski · Mounted reserve",
-            "short": "Pulaski",
-            "kind": "Pulaski’s Legion",
+            "name": "Mounted reserve",
+            "short": "Horse",
+            "kind": "American cavalry",
             "commanders": [
               "Casimir Pulaski"
             ],
-            "note": "Brigadier General Casimir Pulaski led the mounted troops that covered the withdrawal in the Trust narrative.",
+            "note": "The Trust attributes command to Pulaski. Lee and McCrady explicitly say he was absent during the withdrawal. McCrady describes Davie’s North Carolina horsemen with the reserve.",
             "at": [
               21,
               -36
@@ -366,7 +419,13 @@
             "rows": 2,
             "columns": 2,
             "location": "East of Road from Ashley Ferry",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "William Richardson Davie",
+                "role": "North Carolina horsemen, wounded"
+              }
+            ]
           },
           {
             "id": "vir",
@@ -380,7 +439,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of Road from Ashley Ferry"
+            "location": "Northwest of Road from Ashley Ferry",
+            "commanders": [
+              "General Mason"
+            ]
           },
           {
             "id": "mou",
@@ -390,7 +452,7 @@
             "commanders": [
               "William Moultrie"
             ],
-            "note": "Brigadier General William Moultrie was unable to transport militia to James Island. The marker at the eastern margin indicates the separate command outside the battlefield.",
+            "note": "The boats were late. McCrady places Moultrie partway across to James Island at the opening of the fight and at Wappoo Cut only after it ended. This marker represents the separate effort.",
             "at": [
               61,
               32
@@ -504,7 +566,592 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The June 30 return lists Butler’s brigade and Henderson with the 6th South Carolina. It cannot settle the wing commands on June 20. Lee gives Butler and Sumner, as does the Trust. Moultrie’s text names Huger with the regulars and Sumner with the militia but repeats “left”. McCrady puts the militia on the right. The chart labels troop types. Even the strength estimates disagree, especially Beatson’s very high American figure.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Lincoln’s expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Lincoln",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                7,
+                8,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 1200,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              4,
+              7
+            ]
+          }
+        },
+        {
+          "name": "Maitland’s mainland post",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Maitland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                7,
+                8,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 900,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              4,
+              7
+            ]
+          }
+        }
+      ],
+      "units": {
+        "lin": {
+          "name": "Lincoln · Expedition command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Lincoln",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                7,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "but": {
+          "name": "Militia · Right wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "John Butler",
+              "role": "Right in Lee and the Trust",
+              "rating": "disputed",
+              "sources": [
+                4,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Jethro Sumner",
+              "role": "Right in McCrady, militia in the account printed by Moultrie",
+              "rating": "disputed",
+              "sources": [
+                4,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "sum": {
+          "name": "Continentals · Left wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Isaac Huger",
+              "role": "Continental commander in Moultrie and McCrady, wounded here",
+              "rating": "disputed",
+              "sources": [
+                4,
+                6,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Jethro Sumner",
+              "role": "Left in Lee and the Trust",
+              "rating": "disputed",
+              "sources": [
+                4,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "mal": {
+          "name": "Malmedy · Light troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              10
+            ]
+          }
+        },
+        "hen": {
+          "name": "Henderson · Light troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Henderson",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                9
+              ]
+            }
+          ]
+        },
+        "rob": {
+          "name": "Roberts · 4th South Carolina",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Owen Roberts",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "pul": {
+          "name": "Mounted reserve",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Casimir Pulaski",
+              "rating": "disputed",
+              "sources": [
+                4,
+                8,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Richardson Davie",
+              "role": "North Carolina horsemen, wounded",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "vir": {
+          "name": "Virginia · Reserve",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General Mason",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "mou": {
+          "name": "Moultrie · Separate operation",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Moultrie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                8,
+                10
+              ]
+            }
+          ],
+          "note": "Separate movement outside the field."
+        },
+        "mai": {
+          "name": "Maitland · Rear guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Maitland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                7,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "hig": {
+          "name": "Highlanders · 71st Foot",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              8,
+              10
+            ]
+          }
+        },
+        "ham": {
+          "name": "Hamilton · Royal North Carolina Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hamilton",
+              "rating": "documented",
+              "sources": [
+                4,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "hes": {
+          "name": "Hessians · Left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8,
+              10
+            ]
+          },
+          "note": "The sources support a Hessian regiment on the left. The name von Trumbach remains dependent here on the article."
+        },
+        "res": {
+          "name": "Johns Island · Reinforcements",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              8
+            ]
+          }
+        },
+        "thu": {
+          "name": "Thunder · Stono River",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4,
+              7
+            ]
+          },
+          "note": "Beatson confirms supporting vessels but does not identify Thunder here."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -515,7 +1162,7 @@
       "why": "Much of the British army is already on the islands. The troops there can still reach Maitland.",
       "watch": {
         "lin": "Approaches in two wings",
-        "mou": "Cannot cross to James Island"
+        "mou": "Delayed at the crossing"
       },
       "move": {
         "lin": [
@@ -614,7 +1261,7 @@
       "caption": "Pressure builds along the three works. Some Hessians give way and rally. Maitland shifts men toward the threatened part of the line as reinforcements appear on the causeway.",
       "why": "The uncertain names of the American wing commanders are flagged in the roster. The sources agree that the arriving support changes Lincoln’s decision.",
       "watch": {
-        "mai": "Shifts toward his right",
+        "mai": "Responds to pressure on his line",
         "res": "Comes across from Johns Island"
       },
       "move": {

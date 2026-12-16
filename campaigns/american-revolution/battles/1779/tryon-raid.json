@@ -11,7 +11,7 @@
     "The ports of Connecticut supplied the Continental Army and sheltered vessels that harassed British commerce. Sir Henry Clinton also had his eye on the Hudson. Would an attack on the coast pull George Washington out of the Highlands?",
     "Troops under William Tryon moved from town to town in George Collier’s ships. Militia opposition grew as word spread. Washington sent Samuel Holden Parsons and orders for reinforcements. The main army stayed on the Hudson."
   ],
-  "review": "Check the regiments and company strengths against embarkation returns. Marshall and Lossing put Tryon’s troops near 2,600. Wikipedia also gives 2,700, and the Journal reports 5,000 in a larger force. Compare 7 and 8 July for the Fairfield landing, the lists of buildings lost, and the identity of the fifty men at Norwalk. The arrival of Parsons and the position of Betts need reconciliation.",
+  "review": "Tryon’s July 20 report and the casualty list support the New Haven divisions. Some troops changed groups at Norwalk. Parsons reports 150 Continentals with Wolcott’s militia. The letters disagree by a day. The classification of Betts’s fifty, company strengths and totals of buildings lost are uncertain.",
   "accuracy": "The Sound is compressed east to west. Towns stand for their harbors and districts. Land parties disappear when they reembark. The two ships represent Collier’s larger fleet. The Horse Neck detachment is separate. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -38,6 +38,41 @@
       "Connecticut History · British Burn Fairfield",
       "https://connecticuthistory.org/british-burn-fairfield/",
       "Fog, 7 July date, about 2,000 ashore, accounting for buildings and compensation for displaced families."
+    ],
+    [
+      "George F. Nafziger · 779GAA · Continental forces, return for July 1779",
+      "https://web.archive.org/web/20161224021408id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779GAA.pdf",
+      "July return for Parsons’s brigade, Highlands and east of the Hudson. The four Connecticut regiments do not establish the composition of this detachment."
+    ],
+    [
+      "George F. Nafziger · 779AAD · British forces around New York City, January 1779",
+      "https://web.archive.org/web/20161222174744id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779AAD.pdf",
+      "New York in January, Guards, 7th, 23rd, 54th and Hessian jägers. These earlier stations alone cannot establish participation."
+    ],
+    [
+      "Charles S. Hall · Life and Letters of Samuel Holden Parsons",
+      "https://archive.org/details/lifelettersofsam01hall",
+      "Pages 253–254, Parsons to Washington, Wilton, dated July 11. Wolcott and the militia, approximately 150 Continentals, Betts, Eells, Sherman and Gibbs."
+    ],
+    [
+      "Connecticut Adjutant General · Record of Service of Connecticut Men in the War of the Revolution",
+      "https://archive.org/details/recordofserviceo00conn",
+      "July 1779 alarms, Hillhouse, Nichols’s light dragoons under John Curtiss, Bradley’s company and the list of general officers."
+    ],
+    [
+      "Charles Hervey Townshend · The British Invasion of New Haven, Connecticut (1879)",
+      "https://archive.org/details/britishinvasiono00townuoft",
+      "Tryon’s July 20 report from New York and the appended casualty return. Compare the local account of Hillhouse on Milford Hill."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Connecticut expedition, Whitestone rendezvous, Collier’s force, 2,600 troops and the landings at New Haven, Fairfield and Norwalk."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "Pages 179–180, embarkation entry, Guards losses and reports from Fairfield. Compare the stated lack of opposition with Tryon’s own report."
     ]
   ],
   "view": [
@@ -208,14 +243,17 @@
             "name": "Hillhouse · Local volunteers",
             "short": "Hillhouse",
             "kind": "New Haven",
-            "note": "Lossing places twenty-five inhabitants, including Yale students, with Captain Hillhouse at Milford Hill. The Journal describes fifty men in the early resistance. These groups may overlap.",
+            "note": "The Connecticut record identifies Hillhouse of the Governor’s Foot Guards. One account in Townshend gives him twenty or thirty young men, with others nearby. Lossing gives twenty-five.",
             "at": [
               22,
               -29
             ],
             "rows": 2,
             "columns": 2,
-            "location": "West of New Haven"
+            "location": "West of New Haven",
+            "commanders": [
+              "James Hillhouse"
+            ]
           },
           {
             "id": "bra",
@@ -225,7 +263,7 @@
             "commanders": [
               "Phineas Bradley"
             ],
-            "note": "Captain Phineas Bradley moved from West Bridge to oppose Garth at Thompson’s Bridge. Lossing says the British were already across.",
+            "note": "Connecticut’s records list Bradley’s company at New Haven and the two Havens. Lossing describes his movement from West Bridge toward Thompson’s Bridge. The exact route is uncertain.",
             "at": [
               32,
               -30
@@ -255,17 +293,26 @@
             "kind": "Scattered parties",
             "note": "Timothy Dwight, quoted by Lossing, describes a day of dispersed resistance. Tryon himself cited opposition from the houses. Wikipedia gives a different impression of the strength of resistance.",
             "rows": 2,
-            "columns": 2
+            "columns": 2,
+            "roster": [
+              {
+                "name": "Lieutenant John Curtiss",
+                "role": "Nichols’s light dragoons under Whiting at Fairfield, also at New Haven and Norwalk"
+              }
+            ]
           },
           {
             "id": "bet",
             "name": "Betts · Gruman’s Hill",
             "short": "Betts",
             "kind": "Norwalk advance party",
-            "note": "Lossing identifies Captain Stephen Betts and about fifty Continentals. Wikipedia calls the fifty local militia. A separate count risks duplicating men in Parsons’s command.",
+            "note": "Parsons singles out Captain Betts as first engaged. Lossing gives him fifty Continentals at Gruman’s Hill. The article calls the fifty militia. The count is not added to Parsons’s detachment.",
             "rows": 2,
             "columns": 2,
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Stephen Betts"
+            ]
           },
           {
             "id": "par",
@@ -275,20 +322,37 @@
             "commanders": [
               "Samuel Holden Parsons"
             ],
-            "note": "Samuel Holden Parsons returned to his home state under Washington’s orders. Marshall describes about 150 Continental soldiers and additional militia at Norwalk.",
+            "note": "Parsons himself reports about 150 Continentals joining Wolcott’s militia near the north end of Norwalk. The July brigade return covers a wider force. His printed letter and Tryon’s report differ by a day.",
             "people": 150,
             "estimate": true,
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Captain Eells",
+                "role": "Right in Parsons’s report"
+              },
+              {
+                "name": "Captain Sherman",
+                "role": "Left in Parsons’s report"
+              },
+              {
+                "name": "Lieutenant Gibbs",
+                "role": "Listed as wounded by Parsons"
+              }
+            ]
           },
           {
             "id": "nor",
             "name": "Norwalk · Militia",
             "short": "Norwalk",
             "kind": "Connecticut",
-            "note": "The strength of the surrounding militia fluctuated. The Journal’s estimate of roughly two thousand by this stage may include men away from the landing places.",
+            "note": "Parsons distinguishes General Wolcott’s militia from the 150 Continentals. The Connecticut pay abstract places Curtiss’s men under Wolcott after their service at Fairfield.",
             "rows": 2,
-            "columns": 2
+            "columns": 2,
+            "commanders": [
+              "Oliver Wolcott"
+            ]
           }
         ]
       },
@@ -335,7 +399,13 @@
               }
             ],
             "location": "West of Huntington Bay",
-            "separate": true
+            "separate": true,
+            "roster": [
+              {
+                "name": "Halifax and Hussar",
+                "role": "Joined the transports with Camilla and Scorpion according to Beatson"
+              }
+            ]
           },
           {
             "id": "gar",
@@ -348,15 +418,15 @@
             "children": [
               {
                 "name": "54th Foot",
-                "role": "Brigadier general",
+                "role": "First division at New Haven, later with Tryon at Norwalk",
                 "offset": [
                   -6.3,
                   0
                 ]
               },
               {
-                "name": "Royal Fusiliers",
-                "role": "Companies",
+                "name": "7th Foot, Royal Fusiliers",
+                "role": "Identified in the casualty list",
                 "offset": [
                   -2.1,
                   0
@@ -364,7 +434,7 @@
               },
               {
                 "name": "Foot Guards",
-                "role": "Companies",
+                "role": "Flank companies",
                 "offset": [
                   2.1,
                   0
@@ -378,6 +448,9 @@
                   0
                 ]
               }
+            ],
+            "commanders": [
+              "George Garth"
             ]
           },
           {
@@ -388,7 +461,7 @@
             "commanders": [
               "William Tryon"
             ],
-            "note": "William Tryon commanded the entire expedition as well as this division. Edmund Fanning’s provincial regiment served alongside British and Hessian regulars.",
+            "note": "Tryon lists the 23rd, Landgrave and King’s American at New Haven. His division changed at Norwalk, where the 54th and jägers landed with him. The markers retain the New Haven organization.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -430,7 +503,580 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Tryon’s report confirms the two New Haven divisions. He later landed with the 54th, Landgrave and jägers at Norwalk. Parsons reports about 150 Continentals, distinct from Wolcott’s militia, and commends Betts. His letter is dated a day earlier than the action in Tryon’s chronology. Beatson supports the 2,600 estimate. The January and July compilations give broader commands.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Connecticut and Continental troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Holden Parsons",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "Parsons commanded the Continentals at Norwalk. Town parties and Wolcott’s militia had their own commands."
+        },
+        {
+          "name": "Crown expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Tryon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                10,
+                11
+              ]
+            },
+            {
+              "name": "George Collier",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                10,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 2600,
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              11
+            ]
+          }
+        }
+      ],
+      "units": {
+        "hil": {
+          "name": "Hillhouse · Local volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Hillhouse",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "bra": {
+          "name": "Bradley · West Bridge party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Phineas Bradley",
+              "rating": "documented",
+              "sources": [
+                2,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "eas": {
+          "name": "East Haven · Local militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4,
+              9,
+              10
+            ]
+          }
+        },
+        "fai": {
+          "name": "Fairfield · Militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              9,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Lieutenant John Curtiss",
+              "role": "Nichols’s light dragoons under Whiting at Fairfield, also at New Haven and Norwalk",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "bet": {
+          "name": "Betts · Gruman’s Hill",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Stephen Betts",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ],
+          "note": "The captain is named by Parsons. The number and status of his men are less certain."
+        },
+        "par": {
+          "name": "Parsons · Continental force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Holden Parsons",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Captain Eells",
+              "role": "Right in Parsons’s report",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Captain Sherman",
+              "role": "Left in Parsons’s report",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Lieutenant Gibbs",
+              "role": "Listed as wounded by Parsons",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "nor": {
+          "name": "Norwalk · Militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Oliver Wolcott",
+              "rating": "documented",
+              "sources": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "col": {
+          "name": "Collier · Royal Navy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                4,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Camilla",
+              "role": "Tryon aboard",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Scorpion",
+              "role": "Royal Navy",
+              "rating": "documented",
+              "sources": [
+                2,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Halifax and Hussar",
+              "role": "Joined the transports with Camilla and Scorpion according to Beatson",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "gar": {
+          "name": "Garth · First division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Garth",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "54th Foot",
+              "role": "First division at New Haven, later with Tryon at Norwalk",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "7th Foot, Royal Fusiliers",
+              "role": "Identified in the casualty list",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Foot Guards",
+              "role": "Flank companies",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                10,
+                12
+              ]
+            },
+            {
+              "name": "Hessian jägers",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        "try": {
+          "name": "Tryon · Second division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Tryon",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                10,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Landgraf Regiment",
+              "role": "Hesse-Kassel",
+              "rating": "documented",
+              "sources": [
+                3,
+                10
+              ]
+            },
+            {
+              "name": "Royal Welch Fusiliers",
+              "role": "23rd Foot",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "King’s American Regiment",
+              "role": "Edmund Fanning",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                10
+              ]
+            }
+          ]
+        },
+        "hor": {
+          "name": "Horse Neck · Diversion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1,
+              10,
+              12
+            ]
+          },
+          "note": "The main army’s other movement is outside the force aboard the transports. Its exact extent remains uncertain."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -731,7 +1377,7 @@
       "title": "Two sides of Norwalk Harbor",
       "focus": "Norwalk",
       "caption": "Tryon comes ashore on the east side of the harbor. The other division lands at Old Well on the west. At daybreak a small party meets Tryon near Gruman’s Hill. Parsons has reached the area with Continental troops.",
-      "why": "Betts’s fifty in Lossing and Parsons’s 150 in Marshall describe different levels of command. The record here cannot establish that the two groups were separate. The scene places Betts forward without adding fifty to Parsons’s figure.",
+      "why": "Tryon reports landing on the 11th and moving at dawn the next day. Parsons’s letter dated July 11 describes the action as already fought. Betts is named in that letter. His party is not added separately to the 150.",
       "watch": {
         "try": "East landing",
         "gar": "Old Well",

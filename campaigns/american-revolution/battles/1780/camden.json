@@ -11,7 +11,7 @@
     "The force sent south to help Charleston became the core of a new army after the city surrendered. Horatio Gates took over from Johann de Kalb at Buffalo Ford and marched directly toward Camden. Food ran short on the road. Richard Caswell and Edward Stevens joined him with militia from two states.",
     "Cornwallis reinforced Francis, Lord Rawdon, at Camden. Each general ordered a night march on 15 August. In the woods north of Sanders Creek, the armies unexpectedly met between two stretches of marsh. Thomas Sumter and a small Continental detachment were away on the Wateree."
   ],
-  "review": "Marshall quotes Otho Holland Williams at 3,052 present fit for duty. Lossing says 3,663 without Sumter, the Trust lists 3,690 and Wikipedia’s summary gives 4,000 against 2,100. Check muster dates and the 71st’s battalion strengths. Maryland regimental affiliations reflect the spring organization. Which companies actually stood together, and in what order, needs a field return.",
+  "review": "The August 15 field return resolves the 71st’s strength. Compare the Trust’s 3,690 with Williams’s 3,052 rank and file fit for duty and Landers’s estimate of 3,300 officers and men after detachments. Nafziger lists the seven Maryland regiments by brigade. The list cannot show how reduced companies combined in the field.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -83,6 +83,36 @@
       "Wikipedia · 7th Maryland Regiment",
       "https://en.wikipedia.org/wiki/7th_Maryland_Regiment",
       "Regimental lineage for the 1st Maryland Brigade’s April 1780 transfer to the Southern Department. Used for affiliation only."
+    ],
+    [
+      "George F. Nafziger · 780HAN · Battle of Camden, 16 August 1780",
+      "https://web.archive.org/web/20161224021812id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/780HAN.pdf",
+      "Page 1, both wings, seven Maryland regiments, support troops and a British total of 2,239. Cites Carrington, Lumpkin and Tarleton."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Order of march, Cornwallis’s report on pp. 131–135 and R. England’s field return on pp. 136–137. The return covers the night of August 15."
+    ],
+    [
+      "H. L. Landers, Army War College · The Battle of Camden, South Carolina, August 16, 1780",
+      "https://archive.org/details/TheBattleOfCamdenSouthCarolinaAugust161780",
+      "Parts I–II, especially pp. 25–27 and 39–49. Compares the strengths, deployments, command changes, Ford’s regiment and the survivors."
+    ],
+    [
+      "Joseph Brown Turner, ed. · The Journal and Order Book of Captain Robert Kirkwood of the Delaware Regiment",
+      "https://archive.org/details/journalorderbook61kirk",
+      "August 16, 1780, Delaware officers and men captured. Distinguish the light companies chosen on the subsequent march."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Armstrong, Dixon, Ford, Gist, Singleton, Smallwood and Vaughan. Includes the October 14 resolution on Camden and Smallwood’s September promotion."
+    ],
+    [
+      "Henry B. Carrington · Battles of the American Revolution, 1775–1781",
+      "https://archive.org/details/battlesofamerica00carruoft",
+      "Camden, order of battle and placement of the Highland reserve behind the two wings."
     ]
   ],
   "view": [
@@ -267,7 +297,7 @@
   ],
   "fitScenes": true,
   "orderOfBattle": {
-    "strengthAt": "American Battlefield Trust estimates for the field, effective returns differ",
+    "strengthAt": "Trust estimate for Gates and Cornwallis’s field return of August 15, all ranks",
     "sides": [
       {
         "name": "Southern Department",
@@ -432,9 +462,9 @@
             "short": "Armstrong",
             "kind": "North Carolina militia",
             "commanders": [
-              "Armstrong"
+              "John Armstrong"
             ],
-            "note": "Major Armstrong led the light party on the left of Armand. He later covered the gap near the marsh beyond Stevens.",
+            "note": "Major John Armstrong led the light party on the left of Armand, reinforced from the North Carolina division. Williams had replaced him as deputy adjutant general before the battle.",
             "at": [
               11,
               -12
@@ -560,7 +590,7 @@
             "name": "Delaware · With Gist",
             "short": "Delaware",
             "kind": "Continental infantry",
-            "note": "The Delaware regiment fought beside the Marylanders. Captain Robert Kirkwood was among the officers credited with bringing out a small body in order.",
+            "note": "Kirkwood records the capture of Lieutenant Colonel Vaughan, Major Patten and others. Landers estimates about 150 Delaware men alongside Gist. Kirkwood later rallied survivors with officers of several regiments.",
             "at": [
               -29,
               -33
@@ -585,7 +615,17 @@
                 ]
               }
             ],
-            "location": "Northwest of Continental reserve"
+            "location": "Northwest of Continental reserve",
+            "roster": [
+              {
+                "name": "Joseph Vaughan",
+                "role": "Lieutenant colonel, captured"
+              },
+              {
+                "name": "Major Patten",
+                "role": "Captured"
+              }
+            ]
           },
           {
             "id": "cas",
@@ -620,7 +660,13 @@
                 ]
               }
             ],
-            "location": "Southeast of Road toward Charlotte"
+            "location": "Southeast of Road toward Charlotte",
+            "roster": [
+              {
+                "name": "Butler’s brigade",
+                "role": "One of the three North Carolina brigades"
+              }
+            ]
           },
           {
             "id": "gre",
@@ -661,7 +707,10 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "North of Virginia left"
+            "location": "North of Virginia left",
+            "commanders": [
+              "Henry Dixon"
+            ]
           },
           {
             "id": "ste",
@@ -686,7 +735,7 @@
             "short": "Singleton",
             "kind": "Continental artillery",
             "commanders": [
-              "Singleton"
+              "Anthony Singleton"
             ],
             "note": "Captain Singleton appears at the front in Marshall. The state encyclopedia names the 1st Continental Artillery in the force sent south. The marker combines detachments distributed across the line.",
             "at": [
@@ -723,7 +772,13 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "Southeast of Camden road"
+            "location": "Southeast of Camden road",
+            "roster": [
+              {
+                "name": "Pioneers",
+                "role": "Two lieutenants, three sergeants and 23 rank and file in the return"
+              }
+            ]
           },
           {
             "id": "tar",
@@ -733,7 +788,7 @@
             "commanders": [
               "Banastre Tarleton"
             ],
-            "note": "Lieutenant Colonel Banastre Tarleton led the approach. The Legion horse later took part in the collapse of the Continental line and the pursuit. Legion infantry marched with Rawdon.",
+            "note": "Webster commanded the leading division. Tarleton places twenty Legion horsemen and twenty mounted infantry in front and the remaining dragoons in the rear. The Legion horse later joined the pursuit. Legion infantry marched with Rawdon.",
             "at": [
               1,
               10
@@ -855,7 +910,7 @@
             "name": "Fraser’s Highlanders · Reserve",
             "short": "Fraser’s Highlanders",
             "kind": "British regulars",
-            "note": "The 71st formed the infantry reserve. British Battles and Wikipedia list two battalions. These are administrative identities and their effective strengths remain uncertain.",
+            "note": "The August 15 return gives 114 rank and file in the first battalion and 94 in the second. Landers totals 144 and 110 respectively with other ranks included. Cornwallis posted one battalion behind each wing. Their order differs in later accounts.",
             "at": [
               -4,
               37
@@ -865,7 +920,7 @@
             "children": [
               {
                 "name": "1st Battalion",
-                "role": "71st Foot",
+                "role": "71st Foot, 144 all ranks",
                 "offset": [
                   -1.7,
                   0
@@ -873,7 +928,7 @@
               },
               {
                 "name": "2nd Battalion",
-                "role": "71st Foot",
+                "role": "71st Foot, 110 all ranks",
                 "offset": [
                   1.7,
                   0
@@ -898,7 +953,1216 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          15
+        ]
+      },
+      "summary": "England’s British field return totals 2,239 including 1,944 rank and file, matching Nafziger. Tarleton and Carrington are among his sources. Landers distinguishes 3,052 American rank and file fit for duty, about 3,700 with other ranks, and about 3,300 after the detachment to Sumter. Nafziger groups Delaware with Gist. His 900 should not be read as the Delaware strength alone. Kirkwood names Vaughan, spelled Vaughn in the compilation. Heitman confirms brigadier rank for both Maryland brigade commanders in August.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "sides": [
+        {
+          "name": "Southern Department",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Horatio Gates",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                15,
+                17
+              ]
+            }
+          ],
+          "people": {
+            "value": 3690,
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "note": "The Trust’s estimate exceeds Landers’s estimate after detachments. Neither is a morning muster by company."
+        },
+        {
+          "name": "Field army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              16,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles, Earl Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                15,
+                16,
+                17
+              ]
+            }
+          ],
+          "people": {
+            "value": 2239,
+            "rating": "documented",
+            "sources": [
+              5,
+              15,
+              16
+            ]
+          },
+          "note": "The sum of all categories in the return includes the pioneers. The compilation and the return are linked through Tarleton."
+        }
+      ],
+      "units": {
+        "gat": {
+          "name": "Gates · Army command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Horatio Gates",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                15,
+                17
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Horatio Gates",
+              "role": "Major general",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                15,
+                17
+              ]
+            },
+            {
+              "name": "Otho Holland Williams",
+              "role": "Deputy adjutant general",
+              "rating": "documented",
+              "sources": [
+                1,
+                17
+              ]
+            },
+            {
+              "name": "Thomas Pinckney",
+              "role": "Aide",
+              "rating": "documented",
+              "sources": [
+                3,
+                17
+              ]
+            }
+          ]
+        },
+        "kal": {
+          "name": "De Kalb · Continental division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann de Kalb",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                17
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Johann de Kalb",
+              "role": "Major general",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                17
+              ]
+            },
+            {
+              "name": "Du Buysson",
+              "role": "Aide-de-camp",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                17
+              ]
+            }
+          ]
+        },
+        "arm": {
+          "name": "Armand · Legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              15,
+              17,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              15,
+              17,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Armand Tuffin, Marquis de La Rouërie",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                15,
+                17,
+                19
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Legion horse",
+              "role": "Advance guard",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                15,
+                17,
+                19
+              ]
+            },
+            {
+              "name": "Legion infantry",
+              "role": "Support",
+              "rating": "documented",
+              "sources": [
+                1,
+                15
+              ]
+            }
+          ]
+        },
+        "por": {
+          "name": "Porterfield · Light infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              15,
+              17,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              15,
+              17,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Porterfield",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                15,
+                17,
+                19
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Porterfield’s corps",
+              "role": "Virginia troops",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                15,
+                17,
+                19
+              ]
+            },
+            {
+              "name": "Virginia volunteers",
+              "role": "Attached",
+              "rating": "documented",
+              "sources": [
+                1,
+                17
+              ]
+            }
+          ]
+        },
+        "lig": {
+          "name": "Armstrong · Light infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              17,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              17,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Armstrong",
+              "rating": "documented",
+              "sources": [
+                1,
+                17,
+                19
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "North Carolina light infantry",
+              "role": "North Carolina militia",
+              "rating": "documented",
+              "sources": [
+                1,
+                17
+              ]
+            },
+            {
+              "name": "Selected militia",
+              "role": "Attached",
+              "rating": "documented",
+              "sources": [
+                1,
+                17
+              ]
+            }
+          ]
+        },
+        "sma": {
+          "name": "Smallwood · 1st Maryland Brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Smallwood",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                15,
+                17,
+                19
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st Maryland",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                8,
+                15
+              ]
+            },
+            {
+              "name": "3rd Maryland",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                10,
+                15
+              ]
+            },
+            {
+              "name": "5th Maryland",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                12,
+                15
+              ]
+            },
+            {
+              "name": "7th Maryland",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                14,
+                15
+              ]
+            }
+          ],
+          "note": "The compilation supports the regimental list. It overstates Smallwood’s rank. He was promoted to major general on September 15."
+        },
+        "gis": {
+          "name": "Gist · 2nd Maryland Brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17,
+              19
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mordecai Gist",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                15,
+                17,
+                19
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "2nd Maryland",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                9,
+                15
+              ]
+            },
+            {
+              "name": "4th Maryland",
+              "role": "Continental infantry",
+              "rating": "documented",
+              "sources": [
+                11,
+                15
+              ]
+            },
+            {
+              "name": "6th Maryland",
+              "role": "Lt. Col. Benjamin Ford",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                13,
+                15,
+                17,
+                19
+              ]
+            }
+          ],
+          "note": "Ford’s 6th is specifically mentioned in the action. Gist was a brigadier general."
+        },
+        "del": {
+          "name": "Delaware · With Gist",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17,
+              18,
+              19
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17,
+              18,
+              19
+            ]
+          },
+          "children": [
+            {
+              "name": "Delaware Regiment",
+              "role": "Continental infantry",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                15,
+                17,
+                18
+              ]
+            },
+            {
+              "name": "Kirkwood’s company",
+              "role": "Robert Kirkwood",
+              "rating": "limited",
+              "sources": [
+                17,
+                18
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Joseph Vaughan",
+              "role": "Lieutenant colonel, captured",
+              "rating": "corroborated",
+              "sources": [
+                18,
+                19
+              ]
+            },
+            {
+              "name": "Major Patten",
+              "role": "Captured",
+              "rating": "documented",
+              "sources": [
+                18
+              ]
+            }
+          ],
+          "note": "Kirkwood was present. The organization of his company at the time of the battle is less clear."
+        },
+        "cas": {
+          "name": "Caswell · North Carolina center",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Caswell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                15,
+                17
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Richard Caswell",
+              "role": "Division command",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                15,
+                17
+              ]
+            },
+            {
+              "name": "Rutherford’s men",
+              "role": "Griffith Rutherford",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                17
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Butler’s brigade",
+              "role": "One of the three North Carolina brigades",
+              "rating": "documented",
+              "sources": [
+                17
+              ]
+            }
+          ],
+          "note": "Landers lists three brigades under Caswell. Gregory has a separate marker."
+        },
+        "gre": {
+          "name": "Gregory · Near the Continentals",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              7,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Gregory",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                7,
+                17
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Edenton district",
+              "role": "Isaac Gregory",
+              "rating": "limited",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "dix": {
+          "name": "Dixon · North Carolina regiment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Dixon",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                17,
+                19
+              ]
+            }
+          ]
+        },
+        "ste": {
+          "name": "Stevens · Virginia brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Stevens",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                15,
+                17
+              ]
+            }
+          ]
+        },
+        "sin": {
+          "name": "Singleton · Continental artillery",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              15,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              15,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anthony Singleton",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                15,
+                19
+              ]
+            }
+          ],
+          "note": "The battle narratives give the surname. Heitman identifies Captain Anthony Singleton in the 1st Continental Artillery."
+        },
+        "cor": {
+          "name": "Cornwallis · Army command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              15,
+              16,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                15,
+                16,
+                17
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pioneers",
+              "role": "Two lieutenants, three sergeants and 23 rank and file in the return",
+              "rating": "documented",
+              "sources": [
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        "tar": {
+          "name": "Tarleton · British Legion horse",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              15,
+              16,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        "web": {
+          "name": "Webster · Right brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              5,
+              15,
+              16,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Webster",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                5,
+                15,
+                16,
+                17
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "23rd Foot",
+              "role": "Royal Welch Fusiliers",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                6,
+                15,
+                16,
+                17
+              ]
+            },
+            {
+              "name": "33rd Foot",
+              "role": "James Webster’s regiment",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                6,
+                16,
+                17
+              ]
+            },
+            {
+              "name": "Light companies",
+              "role": "Attached",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                15,
+                16,
+                17
+              ]
+            }
+          ],
+          "note": "The 33rd has a lieutenant colonel in the return. The 23rd has none. Nafziger puts Webster’s name beside the 23rd. Tarleton gives four light companies in the march order and Nafziger lists three in the wing."
+        },
+        "raw": {
+          "name": "Rawdon · Left brigade",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              6,
+              15,
+              16,
+              17
+            ]
+          },
+          "children": [
+            {
+              "name": "Volunteers of Ireland",
+              "role": "Lord Rawdon",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                15,
+                16,
+                17
+              ]
+            },
+            {
+              "name": "British Legion infantry",
+              "role": "Detached from Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        "loy": {
+          "name": "Hamilton and Bryan · Left wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              6,
+              15,
+              16,
+              17
+            ]
+          },
+          "children": [
+            {
+              "name": "North Carolina corps",
+              "role": "John Hamilton, detachment",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                6,
+                15,
+                16,
+                17
+              ]
+            },
+            {
+              "name": "North Carolina Loyalists",
+              "role": "Samuel Bryan",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        "hig": {
+          "name": "Fraser’s Highlanders · Reserve",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              15,
+              16,
+              17,
+              20
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              15,
+              16,
+              17,
+              20
+            ]
+          },
+          "children": [
+            {
+              "name": "1st Battalion",
+              "role": "71st Foot, 144 all ranks",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                15,
+                16,
+                17,
+                20
+              ]
+            },
+            {
+              "name": "2nd Battalion",
+              "role": "71st Foot, 110 all ranks",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                15,
+                16,
+                17,
+                20
+              ]
+            }
+          ],
+          "note": "Landers puts the first behind the right and second behind the left. Nafziger reverses the battalions. Cornwallis’s account does not specify their numbers."
+        },
+        "mcl": {
+          "name": "McLeod · Artillery",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              15,
+              16,
+              17
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

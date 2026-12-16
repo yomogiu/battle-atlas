@@ -11,7 +11,7 @@
     "After White Plains, William Howe turned back toward Manhattan. The Americans still held Fort Washington on the ridge and Fort Lee across the Hudson. The passage of British ships up the river had weakened the argument for keeping both. George Washington, Nathanael Greene and Robert Magaw still hoped to hold the Manhattan post.",
     "The garrison was spread along more than two miles of works. Follow the northern and southern approaches and two separate crossings of the Harlem River. The more men fell back inside the fort, the harder it became for Magaw to shelter them or get them out by boat."
   ],
-  "review": "The Trust estimates 8,000 attackers and 3,000 defenders. The Journal describes 13,000 British and German troops and at most 2,900 Americans. Compare the force committed with the wider army. Johnston’s document 59 lists 2,637 privates plus 221 officers and staff taken, or 2,858. The battle article and Thomas White study give 2,837. Do not add wounded to either total. Check the two units supporting Stirling, the outlying company stations and Corbin’s custody.",
+  "review": "Howe reports about 2,700 prisoners plus 170 taken by the 42nd. The printed return gives 2,607 privates, 197 commissioned officers and 14 staff, or 2,818. Johnston’s document 59 gives 2,637 privates and ten more captains, or 2,858. The Thomas White study gives 2,837. The Trust’s estimates concern the forces engaged. Howe names two supporting battalions of the 2nd Brigade without numbers.",
   "accuracy": "The Hudson and Harlem rivers are narrow here. Detachment positions and crossing times are approximate. Southern reinforcements are part of Cadwalader’s command. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -68,6 +68,51 @@
       "British Battles · Fort Washington",
       "https://www.britishbattles.com/war-of-the-revolution-1775-to-1783/battle-of-fort-washington/",
       "Foot Guards, light infantry, Baxter, 33rd, Highlanders and additional regiments. Some captions use 17 November, contrary to its own narrative."
+    ],
+    [
+      "George F. Nafziger · 776KAA · American Army of the United Colonies, November 1776",
+      "https://web.archive.org/web/20161224020942id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776KAA.pdf",
+      "Page 1, forces in New Jersey. Bradley’s state regiment, the Maryland and Virginia rifles and Montgomery’s Flying Camp battalion were divided commands. These figures cannot measure the garrison."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 3",
+      "https://archive.org/details/s5americanarchiv03forcuoft",
+      "Howe to Germain, November 30, cols. 924–926, on the four attacks. Compare the December 1 returns for casualties since October 29 and prisoners taken in the campaign, November 16 entry."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 7",
+      "https://archive.org/details/navaldocumentsof07unit",
+      "Pearl journal, November 16, and Admiral Howe’s account of the two crossings. Wilkinson had the boats and the first lieutenant directed Pearl."
+    ],
+    [
+      "William S. Stryker · The Battles of Trenton and Princeton",
+      "https://archive.org/details/battlesoftrenton00stry",
+      "Page 353, Bradley’s battalion and the rifle volunteers. The notes on Hobby’s captivity and Rawlings’s wounds help separate the November garrison from men later available for Trenton."
+    ],
+    [
+      "Edward J. Lowell · The Hessians and the Other German Auxiliaries of Great Britain in the Revolutionary War",
+      "https://archive.org/details/hessiansandothe00lowegoog",
+      "Fort Washington, Hohenstein’s account of his mission to the fort on Rall’s orders. Compare Appendix A for the Hessian regiments."
+    ],
+    [
+      "Richard Cannon · Historical Record of the Fourth or the King’s Own Regiment of Foot (1839)",
+      "https://archive.org/details/india.history.resource.105940",
+      "Page 67. Explicit presence of the King’s Own at the siege and capture of Fort Washington and a loss of one man."
+    ],
+    [
+      "Richard Cannon · Historical Record of the Fifteenth Regiment of Foot (1848)",
+      "https://archive.org/details/recordoffifteent00canniala",
+      "Entry for November 16, 1776. Explicit participation in the attack on the works near Fort Washington, including casualties."
+    ],
+    [
+      "Richard Cannon · Historical Record of the Twenty-Third Regiment, or the Royal Welsh Fusiliers (1850)",
+      "https://archive.org/details/cihm_48352",
+      "Entry for 1776. Includes the 23rd in the operations ending with the reduction of Fort Washington. The account does not locate a particular company."
+    ],
+    [
+      "James P. Jones · A History of the South Staffordshire Regiment, 1705–1923",
+      "https://archive.org/details/southstaffordshirereg",
+      "Entry for November 16, 1776. The history of the 38th explicitly places the regiment in Percy’s column at Fort Washington."
     ]
   ],
   "view": [
@@ -704,7 +749,10 @@
             "note": "Captain John Gooch crossed the Hudson with Washington’s request that Magaw hold until dark. Gooch delivered the message and got back to his boat. There was no night withdrawal.",
             "rows": 1,
             "columns": 1,
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "John Gooch"
+            ]
           }
         ]
       },
@@ -807,7 +855,10 @@
                 ]
               }
             ],
-            "location": "South of Southern works"
+            "location": "South of Southern works",
+            "commanders": [
+              "Hugh Percy"
+            ]
           },
           {
             "id": "mat",
@@ -827,7 +878,7 @@
             "children": [
               {
                 "name": "Foot Guards",
-                "role": "Composite detachments",
+                "role": "Two battalions",
                 "offset": [
                   -2.1,
                   0
@@ -835,7 +886,7 @@
               },
               {
                 "name": "Light infantry",
-                "role": "Detached battalions",
+                "role": "1st and 2nd Battalions",
                 "offset": [
                   2.1,
                   0
@@ -867,14 +918,17 @@
               },
               {
                 "name": "Grenadiers",
-                "role": "Supporting battalions",
+                "role": "1st and 2nd Battalions",
                 "offset": [
                   2.1,
                   0
                 ]
               }
             ],
-            "location": "Northeast of Harlem River"
+            "location": "Northeast of Harlem River",
+            "commanders": [
+              "Charles Cornwallis"
+            ]
           },
           {
             "id": "sti",
@@ -891,21 +945,35 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Harlem River"
+            "location": "Southeast of Harlem River",
+            "roster": [
+              {
+                "name": "42nd Foot",
+                "role": "Lt. Col. Thomas Stirling"
+              },
+              {
+                "name": "2nd Brigade",
+                "role": "Two battalions ordered to support, numbers unspecified by Howe"
+              }
+            ]
           },
           {
             "id": "pea",
             "name": "Pearl · Hudson River",
             "short": "Pearl",
             "kind": "Royal Navy frigate",
-            "note": "HMS Pearl operated off the western defenses. The marker is a station on the Hudson. It does not show the whole British fleet.",
+            "note": "The journal identifies Captain Thomas Wilkinson as captain of Pearl. Admiral Howe explains that the first lieutenant had charge on the Hudson during the attack.",
             "at": [
               -44,
               20
             ],
             "icon": "ship",
             "location": "South of Hudson River",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Scot"
+            ],
+            "commandNote": "Admiral Howe assigns Pearl to the first lieutenant, printed Scot, while Captain Thomas Wilkinson directed the flatboats."
           },
           {
             "id": "howe",
@@ -950,7 +1018,7 @@
               },
               {
                 "name": "38th Foot",
-                "role": "Wider regimental list, position uncertain"
+                "role": "In Percy’s column, according to the regimental history"
               },
               {
                 "name": "43rd Foot",
@@ -968,7 +1036,1023 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          12
+        ]
+      },
+      "summary": "The monthly return places elements of three American commands in New Jersey. Their numbers cannot be assigned to Magaw. Howe specifies Mathew’s four battalions, Cornwallis’s two grenadier battalions and the 33rd, and Stirling’s 42nd. His report counts about 2,700 captives at the fort plus 170. The printed return sums to 2,818 and Johnston’s version to 2,858. The Trust’s 8,000 attackers differ in scope from the Journal’s 13,000.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "sides": [
+        {
+          "name": "Continental and state troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Magaw",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              3,
+              10
+            ]
+          }
+        },
+        {
+          "name": "British, Hessian and Waldeck troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                1,
+                10,
+                13
+              ]
+            }
+          ],
+          "people": {
+            "value": 8000,
+            "rating": "limited",
+            "sources": [
+              3,
+              10
+            ]
+          },
+          "note": "The Trust counts an assault force. The larger Journal figure describes the combined army."
+        }
+      ],
+      "units": {
+        "mag": {
+          "name": "Magaw · Fort Washington",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Magaw",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "5th Pennsylvania",
+              "role": "Col. Robert Magaw",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Engineering staff",
+              "role": "Antoine Felix Wuibert",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "raw": {
+          "name": "Rawlings · Northern heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Moses Rawlings",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "people": {
+            "value": 250,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "children": [
+            {
+              "name": "Moses Rawlings",
+              "role": "Lieutenant colonel",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Otho Holland Williams",
+              "role": "Major",
+              "rating": "documented",
+              "sources": [
+                1,
+                8
+              ]
+            }
+          ]
+        },
+        "bax": {
+          "name": "Baxter · Laurel Hill",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Baxter",
+              "rating": "documented",
+              "sources": [
+                1,
+                11
+              ]
+            }
+          ],
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "cad": {
+          "name": "Cadwalader · Southern defenses",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lambert Cadwalader",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "3rd Pennsylvania",
+              "role": "Lt. Col. Lambert Cadwalader",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Forward company",
+              "role": "Capt. Alexander Graydon",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "ran": {
+          "name": "Rangers · Southern line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Pennsylvania State Rifle Regiment",
+              "role": "Survivors from Samuel Miles’s command",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pennsylvania Musketry Battalion",
+              "role": "Survivors from Samuel John Atlee’s command",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "fly": {
+          "name": "Flying Camp · Other Pennsylvanians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "roster": [
+            {
+              "name": "York County Flying Camp",
+              "role": "Col. Swope, also Swoope",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Chester County Flying Camp",
+              "role": "William Montgomery’s unit, later Thomas Bull",
+              "rating": "documented",
+              "sources": [
+                5,
+                12
+              ]
+            },
+            {
+              "name": "Thomas White",
+              "role": "Chester County, captured",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ct": {
+          "name": "Connecticut · Bradley’s levies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              15
+            ]
+          },
+          "children": [
+            {
+              "name": "Connecticut detachment",
+              "role": "Lt. Col. Thomas Hobby, reported",
+              "rating": "documented",
+              "sources": [
+                9,
+                15
+              ]
+            },
+            {
+              "name": "Beebe’s company",
+              "role": "Capt. Bezaleal Beebe",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Couch’s company",
+              "role": "Capt. John Couch",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Isaac Grant",
+              "role": "Private, Connecticut levies",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Smith",
+              "role": "Ensign with the detachment",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "art": {
+          "name": "Artillery · Ridge detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Garrison artillery",
+              "role": "Capt. Pierce",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "John Corbin",
+              "role": "Killed",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Margaret Corbin",
+              "role": "Wounded",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "note": "The Trust identifies the Corbins and leaves Margaret’s custody uncertain."
+        },
+        "gw": {
+          "name": "Washington · Fort Lee",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "George Washington",
+              "role": "Commander in chief",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Nathanael Greene",
+              "role": "Major general",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Israel Putnam",
+              "role": "Major general",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Hugh Mercer",
+              "role": "Brigadier general",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "det": {
+          "name": "River party · From the southern lines",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              13
+            ]
+          },
+          "note": "The reported American parties are not a separate figure to add to the prisoners taken by the 42nd."
+        },
+        "goo": {
+          "name": "Gooch · Message from Fort Lee",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Gooch",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "kny": {
+          "name": "Knyphausen · Northern command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wilhelm von Knyphausen",
+              "rating": "documented",
+              "sources": [
+                1,
+                13
+              ]
+            }
+          ]
+        },
+        "ral": {
+          "name": "Rall · Hudson side",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Rall",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                16
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Rall’s column",
+              "role": "Col. Johann Rall",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                16
+              ]
+            },
+            {
+              "name": "Waldeck troops",
+              "role": "Attached contingent",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captain Hohenstein",
+              "role": "Reported envoy to the fort",
+              "rating": "documented",
+              "sources": [
+                2,
+                16
+              ]
+            }
+          ]
+        },
+        "per": {
+          "name": "Percy · Southern advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              20
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13,
+              20
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hugh Percy",
+              "rating": "documented",
+              "sources": [
+                1,
+                13,
+                20
+              ]
+            }
+          ],
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Western column",
+              "role": "Hessian brigade",
+              "rating": "documented",
+              "sources": [
+                1,
+                11
+              ]
+            },
+            {
+              "name": "Eastern column",
+              "role": "British battalions",
+              "rating": "documented",
+              "sources": [
+                1,
+                11
+              ]
+            }
+          ]
+        },
+        "mat": {
+          "name": "Mathew · Eastern landing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Mathew",
+              "rating": "documented",
+              "sources": [
+                1,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Foot Guards",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            },
+            {
+              "name": "Light infantry",
+              "role": "1st and 2nd Battalions",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Cornwallis · Eastern support",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "33rd Foot",
+              "role": "British infantry",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Grenadiers",
+              "role": "1st and 2nd Battalions",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            }
+          ]
+        },
+        "sti": {
+          "name": "Stirling · Separate crossing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Stirling",
+              "rating": "documented",
+              "sources": [
+                1,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "42nd Foot",
+              "role": "Lt. Col. Thomas Stirling",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            },
+            {
+              "name": "2nd Brigade",
+              "role": "Two battalions ordered to support, numbers unspecified by Howe",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            }
+          ]
+        },
+        "pea": {
+          "name": "Pearl · Hudson River",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              14
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Scot",
+              "rating": "documented",
+              "sources": [
+                14
+              ]
+            }
+          ],
+          "note": "The journal title names the captain. Admiral Howe separately identifies the officer on duty aboard Pearl during the engagement."
+        },
+        "howe": {
+          "name": "Howe · Army command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                1,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "4th Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "documented",
+              "sources": [
+                2,
+                13,
+                17
+              ]
+            },
+            {
+              "name": "10th Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "limited",
+              "sources": [
+                2,
+                13
+              ]
+            },
+            {
+              "name": "15th Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "documented",
+              "sources": [
+                2,
+                18
+              ]
+            },
+            {
+              "name": "23rd Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "documented",
+              "sources": [
+                2,
+                13,
+                19
+              ]
+            },
+            {
+              "name": "27th Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "limited",
+              "sources": [
+                2,
+                13
+              ]
+            },
+            {
+              "name": "28th Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "limited",
+              "sources": [
+                2,
+                13
+              ]
+            },
+            {
+              "name": "38th Foot",
+              "role": "In Percy’s column, according to the regimental history",
+              "rating": "documented",
+              "sources": [
+                2,
+                20
+              ]
+            },
+            {
+              "name": "43rd Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "52nd Foot",
+              "role": "Wider regimental list, position uncertain",
+              "rating": "limited",
+              "sources": [
+                2,
+                13
+              ]
+            },
+            {
+              "name": "71st Foot",
+              "role": "Fraser’s Highlanders, deployment uncertain",
+              "rating": "limited",
+              "sources": [
+                2,
+                13
+              ]
+            }
+          ],
+          "note": "The period return includes earlier losses from October 29 onward. It cannot locate every regiment on November 16."
+        }
+      }
+    }
   },
   "scenes": [
     {

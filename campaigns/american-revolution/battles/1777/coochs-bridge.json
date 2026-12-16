@@ -11,7 +11,7 @@
     "Howe sailed from New York up Chesapeake Bay. His troops landed at the head of the Elk and began the long march toward Philadelphia. On Iron Hill, William Maxwell had a temporary corps of picked Continentals and nearby militia.",
     "The fighting in Delaware tested the screen that protected Washington’s army around Wilmington. Some of these same formations would meet again on the Brandywine eight days later."
   ],
-  "review": "The Trust adds 1,000 militia to about 700 Continentals. Confirm how many militia actually fought. Marshall places the junction of the British columns at Pencader. The other accounts have Cornwallis moving ahead before Knyphausen arrived. Verify Maitland’s command on 3 September.",
+  "review": "Washington ordered drafts from every brigade and confirmed Maxwell’s command. His report describes the advanced corps without counting the militia engaged. Howe’s orders name both kinds of light troops. The timing of Knyphausen’s arrival and Maitland’s personal command on September 3 remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,31 @@
       "Wikipedia · Brandywine order of battle",
       "https://en.wikipedia.org/wiki/Brandywine_order_of_battle",
       "Adjacent date for the two light battalions. Maitland’s assignment here remains provisional."
+    ],
+    [
+      "George F. Nafziger · 777IAP · British forces under Howe, 10 September 1777",
+      "https://web.archive.org/web/20161223075651id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777IAP.pdf",
+      "September 10 columns, Cornwallis’s two combined light battalions and the mounted and dismounted jägers. A week after the action."
+    ],
+    [
+      "George F. Nafziger · 777XAB · British Army organization, 1777 campaign",
+      "https://web.archive.org/web/20161224021142id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777XAB.pdf",
+      "Philadelphia expedition, Mathew’s grouping and Hessian reserve. No dated commanders for individual light battalions here."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "August 28 after orders, August 30 appointment, September 3 report to Congress on Iron Hill and Couch’s Mill, pp. 172–173."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "Howe’s orders, pp. 353–354 and 395 on the two light battalions in 1776, then August 24 and September 2–3, 1777 on landing and marching units."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "John Marshall of Virginia, including his December 1776 appointment in the 15th Virginia."
     ]
   ],
   "view": [
@@ -184,7 +209,7 @@
         "name": "Maxwell’s advance corps",
         "label": "American",
         "commanders": [
-          "Maxwell"
+          "William Maxwell"
         ],
         "units": [
           {
@@ -193,7 +218,7 @@
             "short": "Maxwell",
             "kind": "Continental light infantry",
             "commanders": [
-              "Maxwell"
+              "William Maxwell"
             ],
             "note": "Washington detached men from several brigades. John Marshall, later the chief justice and author of a history of Washington, served in this corps.",
             "people": 700,
@@ -214,8 +239,8 @@
                 ]
               },
               {
-                "name": "John Marshall’s party",
-                "role": "Virginia contingent",
+                "name": "John Marshall",
+                "role": "Officer from the 15th Virginia, detached service",
                 "offset": [
                   2.1,
                   0
@@ -262,7 +287,7 @@
         "name": "Howe’s left wing",
         "label": "British and German",
         "commanders": [
-          "Cornwallis"
+          "Charles, Lord Cornwallis"
         ],
         "units": [
           {
@@ -278,7 +303,10 @@
             "rows": 2,
             "columns": 2,
             "location": "North of Aiken’s Tavern",
-            "icon": "rider"
+            "icon": "rider",
+            "commanders": [
+              "Johann Ewald"
+            ]
           },
           {
             "id": "wur",
@@ -312,7 +340,10 @@
                 ]
               }
             ],
-            "location": "North of Aiken’s Tavern"
+            "location": "North of Aiken’s Tavern",
+            "commanders": [
+              "Ludwig von Wurmb"
+            ]
           },
           {
             "id": "ab",
@@ -333,7 +364,11 @@
             "kind": "British light infantry",
             "note": "The second battalion came up beside the jägers. John Maitland appears as commander in the Brandywine order of battle.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "John Maitland"
+            ],
+            "commandNote": "An earlier order and the Brandywine roster link Maitland to this battalion. His presence on September 3 is uncertain."
           },
           {
             "id": "how",
@@ -347,11 +382,386 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Aiken’s Tavern"
+            "location": "West of Aiken’s Tavern",
+            "commanders": [
+              "William Howe",
+              "Charles, Lord Cornwallis"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5,
+          6
+        ]
+      },
+      "summary": "Washington ordered 100 rank and file per brigade and reported the advanced corps in action. The Trust’s 700 and accompanying 1,000 militia are estimates. No count establishes how many militia fought. Howe’s orders and Nafziger support two light battalions and German detachments. The later list cannot place an individual officer at the bridge.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Maxwell’s advance corps",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Howe’s left wing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles, Lord Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "max": {
+          "name": "Maxwell · Brigadier General William Maxwell",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Maxwell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 700,
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "children": [
+            {
+              "name": "Selected Continental detachments",
+              "role": "Continental light infantry",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "John Marshall",
+              "role": "Officer from the 15th Virginia, detached service",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                9
+              ]
+            }
+          ],
+          "note": "The order specifies a quota. Marshall’s service record supports his parent regiment and the Trust places him with Maxwell."
+        },
+        "mil": {
+          "name": "Local militia · Pennsylvania and Delaware",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "children": [
+            {
+              "name": "Delaware militia",
+              "role": "Militia",
+              "rating": "limited",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "name": "Pennsylvania militia",
+              "role": "Militia",
+              "rating": "limited",
+              "sources": [
+                2,
+                3,
+                7
+              ]
+            }
+          ],
+          "note": "Delaware militia nearby and Pennsylvania reinforcements on the march do not prove attendance by all of them."
+        },
+        "ew": {
+          "name": "Ewald · Captain Johann Ewald",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Ewald",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "wur": {
+          "name": "Wurmb · Lieutenant Colonel Ludwig von Wurmb",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ludwig von Wurmb",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 400,
+            "rating": "limited",
+            "sources": [
+              2
+            ]
+          },
+          "children": [
+            {
+              "name": "Hesse-Kassel jägers",
+              "role": "Jäger corps",
+              "rating": "documented",
+              "sources": [
+                2,
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Ansbach jägers",
+              "role": "Jäger corps",
+              "rating": "documented",
+              "sources": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        "ab": {
+          "name": "Abercromby · 1st Light Infantry Battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Robert Abercromby",
+              "rating": "documented",
+              "sources": [
+                2,
+                4,
+                8
+              ]
+            }
+          ],
+          "note": "Howe’s earlier order appoints Abercrombie to the 1st. The battle account supplies his September 3 role."
+        },
+        "ma": {
+          "name": "2nd Lights · British light companies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              5,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Maitland",
+              "rating": "limited",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ],
+          "note": "The 1776 order also names Straubenzee. The battalion’s presence is better established than Maitland’s personal command."
+        },
+        "how": {
+          "name": "Howe and Cornwallis · Left wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Howe",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Charles, Lord Cornwallis",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "note": "Marshall and the Trust differ on when Knyphausen joined. The September 3 headquarters order mentions troops that marched with him but gives no hour for their arrival."
+        }
+      }
+    }
   },
   "scenes": [
     {

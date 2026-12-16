@@ -11,7 +11,7 @@
     "After Norfolk burned, the former royal governor Lord Dunmore still had a fleet in Virginia waters. Crowding, hunger and illness made a new anchorage urgent. On 26 May his ships reached Hills Bay near the Piankatank River. The next day sailors and troops occupied Gwynn’s Island.",
     "Among the people seeking refuge were Black Virginians who had escaped slavery in response to Dunmore’s proclamation. Disease killed many in the camp. The number of soldiers available for duty was a fraction of the people on or near the island by July."
   ],
-  "review": "Lossing’s roughly 500 men and Captain Hamond’s no more than 200 fit men at the landing have different bases. Posey’s estimates of deaths during the occupation are not a casualty return. Check McClanahan’s command, the size of the crossing force and the fate of evacuees. Accounts disagree on damage to Dunmore’s vessel.",
+  "review": "The July account names McClanahan with 200 crossing and three tenders, including Lady Charlotte. Hamond’s separate figure of no more than 200 applies to the earlier British landing. Lossing’s estimate near 500 covers a wider body. Estimates of deaths during the occupation are not an engagement return.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -28,6 +28,16 @@
       "Journal of the American Revolution · Gwynn’s Island",
       "https://allthingsliberty.com/2016/05/battle-of-gwynns-island-lord-dunmores-last-stand-in-virginia/",
       "Quotes Posey’s journal, Hamond’s naval narrative and Dunmore’s letters. Checks the company sequence, illness, departure and crossing."
+    ],
+    [
+      "Peter Force, ed. · American Archives, fifth series, vol. 1",
+      "https://archive.org/details/s5americanarchiv01forcuoft",
+      "July reports on Gwin’s Island, cols. 149–151 and the July 12 dispatches and camp orders through col. 216. McClanahan’s crossing and the three tenders are explicit."
+    ],
+    [
+      "George F. Nafziger · 776NXAA · Royal Navy forces, 1776",
+      "https://web.archive.org/web/20170125180806id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/776NXAA.pdf",
+      "Pages 1–2, North American force. Roebuck, Fowey and Otter appear without the July landing detail or the names of the local tenders."
     ]
   ],
   "view": [
@@ -261,9 +271,14 @@
             "name": "McClanahan · Crossing party",
             "short": "McClanahan",
             "kind": "7th Virginia detachment",
-            "note": "The online narrative identifies Lieutenant Colonel Alexander McClanahan as leader of about 200. Posey was among the first across. Both markers belong to the same crossing.",
+            "note": "The contemporary account gives Colonel McClanahan 200 men for the crossing. Posey’s company is part of the same movement, not a further 200.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Alexander McClanahan"
+            ],
+            "people": 200,
+            "estimate": true
           }
         ]
       },
@@ -272,7 +287,7 @@
         "label": "British and Loyalist",
         "commanders": [
           "Lord Dunmore",
-          "Andrew Hamond"
+          "Andrew Snape Hamond"
         ],
         "units": [
           {
@@ -286,7 +301,10 @@
               -32
             ],
             "icon": "ship",
-            "location": "North of Hills Bay"
+            "location": "North of Hills Bay",
+            "commanders": [
+              "Lord Dunmore"
+            ]
           },
           {
             "id": "roe",
@@ -325,15 +343,32 @@
                 ]
               }
             ],
-            "location": "East of Hills Bay"
+            "location": "East of Hills Bay",
+            "commanders": [
+              "Andrew Snape Hamond"
+            ]
           },
           {
             "id": "ten",
             "name": "Tenders · Milford Haven",
             "short": "Tenders",
             "kind": "Naval support craft",
-            "note": "Three small vessels remained in the channel after much of the fleet had moved away. They fell into Virginian hands at the crossing. Names unresolved.",
-            "icon": "ship"
+            "note": "A contemporary account names Lady Charlotte and describes two other tenders in the haven. It reports the capture of all three. The other names are unknown.",
+            "icon": "ship",
+            "roster": [
+              {
+                "name": "Lady Charlotte",
+                "role": "Sloop"
+              },
+              {
+                "name": "Unnamed schooner",
+                "role": "Second tender"
+              },
+              {
+                "name": "Unnamed pilot boat",
+                "role": "Third tender"
+              }
+            ]
           },
           {
             "id": "mar",
@@ -397,7 +432,461 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The July report puts 200 under McClanahan for the crossing and names Lady Charlotte among three tenders. Hamond’s 200 fit men refers to the opposing landing force at a different date. The three ships he associates with the landing also appear in Nafziger’s annual North American list. It gives no July strength ashore.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "Virginia forces",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Lewis",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Loyalist",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lord Dunmore",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Andrew Snape Hamond",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "pos": {
+          "name": "Posey · First company",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Posey",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "dai": {
+          "name": "Daingerfield · 7th Virginia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Daingerfield",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Four companies",
+              "role": "From Gloucester",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Five companies",
+              "role": "From Williamsburg",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Local militia · Mainland",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "lew": {
+          "name": "Lewis · Virginia brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Lewis",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Brigade headquarters",
+              "role": "Andrew Lewis",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Mainland artillery",
+              "role": "Dohickey Arundel and others",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "mac": {
+          "name": "McClanahan · Crossing party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander McClanahan",
+              "rating": "documented",
+              "sources": [
+                2,
+                4
+              ]
+            }
+          ],
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "note": "The reported rank varies. The July account calls him colonel."
+        },
+        "dun": {
+          "name": "Dunmore · Governor’s ship",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lord Dunmore",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "roe": {
+          "name": "Roebuck · Hamond’s command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Snape Hamond",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Roebuck",
+              "role": "Andrew Snape Hamond",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Fowey",
+              "role": "Royal Navy",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Otter",
+              "role": "Royal Navy",
+              "rating": "documented",
+              "sources": [
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "ten": {
+          "name": "Tenders · Milford Haven",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Lady Charlotte",
+              "role": "Sloop",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Unnamed schooner",
+              "role": "Second tender",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Unnamed pilot boat",
+              "role": "Third tender",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "Two of the three vessels are known only by type."
+        },
+        "mar": {
+          "name": "Royal Marines · Landing force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "reg": {
+          "name": "Regulars and Loyal Virginians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "children": [
+            {
+              "name": "14th Foot",
+              "role": "Regular detachment",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Queen’s Own Loyal Virginians",
+              "role": "Provincial corps",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "eth": {
+          "name": "Ethiopian Regiment · Camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              2,
+              3
+            ]
+          },
+          "note": "The presence of Black Loyalists and the effects of illness are attested. The remaining strength of the regiment is uncertain."
+        }
+      }
+    }
   },
   "scenes": [
     {

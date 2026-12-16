@@ -11,7 +11,7 @@
     "The Chesapeake carried Virginia tobacco outward and supplies for the Continental Army inward. In May 1779 Commodore Sir George Collier and Major General Edward Mathew came from New York with a fleet, transports and about 1,800 troops. Control of the Elizabeth River opened the way to Portsmouth, Norfolk and the state naval yard at Gosport.",
     "At Fort Nelson, Virginia’s Major Thomas Matthews faced a general with a similar name. The garrison and the later militia at Suffolk were small, separate forces. Their withdrawals left the British free to seize or destroy ships and goods. Hundreds of enslaved people took the opportunity to escape from plantations."
   ],
-  "review": "Marshall and Lossing give Fort Nelson about 150 men. The Journal article puts it under 100. Accounts differ on the dates of arrival and on whether Mathew favored keeping Portsmouth. Paullin reports 130 ships burned and Lossing 137 taken or destroyed. Neither figure is a count of Virginia warships. Confirm the privateers’ changing assignments and the identity of the Gosport hull called Virginia.",
+  "review": "Mathew’s expedition is estimated at 1,800 to 2,500. Kemble adds a company of the 82nd at embarkation. Beatson identifies Garth with the Guards at Suffolk. Fort Nelson figures range from under 100 to about 150. The totals of vessels lost include civilian shipping. The Gosport hull’s name still needs a yard record.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -27,7 +27,7 @@
     [
       "C. O. Paullin · The Navy of the American Revolution",
       "https://www.gutenberg.org/ebooks/70320",
-      "State navies, Virginia, p. 408 and note 527. Separates five unfinished vessels at Gosport from the losses in the river branches."
+      "Gosport and the Nansemond in the Virginia navy chapter. Compare the Continental frigate Virginia built at Baltimore and the discussion of work at Gosport."
     ],
     [
       "Wikipedia · Chesapeake raid",
@@ -38,6 +38,21 @@
       "Journal of the American Revolution · The Tobacco Raid of 1779",
       "https://allthingsliberty.com/2026/06/the-tobacco-raid-of-1779/",
       "Provides the regiments, convoy, privateers, transfer to Rainbow, militia leaders, flight from slavery and Mathew’s return decision."
+    ],
+    [
+      "George F. Nafziger · 779AAD · British forces around New York City, January 1779",
+      "https://web.archive.org/web/20161222174744id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779AAD.pdf",
+      "January, New York headquarters and island brigades, Guards, Volunteers of Ireland and Prinz Karl. A parent formation list before the sailing."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 498–501, including the embarkation note, Collier’s flag transfer, the Guards under Garth, Creyk’s assignment and the dockyard."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "May 1 embarkation entry and May 19–20 journal reports on the raid. Distinguish the initial troop list from later news about ships and Mathew’s intentions."
     ]
   ],
   "view": [
@@ -306,7 +321,7 @@
             "name": "Gosport · Yard party",
             "short": "Gosport",
             "kind": "Virginia naval establishment",
-            "note": "The yard is marked as a station. Matthews ordered several ships burned here. No separate combat strength is assigned to those working at Gosport.",
+            "note": "Paullin counts five unfinished vessels at Gosport, including three frigates. The Journal calls one Virginia. The Continental frigate Virginia built at Baltimore was already in British hands by this time. The yard party’s complement is unknown.",
             "at": [
               -18,
               21
@@ -366,7 +381,10 @@
               -37
             ],
             "icon": "ship",
-            "location": "Hampton Roads"
+            "location": "Hampton Roads",
+            "commanders": [
+              "George Collier"
+            ]
           },
           {
             "id": "rai2",
@@ -379,7 +397,10 @@
               -28
             ],
             "icon": "ship",
-            "location": "West of Hampton Roads"
+            "location": "West of Hampton Roads",
+            "commanders": [
+              "George Collier"
+            ]
           },
           {
             "id": "ott",
@@ -426,7 +447,10 @@
                 ]
               }
             ],
-            "location": "East of Hampton Roads"
+            "location": "East of Hampton Roads",
+            "commanders": [
+              "Richard Creyk"
+            ]
           },
           {
             "id": "tra",
@@ -496,7 +520,7 @@
             "commanders": [
               "Edward Mathew"
             ],
-            "note": "Major General Edward Mathew had command ashore. The Journal lists the 42nd, the Hessian Prince Charles regiment, artillery, Guards and Volunteers of Ireland. The last two groups have separate markers.",
+            "note": "Beatson gives 2,500 infantry. The Journal quotes Clinton for 2,500 troops but discusses a lower estimate of 1,800. Kemble lists an additional company of the 82nd at embarkation. Whether that company landed is uncertain.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -524,6 +548,12 @@
                   0
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "82nd Foot",
+                "role": "One company in Kemble’s embarkation entry"
+              }
             ]
           },
           {
@@ -531,7 +561,7 @@
             "name": "Guards · Western sector",
             "short": "Guards",
             "kind": "Guards detachments",
-            "note": "The Guards formed part of the line toward the Dismal Swamp from the western branch of the Elizabeth.",
+            "note": "Kemble lists four flank companies of the Guards. Beatson records their separate station and subsequent march to Suffolk under Garth. The Suffolk marker tracks the same men.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -567,13 +597,567 @@
             "name": "Suffolk column · Overnight march",
             "short": "Suffolk column",
             "kind": "Detached regulars",
-            "note": "About 600 regulars reached Suffolk on 13 May. The precise allocation by regiment is unclear. They were drawn from Mathew’s force.",
+            "note": "Beatson identifies Garth and the Guards on the march during the night of May 12–13. The 600 estimate covers a detached column whose complete roster is uncertain. It should not be added to the expedition total.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "commanders": [
+              "Colonel Garth"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The January list supplies parent corps. The May embarkation list adds a company of the 82nd and specifies four Guards flank companies. Beatson names the six principal escort vessels and 22 transports, then distinguishes Creyk’s cruise and Garth’s Suffolk column. Named privateer assignments depend on the Journal. Neither the garrison total nor the unfinished frigate’s name is settled.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "Thomas Matthews and the Virginia militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Matthews",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Edward Mathew",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "nel": {
+          "name": "Matthews · Fort Nelson",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Matthews",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "gos": {
+          "name": "Gosport · Yard party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              7
+            ]
+          },
+          "note": "The marker represents a workplace and the withdrawal. Its personnel have no separate roll here."
+        },
+        "rid": {
+          "name": "Riddick · Suffolk militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Willis Riddick",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Initial command",
+              "role": "Willis Riddick",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Later command reported",
+              "role": "Edward Riddick",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "rai": {
+          "name": "Raisonnable · Outer station",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "rai2": {
+          "name": "Rainbow · River command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "ott": {
+          "name": "Otter · Detached squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Creyk",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Otter",
+              "role": "Richard Creyk",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Lord North",
+              "role": "Privateer",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Fincastle",
+              "role": "Privateer",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Dunmore",
+              "role": "Privateer",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "tra": {
+          "name": "Convoy · Transports and sloops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Haerlem",
+              "role": "Royal Navy sloop",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Diligent",
+              "role": "Royal Navy sloop",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Transports",
+              "role": "Twenty-two reported",
+              "rating": "documented",
+              "sources": [
+                5,
+                7
+              ]
+            },
+            {
+              "name": "Hamond",
+              "role": "Privateer",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Cornwallis · Inshore craft",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              7
+            ]
+          }
+        },
+        "mat": {
+          "name": "Mathew · Main body",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Mathew",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                7,
+                8
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "42nd Foot",
+              "role": "Highlanders",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Prinz Carl",
+              "role": "Hesse-Kassel",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "82nd Foot",
+              "role": "One company in Kemble’s embarkation entry",
+              "rating": "limited",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "gua": {
+          "name": "Guards · Western sector",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          },
+          "children": [
+            {
+              "name": "Guards grenadiers",
+              "role": "Detached",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Guards light infantry",
+              "role": "Detached",
+              "rating": "documented",
+              "sources": [
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "ire": {
+          "name": "Volunteers of Ireland · South",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              7,
+              8
+            ]
+          }
+        },
+        "suf": {
+          "name": "Suffolk column · Overnight march",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Garth",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -757,7 +1341,7 @@
       "time": "12–13 May",
       "title": "The march on Suffolk",
       "focus": "Suffolk",
-      "caption": "Riddick’s militia advance from Suffolk. After losing their scouts they fall back in disorder. An overnight British march brings roughly 600 regulars to town. The remaining militia withdraw and much of Suffolk burns.",
+      "caption": "Riddick’s militia advance from Suffolk. After losing their scouts they fall back. Garth leads the Guards toward Suffolk overnight. The remaining militia withdraw and much of the town burns.",
       "why": "Suffolk lies some nineteen miles west in the Journal account. This movement came after the ports fell. It is distinct from the seizure of shipping at Gosport.",
       "watch": {
         "rid": "Falls back",

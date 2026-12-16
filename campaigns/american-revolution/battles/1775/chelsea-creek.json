@@ -11,7 +11,7 @@
     "British troops in Boston could draw on farms scattered across the harbor islands. In May the Massachusetts Committee of Safety wanted livestock removed from the islands nearest Chelsea. Both sides took property from residents, often without payment.",
     "The tidal channels northeast of Boston linked Hog Island and Noddle’s Island to the harbor. People on foot could reach both at low tide. A British schooner followed them up Chelsea Creek. The receding water made its return much harder."
   ],
-  "review": "Estimates vary from 300 to 600 at first and 300 to 1,000 for Putnam. Compare roughly 400 marines landed with 850 in the table. Lossing reports provincial deaths where the article reports only wounded. Check who commanded the landing and whether Britannia and the barges accompanied Diana from the start or came later.",
+  "review": "Sumner gives a mixed Massachusetts and New Hampshire detachment. The sources differ over its size, the number of Marines and whether any provincials were killed. The log, ships’ reports and provincial accounts describe different moments in the action.",
   "accuracy": "The channels and tide flats are simplified. The harbor is compressed at lower left. The stranded vessel stays at the edge of the channel. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,26 @@
       "Journal of the American Revolution · First Naval Skirmish of the Revolution",
       "https://allthingsliberty.com/2013/10/first-naval-skirmish-revolution/",
       "Contrasts the British naval presence and the absence of a provincial warship at Chelsea with earlier fighting off Martha’s Vineyard."
+    ],
+    [
+      "George F. Nafziger · 775AAB · British North American squadron, 1 January 1775",
+      "https://web.archive.org/web/20161224020514id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/775AAB.PDF",
+      "Page 1, January stations. Preston under Robinson and the schooner Diana under Graves were assigned to Boston. The listed complement predates the May action."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 1",
+      "https://archive.org/details/navaldocumentsof01unit",
+      "Provincial accounts and Preston’s journal, pp. 544–547, and Graves to Stephens, June 7, pp. 622–623. The letter separates the Marine landing, the boats and Britannia’s assistance."
+    ],
+    [
+      "Richard Frothingham · History of the Siege of Boston (1851)",
+      "https://archive.org/details/historyofsiegeof02frot",
+      "May 27, affair at Hog and Noddle’s Islands. About 300 reinforcements, Putnam taking command and Dr. Warren as a volunteer."
+    ],
+    [
+      "Mellen Chamberlain · A Documentary History of Chelsea, vol. II (1908)",
+      "https://archive.org/details/documentaryhisto02cham_1",
+      "Volume II, General Sumner’s account of May 27 and the editor’s comments on local tradition. Names Stark and a mixed detachment, Putnam commanding later and Warren volunteering."
     ]
   ],
   "view": [
@@ -251,7 +271,7 @@
             "commanders": [
               "John Stark"
             ],
-            "note": "Colonel John Stark brought about thirty men across Crooked Creek in the account used here. His main body stayed on Hog Island.",
+            "note": "Sumner names John Stark as detachment commander. The provincial correspondence describes a small party crossing to Noddle’s Island. The commander’s precise track is uncertain.",
             "at": [
               62,
               -16
@@ -262,10 +282,10 @@
           },
           {
             "id": "new",
-            "name": "1st New Hampshire · Main body",
+            "name": "Provincials · Main body",
             "short": "1st New Hampshire",
             "kind": "Provincial regiment",
-            "note": "Stark’s regiment marched from the vicinity of Medford after midnight, following a wide arc through Malden. Local men may have joined. The mission was to take livestock to the mainland.",
+            "note": "Sumner describes Massachusetts and New Hampshire men under John Stark. The reported strengths of this combined detachment vary. Its route to Hog Island is approximate.",
             "at": [
               63,
               -7
@@ -288,7 +308,7 @@
             "roster": [
               {
                 "name": "Joseph Warren",
-                "role": "Brief presence reported before returning to Ward"
+                "role": "Volunteer with Putnam’s reinforcements"
               }
             ]
           },
@@ -373,7 +393,329 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4
+        ]
+      },
+      "summary": "Nafziger’s January list gives Diana a crew of 30 at Boston. It supplies no May muster. Preston’s journal and Graves’s correspondence establish the schooner, landed Marines and assisting boats. Provincial accounts identify Putnam and a small initial party. They report no deaths on their side, contrary to Lossing. The total Marine strength remains uncertain.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Provincials",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Stark",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            },
+            {
+              "name": "Israel Putnam",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "note": "Sumner names Stark. The editor cautions against the local story giving Putnam command from the start."
+        },
+        {
+          "name": "Royal Navy and Marines",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Vice Admiral Samuel Graves",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "sta": {
+          "name": "Stark · Noddle’s Island party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Stark",
+              "rating": "documented",
+              "sources": [
+                2,
+                7
+              ]
+            }
+          ],
+          "note": "The small advance party is attested. The size and exact location of Stark’s own group are uncertain."
+        },
+        "new": {
+          "name": "Provincials · Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "note": "Sumner describes men from two colonies. The whole body cannot be assigned to a single New Hampshire regiment."
+        },
+        "put": {
+          "name": "Putnam · Chelsea shore",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              6,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Israel Putnam",
+              "rating": "documented",
+              "sources": [
+                2,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Joseph Warren",
+              "role": "Volunteer with Putnam’s reinforcements",
+              "rating": "documented",
+              "sources": [
+                2,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "brd": {
+          "name": "Boarding party · Shore force",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "note": "Provincial accounts record recovery of material from the wreck without naming the party."
+        },
+        "pre": {
+          "name": "Preston · Vice Admiral Graves",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Vice Admiral Samuel Graves",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "note": "Graves flew his flag in Preston. John Robinson was her captain."
+        },
+        "dia": {
+          "name": "Diana · Thomas Graves",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Graves",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            }
+          ],
+          "note": "The Navy volume names Lieutenant Thomas Graves. The earlier squadron list gives his surname only."
+        },
+        "mar": {
+          "name": "Marines · Noddle’s Island",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          }
+        },
+        "bri": {
+          "name": "Britannia · John Graves",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Graves",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "Graves identifies the assisting sloop. The lieutenant’s personal assignment relies on the later account."
+        },
+        "bar": {
+          "name": "Barges · Towing party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5
+            ]
+          },
+          "note": "This group combines boats from several ships."
+        }
+      }
+    }
   },
   "scenes": [
     {

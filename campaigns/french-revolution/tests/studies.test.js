@@ -5,6 +5,13 @@ import { loadCatalog } from '../../../scripts/catalog.js';
 const { atlas, compile } = loadCatalog(new URL('../', import.meta.url));
 const bastille = atlas.find((b) => b.id === 'bastille');
 
+test('the Bastille garrison relies on contemporary and historical accounts', () => {
+  const siege = bastille.pack.orderOfBattle.verification;
+  assert.deepEqual(siege.nafziger, { coverage: 'none', sources: [] });
+  assert.equal(siege.units.veterans.people.value + siege.units.swiss.people.value, 114);
+  assert.equal(siege.sides[1].people.value, 114);
+});
+
 test('Bastille hooks apply only to the built-in study', () => {
   const b = bastille;
   assert.equal(b.editable, false);

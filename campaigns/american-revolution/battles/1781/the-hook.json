@@ -11,7 +11,7 @@
     "Cornwallis held both banks of the York. His soldiers crossed the river to collect grain and cattle from the farms north of Gloucester Point. If the army had to leave Yorktown, this was also a possible way out.",
     "George Weedon’s Virginia militia watched the road down the peninsula. After Lauzun’s Legion and men from the French fleet joined them, the Marquis de Choisy took command. On 3 October he moved toward the British post. A column of wagons was returning from the farms."
   ],
-  "review": "Hatch and the account citing Washington’s orders of 4 October date the encounter to 3 October. The article on Lauzun’s regiment and the Journal profile put it on the 4th. Deux-Ponts also describes firing on the 2nd. Compare independent reports before combining incidents. Weedon’s full brigade, Choisy’s command and the mounted men in contact are different populations. Verify Mercer’s exact position and conflicting British losses.",
+  "review": "Washington’s orders of 4 October and the letter dated 3 October cited there support 3 October for the encounter. Deux-Ponts notes confirmation on the 4th. Mercer’s men and Lauzun’s legion are explicit in the orders. Tarleton names the 17th and Simcoe’s dragoons. The entire Gloucester garrison was not in contact.",
   "accuracy": "The map looks north from the York. The farm, road and wood are representative. The full strength of either command cannot be inferred from the number of riders in the clash. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -53,6 +53,41 @@
       "Journal of the American Revolution · In the Footsteps of Captain Johann Ewald at Yorktown",
       "https://allthingsliberty.com/2021/05/in-the-footsteps-of-captain-johann-ewald-at-yorktown/",
       "The jägers’ duties north of the river. Ewald went to Yorktown to report on 9 October."
+    ],
+    [
+      "George F. Nafziger · 781IBE · Yorktown Campaign, 29 September - 19 October 1781",
+      "https://web.archive.org/web/20161223081228id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781IBE.pdf",
+      "Yorktown campaign. Choisy, Weedon’s brigade, Lauzun’s legion, Dundas and both Loyalist corps. Formation totals cover more than the men at the Hook."
+    ],
+    [
+      "George F. Nafziger · 781IBB · British forces under Cornwallis, 1 September 1781",
+      "https://web.archive.org/web/20161223081154id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781IBB.pdf",
+      "British return of 1 September including the 17th Light Dragoons. Check participation separately against Tarleton."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 23",
+      "https://archive.org/details/writingsofgeorge23wash",
+      "General orders of 4 October, pp. 172–173. Mercer’s militia grenadiers, Lauzun’s wounded officers, estimates and reference to the 3 October letter."
+    ],
+    [
+      "Henry P. Johnston · The Yorktown Campaign and the Surrender of Cornwallis (1881)",
+      "https://archive.org/details/yorktowncampaign0000henr",
+      "Pages 128–130. Choisy, route taken by Dillon and Mercer, the convoy, the supporting infantry and the encounter."
+    ],
+    [
+      "Banastre Tarleton · A History of the Campaigns of 1780 and 1781 in the Southern Provinces of North America",
+      "https://archive.org/details/historyofcampaig00tarl",
+      "Pages 376–378. Dundas, the corn convoy, Lieutenant Cameron, three mounted contingents, Captain Champagne and Choisy."
+    ],
+    [
+      "John Graves Simcoe · Military Journal of the Queen’s Rangers",
+      "https://archive.org/details/simcoesmilitaryj00simc",
+      "Pages 250–252. The posts at Gloucester, Captain Shank’s account and Simcoe’s illness."
+    ],
+    [
+      "William de Deux-Ponts · My Campaigns in America, 1780–1781 (1868)",
+      "https://archive.org/details/mycampaignsiname00deux",
+      "Entries for 3 and 4 October, pp. 137–138. News of the encounter, confirmed on the 4th, and Choisy’s 800 marines."
     ]
   ],
   "view": [
@@ -282,7 +317,17 @@
             "rows": 2,
             "columns": 2,
             "location": "Gloucester road",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Capt. Dillon",
+                "role": "Legion dragoons with Mercer · wounded"
+              },
+              {
+                "name": "Capt. Dutester",
+                "role": "Wounded · also Dutertre in the editorial note"
+              }
+            ]
           },
           {
             "id": "inf",
@@ -323,7 +368,7 @@
             "commanders": [
               "John Francis Mercer"
             ],
-            "note": "Lieutenant Colonel John Francis Mercer’s force included former Continental soldiers. One account gives 200 men. This is part of Weedon’s strength. The marker follows the supporting militia without identifying a particular company.",
+            "note": "Washington names Mercer’s militia grenadiers. Johnston puts this body of former soldiers with Dillon on the York River road before they met Choisy. These men are included in Weedon’s force.",
             "at": [
               5,
               -25
@@ -421,14 +466,24 @@
               }
             ],
             "location": "North of Edge of the wood",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Lt. Cameron",
+                "role": "Patrol"
+              },
+              {
+                "name": "Capt. Champagne",
+                "role": "Forty men of the mounted infantry in Tarleton’s account"
+              }
+            ]
           },
           {
             "id": "gar",
             "name": "Gloucester · Garrison",
             "short": "Gloucester",
             "kind": "Remaining troops",
-            "note": "The roster names units associated with Gloucester, including some that supplied the returning column. It does not imply that all were at the Hook.",
+            "note": "Troops associated with the Gloucester garrison. Tarleton reports men drawn from all the corps in the post, without naming a company for each. Simcoe says that illness prevented him from retaining command after Dundas left.",
             "at": [
               -27,
               29
@@ -463,18 +518,670 @@
             "commanders": [
               "John Graves Simcoe"
             ],
-            "note": "John Graves Simcoe’s Rangers had gathered provisions on this side of the river. No separate movement by the whole corps at the Hook is assumed.",
+            "note": "Simcoe reports Shank’s account of the encounter. Shank led the mounted men. Simcoe was ill and went to the Rangers’ post at Gloucester when news arrived. The marker stands for the corps at the post.",
             "at": [
               -37,
               27
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Gloucester Point"
+            "location": "West of Gloucester Point",
+            "roster": [
+              {
+                "name": "Capt. Shank",
+                "role": "Rangers’ mounted party with Tarleton"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9,
+          10
+        ]
+      },
+      "summary": "Nafziger covers the siege armies. Washington identifies Lauzun’s legion and Mercer’s grenadiers as the two allied corps engaged. Johnston places Dillon and Mercer on the York River road. Tarleton names detachments of the Legion, 17th and Rangers. Simcoe identifies Captain Shank with the mounted Rangers and places himself at the post. The 4th is the date of confirmation in Deux-Ponts and praise in orders. Reports of losses differ.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sides": [
+        {
+          "name": "French and Virginian",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              9,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              9,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Choisy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                9,
+                11,
+                12,
+                13,
+                14
+              ]
+            },
+            {
+              "name": "George Weedon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                9,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Lauzun",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                9,
+                11,
+                12,
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British, German and Loyalist",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Dundas",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                9,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                9,
+                12,
+                13,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "cho": {
+          "name": "Choisy · North-bank command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Choisy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                9,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        "lau": {
+          "name": "Lauzun · Mounted legionaries",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              9,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              9,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lauzun",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                9,
+                11,
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Dillon",
+              "role": "Legion dragoons with Mercer · wounded",
+              "rating": "corroborated",
+              "sources": [
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Capt. Dutester",
+              "role": "Wounded · also Dutertre in the editorial note",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "inf": {
+          "name": "Legion infantry · French support",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              9,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              12
+            ]
+          }
+        },
+        "wee": {
+          "name": "Weedon · Virginia militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Weedon",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "mer": {
+          "name": "Mercer · Virginia battalion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              7,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Francis Mercer",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "mar": {
+          "name": "Fleet detachment · French support",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              12,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              12,
+              15
+            ]
+          }
+        },
+        "dun": {
+          "name": "Dundas · Foraging column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              9,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Dundas",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                9,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "wag": {
+          "name": "Wagon escort · Corn convoy",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              12,
+              13
+            ]
+          }
+        },
+        "tar": {
+          "name": "Tarleton · Mounted rear guard",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              9,
+              12,
+              13,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              9,
+              12,
+              13,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Banastre Tarleton",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                9,
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "British Legion",
+              "role": "Mounted men",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9,
+                12,
+                13,
+                14
+              ]
+            },
+            {
+              "name": "17th Light Dragoons",
+              "role": "Troop attached to the legion",
+              "rating": "documented",
+              "sources": [
+                4,
+                10,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lt. Cameron",
+              "role": "Patrol",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            },
+            {
+              "name": "Capt. Champagne",
+              "role": "Forty men of the mounted infantry in Tarleton’s account",
+              "rating": "corroborated",
+              "sources": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        "gar": {
+          "name": "Gloucester · Garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              12,
+              13
+            ]
+          },
+          "roster": [
+            {
+              "name": "80th Foot",
+              "role": "Detachment at Gloucester",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                9,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "23rd Foot",
+              "role": "Men reported on both banks",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Hessian jägers",
+              "role": "Including men under Johann Ewald",
+              "rating": "documented",
+              "sources": [
+                4,
+                8,
+                9,
+                13
+              ]
+            },
+            {
+              "name": "North Carolina Loyalists",
+              "role": "Provincial detachment",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        "ran": {
+          "name": "Simcoe · Queen’s Rangers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              9,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              6,
+              9,
+              12,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Graves Simcoe",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                6,
+                9,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Shank",
+              "role": "Rangers’ mounted party with Tarleton",
+              "rating": "documented",
+              "sources": [
+                13
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

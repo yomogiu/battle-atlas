@@ -11,7 +11,7 @@
     "Washington had crossed the Delaware again. Short enlistments were running out, but many men agreed to stay. By New Year’s Day the army held the south side of Assunpink Creek. Charles Cornwallis had assembled another army at Princeton and was coming down the road.",
     "Six days earlier Sullivan’s men had taken the bridge from the west. This time Washington’s troops had to return through town and cross it with their pursuers close behind. Follow the forward detachments to the bridge, then the night march away from the creek."
   ],
-  "review": "Mount Vernon gives 7,000 Americans and 8,000 assembled by Cornwallis at Princeton. The article’s 6,000 and 5,000 estimates and its 5,500 on the march have different scopes. Check Leslie’s numbers, the time of the change from de Fermoy to Hand, Hitchcock’s exact path and the number of bridge assaults. The Read family’s account of naval personnel at the bridge needs corroboration. Casualty estimates vary widely.",
+  "review": "Howe reports the 4th Brigade at Princeton and Leslie’s 2nd at Maidenhead. The strength assembled before the march was not the strength at the creek. Stryker names Scott’s regiment where the Journal says a brigade. He and Howland support Hitchcock at the bridge. The reported naval party needs an independent muster.",
   "accuracy": "The map enlarges the town and compresses the Princeton road. The northern streams are landmarks. The night march leaves the map before reaching Princeton. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -58,6 +58,21 @@
       "Wikipedia · Trenton order of battle",
       "https://en.wikipedia.org/wiki/Battle_of_Trenton_order_of_battle",
       "Hitchcock’s campaign roster and Forrest’s Pennsylvania company. These are not strengths for 2 January."
+    ],
+    [
+      "George F. Nafziger · 777AAH · Battle of Princeton, 3 January 1777",
+      "https://web.archive.org/web/20161222174424id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777AAH.pdf",
+      "Pages 1–2, following day at Princeton. The list includes Hand, Haussegger, Scott and Forrest, but the separate account of January 2 is needed for their place in the advance."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 6",
+      "https://archive.org/details/writingsofgeorge006wash",
+      "Washington to Congress from Pluckamin, January 5, pp. 467–469. Note 36 quotes Howe on the brigades left at Princeton and Maidenhead."
+    ],
+    [
+      "William S. Stryker · The Battles of Trenton and Princeton",
+      "https://archive.org/details/battlesoftrenton00stry",
+      "Pages 260–269, de Fermoy’s command, Scott, Miller, Forrest, the fords, the bridge, the leading light infantry and jägers, and the consultation with Grant and Erskine. Compare pp. 344–345 for the New England regimental officers."
     ]
   ],
   "view": [
@@ -413,7 +428,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Eight Mile Run"
+            "location": "Eight Mile Run",
+            "roster": [
+              {
+                "name": "Henry Miller",
+                "role": "Captain of Hand’s regiment, forward party in Stryker"
+              }
+            ]
           },
           {
             "id": "ger",
@@ -427,21 +448,30 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Maidenhead"
+            "location": "Maidenhead",
+            "commanders": [
+              "Nicholas Haussegger"
+            ]
           },
           {
             "id": "vir",
             "name": "Virginia · Advanced troops",
             "short": "Virginia",
             "kind": "Brigade elements",
-            "note": "The Journal’s Edward Hand study lists a Virginia brigade with the advanced force. Mount Vernon places Virginians at the bridge that evening. Exact companies and overlap are uncertain.",
+            "note": "Stryker identifies Charles Scott’s Virginia regiment. The Journal describes a Virginia brigade. The relationship between the advance and the Virginians later at the bridge is uncertain.",
             "at": [
               20,
               -28
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of Maidenhead"
+            "location": "Northwest of Maidenhead",
+            "roster": [
+              {
+                "name": "5th Virginia",
+                "role": "Charles Scott, reported by Stryker"
+              }
+            ]
           },
           {
             "id": "pa",
@@ -465,7 +495,10 @@
                 ]
               }
             ],
-            "location": "Five Mile Run"
+            "location": "Five Mile Run",
+            "commanders": [
+              "Thomas Forrest"
+            ]
           },
           {
             "id": "hit",
@@ -486,12 +519,12 @@
                 "role": "Private, Rhode Island, witness to the crossing"
               },
               {
-                "name": "Nixon’s Massachusetts",
-                "role": "4th Continental"
+                "name": "4th Continental",
+                "role": "Lt. Col. Thomas Nixon, former regiment of John Nixon"
               },
               {
-                "name": "Varnum’s Rhode Island",
-                "role": "9th Continental"
+                "name": "9th Continental",
+                "role": "Lt. Col. Archibald Crary for James Varnum"
               },
               {
                 "name": "Hitchcock’s Rhode Island",
@@ -505,6 +538,9 @@
                 "name": "Lippitt’s Rhode Island",
                 "role": "State regiment"
               }
+            ],
+            "commanders": [
+              "Daniel Hitchcock"
             ]
           },
           {
@@ -529,6 +565,9 @@
                 "name": "John Barry",
                 "role": "Naval officer with Cadwalader’s force"
               }
+            ],
+            "commanders": [
+              "Henry Knox"
             ]
           },
           {
@@ -647,7 +686,16 @@
             "rows": 3,
             "columns": 4,
             "location": "East of Eight Mile Run",
-            "separate": true
+            "separate": true,
+            "commanders": [
+              "Alexander Leslie"
+            ],
+            "roster": [
+              {
+                "name": "2nd Brigade",
+                "role": "At Maidenhead according to Howe’s January 5 report"
+              }
+            ]
           },
           {
             "id": "jae",
@@ -693,7 +741,637 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          10
+        ]
+      },
+      "summary": "Washington places the head of the column at Trenton while its rear was still near Maidenhead. Howe reports two brigades left along the route. Stryker identifies Hand, Haussegger, Scott and Forrest in the advance. The next day’s Nafziger list includes the same names but cannot establish who commanded at the creek. Stryker gives a Virginia regiment where the Journal describes a brigade.",
+      "sources": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12
+      ],
+      "sides": [
+        {
+          "name": "Continental Army, state troops and militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "documented",
+              "sources": [
+                4,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British and Hessian forces",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "documented",
+              "sources": [
+                4,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gw": {
+          "name": "Washington · Main army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Washington",
+              "rating": "documented",
+              "sources": [
+                4,
+                11
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "George Washington",
+              "role": "Commander in chief",
+              "rating": "documented",
+              "sources": [
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Nathanael Greene",
+              "role": "Major general",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "fer": {
+          "name": "De Fermoy · Forward command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Matthias Alexis Roche de Fermoy",
+              "rating": "documented",
+              "sources": [
+                5,
+                12
+              ]
+            }
+          ]
+        },
+        "hand": {
+          "name": "Hand · 1st Pennsylvania",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Edward Hand",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Henry Miller",
+              "role": "Captain of Hand’s regiment, forward party in Stryker",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ]
+        },
+        "ger": {
+          "name": "German Battalion · American service",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicholas Haussegger",
+              "rating": "documented",
+              "sources": [
+                5,
+                12
+              ]
+            }
+          ]
+        },
+        "vir": {
+          "name": "Virginia · Advanced troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              5,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              12
+            ]
+          },
+          "roster": [
+            {
+              "name": "5th Virginia",
+              "role": "Charles Scott, reported by Stryker",
+              "rating": "limited",
+              "sources": [
+                10,
+                12
+              ]
+            }
+          ],
+          "note": "Scott’s regiment is a narrower identification than the Virginia brigade in the Journal."
+        },
+        "pa": {
+          "name": "Forrest · Forward artillery",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Forrest",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "2nd Company",
+              "role": "Thomas Forrest",
+              "rating": "documented",
+              "sources": [
+                5,
+                12
+              ]
+            }
+          ]
+        },
+        "hit": {
+          "name": "Hitchcock · New England brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Daniel Hitchcock",
+              "rating": "documented",
+              "sources": [
+                6,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Howland",
+              "role": "Private, Rhode Island, witness to the crossing",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "4th Continental",
+              "role": "Lt. Col. Thomas Nixon, former regiment of John Nixon",
+              "rating": "limited",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "9th Continental",
+              "role": "Lt. Col. Archibald Crary for James Varnum",
+              "rating": "limited",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Hitchcock’s Rhode Island",
+              "role": "11th Continental, Israel Angell",
+              "rating": "limited",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Little’s Massachusetts",
+              "role": "12th Continental, William Henshaw",
+              "rating": "limited",
+              "sources": [
+                12
+              ]
+            },
+            {
+              "name": "Lippitt’s Rhode Island",
+              "role": "State regiment",
+              "rating": "limited",
+              "sources": [
+                12
+              ]
+            }
+          ],
+          "note": "Howland recalls the brigade. The five battalions follow the previous week’s organization."
+        },
+        "kn": {
+          "name": "Knox · Bridge defenses",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Knox",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Thomas Read",
+              "role": "Naval captain, reported service with Cadwalader",
+              "rating": "documented",
+              "sources": [
+                7,
+                12
+              ]
+            },
+            {
+              "name": "John Barry",
+              "role": "Naval officer with Cadwalader’s force",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ],
+          "note": "Stryker and the Read account name Read. Barry’s staff role does not place him at the bridge."
+        },
+        "ford": {
+          "name": "Mill ford · Main infantry concentration",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              4,
+              12
+            ]
+          },
+          "note": "The descriptions of the mill and the ford differ. Stryker places Mercer at Phillips Ford and Cadwalader opposite Henry’s mill."
+        },
+        "upper": {
+          "name": "Upper ford · Small guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          }
+        },
+        "lower": {
+          "name": "Lower ford · Downstream watch",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              4
+            ]
+          },
+          "note": "A possible crossing is described. The presence of a distinct guard is unconfirmed."
+        },
+        "rear": {
+          "name": "Camp detail · Night guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              2,
+              12
+            ]
+          }
+        },
+        "corn": {
+          "name": "Cornwallis · Main column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Cornwallis",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                11,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Charles Cornwallis",
+              "role": "Lieutenant general",
+              "rating": "documented",
+              "sources": [
+                4,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "James Grant",
+              "role": "Major general",
+              "rating": "documented",
+              "sources": [
+                2,
+                12
+              ]
+            },
+            {
+              "name": "William Erskine",
+              "role": "Quartermaster general",
+              "rating": "documented",
+              "sources": [
+                2,
+                12
+              ]
+            }
+          ]
+        },
+        "les": {
+          "name": "Leslie · Maidenhead detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Leslie",
+              "rating": "documented",
+              "sources": [
+                2,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Brigade",
+              "role": "At Maidenhead according to Howe’s January 5 report",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "jae": {
+          "name": "Jägers · Lead troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              5,
+              12
+            ]
+          }
+        },
+        "lit": {
+          "name": "Light infantry · Road column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              12
+            ]
+          }
+        },
+        "gren": {
+          "name": "Grenadiers · Bridge approach",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "note": "The battalions named earlier on the road are not separately identified at the bridge."
+        }
+      }
+    }
   },
   "scenes": [
     {

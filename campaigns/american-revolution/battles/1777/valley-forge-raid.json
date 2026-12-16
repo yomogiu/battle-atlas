@@ -11,7 +11,7 @@
     "Three months before the winter encampment, Valley Forge was a supply depot. The commissary and quartermaster had stored flour, grain, tools and camp equipment near the mills. Ironmaster William Dewees had warned against concentrating stores here.",
     "After the Battle of the Clouds the Schuylkill ran high. The men who normally moved the stores were away on militia duty. Could Washington’s officers save the supplies before a British column arrived?"
   ],
-  "review": "Wikipedia attributes the raid to Hessians under Knyphausen. The Journal identifies Harcourt and Craig, and Lossing describes British dragoons. Check the orders and returns before adding a separate Hessian detachment. Verify the dismounted contingent, exact date of the burning, allocation of Lee’s riders, Hamilton’s swim and quantities saved or lost.",
+  "review": "Lee describes eight riders in three groups. His memoir and Lossing support the crossing, but the details of Hamilton’s escape vary. The Journal identifies Harcourt, Craig and 200 dismounted dragoons. A separate Hessian detachment under Knyphausen lacks confirmation. The raid and the later destruction of buildings may have occurred on different dates.",
   "accuracy": "The September episode precedes the later camp. The route of the barge and the positions of the British supports illustrate sequence only. Lee’s marker follows the men who leave on horseback. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,36 @@
       "Journal of the American Revolution · The Battle of Valley Forge",
       "https://allthingsliberty.com/2018/01/battle-valley-forge/",
       "Biddle’s 16 September letter, British ordnance report and orders, Lee’s memoirs, Hamilton’s letter to Hancock on 18 September and Sarah Stephens’s later recollection. See notes 6–14."
+    ],
+    [
+      "George F. Nafziger · 777IAP · British forces under Howe, 10 September 1777",
+      "https://web.archive.org/web/20161223075651id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/777IAP.pdf",
+      "September 10, the 16th Light Dragoons divided between two columns and the combined light battalions. This is prior campaign context."
+    ],
+    [
+      "Henry Lee · Memoirs of the War in the Southern Department, I",
+      "https://archive.org/details/memoirsofwarin01leeh",
+      "Pages 19–21. The party at the mills, two men on watch, four with Hamilton and two with Lee. The memoir describes a difficult crossing."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 9",
+      "https://archive.org/details/writingsofgeorge009wash",
+      "Washington to Maxwell, September 17, pp. 231–232. Orders for removal of the stores. The letter does not put Maxwell’s brigade at the crossing."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for Clement Biddle, Alexander Hamilton and Henry Lee of Virginia. Lee’s troop was attached to the 1st Continental Dragoons in March."
+    ],
+    [
+      "New-York Historical Society · The Kemble Papers",
+      "https://archive.org/details/kemblepapers01howegoog",
+      "Harcourt with the 16th Light Horse, the later order concerning Craige of the 57th and the September 1777 campaign orders. These are regimental links only."
+    ],
+    [
+      "New-York Historical Society · The Montresor Journals",
+      "https://archive.org/details/montresorjourna01montgoog",
+      "September 18–20, pp. 455–456. Three light companies and their officer’s lost horse at the magazine. Distinguish Harcourt’s excursion on the following day."
     ]
   ],
   "view": [
@@ -234,8 +264,8 @@
         "name": "Continental and local parties",
         "label": "Continental and local parties",
         "commanders": [
-          "Hamilton",
-          "Lee"
+          "Alexander Hamilton",
+          "Henry Lee"
         ],
         "units": [
           {
@@ -251,7 +281,10 @@
             "rows": 1,
             "columns": 1,
             "location": "Storehouses",
-            "icon": "officer"
+            "icon": "officer",
+            "commanders": [
+              "Clement Biddle"
+            ]
           },
           {
             "id": "ham",
@@ -259,7 +292,7 @@
             "short": "Hamilton",
             "kind": "Lieutenant colonel",
             "commanders": [
-              "Hamilton"
+              "Alexander Hamilton"
             ],
             "note": "Alexander Hamilton was one of Washington’s aides. He reported the loss of his horse and casualties in a letter to John Hancock that same day.",
             "rows": 1,
@@ -272,12 +305,13 @@
             "short": "Lee",
             "kind": "Captain",
             "commanders": [
-              "Lee"
+              "Henry Lee"
             ],
-            "note": "Henry Lee III had eight riders by the Journal account. Two went up Mount Joy. Four later joined Hamilton and the others left with Lee. The party splits during the action.",
+            "note": "Lee’s memoir accounts for eight riders from his troop. Two were on watch, four joined Hamilton in the boat and two stayed with Lee. The separate markers represent men from the same party.",
             "rows": 1,
             "columns": 2,
-            "icon": "rider"
+            "icon": "rider",
+            "people": 8
           },
           {
             "id": "dew",
@@ -293,7 +327,10 @@
             ],
             "rows": 2,
             "columns": 2,
-            "location": "Storehouses"
+            "location": "Storehouses",
+            "commanders": [
+              "William Dewees Jr."
+            ]
           },
           {
             "id": "rid",
@@ -323,7 +360,7 @@
         "label": "British detachment",
         "commanders": [
           "William Harcourt",
-          "Craig"
+          "Peter Craig"
         ],
         "units": [
           {
@@ -366,9 +403,9 @@
             "short": "Craig",
             "kind": "Three companies",
             "commanders": [
-              "Craig"
+              "Peter Craig"
             ],
-            "note": "Major Peter Craig of the 57th Foot led three companies in the expedition. His own regiment does not identify the parent regiments of all three companies.",
+            "note": "The Journal identifies Major Peter Craig of the 57th and three companies of light infantry. His own regiment does not identify the parent regiments of all three companies.",
             "at": [
               35,
               35
@@ -379,7 +416,369 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          4
+        ]
+      },
+      "summary": "Lee’s account gives two sentries, four men with Hamilton and two more with Lee. Maxwell’s orders address the stores and do not place his whole brigade here. The British cavalry is better attested than the 200 dismounted men or the three companies assigned to Craig. Nafziger’s two columns a week earlier cannot resolve the alternative claim of a Hessian raid.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sides": [
+        {
+          "name": "Continental and local parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Hamilton",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                5
+              ]
+            },
+            {
+              "name": "Henry Lee",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              5,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Harcourt",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            },
+            {
+              "name": "Peter Craig",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ],
+          "note": "Lee identifies enemy horse without naming their commander. The detailed British assignments come from the historical article."
+        }
+      ],
+      "units": {
+        "bid": {
+          "name": "Biddle · Forage master general",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Clement Biddle",
+              "rating": "documented",
+              "sources": [
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        "ham": {
+          "name": "Hamilton · Headquarters staff",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Hamilton",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        "lee": {
+          "name": "Lee · Virginia dragoons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Lee",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 8,
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "note": "A reconstruction from Lee’s groups. The sentries and the four in the boat are included in the eight."
+        },
+        "dew": {
+          "name": "Dewees · Local party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Dewees Jr.",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "people": {
+            "value": 8,
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "rid": {
+          "name": "Riders · Mount Joy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "people": {
+            "value": 2,
+            "rating": "documented",
+            "sources": [
+              3,
+              5
+            ]
+          },
+          "note": "Lee confirms the pair. Lossing and the later narrative differ on who sent them."
+        },
+        "bar": {
+          "name": "Barge · Hamilton’s crossing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              5
+            ]
+          },
+          "note": "The crossing is supported. Hamilton’s reported swim is less certain than the account of the party dividing."
+        },
+        "har": {
+          "name": "Harcourt · Mounted party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Harcourt",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        "dis": {
+          "name": "Dismounted · Dragoons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          }
+        },
+        "cra": {
+          "name": "Craig · Light infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Peter Craig",
+              "rating": "limited",
+              "sources": [
+                3,
+                8
+              ]
+            }
+          ],
+          "note": "Montresor confirms three companies but does not name Craig. He places Harcourt on a separate excursion the next day."
+        }
+      }
+    }
   },
   "scenes": [
     {

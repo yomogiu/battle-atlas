@@ -11,7 +11,7 @@
     "The French alliance with the United States brought the fleets based at Brest and Portsmouth into the war. In June, Augustus Keppel was cruising with orders to watch the French. His ships encountered a small French scouting group.",
     "The two governments had yet to make a formal declaration of war. The encounter became a public symbol in both countries and led into the much larger meeting off Ushant in July."
   ],
-  "review": "The Arethusa history places the sighting south of the Lizard. Hannay says west. Check which ship overtook Licorne and when she surrendered. Hannay names Hector. The action article names Milford and America. The display follows the latter and uses the July list to identify captains. The same article says Hirondelle escaped in its narrative but counts her as captured in its aftermath. Coureur is the second capture shown here.",
+  "review": "The June 13 list places all five British ships with Keppel. Beatson names Milford at first contact and Hector and America later. Chevalier places Hirondelle at the island of Batz. His account of the 17th and later recap disagree on the date. The approach and separation tracks remain approximate.",
   "accuracy": "Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -43,6 +43,31 @@
       "Wikipedia · HMS America (1777)",
       "https://en.wikipedia.org/wiki/HMS_America_(1777)",
       "The list of commanders assigns Lord Longford to America from 1777 to 1779. It does not resolve which ship first caught Licorne."
+    ],
+    [
+      "George F. Nafziger · 778NFAB · Royal Navy Fleet off Brest, 13 June 1778",
+      "https://web.archive.org/web/20170131173547id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/778NFAB.pdf",
+      "June 13, Keppel’s fleet off Brest. Arethusa, Alert, Milford, Hector and America all appear in the list."
+    ],
+    [
+      "George F. Nafziger · 778NXAB · The French Navy, 1778",
+      "https://web.archive.org/web/20170128111731id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/778NXAB.PDF",
+      "French frigates, including Belle Poule and Licorne. The annual list does not give the composition of the scouting party."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "Pages 72–77, orders to the four ships, De Bélizal, the report of De Rosily, the escape to the island of Batz and Belle Poule’s officer casualties."
+    ],
+    [
+      "Thomas Keppel · The Life of Augustus, Viscount Keppel, vol. II",
+      "https://archive.org/details/in.ernet.dli.2015.40827",
+      "Volume II, pp. 30–32. Burnaby in Milford, Longford in America, Marshall and Fairfax. Distinguish the first approach on June 17 from the surrender on June 18."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "June 17–18 off Brest. Milford’s approach, Hector, orders relayed by Douglas to Hector and America, and the surrender of Coureur to Alert."
     ]
   ],
   "view": [
@@ -118,40 +143,60 @@
               7
             ],
             "icon": "ship",
-            "location": "Frigates"
+            "location": "Frigates",
+            "roster": [
+              {
+                "name": "Green de Saint-Marsault",
+                "role": "Second in command, killed"
+              },
+              {
+                "name": "La Roche Kerandraon",
+                "role": "Ensign, wounded"
+              },
+              {
+                "name": "Bouvet",
+                "role": "Auxiliary officer, wounded"
+              }
+            ]
           },
           {
             "id": "lic",
             "name": "Licorne · French frigate",
             "short": "Licorne",
             "kind": "French scouting group",
-            "note": "Licorne came under the control of two British ships. A later attempt to get clear failed.",
+            "note": "De Bélizal commanded Licorne. Beatson places Milford alongside first, followed by Hector. Keppel then sent orders to Hector and America. Licorne surrendered the following morning.",
             "at": [
               1,
               -5
             ],
             "icon": "ship",
-            "location": "Channel approaches"
+            "location": "Channel approaches",
+            "commanders": [
+              "De Bélizal"
+            ]
           },
           {
             "id": "cou",
-            "name": "Coureur · French cutter",
+            "name": "Coureur · French lugger",
             "short": "Coureur",
             "kind": "French scouting group",
-            "note": "The cutter accompanied Belle Poule but became separated in the encounter with Alert.",
+            "note": "Chevalier calls Coureur a lugger and prints de Rosily’s report. She stayed with Belle Poule and surrendered to Alert. British descriptions of her rig differ.",
             "at": [
               12,
               21
             ],
             "icon": "ship",
-            "location": "South of Frigates"
+            "location": "South of Frigates",
+            "commanders": [
+              "De Rosily"
+            ]
           },
           {
             "id": "hir",
-            "name": "Hirondelle · French scout",
+            "name": "Hirondelle · French corvette",
             "short": "Hirondelle",
             "kind": "French scouting group",
-            "note": "Hirondelle escaped the pursuit. Her course is illustrative.",
+            "note": "Chevalier reports that Hirondelle reached the island of Batz. His recap gives a different date from his opening narrative. Her course on this chart is illustrative.",
             "at": [
               35,
               1
@@ -205,7 +250,7 @@
             "commanders": [
               "William Burnaby"
             ],
-            "note": "The action article has Milford and America overtake Licorne. Hannay names Hector. The ships could have reached her at different stages. Burnaby’s assignment comes from the July list.",
+            "note": "Sir William Burnaby commanded Milford. Beatson and Keppel’s biographer both name Milford as the first ship alongside Licorne.",
             "at": [
               -19,
               -21
@@ -221,7 +266,7 @@
             "commanders": [
               "Lord Longford"
             ],
-            "note": "HMS America held Licorne after the latter attempted to escape. Keppel’s main fleet lies outside the chart.",
+            "note": "Lord Longford commanded America. The ship was with Hector when ordered to bring Licorne to the flagship. The French account credits Hector with the intervention the following morning.",
             "at": [
               -42,
               -26
@@ -230,21 +275,388 @@
             "location": "Keppel’s fleet bearing",
             "roster": [
               {
-                "name": "HMS Hector · Possible participant",
-                "role": "Hannay places her in the chase of Licorne. Sir John Hamilton commands Hector in the July list."
+                "name": "HMS Hector",
+                "role": "Present with Licorne, Sir John Hamilton in the July list"
               }
             ]
           }
+        ],
+        "commanders": [
+          "Augustus Keppel"
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "The June 13 fleet list confirms all five British ships. Beatson puts Milford alongside Licorne first and later names Hector and America together. The British and French accounts explain the apparent conflict over which ship was present. Chevalier identifies Hirondelle as reaching Batz despite the contradictory outcome list in the action article.",
+      "sources": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sides": [
+        {
+          "name": "French scouting vessels",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Isaac Chadeau de la Clocheterie",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ships detached by Augustus Keppel",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Augustus Keppel",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "bel": {
+          "name": "Belle Poule · Jean Isaac Chadeau de la Clocheterie",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean Isaac Chadeau de la Clocheterie",
+              "rating": "documented",
+              "sources": [
+                2,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Green de Saint-Marsault",
+              "role": "Second in command, killed",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "La Roche Kerandraon",
+              "role": "Ensign, wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Bouvet",
+              "role": "Auxiliary officer, wounded",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "lic": {
+          "name": "Licorne · French frigate",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Bélizal",
+              "rating": "corroborated",
+              "sources": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "cou": {
+          "name": "Coureur · French lugger",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "De Rosily",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "hir": {
+          "name": "Hirondelle · French corvette",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              9
+            ]
+          },
+          "note": "The action article contradicts itself. Chevalier supports escape, with a date discrepancy in the recap."
+        },
+        "are": {
+          "name": "Arethusa · Samuel Marshall",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel Marshall",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "ale": {
+          "name": "Alert · William George Fairfax",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              3,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              9,
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William George Fairfax",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Milford · William Burnaby",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Burnaby",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "ame": {
+          "name": "America · Lord Longford",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              10,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lord Longford",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "HMS Hector",
+              "role": "Present with Licorne, Sir John Hamilton in the July list",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                9,
+                11
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "17 Jun",
       "title": "Four French ships sighted",
       "focus": "Channel approaches",
-      "caption": "Keppel sends ships to bring the scouts to his flagship. The French vessels separate. Hirondelle escapes while Licorne is overtaken.",
+      "caption": "Keppel sends ships after the French scouts. Hirondelle makes for the island of Batz. Milford catches up with Licorne and Hector follows.",
       "why": "The frigates have sighted the British fleet before their governments have openly declared war. Each captain has to decide how to react.",
       "watch": {
         "mil": "Follows Licorne",

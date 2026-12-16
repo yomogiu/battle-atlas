@@ -11,7 +11,7 @@
     "After Petersburg, William Phillips went to Chesterfield Court House while Benedict Arnold took a separate column to Osborne’s on the south bank of the James. Across from him lay Virginia vessels gathered for a projected operation with the French against Portsmouth.",
     "A return cited by Charles Paullin counted just 78 men on seven state vessels on 26 April, against an intended complement of 520. That return concerned only part of the shipping. The concentration on the James also included vessels loaded with tobacco and provisions."
   ],
-  "review": "The Virginia commodore is unnamed in these accounts. Do not infer a name from Maxwell’s return. Paullin and the article agree on the three principal ships and twelve captures, but differ on some ship ratings and who destroyed the rest. The British claim no losses. American casualties are unrecorded in the narrative, despite a firmer line in the summary.",
+  "review": "Simcoe names Captain Fage, Lieutenant Rogers and Spencer and identifies Tempest. The later article prints Page. Paullin counts twelve vessels captured. Simcoe gives a smaller number brought away and moored. The Virginia commodore and the commanders of the other named ships remain uncertain.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Journal of the American Revolution · The Revolutionary Battle of Petersburg",
       "https://allthingsliberty.com/2023/06/the-revolutionary-battle-of-petersburg/",
       "Aftermath of the battle. Checks the split on 27 April and the attack on Virginia shipping."
+    ],
+    [
+      "George F. Nafziger · 781FAY · British forces under Cornwallis, 1 June 1781",
+      "https://web.archive.org/web/20161222175710id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/781FAY.pdf",
+      "After the May junction. The 76th and 80th, Rangers and Jägers appear in the June list without identifying the April river detachment."
+    ],
+    [
+      "John Graves Simcoe · Military Journal of the Queen’s Rangers",
+      "https://archive.org/details/simcoesmilitaryj00simc",
+      "Pages 198–201. Division of the march, Arnold’s force, Fage and Rogers, Spencer, Fitzpatrick, Armstrong, the Highlanders and loss of Tempest."
+    ],
+    [
+      "A List of All the Officers of the Army (1781)",
+      "https://archive.org/details/listofallofficer00grea",
+      "July 20. Royal Artillery list, Edward Fage. The posting alone gives no location for April 27."
     ]
   ],
   "view": [
@@ -292,14 +307,24 @@
             "commanders": [
               "Benedict Arnold"
             ],
-            "note": "Brigadier General Benedict Arnold took the column to Osborne’s. Lieutenant Rogers and an officer called Captain Page appear in the online account. Check the latter against Fage at Petersburg.",
+            "note": "Arnold commanded the river column. Simcoe, who served there, names Captain Fage and Lieutenant Rogers. The later rendering Page conflicts with Simcoe’s account and the 1781 Army List.",
             "at": [
               46,
               32
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Road from Petersburg"
+            "location": "East of Road from Petersburg",
+            "roster": [
+              {
+                "name": "Capt. Edward Fage",
+                "role": "Royal Artillery"
+              },
+              {
+                "name": "Lt. Rogers",
+                "role": "Artillery officer at the river"
+              }
+            ]
           },
           {
             "id": "reg",
@@ -338,7 +363,7 @@
             "name": "Mixed detachments · River party",
             "short": "Mixed detachments",
             "kind": "German and Provincial troops",
-            "note": "The account divides the jägers and Queen’s Rangers between Arnold and Phillips. Arnold’s own corps is also named.",
+            "note": "Simcoe identifies the Rangers, Spencer with Jägers and a Highland company. He also describes Fitzpatrick’s party. The separate listing of Arnold’s Legion comes from the battle article.",
             "at": [
               26,
               25
@@ -371,7 +396,25 @@
                 ]
               }
             ],
-            "location": "North of Road from Petersburg"
+            "location": "North of Road from Petersburg",
+            "roster": [
+              {
+                "name": "John Graves Simcoe",
+                "role": "Queen’s Rangers"
+              },
+              {
+                "name": "Lt. Fitzpatrick",
+                "role": "Queen’s Rangers · boarding party"
+              },
+              {
+                "name": "Armstrong",
+                "role": "Volunteer with Fitzpatrick"
+              },
+              {
+                "name": "Capt. McKay",
+                "role": "Highland company"
+              }
+            ]
           },
           {
             "id": "phi",
@@ -419,7 +462,450 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Paullin gives the three principal Virginia vessels and counts twelve captures. Simcoe names Tempest and describes five vessels brought down and moored. Ships taken, destroyed or actually brought away are different measures. He explicitly assigns the 76th, 80th and Queen’s Rangers to Arnold. Phillips went separately to Chesterfield. Nafziger’s June return confirms the parent corps after the junction only. No secure name emerged for the Virginia commodore.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Virginia State Navy and militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          }
+        },
+        {
+          "name": "Detached column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "tem": {
+          "name": "Tempest · Virginia ship",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          }
+        },
+        "ren": {
+          "name": "Renown · Virginia vessel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "jef": {
+          "name": "Jefferson · Virginia vessel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          }
+        },
+        "oth": {
+          "name": "Shipping · Other craft present",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "Other ships and brigs",
+              "role": "Cargo and state service",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Sloops and schooners",
+              "role": "Mixed shipping",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Small craft",
+              "role": "Count uncertain",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "North bank · Virginia militia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        "cre": {
+          "name": "Escaping crews · North shore",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              6
+            ]
+          },
+          "note": "The fate of individual crews varies. Simcoe reports prisoners from Tempest."
+        },
+        "arn": {
+          "name": "Arnold · South bank",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                3,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Capt. Edward Fage",
+              "role": "Royal Artillery",
+              "rating": "disputed",
+              "sources": [
+                3,
+                4,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Lt. Rogers",
+              "role": "Artillery officer at the river",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "The battle article reads Page. Simcoe names Fage both here and in the preceding orders."
+        },
+        "reg": {
+          "name": "76th and 80th · Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "76th Foot",
+              "role": "MacDonald’s Highlanders",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "80th Foot",
+              "role": "Edinburgh",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "det": {
+          "name": "Mixed detachments · River party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "children": [
+            {
+              "name": "Jägers",
+              "role": "Lieutenant Spencer reported",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Queen’s Rangers",
+              "role": "Detached party",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            },
+            {
+              "name": "American Legion",
+              "role": "Arnold’s corps",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "John Graves Simcoe",
+              "role": "Queen’s Rangers",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Lt. Fitzpatrick",
+              "role": "Queen’s Rangers · boarding party",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Armstrong",
+              "role": "Volunteer with Fitzpatrick",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Capt. McKay",
+              "role": "Highland company",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "phi": {
+          "name": "Phillips · Chesterfield column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Phillips",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "British light infantry",
+              "role": "With Phillips",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Jägers",
+              "role": "Remaining detachment",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Queen’s Rangers horse",
+              "role": "Partial detachment",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "note": "The Chesterfield column was elsewhere during the river action."
+        }
+      }
+    }
   },
   "scenes": [
     {

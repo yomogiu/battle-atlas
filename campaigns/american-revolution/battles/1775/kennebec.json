@@ -11,7 +11,7 @@
     "Washington sent a second force toward Quebec while the main Northern Army advanced by Lake Champlain. Benedict Arnold took volunteers from the camps around Boston. They sailed from Newburyport and followed the Kennebec into the interior of Maine. Beyond the watershed the Chaudière would carry them toward the St. Lawrence.",
     "The expedition started with roughly 1,100 people. About 600 reached the river opposite Quebec. The difference includes a whole body that turned back, men sent home ill, stragglers and deaths. The journals of privates as well as officers describe how the march broke up."
   ],
-  "review": "Lossing describes four marching divisions. Compare the article’s three battalion grouping. Check companies across the New England divisions, Enos’s strength and date, and the number still fit on arrival. September 18 embarkation and 19 sailing may describe different events. Confirm the ships’ exact positions during the crossing. The assignment of companies to the December assault changed again.",
+  "review": "Thayer gives two battalions at departure. Meigs identifies four marching parties of three, three, four and three companies. Washington had ordered one Virginia and two Pennsylvania companies to join ten companies. Hamilton’s November 9 report gives both ship stations several days before the crossing. The December assault groups were organized differently.",
   "accuracy": "Route diagram. The lower Kennebec and the coastal voyage are condensed at the southern edge. Rivers are schematic. Group symbols follow people traveling both on foot and by boat. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,51 @@
       "Wikipedia · Battle of Quebec",
       "https://en.wikipedia.org/wiki/Battle_of_Quebec_(1775)",
       "Pennsylvania company names and the Quebec defenders. Ranks and regiment lists in its wider order of battle need checking against December service."
+    ],
+    [
+      "George F. Nafziger · 775HAA · American Army of the United Colonies, August 1775",
+      "https://web.archive.org/web/20161224020606id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/775HAA.pdf",
+      "Page 1 lists the Pennsylvania regiment in Washington’s Massachusetts army before the departure. The excerpt cannot place individual companies on the Kennebec."
+    ],
+    [
+      "George Washington · Writings, ed. John C. Fitzpatrick, vol. 3",
+      "https://archive.org/details/writingsofgeorge003wash",
+      "General orders, pp. 473 and 482–483. The initial detail includes ten captains, one Virginia company and two Pennsylvania companies from Thompson’s regiment."
+    ],
+    [
+      "Return Jonathan Meigs · Journal of the expedition against Quebec",
+      "https://archive.org/details/journalofexpedit00meig",
+      "September 25–27 and October 12, pp. 10–11 and 15. The third division’s commander records the sequence and sizes of the four marching groups."
+    ],
+    [
+      "John Joseph Henry · Account of Arnold’s campaign against Quebec",
+      "https://archive.org/details/accountofarnolds00henr",
+      "Opening account of the three companies and Steele’s advance party. Henry identifies Morgan, Hendricks and Matthew Smith."
+    ],
+    [
+      "Simeon Thayer · The Invasion of Canada in 1775",
+      "https://archive.org/details/invasionofcanada00thay",
+      "Opening battalion list and officer list. Thayer places his own company under Greene. October 8 records Lieutenant Church’s return."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 2",
+      "https://archive.org/details/navaldocumentsof02unit",
+      "Captain John Hamilton’s November 9 reports from Lizard and the journal of Hunter, pp. 942–943. The report names the other captain and places both vessels at Quebec."
+    ],
+    [
+      "John Codman · Arnold’s Expedition to Quebec",
+      "https://archive.org/details/arnoldsexpeditio00codmuoft",
+      "Colburn’s mission from Pownalborough, the boatyard and the order of departure. Codman puts Colburn in the rear and Dearborn in Meigs’s division."
+    ],
+    [
+      "Literary and Historical Society of Quebec · Blockade of Quebec in 1775–1776",
+      "https://archive.org/details/blockadeofquebec00liteuoft",
+      "Journal entries for November 9–14. Hunter at the mill, arrival of McLean from Sorel on the 12th with Highland Emigrants and Fusiliers, Arnold’s crossing the next night."
+    ],
+    [
+      "Literary and Historical Society of Quebec · Siege of Quebec on 31st December, 1775",
+      "https://archive.org/details/siegeofquebecon300unse",
+      "Account just before the statement of the garrison on December 1. Gives Allan MacLean’s full name and the Royal Emigrants."
     ]
   ],
   "view": [
@@ -280,7 +325,7 @@
               },
               {
                 "name": "Henry Dearborn",
-                "role": "Captain, division to verify"
+                "role": "Captain · Meigs’s marching division in Codman"
               },
               {
                 "name": "Oliver Hanchett",
@@ -292,7 +337,7 @@
               },
               {
                 "name": "Simeon Thayer",
-                "role": "Captain, division to verify"
+                "role": "Captain · Greene’s battalion at departure, according to his own journal"
               },
               {
                 "name": "Jeremiah Greenman",
@@ -369,7 +414,7 @@
               },
               {
                 "name": "Pennsylvania company",
-                "role": "Mathew Smith",
+                "role": "Matthew Smith",
                 "offset": [
                   4.2,
                   0
@@ -390,7 +435,12 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Fort Western"
+            "location": "Fort Western",
+            "commanders": [
+              "Christopher Greene",
+              "Timothy Bigelow"
+            ],
+            "commandNote": "Meigs places Bigelow with Greene. Greene commanded the second marching division."
           },
           {
             "id": "mei",
@@ -400,7 +450,7 @@
             "commanders": [
               "Return Jonathan Meigs"
             ],
-            "note": "Major Return Jonathan Meigs led four companies in Lossing’s account. The different marching groups sometimes lost contact for days.",
+            "note": "Major Return Jonathan Meigs recorded embarking with the third division and four companies on September 27. The different marching groups sometimes lost contact for days.",
             "at": [
               34,
               30
@@ -426,14 +476,15 @@
             "columns": 4,
             "location": "East of Fort Western"
           }
-        ]
+        ],
+        "commandNote": "Arnold commanded the expedition. The four divisions identify successive marching parties in Meigs’s journal."
       },
       {
         "name": "Quebec defenders",
         "label": "Quebec defenders",
         "commanders": [
-          "Cramahé",
-          "Maclean"
+          "Hector Theophilus Cramahé",
+          "Allan Maclean"
         ],
         "units": [
           {
@@ -448,7 +499,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Pointe-Lévy"
+            "location": "North of Pointe-Lévy",
+            "commanders": [
+              "Hector Theophilus Cramahé"
+            ]
           },
           {
             "id": "mac",
@@ -456,7 +510,7 @@
             "short": "Maclean",
             "kind": "British regiment",
             "commanders": [
-              "Maclean"
+              "Allan Maclean"
             ],
             "note": "Allan Maclean returned from his attempt to relieve Saint-Jean. His presence and the efforts of the local militia helped maintain the defense until Carleton arrived.",
             "rows": 3,
@@ -476,20 +530,581 @@
             "name": "Hunter · River guard",
             "short": "Hunter",
             "kind": "Royal Navy",
-            "note": "One of the two warships named in accounts of the crossing. The interval and positions are illustrative.",
-            "icon": "ship"
+            "note": "Captain Hamilton’s report from Quebec on November 9 places Hunter off Wolfe’s Cove. The station on the night of the crossing is less certain.",
+            "icon": "ship",
+            "commanders": [
+              "Thomas Mackenzie"
+            ]
           },
           {
             "id": "liz",
             "name": "Lizard · River guard",
             "short": "Lizard",
             "kind": "Royal Navy",
-            "note": "The other warship associated with the crossing. Wind and poor weather held up the expedition for days.",
-            "icon": "ship"
+            "note": "Captain John Hamilton reported his ship between Pointe Lévy and Quebec on November 9. This is an earlier station than the November crossing.",
+            "icon": "ship",
+            "commanders": [
+              "John Hamilton"
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7
+        ]
+      },
+      "summary": "The August return locates the Pennsylvania regiment before the detachment. Washington orders two of its companies plus one from Virginia. Thayer’s two original battalions and Meigs’s four marching parties describe different stages. Meigs counts thirteen companies across the four groups. Hamilton’s report fixes two ship stations on November 9, several days before the crossing.",
+      "sources": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sides": [
+        {
+          "name": "Continental detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Quebec defenders",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              12,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              12,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hector Theophilus Cramahé",
+              "rating": "documented",
+              "sources": [
+                3,
+                12
+              ]
+            },
+            {
+              "name": "Allan Maclean",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                14,
+                15
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "arn": {
+          "name": "Arnold · Expedition staff",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benedict Arnold",
+              "rating": "documented",
+              "sources": [
+                1,
+                8,
+                9,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Aaron Burr",
+              "role": "Volunteer",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Reuben Colburn",
+              "role": "Boatbuilders, with the rear at departure",
+              "rating": "documented",
+              "sources": [
+                3,
+                13
+              ]
+            },
+            {
+              "name": "Henry Dearborn",
+              "role": "Captain · Meigs’s marching division in Codman",
+              "rating": "documented",
+              "sources": [
+                9,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Oliver Hanchett",
+              "role": "Captain, Connecticut volunteers",
+              "rating": "documented",
+              "sources": [
+                5,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Freeman Judd",
+              "role": "Private, Hanchett’s company",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Simeon Thayer",
+              "role": "Captain · Greene’s battalion at departure, according to his own journal",
+              "rating": "documented",
+              "sources": [
+                11,
+                13
+              ]
+            },
+            {
+              "name": "Jeremiah Greenman",
+              "role": "Rhode Island private and diarist",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Jonas Hubbard",
+              "role": "Captain, Worcester contingent",
+              "rating": "documented",
+              "sources": [
+                4,
+                11,
+                13
+              ]
+            },
+            {
+              "name": "John Pierce",
+              "role": "Worcester volunteer and diarist",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ],
+          "note": "This roster includes people linked to the expedition beyond headquarters. Company membership need not imply a staff appointment."
+        },
+        "sco": {
+          "name": "Steele and Church · Advance parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9,
+              10,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9,
+              10,
+              11
+            ]
+          },
+          "children": [
+            {
+              "name": "Steele’s party",
+              "role": "Archibald Steele",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Church’s party",
+              "role": "Route survey",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ]
+        },
+        "mor": {
+          "name": "Morgan · First division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Daniel Morgan",
+              "rating": "documented",
+              "sources": [
+                9,
+                10
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Virginia company",
+              "role": "Daniel Morgan",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Pennsylvania company",
+              "role": "William Hendricks",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Pennsylvania company",
+              "role": "Matthew Smith",
+              "rating": "documented",
+              "sources": [
+                8,
+                10
+              ]
+            }
+          ],
+          "note": "Henry identifies all three commanders. Washington’s order supplies their states."
+        },
+        "gre": {
+          "name": "Greene and Bigelow · Second division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              9,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              9,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Christopher Greene",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Timothy Bigelow",
+              "rating": "documented",
+              "sources": [
+                4,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "mei": {
+          "name": "Meigs · Third division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              9,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Return Jonathan Meigs",
+              "rating": "documented",
+              "sources": [
+                1,
+                9,
+                13
+              ]
+            }
+          ]
+        },
+        "eno": {
+          "name": "Enos · Rear division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              9,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              9,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Roger Enos",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                9,
+                13
+              ]
+            }
+          ]
+        },
+        "cra": {
+          "name": "Cramahé · Quebec",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Hector Theophilus Cramahé",
+              "rating": "documented",
+              "sources": [
+                3,
+                12
+              ]
+            }
+          ]
+        },
+        "mac": {
+          "name": "Maclean · Royal Highland Emigrants",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Allan Maclean",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                14,
+                15
+              ]
+            }
+          ],
+          "note": "The journal places Maclean’s contingent at Quebec by November 12. The later garrison list describes a different date."
+        },
+        "mil": {
+          "name": "Quebec militia · Residents",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              12
+            ]
+          }
+        },
+        "hun": {
+          "name": "Hunter · River guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Mackenzie",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ],
+          "note": "Earlier stations are documented. The two precise positions at the time of passage are illustrative."
+        },
+        "liz": {
+          "name": "Lizard · River guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hamilton",
+              "rating": "documented",
+              "sources": [
+                12
+              ]
+            }
+          ],
+          "note": "Earlier stations are documented. The two precise positions at the time of passage are illustrative."
+        }
+      }
+    }
   },
   "scenes": [
     {
