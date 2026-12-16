@@ -1482,6 +1482,39 @@ test('the Nouvion columns return on separate roads after their bivouac above Bar
   assert.deepEqual(unit(b, 'du').pos.at(-1), b.pack.places.Fontenelle);
 });
 
+test('the two leading regiments separate after Villers and the 15th returns from Bouchain', () => {
+  const b = studies.get('villers-en-cauchies');
+  assert.deepEqual(unit(b, 'le').pos[5], b.pack.places['Cambrai road']);
+  assert.ok(unit(b, 'fi').pos[5][1] < b.pack.places['Bouchain road'][1]);
+  assert.equal(unit(b, 'ca').pos[5], null);
+  assert.deepEqual(unit(b, 'ca').pos[6], b.pack.places.Causeway);
+  assert.ok(unit(b, 'fi').pos.at(-1)[1] > b.pack.places['Villers-en-Cauchies'][1]);
+});
+
+test('the two Beaumont studies distinguish the capture of Chapuis from the junction in Hainaut', () => {
+  const a = studies.get('beaumont');
+  const b = studies.get('beaumont-hainaut');
+  assert.ok(unit(a, 'ch').pos[4]);
+  assert.equal(unit(a, 'ch').pos[5], null);
+  assert.deepEqual(unit(a, 'st').pos[7], a.pack.places['West of Maretz']);
+  assert.deepEqual(unit(a, 'ce').pos[7], a.pack.places.Ligny);
+  assert.equal(unit(a, 'vy').roster[2].name, '16th Light Dragoons');
+  assert.deepEqual(unit(b, 'de').pos[3], b.pack.places.Beaumont);
+  assert.deepEqual(unit(b, 'ch').pos[3], b.pack.places['East of Beaumont']);
+  assert.match(unit(b, 'dr').name, /One squadron/);
+  assert.equal(unit(b, 'av').pos[3], null);
+});
+
+test('the Helpe study separates the reinforcements of 27 and 28 April', () => {
+  const b = studies.get('maroilles');
+  assert.deepEqual(unit(b, 'du').pos[2], b.pack.places.Prisches);
+  assert.deepEqual(unit(b, 'rv').pos[3], b.pack.places.Prisches);
+  assert.ok(unit(b, 'ca').pos[4]);
+  assert.equal(unit(b, 'ma').pos[4], null);
+  assert.ok(unit(b, 'fy').pos[5]);
+  assert.match(unit(b, 'fy').roster[0].name, /Nièvre/);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

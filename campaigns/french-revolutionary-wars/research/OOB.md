@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 220 studies contain 11,243 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 224 studies contain 11,406 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 98 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 98 a
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 69 | 9 | 47 | 13 |
+| [1794](oob/1794.md) | 73 | 9 | 51 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 220 | 39 | 143 | 38 |
+| **Total** | 224 | 39 | 147 | 38 |
 
 ## 1792
 
@@ -186,7 +186,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 98 a
 - [Grand Blocus and the retreat to Guise](oob/1794.md#grand-blocus) · 21 April 1794
 - [Prisches and the bridge at Petit-Fayt](oob/1794.md#prisches) · 21–22 April 1794
 - [Two roads through Nouvion forest](oob/1794.md#nouvion) · 22–23 April 1794
+- [Villers-en-Cauchies](oob/1794.md#villers-en-cauchies) · 23–24 April 1794
 - [The withdrawal from Cime de Marta](oob/1794.md#marta) · 24–26 April 1794
+- [Maroilles, Prisches and Le Favril](oob/1794.md#maroilles) · 25–29 April 1794
+- [Beaumont-en-Cambrésis and Troisvilles](oob/1794.md#beaumont) · 26 April 1794
+- [The junction at Beaumont in Hainaut](oob/1794.md#beaumont-hainaut) · 26–27 April 1794
 - [Garnier on the Albéras ridge](oob/1794.md#alberas) · 27 April 1794
 - [Brulé at Cima del Bosco](oob/1794.md#cima-del-bosco) · 27–28 April 1794
 - [The last hours at Colla Bassa](oob/1794.md#colla-bassa) · 27–28 April 1794
