@@ -550,6 +550,20 @@ test('Sérurier changes fronts before the three attacks on the Authion', () => {
   assert.deepEqual(unit(b, 'm').pos.at(-1), p.Ventabren);
 });
 
+test('Valloire stays occupied through Épierre while the Beaufort column turns the Cormet', () => {
+  const b = studies.get('savoy-1793');
+  const v = unit(b, 'p');
+  assert.equal(v.pos[1], null);
+  for (const p of v.pos.slice(2, 7)) assert.deepEqual(p, b.pack.places.Valloire);
+  assert.deepEqual(unit(b, 'c').pos[7], b.pack.places['Cormet d’Aime']);
+  assert.deepEqual(v.pos[7], b.pack.places.Valmeinier);
+  assert.deepEqual(unit(b, 'l').pos.at(-1), b.pack.places.Modane);
+  const e = studies.get('epierre');
+  assert.deepEqual(unit(e, 'h').pos[5], e.pack.places.Berget);
+  assert.deepEqual(unit(e, 'h').pos[6], e.pack.places['Le Merle']);
+  assert.deepEqual(unit(e, 'e').pos[7], e.pack.places['La Chapelle']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
