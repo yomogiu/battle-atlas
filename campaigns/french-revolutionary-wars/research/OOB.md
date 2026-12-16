@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 226 studies contain 11,494 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 229 studies contain 11,645 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 75 | 10 | 52 | 13 |
+| [1794](oob/1794.md) | 78 | 11 | 54 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 226 | 40 | 148 | 38 |
+| **Total** | 229 | 41 | 150 | 38 |
 
 ## 1792
 
@@ -193,17 +193,20 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 101 
 - [Maroilles, Prisches and Le Favril](oob/1794.md#maroilles) · 25–29 April 1794
 - [Beaumont-en-Cambrésis and Troisvilles](oob/1794.md#beaumont) · 26 April 1794
 - [The junction at Beaumont in Hainaut](oob/1794.md#beaumont-hainaut) · 26–27 April 1794
+- [The first fight at Mouscron and the entry into Courtrai](oob/1794.md#mouscron-first) · 26 April 1794
 - [Garnier on the Albéras ridge](oob/1794.md#alberas) · 27 April 1794
 - [Brulé at Cima del Bosco](oob/1794.md#cima-del-bosco) · 27–28 April 1794
 - [The last hours at Colla Bassa](oob/1794.md#colla-bassa) · 27–28 April 1794
 - [The fall of the Fels redoubt](oob/1794.md#fels) · 27 April 1794
 - [The withdrawal over Fenestre](oob/1794.md#fenestre) · 27 April – 3 May 1794
 - [La Brigue and the road to Tende](oob/1794.md#la-brigue) · 27–29 April 1794
+- [Oeynhausen returns to Mouscron](oob/1794.md#mouscron-return) · 27–28 April 1794
 - [Augereau in the Aspres](oob/1794.md#oms) · 27–30 April 1794
 - [Saccarello and the Tanarello pass](oob/1794.md#saccarello) · 27 April 1794
 - [The evacuation of Saorge](oob/1794.md#saorge-1794) · 27–29 April 1794
 - [The night march from Authion](oob/1794.md#authion-retreat) · 28–29 April 1794
 - [Second Battle of Le Boulou](oob/1794.md#le-boulou) · 29 April – 1 May 1794
+- [Battle of Mouscron](oob/1794.md#mouscron) · 29–30 April 1794
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
 - [The changing garrisons around Tende](oob/1794.md#tende-posts) · 1–6 May 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794

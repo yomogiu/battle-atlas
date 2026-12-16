@@ -1537,6 +1537,33 @@ test('the Lys campaign keeps the 24 April rolls apart from the change of command
   assert.deepEqual(unit(b, 'yo').pos.at(-1), b.pack.places['Saint-Amand']);
 });
 
+test('the three Mouscron actions share ground but change formations and command', () => {
+  const a = studies.get('mouscron-first');
+  const b = studies.get('mouscron-return');
+  const c = studies.get('mouscron');
+  assert.deepEqual(a.pack.terrain, b.pack.terrain);
+  assert.deepEqual(b.pack.terrain, c.pack.terrain);
+  assert.deepEqual(unit(a, 'di').pos[2], a.pack.places.Rollegem);
+  assert.deepEqual(unit(a, 'mu').pos[3], a.pack.places.Menin);
+  assert.deepEqual(unit(a, 'wa').pos[5], a.pack.places.Dottignies);
+  assert.deepEqual(unit(a, 'bt').pos[5], b.pack.places.Mouscron);
+  assert.deepEqual(unit(b, 'bo').pos[2], b.pack.places.Luingne);
+  assert.deepEqual(unit(b, 'hd').pos[2], b.pack.places.Herseaux);
+  assert.equal(unit(b, 'cl').pos[4], null);
+  assert.ok(unit(b, 'cl').pos[5]);
+  assert.equal(unit(b, 'au').pos[5], null);
+  assert.ok(unit(b, 'au').pos[6]);
+});
+
+test('the last French advance closes the Herseaux road before the Hanoverian retreat', () => {
+  const b = studies.get('mouscron');
+  assert.match(unit(b, 'ch').name, /^5th Chasseurs/);
+  assert.deepEqual(unit(b, 'he').pos[4], b.pack.places.Herseaux);
+  assert.equal(unit(b, 'gu').pos[4], null);
+  assert.ok(unit(b, 'gu').pos[6][0] > b.pack.places.Herseaux[0]);
+  assert.deepEqual(unit(b, 'oy').pos.at(-1), b.pack.places.Pecq);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
