@@ -604,6 +604,19 @@ test('Flaut holds after the outposts fall and the Cerisière garrison leaves wit
   assert.deepEqual(unit(n, 'm').pos[4], n.pack.places['Saint-Arnoux']);
 });
 
+test('Cucuglia changes hands twice before the three columns come up from the Estéron', () => {
+  const a = studies.get('gilette-18');
+  const b = studies.get('gilette');
+  assert.deepEqual(a.pack.terrain.walls, b.pack.terrain.walls);
+  assert.deepEqual(a.pack.terrain.rivers, studies.get('gilette-1').pack.terrain.rivers);
+  assert.deepEqual(unit(a, 'y').pos[4], a.pack.places.Cucuglia);
+  assert.deepEqual(unit(a, 'm').pos[5], a.pack.places.Cucuglia);
+  assert.deepEqual(unit(a, 'c').pos[6], a.pack.places.Cucuglia);
+  assert.deepEqual(unit(b, 'c').pos[3], b.pack.places.Longia);
+  assert.deepEqual(unit(b, 'r').pos[3], b.pack.places['Lunel ravine']);
+  assert.deepEqual(unit(b, 'g').pos.at(-1), b.pack.places.Gilette);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -666,6 +679,7 @@ const crossings = new Map([
   ['isola', ['Tinée crossing']],
   ['cogoule', ['Rio ford']],
   ['flaut', ['Gordolasque ford', 'Del Vesco crossing']],
+  ['gilette', ['Rabinel ford', 'Lower ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
