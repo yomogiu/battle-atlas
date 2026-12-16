@@ -578,6 +578,17 @@ test('the French leave Sallanches by Saint-Martin and later approach it on both 
   assert.deepEqual(unit(sep, 'h').pos[6], sep.pack.places['Saint-Martin']);
 });
 
+test('the two Marine battalions retire separately and the Little St Bernard stays Sardinian', () => {
+  const c = studies.get('cormet');
+  assert.deepEqual(unit(c, 'b').pos[2], c.pack.places['Cormet de Roselend']);
+  assert.deepEqual(unit(c, 'p').pos[2], c.pack.places['Cormet d’Arêches']);
+  assert.deepEqual(unit(c, 'h').pos[3], c.pack.places['Cormet d’Arêches']);
+  const s = studies.get('seez');
+  const crest = s.pack.places['Little St Bernard'];
+  assert.deepEqual(unit(s, 'o').pos.at(-1), crest);
+  for (const id of ['l', 'r']) assert(distance(unit(s, id).pos.at(-1), crest) > 15);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
