@@ -38,6 +38,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.78791,7.32302,43.96809,7.57298,urn:ogc:def:crs:EPSG::4326",
       "Check on the bends of the Bévéra and the Roya at Breil. The modern impoundment at Breil has been omitted."
+    ],
+    [
+      "George F. Nafziger · 792KAB · French Army of Italy, 1 November 1792",
+      "https://web.archive.org/web/20161222180313id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792KAB.PDF",
+      "1 November, the three divisions. The first brigade includes both battalions of the 11th. The list omits the separate advance guard."
+    ],
+    [
+      "George F. Nafziger · 792KAX · French Army of Italy, 1 November 1792",
+      "https://web.archive.org/web/20161223081914id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792KAX.pdf",
+      "1 November version with a separate advance guard, including the 3rd Light and 200 Corsicans. Both tables draw on Krebs and Moris."
     ]
   ],
   "view": [
@@ -1024,7 +1034,646 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Two versions of the 1 November list agree on the 11th under Dagobert and the 70th and 61st in Brunet’s division. Only one separates the Corsicans and 3rd Light in the advance guard. The orders of the 17th and the accounts of the return supply the assignments shown here.",
+      "sources": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Bernard-Modeste d’Anselme",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia and allies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Comte de Saint-André",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "br": {
+          "name": "Troops around the cemetery",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "on": {
+          "name": "Battalion of the 11th",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ca": {
+          "name": "Post of Castillon",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "pg": {
+          "name": "Guard at Pérus",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "luc": {
+          "name": "70th at Lucéram",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "a": {
+          "name": "Reinforcements from Nice",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Bernard-Modeste d’Anselme",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Twelve grenadier companies",
+              "role": "Six regular and six National Guard companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Composite detachment",
+              "role": "A hundred men from each of twelve battalions at Nice",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "esc": {
+          "name": "Guard of L’Escarène",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "61st Infantry",
+              "role": "One battalion, 21 November",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "4th Drôme",
+              "role": "Arrives from Nice the same day",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Light troops and picquets",
+              "role": "Four light companies and several picquets accompany them",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dag": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc-Siméon-Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Colonel Massia",
+              "role": "Assists Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Lieutenant Colonel Vicose",
+              "role": "Assists Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Grenadiers",
+              "role": "Twelve companies",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "11th Infantry",
+              "role": "Field battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "dup": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dominique-Martin Dupuy",
+              "rating": "documented",
+              "sources": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "ctr": {
+          "name": "Centre column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Bernard-Modeste d’Anselme",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Covering troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Corsican volunteers",
+              "role": "In front of the columns",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "3rd Light",
+              "role": "Six companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "back": {
+          "name": "Return detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Bernard-Modeste d’Anselme",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "name": "Main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Revel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Commandeur d’Osasque",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "l": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chevalier Alciati",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Movement on Castillon",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 300,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "div": {
+          "name": "Diversion from Lantosque",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major de Castelberg",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "sal": {
+          "name": "Detachment of Saluzzo",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 280,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "post": {
+          "name": "Guard on Braus",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "str": {
+          "name": "Detachment in Sospel",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Streng",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

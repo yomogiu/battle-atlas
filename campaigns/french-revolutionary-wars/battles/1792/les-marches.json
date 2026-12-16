@@ -38,6 +38,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=45.38518,5.88504,45.62482,6.22696,urn:ogc:def:crs:EPSG::4326",
       "General alignment of the Isère in the valley. Its channel and banks have since changed."
+    ],
+    [
+      "George F. Nafziger · 792IAT · French Army of the Midi, 1 September 1792",
+      "https://web.archive.org/web/20161222180237id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAT.pdf",
+      "Project for 1 September. The army of operations under Rossi, the reserve and the separate southern divisions."
+    ],
+    [
+      "George F. Nafziger · 792IAU · Status of the Sardinian Army, September 1792",
+      "https://web.archive.org/web/20161223081659id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAU.pdf",
+      "Savoy in September. Compare Maurienne, the Genevois, the dragoons and the light horse with the troops around Chambéry."
     ]
   ],
   "view": [
@@ -947,7 +957,451 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The September lists distinguish Rossi’s army from the troops in reserve and Savoy from the county of Nice. The French list is a project. The named elements of La Roque’s advance and the smaller force with Montesquiou come from the march narrative. The three brigade symbols compress the column from Barraux.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anne-Pierre de Montesquiou-Fézensac",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Comte de Lazari",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Marquis de Cordon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "l": {
+          "name": "First of two columns",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Alexandre Durand de La Roque",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Grenadiers",
+              "role": "Twelve companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Infantry picquets",
+              "role": "Twelve detachments",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Chasseurs à pied",
+              "role": "400 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Dragoons",
+              "role": "200 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Second of two columns",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "cor": {
+          "name": "Troops from Barraux",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "children": [
+            {
+              "name": "Infantry brigade",
+              "role": "First of two brigades",
+              "rating": "illustrative",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Infantry brigade",
+              "role": "Second of two brigades",
+              "rating": "illustrative",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Cavalry brigade",
+              "role": "The accompanying mounted troops",
+              "rating": "illustrative",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "hl": {
+          "name": "Haute-Loire battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ent": {
+          "name": "Party for Chambéry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Anne-Pierre de Montesquiou-Fézensac",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "cas": {
+          "name": "Advance guard on the Guiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Raphaël de Casabianca",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Light infantry",
+              "role": "Two battalions",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Volunteers",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Grenadiers and chasseurs",
+              "role": "Eight companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Mounted troops",
+              "role": "Two squadrons",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Post of Les Marches",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "west": {
+          "name": "Right of the Myans position",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "g": {
+          "name": "Chambéry garrison and fugitives",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marquis de Sostegno",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Genevois, Savoie and Guards",
+              "role": "Battalions on the line of retreat",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Light Legion",
+              "role": "Elements with the column",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Maurienne",
+              "role": "Two companies",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Queen’s dragoons",
+              "role": "Two squadrons",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "King’s light horse",
+              "role": "One squadron",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "left": {
+          "name": "Troops gathered by Lazari",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Comte de Lazari",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mm": {
+          "name": "Montmélian rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "bridge": {
+          "name": "Left-bank guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

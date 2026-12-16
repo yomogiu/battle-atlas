@@ -38,6 +38,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.78791,7.32302,43.96809,7.57298,urn:ogc:def:crs:EPSG::4326",
       "Check on the bends of the Bévéra and the Roya at Breil. The modern impoundment at Breil has been omitted."
+    ],
+    [
+      "George F. Nafziger · 792IAU · Status of the Sardinian Army, September 1792",
+      "https://web.archive.org/web/20161223081659id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792IAU.pdf",
+      "County of Nice before the loss of the capital, including Lombardy and Marine."
+    ],
+    [
+      "George F. Nafziger · 792KAX · French Army of Italy, 1 November 1792",
+      "https://web.archive.org/web/20161223081914id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/792KAX.pdf",
+      "November distribution. The 3rd Light, dragoons, 91st and Brunet after the initial reconnaissance."
     ]
   ],
   "view": [
@@ -886,7 +896,418 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The Sardinian list includes the Lombardy and Marine regiments in the county. The November list places the 91st under Brunet and the 3rd Light in the advance guard. The details of Zenon’s detachment and Brunet’s 600 men on 18 October come from the account of the pass.",
+      "sources": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General de Courten",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Comte de Saint-André",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "br": {
+          "name": "Reconnaissance from Nice",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Line infantry",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Light infantry",
+              "role": "Companies, including the forward chasseurs",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Dragoons",
+              "role": "Fifty horse",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "rec": {
+          "name": "Chasseurs and dragoons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "pat": {
+          "name": "Reconnaissance of 5 October",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Colonel Bacciochi",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "François Macquard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Infantry",
+              "role": "23 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Mounted troops",
+              "role": "15 men",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "att": {
+          "name": "Pass detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 600,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Gaspard-Jean-Baptiste Brunet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "cast": {
+          "name": "Post on the Menton road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "per": {
+          "name": "Post on the Brouis road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "mou": {
+          "name": "Upper Bévéra outposts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "3rd Light",
+              "role": "Battalion at Moulinet",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "91st Infantry",
+              "role": "Two chasseur companies linking it to Sospel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Militia on the pass",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "lom": {
+          "name": "Lombardy detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count Zenon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "sa": {
+          "name": "Fort and village of Saorge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chevalier de Saint-Amour",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Marine",
+              "role": "Battalion at the castle and Récollets convent",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "2nd Lombardy",
+              "role": "Battalion in the village",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Fontan",
+              "role": "Three battalions higher up the Roya",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Saint-Dalmas",
+              "role": "Five battalions",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Tende and La Ca",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "adv": {
+          "name": "Reconnaissance from Saorge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
