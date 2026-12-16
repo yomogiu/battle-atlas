@@ -1353,6 +1353,38 @@ test('the five returns for Fenestre include the guard and the scouts are not cou
   assert.deepEqual(unit(b, 'mo').pos.at(-1), b.pack.places['Col de Fenestre']);
 });
 
+test('the May return separates two reliefs at Tende and retains both readings of Montferrat', () => {
+  const b = studies.get('tende-posts');
+  const review = b.pack.orderOfBattle.verification;
+  assert.equal(review.nafziger.coverage, 'direct');
+  assert.deepEqual(review.units.bo.roster.map(r => r.name), ['2nd Pignerol', '5th Grenadiers', 'Free corps']);
+  assert.equal(review.units.mo.roster[0].rating, 'disputed');
+  assert.deepEqual(unit(b, 'tt').pos[1], b.pack.places.Tende);
+  assert.deepEqual(unit(b, 'mo').pos[2], b.pack.places.Tende);
+  assert.notDeepEqual(unit(b, 'tt').pos[2], b.pack.places.Tende);
+});
+
+test('the two advance guards on 7 May and the column of Lebrun on 8 May have different scopes', () => {
+  const b = studies.get('tende');
+  assert.equal(unit(b, 'le').people, 400);
+  assert.equal(unit(b, 'pj').people, 800);
+  const t = studies.get('tavan');
+  assert.equal(unit(t, 'le').people, 2000);
+  assert.equal(t.pack.orderOfBattle.verification.units.pe.participation.rating, 'disputed');
+  const c = studies.get('col-de-tende');
+  assert.deepEqual(unit(c, 'ni').pos[2], c.pack.places['Between the passes']);
+  assert.ok(unit(c, 'ce').pos[4][1] > c.pack.places['Col de Tende'][1]);
+  assert.ok(unit(c, 'ce').pos[5][1] < c.pack.places['Col de Tende'][1]);
+});
+
+test('at Limone the reserve returns to Roccavione and Belgiojoso goes ahead of the Arpiola body', () => {
+  const b = studies.get('limone');
+  assert.deepEqual(unit(b, 'be').pos[4], b.pack.places.Vernante);
+  assert.deepEqual(unit(b, 'ar').pos[4], b.pack.places['Tempe valley']);
+  assert.deepEqual(unit(b, 're').pos.at(-1), b.pack.places.Roccavione);
+  assert.deepEqual(unit(b, 'av').pos.at(-1), b.pack.places['Morel spur']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

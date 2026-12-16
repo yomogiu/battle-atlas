@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 203 studies contain 10,493 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 208 studies contain 10,768 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 92 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 93 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 52 | 6 | 33 | 13 |
+| [1794](oob/1794.md) | 57 | 7 | 37 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 203 | 36 | 129 | 38 |
+| **Total** | 208 | 37 | 133 | 38 |
 
 ## 1792
 
@@ -187,10 +187,15 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 92 a
 - [The night march from Authion](oob/1794.md#authion-retreat) · 28–29 April 1794
 - [Second Battle of Le Boulou](oob/1794.md#le-boulou) · 29 April – 1 May 1794
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
+- [The changing garrisons around Tende](oob/1794.md#tende-posts) · 1–6 May 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794
 - [The blockade of Bellegarde](oob/1794.md#bellegarde-1794) · 6 May – 18 September 1794
 - [First Battle of Sant Llorenç de la Muga](oob/1794.md#muga-may) · 6–19 May 1794
+- [The bridges of Tende](oob/1794.md#tende) · 7 May 1794
+- [The road over the Col de Tende](oob/1794.md#col-de-tende) · 8–9 May 1794
+- [Tavan and the snowy ridge of Bec Roux](oob/1794.md#tavan) · 8 May 1794
 - [The second ascent of Fenestre](oob/1794.md#col-de-fenestre) · 9 May 1794
+- [From Limone to the plain of Cuneo](oob/1794.md#limone) · 9–10 May 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794
 - [Combat of the Llobregat](oob/1794.md#llobregat) · 7 June 1794
