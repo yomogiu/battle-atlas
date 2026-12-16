@@ -8,10 +8,10 @@
   "date": "17–18 April 1794",
   "place": "Catillon, La Groise and the road from Landrecies to Avesnes",
   "overview": [
-    "On 17 April the French lost the ground they had kept after Le Cateau. While York was approaching Vaux, the Imperial left crossed the Sambre. The centre descended on Wassigny. Balland withdrew south. Fromentin had to go east instead.",
+    "On 17 April the French lost the ground they had kept after Le Cateau. While York was approaching Vaux, the first allied column crossed the Sambre. The centre descended on Wassigny. Balland withdrew south. Fromentin had to go east instead.",
     "The road between Landrecies and Avesnes once passed over the Helpe Mineure at Grand-Fayt. The loss of that bridge on 18 April left the garrison with one less way to get help. Fromentin’s report that morning had already warned of shortages of wood and forage."
   ],
-  "review": "The two Imperial markers south of Catillon indicate areas occupied by the left. Calvert lists the destinations together. Fromentin names four places where his men retired. His letter gives no distribution of battalions among them. The figure of 70,000 in that letter was hearsay about the offensive as a whole.",
+  "review": "York distinguishes Hesse-Darmstadt at Catillon from Alvinczy at Mazinghien and Oisy. Calvert groups the destinations. Fromentin names four places where his men retired. His letter gives no distribution of battalions among them. The figure of 70,000 in that letter was hearsay about the offensive as a whole.",
   "accuracy": "The road by Grand-Fayt is the earlier communication with Avesnes. The bridge represents the site even after the destruction of the span. The headwaters of the Sambre are abbreviated at the edge of Nouvion forest. The valley of the Rivièrette appears as low ground. The northern approach to the fort and the march to Guise are shortened.",
   "sources": [
     [
@@ -58,6 +58,11 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=50.03793,3.68062,50.18207,3.90538,urn:ogc:def:crs:EPSG::4326",
       "Helpe Mineure from Cartignies to the confluence below Maroilles."
+    ],
+    [
+      "Frederick, Duke of York to Henry Dundas · The London Gazette · 13644",
+      "https://www.thegazette.co.uk/London/issue/13644/data.pdf",
+      "Pp. 361–363. Dispatch from Le Cateau dated 18 April. Commanders, eight columns, arrival times, the star work, movements near Bohain and the departure of the Dutch for Landrecies."
     ],
     [
       "George F. Nafziger · 794DCM · French Army of the North, 19 April 1794",
@@ -832,7 +837,7 @@
         "commanders": [
           "Prince of Saxe-Coburg"
         ],
-        "commandNote": "The Duke of York was advancing toward Vaux outside the western edge of this study. Coburg directed the movement in the centre.",
+        "commandNote": "The Duke of York was advancing toward Vaux outside the western edge of this study. Francis II accompanied Coburg in the third column.",
         "units": [
           {
             "id": "ce",
@@ -850,10 +855,13 @@
           },
           {
             "id": "ls",
-            "name": "Imperial left at Catillon",
-            "short": "Sambre column",
+            "name": "First column at Catillon",
+            "short": "Hesse-Darmstadt",
             "kind": "At the crossing",
-            "note": "Two columns were ordered against Catillon and across the Sambre. This marker follows the movement through the crossing toward Prisches.",
+            "commanders": [
+              "Prince Christian of Hesse-Darmstadt"
+            ],
+            "note": "Austrians and Dutch under Prince Christian crossed the Sambre and came to Le Favril.",
             "at": [
               -58,
               -14
@@ -865,10 +873,13 @@
           },
           {
             "id": "lv",
-            "name": "Imperial left toward Le Sart",
-            "short": "Forest column",
+            "name": "Second column of the allied army",
+            "short": "Alvinczy",
             "kind": "Toward Nouvion",
-            "note": "Several bodies reached Le Sart, Barzy and Nouvion. The approach shown here stands for those movements as a group.",
+            "commanders": [
+              "József Alvinczy"
+            ],
+            "note": "The Austrian reserve came by Mazinghien and Oisy. By the morning of the 18th it held Nouvion forest.",
             "at": [
               -65,
               -5
@@ -877,6 +888,16 @@
             "icon": "swiss",
             "columns": 4,
             "rows": 2
+          },
+          {
+            "id": "ps",
+            "name": "Austrian post at Prisches",
+            "short": "Prisches post",
+            "kind": "Beyond Nouvion",
+            "note": "Fortescue mentions this detachment on 18 April. Its precise parent unit is unclear.",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 1
           },
           {
             "id": "fy",
@@ -896,8 +917,8 @@
       "nafziger": {
         "coverage": "context",
         "sources": [
-          10,
-          11
+          11,
+          12
         ]
       },
       "summary": "Fromentin’s letter locates the lost posts and the places of retreat. The April returns agree on Soland, Montaigu and Duhesme where the brigadiers are given. They differ over the Oise battalion, despite identical figures of 30 officers and 936 men. No battalion has been assigned to the bridge.",
@@ -909,7 +930,8 @@
         5,
         7,
         10,
-        11
+        11,
+        12
       ],
       "sides": [
         {
@@ -918,14 +940,14 @@
             "rating": "documented",
             "sources": [
               5,
-              11
+              12
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               5,
-              11
+              12
             ]
           },
           "commanders": [
@@ -934,7 +956,7 @@
               "rating": "documented",
               "sources": [
                 5,
-                11
+                12
               ]
             }
           ]
@@ -945,14 +967,16 @@
             "rating": "documented",
             "sources": [
               3,
-              4
+              4,
+              10
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               3,
-              4
+              4,
+              10
             ]
           },
           "commanders": [
@@ -961,7 +985,8 @@
               "rating": "documented",
               "sources": [
                 3,
-                4
+                4,
+                10
               ]
             }
           ]
@@ -1005,7 +1030,7 @@
             "sources": [
               1,
               7,
-              10
+              11
             ]
           },
           "participation": {
@@ -1021,7 +1046,7 @@
               "sources": [
                 1,
                 7,
-                10
+                11
               ]
             }
           ],
@@ -1032,7 +1057,7 @@
               "rating": "documented",
               "sources": [
                 7,
-                10
+                11
               ]
             },
             {
@@ -1041,7 +1066,7 @@
               "rating": "documented",
               "sources": [
                 7,
-                10
+                11
               ]
             },
             {
@@ -1050,7 +1075,7 @@
               "rating": "documented",
               "sources": [
                 7,
-                10
+                11
               ]
             }
           ]
@@ -1063,8 +1088,8 @@
               1,
               4,
               5,
-              10,
-              11
+              11,
+              12
             ]
           },
           "participation": {
@@ -1083,8 +1108,8 @@
                 1,
                 4,
                 5,
-                10,
-                11
+                11,
+                12
               ]
             }
           ]
@@ -1111,13 +1136,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              4
+              4,
+              10
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              4
+              4,
+              10
             ]
           },
           "commanders": [
@@ -1125,41 +1152,71 @@
               "name": "Prince of Saxe-Coburg",
               "rating": "documented",
               "sources": [
-                4
+                4,
+                10
               ]
             }
           ]
         },
         "ls": {
-          "name": "Imperial left at Catillon",
+          "name": "First column at Catillon",
           "identity": {
-            "rating": "illustrative",
+            "rating": "documented",
             "sources": [
-              3,
-              4
+              10
             ]
           },
           "participation": {
-            "rating": "illustrative",
+            "rating": "documented",
             "sources": [
-              3,
-              4
+              10
             ]
-          }
+          },
+          "commanders": [
+            {
+              "name": "Prince Christian of Hesse-Darmstadt",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
         },
         "lv": {
-          "name": "Imperial left toward Le Sart",
+          "name": "Second column of the allied army",
           "identity": {
-            "rating": "illustrative",
+            "rating": "documented",
             "sources": [
-              3,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "József Alvinczy",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
+        },
+        "ps": {
+          "name": "Austrian post at Prisches",
+          "identity": {
+            "rating": "documented",
+            "sources": [
               4
             ]
           },
           "participation": {
-            "rating": "illustrative",
+            "rating": "documented",
             "sources": [
-              3,
               4
             ]
           }
@@ -1186,7 +1243,7 @@
     {
       "time": "17 Apr",
       "title": "The main advance from Le Cateau",
-      "why": "The centre marches toward Ribeauville. The two columns to its left come up against the Sambre line. Beyond the two French bridge posts the guard at La Groise is still on the road east.",
+      "why": "The centre marches toward Ribeauville. Hesse-Darmstadt moves on Catillon. Alvinczy approaches Mazinghien. Beyond the two French bridge posts the guard at La Groise is still on the road east.",
       "cues": [
         [
           0.0,
@@ -1337,8 +1394,8 @@
         "ba": "Wassigny",
         "ce": "Ribeauville",
         "lv": [
-          -32,
-          33
+          -25,
+          30
         ]
       },
       "locations": {
@@ -1346,7 +1403,7 @@
         "or": "Le Favril",
         "fr": "Grand-Fayt",
         "ls": "La Groise",
-        "lv": "Southwest of Le Sart"
+        "lv": "Near Le Sart"
       }
     },
     {
@@ -1371,23 +1428,23 @@
         "ba": "Continue to Guise",
         "ce": "Occupy Wassigny",
         "lv": "Reach Nouvion",
-        "ls": "Advance beyond La Groise"
+        "ls": "March toward Le Favril"
       },
       "move": {
         "ca": "Prisches",
         "ba": "To Guise",
         "ce": "Wassigny",
         "ls": [
-          10,
-          0
+          -6,
+          -21
         ]
       },
       "paths": {
         "lv": [
           [
             0,
-            -32,
-            33
+            -25,
+            30
           ],
           [
             0.21,
@@ -1413,7 +1470,7 @@
       },
       "locations": {
         "lv": "Nouvion",
-        "ls": "North of Barzy bridge"
+        "ls": "Southwest of Le Favril"
       }
     },
     {
@@ -1424,7 +1481,9 @@
       "focus": "Grand-Fayt bridge",
       "watch": {
         "ca": "Withdraw to Petit-Fayt",
-        "ls": "Establish the Prisches post",
+        "ps": "Establish the Prisches post",
+        "ls": "Reach Le Favril",
+        "lv": "Hold the forest",
         "fy": "Reach the bridge approach",
         "fr": "Hold at the crossing"
       },
@@ -1433,9 +1492,25 @@
       ],
       "move": {
         "ca": "Petit-Fayt",
-        "ls": "Prisches"
+        "ls": [
+          -2,
+          -31
+        ],
+        "lv": "Nouvion forest"
       },
       "paths": {
+        "ps": [
+          [
+            0,
+            12,
+            1
+          ],
+          [
+            0.99,
+            21,
+            -11
+          ]
+        ],
         "fy": [
           [
             0,
@@ -1450,6 +1525,8 @@
         ]
       },
       "locations": {
+        "ls": "Near Le Favril",
+        "ps": "Prisches",
         "fy": "Northwest of Grand-Fayt"
       }
     },
@@ -1518,6 +1595,8 @@
   ],
   "related": [
     "catillon-outposts",
-    "bohain"
+    "eight-columns",
+    "bohain",
+    "landrecies-camp"
   ]
 }

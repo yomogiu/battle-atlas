@@ -9,7 +9,7 @@
   "place": "The two columns of the Duke of York above Bohain",
   "overview": [
     "A review on the heights above Le Cateau brought the allied army together on 16 April. The next morning it set out in eight columns. Two of them marched south against the long ridge held by Goguet. By one in the afternoon the head of York’s column was in front of Vaux. The broken ground had left much of it far behind.",
-    "At three the fighting began almost simultaneously at Vaux and Prémont. Two hours later Erskine had men behind Bohain. York’s advance guard was still some way off. The French left the town during the night."
+    "At three the fighting began almost simultaneously at Vaux and Prémont. Two hours later Erskine had men behind Bohain. York’s advance guard was still some way off. Calvert puts the French departure in the night. York describes the men driven through the wood leaving the town immediately."
   ],
   "review": "The French markers divide Goguet’s sector by place. The divisional roster of 19 April is listed once under the Bohain body. No separate assignment of those regiments to a particular redoubt is implied. Fortescue draws on Calvert for the British march.",
   "accuracy": "The shallow folds stand for the hollow roads on the northern slopes. The line of the Chaussée Brunehaut and the two works at Prémont are approximate. The Selle ends in the hills by Molain. The approach to Le Catelet and march toward Guise are shortened.",
@@ -40,6 +40,11 @@
       "The upper Selle between Molain, Saint-Souplet and Le Cateau."
     ],
     [
+      "Frederick, Duke of York to Henry Dundas · The London Gazette · 13644",
+      "https://www.thegazette.co.uk/London/issue/13644/data.pdf",
+      "Pp. 361–363. Dispatch from Le Cateau dated 18 April. Commanders, eight columns, arrival times, the star work, movements near Bohain and the departure of the Dutch for Landrecies."
+    ],
+    [
       "George F. Nafziger · 794DAR · French Army of the North, 19 April 1794",
       "https://web.archive.org/web/20161223083707id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794DAR.pdf",
       "Pp. 2–3. Goguet’s division on 19 April. Compare the dragoons and the Paris entry in the 162nd with 794DCM."
@@ -48,6 +53,11 @@
       "George F. Nafziger · 794DCM · French Army of the North, 19 April 1794",
       "https://web.archive.org/web/20161223083803id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794DCM.pdf",
       "Pp. 2–3. The same day, giving Castie and battalions under the 162nd, 71st and 76th. No sector assignments."
+    ],
+    [
+      "George F. Nafziger · 794CAA · Allied Army in West Flanders, 26 March 1794",
+      "https://web.archive.org/web/20161223083632id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/794CAA.pdf",
+      "Pp. 2–3. March distribution under York of the 14th, 37th and 53rd Foot, Zeschwitz, Kaunitz, the 16th Light Dragoons, the Guards and the attached O’Donnell corps. Reassignments preclude using these brigade and squadron totals for 17 April."
     ]
   ],
   "view": [
@@ -169,8 +179,8 @@
     ],
     "farms": [
       [
-        18,
-        2,
+        22,
+        4,
         1
       ],
       [
@@ -577,7 +587,7 @@
             "commanders": [
               "Jacques Goguet"
             ],
-            "note": "The French stayed in the town after losing the two forward positions. These are divisional examples from two days later.",
+            "note": "Calvert places the evacuation in the night. York may be describing only the men pursued through the wood. These are divisional examples from two days later.",
             "at": "Bohain",
             "icon": "guard",
             "columns": 4,
@@ -611,7 +621,7 @@
           "Frederick, Duke of York",
           "Sir William Erskine"
         ],
-        "commandNote": "The Duke had two of the eight columns. The markers for Harcourt and Vyse are drawn from Erskine’s command.",
+        "commandNote": "York and Otto were with the fourth column and Erskine with the fifth. The markers for Harcourt and Vyse are drawn from Erskine’s command.",
         "units": [
           {
             "id": "yo",
@@ -621,7 +631,7 @@
             "commanders": [
               "Frederick, Duke of York"
             ],
-            "note": "The main body was delayed by ravines. York had to move quarters when Vaux was plundered and set alight.",
+            "note": "The main body was delayed by ravines. York had Otto as his second and moved quarters when Vaux was plundered and set alight.",
             "at": "Le Cateau",
             "icon": "swiss",
             "columns": 4,
@@ -657,7 +667,7 @@
             "roster": [
               {
                 "name": "14th, 37th and 53rd Foot",
-                "role": "Abercromby’s brigade at the review"
+                "role": "At the review. York assigns the British brigade to Harcourt for part of the march"
               }
             ]
           },
@@ -669,7 +679,7 @@
             "commanders": [
               "Colonel Stanhope"
             ],
-            "note": "The Coldstream history credits these companies with taking one position on the heights.",
+            "note": "York puts two companies of the Guards in support of the light troops at the star redoubt.",
             "icon": "swiss",
             "columns": 3,
             "rows": 1
@@ -679,7 +689,10 @@
             "name": "Three Austrian grenadier battalions",
             "short": "Grenadiers",
             "kind": "Wood at Vaux",
-            "note": "Reported by MacKinnon to have taken the wood during the assault on the other work.",
+            "commanders": [
+              "Major General Petrasch"
+            ],
+            "note": "York names Petrasch. MacKinnon confirms three battalions during the assault on the other work.",
             "icon": "guard",
             "columns": 4,
             "rows": 2
@@ -696,19 +709,86 @@
             "at": "Maurois",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Kaunitz infantry",
+                "role": "Three battalions in the frontal attack"
+              }
+            ]
           },
           {
             "id": "ca",
-            "name": "Cavalry on Erskine’s right",
-            "short": "Right cavalry",
+            "name": "Harcourt’s turning column",
+            "short": "Harcourt",
             "kind": "West of the road",
-            "note": "Calvert mentions the death of Captain Carleton of the Royals in the attack. He does not identify every squadron that rode round the works.",
+            "commanders": [
+              "General Harcourt"
+            ],
+            "note": "Its composition changed after the attack. The following marker shows Harcourt’s later detachment.",
             "at": [
               -33,
               -44
             ],
             "location": "North of Maretz",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "British infantry brigade",
+                "role": "With Harcourt in York’s account"
+              },
+              {
+                "name": "Zeschwitz Cuirassiers",
+                "role": "Austrian regiment"
+              },
+              {
+                "name": "British light dragoons",
+                "role": "Four squadrons"
+              }
+            ]
+          },
+          {
+            "id": "od",
+            "name": "Two companies of O’Donnell’s corps",
+            "short": "O’Donnell",
+            "kind": "Before the Guards",
+            "note": "York credits the two companies with leading at the star redoubt, ahead of Stanhope.",
+            "icon": "swiss",
+            "columns": 3,
+            "rows": 1
+          },
+          {
+            "id": "li",
+            "name": "Party of horse round the wood",
+            "short": "Lippert",
+            "kind": "Right of the pursuit",
+            "commanders": [
+              "Major Lippert"
+            ],
+            "note": "The Austrian hussars and one British squadron went round the wood.",
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Austrian hussars",
+                "role": "Part of the pursuit"
+              },
+              {
+                "name": "16th Light Dragoons",
+                "role": "One squadron"
+              }
+            ]
+          },
+          {
+            "id": "de",
+            "name": "Cavalry through the wood",
+            "short": "Devay",
+            "kind": "Left of the pursuit",
+            "commanders": [
+              "Colonel Devay"
+            ],
+            "note": "Devay belonged to Archduke Ferdinand’s Hussars. His party followed the French to Bohain.",
             "icon": "rider"
           },
           {
@@ -753,18 +833,21 @@
       "nafziger": {
         "coverage": "context",
         "sources": [
-          6,
-          7
+          7,
+          8,
+          9
         ]
       },
-      "summary": "Calvert puts the entry into Bohain early on 18 April. MacKinnon places Stanhope’s companies at Vaux and the three Austrian battalions in the wood. The two versions of the 19 April return agree on the 71st and 76th. They differ on the number of the Paris battalion in the 162nd and on a dragoon regiment. Neither uncertain number is used here.",
+      "summary": "York and Calvert differ over the departure from Bohain. York gives O’Donnell the lead and Stanhope the supporting role at the star redoubt. MacKinnon places Stanhope’s companies at Vaux and the three Austrian battalions in the wood. The two versions of the 19 April return agree on the 71st and 76th. They differ on the number of the Paris battalion in the 162nd and on a dragoon regiment. Neither uncertain number is used here.",
       "sources": [
         1,
         2,
         3,
         4,
         6,
-        7
+        7,
+        8,
+        9
       ],
       "sides": [
         {
@@ -774,8 +857,8 @@
             "sources": [
               2,
               4,
-              6,
-              7
+              7,
+              8
             ]
           },
           "participation": {
@@ -792,8 +875,8 @@
               "sources": [
                 2,
                 4,
-                6,
-                7
+                7,
+                8
               ]
             }
           ]
@@ -803,15 +886,15 @@
           "identity": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "participation": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "commanders": [
@@ -819,16 +902,16 @@
               "name": "Frederick, Duke of York",
               "rating": "documented",
               "sources": [
-                1,
-                3
+                3,
+                6
               ]
             },
             {
               "name": "Sir William Erskine",
               "rating": "documented",
               "sources": [
-                1,
-                3
+                3,
+                6
               ]
             }
           ]
@@ -876,8 +959,8 @@
             "sources": [
               2,
               4,
-              6,
-              7
+              7,
+              8
             ]
           },
           "participation": {
@@ -894,8 +977,8 @@
               "sources": [
                 2,
                 4,
-                6,
-                7
+                7,
+                8
               ]
             }
           ],
@@ -905,8 +988,8 @@
               "role": "2nd Meuse, 1st of the 36th, 13th Fédérés",
               "rating": "documented",
               "sources": [
-                6,
-                7
+                7,
+                8
               ]
             },
             {
@@ -914,8 +997,8 @@
               "role": "9th Fédérés, 2nd of the 38th, 10th Seine-Inférieure",
               "rating": "documented",
               "sources": [
-                6,
-                7
+                7,
+                8
               ]
             },
             {
@@ -923,8 +1006,8 @@
               "role": "Includes 2nd of the 89th and 6th Calvados",
               "rating": "documented",
               "sources": [
-                6,
-                7
+                7,
+                8
               ]
             },
             {
@@ -932,8 +1015,8 @@
               "role": "Listed with 363 men and 28 officers",
               "rating": "documented",
               "sources": [
-                6,
-                7
+                7,
+                8
               ]
             }
           ]
@@ -943,15 +1026,15 @@
           "identity": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "participation": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "commanders": [
@@ -959,8 +1042,8 @@
               "name": "Frederick, Duke of York",
               "rating": "documented",
               "sources": [
-                1,
-                3
+                3,
+                6
               ]
             }
           ],
@@ -970,7 +1053,8 @@
               "role": "With the column at Vaux",
               "rating": "documented",
               "sources": [
-                3
+                3,
+                9
               ]
             },
             {
@@ -978,7 +1062,8 @@
               "role": "At Vaux after the action",
               "rating": "documented",
               "sources": [
-                3
+                3,
+                9
               ]
             }
           ]
@@ -988,15 +1073,15 @@
           "identity": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "participation": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "commanders": [
@@ -1004,18 +1089,19 @@
               "name": "Ralph Abercromby",
               "rating": "documented",
               "sources": [
-                1,
-                3
+                3,
+                6
               ]
             }
           ],
           "roster": [
             {
               "name": "14th, 37th and 53rd Foot",
-              "role": "Abercromby’s brigade at the review",
+              "role": "At the review. York assigns the British brigade to Harcourt for part of the march",
               "rating": "documented",
               "sources": [
-                2
+                2,
+                9
               ]
             }
           ]
@@ -1025,13 +1111,15 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              6
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              6
             ]
           },
           "commanders": [
@@ -1039,7 +1127,8 @@
               "name": "Colonel Stanhope",
               "rating": "documented",
               "sources": [
-                3
+                3,
+                6
               ]
             }
           ]
@@ -1049,30 +1138,41 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              6
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              6
             ]
-          }
+          },
+          "commanders": [
+            {
+              "name": "Major General Petrasch",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
         },
         "er": {
           "name": "Right column of York’s army",
           "identity": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "participation": {
             "rating": "corroborated",
             "sources": [
-              1,
-              3
+              3,
+              6
             ]
           },
           "commanders": [
@@ -1080,26 +1180,156 @@
               "name": "Sir William Erskine",
               "rating": "documented",
               "sources": [
-                1,
-                3
+                3,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Kaunitz infantry",
+              "role": "Three battalions in the frontal attack",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
               ]
             }
           ]
         },
         "ca": {
-          "name": "Cavalry on Erskine’s right",
+          "name": "Harcourt’s turning column",
           "identity": {
             "rating": "documented",
             "sources": [
-              1
+              6
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              1
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General Harcourt",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "British infantry brigade",
+              "role": "With Harcourt in York’s account",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Zeschwitz Cuirassiers",
+              "role": "Austrian regiment",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
+              ]
+            },
+            {
+              "name": "British light dragoons",
+              "role": "Four squadrons",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "od": {
+          "name": "Two companies of O’Donnell’s corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
             ]
           }
+        },
+        "li": {
+          "name": "Party of horse round the wood",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Lippert",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Austrian hussars",
+              "role": "Part of the pursuit",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "16th Light Dragoons",
+              "role": "One squadron",
+              "rating": "documented",
+              "sources": [
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        "de": {
+          "name": "Cavalry through the wood",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Devay",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
         },
         "ha": {
           "name": "Harcourt’s detachment",
@@ -1259,7 +1489,7 @@
     {
       "time": "About 3 pm",
       "title": "Both attacks begin",
-      "why": "Abercromby advances with Stanhope’s companies. Three Austrian battalions enter the wood. On the left of the road to Le Catelet, Erskine reaches the two works that cover Prémont.",
+      "why": "Two companies of O’Donnell’s corps lead, with two of Stanhope’s in support. Three Austrian battalions enter the wood. On the left of the road to Le Catelet, Erskine reaches the two works that cover Prémont.",
       "cues": [
         [
           0.0,
@@ -1274,7 +1504,8 @@
       ],
       "watch": {
         "ab": "Advance on the height",
-        "st": "Take the work",
+        "st": "Follow in support",
+        "od": "Enter the star redoubt",
         "au": "Enter the wood",
         "va": "Retire from Vaux",
         "er": "Pass the redoubts",
@@ -1286,8 +1517,8 @@
           -9
         ],
         "yo": [
-          5,
-          -17
+          2,
+          -23
         ],
         "va": [
           12,
@@ -1315,6 +1546,18 @@
           ],
           [
             0.99,
+            8,
+            -17
+          ]
+        ],
+        "od": [
+          [
+            0,
+            13,
+            -21
+          ],
+          [
+            0.99,
             10,
             -11
           ]
@@ -1334,9 +1577,10 @@
       },
       "locations": {
         "ab": "West of Vaux heights",
-        "st": "Vaux heights",
+        "st": "South of Approach to Vaux",
+        "od": "Vaux heights",
         "au": "Near Vaux wood",
-        "yo": "South of Approach to Vaux",
+        "yo": "Near Approach to Vaux",
         "va": "South of Vaux",
         "er": "Near Prémont",
         "ca": "Southwest of West work",
@@ -1352,6 +1596,98 @@
           -6
         ]
       ]
+    },
+    {
+      "time": "Pursuit",
+      "title": "Two routes toward Bohain",
+      "why": "Lippert takes hussars and a British squadron round the wood while Devay follows the retreat through it. York describes the men driven into Bohain leaving immediately. Calvert puts the evacuation of the town after dark.",
+      "cues": [
+        [
+          0.0,
+          "The pursuit divides.",
+          "Vaux wood"
+        ],
+        [
+          0.5,
+          "The road to Bohain.",
+          "Bohain"
+        ]
+      ],
+      "watch": {
+        "li": "Pass round the wood",
+        "de": "Pursue through the wood",
+        "va": "Leave the heights",
+        "ca": "Go beyond the redoubts"
+      },
+      "exit": [
+        "od",
+        "st"
+      ],
+      "paths": {
+        "li": [
+          [
+            0,
+            -3,
+            -15
+          ],
+          [
+            0.59,
+            -5,
+            1
+          ],
+          [
+            0.99,
+            -2,
+            15
+          ]
+        ],
+        "de": [
+          [
+            0,
+            12,
+            -16
+          ],
+          [
+            0.45,
+            13,
+            -1
+          ],
+          [
+            0.99,
+            1,
+            24
+          ]
+        ],
+        "va": [
+          [
+            0,
+            12,
+            5
+          ],
+          [
+            0.43,
+            6,
+            17
+          ],
+          [
+            0.99,
+            -5,
+            29
+          ]
+        ]
+      },
+      "move": {
+        "ca": [
+          -50,
+          7
+        ]
+      },
+      "locations": {
+        "li": "Northeast of Bohain",
+        "de": "East of Bohain",
+        "va": "Northeast of South of Bohain",
+        "ca": "South of West work"
+      }
     },
     {
       "time": "By 5 pm",
@@ -1378,7 +1714,9 @@
         "go": "Hold Bohain"
       },
       "exit": [
-        "ca"
+        "ca",
+        "li",
+        "de"
       ],
       "enter": {
         "ha": "West work"
@@ -1416,8 +1754,8 @@
         "yo": [
           [
             0,
-            5,
-            -17
+            2,
+            -23
           ],
           [
             0.29,
@@ -1436,18 +1774,13 @@
         "pr": [
           -11,
           12
-        ],
-        "va": [
-          8,
-          17
         ]
       },
       "locations": {
         "er": "South of Bohain",
         "vy": "Le Catelet",
         "yo": "Vaux",
-        "pr": "North of Bohain",
-        "va": "Northwest of Forest of Andigny"
+        "pr": "North of Bohain"
       }
     },
     {
@@ -1473,8 +1806,7 @@
         "go": "Wait for darkness"
       },
       "exit": [
-        "au",
-        "st"
+        "au"
       ],
       "move": {
         "ab": [
@@ -1688,6 +2020,8 @@
     }
   ],
   "related": [
-    "catillon-april"
+    "eight-columns",
+    "catillon-april",
+    "landrecies"
   ]
 }

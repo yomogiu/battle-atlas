@@ -1411,14 +1411,48 @@ test('the French keep Catillon on 29 March while the Imperial outpost returns to
 
 test('Goguet leaves Bohain before Abercromby enters and the garrison at Landrecies stays in place', () => {
   const b = studies.get('bohain');
-  assert.deepEqual(unit(b, 'go').pos[4], b.pack.places.Bohain);
-  assert.deepEqual(unit(b, 'go').pos[5], b.pack.places['Toward Guise']);
-  assert.deepEqual(unit(b, 'ab').pos[5], b.pack.places.Bohain);
-  assert.deepEqual(unit(b, 'ab').pos[6], b.pack.places.Vaux);
+  assert.deepEqual(unit(b, 'go').pos[5], b.pack.places.Bohain);
+  assert.deepEqual(unit(b, 'go').pos[6], b.pack.places['Toward Guise']);
+  assert.deepEqual(unit(b, 'ab').pos[6], b.pack.places.Bohain);
+  assert.deepEqual(unit(b, 'ab').pos[7], b.pack.places.Vaux);
   const c = studies.get('catillon-april');
   assert.deepEqual(unit(c, 'ba').pos[2], c.pack.places['To Guise']);
   assert.ok(unit(c, 'fr').pos.at(-1)[1] < c.pack.places['Grand-Fayt bridge'][1]);
   assert.ok(unit(c, 're').pos.every(p => distance(p, c.pack.places.Landrecies) < 1));
+});
+
+test('the eight columns follow the order of York’s report, including the detachments on the Scheldt', () => {
+  const b = studies.get('eight-columns');
+  for (const [i, key] of [...'abcdefgh'].entries()) {
+    assert.ok(unit(b, key).name.startsWith(String(i + 1) + ' ·'));
+  }
+  assert.deepEqual(unit(b, 'a').pos[2], b.pack.places['Le Favril']);
+  assert.deepEqual(unit(b, 'b').pos[4], b.pack.places['Nouvion forest']);
+  assert.deepEqual(unit(b, 'g').pos.at(-1), b.pack.places['Forest-en-Cambrésis']);
+  assert.ok(unit(b, 'lt').pos[3][0] < unit(b, 'f').pos[3][0]);
+  assert.deepEqual(unit(studies.get('catillon-april'), 'ls').commanders, ['Prince Christian of Hesse-Darmstadt']);
+});
+
+test('the camp and the town studies retain the Sambre bridge and the two different gates', () => {
+  const a = studies.get('landrecies-camp');
+  const b = studies.get('landrecies');
+  assert.deepEqual(a.pack.places, b.pack.places);
+  assert.deepEqual(unit(a, 'no').pos[2], b.pack.places['Les Étoquies']);
+  assert.deepEqual(unit(b, 'ex').pos[8], b.pack.places['Faubourg de France']);
+  assert.deepEqual(unit(b, 'gl').pos[9], b.pack.places['Glacis of Le Quesnoy']);
+  assert.deepEqual(unit(b, 'oc').pos[9], b.pack.places['Porte du Quesnoy']);
+  assert.equal(unit(b, 'ex').pos[9], null);
+});
+
+test('the Landrecies infantry subtotal excludes the sortie and mounted troops', () => {
+  const b = studies.get('landrecies');
+  const main = unit(b, 'ga').roster;
+  assert.equal(main.length, 5);
+  const totals = main.map(({role}) => role.replaceAll(',', '').match(/\d+/g).map(Number));
+  assert.equal(unit(b, 'ma').people + totals.flat().reduce((n,v) => n + v, 0), 178 + 6004);
+  assert.equal(unit(b, 'hu').people, 103);
+  assert.equal(unit(b, 'so').people, 1400);
+  assert.equal(b.pack.orderOfBattle.verification.nafziger.coverage, 'direct');
 });
 
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the

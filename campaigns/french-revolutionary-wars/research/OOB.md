@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 214 studies contain 11,010 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 217 studies contain 11,150 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 95 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 97 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 63 | 8 | 42 | 13 |
+| [1794](oob/1794.md) | 66 | 9 | 44 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 214 | 38 | 138 | 38 |
+| **Total** | 217 | 39 | 140 | 38 |
 
 ## 1792
 
@@ -177,9 +177,12 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 95 a
 - [The Colombier above La Giandola](oob/1794.md#giandola) · 10–15 April 1794
 - [The outpost above Triora](oob/1794.md#pellegrino) · 14–27 April 1794
 - [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
+- [Eight columns from Le Cateau](oob/1794.md#eight-columns) · 16–19 April 1794
 - [Ormea and Garessio](oob/1794.md#ormea) · 16–19 April 1794
 - [The heights of Vaux and Prémont](oob/1794.md#bohain) · 17–18 April 1794
 - [The retreat to Grand-Fayt](oob/1794.md#catillon-april) · 17–18 April 1794
+- [The entrenched camp at Landrecies](oob/1794.md#landrecies-camp) · 19–20 April 1794
+- [The siege of Landrecies](oob/1794.md#landrecies) · 20–30 April 1794
 - [The withdrawal from Cime de Marta](oob/1794.md#marta) · 24–26 April 1794
 - [Garnier on the Albéras ridge](oob/1794.md#alberas) · 27 April 1794
 - [Brulé at Cima del Bosco](oob/1794.md#cima-del-bosco) · 27–28 April 1794
