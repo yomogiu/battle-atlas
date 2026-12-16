@@ -2444,6 +2444,25 @@ test('Fromentin goes by Landelies, Soland crosses before the break, Monceau has 
   assert.ok(unit(m, 'w').pos.at(-1)[1] > 30);
 });
 
+test('Poncet counts five before the two at Jumet and Fricasse crosses later', () => {
+  const b = studies.get('poncet');
+  assert.equal(unit(b, 'p').roster.length, 5);
+  assert.ok(!unit(b, 'a').pos[3] && unit(b, 'a').pos[4]);
+  assert.ok(unit(b, 'f').pos[4][1] > 62 && unit(b, 'f').pos[5][1] < 62);
+});
+
+test('Marceau recalls Duhesme before the two roads divide at Leernes', () => {
+  const a = studies.get('marceau-fontaine');
+  assert.deepEqual(unit(a, 'd').pos[5], a.pack.places['Leernes heights']);
+  assert.ok(unit(a, 'd').pos[4][1] < unit(a, 'd').pos[5][1]);
+  const b = studies.get('leernes');
+  assert.equal(unit(b, 'a').name, '71st demi-brigade');
+  assert.ok(unit(b, 'a').pos[2][1] > 21 && unit(b, 'd').pos[2][1] < 2);
+  assert.ok(unit(b, 'r').pos[3][1] < unit(b, 'r').pos[2][1]);
+  assert.ok(unit(b, 'd').pos[6][1] > 2 && unit(b, 'r').pos[6][1] < 2);
+  assert.deepEqual(unit(b, 'l').pos.at(-1), b.pack.places['Wood edge']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

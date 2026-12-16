@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 318 studies contain 15,507 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 321 studies contain 15,602 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 165 | 15 | 137 | 13 |
+| [1794](oob/1794.md) | 168 | 15 | 140 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 318 | 45 | 235 | 38 |
+| **Total** | 321 | 45 | 238 | 38 |
 
 ## 1792
 
@@ -295,11 +295,14 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 - [Jourdan crosses the Meuse](oob/1794.md#dinant-crossing) · 30 May – 1 June 1794
 - [The night march around Fontaine](oob/1794.md#fontaine-retreat) · 31 May–1 June 1794
 - [Hardy’s column at Forchies](oob/1794.md#forchies) · 31 May 1794
+- [Poncet from Aulne to Jumet](oob/1794.md#poncet) · 31 May–2 June 1794
 - [From the Meuse to Saint-Gérard](oob/1794.md#stave) · 31 May – 3 June 1794
 - [The relief from Diksmuide](oob/1794.md#diksmuide) · 2–14 June 1794
+- [Marceau at Fontaine-l’Évêque](oob/1794.md#marceau-fontaine) · 2–3 June 1794
 - [The battle of Gosselies](oob/1794.md#gosselies) · 3 June 1794
 - [Three roads back from Gosselies](oob/1794.md#gosselies-retreat) · 3 June 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
+- [The return to Leernes](oob/1794.md#leernes) · 3 June 1794
 - [The last wagon at Monceau](oob/1794.md#monceau) · 3 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794
 - [The last road into Ypres](oob/1794.md#sint-jan) · 4–8 June 1794
