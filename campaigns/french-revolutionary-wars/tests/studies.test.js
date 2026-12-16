@@ -2676,6 +2676,16 @@ test('Morlot returns from Gosselies while the second column stays north of the T
   assert.ok(unit(b, 'db').pos[5][0] > b.pack.places.Wayaux[0]);
 });
 
+test('Championnet receives three successive reinforcements before his return to the ridge', () => {
+  const early = studies.get('saint-fiacre');
+  const b = studies.get('heppignies-fleurus');
+  assert.ok(distance(unit(early, 'ha').pos[5], unit(b, 'wa').pos[1]) <= 1);
+  assert.deepEqual(['db', 'la', 'ms'].map(k => unit(b, k).pos.findIndex(Boolean)), [2, 4, 6]);
+  assert.ok(distance(unit(b, 'le').pos[5], b.pack.places.Churchyard) < 3);
+  assert.ok(unit(b, 'le').pos[6][1] > b.pack.places.Heppignies[1]);
+  assert.deepEqual(unit(b, 'gr').pos[8], b.pack.places['Saint-Fiacre']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
