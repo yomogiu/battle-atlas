@@ -464,6 +464,20 @@ test('Braus and Brouis lie on different roads from Sospel and the relief misses 
   assert.deepEqual(unit(b, 'br').pos[8], p['L’Escarène']);
 });
 
+test('the January and May operations in the Sulcis use the same bridge and opposite crossings', () => {
+  const a = studies.get('carloforte'), b = studies.get('san-pietro');
+  assert.deepEqual(a.pack.places, b.pack.places);
+  for (const feature of ['islands', 'bridges', 'roads', 'hills']) {
+    assert.deepEqual(a.pack.terrain[feature], b.pack.terrain[feature]);
+  }
+  const p = a.pack.places;
+  assert(unit(a, 'd').pos[4][0] > p['Santa Caterina bridge'][0]);
+  assert(unit(a, 'land').pos.at(-1)[0] < p['Santa Caterina bridge'][0]);
+  assert.deepEqual(unit(b, 'sa').pos[2], p.Calasetta);
+  assert(distance(unit(b, 'bt').pos[3], p.Carloforte) < 6);
+  assert(distance(unit(b, 'g').pos.at(-1), p.Carloforte) < 6);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
