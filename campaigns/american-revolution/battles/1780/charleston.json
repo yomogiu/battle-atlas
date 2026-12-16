@@ -148,6 +148,11 @@
       "Richard Cannon · Historical Record of the Forty-Second, or the Royal Highland Regiment of Foot",
       "https://archive.org/details/cihm_48390",
       "The 1780 entry places the 42nd in New York until March 31 and with the besieging army on April 18. The Monck’s Corner episode in this history follows the surrender."
+    ],
+    [
+      "Franklin B. Hough, ed. · The Siege of Charleston",
+      "https://archive.org/details/siegeofcharlesto00houg",
+      "Pages 119–122, return of losses from the February landing through 12 May, with officers of the 22nd, 33rd and 42nd grenadiers and 64th light infantry. Page 141 names the 7th grenadiers at the gate."
     ]
   ],
   "view": [
@@ -1404,7 +1409,7 @@
             "name": "Light infantry · Two composite battalions",
             "short": "Light infantry",
             "kind": "British light infantry",
-            "note": "The article lists 640 and 637 in two battalions of detached light companies. Parent regiments contributing companies are listed for identification.",
+            "note": "The return lists two light infantry battalions, another detachment and a lieutenant of the 64th. It gives no complete breakdown by company. The article lists 640 and 637 in the two battalions.",
             "at": [
               -47,
               -24
@@ -1549,6 +1554,12 @@
                   5
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "Lieutenant Freeman",
+                "role": "64th light infantry, wounded"
+              }
             ]
           },
           {
@@ -1556,7 +1567,7 @@
             "name": "Grenadiers · Two composite battalions",
             "short": "Grenadiers",
             "kind": "British grenadiers",
-            "note": "The compiled roster gives 611 and 526. A parent regiment could contribute several different companies to this expedition.",
+            "note": "The casualty return covers 11 February to 12 May. It identifies three parent regiments through wounded officers. An account of the surrender also specifies the 7th grenadiers. The two battalion strengths of 611 and 526 in the article remain uncertain.",
             "at": [
               -61,
               15
@@ -1684,6 +1695,20 @@
                   2.5,
                   3.8
                 ]
+              }
+            ],
+            "roster": [
+              {
+                "name": "Lieutenant White",
+                "role": "22nd grenadiers, wounded"
+              },
+              {
+                "name": "Lieutenant Bevor",
+                "role": "33rd grenadiers, wounded, spelling in the return"
+              },
+              {
+                "name": "Lieutenant Grant",
+                "role": "42nd grenadiers, wounded"
               }
             ]
           },
@@ -2246,7 +2271,8 @@
         23,
         24,
         25,
-        26
+        26,
+        28
       ],
       "sides": [
         {
@@ -3580,23 +3606,25 @@
         "lig": {
           "name": "Light infantry · Two composite battalions",
           "identity": {
-            "rating": "corroborated",
+            "rating": "documented",
             "sources": [
               4,
               14,
               15,
               17,
-              24
+              24,
+              28
             ]
           },
           "participation": {
-            "rating": "corroborated",
+            "rating": "documented",
             "sources": [
               4,
               14,
               15,
               17,
-              24
+              24,
+              28
             ]
           },
           "children": [
@@ -3709,7 +3737,8 @@
               "role": "Light company · 2nd Bn",
               "rating": "limited",
               "sources": [
-                4
+                4,
+                28
               ]
             },
             {
@@ -3737,28 +3766,40 @@
               ]
             }
           ],
-          "note": "Beatson lists two battalions. The December compilation has one. The company breakdown is from the article alone."
+          "roster": [
+            {
+              "name": "Lieutenant Freeman",
+              "role": "64th light infantry, wounded",
+              "rating": "documented",
+              "sources": [
+                28
+              ]
+            }
+          ],
+          "note": "The return confirms the 64th light infantry through Freeman. The battalion assignment is less certain. The December compilation has one battalion."
         },
         "gre": {
           "name": "Grenadiers · Two composite battalions",
           "identity": {
-            "rating": "corroborated",
+            "rating": "documented",
             "sources": [
               4,
               14,
               15,
               17,
-              24
+              24,
+              28
             ]
           },
           "participation": {
-            "rating": "corroborated",
+            "rating": "documented",
             "sources": [
               4,
               14,
               15,
               17,
-              24
+              24,
+              28
             ]
           },
           "children": [
@@ -3767,7 +3808,8 @@
               "role": "Grenadier company · 1st Bn",
               "rating": "limited",
               "sources": [
-                4
+                4,
+                28
               ]
             },
             {
@@ -3791,7 +3833,8 @@
               "role": "Grenadier company · 1st Bn",
               "rating": "limited",
               "sources": [
-                4
+                4,
+                28
               ]
             },
             {
@@ -3815,7 +3858,8 @@
               "role": "Grenadier company · 1st Bn",
               "rating": "limited",
               "sources": [
-                4
+                4,
+                28
               ]
             },
             {
@@ -3831,7 +3875,8 @@
               "role": "Grenadier company · 2nd Bn",
               "rating": "limited",
               "sources": [
-                4
+                4,
+                28
               ]
             },
             {
@@ -3883,28 +3928,56 @@
               ]
             }
           ],
-          "note": "The aggregate in the compilation differs from the two strengths in the article. Parent regiments are provisional."
+          "roster": [
+            {
+              "name": "Lieutenant White",
+              "role": "22nd grenadiers, wounded",
+              "rating": "documented",
+              "sources": [
+                28
+              ]
+            },
+            {
+              "name": "Lieutenant Bevor",
+              "role": "33rd grenadiers, wounded, spelling in the return",
+              "rating": "documented",
+              "sources": [
+                28
+              ]
+            },
+            {
+              "name": "Lieutenant Grant",
+              "role": "42nd grenadiers, wounded",
+              "rating": "documented",
+              "sources": [
+                28
+              ]
+            }
+          ],
+          "note": "The four companies can be linked to this expedition. Allocation between the battalions is provisional."
         },
         "hes": {
           "name": "Hessian contingent · Grenadiers and Jägers",
           "identity": {
-            "rating": "corroborated",
+            "rating": "documented",
             "sources": [
               4,
               14,
               15,
               17,
-              24
+              24,
+              28
             ]
           },
           "participation": {
-            "rating": "corroborated",
+            "rating": "documented",
             "sources": [
               4,
               14,
               15,
               17,
-              24
+              24,
+              28
             ]
           },
           "children": [
@@ -3915,7 +3988,8 @@
               "sources": [
                 4,
                 17,
-                24
+                24,
+                28
               ]
             },
             {
@@ -3925,19 +3999,20 @@
               "sources": [
                 4,
                 17,
-                24
+                24,
+                28
               ]
             },
             {
               "name": "Hessian artillery",
               "role": "Detachment",
-              "rating": "documented",
+              "rating": "limited",
               "sources": [
                 4
               ]
             }
           ],
-          "note": "The number of Hessian grenadier battalions differs across the lists."
+          "note": "The number of Hessian grenadier battalions differs across the lists. The return names Linsing, Lengercke, Graff and Hayne."
         },
         "pion": {
           "name": "Engineers and pioneers · Siege works",

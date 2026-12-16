@@ -11,7 +11,7 @@
     "After taking Philadelphia, William Howe needed the Delaware open to his brother Richard’s fleet. On Mud Island, a changing garrison at Fort Mifflin kept the British army waiting for weeks. Troops, messages and wounded men crossed the main channel to Red Bank.",
     "The October reverse at Fort Mercer cost the Royal Navy two vessels. In November ships returned to the main river, and two smaller vessels entered the narrow passage behind the island. Watch the transfer of command from Samuel Smith to Simeon Thayer."
   ],
-  "review": "Smith left after being wounded. Thayer’s biography describes Russell requesting recall and Thayer volunteering on November 12. Washington and Montresor date the withdrawal to the night of November 15–16. The date of Treat’s death, individual galley movements and identification of the 29th Foot remain disputed.",
+  "review": "Thayer volunteered after Russell requested recall. Washington and Montresor date the withdrawal to 15–16 November. Compare Henry and Christian for Vigilant. Howe names Botham with the accompanying craft but gives no vessel name in the return. Treat’s death date, the galley movements and the 29th Foot remain disputed.",
   "accuracy": "The island and both channels are enlarged to show the crossings. The occupation marker stands for the British army after the evacuation. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -93,6 +93,31 @@
       "Connecticut Adjutant General · Record of Service of Connecticut Men in the War of the Revolution",
       "https://archive.org/details/recordofserviceo00conn",
       "Connecticut Line, pp. 128–129. The regimental table, the November 12 relief under Giles Russell, his health and the deaths of Brown and Stoddard."
+    ],
+    [
+      "New Jersey Archives · Newspaper extracts, second series, vol. II",
+      "https://archive.org/details/ser2newjerseyrev02newjuoft",
+      "Pages 106–108, Howe and the 15 November loss return. Somerset, Isis, Roebuck, Liverpool, Pearl, Vigilant, Cornwallis galley and Lieutenant Botham’s sloop. The dispatch calls the last craft a hulk."
+    ],
+    [
+      "W. Laird Clowes et al. · The Royal Navy, A History, vol. III",
+      "https://archive.org/details/royalnavyhistory03clowuoft",
+      "Volume III, pp. 391–392. Reynolds in Augusta and Reeve in Merlin in October. Compare the attribution of Vigilant to Hugh Cloberry Christian in November."
+    ],
+    [
+      "U.S. Navy · Naval Documents of the American Revolution, vol. 8",
+      "https://archive.org/details/navaldocumentsof08unit",
+      "Page 408 and index entries for John Henry and Vigilant, formerly Grand Duchess of Russia. The appointment predates the November action."
+    ],
+    [
+      "John Marshall · Royal Naval Biography, vol. I, part I (1823)",
+      "https://archive.org/details/royalnavalbiopt101marsuoft",
+      "Volume I, part I, p. 65. Promotion of John Henry on 22 November 1777 for his service at Mud Island."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Appendix, notes 60–61. Howe’s escort and the 1777 station list. Compare H. C. Christian with John Henry for Vigilant."
     ]
   ],
   "view": [
@@ -742,16 +767,19 @@
             "commanders": [
               "John Henry"
             ],
-            "note": "HMS Vigilant entered the inner channel west of Mud Island on November 15.",
+            "note": "The Navy’s editors list John Henry’s appointment to Vigilant. Marshall credits him at Mud Island. Clowes gives Hugh Cloberry Christian for November and Beatson lists H. C. Christian on the station. The command on 15 November is disputed.",
             "icon": "ship"
           },
           {
             "id": "fur",
-            "name": "Fury · Sloop",
-            "short": "Fury",
+            "name": "Botham’s sloop · Name uncertain",
+            "short": "Botham",
             "kind": "Royal Navy",
-            "note": "HMS Fury accompanied Vigilant in the passage between Province and Mud islands.",
-            "icon": "ship"
+            "note": "Howe describes a hulk with Vigilant, and the accompanying return calls it Lieutenant Botham’s sloop. The siege article names Fury. The return lists the craft separately from Vigilant and Cornwallis galley.",
+            "icon": "ship",
+            "commanders": [
+              "Lieutenant Botham"
+            ]
           },
           {
             "id": "osb",
@@ -826,7 +854,12 @@
         13,
         14,
         15,
-        16
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
       ],
       "sides": [
         {
@@ -1347,20 +1380,23 @@
         "oct": {
           "name": "Reynolds · October squadron",
           "identity": {
-            "rating": "documented",
+            "rating": "corroborated",
             "sources": [
               3,
               6,
               10,
-              13
+              13,
+              18,
+              21
             ]
           },
           "participation": {
-            "rating": "documented",
+            "rating": "corroborated",
             "sources": [
               3,
               10,
-              13
+              13,
+              18
             ]
           },
           "commanders": [
@@ -1368,7 +1404,9 @@
               "name": "Francis Reynolds",
               "rating": "documented",
               "sources": [
-                3
+                3,
+                18,
+                21
               ]
             }
           ],
@@ -1381,7 +1419,9 @@
                 3,
                 6,
                 10,
-                13
+                13,
+                18,
+                21
               ]
             },
             {
@@ -1391,11 +1431,13 @@
               "sources": [
                 3,
                 10,
-                13
+                13,
+                18,
+                21
               ]
             }
           ],
-          "note": "The losses are well attested. The named ship commanders follow the siege article."
+          "note": "Clowes and the station list support Reynolds in Augusta and Reeve in Merlin."
         },
         "main": {
           "name": "Howe · Main channel squadron",
@@ -1404,14 +1446,17 @@
             "sources": [
               3,
               6,
-              10
+              10,
+              17,
+              21
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               3,
-              10
+              10,
+              17
             ]
           },
           "commanders": [
@@ -1421,7 +1466,9 @@
               "sources": [
                 1,
                 3,
-                13
+                13,
+                17,
+                21
               ]
             }
           ],
@@ -1433,7 +1480,9 @@
               "sources": [
                 3,
                 6,
-                10
+                10,
+                17,
+                21
               ]
             },
             {
@@ -1443,7 +1492,9 @@
               "sources": [
                 3,
                 6,
-                10
+                10,
+                17,
+                21
               ]
             },
             {
@@ -1453,7 +1504,9 @@
               "sources": [
                 3,
                 6,
-                10
+                10,
+                17,
+                21
               ]
             },
             {
@@ -1463,7 +1516,9 @@
               "sources": [
                 3,
                 6,
-                10
+                10,
+                17,
+                21
               ]
             }
           ],
@@ -1482,45 +1537,69 @@
         "vig": {
           "name": "Vigilant · Lieutenant John Henry",
           "identity": {
-            "rating": "documented",
+            "rating": "corroborated",
             "sources": [
               3,
               9,
-              13
+              13,
+              17,
+              18,
+              19,
+              21
             ]
           },
           "participation": {
-            "rating": "documented",
+            "rating": "corroborated",
             "sources": [
               3,
               9,
-              13
+              13,
+              17,
+              18
             ]
           },
           "commanders": [
             {
               "name": "John Henry",
-              "rating": "documented",
+              "rating": "disputed",
               "sources": [
-                3
+                3,
+                18,
+                19,
+                20,
+                21
               ]
             }
           ]
         },
         "fur": {
-          "name": "Fury · Sloop",
+          "name": "Botham’s sloop · Name uncertain",
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              17,
+              18
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              17,
+              18
             ]
-          }
+          },
+          "commanders": [
+            {
+              "name": "Lieutenant Botham",
+              "rating": "documented",
+              "sources": [
+                17
+              ]
+            }
+          ],
+          "note": "Botham’s command is explicit. The identification as Fury remains provisional."
         },
         "osb": {
           "name": "Osborn · Waiting infantry",
@@ -1763,7 +1842,7 @@
       "time": "15 Nov",
       "title": "The fleet returns in two channels",
       "focus": "Inner channel",
-      "caption": "Somerset and the main squadron close from downriver. Vigilant and Fury enter the passage behind Mud Island. Hazelwood’s galleys cannot dislodge them.",
+      "caption": "Somerset and the main squadron close from downriver. Vigilant and Botham’s sloop enter the passage behind Mud Island. Hazelwood’s galleys cannot dislodge them.",
       "why": "The island garrison now faces ships on both sides as well as the British positions on shore. Osborn’s infantry waits.",
       "watch": {
         "vig": "Enters the inner channel",
