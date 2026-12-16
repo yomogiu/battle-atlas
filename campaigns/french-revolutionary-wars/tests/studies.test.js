@@ -437,18 +437,20 @@ test('Schilt precedes Dessein into Vitoria while Crespo reaches Bilbao ahead of 
   assert.deepEqual(unit(b, 'sch').pos[3], b.pack.places.Vitoria);
   assert.deepEqual(unit(b, 'des').pos[4], b.pack.places.Vitoria);
   assert.deepEqual(unit(b, 'cres').pos[4], b.pack.places.Bilbao);
-  assert.deepEqual(unit(b, 'fl').pos[6], b.pack.places.Bilbao);
-  assert.deepEqual(unit(b, 'cres').pos[6], b.pack.places['Pancorbo road']);
+  assert.deepEqual(unit(b, 'env').pos[6], b.pack.places.Bilbao);
+  assert.deepEqual(unit(b, 'fl').pos[7], b.pack.places.Bilbao);
+  assert.deepEqual(unit(b, 'cres').pos[7], b.pack.places['Pancorbo road']);
 });
 
 test('Miollis crosses twice while the pursuing squadrons stop on the Aquende side', () => {
   const b = studies.get('miranda');
   for (const id of ['mi', 'cav']) {
     const p = unit(b, id).pos;
-    assert(p[0][1] < 0 && p[1][1] > 0 && p[3][1] < 0);
+    assert(p[0][1] < 0 && p[1][1] > 0 && p[4][1] < 0);
   }
-  assert(unit(b, 'es').pos[3][1] > 0);
-  assert.deepEqual(unit(b, 'will').pos[4], b.pack.places['Camp above La Puebla']);
+  assert(unit(b, 'es').pos[4][1] > 0);
+  assert.deepEqual(unit(b, 'lev').pos[3], b.pack.places['La Picota']);
+  assert.deepEqual(unit(b, 'will').pos[5], b.pack.places['Camp above La Puebla']);
 });
 
 test('the crossing at Montmélian and downstream delay at Barraux occur on different days', () => {
@@ -1059,6 +1061,16 @@ test('Castelfranco moves before the Lekunberri junction and Villalonga retakes A
   assert.deepEqual(unit(b, 'vil').pos[4], b.pack.places.Atondo);
   assert.deepEqual(unit(b, 'har').pos.at(-1), b.pack.places.Aizkorbe);
   assert.deepEqual(unit(b, 'will').pos.at(-1), b.pack.places.Irurtzun);
+});
+
+test('at Ollaregi the summit guard withdraws before Pardo reaches the river', () => {
+  const b = studies.get('ollaregi');
+  assert.equal(b.pack.start, '1795-07-22');
+  assert.deepEqual(unit(b, 'guard').pos[0], b.pack.places.Ollaregi);
+  assert(unit(b, 'guard').pos[1][1] > b.pack.places['La Meseta'][1]);
+  assert.equal(unit(b, 'par').pos[2], null);
+  assert(unit(b, 'par').pos[3][0] < b.pack.places['River crossing'][0]);
+  assert.deepEqual(unit(b, 'gre').pos.at(-1), b.pack.places.Ollaregi);
 });
 
 // The renderer draws channels as strips and islands as ellipses. Sample the

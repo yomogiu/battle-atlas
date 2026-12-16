@@ -33,6 +33,16 @@
       "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 2 (1934)",
       "https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images",
       "Schilt, Moncey and Willot. Alternative dating of the advance guard and occupation."
+    ],
+    [
+      "Gazeta de Madrid · No. 60 · 28 July 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/060/A00793-00804.pdf",
+      "P. 794. Tortosa’s call for men from Burgos on learning that the French were in Vitoria and the Spanish division had withdrawn."
+    ],
+    [
+      "Gazeta de Madrid · No. 61 · 31 July 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/061/A00811-00815.pdf",
+      "P. 814. News from Bilbao dated 20 July. Timing of the delegation, the entry of the cavalry followed by infantry and the demands on the town."
     ]
   ],
   "view": [
@@ -566,6 +576,24 @@
             "icon": "guard",
             "columns": 4,
             "rows": 2
+          },
+          {
+            "id": "env",
+            "name": "Party sent ahead to Bilbao",
+            "short": "Escort",
+            "kind": "Mounted escort",
+            "note": "A commissioner and two aides arrived with cavalry and hussars between eight and nine on the evening of the 18th. The point at which they left the army is uncertain.",
+            "icon": "rider"
+          },
+          {
+            "id": "horse",
+            "name": "First cavalry into Bilbao",
+            "short": "Cavalry",
+            "kind": "Mounted troops",
+            "people": 500,
+            "estimate": true,
+            "note": "An account from the town places five hundred mounted men in Bilbao before the infantry. This body is part of the arriving army.",
+            "icon": "rider"
           }
         ]
       },
@@ -632,7 +660,346 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Six and Beaulac assign different dates to Schilt’s advance and Dessein’s arrival. Phipps agrees with Beaulac’s sequence. The report from Bilbao distinguishes the officers and escort on the 18th from the cavalry and infantry on the 19th. The combined column includes those parties.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bon-Adrien Jeannot de Moncey",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Crespo",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "des": {
+          "name": "Column from Elgoibar",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 4500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard Dessein",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Azpeitia troops",
+              "role": "From the inland positions",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Deba detachment",
+              "role": "From the force that crossed near the sea",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "will": {
+          "name": "Column from Irurtzun",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 3500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "sch": {
+          "name": "Advance guard of Dessein",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Jacques Schilt",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "fl": {
+          "name": "Reunited column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernard Dessein",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "env": {
+          "name": "Party sent ahead to Bilbao",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          }
+        },
+        "horse": {
+          "name": "First cavalry into Bilbao",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          }
+        },
+        "cres": {
+          "name": "Main body at Salinas",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Crespo",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "left": {
+          "name": "Spanish left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "road": {
+          "name": "Vitoria road detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "east": {
+          "name": "Body on the Salvatierra road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 800,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1044,24 +1411,25 @@
       }
     },
     {
-      "time": "18–19 Jul",
-      "title": "The French enter Bilbao",
-      "why": "Crespo leaves on the 18th for the roads through the mountains to Pancorbo. The French reach Miraballes that day and enter Bilbao on the 19th without a fight. Crespo will face them again near the Ebro.",
+      "time": "18 Jul",
+      "title": "An escort goes ahead into Bilbao",
+      "why": "Crespo leaves by the mountain roads to Pancorbo. The French march to Miraballes. Between eight and nine that evening a commissioner and two aides arrive in Bilbao with a mounted escort.",
       "cues": [
         [
           0.0,
-          "The combined force marches down to Bilbao",
+          "Crespo leaves the coast",
           "Bilbao"
         ],
         [
           0.5,
-          "The Spanish reappear on the Burgos road",
-          "Pancorbo road"
+          "The French main body stops short",
+          "Miraballes"
         ]
       ],
       "watch": {
-        "fl": "Enters the port",
-        "cres": "Withdraws south out of Biscay"
+        "fl": "Reaches Miraballes",
+        "cres": "Withdraws south out of Biscay",
+        "env": "Enters the town in the evening"
       },
       "exit": [
         "des",
@@ -1075,19 +1443,14 @@
             5
           ],
           [
-            0.45,
+            0.62,
             -43,
             -14
           ],
           [
-            0.7,
+            0.99,
             -42,
             -22
-          ],
-          [
-            0.97,
-            -46,
-            -35
           ]
         ],
         "cres": [
@@ -1102,19 +1465,99 @@
             -23
           ],
           [
-            0.59,
+            0.96,
             -67,
             1
+          ]
+        ],
+        "env": [
+          [
+            0,
+            -44,
+            2
           ],
           [
-            0.98,
-            -62,
-            53
+            0.42,
+            -39,
+            -14
+          ],
+          [
+            0.97,
+            -46,
+            -35
           ]
         ]
       },
       "locations": {
+        "fl": "Miraballes",
+        "cres": "West of Orduña",
+        "env": "Bilbao"
+      }
+    },
+    {
+      "time": "19 Jul",
+      "title": "Cavalry enters before the infantry",
+      "why": "The town reports that five hundred French horse arrive in the morning, followed by the infantry. The authorities must supply food and footwear. Crespo’s men will next appear on the Burgos road.",
+      "cues": [
+        [
+          0.0,
+          "The infantry follows the horsemen",
+          "Bilbao"
+        ],
+        [
+          0.5,
+          "The Spanish withdrawal continues",
+          "Pancorbo road"
+        ]
+      ],
+      "watch": {
+        "horse": "Enters first",
+        "fl": "Occupies Bilbao",
+        "cres": "Heads towards Pancorbo"
+      },
+      "exit": [
+        "env"
+      ],
+      "paths": {
+        "fl": [
+          [
+            0,
+            -42,
+            -22
+          ],
+          [
+            0.28,
+            -42,
+            -22
+          ],
+          [
+            0.99,
+            -46,
+            -35
+          ]
+        ],
+        "horse": [
+          [
+            0,
+            -39,
+            -26
+          ],
+          [
+            0.6,
+            -42,
+            -39
+          ]
+        ]
+      },
+      "move": {
+        "cres": [
+          -62,
+          53
+        ]
+      },
+      "locations": {
         "fl": "Bilbao",
+        "horse": "Near Bilbao",
         "cres": "Pancorbo road"
       }
     }

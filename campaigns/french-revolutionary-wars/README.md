@@ -119,6 +119,10 @@ On 16 October [Urrutia wrote from Irurtzun and Horcasitas from Sorauren, pp. 127
 
 **Two roads through Vitoria, 1795.** The French crossed the [Deba](battles/1795/deba.json) on the coast, returned to [Lekunberri](battles/1795/lekunberri-1795.json) and forced the way west at [Irurtzun](battles/1795/irurtzun.json). In [the race for Vitoria and Bilbao](battles/1795/vitoria.json), watch the direction each army takes through Durango. Troops still fought at [Ollaregi](battles/1795/ollaregi.json) back in Navarre. The advance ended with a crossing and a reversal at [Miranda de Ebro](battles/1795/miranda.json). The news from Basel reached the camp above La Puebla on 5 August.
 
+* [Crespo’s reports from Elosua, Bergara and Mondragón, pp. 727–29](https://www.boe.es/datos/pdfs/BOE//1795/055/A00727-00732.pdf), describe three days of retreat. [Castelfranco’s letter, pp. 746–50](https://www.boe.es/datos/pdfs/BOE//1795/056/A00745-00750.pdf), puts his own withdrawal from Lekunberri on 2 July. On the 6th Castelfranco retained his line at Erice and Oskia while the French gained the junction at Irurtzun.
+* The [account from Bilbao, p. 814](https://www.boe.es/datos/pdfs/BOE//1795/061/A00811-00815.pdf), separates the escort that arrived on the evening of the 18th from the cavalry and infantry that entered on the 19th.
+* [Tortosa and Irigoyen on Miranda, followed by Castelfranco on Ollaregi, pp. 794–802](https://www.boe.es/datos/pdfs/BOE//1795/060/A00793-00804.pdf), place both actions on 22 July. At Miranda the French and Spanish accounts agree on the six prisoners. At Ollaregi the Spanish loss return settles the identity of the 4th Navarre Volunteers. The map uses the date on that return and preserves the two other dates in its notes.
+
 ## The Alpine and Mediterranean fronts
 
 ### The southern army, 1792

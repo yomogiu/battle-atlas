@@ -11,8 +11,8 @@
     "The French reached the Ebro on the very day the two governments signed peace at Basel. Balthazard de Miollis passed the bridge at Miranda, only to see his brigade driven back across it that evening.",
     "For nearly two weeks neither side here knew the war was over. French troops marched down from Bilbao and took up positions at Miranda before the news reached the camp above La Puebla."
   ],
-  "review": "Beaulac gives 4 Thermidor III, or 22 July. Phipps agrees and discusses the 24th given by Godoy. The crossing and the signature of the peace were too close together for news of this action to have influenced the signature.",
-  "accuracy": "The map enlarges the two quarters by the bridge and compresses the ends of the road between La Puebla and Pancorbo. It traces the crossing and reversal described by Beaulac. The order of passage, the Spanish starting point in the valley and the exact site of the camp above La Puebla are uncertain.",
+  "review": "Beaulac gives 4 Thermidor III, or 22 July. Phipps agrees and discusses the 24th given by Godoy. Irigoyen dated his report at Pancorbo on the 22nd. Tortosa wrote on the 23rd. The peace was signed before news could reach Basel.",
+  "accuracy": "The map enlarges the two quarters by the bridge and compresses the ends of the road between La Puebla and Pancorbo. It traces the crossing and reversal described by Beaulac. The order of passage, the exact position of the formations at Orón and the exact site of the camp above La Puebla are uncertain.",
   "sources": [
     [
       "Beaulac · Mémoires sur la dernière guerre entre la France et l’Espagne dans les Pyrénées occidentales (1801)",
@@ -38,6 +38,16 @@
       "Wikipedia (es) · Puente de Carlos III",
       "https://es.wikipedia.org/wiki/Puente_de_Carlos_III_(Miranda_de_Ebro)",
       "Location of the crossing between the two quarters. The new bridge was ready in 1777."
+    ],
+    [
+      "Gazeta de Madrid · No. 60 · 28 July 1795",
+      "https://www.boe.es/datos/pdfs/BOE//1795/060/A00793-00804.pdf",
+      "Pp. 794–98. Bernardo de Tortosa and José Irigoyen. Advance from Pancorbo, men at Orón, heights, two cavalry bodies, bridge, withdrawal and prisoners."
+    ],
+    [
+      "Wikipedia (es) · Castillo de Miranda de Ebro",
+      "https://es.wikipedia.org/wiki/Castillo_de_Miranda_de_Ebro",
+      "The castle stands on La Picota above Aquende. The walls on this map indicate its site."
     ]
   ],
   "view": [
@@ -99,11 +109,11 @@
         6
       ],
       [
-        -12,
-        1,
-        5,
+        -11,
+        11,
         6,
-        6
+        6,
+        7
       ],
       [
         14,
@@ -142,7 +152,7 @@
       ],
       [
         -43,
-        15,
+        12,
         1
       ],
       [
@@ -151,18 +161,18 @@
         1
       ],
       [
-        -16,
-        18,
-        1
-      ],
-      [
-        -11,
-        4,
+        -19,
+        20,
         1
       ],
       [
         -4,
-        13,
+        -9,
+        1
+      ],
+      [
+        -4,
+        15,
         1
       ],
       [
@@ -357,6 +367,32 @@
           1
         ]
       ]
+    ],
+    "walls": [
+      [
+        -14.1,
+        8.2,
+        -7.9,
+        8.2
+      ],
+      [
+        -7.9,
+        8.2,
+        -7.9,
+        13.8
+      ],
+      [
+        -7.9,
+        13.8,
+        -14.1,
+        13.8
+      ],
+      [
+        -14.1,
+        13.8,
+        -14.1,
+        8.2
+      ]
     ]
   },
   "places": {
@@ -415,6 +451,22 @@
     "Vitoria road": [
       69,
       -52
+    ],
+    "La Picota": [
+      -11,
+      11
+    ],
+    "Burgos road": [
+      -36,
+      20
+    ],
+    "Fields of Orón": [
+      -25,
+      10
+    ],
+    "Upstream bank": [
+      -19,
+      -7
     ]
   },
   "orderOfBattle": {
@@ -492,44 +544,126 @@
             "icon": "guard",
             "columns": 4,
             "rows": 2
+          },
+          {
+            "id": "cas",
+            "name": "Castle detachment",
+            "short": "Castle",
+            "kind": "Infantry",
+            "note": "Part of Miollis’s troops held the castle above the old town. Their parent battalion is uncertain.",
+            "icon": "guard",
+            "columns": 2,
+            "rows": 1
           }
         ]
       },
       {
         "name": "Spain",
-        "label": "Troops on the Burgos road and returning army",
+        "label": "Old Castile and the returning Gipuzkoa division",
         "flag": "red",
         "commanders": [
-          "Crespo"
+          "Bernardo de Tortosa",
+          "José Simón de Crespo"
         ],
+        "commandNote": "Tortosa was captain general of Old Castile. He initially put the local troops under Manuel Viquett. José Irigoyen commanded the return from Orón. Crespo’s main body was approaching Pancorbo.",
         "units": [
           {
             "id": "sp",
-            "name": "Troops near Miranda",
-            "short": "Local force",
-            "kind": "Field troops",
-            "note": "The French account describes troops returning once Crespo’s army arrives. Their strength near the bridge is unknown.",
+            "name": "Provincial detachments",
+            "short": "Militia",
+            "kind": "Infantry",
+            "commanders": [
+              "Manuel Viquett"
+            ],
+            "note": "The first contingent turned back towards Pancorbo. Irigoyen brought militia onto the ploughed fields near Orón. The Spanish reports do not establish how many had returned.",
             "at": [
               -26,
               16
             ],
-            "location": "Northeast of Bujedo",
+            "location": "South of Fields of Orón",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Ciudad Rodrigo and Plasencia Provincials",
+                "role": "40 ordered forward with Ángel de Sotomayor and Eugenio Gil"
+              },
+              {
+                "name": "Antonio de Benavides",
+                "role": "Sent with 40 men from La Rioja. Helped rally the retreating parties."
+              }
+            ]
           },
           {
             "id": "es",
-            "name": "Two Spanish squadrons",
-            "short": "Squadrons",
+            "name": "Volunteers of Spain",
+            "short": "Irigoyen",
             "kind": "Cavalry",
-            "note": "The squadrons drive Miollis back over the bridge. The account does not establish their regimental identity.",
+            "commanders": [
+              "José Irigoyen"
+            ],
+            "people": 40,
+            "note": "Irigoyen put forty mounted men on the main road at Orón and rode at their head into Miranda. They returned after reaching the bridge.",
             "at": [
               -37,
-              19
+              16
             ],
-            "location": "West of Bujedo",
+            "location": "Near Burgos road",
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Ramón Olóndriz",
+                "role": "Colonel commanding the squadron"
+              }
+            ]
+          },
+          {
+            "id": "rg",
+            "name": "Royal Guards of the Corps",
+            "short": "Guards",
+            "kind": "Cavalry",
+            "commanders": [
+              "Antonio de Zayas"
+            ],
+            "note": "Tortosa first directed one hundred guards towards Orón and later sent for the rest of the squadron. They moved left of the road and subsequently entered Miranda.",
+            "at": [
+              -53,
+              18
+            ],
+            "location": "West of Ameyugo",
             "icon": "rider"
+          },
+          {
+            "id": "lev",
+            "name": "Armed Castilians",
+            "short": "Castilians",
+            "kind": "Local contingent",
+            "people": 550,
+            "estimate": true,
+            "note": "Irigoyen puts the men arriving near Orón at five to six hundred. They climbed to the castle while the mounted troops followed the road. Exact shares from each locality are unknown.",
+            "icon": "citizen",
+            "columns": 4,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Briviesca contingent",
+                "role": "400 men called forward with Sebastián de Navas"
+              },
+              {
+                "name": "Pancorbo contingent",
+                "role": "With Celedonio Ruiz"
+              },
+              {
+                "name": "Men from Treviño and Miranda",
+                "role": "Local bodies due to join the others"
+              },
+              {
+                "name": "Corporal Sarriera",
+                "role": "Guided men on the heights"
+              }
+            ],
+            "strengthNote": "Midpoint of Irigoyen’s range of 500 to 600."
           },
           {
             "id": "cr",
@@ -537,28 +671,428 @@
             "short": "Crespo",
             "kind": "Field army",
             "commanders": [
-              "Crespo"
+              "José Simón de Crespo"
             ],
-            "note": "Crespo has taken the mountain roads south after the evacuation of Bilbao. His army is back at the Pancorbo defile.",
+            "note": "On the 23rd Tortosa reports Crespo at Pancorbo. A further two thousand men of his army were to garrison Miranda that afternoon.",
             "icon": "swiss",
             "columns": 4,
             "rows": 2
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Irigoyen’s report of 22 July confirms Beaulac’s date against the 24th in Six. It identifies forty Volunteers of Spain, the Guards and the Castilians at the castle. Both sides report six French prisoners. Tortosa distinguishes his own troops from Crespo’s returning division.",
+      "sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Balthazard de Miollis",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernardo de Tortosa",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "José Simón de Crespo",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "mi": {
+          "name": "Four battalions",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Balthazard de Miollis",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Mauras",
+              "role": "Chef of the mountain chasseurs, killed in the action",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "A report based on prisoners says the column commander fell mortally wounded. Beaulac identifies the dead officer as Mauras. Miollis survived."
+        },
+        "cav": {
+          "name": "Mounted detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 100,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "sch": {
+          "name": "Half division from Bilbao",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Jacques Schilt",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "will": {
+          "name": "Following column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Amédée Willot",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "cas": {
+          "name": "Castle detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          }
+        },
+        "sp": {
+          "name": "Provincial detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Manuel Viquett",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Ciudad Rodrigo and Plasencia Provincials",
+              "role": "40 ordered forward with Ángel de Sotomayor and Eugenio Gil",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Antonio de Benavides",
+              "role": "Sent with 40 men from La Rioja. Helped rally the retreating parties.",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "es": {
+          "name": "Volunteers of Spain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "people": {
+            "value": 40,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Irigoyen",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Ramón Olóndriz",
+              "role": "Colonel commanding the squadron",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "rg": {
+          "name": "Royal Guards of the Corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio de Zayas",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "lev": {
+          "name": "Armed Castilians",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "people": {
+            "value": 550,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Briviesca contingent",
+              "role": "400 men called forward with Sebastián de Navas",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Pancorbo contingent",
+              "role": "With Celedonio Ruiz",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Men from Treviño and Miranda",
+              "role": "Local bodies due to join the others",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Corporal Sarriera",
+              "role": "Guided men on the heights",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "The figure for the Castilians arriving at Orón is approximate. The initial call for men of Briviesca is part of the mobilisation."
+        },
+        "cr": {
+          "name": "Army from Biscay",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Simón de Crespo",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "22 Jul",
       "title": "Down to the Ebro",
-      "why": "Miollis is detached from Vitoria to watch the road through Miranda. The column comes down on the left bank, by the smaller settlement of Allende.",
+      "why": "Tortosa heard of the French approach on the night of the 21st. In the morning Miollis comes down the Vitoria road towards Allende. The defenders and men sent from Pancorbo begin to fall back.",
       "caption": "The old town is across the water",
       "focus": "Aquende",
       "watch": {
         "mi": "Approaches from Vitoria",
         "cav": "Reaches Allende",
-        "sp": "Stands on the Burgos side"
+        "sp": "Retires towards Pancorbo"
       },
       "paths": {
         "cav": [
@@ -601,34 +1135,39 @@
           ]
         ]
       },
+      "move": {
+        "sp": [
+          -40,
+          24
+        ]
+      },
       "locations": {
         "cav": "Near Allende",
-        "mi": "North of Allende"
+        "mi": "North of Allende",
+        "sp": "Near Burgos road"
       }
     },
     {
       "time": "Day",
       "title": "The brigade crosses",
-      "why": "The four battalions and their escort pass the Ebro. The French occupy the town. Beyond them, Crespo is again on the road to Burgos.",
+      "why": "Four battalions and their escort pass the Ebro. Miollis occupies Miranda. The news reaches Tortosa at Pancorbo. He sends Irigoyen and other officers to bring the retreating men back.",
       "cues": [
         [
           0.0,
-          "The brigade passes the bridge",
+          "The French cross on the town bridge",
           "Carlos III bridge"
         ],
         [
           0.5,
-          "Crespo has returned from Bilbao",
-          "Pancorbo"
+          "The Spanish begin to rally",
+          "Burgos road"
         ]
       ],
       "watch": {
         "mi": "Enters Aquende",
         "cav": "Appears on the far side",
-        "cr": "Holds the defile"
-      },
-      "enter": {
-        "cr": "Pancorbo"
+        "sp": "Turns back",
+        "es": "Heads towards Orón"
       },
       "paths": {
         "cav": [
@@ -650,8 +1189,8 @@
           ],
           [
             0.78,
-            -13,
-            10
+            -16,
+            12
           ]
         ],
         "mi": [
@@ -678,63 +1217,197 @@
           ]
         ]
       },
+      "move": {
+        "es": [
+          -25,
+          18
+        ],
+        "sp": [
+          -30,
+          12
+        ],
+        "rg": [
+          -37,
+          15
+        ]
+      },
       "locations": {
-        "cav": "Near Orón",
-        "mi": "Near Aquende"
+        "cav": "Orón",
+        "mi": "Near Aquende",
+        "es": "Near Bujedo",
+        "sp": "Near Fields of Orón",
+        "rg": "Near Burgos road"
       }
     },
     {
-      "time": "Evening",
-      "title": "The Spanish return",
-      "why": "The Spanish advance again as evening comes on. Beaulac describes the French as scattered after their easy occupation of Miranda.",
-      "caption": "The squadrons close on the town",
-      "focus": "Orón",
+      "time": "Afternoon",
+      "title": "Irigoyen forms up at Orón",
+      "why": "The French occupy the castle above Aquende. Irigoyen has forty horse on the road and provincial troops in the fields. Five to six hundred Castilians arrive. Crespo’s army is nearing Pancorbo.",
+      "cues": [
+        [
+          0.0,
+          "A detached party holds the castle",
+          "La Picota"
+        ],
+        [
+          0.5,
+          "Militia gather beside the road",
+          "Fields of Orón"
+        ]
+      ],
       "watch": {
-        "es": "Comes up the road",
-        "sp": "Moves forward again",
-        "mi": "Remains in the town"
+        "cas": "Holds La Picota",
+        "es": "Forms on the road",
+        "sp": "Rallies in the fields",
+        "lev": "Arrives from the west",
+        "cr": "Approaches the defile"
+      },
+      "enter": {
+        "cas": "La Picota",
+        "cr": "Pancorbo"
+      },
+      "move": {
+        "es": [
+          -20,
+          14
+        ],
+        "sp": [
+          -25,
+          10
+        ],
+        "rg": [
+          -27,
+          5
+        ],
+        "cav": [
+          -11,
+          6
+        ]
       },
       "paths": {
-        "es": [
+        "lev": [
           [
             0,
-            -37,
-            19
-          ],
-          [
-            0.42,
-            -29,
+            -45,
             22
           ],
           [
-            0.96,
-            -19,
-            14
+            0.99,
+            -27,
+            16
           ]
-        ]
-      },
-      "move": {
-        "sp": [
-          -21,
-          7
         ]
       },
       "locations": {
         "es": "Near Orón",
-        "sp": "Northwest of Orón"
+        "sp": "Fields of Orón",
+        "lev": "North of Bujedo",
+        "rg": "Near Fields of Orón",
+        "cav": "Near Aquende"
+      }
+    },
+    {
+      "time": "Evening",
+      "title": "Two approaches to Miranda",
+      "why": "The Castilians reach the heights while Irigoyen follows the main road. The Guards move to his left towards the bank. Irigoyen reports that the French have obstructed the approach to the town with carts.",
+      "cues": [
+        [
+          0.0,
+          "The castle changes hands",
+          "La Picota"
+        ],
+        [
+          0.5,
+          "The mounted parties take different routes",
+          "Orón"
+        ]
+      ],
+      "watch": {
+        "lev": "Takes the castle",
+        "cas": "Leaves the heights",
+        "rg": "Goes towards the upstream bank",
+        "es": "Advances on the road",
+        "cav": "Returns to the bridge"
+      },
+      "paths": {
+        "lev": [
+          [
+            0,
+            -27,
+            16
+          ],
+          [
+            0.52,
+            -16,
+            15
+          ],
+          [
+            0.98,
+            -11,
+            11
+          ]
+        ],
+        "cas": [
+          [
+            0,
+            -11,
+            11
+          ],
+          [
+            0.41,
+            -5,
+            9
+          ],
+          [
+            0.98,
+            -1,
+            6
+          ]
+        ]
+      },
+      "move": {
+        "es": [
+          -16,
+          8
+        ],
+        "rg": [
+          -19,
+          -7
+        ],
+        "cav": [
+          -8,
+          2
+        ],
+        "sp": [
+          -20,
+          6
+        ]
+      },
+      "locations": {
+        "lev": "La Picota",
+        "cas": "South of Carlos III bridge",
+        "es": "Near Orón",
+        "rg": "Upstream bank",
+        "cav": "Near Aquende",
+        "sp": "Northeast of Fields of Orón"
       }
     },
     {
       "time": "22 Jul PM",
-      "title": "Back over the same bridge",
-      "why": "Two Spanish squadrons force the French back through Miranda. Mauras is killed and six Frenchmen are taken prisoner. The pursuit ends at the Ebro.",
+      "title": "Back over the bridge",
+      "why": "Irigoyen enters Miranda and the Guards follow. Miollis falls back across the bridge. The French lose Mauras and six prisoners. The pursuit stops at the Ebro and the Spanish parties draw off.",
       "caption": "The brigade regains the left bank",
       "focus": "Allende",
       "watch": {
-        "mi": "Falls back across the Ebro",
-        "es": "Stops on the town side",
-        "cav": "Rejoins the brigade"
+        "mi": "Falls back over the Ebro",
+        "es": "Reaches the town",
+        "rg": "Enters from the left",
+        "cav": "Rejoins the brigade",
+        "lev": "Starts back from the hill"
       },
+      "exit": [
+        "cas"
+      ],
       "paths": {
         "mi": [
           [
@@ -743,12 +1416,12 @@
             6
           ],
           [
-            0.22,
+            0.15,
             -4,
             7
           ],
           [
-            0.41,
+            0.37,
             0,
             0,
             0.7
@@ -767,21 +1440,21 @@
         "cav": [
           [
             0,
-            -13,
-            10
+            -8,
+            2
           ],
           [
-            0.22,
-            -11,
-            10
+            0.31,
+            -8,
+            2
           ],
           [
-            0.49,
+            0.5,
             -4,
             7
           ],
           [
-            0.67,
+            0.72,
             0,
             0,
             0.7
@@ -795,42 +1468,83 @@
         "es": [
           [
             0,
-            -19,
-            14
+            -16,
+            8
           ],
           [
-            0.41,
+            0.67,
+            -6,
+            7
+          ],
+          [
+            0.97,
             -15,
+            7
+          ]
+        ],
+        "rg": [
+          [
+            0,
+            -19,
+            -7
+          ],
+          [
+            0.45,
+            -16,
+            0
+          ],
+          [
+            0.72,
+            -8,
+            4
+          ],
+          [
+            0.99,
+            -15,
+            2
+          ]
+        ],
+        "lev": [
+          [
+            0,
+            -11,
             11
           ],
           [
-            0.89,
-            -6,
-            7
+            0.28,
+            -11,
+            11
+          ],
+          [
+            0.93,
+            -22,
+            14
           ]
         ]
       },
       "move": {
         "sp": [
-          -14,
-          10
+          -28,
+          18
         ]
       },
       "locations": {
         "mi": "North of Allende",
         "cav": "Near Allende",
-        "es": "Near Aquende",
-        "sp": "Near Orón"
+        "es": "Near Orón",
+        "rg": "Northwest of Aquende",
+        "sp": "Near Bujedo",
+        "lev": "Near Fields of Orón"
       }
     },
     {
       "time": "23 Jul–5 Aug",
       "title": "News of the peace",
-      "why": "Schilt leaves Bilbao on the 23rd and Willot follows. French troops take up positions at Miranda. At four in the afternoon on 5 August word arrives at the camp above La Puebla that peace has been signed.",
+      "why": "Tortosa announces fresh troops for the town. Schilt leaves Bilbao on the 23rd and Willot follows. The French take position at Miranda. At four on 5 August the camp above La Puebla learns of the peace.",
       "cues": [
         [
           0.0,
-          "Troops return to Miranda",
+          "The reinforcements reach Miranda",
           "Allende"
         ],
         [
@@ -848,7 +1562,9 @@
         "mi",
         "cav",
         "es",
-        "sp"
+        "sp",
+        "rg",
+        "lev"
       ],
       "enter": {
         "will": "Camp above La Puebla"
