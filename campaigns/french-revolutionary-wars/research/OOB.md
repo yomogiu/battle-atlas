@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 355 studies contain 16,982 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 356 studies contain 17,052 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 114 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 114 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 202 | 21 | 167 | 14 |
+| [1794](oob/1794.md) | 203 | 21 | 168 | 14 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 355 | 51 | 265 | 39 |
+| **Total** | 356 | 51 | 266 | 39 |
 
 ## 1792
 
@@ -340,6 +340,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 114 
 - [Fleurus · Bernadotte at Roux](oob/1794.md#bernadotte-roux) · 26 June 1794
 - [Fleurus · From the village to Campinaire](oob/1794.md#campinaire-fleurus) · 26 June 1794
 - [Fleurus · The woods of Copiaux](oob/1794.md#copiaux) · 26 June 1794
+- [Battle of Fleurus](oob/1794.md#fleurus) · 26 June 1794
 - [Fleurus · Grandchamp and the Tintia](oob/1794.md#grandchamp) · 26 June 1794
 - [Fleurus · The ridge of Heppignies](oob/1794.md#heppignies-fleurus) · 26 June 1794
 - [Fleurus · The return to Lambusart](oob/1794.md#lambusart-fleurus) · 26 June 1794

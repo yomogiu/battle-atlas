@@ -2707,6 +2707,25 @@ test('The fourth column reaches Fleurus before Lefebvre returns to Lambusart wit
     assert.ok(distance(unit(b, id).pos[7], b.pack.places[road + ' road']) < 6);
 });
 
+test('Fleurus separates the five columns, the two rivers and the stages of the recall', () => {
+  const b = studies.get('fleurus');
+  assert.deepEqual(b.sides.map(headcount), ['≈75,000', '45,775']);
+  assert.equal(b.stages.length, 14);
+  assert.deepEqual(['qu', 'ka', 'ca', 'be'].map(id => unit(b, id).people), [6447, 9192, 6430, 10298]);
+  const marchienne = b.pack.terrain.bridges[4];
+  assert.deepEqual([5, 6, 7, 8].map(i => bridgeType(marchienne, i)), ['timber', 'broken', 'broken', 'timber']);
+  assert.ok(unit(b, 'mt').pos[5][1] > b.pack.places['Marchienne bridge'][1]);
+  assert.ok(unit(b, 'ma').pos[7][0] > b.pack.places['Tergnée bridge'][0]);
+  assert.ok(unit(b, 'ma').pos[8][0] < b.pack.places['Tergnée bridge'][0]);
+  for (const [id, bridge] of [['du', 'Sart bridge'], ['br', 'Roux bridge']]) {
+    const x = b.pack.places[bridge][0];
+    assert.ok(unit(b, id).pos[7][0] > x && unit(b, id).pos[8][0] < x);
+  }
+  assert.ok(unit(b, 'ka').pos[11][1] < b.pack.places.Heppignies[1]);
+  assert.ok(distance(unit(b, 'be').pos[11], b.pack.places.Lambusart) < 3);
+  assert.ok(distance(unit(b, 'lf').pos[12], b.pack.places.Lambusart) < 3);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

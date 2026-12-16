@@ -644,6 +644,21 @@ The [Fleurus battle plate](https://en.wikipedia.org/wiki/File:Map_Fleurus_1794.j
 
 [The return to Lambusart](battles/1794/lambusart-fleurus.json) follows the fighting by the road, the hollow and the barns. Three repulses in Jourdan and Witzleben become four in Soult. Both printings of Lefebvre’s report give the 14th for the regular element of the 80th demi-brigade. The [formation list](https://fr.wikipedia.org/wiki/R%C3%A9organisation_des_corps_d%27infanterie_fran%C3%A7ais_(1793)#80e_demi-brigade) gives the 40th. The February roll places the 2nd of the 40th with Lefebvre before amalgamation. The 2nd of the 54th is a separate battalion. The July return puts it under Hatry alongside the 11th Dragoons and 23rd Cavalry. That later grouping cannot fix their assignments on 26 June.
 
+### The battle of Fleurus · 26 June 1794
+
+[Play the whole battle](battles/1794/fleurus.json) from the departure of Orange’s wings at two in the morning to the withdrawal towards the Haine and Gembloux. Use the 14 scenes to compare events across the front. The close views above follow the formations when their paths diverge. The combined map counts the five columns once. The two markers in the west show wings of a single command.
+
+| Time | Change on the field | Close view |
+| --- | --- | --- |
+| 02–06 | Orange divides, Quasdanovich meets Dubois and the two eastern columns close on Fleurus and the villages above the Sambre. | [Trazegnies](battles/1794/trazegnies-fleurus.json) · [Grandchamp](battles/1794/grandchamp.json) · [Copiaux](battles/1794/copiaux.json) |
+| 06–11 | Montaigu retreats over the Sambre, Daurier stays above Leernes and Grenier loses contact with the troops at Fleurus. | [Wespes](battles/1794/wespes.json) · [Saint-Fiacre](battles/1794/saint-fiacre.json) · [Fleurus village](battles/1794/campinaire-fleurus.json) |
+| 11–15 | The eastern fighting reaches the Campinaire slope. In the west the bridge over the Sambre is restored and Kléber recrosses the Piéton in three columns. | [Roux](battles/1794/roux-fleurus.json) · [The 71st](battles/1794/bernadotte-roux.json) |
+| 15–18 | Jourdan reverses the retirement in the centre. The recall reaches each Allied column at a different time. | [Heppignies](battles/1794/heppignies-fleurus.json) · [Lambusart](battles/1794/lambusart-fleurus.json) |
+
+[Dupuis, pp. 372–373](https://archive.org/details/lesoprationsmil00histgoog/page/n396/mode/2up) places the decision to withdraw at about three and cites information from French prisoners. [Witzleben, p. 312](https://archive.org/details/prinzfriedrichjo03witz/page/n327/mode/2up) gives Radetzky the decisive role in bringing the news. The distinction matters. The western troops were already retiring when the order reached Orange, whereas the eastern commanders were still preparing another advance. Neither account supplies a time for every messenger.
+
+The upper Piéton flows north from the plateau by the Anderlues road and then turns back south towards Marchienne. The overview and the five earlier maps on this scale use the [Walloon hydrographic survey](https://geoservices.wallonie.be/arcgis/rest/services/EAU/RES_HYDRO_WAL/MapServer/1/query?geometry=4.268,50.397,4.341,50.479&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=NOMA&maxAllowableOffset=0.00016&f=geojson) to place its headwaters. Channels, bridges and local roads are simplified.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

@@ -10,7 +10,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 
 - [ ] Martinique
 - [ ] Guadeloupe
-- [ ] Fleurus
+- [x] [Fleurus](battles/1794/fleurus.json)
 - [ ] Glorious First of June
 - [ ] Calvi and the Corsican campaign
 - [ ] The second battle of Kaiserslautern
