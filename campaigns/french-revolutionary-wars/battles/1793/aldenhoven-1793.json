@@ -33,6 +33,16 @@
       "J. Rickard · Battle of Aix-la-Chapelle (Aachen), 2 March 1793",
       "https://www.historyofwar.org/articles/battles_aix_la_chapelle_1793.html",
       "The two separate actions at Aachen and the road to Herve."
+    ],
+    [
+      "Arthur Chuquet · La trahison de Dumouriez, scan",
+      "https://archive.org/details/lesguerresdelar05chuquoft/page/n70/mode/2up",
+      "P. 57. The Paris battalion at Coslar is the 2nd in print. The line also names Quayssac, Hacquin and the 14th Light."
+    ],
+    [
+      "George F. Nafziger · 793CBS · French Army of Belgium, 1 March 1793",
+      "https://web.archive.org/web/20161222181046id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CBS.pdf",
+      "P. 1. Advance guard and flankers of the left on 1 March. The table reads Lanque alongside Stengel and Dampierre. It covers a wider front than Koslar and Höngen."
     ]
   ],
   "view": [
@@ -428,7 +438,7 @@
         "commanders": [
           "René Joseph de La Noue"
         ],
-        "commandNote": "La Noue and Stengel directed the covering troops. Dampierre and Miączyński held separate quarters at Aachen and Rolduc.",
+        "commandNote": "La Noue and Stengel directed the covering troops under Dumouriez. Dampierre and Miączyński held separate quarters at Aachen and Rolduc.",
         "units": [
           {
             "id": "kos",
@@ -451,11 +461,11 @@
             "roster": [
               {
                 "name": "14th Light Infantry",
-                "role": "One battalion"
+                "role": "One battalion, 330 in the army list"
               },
               {
-                "name": "Paris National Guard",
-                "role": "2nd Battalion"
+                "name": "Paris volunteers",
+                "role": "2nd Battalion in the account of the action"
               }
             ]
           },
@@ -464,7 +474,7 @@
             "name": "29th Line · Dauphin",
             "short": "29th Line",
             "kind": "Two battalions",
-            "note": "The 29th formed the nucleus for arriving troops. The track follows the body of the infantry as the position broke up.",
+            "note": "The army list records 946 in two battalions of the 29th. Other troops formed around them at Höngen. The marker follows the body of infantry as the position broke up.",
             "at": [
               -27,
               1
@@ -495,11 +505,11 @@
             "roster": [
               {
                 "name": "6th Chasseurs à cheval",
-                "role": "Mounted regiment"
+                "role": "352 in the army list"
               },
               {
                 "name": "12th Chasseurs à cheval",
-                "role": "Mounted regiment"
+                "role": "367 in two squadrons on that list"
               }
             ]
           },
@@ -519,7 +529,13 @@
             "location": "Near Röheberg",
             "icon": "guard",
             "columns": 3,
-            "rows": 1
+            "rows": 1,
+            "roster": [
+              {
+                "name": "3rd Company of Horse Artillery",
+                "role": "Hanique, 74 in the army list"
+              }
+            ]
           },
           {
             "id": "gren",
@@ -538,15 +554,15 @@
             "roster": [
               {
                 "name": "3rd Grenadiers",
-                "role": "D’Arbois"
+                "role": "D’Arbois, 348 in the army list"
               },
               {
                 "name": "4th Grenadiers",
-                "role": "Cabanis"
+                "role": "Cabanis, 290"
               },
               {
                 "name": "Liège Battalion",
-                "role": "Declay"
+                "role": "Declay, 225"
               }
             ]
           },
@@ -692,7 +708,496 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The Army of Belgium list includes the 29th, 14th Light, both mounted chasseurs, Hanique’s company and both grenadier battalions. Its strengths apply to the formations on the return. The printed account puts the 2nd Paris at Koslar although the list names the 3rd and 9th. The charge and the fighting in Aachen follow the two dated actions.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "Army of Belgium",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "René Joseph de La Noue",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Imperial army on the Roer",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince Josias of Saxe-Coburg",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "kos": {
+          "name": "Koslar detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Quayssac",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Hacquin",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "14th Light Infantry",
+              "role": "One battalion, 330 in the army list",
+              "rating": "documented",
+              "sources": [
+                5,
+                6
+              ]
+            },
+            {
+              "name": "Paris volunteers",
+              "role": "2nd Battalion in the account of the action",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "line": {
+          "name": "29th Line · Dauphin",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "chasseurs": {
+          "name": "Mounted rear guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Kilmaine",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Le Fort",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "6th Chasseurs à cheval",
+              "role": "352 in the army list",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6
+              ]
+            },
+            {
+              "name": "12th Chasseurs à cheval",
+              "role": "367 in two squadrons on that list",
+              "rating": "documented",
+              "sources": [
+                1,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "height": {
+          "name": "Röheberg post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Hanique",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "3rd Company of Horse Artillery",
+              "role": "Hanique, 74 in the army list",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "gren": {
+          "name": "Infantry at the Eschweiler wood",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "3rd Grenadiers",
+              "role": "D’Arbois, 348 in the army list",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "4th Grenadiers",
+              "role": "Cabanis, 290",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Liège Battalion",
+              "role": "Declay, 225",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "dam": {
+          "name": "Aachen garrison and returning troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Auguste Dampierre",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            },
+            {
+              "name": "Henri de Stengel",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "mia": {
+          "name": "Detachment from Rolduc",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Józef Miączyński",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        "lat": {
+          "name": "Latour’s corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Maximilian Anton von Latour",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "first": {
+          "name": "First line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François de Clerfayt",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "charles": {
+          "name": "Mounted advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Archduke Charles",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Latour Dragoons No. 31",
+              "role": "First mounted body at the redoubt",
+              "rating": "limited",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Esterházy Hussars No. 32",
+              "role": "Joined in pursuit",
+              "rating": "limited",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "second": {
+          "name": "Second line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          }
+        },
+        "wurt": {
+          "name": "Prince of Württemberg’s corps",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Württemberg",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

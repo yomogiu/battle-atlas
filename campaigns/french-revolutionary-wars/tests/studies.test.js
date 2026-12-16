@@ -924,6 +924,23 @@ test('the Jemappes opening list puts Bender on the right and separates the Mons 
   assert.equal(b.pack.orderOfBattle.verification.units.ciply.roster[0].rating, 'disputed');
 });
 
+test('the Breda reinforcement is separate and its disputed Yonne entry is visible', () => {
+  const b = studies.get('breda-1793');
+  const o = b.pack.orderOfBattle;
+  assert.equal(o.sides[0].people, 16000);
+  assert.equal(unit(b, 'flers').people, 5967 + 339 + 84);
+  assert(unit(b, 'flers').separate);
+  assert.equal(o.verification.units.flers.roster.find((r) => r.name === 'Yonne volunteers').rating, 'disputed');
+});
+
+test('Neerwinden distinguishes the front line, the village and the Halle detachment', () => {
+  const b = studies.get('neerwinden');
+  assert.deepEqual(unit(b, 'line').commanders, ['Wenzel von Colloredo']);
+  assert.equal(unit(b, 'wurt').kind, 'Second line detachment');
+  assert.equal(unit(b, 'hod').roster.length, 2);
+  assert.equal(b.pack.orderOfBattle.verification.units.line.commanders[0].rating, 'disputed');
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

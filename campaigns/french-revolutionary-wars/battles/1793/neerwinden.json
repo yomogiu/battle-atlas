@@ -29,6 +29,16 @@
       "J. Rickard · Battle of Neerwinden, 18 March 1793",
       "https://www.historyofwar.org/articles/battles_neerwinden_1793.html",
       "The crossing at seven, fighting at Middelwinden, the afternoon struggle on the high road and the aftermath at Leuven."
+    ],
+    [
+      "R. W. Phipps · The Armies of the First French Republic, vol. 1",
+      "https://archive.org/details/armiesoffirstfre0000phip_u1b5",
+      "Pp. 155–56. Infantry and horse estimates, the three French wings and eight columns, Moreau’s battalion, Ruault’s recoil and Miranda’s withdrawal."
+    ],
+    [
+      "George F. Nafziger · 793CEA · Austrian Army at the Battle of Neerwinden, 18 March 1793",
+      "https://web.archive.org/web/20161222181118id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793CEA.PDF",
+      "Pp. 1–2. Austrian advance guard, two columns and reserve on 18 March. The Coburg Dragoons entry breaks off. The Dutch contingent is absent. The separate Huy detachment lies outside this study."
     ]
   ],
   "view": [
@@ -768,19 +778,19 @@
         "commanders": [
           "Prince Josias of Saxe-Coburg"
         ],
-        "commandNote": "Charles held the northern heights. Ferraris and Colloredo led the main lines. Clerfayt’s reserve fought on the south. The Dutch contribution is listed at army level.",
+        "commandNote": "Charles held the north. Colloredo led the first line into action, Württemberg took troops of the second toward Halle, and Clerfayt held the south. The estimates include troops outside the markers.",
         "people": 39000,
         "estimate": true,
         "units": [
           {
             "id": "line",
             "name": "First line",
-            "short": "Ferraris",
+            "short": "First line",
             "kind": "Main body",
             "commanders": [
-              "Joseph de Ferraris"
+              "Wenzel von Colloredo"
             ],
-            "note": "The roster gives the first line as a whole. Some of its troops moved north to support Charles. No precise station is assigned to the Dutch battalions.",
+            "note": "Main body on the heights, including formations detached during the action. Hoditz’s brigade and the leading troops at Neerwinden have their own markers. The Dutch battalions have no assigned station.",
             "at": [
               26,
               20
@@ -791,20 +801,28 @@
             "rows": 3,
             "roster": [
               {
-                "name": "Kheul No. 10, Wartensleben No. 28, Brentano No. 35",
+                "name": "Kheul No. 10 and Brentano No. 35",
                 "role": "Two battalions each"
+              },
+              {
+                "name": "Wartensleben",
+                "role": "Two battalions. Listed as No. 28 or No. 38, the latter also assigned to Württemberg."
               },
               {
                 "name": "Archduke Charles No. 3 and Jordis No. 59",
                 "role": "One battalion each"
               },
               {
-                "name": "Kavanagh and Nassau",
-                "role": "Cuirassiers"
+                "name": "Nassau",
+                "role": "Six squadrons, subsequently in the southern attack"
               },
               {
-                "name": "Kaiser and Duke Albert",
-                "role": "Carabiniers"
+                "name": "Duke Albert",
+                "role": "Two squadrons. Sources differ over the type of cavalry."
+              },
+              {
+                "name": "Kavanagh and Kaiser",
+                "role": "Brigade shown separately under Hoditz"
               },
               {
                 "name": "Dutch contingent · army level",
@@ -815,12 +833,9 @@
           {
             "id": "neer",
             "name": "Neerwinden sector",
-            "short": "Colloredo",
+            "short": "Village",
             "kind": "Troops of the centre",
-            "commanders": [
-              "Wenzel von Colloredo"
-            ],
-            "note": "This marker follows the defenders and the reinforcements sent back into the village. Colloredo commanded the second line.",
+            "note": "The marker follows the first defenders and then Colloredo’s men in the repeated attacks on the village. The regiments of the initial garrison are uncertain.",
             "at": [
               3,
               14
@@ -828,13 +843,7 @@
             "location": "Neerwinden",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2,
-            "roster": [
-              {
-                "name": "Brechainville No. 25 and Callenberg No. 54",
-                "role": "Regiments in the second line"
-              }
-            ]
+            "rows": 2
           },
           {
             "id": "cl",
@@ -892,11 +901,11 @@
             "roster": [
               {
                 "name": "Latour and Blankenstein",
-                "role": "Dragoons and hussars in Chuquet"
+                "role": "Eight dragoon and six hussar squadrons in the reserve"
               },
               {
                 "name": "Zeschwitz and Nassau",
-                "role": "Cuirassiers drawn into the attack"
+                "role": "Cuirassiers drawn from the two main lines"
               }
             ]
           },
@@ -916,7 +925,17 @@
             "location": "South of Neerlanden",
             "icon": "rider",
             "columns": 3,
-            "rows": 1
+            "rows": 1,
+            "roster": [
+              {
+                "name": "Kaiser Carabiniers",
+                "role": "Two squadrons"
+              },
+              {
+                "name": "Kavanagh Cuirassiers",
+                "role": "Six squadrons"
+              }
+            ]
           },
           {
             "id": "charles",
@@ -942,11 +961,11 @@
               },
               {
                 "name": "Sztáray No. 33",
-                "role": "One battalion in the forward screen"
+                "role": "One battalion forward, both in the attack on Orsmaal"
               },
               {
                 "name": "Esterházy Hussars",
-                "role": "Mounted troops in the advance guard"
+                "role": "Six squadrons in the advance guard return"
               }
             ]
           },
@@ -982,11 +1001,11 @@
             "id": "wurt",
             "name": "Halle detachment",
             "short": "Württemberg",
-            "kind": "First line detachment",
+            "kind": "Second line detachment",
             "commanders": [
               "Prince of Württemberg"
             ],
-            "note": "The prince’s troops opposed the belated approach of Champmorin’s column to Halle. They belong to Ferraris’s first line.",
+            "note": "Coburg sent the prince toward Halle with infantry of the second line. The roster covers the parent line, including men who stayed near Dormaal. The exact division of those troops is uncertain.",
             "at": [
               49,
               7
@@ -994,11 +1013,871 @@
             "location": "East of Neerlanden",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Brechainville No. 25 and Callenberg No. 54",
+                "role": "Two battalions each"
+              },
+              {
+                "name": "Alton No. 15",
+                "role": "One or two battalions in the competing lists"
+              },
+              {
+                "name": "Joseph Colloredo No. 57",
+                "role": "One battalion in Dormaal"
+              },
+              {
+                "name": "Zeschwitz and Karaiczay",
+                "role": "Six and two squadrons respectively"
+              },
+              {
+                "name": "Coburg Dragoons",
+                "role": "Some fought with Benjowsky"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "Chuquet and the Austrian table put Colloredo with the first line and Württemberg with the second. A competing roster puts Ferraris and Colloredo in charge respectively. The eight squadrons of Hoditz match the table. Phipps gives the two strength estimates and confirms the eight French columns. The Dutch list has weaker support.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "French armies in Belgium",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "people": {
+            "value": 44500,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles-François Dumouriez",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Imperial and Dutch army",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "people": {
+            "value": 39000,
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince Josias of Saxe-Coburg",
+              "rating": "documented",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "one": {
+          "name": "1 · Lamarche’s advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lamarche",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Montjoye and Barrois",
+              "role": "Staff officers with the advance guard",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "two": {
+          "name": "2 · Le Veneur’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexis Le Veneur",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "three": {
+          "name": "3 · Neuilly’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joachim Joseph de Neuilly",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "four": {
+          "name": "4 · Dietmann’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dietmann",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "99th Line · Deux-Ponts",
+              "role": "With Thouvenot during the cavalry attacks",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "five": {
+          "name": "5 · Dampierre’s column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Auguste Dampierre",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "six": {
+          "name": "6 · Flankers of the left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Józef Miączyński",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "seven": {
+          "name": "7 · High road column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ruault",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jean Alexandre Ihler",
+              "role": "With the troops on this road",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Guiscard de Bar",
+              "role": "Artillery commander killed during the retreat",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "scout": {
+          "name": "Champmorin’s mounted scouts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Champmorin",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "eight": {
+          "name": "8 · Champmorin’s first line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Champmorin",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Ille-et-Vilaine",
+              "role": "Jean Victor Moreau at the head of the column",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "keating": {
+          "name": "8 · Champmorin’s second line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Keating",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "drag": {
+          "name": "10th Dragoons",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste de Valence",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "line": {
+          "name": "First line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Wenzel von Colloredo",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Kheul No. 10 and Brentano No. 35",
+              "role": "Two battalions each",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Wartensleben",
+              "role": "Two battalions. Listed as No. 28 or No. 38, the latter also assigned to Württemberg.",
+              "rating": "disputed",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Archduke Charles No. 3 and Jordis No. 59",
+              "role": "One battalion each",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Nassau",
+              "role": "Six squadrons, subsequently in the southern attack",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Duke Albert",
+              "role": "Two squadrons. Sources differ over the type of cavalry.",
+              "rating": "disputed",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Kavanagh and Kaiser",
+              "role": "Brigade shown separately under Hoditz",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Dutch contingent · army level",
+              "role": "Stokkar and Waldeck two battalions each, May and Welderen one each",
+              "rating": "limited",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "note": "The first line as a whole appears under Colloredo in Chuquet’s account of the counterattack. The alternate list places Württemberg under Ferraris here."
+        },
+        "neer": {
+          "name": "Neerwinden sector",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "cl": {
+          "name": "Clerfayt’s reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François de Clerfayt",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Alvinczi and Lützow",
+              "role": "Division and brigade commands",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Ligne No. 30, Esterházy No. 34, Württemberg No. 38",
+              "role": "Two battalions each",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Murray No. 55 and Vierset No. 58",
+              "role": "One battalion each",
+              "rating": "documented",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Leuven, Morzin and Rousseau",
+              "role": "Grenadier battalions",
+              "rating": "limited",
+              "sources": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        "bor": {
+          "name": "Southern cavalry group",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Boros",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Latour and Blankenstein",
+              "role": "Eight dragoon and six hussar squadrons in the reserve",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Zeschwitz and Nassau",
+              "role": "Cuirassiers drawn from the two main lines",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "hod": {
+          "name": "Hoditz’s brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Franz von Hoditz",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Kaiser Carabiniers",
+              "role": "Two squadrons",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Kavanagh Cuirassiers",
+              "role": "Six squadrons",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "charles": {
+          "name": "Advance guard on the right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Archduke Charles",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "O’Donnell and Grün-Laudon",
+              "role": "Free corps at the outposts",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Sztáray No. 33",
+              "role": "One battalion forward, both in the attack on Orsmaal",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Esterházy Hussars",
+              "role": "Six squadrons in the advance guard return",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "ben": {
+          "name": "Benjowsky’s detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Johann Andreas von Benjowsky",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Joseph Colloredo Infantry",
+              "role": "A battalion already in Dormaal, included in the sector only",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Coburg Dragoons",
+              "role": "Accompanied Benjowsky",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "wurt": {
+          "name": "Halle detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Württemberg",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Brechainville No. 25 and Callenberg No. 54",
+              "role": "Two battalions each",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Alton No. 15",
+              "role": "One or two battalions in the competing lists",
+              "rating": "disputed",
+              "sources": [
+                2,
+                5
+              ]
+            },
+            {
+              "name": "Joseph Colloredo No. 57",
+              "role": "One battalion in Dormaal",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Zeschwitz and Karaiczay",
+              "role": "Six and two squadrons respectively",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Coburg Dragoons",
+              "role": "Some fought with Benjowsky",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "note": "Chuquet specifies second-line infantry in the order for Halle. The formation names apply to the line as a whole."
+        }
+      }
+    }
   },
   "scenes": [
     {
