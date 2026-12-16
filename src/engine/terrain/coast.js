@@ -18,13 +18,14 @@ function shoreDistance(points, x, z) {
   return (inside ? 1 : -1) * Math.sqrt(nearest);
 }
 
-// Land is the union of the charts' polygons and ellipse islands. The latter
-// retain their original short-axis approximation for the beach width.
+// Inland maps start dry. A sea chart starts under water and adds mainland
+// polygons. Cut out the lakes before adding islands, including lake islands.
 export function landDepth(spec, x, z) {
-  let depth = -Infinity;
+  let depth = spec.lakes?.length && !spec.sea && !spec.coasts?.length ? Infinity : -Infinity;
+  for (const coast of spec.coasts || []) depth = max(depth, shoreDistance(coast, x, z));
+  for (const lake of spec.lakes || []) depth = min(depth, -shoreDistance(lake, x, z));
   for (const [a, b, w, d] of spec.islands || [])
     depth = max(depth, (1 - Math.hypot((x - a) / w, (z - b) / d)) * min(w, d));
-  for (const coast of spec.coasts || []) depth = max(depth, shoreDistance(coast, x, z));
   return depth;
 }
 
@@ -50,27 +51,29 @@ function divide(points, depth) {
 
 // Trace the waterline and the inland edge of the beach through the mesh.
 // Cache the depths once per grid point. Only mixed triangles need clipping.
-export function coastMesh(spec, stops, draw, water, sand, grass) {
-  function triangle(a, b, c) {
+export function coastMesh(spec, stops, draw, water, sand, grass, plot) {
+  function triangle(a, b, c, ground) {
     const lo = min(a[2], b[2], c[2]);
     const hi = max(a[2], b[2], c[2]);
     const p = [a, b, c];
     if (hi <= 0) return draw(p, water);
-    if (lo >= 3) return draw(p, grass);
+    if (lo >= 3) return draw(p, ground);
     if (lo >= 0 && hi <= 3) return draw(p, sand);
     const [sea, land] = divide(p, 0);
     const [beach, interior] = divide(land, 3);
     if (sea.length >= 3) draw(sea, water);
     if (beach.length >= 3) draw(beach, sand);
-    if (interior.length >= 3) draw(interior, grass);
+    if (interior.length >= 3) draw(interior, ground);
   }
   let row;
   for (const x of stops) {
     const next = stops.map((z) => [x, z, landDepth(spec, x, z)]);
     if (row) {
       for (let j = 1; j < stops.length; j++) {
-        triangle(row[j - 1], next[j - 1], next[j]);
-        triangle(row[j - 1], next[j], row[j]);
+        const corner = row[j - 1];
+        const ground = plot ? plot(corner[0], corner[1]) : grass;
+        triangle(corner, next[j - 1], next[j], ground);
+        triangle(corner, next[j], row[j], ground);
       }
     }
     row = next;

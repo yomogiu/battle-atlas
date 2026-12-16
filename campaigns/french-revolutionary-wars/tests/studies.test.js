@@ -1993,7 +1993,7 @@ function onStrip(x, z, [a, b], [c, d], width) {
 
 function wet(terrain, x, z) {
   const { sea, rivers = [] } = terrain;
-  if (sea && landDepth(terrain, x, z) < 0) return true;
+  if ((sea || terrain.lakes?.length) && landDepth(terrain, x, z) < 0) return true;
   return rivers.some(([width, ...line]) =>
     line.some((q, i) => i && onStrip(x, z, line[i - 1], q, width))
   );
@@ -2061,7 +2061,7 @@ const crossings = new Map([
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
   for (const b of atlas) {
     const terrain = b.pack.terrain;
-    if (!terrain.rivers && !terrain.sea) continue;
+    if (!terrain.rivers && !terrain.sea && !terrain.lakes?.length) continue;
     const { bridges = [] } = terrain;
     for (const u of b.sides.flatMap((s) => s.units)) {
       for (const [i, pos] of u.pos.entries()) {

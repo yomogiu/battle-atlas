@@ -22,7 +22,8 @@ function makeField(spec, step = 0) {
     for (const [a, b, rx, rz, h] of hills) y += h * Math.exp(-(((x - a) / rx) ** 2 + ((z - b) / rz) ** 2));
     return depth >= 6 ? y : mix(0.1, y, clamp(depth / 6, 0, 1));
   }
-  const H = (W.terrain = spec.coasts?.length
+  const traced = spec.coasts?.length || spec.lakes?.length;
+  const H = (W.terrain = traced
     ? (x, z) => height(x, z, landDepth(spec, x, z))
     : (x, z) => height(x, z, 6));
   W.hasRelief = hills.length > 0;
@@ -50,7 +51,7 @@ function makeField(spec, step = 0) {
   }
   const stops = [];
   for (let i = -460; i < 460; i += i < -120 || i >= 120 ? 10 : 2.5) stops.push(i);
-  if (spec.coasts?.length) {
+  if (traced) {
     const draw = (polygon, material) => {
       const corners = polygon.map(([x, z, depth]) => [x, z, height(x, z, depth)]);
       for (let i = 2; i < corners.length; i++) {
@@ -58,7 +59,7 @@ function makeField(spec, step = 0) {
         face(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
       }
     };
-    coastMesh(spec, stops, draw, water, sand, surface || grass);
+    coastMesh(spec, stops, draw, water, spec.sea ? sand : shadeGrass, surface || grass, spec.sea ? null : plot);
   } else {
     for (let i = 1; i < stops.length; i++)
       for (let j = 1; j < stops.length; j++) {
@@ -125,7 +126,7 @@ function makeField(spec, step = 0) {
   }
   // Decorative trees and buildings must not occupy a channel or a ship track.
   function dry(x, z, margin) {
-    if (spec.sea && landDepth(spec, x, z) <= margin) return false;
+    if ((spec.sea || traced) && landDepth(spec, x, z) <= margin) return false;
     for (const channel of rivers) {
       for (let i = 2; i < channel.length; i++) {
         const [a, b] = channel[i - 1],
