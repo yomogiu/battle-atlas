@@ -1840,6 +1840,58 @@ test('at Leers Wackenitz leaves the second line and the Hungarian reserve comes 
   assert.ok(distance(unit(b, 'hg').pos[7], p.Néchin) < 5);
 });
 
+test('Louvil distinguishes the two passages of the farm from the fallback to Cysoing', () => {
+  const b = studies.get('louvil');
+  const p = b.pack.places;
+  assert.equal(bridgeType(b.pack.terrain.bridges[0], 1), 'beams');
+  assert.deepEqual(unit(b, 'ha').pos[1], p['West work']);
+  assert.deepEqual(unit(b, 'oh').pos[4], p.Cysoing);
+  assert.ok(unit(b, 'av').pos[6][0] < p['Louvil bridge'][0]);
+});
+
+test('the Bouvines bridge closes after the French retreat, reopens and carries the dusk return', () => {
+  const b = studies.get('bouvines');
+  const bridge = b.pack.terrain.bridges[1];
+  assert.deepEqual([2, 3, 6, 7].map(i => bridgeType(bridge, i)), ['timber', 'broken', 'broken', 'timber']);
+  const line = unit(b, 'ki').pos;
+  assert.ok(line[6][0] > 0 && line[7][0] < 0 && line[8][0] > 0);
+  assert.ok(unit(b, 'po').pos[8][0] < 0);
+  const campaign = studies.get('tourcoing').pack.terrain.bridges;
+  assert.equal(bridgeType(campaign[4], 5), 'broken');
+  assert.equal(bridgeType(campaign[4], 7), 'timber');
+  assert.equal(bridgeType(campaign[0], 7), 'absent');
+  assert.equal(bridgeType(campaign[0], 8), 'pontoon');
+});
+
+test('the first Kospoth battalion precedes the second on both maps and Wallis remains in Gruson', () => {
+  const g = studies.get('gruson');
+  const p = g.pack.places;
+  assert.ok(distance(unit(g, 'fi').pos[3], p.Chéreng) < 5);
+  assert.ok(distance(unit(g, 'se').pos[3], p.Gruson) > 10);
+  assert.deepEqual(unit(g, 'wa').pos.at(-1), p['Village street']);
+  const t = studies.get('tressin');
+  assert.ok(unit(t, 'ko').pos.findIndex(Boolean) < unit(t, 'st').pos.findIndex(Boolean));
+});
+
+test('Wurmb’s detachment passes by Willems and withdraws from the first houses of Tressin', () => {
+  const b = studies.get('tressin');
+  const p = b.pack.places;
+  const route = unit(b, 'wu').pos;
+  assert.deepEqual(route[1], p.Willems);
+  assert.deepEqual(route[3], p['First houses']);
+  assert.ok(route[4][0] > p['Village bridge'][0]);
+  assert.deepEqual(unit(b, 'ks').pos.at(-1), p.Willems);
+});
+
+test('Charles halts southeast of Lille, leaving men near the crossing at Pont-à-Marcq', () => {
+  const b = studies.get('pont-a-marcq');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ar').pos.at(-1), p.Camp);
+  assert.deepEqual(unit(b, 'av').pos.at(-1), p['Grand Ennetières']);
+  assert.ok(distance(unit(b, 're').pos.at(-1), p['Pont-à-Marcq']) < 9);
+  assert.equal(b.pack.orderOfBattle.sides[0].units.find(u => u.id === 'po').people, 300);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 252 studies contain 12,606 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 257 studies contain 12,776 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 101 | 13 | 75 | 13 |
+| [1794](oob/1794.md) | 106 | 13 | 80 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 252 | 43 | 171 | 38 |
+| **Total** | 257 | 43 | 176 | 38 |
 
 ## 1792
 
@@ -228,9 +228,14 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 
 - [Battle of Willems](oob/1794.md#willems) · 10 May 1794
 - [Battle of Ingelmunster](oob/1794.md#ingelmunster) · 12 May 1794
 - [Battle of Tourcoing](oob/1794.md#tourcoing) · 15–19 May 1794
+- [The march to Pont-à-Marcq](oob/1794.md#pont-a-marcq) · 16–17 May 1794
+- [Kinsky at Bouvines](oob/1794.md#bouvines) · 17 May 1794
+- [The ridge at Gruson](oob/1794.md#gruson) · 17 May 1794
+- [The crossing at Louvil](oob/1794.md#louvil) · 17 May 1794
 - [Bussche at Mouscron](oob/1794.md#mouscron-may) · 17 May 1794
 - [The evening at Mouvaux](oob/1794.md#mouvaux) · 17 May 1794
 - [Otto’s march to Tourcoing](oob/1794.md#otto-march) · 17 May 1794
+- [Wurmb at the two crossings](oob/1794.md#tressin) · 17 May 1794
 - [York’s march to Roubaix](oob/1794.md#york-march) · 17 May 1794
 - [Fox’s march to Leers](oob/1794.md#fox-leers) · 18 May 1794
 - [The gap at Le Fresnoy](oob/1794.md#fresnoy) · 18 May 1794
