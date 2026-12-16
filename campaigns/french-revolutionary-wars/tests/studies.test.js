@@ -191,6 +191,8 @@ const crossings = new Map([
   ['saumur', ['Chacé ford']],
   ['viree-de-galerne', ['First crossing', 'Ancenis passage']],
   ['entrammes', ['Upper passage']],
+  ['ceret', ['River bank']],
+  ['mas-deu', ['Western passage', 'Eastern passage', 'Road crossing']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
