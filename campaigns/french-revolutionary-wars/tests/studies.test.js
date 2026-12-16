@@ -463,6 +463,7 @@ const crossings = new Map([
   ['bellver-1795', ['Passage below Baltarga']],
   ['sare', ['Bidasoa crossing']],
   ['san-marcial', ['Upper ford']],
+  ['deba', ['First passage', 'Upper ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
