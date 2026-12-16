@@ -1,5 +1,6 @@
-import { PI, abs, cos, floor, mix, randomSource, sin } from '../../../../src/engine/math.js';
-import { grass, materialTools, sand, slate, water } from '../../../../src/engine/rendering/materials.js';
+import { abs, floor, mix, randomSource, sin } from '../../../../src/engine/math.js';
+import { grass, materialTools, sand, water } from '../../../../src/engine/rendering/materials.js';
+import { postMill } from '../../../../src/engine/terrain/buildings.js';
 import { Landscape } from '../../../../src/engine/terrain/landscape.js';
 
 // A compressed relief model of the opposing ridges and the valley of the Coupré.
@@ -131,23 +132,7 @@ function valmy() {
         if (r() > 0.5) W.tree(a - 0.4, b + 3, 3 + r() * 2);
       }
   }
-  // Timber post mill. Sails are fixed to the west-facing hub.
-  let x = 27,
-    z = -6,
-    h = H(x, z);
-  W.block(x - 1.3, z - 1.3, 2.6, 2.6, h - 0.48, h + 4, '#6e422b');
-  W.block(x - 2.4, z - 2.3, 4.8, 4.6, h + 3, h + 10, bricks('#a87248', 32, 32, 32, 3, 22));
-  W.wall(x - 2.45, z + 0.7, x - 2.45, z - 0.7, h + 5, h + 6.7, '#403039');
-  W.block(x - 2.8, z - 2.65, 5.6, 5.3, h + 10, h + 10.8, slate[0]);
-  W.block(x - 2.5, z - 1.9, 5, 3.8, h + 10.8, h + 11.6, slate[2]);
-  W.block(x - 3.5, z - 0.45, 1.4, 0.9, h + 8, h + 9, '#69422b');
-  for (let j = 0; j < 4; j++) {
-    let t = (j * PI) / 2 + 0.65;
-    let p = (a, b) => [x - 3.6, z + a * cos(t) - b * sin(t), h + 8.5 + a * sin(t) + b * cos(t)];
-    W.face([p(0, -0.2), p(8, -0.2), p(8, 0.22), p(0, 0.22)], '#542f23', null, 0.9);
-    W.face([p(2, 0.2), p(8, 0.2), p(8, 1.55), p(2, 1.55)], '#f9e0a6', null, 1);
-    for (let a = 2; a <= 8; a++) W.face([p(a, 0), p(a + 0.13, 0), p(a + 0.13, 1.6), p(a, 1.6)], '#865639');
-  }
+  postMill(W, 27, -6, bricks('#a87248', 32, 32, 32, 3, 22), true);
   return W;
 }
 

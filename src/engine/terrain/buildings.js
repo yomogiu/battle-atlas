@@ -1,4 +1,4 @@
-import { min, round } from '../math.js';
+import { PI, cos, min, round, sin } from '../math.js';
 import { door, plaster, slate, towerSlot } from '../rendering/materials.js';
 
 function house(W, x, z, w, d, floors = 3, base = 0, roofStyle = -1, low = false) {
@@ -64,4 +64,27 @@ function house(W, x, z, w, d, floors = 3, base = 0, roofStyle = -1, low = false)
   }
 }
 
-export { house };
+// The original Valmy study has a west-facing hub. On the general field
+// the fixed sails face south so they remain visible in the starting view.
+function postMill(W, x, z, siding = '#a87248', west = false) {
+  const h = W.terrain(x, z);
+  W.block(x - 1.3, z - 1.3, 2.6, 2.6, h - (west ? 0.48 : 3), h + 4, '#6e422b');
+  W.block(x - 2.4, z - 2.3, 4.8, 4.6, h + 3, h + 10, siding);
+  W.wall(x - 2.45, z + 0.7, x - 2.45, z - 0.7, h + 5, h + 6.7, '#403039');
+  W.block(x - 2.8, z - 2.65, 5.6, 5.3, h + 10, h + 10.8, slate[0]);
+  W.block(x - 2.5, z - 1.9, 5, 3.8, h + 10.8, h + 11.6, slate[2]);
+  if (west) W.block(x - 3.5, z - 0.45, 1.4, 0.9, h + 8, h + 9, '#69422b');
+  else W.block(x - 0.45, z + 2.1, 0.9, 1.4, h + 8, h + 9, '#69422b');
+  for (let j = 0; j < 4; j++) {
+    const t = (j * PI) / 2 + 0.65;
+    const p = (a, b) => {
+      const y = h + 8.5 + a * sin(t) + b * cos(t);
+      return west ? [x - 3.6, z + a * cos(t) - b * sin(t), y] : [x + a * cos(t) - b * sin(t), z + 3.6, y];
+    };
+    W.face([p(0, -0.2), p(8, -0.2), p(8, 0.22), p(0, 0.22)], '#542f23', null, 0.9);
+    W.face([p(2, 0.2), p(8, 0.2), p(8, 1.55), p(2, 1.55)], '#f9e0a6', null, 1);
+    for (let a = 2; a <= 8; a++) W.face([p(a, 0), p(a + 0.13, 0), p(a + 0.13, 1.6), p(a, 1.6)], '#865639');
+  }
+}
+
+export { house, postMill };

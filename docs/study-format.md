@@ -33,6 +33,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | hedges | [east1,south1,east2,south2] |
 | ditches | [east1,south1,east2,south2] |
 | farms | [east,south,building count] |
+| mills | [east,south] places a timber windmill with fixed sails on dry ground |
 | sea, islands | Set sea to true for a water chart. Each island is [east,south,east radius,south radius]. Use rivers on land maps for rivers and narrow channels. |
 | coasts | On a sea chart, trace land with a list of polygons. Each polygon has 3–120 [east,south] points in shoreline order. The last point connects back to the first. Omit a duplicate closing point. Use up to 24 polygons and 320 points in total. Islands and polygons can overlap. On these charts the relief tapers to sea level over the last six units of land. |
 | lakes | Trace up to 24 bodies of water with the same polygon format as coasts. Coasts and lakes share the 320 point budget. Lakes cut into the land before islands are added. On inland fields the banks are grassy and relief tapers to water level within six units. Leave several units of dry ground between neighbouring ponds to show a causeway. |

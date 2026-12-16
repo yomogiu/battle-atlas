@@ -36,7 +36,7 @@ function crossingCheck(type, key, scenes) {
 }
 
 function terrainCheck(spec, presets, scenes) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes hills rivers roads woods farms bridges walls hedges ditches');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes hills rivers roads woods farms mills bridges walls hedges ditches');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -55,7 +55,7 @@ function terrainCheck(spec, presets, scenes) {
     for (let r of island.slice(2)) num(r, 'island radius', 2, 150);
   }
   if (spec.seed !== undefined) count(spec.seed, 'seed', 0, 2147483647);
-  for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'bridges', 'walls', 'hedges', 'ditches']) {
+  for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'mills', 'bridges', 'walls', 'hedges', 'ditches']) {
     let total = 0;
     for (let [i, v] of list(spec[kind] ?? [], kind, 0, 40).entries()) {
       const k = kind + '[' + i + ']';
@@ -71,6 +71,8 @@ function terrainCheck(spec, presets, scenes) {
           }
         }
         check(total < 15000, 'Reduce the total length or width of ' + kind + '.');
+      } else if (kind === 'mills') {
+        point(v, k);
       } else if (kind === 'farms') {
         tuple(v, k, 2, 3);
         total += count(v[2] ?? 1, k, 1, 15);
