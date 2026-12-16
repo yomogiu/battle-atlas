@@ -185,7 +185,7 @@ export function mountPlayer(
     collapsed = small();
     rosterQuery = '';
     units = b.sides.flatMap((side) => side.units);
-    world = b.build();
+    world = b.build(step);
     prefs.contours = false;
     staticLength = world.faces.length;
     shadowMap(world);
@@ -272,6 +272,10 @@ export function mountPlayer(
     labelsDue = true;
   function setStep(n, sound = true, at = 0) {
     step = clamp(n, 0, battle.stages.length - 1);
+    if (world.setCrossings?.(step)) {
+      staticLength = world.faces.length;
+      shadowMap(world);
+    }
     elapsed = at * duration();
     tick = performance.now();
     beat = -1;

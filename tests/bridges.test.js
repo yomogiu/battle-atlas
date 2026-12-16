@@ -37,8 +37,55 @@ test('masonry has a paved deck and the boats extend beyond both edges of a ponto
   assert.ok(points.some(([x]) => x > 3));
 });
 
-test('the bridge type is an optional final string from a closed list', () => {
+test('a constant bridge type is an optional final string from a closed list', () => {
   for (const type of [0, false, null, {}, ['stone'], 'river'])
     assert.throws(() => crossing(type), /bridges/);
   assert.throws(() => crossing('timber', 'stone'), /bridges/);
+});
+
+test('a stripped deck leaves three beams while a broken span has an open middle', () => {
+  const { deck } = crossing('beams');
+  assert.equal(deck.filter(f => f.p.every(p => p[2] === f.p[0][2])).length, 3);
+  const broken = crossing('broken');
+  assert.ok(broken.points.length);
+  assert.ok(broken.points.every(([, z]) => Math.abs(z) >= 2.5));
+  assert.equal(crossing('absent').deck.length, 0);
+});
+
+test('scene changes update only variable spans and support jumps, holding and rewinding', () => {
+  const p = draft();
+  p.terrain = {
+    rivers: [[4, [-50, 0], [50, 0]]],
+    bridges: [
+      [-10, -5, -10, 5, 4, 'stone'],
+      [0, -5, 0, 5, 4, { 1: 'timber', 2: 'broken', 3: 'beams' }],
+      [10, -5, 10, 5, 4, { 1: 'absent', 3: 'pontoon' }],
+    ],
+  };
+  const b = compile(p);
+  const field = b.build();
+  const initial = [...field.faces];
+  const stone = field.faces.find(f => f.tex === stoneFloor);
+  assert.ok(stone);
+  assert.equal(field.setCrossings(0), false);
+  assert.equal(field.setCrossings(2), true);
+  assert.equal(field.setCrossings(2), false);
+  assert.equal(field.faces.find(f => f.tex === stoneFloor), stone);
+  const direct = b.build(2);
+  assert.equal(field.faces.length, direct.faces.length);
+  assert.deepEqual(field.faces.slice(-24), direct.faces.slice(-24));
+  assert.equal(field.setCrossings(1), true);
+  assert.ok(field.faces.length < initial.length);
+  assert.equal(field.setCrossings(0), true);
+  assert.equal(field.faces.length, initial.length);
+  assert.deepEqual(field.faces.slice(-24), initial.slice(-24));
+  p.terrain.bridges[1][5] = { 1: 'timber', 3: 'broken' };
+  assert.equal(compile(p).build().setCrossings(1), false);
+});
+
+test('bridge schedules start at scene one and accept only real scenes and supported types', () => {
+  for (const value of [
+    {}, { 2: 'stone' }, { 1: 'bogus' }, { 1: ['stone'] }, { 1: 'stone', 0: 'timber' },
+    { 1: 'stone', 4: 'timber' }, { 1: 'beams', '02': 'absent' }, { 1: 'stone', '2.5': 'broken' },
+  ]) assert.throws(() => crossing(value), /bridges/);
 });

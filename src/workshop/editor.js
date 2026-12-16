@@ -594,7 +594,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         farms: 'East, south, buildings',
         roads: 'Width, then points',
         rivers: 'Width, then points',
-        bridges: 'Two endpoints, width and optional type ("timber", "stone", "pontoon" or "flooded")',
+        bridges: 'Two endpoints, width and optional type. Choose "timber", "stone", "pontoon", "flooded", "beams", "broken" or "absent". To change by scene use {"1":"broken","4":"timber"}.',
         walls: 'Two endpoints',
         hedges: 'Two endpoints, with a separate segment after each gap',
         ditches: 'Two endpoints, with a separate segment after each gap',
@@ -742,6 +742,9 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
       if (s.watch) for (let k in s.watch) field(s.watch, k, 'Action · ' + k);
       if (chapter === working.scenes.length - 1 && chapter > 1)
         button('Remove last scene', () => {
+          for (const bridge of working.terrain?.bridges ?? []) {
+            if (bridge[5] && typeof bridge[5] === 'object') delete bridge[5][working.scenes.length];
+          }
           working.scenes.pop();
           chapter--;
           markEdit();

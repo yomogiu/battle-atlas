@@ -22,7 +22,20 @@ function coastCheck(spec) {
   }
 }
 
-function terrainCheck(spec, presets) {
+const bridgeTypes = new Set(['timber', 'stone', 'flooded', 'pontoon', 'beams', 'broken', 'absent']);
+
+function crossingCheck(type, key, scenes) {
+  const validate = value => check(bridgeTypes.has(value), key + ' has an unknown bridge type.');
+  if (typeof type === 'string') return validate(type);
+  obj(type, key);
+  check(Object.hasOwn(type, '1'), key + ' must specify a bridge type for scene 1.');
+  for (const [scene, value] of Object.entries(type)) {
+    check(/^[1-9]\d*$/.test(scene) && Number(scene) <= scenes, key + ' needs an existing scene number.');
+    validate(value);
+  }
+}
+
+function terrainCheck(spec, presets, scenes) {
   obj(spec, 'terrain', 'seed preset surface sea islands coasts hills rivers roads woods farms bridges walls hedges ditches');
   if (spec.preset !== undefined) {
     check(
@@ -84,8 +97,7 @@ function terrainCheck(spec, presets) {
           }
           if (kind === 'bridges') {
             num(v[4], k, 1, 18);
-            if (v.length === 6)
-              check(['timber', 'stone', 'flooded', 'pontoon'].includes(v[5]), k + ' has an unknown bridge type.');
+            if (v.length === 6) crossingCheck(v[5], k, scenes);
           }
         }
       }

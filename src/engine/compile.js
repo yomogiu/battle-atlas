@@ -22,15 +22,15 @@ function createCompiler(extensions = new Map()) {
     const pack = parsed.version === 1 ? migrateV1(parsed) : parsed;
     const { overview, view, bounds } = validateMetadata(pack);
     const terrain = pack.terrain ?? {};
-    terrainCheck(terrain, presets);
+    terrainCheck(terrain, presets, pack.scenes?.length);
     const preset = presets.get(terrain.preset);
     const positions = compilePlaces(pack);
     const { places } = positions;
     const forces = compileOrderOfBattle(pack.orderOfBattle, positions.resolve);
     validateEvidence(pack.orderOfBattle, pack.sources);
     const { story, symbols } = compileScenes(pack, forces, positions);
-    function build() {
-      const scene = preset ? preset.build() : makeField(terrain);
+    function build(step = 0) {
+      const scene = preset ? preset.build() : makeField(terrain, step);
       // Ground-level labels always follow the generated surface.
       for (const v of [...places, ...story.flatMap((s) => s.cues.filter((c) => c.length > 2))]) {
         const i = typeof v[0] === 'number' ? 3 : 1;

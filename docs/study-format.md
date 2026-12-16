@@ -38,7 +38,11 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 
 Draw hedges and field drains as straight segments. Break them at lanes and farm entrances. A ditch has a dark bed with low turf banks and can be crossed on foot. Use a river for a watercourse that needs an explicit crossing. Each feature accepts up to 40 segments totalling 2,000 map units.
 
-Set an integer `seed` to fix field patterns and tree positions. Lay rivers along low ground, align bridges to roads and check paths through crossings. A bridge defaults to `"timber"`. Use `"stone"` for masonry, `"pontoon"` for a floating crossing or `"flooded"` for submerged boards such as those at [Menin](../campaigns/french-revolutionary-wars/battles/1794/menin-breakout.json). The flooded deck is drawn in blue-green at water level. The type affects appearance throughout the study. A registered map uses only a `preset` in its terrain object. See [campaign extensions](architecture.md#campaign-extensions).
+Set an integer `seed` to fix field patterns and tree positions. Lay rivers along low ground, align bridges to roads and check paths through crossings. A bridge defaults to `"timber"`. Use `"stone"` for masonry, `"pontoon"` for a floating crossing or `"flooded"` for submerged boards such as those at [Menin](../campaigns/french-revolutionary-wars/battles/1794/menin-breakout.json). The flooded deck is drawn in blue-green at water level. Use `"beams"` for a stripped deck, `"broken"` for a gap between the two ends or `"absent"` for a site without a bridge.
+
+To change the crossing during a study, give scene numbers and types in the sixth slot. For instance, `[0,-5,0,5,4,{"1":"timber","3":"broken","6":"pontoon"}]` shows a wooden bridge in scenes 1–2, a gap in scenes 3–5 and a floating bridge from scene 6. The first entry must cover scene 1. Set later changes at the beginning of the scenes in which they apply. Check the paths against the available crossings in every scene.
+
+A registered map uses only a `preset` in its terrain object. See [campaign extensions](architecture.md#campaign-extensions).
 
 ## Order of battle
 

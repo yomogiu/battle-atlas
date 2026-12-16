@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { headcount, isVessel } from '../../../src/engine/index.js';
+import { bridgeType } from '../../../src/engine/terrain/bridges.js';
 import { landDepth } from '../../../src/engine/terrain/coast.js';
 import { loadCatalog } from '../../../scripts/catalog.js';
 
@@ -1932,7 +1933,10 @@ test('land routes use mapped crossings and ships stay afloat throughout their tr
             const z = south + dz;
             if (wet(terrain, x, z) === isVessel(u.icon)) continue;
             if (!isVessel(u.icon)) {
-              if (bridges.some(([x1, z1, x2, z2, w]) => onStrip(x, z, [x1, z1], [x2, z2], w))) continue;
+              if (bridges.some(bridge => {
+                const [x1, z1, x2, z2, w] = bridge;
+                return !['absent', 'broken'].includes(bridgeType(bridge, i)) && onStrip(x, z, [x1, z1], [x2, z2], w);
+              })) continue;
               if (crossings.get(b.id)?.some((key) => distance([x, z], b.pack.places[key]) < 4))
                 continue;
             }
