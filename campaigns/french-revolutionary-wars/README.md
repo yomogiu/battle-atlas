@@ -563,6 +563,14 @@ The 12th Fédérés on the heights and 2nd Nord at Auvelais are absent from 794F
 
 [Lefebvre’s report in Soult](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n214/mode/2up) names a grenadier battalion, one battalion of the 13th Light, the 2nd of the 54th, the 19th company and two squadrons of the 1st Chasseurs. Treat the little groups as episodes in the fog. The report supplies neither coordinates nor a minute by minute sequence. [Compare the accounts from Campinaire and Heppignies](https://archive.org/details/lesoprationsmil00histgoog/page/n317/mode/2up). Each commander describes his own withdrawal in terms of what had already happened to the other.
 
+### The western fight and the end of the fourth passage, 16 June 1794
+
+[Kléber at Trazegnies](battles/1794/trazegnies.json) starts with the two columns meeting almost blind. Locate Poncet at Piéton village and Muller’s other brigade stopped before Forchies. Then look east for the 71st coming up with Duhesme and Bernadotte. [Kléber’s letter of 17 June](https://archive.org/details/lesoprationsmil00histgoog/page/n579/mode/2up) distinguishes his intention to go to Nivelles, the order to join Morlot and the recall that reached him before he crossed the river Piéton.
+
+[The flag of the 2nd Vienne](battles/1794/vienne.json) follows a single battalion inside Fuzier’s action. Read the [order to remove its officers](https://archive.org/details/lesoprationsmil00histgoog/page/n580/mode/2up) alongside [Duplaisset’s account from confinement](https://archive.org/details/lesoprationsmil00histgoog/page/n582/mode/2up). He says his volunteers had already gone forward and the grenadiers went to the 47th because they could no longer see the flag. Their separation and reunion in the wood are the central events. Their exact locations are conjectural.
+
+[The return over the Sambre](battles/1794/charleroi-retreat.json) follows [the reports of Championnet and Duhesme](https://archive.org/details/lesoprationsmil00histgoog/page/n321/mode/2up). The crossing at Châtelet disappears once Lefebvre is through. Championnet joins Hatry at La Tombe by way of Marchienne and the Eau d’Heure. Morlot stays at Montigny. Muller and Duhesme approach the Monceau pontoon separately. At Maubeuge [Favereau also reported a sortie](https://archive.org/details/lesoprationsmil00histgoog/page/n578/mode/2up) by about 600 of the garrison and camp towards Petit-Luxembourg. That detached action lay outside the field shown here.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

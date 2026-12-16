@@ -2525,6 +2525,29 @@ test('Lambusart separates the early eastern losses from the recovery at Pont-à-
   assert.ok(unit(west, 'ad').pos[3][1] > stream && unit(west, 'mo').pos.at(-1)[1] < stream);
 });
 
+test('Trazegnies ends with the turn before the Piéton and the 2nd Vienne rejoining the 47th', () => {
+  const t = studies.get('trazegnies');
+  assert.deepEqual(unit(t, 'ml').pos[1], t.pack.places['Piéton village']);
+  assert.ok(unit(t, 'be').pos[0][0] > 60 && unit(t, 'be').pos[4][0] < 0);
+  assert.ok(unit(t, 'kl').pos[5][1] < -30 && unit(t, 'kl').pos.at(-1)[0] < 30);
+  const v = studies.get('vienne');
+  assert.ok(distance(unit(v, 'gr').pos[1], unit(v, 'rg').pos[1]) < 6);
+  assert.deepEqual(unit(v, 'fl').pos[1], unit(v, 'fl').pos[2]);
+  assert.ok(distance(unit(v, 'fl').pos.at(-1), unit(v, 'rg').pos.at(-1)) < 8);
+});
+
+test('the Châtelet bridge goes after Lefebvre and the remaining divisions use two other passages', () => {
+  const b = studies.get('charleroi-retreat');
+  const bridges = b.pack.terrain.bridges;
+  assert.equal(bridgeType(bridges[9], 1), 'timber');
+  assert.equal(bridgeType(bridges[9], 2), 'absent');
+  assert.ok(unit(b, 'lf').pos[1][1] > 32 && unit(b, 'cv').pos[2][1] < 20);
+  assert.deepEqual(unit(b, 'ha').pos.at(-1), b.pack.places['La Tombe']);
+  assert.ok(unit(b, 'ch').pos.at(-1)[0] > -25 && unit(b, 'mo').pos.at(-1)[0] < -35);
+  assert.equal(bridgeType(bridges[13], 6), 'pontoon');
+  for (const id of ['du', 'mu']) assert.ok(unit(b, id).pos[5][0] < -36 && unit(b, id).pos[6][0] > -36);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
