@@ -1,4 +1,5 @@
-import { attachCrossings, drawBridge } from './bridges.js';
+import { drawBridge } from './bridges.js';
+import { attachChanges } from './changes.js';
 import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
 import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water } from '../rendering/materials.js';
 import { house, postMill } from './buildings.js';
@@ -6,6 +7,7 @@ import { coastMesh, landDepth } from './coast.js';
 import { Landscape } from './landscape.js';
 import { mountainSurface } from './surface.js';
 
+const earthProfile = [[-1.65, 0.11], [-0.88, 0.92], [-0.56, 0.15], [0.56, 0.15], [0.88, 0.92], [1.65, 0.11]];
 const drainProfile = [[-1, 0.09], [-0.6, 0.48], [-0.35, 0.09], [0.35, 0.09], [0.6, 0.48], [1, 0.09]];
 
 // Terrain motifs in atlas coordinates. Each field is generated once per visit.
@@ -100,11 +102,8 @@ function makeField(spec, step = 0) {
     strip([river[0] + 2.5, ...river.slice(1)], shadeGrass, 0.26);
     strip(river, water, 0.36);
   }
-  const changing = [];
-  for (const bridge of bridges) {
-    if (typeof bridge[5] === 'object') changing.push(bridge);
-    else drawBridge(W, bridge, bridge[5] ?? 'timber');
-  }
+  for (const bridge of bridges)
+    if (typeof bridge[5] !== 'object') drawBridge(W, bridge, bridge[5] ?? 'timber');
   for (const [x, z, u, v] of spec.walls || []) {
     const n = Math.ceil(Math.hypot(x - u, z - v) / 1.8);
     for (let i = 0; i < n; i++) {
@@ -173,12 +172,12 @@ function makeField(spec, step = 0) {
       if (dry(a, b, 1)) W.tree(a, b, 1.7 + r() * 0.55, H(a, b) - 0.45);
     }
   }
-  // A dark bed between two low turf banks. A field drain is passable on foot.
-  for (const [x, z, u, v] of spec.ditches || []) {
+  // Both field drains and dated earthworks follow the local slope.
+  function banks([x, z, u, v], profile, bed, bank) {
     const length = Math.hypot(u - x, v - z),
       n = Math.ceil(length / 1.5);
     function section(t) {
-      return drainProfile.map(([offset, lift]) => {
+      return profile.map(([offset, lift]) => {
         const a = mix(x, u, t) + offset * (z - v) / length,
           b = mix(z, v, t) + offset * (u - x) / length;
         return [a, b, H(a, b) + lift];
@@ -190,11 +189,15 @@ function makeField(spec, step = 0) {
         t = (i - 0.5) / n;
       if (dry(mix(x, u, t), mix(z, v, t), 1))
         for (let k = 0; k < prev.length - 1; k++)
-          W.face([prev[k], next[k], next[k + 1], prev[k + 1]], k === 2 ? '#485039' : shadeGrass);
+          W.face([prev[k], next[k], next[k + 1], prev[k + 1]], k === 2 ? bed : bank);
       prev = next;
     }
   }
-  attachCrossings(W, changing, step);
+  for (const row of spec.ditches || []) banks(row, drainProfile, '#485039', shadeGrass);
+  attachChanges(W, spec, step, points => {
+    for (let i = 1; i < points.length; i++)
+      banks([...points[i - 1], ...points[i]], earthProfile, '#5b3827', '#b48757');
+  });
   return W;
 }
 

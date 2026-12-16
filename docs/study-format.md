@@ -32,6 +32,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | walls | [east1,south1,east2,south2] |
 | hedges | [east1,south1,east2,south2] |
 | ditches | [east1,south1,east2,south2] |
+| earthworks | [first scene, point, point, …] |
 | farms | [east,south,building count] |
 | mills | [east,south] places a timber windmill with fixed sails on dry ground |
 | sea, islands | Set sea to true for a water chart. Each island is [east,south,east radius,south radius]. Use rivers on land maps for rivers and narrow channels. |
@@ -39,6 +40,8 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | lakes | Trace up to 24 bodies of water with the same polygon format as coasts. Coasts and lakes share the 320 point budget. Lakes cut into the land before islands are added. On inland fields the banks are grassy and relief tapers to water level within six units. Leave several units of dry ground between neighbouring ponds to show a causeway. |
 
 Draw hedges and field drains as straight segments. Break them at lanes and farm entrances. A ditch has a dark bed with low turf banks and can be crossed on foot. Use a river for a watercourse that needs an explicit crossing. Each feature accepts up to 40 segments totalling 2,000 map units.
+
+For an earthwork, give the first scene in which the line exists, followed by two or more points. A row such as `[3,[-25,10],[-18,5],[-11,9]]` appears in scene 3 and remains visible through the end. Add a separate row for each later extension. Use up to 40 rows of 2–39 points each, with at most 2,000 map units of line in total. The map draws the banks in brown and leaves gaps at watercourses.
 
 Set an integer `seed` to fix field patterns and tree positions. Lay rivers along low ground, align bridges to roads and check paths through crossings. A bridge defaults to `"timber"`. Use `"stone"` for masonry, `"pontoon"` for a floating crossing or `"flooded"` for submerged boards such as those at [Menin](../campaigns/french-revolutionary-wars/battles/1794/menin-breakout.json). The flooded deck is drawn in blue-green at water level. Use `"beams"` for a stripped deck, `"broken"` for a gap between the two ends or `"absent"` for a site without a bridge.
 

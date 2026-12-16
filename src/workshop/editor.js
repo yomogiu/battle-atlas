@@ -531,6 +531,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             ['walls', 'Stone wall'],
             ['hedges', 'Hedgerow'],
             ['ditches', 'Drainage ditch'],
+            ['earthworks', 'Earthwork'],
             ['places', 'Named place'],
           ],
           '',
@@ -556,6 +557,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
                   walls: [-20, 0, 0, 0],
                   hedges: [-20, 6, 0, 6],
                   ditches: [-20, 9, 0, 9],
+                  earthworks: [1, [-20, 14], [-10, 10], [0, 14]],
                 }[kind]
               );
             markEdit();
@@ -604,6 +606,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         walls: 'Two endpoints',
         hedges: 'Two endpoints, with a separate segment after each gap',
         ditches: 'Two endpoints, with a separate segment after each gap',
+        earthworks: 'First visible scene number, then at least two points',
         places: 'East, south, optional label height',
       };
       button('Apply and return', () => {
@@ -751,6 +754,9 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
           for (const bridge of working.terrain?.bridges ?? []) {
             if (bridge[5] && typeof bridge[5] === 'object') delete bridge[5][working.scenes.length];
           }
+          const spec = working.terrain;
+          if (spec?.earthworks)
+            spec.earthworks = spec.earthworks.filter(([first]) => first !== working.scenes.length);
           working.scenes.pop();
           chapter--;
           markEdit();

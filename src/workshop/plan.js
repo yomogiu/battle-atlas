@@ -1,5 +1,5 @@
 import { camera, renderMap, shadowMap } from '../engine/index.js';
-import { bridgeType } from '../engine/terrain/bridges.js';
+import { terrainPhase } from '../engine/terrain/changes.js';
 import { PI, TAU, clamp, min } from '../engine/math.js';
 import { $ } from '../ui/dom.js';
 
@@ -12,7 +12,7 @@ export function createPlan() {
       h = map.height;
     const first = page === 'roster',
       i = first ? 0 : chapter;
-    const key = JSON.stringify([working.terrain, b.view, working.terrain?.bridges?.map(v => bridgeType(v, i))]);
+    const key = JSON.stringify([working.terrain, b.view, terrainPhase(working.terrain, i)]);
     if (planKey !== key) {
       const world = b.build(i);
       shadowMap(world);

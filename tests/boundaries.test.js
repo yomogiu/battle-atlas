@@ -46,3 +46,51 @@ test('field boundaries require bounded segments with distinct endpoints', () => 
     assert.throws(() => study({ [key]: Array(8).fill([-150, 0, 150, 0]) }), /total length/);
   }
 });
+
+test('earthworks appear by scene and rewind with bridge changes, including out-of-order rows', () => {
+  const base = {
+    seed: 41, hills: [[16, 16, 15, 15, 8]], woods: [[-40, -40, 8, 8, 4]],
+    rivers: [[5, [-60, 0], [60, 0]]],
+    bridges: [[-12, -5, -12, 5, 5, { 1: 'broken', 2: 'stone' }]],
+  };
+  const b = study({ ...base, earthworks: [
+    [3, [11, 19], [17, 21], [35, 18]],
+    [2, [-28, -24], [6, -24]],
+  ] });
+  const field = b.build();
+  const initial = [...field.faces];
+  assert.deepEqual(initial, study(base).build().faces);
+  const second = b.build(1), last = b.build(2);
+  assert.ok(second.faces.length > initial.length);
+  assert.ok(last.faces.length > second.faces.length);
+  for (const [index, expected] of [[2, last.faces], [1, second.faces], [0, initial]]) {
+    assert.equal(field.setTerrainScene(index), true);
+    assert.deepEqual(field.faces, expected);
+    assert.deepEqual(field.trees, last.trees);
+    assert.equal(field.setTerrainScene(index), false);
+  }
+});
+
+test('earthworks alone update the scene and leave a gap in water', () => {
+  const field = study({
+    rivers: [[6, [-20, 0], [20, 0]]],
+    earthworks: [[2, [1, -20], [1, 20]]],
+  }).build();
+  const start = field.faces.length;
+  assert.equal(field.setTerrainScene(1), true);
+  const work = field.faces.slice(start);
+  assert.ok(work.length > 0);
+  assert.ok(work.flatMap(f => f.p).every(([, z]) => Math.abs(z) >= 3));
+  assert.equal(field.setTerrainScene(2), false);
+  assert.equal(field.setTerrainScene(0), true);
+  assert.equal(field.faces.length, start);
+});
+
+test('earthworks require a real start scene, bounded length and valid successive points', () => {
+  for (const v of [0, -1, 1.5, '2', 4]) {
+    assert.throws(() => study({ earthworks: [[v, [0, 0], [5, 8]]] }), /earthworks/);
+  }
+  for (const line of [[1, [1, 2]], [1, [0, 0], [0, 0]], [1, [1, 2], [8, 200]]])
+    assert.throws(() => study({ earthworks: [line] }), /earthworks/);
+  assert.throws(() => study({ earthworks: Array(7).fill([1, [-150, 0], [150, 0]]) }), /total length/);
+});

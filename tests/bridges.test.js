@@ -67,20 +67,20 @@ test('scene changes update only variable spans and support jumps, holding and re
   const initial = [...field.faces];
   const stone = field.faces.find(f => f.tex === stoneFloor);
   assert.ok(stone);
-  assert.equal(field.setCrossings(0), false);
-  assert.equal(field.setCrossings(2), true);
-  assert.equal(field.setCrossings(2), false);
+  assert.equal(field.setTerrainScene(0), false);
+  assert.equal(field.setTerrainScene(2), true);
+  assert.equal(field.setTerrainScene(2), false);
   assert.equal(field.faces.find(f => f.tex === stoneFloor), stone);
   const direct = b.build(2);
   assert.equal(field.faces.length, direct.faces.length);
   assert.deepEqual(field.faces.slice(-24), direct.faces.slice(-24));
-  assert.equal(field.setCrossings(1), true);
+  assert.equal(field.setTerrainScene(1), true);
   assert.ok(field.faces.length < initial.length);
-  assert.equal(field.setCrossings(0), true);
+  assert.equal(field.setTerrainScene(0), true);
   assert.equal(field.faces.length, initial.length);
   assert.deepEqual(field.faces.slice(-24), initial.slice(-24));
   p.terrain.bridges[1][5] = { 1: 'timber', 3: 'broken' };
-  assert.equal(compile(p).build().setCrossings(1), false);
+  assert.equal(compile(p).build().setTerrainScene(1), false);
 });
 
 test('bridge schedules start at scene one and accept only real scenes and supported types', () => {

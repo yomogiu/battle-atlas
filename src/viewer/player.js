@@ -272,7 +272,7 @@ export function mountPlayer(
     labelsDue = true;
   function setStep(n, sound = true, at = 0) {
     step = clamp(n, 0, battle.stages.length - 1);
-    if (world.setCrossings?.(step)) {
+    if (world.setTerrainScene?.(step)) {
       staticLength = world.faces.length;
       shadowMap(world);
     }

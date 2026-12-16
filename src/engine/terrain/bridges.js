@@ -71,20 +71,3 @@ export function drawBridge(W, [x, z, u, v, w], type) {
     }
   }
 }
-
-// Only changing spans go at the end of the static mesh. The player can
-// reuse the landscape, trees and textures across deck changes.
-export function attachCrossings(W, changing, step) {
-  if (!changing.length) return;
-  const base = W.faces.length;
-  let previous = [];
-  W.setCrossings = index => {
-    const next = changing.map(bridge => bridgeType(bridge, index));
-    if (next.every((type, i) => type === previous[i])) return false;
-    W.faces.length = base;
-    changing.forEach((bridge, i) => drawBridge(W, bridge, next[i]));
-    previous = next;
-    return true;
-  };
-  W.setCrossings(step);
-}

@@ -36,7 +36,7 @@ function crossingCheck(type, key, scenes) {
 }
 
 function terrainCheck(spec, presets, scenes) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes hills rivers roads woods farms mills bridges walls hedges ditches');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes hills rivers roads woods farms mills bridges walls hedges ditches earthworks');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -55,22 +55,25 @@ function terrainCheck(spec, presets, scenes) {
     for (let r of island.slice(2)) num(r, 'island radius', 2, 150);
   }
   if (spec.seed !== undefined) count(spec.seed, 'seed', 0, 2147483647);
-  for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'mills', 'bridges', 'walls', 'hedges', 'ditches']) {
+  for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'mills', 'bridges', 'walls', 'hedges', 'ditches', 'earthworks']) {
     let total = 0;
     for (let [i, v] of list(spec[kind] ?? [], kind, 0, 40).entries()) {
       const k = kind + '[' + i + ']';
-      if (['rivers', 'roads'].includes(kind)) {
+      if (['rivers', 'roads', 'earthworks'].includes(kind)) {
+        const dated = kind === 'earthworks';
         list(v, k, 3, 40);
-        num(v[0], k + ' width', 0.5, 30);
+        if (dated) count(v[0], k + ' first scene', 1, scenes);
+        else num(v[0], k + ' width', 0.5, 30);
         for (let n = 1; n < v.length; n++) {
           point(v[n], k);
           if (n > 1) {
             const len = Math.hypot(v[n][0] - v[n - 1][0], v[n][1] - v[n - 1][1]);
             check(len > 0.01, k + ' has a repeated point.');
-            total += len * Math.ceil(v[0] / 2.5);
+            total += dated ? len : len * Math.ceil(v[0] / 2.5);
           }
         }
-        check(total < 15000, 'Reduce the total length or width of ' + kind + '.');
+        if (dated) check(total <= 2000, 'Reduce the total length of earthworks.');
+        else check(total < 15000, 'Reduce the total length or width of ' + kind + '.');
       } else if (kind === 'mills') {
         point(v, k);
       } else if (kind === 'farms') {
