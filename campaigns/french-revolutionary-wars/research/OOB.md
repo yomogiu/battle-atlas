@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 356 studies contain 17,052 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 359 studies contain 17,190 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 114 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 203 | 21 | 168 | 14 |
+| [1794](oob/1794.md) | 206 | 21 | 171 | 14 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 356 | 51 | 266 | 39 |
+| **Total** | 359 | 51 | 269 | 39 |
 
 ## 1792
 
@@ -332,6 +332,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 114 
 - [Coburg marches from the Scheldt](oob/1794.md#coburg-march) · 18–24 June 1794
 - [First action at Chapelle-Herlaimont](oob/1794.md#chapelle-herlaimont) · 20 June 1794
 - [L’Entreprenant · Maubeuge to Jumet](oob/1794.md#entreprenant) · 20–26 June 1794
+- [From Ostend to the Dyle](oob/1794.md#ostend) · 20 June – 9 July 1794
 - [Championnet at Quatre-Bras](oob/1794.md#quatre-bras-1794) · 21 June 1794
 - [Second action at Chapelle-Herlaimont](oob/1794.md#chapelle-second) · 22 June 1794
 - [The surrender of Charleroi](oob/1794.md#charleroi-surrender) · 24–25 June 1794
@@ -349,6 +350,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 114 
 - [Fleurus · The loss of Trazegnies](oob/1794.md#trazegnies-fleurus) · 26 June 1794
 - [Fleurus · Wespes and the heights of Leernes](oob/1794.md#wespes) · 26 June 1794
 - [The camp on Argintzu](oob/1794.md#argintzu) · 10 July 1794
+- [Montagne de Fer and the road past Leuven](oob/1794.md#leuven) · 13–17 July 1794
+- [The passage of Mechelen](oob/1794.md#mechelen) · 13–17 July 1794
 - [The descent into the Baztan valley](oob/1794.md#baztan) · 24 July – 3 August 1794
 - [Delaborde’s advance on Bera](oob/1794.md#bera) · 24–28 July 1794
 - [San Marcial and Hondarribia](oob/1794.md#san-marcial) · 30 July – 1 August 1794

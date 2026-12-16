@@ -2726,6 +2726,35 @@ test('Fleurus separates the five columns, the two rivers and the stages of the r
   assert.ok(distance(unit(b, 'lf').pos[12], b.pack.places.Lambusart) < 3);
 });
 
+test('Moira sends the baggage to Sluis while the column passes Ghent and Aalst', () => {
+  const b = studies.get('ostend');
+  assert.deepEqual(['oa', 'we', 'mi'].map(k => unit(b, k).pos.findIndex(Boolean)), [0, 2, 3]);
+  assert.equal(unit(b, 'ba').icon, 'wagon');
+  assert.ok(distance(unit(b, 'ba').pos[5], b.pack.places.Sluis) < 3);
+  assert.ok(distance(unit(b, 'mi').pos[5], b.pack.places['Ghent approaches']) < 4);
+  assert.deepEqual(unit(b, 'mi').pos[7], b.pack.places.Aalst);
+  assert.deepEqual(unit(b, 'mi').pos[8], b.pack.places.Waarloos);
+});
+
+test('Dalwig is across the Nete before the Walem bridge is broken', () => {
+  const b = studies.get('mechelen');
+  const span = b.pack.terrain.bridges[4];
+  const south = b.pack.places['Walem bridge'][1];
+  assert.equal(bridgeType(span, 4), 'timber');
+  assert.ok(unit(b, 'da').pos[3][1] > south && unit(b, 'da').pos[4][1] < south);
+  assert.equal(bridgeType(span, 5), 'broken');
+  assert.ok(unit(b, 'er').pos[5][1] < south && unit(b, 'le').pos[5][1] > south);
+});
+
+test('Kléber passes the ridge west of Leuven before Coburg leaves Tienen', () => {
+  const b = studies.get('leuven');
+  assert.deepEqual(unit(b, 'kl').pos[2], b.pack.places['Montagne de Fer']);
+  assert.ok(unit(b, 'kl').pos[3][0] > b.pack.places.Leuven[0]);
+  assert.deepEqual(unit(b, 'co').pos[5], unit(b, 'co').pos[0]);
+  assert.ok(distance(unit(b, 'co').pos[6], b.pack.places.Landen) < 6);
+  assert.ok(distance(unit(b, 'kr').pos[6], b.pack.places.Diest) < 6);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

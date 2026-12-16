@@ -16,8 +16,8 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [ ] The second battle of Kaiserslautern
 - [ ] Schänzel, Trippstadt and the Palatinate
 - [ ] First Dego
-- [ ] Ostend, Moira and the withdrawal through Ghent
-- [ ] Montagne de Fer and the road past Leuven
+- [x] [Ostend, Moira and the withdrawal through Ghent](battles/1794/ostend.json)
+- [x] [Montagne de Fer and the road past Leuven](battles/1794/leuven.json)
 - [ ] Siege of Sluis
 - [ ] Boxtel
 - [ ] Sprimont and the Ourthe
