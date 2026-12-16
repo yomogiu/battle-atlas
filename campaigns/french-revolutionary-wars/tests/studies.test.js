@@ -1321,6 +1321,38 @@ test('Pandini reaches Saint-Dalmas before the line breaks and a day before the c
   assert.deepEqual(unit(a, 'bo').pos[4], a.pack.places.Tende);
 });
 
+test('the printed 8 April return and the Marquis distinguish Montferrat from Mondovì', () => {
+  const garrison = studies.get('authion-1794').pack.orderOfBattle.verification.units.su.roster;
+  assert.equal(garrison[2].name, '1st Montferrat');
+  assert.equal(garrison[2].rating, 'disputed');
+  const b = studies.get('lantosque-1794');
+  assert.equal(unit(b, 'mo').name, '2nd Battalion of Mondovì');
+  assert.deepEqual(unit(b, 'mo').pos[2], b.pack.places['Above Saint-Georges']);
+  assert.deepEqual(unit(b, 'mo').pos.at(-1), b.pack.places.Ciastelard);
+});
+
+test('Garnier leaves the 70th at La Cerisière and the pass changes hands twice before 9 May', () => {
+  const b = studies.get('alberas');
+  assert.deepEqual(b.pack.terrain, studies.get('lantosque-1794').pack.terrain);
+  assert.equal(['mo', 'ch', 'ct', 're'].reduce((n,k) => n + unit(b, k).people, 0), 2044);
+  assert.deepEqual(unit(b, 're').pos.at(-1), b.pack.places['La Cerisière']);
+  const a = studies.get('fenestre');
+  assert.equal(unit(a, 'po').people, 100);
+  assert.deepEqual(unit(a, 'fr').pos[4], a.pack.places['Col de Fenestre']);
+  assert.equal(unit(a, 'ne').people, 50);
+  assert.deepEqual(unit(a, 'ne').pos[5], a.pack.places['Col de Fenestre']);
+});
+
+test('the five returns for Fenestre include the guard and the scouts are not counted again', () => {
+  const b = studies.get('col-de-fenestre');
+  assert.equal(b.sides[0].people, 1537);
+  assert.equal(unit(b, 'ch').people, 29 + 522);
+  assert.equal(unit(b, 'bz').people, 19 + 418);
+  assert.deepEqual(unit(b, 'bz').pos.at(-1), b.pack.places['Madone de Fenestre']);
+  assert.equal(b.pack.orderOfBattle.sides[0].units.find(u => u.id === 'sc').separate, true);
+  assert.deepEqual(unit(b, 'mo').pos.at(-1), b.pack.places['Col de Fenestre']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

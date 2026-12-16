@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 199 studies contain 10,330 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 203 studies contain 10,493 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 92 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 48 | 6 | 29 | 13 |
+| [1794](oob/1794.md) | 52 | 6 | 33 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 199 | 36 | 125 | 38 |
+| **Total** | 203 | 36 | 129 | 38 |
 
 ## 1792
 
@@ -166,6 +166,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 a
 - [Battle of the Sans-Culottes camp](oob/1794.md#sans-culottes) · 5 February and 23 June 1794
 - [Masséna crosses into the Nervia valley](oob/1794.md#nervia) · 5–9 April 1794
 - [Bizanet returns to Authion](oob/1794.md#authion-1794) · 6–27 April 1794
+- [The return to La Cerisière](oob/1794.md#lantosque-1794) · 6 April 1794
 - [The capture of Oneglia](oob/1794.md#oneglia) · 6–11 April 1794
 - [Dagobert’s last expedition](oob/1794.md#montella) · 8–13 April 1794
 - [The post on the Tenarda ridge](oob/1794.md#tenarda) · 9–10 April 1794
@@ -174,9 +175,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 a
 - [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
 - [Ormea and Garessio](oob/1794.md#ormea) · 16–19 April 1794
 - [The withdrawal from Cime de Marta](oob/1794.md#marta) · 24–26 April 1794
+- [Garnier on the Albéras ridge](oob/1794.md#alberas) · 27 April 1794
 - [Brulé at Cima del Bosco](oob/1794.md#cima-del-bosco) · 27–28 April 1794
 - [The last hours at Colla Bassa](oob/1794.md#colla-bassa) · 27–28 April 1794
 - [The fall of the Fels redoubt](oob/1794.md#fels) · 27 April 1794
+- [The withdrawal over Fenestre](oob/1794.md#fenestre) · 27 April – 3 May 1794
 - [La Brigue and the road to Tende](oob/1794.md#la-brigue) · 27–29 April 1794
 - [Augereau in the Aspres](oob/1794.md#oms) · 27–30 April 1794
 - [Saccarello and the Tanarello pass](oob/1794.md#saccarello) · 27 April 1794
@@ -187,6 +190,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 91 a
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794
 - [The blockade of Bellegarde](oob/1794.md#bellegarde-1794) · 6 May – 18 September 1794
 - [First Battle of Sant Llorenç de la Muga](oob/1794.md#muga-may) · 6–19 May 1794
+- [The second ascent of Fenestre](oob/1794.md#col-de-fenestre) · 9 May 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794
 - [Combat of the Llobregat](oob/1794.md#llobregat) · 7 June 1794
