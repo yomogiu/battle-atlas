@@ -360,6 +360,23 @@ test('the same outpost holds in 1794 and surrenders in 1795 at Bellver', () => {
   assert(unit(last, 'cr').pos[5]);
 });
 
+test('the Calvaire is recovered twice and the Liberté redoubt holds in February', () => {
+  const b = studies.get('sans-culottes');
+  assert.deepEqual(unit(b, 'hill').pos[1], b.pack.places.Calvaire);
+  assert.deepEqual(unit(b, 'top').pos[3], b.pack.places.Calvaire);
+  assert.deepEqual(unit(b, 'jun').pos[4], b.pack.places.Calvaire);
+  assert.deepEqual(unit(b, 'aux').pos[5], b.pack.places.Calvaire);
+  assert(unit(b, 'lib').pos.every((p) => distance(p, b.pack.places['Liberté redoubt']) === 0));
+});
+
+test('the two French columns of June 1794 reach different passes above Baigorri', () => {
+  const b = studies.get('izpegi');
+  assert.deepEqual(unit(b, 'led').pos.at(-1), b.pack.places.Izpegi);
+  assert.deepEqual(unit(b, 'lav').pos.at(-1), b.pack.places.Berdaritz);
+  assert(distance(b.pack.places['Casa Fuerte'], b.pack.places.Berdaritz) < 10);
+  assert(distance(b.pack.places['Casa Fuerte'], b.pack.places.Izpegi) > 40);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

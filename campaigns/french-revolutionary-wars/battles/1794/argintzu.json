@@ -1,0 +1,642 @@
+{
+  "version": 2,
+  "id": "argintzu",
+  "name": "The camp on Argintzu",
+  "campaign": "French Revolutionary Wars",
+  "start": "1794-07-10",
+  "theater": "Western Pyrenees and the Basque coast",
+  "date": "10 July 1794",
+  "place": "Heights south of the Baztan valley, Navarre",
+  "overview": [
+    "After the loss of Berdaritz, survivors of the Zamora regiment and the royalist legion camped high above the approaches to Eugi. They lay between the new French posts and the southern routes out of the Baztan valley.",
+    "Moncey had replaced Mauco at Saint-Jean. His detachment came from Les Aldudes and Berdaritz before dawn on 22 Messidor. The surviving royalists eventually reached Irurita."
+  ],
+  "review": "The reported 4,000 include both columns. Beaulac identifies 49 prisoners specifically as French royalists. Losses from the remaining contingents are less clear.",
+  "accuracy": "The summit, Irurita and the two French starting points establish the scale. The wood, rock face and rear of the camp follow the sequence in Beaulac. The side chosen for La Tour’s longer circuit is conjectural. His route and the pursuit in the woods are diagrammatic.",
+  "sources": [
+    [
+      "Beaulac · Mémoires sur la dernière guerre entre la France et l’Espagne dans les Pyrénées occidentales (1801)",
+      "https://archive.org/details/mmoiressurladern00beau",
+      "Ch. V, pp. 93–95. Moncey’s appointment, two columns and connecting posts, time of departure, pursuit, Irurita and the fate of the prisoners."
+    ],
+    [
+      "Wikipedia · War of the Pyrenees",
+      "https://en.wikipedia.org/wiki/War_of_the_Pyrenees",
+      "Western Pyrenees, 10 July. Argintzu coordinates, Digonet’s command, Zamora and Saint-Simon’s legion."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.96,
+    168,
+    110
+  ],
+  "phoneSpan": 155,
+  "fitScenes": true,
+  "terrain": {
+    "seed": 17940710,
+    "hills": [
+      [
+        26,
+        -24,
+        12,
+        16,
+        12
+      ],
+      [
+        14,
+        -9,
+        12,
+        19,
+        9
+      ],
+      [
+        9,
+        6,
+        12,
+        13,
+        9
+      ],
+      [
+        -9,
+        22,
+        12,
+        11,
+        10
+      ],
+      [
+        -15,
+        31,
+        15,
+        12,
+        16
+      ],
+      [
+        -30,
+        25,
+        12,
+        13,
+        9
+      ],
+      [
+        -44,
+        12,
+        9,
+        15,
+        9
+      ],
+      [
+        35,
+        36,
+        18,
+        13,
+        12
+      ],
+      [
+        -3,
+        -28,
+        15,
+        14,
+        9
+      ]
+    ],
+    "woods": [
+      [
+        0,
+        12,
+        10,
+        7,
+        23
+      ],
+      [
+        -23,
+        2,
+        6,
+        10,
+        20
+      ],
+      [
+        -42,
+        -15,
+        9,
+        10,
+        16
+      ],
+      [
+        22,
+        21,
+        11,
+        10,
+        23
+      ]
+    ],
+    "farms": [
+      [
+        -53,
+        -40,
+        2
+      ],
+      [
+        34,
+        -12,
+        1
+      ],
+      [
+        24,
+        13,
+        1
+      ]
+    ],
+    "roads": [
+      [
+        2.6,
+        [
+          24,
+          -24
+        ],
+        [
+          30,
+          -6
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          -9,
+          22
+        ],
+        [
+          -13,
+          28
+        ],
+        [
+          -18,
+          56
+        ]
+      ],
+      [
+        2.6,
+        [
+          24,
+          -24
+        ],
+        [
+          11,
+          -6
+        ],
+        [
+          1,
+          15
+        ]
+      ],
+      [
+        2.6,
+        [
+          -13,
+          28
+        ],
+        [
+          -26,
+          18
+        ],
+        [
+          -33,
+          -4
+        ],
+        [
+          -46,
+          -36
+        ]
+      ]
+    ]
+  },
+  "places": {
+    "Berdaritz": [
+      24,
+      -24
+    ],
+    "Les Aldudes": [
+      30,
+      -6
+    ],
+    "Irurita": [
+      -46,
+      -36
+    ],
+    "Argintzu": [
+      -13,
+      28
+    ],
+    "Camp rock": [
+      -9,
+      22
+    ],
+    "Lower wood": [
+      1,
+      15
+    ],
+    "Western shoulder": [
+      -26,
+      18
+    ],
+    "Eugi road": [
+      -18,
+      56
+    ],
+    "Esnazu": [
+      20,
+      8
+    ],
+    "Baztan woods": [
+      -33,
+      -4
+    ]
+  },
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "French Republic",
+        "label": "Moncey’s division",
+        "flag": "france",
+        "commanders": [
+          "Bon-Adrien Jeannot de Moncey"
+        ],
+        "commandNote": "About 4,000 men left the two starting points. The distribution between the columns is unknown.",
+        "units": [
+          {
+            "id": "dig",
+            "name": "Main column",
+            "short": "Digonet",
+            "kind": "Infantry",
+            "commanders": [
+              "Antoine Digonet"
+            ],
+            "note": "Reaches the wood at the foot of the camp rock as day breaks.",
+            "at": "Les Aldudes",
+            "icon": "guard",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "tour",
+            "name": "Second column",
+            "short": "La Tour",
+            "kind": "Infantry",
+            "commanders": [
+              "La Tour d’Auvergne"
+            ],
+            "note": "Has the longer circuit. Appears after the fighting has begun and follows the retreat through the woods.",
+            "at": "Berdaritz",
+            "icon": "guard",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "post",
+            "name": "Connecting detachments",
+            "short": "Posts",
+            "kind": "Infantry",
+            "note": "Men distributed between Berdaritz and the camp. Their symbol shows the middle of the occupied stretch.",
+            "at": [
+              18,
+              -18
+            ],
+            "location": "Southwest of Berdaritz",
+            "icon": "guard",
+            "columns": 3,
+            "rows": 1
+          }
+        ]
+      },
+      {
+        "name": "Spain and French royalists",
+        "label": "Argintzu camp",
+        "flag": "red",
+        "commandNote": "The Marquis de Saint-Simon commanded the émigré legion. His authority over Zamora is uncertain.",
+        "units": [
+          {
+            "id": "leg",
+            "name": "Légion royale",
+            "short": "Saint-Simon",
+            "kind": "French royalists",
+            "commanders": [
+              "Marquis de Saint-Simon"
+            ],
+            "note": "The émigrés defend the rock. The marquis is seriously wounded. The symbol follows those who reach the valley.",
+            "at": "Camp rock",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "zam",
+            "name": "Zamora regiment",
+            "short": "Zamora",
+            "kind": "Spanish infantry",
+            "note": "Remnants of the regiment engaged in June at Berdaritz. Their separate destination after the camp breaks up is uncertain.",
+            "at": [
+              -16,
+              26
+            ],
+            "location": "Near Argintzu",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2
+          },
+          {
+            "id": "cap",
+            "name": "Captured legionaries",
+            "short": "Prisoners",
+            "kind": "Captives",
+            "people": 49,
+            "note": "Forty-nine of the French émigrés are recorded as captured alive and subsequently executed.",
+            "icon": "swiss",
+            "columns": 2,
+            "rows": 1
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "02:00",
+      "title": "A march from two posts",
+      "why": "Digonet and La Tour draw men from the two positions occupied in June. Other detachments remain along the line from Berdaritz.",
+      "cues": [
+        [
+          0.0,
+          "One starting point lies above the valley",
+          "Berdaritz"
+        ],
+        [
+          0.5,
+          "The other is in the valley itself",
+          "Les Aldudes"
+        ]
+      ],
+      "watch": {
+        "dig": "Moves through the hills",
+        "tour": "Takes the longer route",
+        "post": "Links the starting ground and advance"
+      },
+      "paths": {
+        "dig": [
+          [
+            0,
+            30,
+            -6
+          ],
+          [
+            0.41,
+            20,
+            8
+          ],
+          [
+            0.97,
+            6,
+            13
+          ]
+        ],
+        "tour": [
+          [
+            0,
+            24,
+            -24
+          ],
+          [
+            0.43,
+            4,
+            -10
+          ],
+          [
+            0.96,
+            -14,
+            3
+          ]
+        ]
+      },
+      "move": {
+        "post": [
+          11,
+          -4
+        ]
+      },
+      "locations": {
+        "dig": "Near Lower wood",
+        "tour": "Northwest of Lower wood",
+        "post": "Northwest of Esnazu"
+      },
+      "mist": 0.27
+    },
+    {
+      "time": "First light",
+      "title": "The columns are still apart",
+      "why": "Digonet reaches the wood at the foot of the rock. La Tour has yet to appear behind the camp.",
+      "caption": "The camp stands above the wood",
+      "focus": "Lower wood",
+      "watch": {
+        "dig": "Reaches the wood",
+        "leg": "Remains on the rock",
+        "tour": "Continues round the shoulder"
+      },
+      "move": {
+        "dig": [
+          0,
+          17
+        ],
+        "tour": [
+          -30,
+          21
+        ]
+      },
+      "locations": {
+        "dig": "Near Lower wood",
+        "tour": "Near Western shoulder"
+      },
+      "mist": 0.13
+    },
+    {
+      "time": "Morning",
+      "title": "Digonet goes ahead",
+      "why": "The émigrés dispute the rock with Digonet’s men. During the fighting they see the second column behind them. The alarm runs through the camp.",
+      "caption": "La Tour appears beyond the camp",
+      "focus": "Argintzu",
+      "watch": {
+        "dig": "Climbs from the wood",
+        "tour": "Comes into view",
+        "leg": "Fights at the rock",
+        "zam": "Begins to move"
+      },
+      "move": {
+        "dig": [
+          -5,
+          20
+        ],
+        "zam": [
+          -22,
+          22
+        ]
+      },
+      "paths": {
+        "tour": [
+          [
+            0,
+            -30,
+            21
+          ],
+          [
+            0.49,
+            -26,
+            31
+          ],
+          [
+            0.96,
+            -18,
+            37
+          ]
+        ]
+      },
+      "locations": {
+        "dig": "Near Camp rock",
+        "tour": "Southwest of Argintzu",
+        "zam": "Near Western shoulder"
+      },
+      "smoke": [
+        [
+          -8,
+          22
+        ]
+      ]
+    },
+    {
+      "time": "Retreat",
+      "title": "The camp breaks up",
+      "why": "Saint-Simon is wounded. The defenders scatter into the woods and La Tour follows. The French take the camp and its stores.",
+      "caption": "Part of the legion escapes towards the Baztan",
+      "focus": "Western shoulder",
+      "watch": {
+        "leg": "Escapes through the wood",
+        "zam": "Disperses",
+        "tour": "Follows the fugitives",
+        "dig": "Enters the camp"
+      },
+      "paths": {
+        "leg": [
+          [
+            0,
+            -9,
+            22
+          ],
+          [
+            0.37,
+            -16,
+            19
+          ],
+          [
+            0.97,
+            -29,
+            1
+          ]
+        ],
+        "tour": [
+          [
+            0,
+            -18,
+            37
+          ],
+          [
+            0.57,
+            -25,
+            20
+          ],
+          [
+            0.98,
+            -25,
+            10
+          ]
+        ]
+      },
+      "move": {
+        "zam": [
+          -43,
+          10
+        ],
+        "dig": "Argintzu"
+      },
+      "locations": {
+        "leg": "Southeast of Baztan woods",
+        "zam": "Southwest of Baztan woods",
+        "tour": "North of Western shoulder"
+      }
+    },
+    {
+      "time": "Afterwards",
+      "title": "The survivors reach Irurita",
+      "why": "Part of the royalist legion reassembles at Irurita. The Republicans later execute the 49 captured French émigrés. Their symbol marks the capture sector only.",
+      "cues": [
+        [
+          0.0,
+          "The surviving party reaches the valley",
+          "Irurita"
+        ],
+        [
+          0.5,
+          "The prisoners are separated from the escaping column",
+          "Camp rock"
+        ]
+      ],
+      "watch": {
+        "leg": "Reaches Irurita",
+        "cap": "Remains in French hands",
+        "tour": "Ends the pursuit"
+      },
+      "exit": [
+        "zam"
+      ],
+      "enter": {
+        "cap": "Camp rock"
+      },
+      "paths": {
+        "leg": [
+          [
+            0,
+            -29,
+            1
+          ],
+          [
+            0.33,
+            -33,
+            -7
+          ],
+          [
+            0.98,
+            -46,
+            -36
+          ]
+        ]
+      },
+      "move": {
+        "tour": [
+          -31,
+          -8
+        ]
+      },
+      "locations": {
+        "leg": "Irurita",
+        "tour": "Near Baztan woods"
+      }
+    }
+  ],
+  "related": [
+    "izpegi"
+  ]
+}
