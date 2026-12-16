@@ -617,6 +617,22 @@ test('Cucuglia changes hands twice before the three columns come up from the Est
   assert.deepEqual(unit(b, 'g').pos.at(-1), b.pack.places.Gilette);
 });
 
+test('Guillot holds the pass as both heights change hands, then leads chasseurs into Le Figaret', () => {
+  const a = studies.get('utelle');
+  const b = studies.get('castel-gineste');
+  const c = studies.get('brec-utelle');
+  assert.deepEqual(unit(a, 'a').pos[1], a.pack.places.Parabouquet);
+  assert.deepEqual(unit(a, 'r').pos[2], a.pack.places['Cime du Diamant']);
+  for (const point of unit(a, 'g').pos) assert.deepEqual(point, a.pack.places['Pas del Gien']);
+  assert.deepEqual(unit(a, 'p').pos.at(-1), a.pack.places.Parabouquet);
+  assert.deepEqual(unit(a, 'c').pos.at(-1), a.pack.places['Cime du Diamant']);
+  assert.deepEqual(b.pack.terrain.hills, c.pack.terrain.hills);
+  assert.deepEqual(unit(b, 'f').pos.at(-1), c.pack.places['Castel Ginesté']);
+  assert.deepEqual(unit(c, 'd').pos[5], c.pack.places['Le Figaret']);
+  assert.deepEqual(unit(c, 'r').pos.at(-1), c.pack.places['Brec d’Utelle']);
+  assert.deepEqual(unit(c, 'h').pos.at(-1), c.pack.places['Col du Fort']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
