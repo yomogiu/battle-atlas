@@ -1,0 +1,544 @@
+{
+  "version": 2,
+  "id": "marquain",
+  "name": "Marquain and Baisieux",
+  "campaign": "French Revolutionary Wars",
+  "start": "1792-04-29",
+  "theater": "Flanders and the Low Countries",
+  "date": "29 April 1792",
+  "place": "Road from Lille to Tournai",
+  "overview": [
+    "Dillon’s column had a different task from Biron’s. Its appearance on the Tournai road was meant to draw attention away from the march on Mons. Dillon had orders to avoid a full battle.",
+    "When Dillon ordered a withdrawal, the mounted troops turned back through the marching infantry. Rumors of betrayal reached Lille with the fugitives. Soldiers and townspeople killed Dillon on his return."
+  ],
+  "review": "Rickard gives Dillon 5,000 men. The Marquain summary gives 2,300. Neither figure is used for a comparison. The date follows the two accounts that place the encounter on 29 April. Chuquet groups it with the opening moves of 28 April.",
+  "accuracy": "Marquain and Baisieux give the action its two names. The drawing places the first contact on the approaches to Marquain and follows the return through Baisieux. The long stretch to Lille is foreshortened. The rise east of the frontier represents Civalart’s position. The two French infantry markers separate the leading troops from those farther back.",
+  "sources": [
+    [
+      "Wikipedia · Battle of Marquain",
+      "https://en.wikipedia.org/wiki/Battle_of_Marquain",
+      "The feint, Civalart on the heights, the six battalions and ten squadrons, and the return through Baisieux to the Fives gate."
+    ],
+    [
+      "J. Rickard · Battle of Baisieux, 29 April 1792",
+      "https://www.historyofwar.org/articles/battles_baisieux.html",
+      "The Tournai objective, the order to retire and the confusion on the Lille road."
+    ],
+    [
+      "Arthur Chuquet · La première invasion prussienne, ch. 2",
+      "https://www.mediterranee-antique.fr/Auteurs/Fichiers/ABC/Chuquet/G_Revolution/T01/Inva_Prus_2.htm",
+      "Section IV describes the appearance of Austrian hussars, the cavalry panic and the fate of Dillon and Berthois."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.96,
+    168,
+    110
+  ],
+  "phoneSpan": 155,
+  "fitScenes": true,
+  "terrain": {
+    "seed": 17920429,
+    "hills": [
+      [
+        33,
+        -3,
+        16,
+        24,
+        6
+      ],
+      [
+        55,
+        24,
+        20,
+        8,
+        2
+      ],
+      [
+        -37,
+        23,
+        25,
+        9,
+        2
+      ]
+    ],
+    "farms": [
+      [
+        -73,
+        -28,
+        2
+      ],
+      [
+        -72,
+        -10,
+        1
+      ],
+      [
+        -4,
+        -13,
+        2
+      ],
+      [
+        30,
+        10,
+        1
+      ],
+      [
+        47,
+        -11,
+        1
+      ]
+    ],
+    "walls": [
+      [
+        -68,
+        -42,
+        -65,
+        -20
+      ],
+      [
+        -65,
+        -14,
+        -65,
+        11
+      ]
+    ],
+    "woods": [
+      [
+        -49,
+        12,
+        9,
+        11,
+        12
+      ],
+      [
+        22,
+        29,
+        12,
+        8,
+        19
+      ]
+    ],
+    "roads": [
+      [
+        2.6,
+        [
+          -93,
+          -23
+        ],
+        [
+          -64,
+          -17
+        ],
+        [
+          -35,
+          -9
+        ],
+        [
+          -4,
+          0
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          60,
+          0
+        ],
+        [
+          91,
+          -6
+        ]
+      ],
+      [
+        2.6,
+        [
+          -10,
+          -49
+        ],
+        [
+          -4,
+          0
+        ],
+        [
+          -20,
+          39
+        ]
+      ],
+      [
+        2.6,
+        [
+          29,
+          -46
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          41,
+          31
+        ]
+      ]
+    ]
+  },
+  "places": {
+    "Fives gate": [
+      -64,
+      -17
+    ],
+    "Lille road": [
+      -35,
+      -9
+    ],
+    "Baisieux": [
+      -4,
+      0
+    ],
+    "Marquain": [
+      30,
+      1
+    ],
+    "Tournai road": [
+      60,
+      0
+    ]
+  },
+  "orderOfBattle": {
+    "strengthAt": "Marquain · force on the heights",
+    "sides": [
+      {
+        "name": "Army of the North · Lille column",
+        "label": "France",
+        "flag": "france",
+        "commanders": [
+          "Théobald Dillon"
+        ],
+        "commandNote": "Dillon answered to Rochambeau. Pierre-François Berthois served as his deputy.",
+        "units": [
+          {
+            "id": "van",
+            "name": "Advance guard of the Lille column",
+            "short": "Advance guard",
+            "kind": "Leading troops",
+            "note": "The advance guard met the Austrian screen. Its precise composition is uncertain.",
+            "at": [
+              -22,
+              -5
+            ],
+            "location": "East of Lille road",
+            "icon": "veteran",
+            "columns": 3,
+            "rows": 2
+          },
+          {
+            "id": "horse",
+            "name": "Cavalry covering the return",
+            "short": "Cavalry",
+            "kind": "Mounted squadrons",
+            "note": "Ten squadrons are reported in the column as a whole. This group represents the riders whose flight disordered the march.",
+            "at": [
+              -31,
+              -13
+            ],
+            "location": "Near Lille road",
+            "icon": "rider",
+            "columns": 3,
+            "rows": 1
+          },
+          {
+            "id": "foot",
+            "name": "Dillon’s marching infantry",
+            "short": "Dillon",
+            "kind": "Infantry body",
+            "commanders": [
+              "Théobald Dillon"
+            ],
+            "note": "Six battalions are reported in the column as a whole. The guard and the main body draw from the same force.",
+            "at": [
+              -40,
+              -10
+            ],
+            "location": "Near Lille road",
+            "icon": "guard",
+            "columns": 5,
+            "rows": 3,
+            "roster": [
+              {
+                "name": "Pierre-François Berthois",
+                "role": "Engineer colonel and second in command"
+              }
+            ],
+            "strengthNote": "Disputed"
+          }
+        ]
+      },
+      {
+        "name": "Habsburg covering force at Tournai",
+        "label": "Austria",
+        "flag": "eagle",
+        "commanders": [
+          "Louis-François de Civalart"
+        ],
+        "people": 3000,
+        "estimate": true,
+        "units": [
+          {
+            "id": "screen",
+            "name": "Austrian mounted screen",
+            "short": "Hussars",
+            "kind": "Forward patrols",
+            "note": "Chuquet identifies hussars. Other accounts describe skirmishers. The patrol stands for the contact at the front.",
+            "at": [
+              25,
+              -1
+            ],
+            "location": "Near Marquain",
+            "icon": "rider"
+          },
+          {
+            "id": "hill",
+            "name": "Camp above Marquain",
+            "short": "Civalart",
+            "kind": "Main body",
+            "commanders": [
+              "Louis-François de Civalart"
+            ],
+            "note": "The force above Marquain covered Tournai. The side estimate includes the forward screen.",
+            "at": [
+              36,
+              -3
+            ],
+            "location": "Northeast of Marquain",
+            "icon": "swiss",
+            "columns": 6,
+            "rows": 3
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "Outward",
+      "title": "Dillon takes the Tournai road",
+      "why": "A march east from Lille is meant to divert Austrian attention from the separate French column on the Mons road.",
+      "cues": [
+        [
+          0.0,
+          "Infantry and cavalry pass Baisieux. The frontier lies ahead.",
+          "Baisieux"
+        ],
+        [
+          0.5,
+          "Beyond the frontier the road rises toward the Austrian camp.",
+          "Marquain"
+        ]
+      ],
+      "watch": {
+        "van": "Lead toward Marquain",
+        "foot": "Keep to the road"
+      },
+      "paths": {
+        "van": [
+          [
+            0,
+            -22,
+            -5
+          ],
+          [
+            0.33,
+            -4,
+            0
+          ],
+          [
+            0.81,
+            12,
+            3
+          ]
+        ]
+      },
+      "move": {
+        "horse": [
+          3,
+          -5
+        ],
+        "foot": [
+          -7,
+          0
+        ]
+      },
+      "locations": {
+        "van": "East of Baisieux",
+        "horse": "Northeast of Baisieux",
+        "foot": "Near Baisieux"
+      }
+    },
+    {
+      "time": "Contact",
+      "title": "The advance guard stops",
+      "why": "As the outposts come forward, Dillon recognizes that going on may bring the full force above Marquain into action.",
+      "caption": "Austrian riders appear between the road and the heights. Dillon orders his column back.",
+      "focus": "Marquain",
+      "watch": {
+        "screen": "Come down from the heights",
+        "van": "Break off contact"
+      },
+      "move": {
+        "screen": [
+          18,
+          2
+        ],
+        "horse": [
+          11,
+          -3
+        ]
+      },
+      "paths": {
+        "van": [
+          [
+            0,
+            12,
+            3
+          ],
+          [
+            0.35,
+            13,
+            3
+          ],
+          [
+            0.9,
+            5,
+            4
+          ]
+        ]
+      },
+      "locations": {
+        "screen": "West of Marquain",
+        "van": "Southeast of Baisieux",
+        "horse": "East of Baisieux"
+      }
+    },
+    {
+      "time": "Retirement",
+      "title": "The squadrons race past",
+      "why": "A withdrawal that the officers had anticipated looks like a rout to the men on the road.",
+      "cues": [
+        [
+          0.0,
+          "The covering squadrons turn through the column. Men begin to shout that their officers have betrayed them.",
+          "Baisieux"
+        ],
+        [
+          0.5,
+          "Infantry follow the riders toward Lille. Dillon’s attempts to rally them fail.",
+          "Lille road"
+        ]
+      ],
+      "watch": {
+        "horse": "Overtake the infantry",
+        "foot": "Break formation on the return"
+      },
+      "paths": {
+        "horse": [
+          [
+            0,
+            11,
+            -3
+          ],
+          [
+            0.3,
+            -10,
+            -4
+          ],
+          [
+            0.84,
+            -48,
+            -14
+          ]
+        ],
+        "foot": [
+          [
+            0,
+            -7,
+            0
+          ],
+          [
+            0.29,
+            -7,
+            0
+          ],
+          [
+            0.88,
+            -34,
+            -8
+          ]
+        ],
+        "van": [
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            0.45,
+            -5,
+            5
+          ],
+          [
+            0.92,
+            -20,
+            -1
+          ]
+        ]
+      },
+      "locations": {
+        "horse": "West of Lille road",
+        "foot": "Near Lille road",
+        "van": "West of Baisieux"
+      }
+    },
+    {
+      "time": "Return",
+      "title": "At the gates of Lille",
+      "why": "The French return in scattered groups. Dillon and Berthois are killed at Lille. Both French advances into the Austrian Netherlands have failed.",
+      "caption": "Men of different regiments gather near the Fives gate. The crisis has reached the city before the column can reassemble.",
+      "focus": "Fives gate",
+      "watch": {
+        "foot": "Reach the edge of Lille",
+        "van": "Stragglers return along the road"
+      },
+      "move": {
+        "horse": [
+          -60,
+          -21
+        ],
+        "foot": [
+          -56,
+          -14
+        ],
+        "van": [
+          -47,
+          -9
+        ]
+      },
+      "locations": {
+        "horse": "Near Fives gate",
+        "foot": "East of Fives gate",
+        "van": "West of Lille road"
+      }
+    }
+  ],
+  "related": [
+    "quievrain"
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "version": 2,
+  "id": "quievrain",
+  "name": "Quiévrain and the camp at Boussu",
+  "campaign": "French Revolutionary Wars",
+  "start": "1792-04-28",
+  "theater": "Flanders and the Low Countries",
+  "date": "28–30 April 1792",
+  "place": "Hainaut, Austrian Netherlands",
+  "overview": [
+    "France declared war on Austria on 20 April. Biron took the Mons road while Dillon marched from Lille toward Tournai. The two columns lost cohesion before either could draw the Austrian army into a general engagement.",
+    "The first passage through Quiévrain went well. The crisis came on the return journey. At Boussu a report that enemy horsemen were already inside the camp set two French dragoon regiments in motion. By morning the village behind them had changed hands."
+  ],
+  "review": "Chuquet compresses the opening moves into 28 April and the following morning. The two encounters here follow the 28–30 April dating. The night alarm is placed between them without assigning a calendar day to each march. The size of Biron’s whole force is left open.",
+  "accuracy": "North is up. The Mons road connects three distinct episodes. The spacing of the camp, the rally points and the lanes through Quiévrain is schematic. A marker for a French infantry regiment represents its field battalion, following Chuquet’s note 43. The remaining infantry appears collectively in the account of the return.",
+  "sources": [
+    [
+      "Arthur Chuquet · La première invasion prussienne, ch. 2",
+      "https://www.mediterranee-antique.fr/Auteurs/Fichiers/ABC/Chuquet/G_Revolution/T01/Inva_Prus_2.htm",
+      "Section IV and note 43 cite Biron’s letters and Latour-Foissac for Boussu, the separate rallies, Fleury and the return through Quiévrain."
+    ],
+    [
+      "Wikipedia · Battle of Quiévrain (1792)",
+      "https://en.wikipedia.org/wiki/Battle_of_Qui%C3%A9vrain_(1792)",
+      "The 28 and 30 April encounters, the opposing commands and the line of retreat to Valenciennes."
+    ],
+    [
+      "Wikipedia · Battle of Marquain",
+      "https://en.wikipedia.org/wiki/Battle_of_Marquain",
+      "Rochambeau’s two columns and the separate destination of Dillon’s force."
+    ]
+  ],
+  "view": [
+    0,
+    0,
+    2,
+    0,
+    0.96,
+    168,
+    110
+  ],
+  "phoneSpan": 155,
+  "fitScenes": true,
+  "terrain": {
+    "seed": 17920428,
+    "hills": [
+      [
+        44,
+        -10,
+        16,
+        12,
+        7
+      ],
+      [
+        22,
+        16,
+        27,
+        15,
+        3
+      ],
+      [
+        -42,
+        -32,
+        19,
+        10,
+        2
+      ],
+      [
+        5,
+        -34,
+        46,
+        10,
+        -1
+      ]
+    ],
+    "farms": [
+      [
+        -28,
+        -2,
+        1
+      ],
+      [
+        8,
+        -17,
+        2
+      ],
+      [
+        39,
+        -22,
+        1
+      ],
+      [
+        60,
+        -10,
+        2
+      ],
+      [
+        -69,
+        23,
+        1
+      ]
+    ],
+    "woods": [
+      [
+        -54,
+        -3,
+        10,
+        6,
+        13
+      ],
+      [
+        27,
+        26,
+        16,
+        7,
+        21
+      ]
+    ],
+    "rivers": [
+      [
+        4,
+        [
+          -91,
+          -15
+        ],
+        [
+          -44,
+          -18
+        ],
+        [
+          -9,
+          -26
+        ],
+        [
+          11,
+          -31
+        ],
+        [
+          30,
+          -30
+        ],
+        [
+          54,
+          -27
+        ],
+        [
+          92,
+          -34
+        ]
+      ]
+    ],
+    "roads": [
+      [
+        2.6,
+        [
+          -86,
+          39
+        ],
+        [
+          -58,
+          27
+        ],
+        [
+          -24,
+          7
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          10,
+          -7
+        ],
+        [
+          25,
+          -8
+        ],
+        [
+          43,
+          -14
+        ],
+        [
+          63,
+          -18
+        ],
+        [
+          94,
+          -18
+        ]
+      ],
+      [
+        2.6,
+        [
+          -34,
+          -12
+        ],
+        [
+          -24,
+          7
+        ],
+        [
+          -16,
+          27
+        ],
+        [
+          16,
+          43
+        ]
+      ]
+    ]
+  },
+  "places": {
+    "Valenciennes road": [
+      -57,
+      27
+    ],
+    "Quiévrain": [
+      -24,
+      7
+    ],
+    "Boussu": [
+      10,
+      -7
+    ],
+    "Jemappes heights": [
+      42,
+      -14
+    ],
+    "Mons": [
+      63,
+      -18
+    ],
+    "Haine valley": [
+      12,
+      -33
+    ]
+  },
+  "orderOfBattle": {
+    "sides": [
+      {
+        "name": "Army of the North · Biron’s column",
+        "label": "France",
+        "flag": "france",
+        "commanders": [
+          "Armand-Louis de Gontaut, duc de Biron"
+        ],
+        "commandNote": "Biron led this column under Marshal Rochambeau. Dampierre helped rally the dragoons.",
+        "units": [
+          {
+            "id": "fifth",
+            "name": "5th Dragoons",
+            "short": "5th Dragoons",
+            "kind": "Cavalry regiment",
+            "commanders": [
+              "Auguste Marie Henri Picot de Dampierre"
+            ],
+            "note": "Dampierre brought back about half the regiment. The marker follows the rallied men from that point.",
+            "at": [
+              -45,
+              15
+            ],
+            "location": "Northeast of Valenciennes road",
+            "icon": "rider",
+            "commandNote": "Dampierre appears for the rally. The assignment of the regiment in the line of march is illustrative."
+          },
+          {
+            "id": "sixth",
+            "name": "6th Dragoons",
+            "short": "6th Dragoons",
+            "kind": "Cavalry regiment",
+            "note": "The flight of this regiment took Biron and his staff farther down the road before order returned.",
+            "at": [
+              -48,
+              23
+            ],
+            "location": "Northeast of Valenciennes road",
+            "icon": "rider"
+          },
+          {
+            "id": "line",
+            "name": "68th Infantry",
+            "short": "Fleury",
+            "kind": "Field battalion",
+            "commanders": [
+              "Fleury"
+            ],
+            "note": "Fleury tried to recover the village at the head of this unit. Its position in the outward column is approximate.",
+            "at": [
+              -59,
+              29
+            ],
+            "location": "Near Valenciennes road",
+            "icon": "guard",
+            "columns": 3,
+            "rows": 3
+          },
+          {
+            "id": "reserve",
+            "name": "49th Infantry",
+            "short": "49th",
+            "kind": "Field battalion",
+            "commanders": [
+              "Duc de Biron"
+            ],
+            "note": "Biron personally led the second attempt to recover the village.",
+            "at": [
+              -66,
+              35
+            ],
+            "location": "Southwest of Valenciennes road",
+            "icon": "guard",
+            "columns": 3,
+            "rows": 3
+          },
+          {
+            "id": "support",
+            "name": "Other marching infantry",
+            "short": "Support",
+            "kind": "Two regiments, names uncertain",
+            "note": "Biron asked two further regiments to hold the recovered village. Their refusal to follow ended the effort.",
+            "icon": "guard",
+            "columns": 4,
+            "rows": 3
+          }
+        ]
+      },
+      {
+        "name": "Habsburg troops covering Mons",
+        "label": "Austria",
+        "flag": "eagle",
+        "commanders": [
+          "Johann Peter Beaulieu"
+        ],
+        "commandNote": "The Austrian command covers the Mons sector. Individual outpost leaders are uncertain.",
+        "units": [
+          {
+            "id": "horse",
+            "name": "Austrian uhlans",
+            "short": "Uhlans",
+            "kind": "Mounted outposts",
+            "note": "Biron reported uhlans at Boussu and again near Quiévrain. A single marker links the screens. Their exact route between the two actions is unknown.",
+            "at": [
+              -22,
+              8
+            ],
+            "location": "Near Quiévrain",
+            "icon": "rider"
+          },
+          {
+            "id": "heights",
+            "name": "Troops above Jemappes",
+            "short": "Jemappes",
+            "kind": "Covering force",
+            "note": "The concentration on the heights persuaded Biron to stop. No movement into the French camp is assumed.",
+            "at": [
+              45,
+              -11
+            ],
+            "location": "Near Jemappes heights",
+            "icon": "swiss",
+            "columns": 6,
+            "rows": 3
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "time": "28 Apr",
+      "title": "The road beyond the frontier",
+      "why": "The first encounter leaves the Mons road open.",
+      "cues": [
+        [
+          0.0,
+          "Biron’s column crosses the frontier at Quiévrain. Its destination is Mons, to the northeast.",
+          "Quiévrain"
+        ],
+        [
+          0.5,
+          "The Austrian horsemen fall back through Boussu. Beyond them the ground rises at Jemappes.",
+          "Boussu"
+        ]
+      ],
+      "watch": {
+        "horse": "Give ground along the road",
+        "fifth": "Follow the advance"
+      },
+      "paths": {
+        "horse": [
+          [
+            0,
+            -22,
+            8
+          ],
+          [
+            0.35,
+            12,
+            -7
+          ],
+          [
+            0.76,
+            33,
+            -12
+          ]
+        ],
+        "fifth": [
+          [
+            0,
+            -45,
+            15
+          ],
+          [
+            0.35,
+            -23,
+            7
+          ],
+          [
+            0.83,
+            14,
+            -8
+          ]
+        ],
+        "sixth": [
+          [
+            0,
+            -48,
+            23
+          ],
+          [
+            0.44,
+            -20,
+            12
+          ],
+          [
+            0.87,
+            10,
+            0
+          ]
+        ]
+      },
+      "move": {
+        "line": [
+          0,
+          -5
+        ],
+        "reserve": [
+          -10,
+          4
+        ]
+      },
+      "locations": {
+        "horse": "West of Jemappes heights",
+        "fifth": "Near Boussu",
+        "sixth": "South of Boussu",
+        "line": "West of Boussu",
+        "reserve": "East of Quiévrain"
+      }
+    },
+    {
+      "time": "Evening",
+      "title": "A halt short of Mons",
+      "why": "Biron can see troops on the heights. He calls off the advance and makes camp at Boussu.",
+      "cues": [
+        [
+          0.0,
+          "The column draws close enough to see the Austrian position. The road bends up toward the heights.",
+          "Jemappes heights"
+        ],
+        [
+          0.5,
+          "Biron brings the troops back toward Boussu. Many have marched hungry in the heat.",
+          "Boussu"
+        ]
+      ],
+      "watch": {
+        "heights": "Remain above the approaches",
+        "fifth": "Return to the camp"
+      },
+      "paths": {
+        "fifth": [
+          [
+            0,
+            14,
+            -8
+          ],
+          [
+            0.4,
+            27,
+            -12
+          ],
+          [
+            0.87,
+            12,
+            -7
+          ]
+        ],
+        "sixth": [
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0.4,
+            20,
+            -2
+          ],
+          [
+            0.88,
+            6,
+            1
+          ]
+        ]
+      },
+      "move": {
+        "line": [
+          3,
+          -9
+        ],
+        "reserve": [
+          2,
+          12
+        ]
+      },
+      "locations": {
+        "fifth": "Near Boussu",
+        "sixth": "Southwest of Boussu",
+        "line": "West of Boussu",
+        "reserve": "Southwest of Boussu"
+      }
+    },
+    {
+      "time": "Night",
+      "title": "An alarm divides the dragoons",
+      "why": "A rumor runs through camp. Men believe Austrian cavalry have broken in. In the dust, French officers lose sight of their own riders.",
+      "cues": [
+        [
+          0.0,
+          "The 5th and 6th Dragoons race southwest. Dampierre checks part of the 5th.",
+          "Boussu"
+        ],
+        [
+          0.5,
+          "Biron follows the 6th much farther before he can turn the riders back toward camp.",
+          "Valenciennes road"
+        ]
+      ],
+      "watch": {
+        "fifth": "Part of the regiment rallies early",
+        "sixth": "Ride farther before returning"
+      },
+      "paths": {
+        "fifth": [
+          [
+            0,
+            12,
+            -7
+          ],
+          [
+            0.32,
+            -9,
+            2
+          ],
+          [
+            0.45,
+            -9,
+            2
+          ],
+          [
+            0.88,
+            14,
+            -5
+          ]
+        ],
+        "sixth": [
+          [
+            0,
+            6,
+            1
+          ],
+          [
+            0.46,
+            -28,
+            13
+          ],
+          [
+            0.58,
+            -28,
+            13
+          ],
+          [
+            0.95,
+            6,
+            1
+          ]
+        ]
+      },
+      "locations": {
+        "fifth": "Near Boussu",
+        "sixth": "Southwest of Boussu"
+      },
+      "mist": 0.19
+    },
+    {
+      "time": "Daybreak",
+      "title": "The way back is contested",
+      "why": "Austrian riders get to the village as the column withdraws. Fleury’s attempt to recover it breaks down when he is wounded.",
+      "cues": [
+        [
+          0.0,
+          "The march toward Valenciennes resumes in disorder. Austrian horsemen appear at Quiévrain.",
+          "Quiévrain"
+        ],
+        [
+          0.5,
+          "Fleury takes the 68th toward the village. His men fall away when he goes down.",
+          "Quiévrain"
+        ]
+      ],
+      "watch": {
+        "horse": "Reach the village again",
+        "line": "Close on the village and fall back"
+      },
+      "enter": {
+        "support": [
+          0,
+          -13
+        ]
+      },
+      "paths": {
+        "horse": [
+          [
+            0,
+            33,
+            -12
+          ],
+          [
+            0.24,
+            12,
+            21
+          ],
+          [
+            0.44,
+            -18,
+            23
+          ],
+          [
+            0.65,
+            -24,
+            8
+          ]
+        ],
+        "fifth": [
+          [
+            0,
+            14,
+            -5
+          ],
+          [
+            0.32,
+            -11,
+            4
+          ],
+          [
+            0.84,
+            -46,
+            22
+          ]
+        ],
+        "sixth": [
+          [
+            0,
+            6,
+            1
+          ],
+          [
+            0.35,
+            -20,
+            13
+          ],
+          [
+            0.84,
+            -56,
+            32
+          ]
+        ],
+        "line": [
+          [
+            0,
+            3,
+            -9
+          ],
+          [
+            0.5,
+            -13,
+            1
+          ],
+          [
+            0.7,
+            -20,
+            4
+          ],
+          [
+            0.92,
+            -11,
+            -3
+          ]
+        ]
+      },
+      "move": {
+        "reserve": [
+          -8,
+          12
+        ]
+      },
+      "locations": {
+        "support": "Northwest of Boussu",
+        "horse": "Near Quiévrain",
+        "fifth": "Northeast of Valenciennes road",
+        "sixth": "Near Valenciennes road",
+        "line": "Northeast of Quiévrain",
+        "reserve": "East of Quiévrain"
+      }
+    },
+    {
+      "time": "30 Apr",
+      "title": "Biron recovers the village briefly",
+      "why": "The 49th drives the uhlans away. Two more regiments refuse to take over, and Biron abandons the crossing.",
+      "cues": [
+        [
+          0.0,
+          "The 49th reaches Quiévrain. Its success leaves Biron with a village he has too few reliable troops to hold.",
+          "Quiévrain"
+        ],
+        [
+          0.5,
+          "The supports keep moving toward France. Biron brings the last of his men back across the frontier.",
+          "Valenciennes road"
+        ]
+      ],
+      "watch": {
+        "reserve": "Recover Quiévrain, then leave it",
+        "support": "Continue toward Valenciennes"
+      },
+      "exit": [
+        "fifth",
+        "sixth"
+      ],
+      "paths": {
+        "horse": [
+          [
+            0,
+            -24,
+            8
+          ],
+          [
+            0.18,
+            -25,
+            17
+          ],
+          [
+            0.6,
+            -11,
+            24
+          ]
+        ],
+        "reserve": [
+          [
+            0,
+            -8,
+            12
+          ],
+          [
+            0.36,
+            -24,
+            7
+          ],
+          [
+            0.59,
+            -24,
+            7
+          ],
+          [
+            0.99,
+            -44,
+            19
+          ]
+        ],
+        "support": [
+          [
+            0,
+            0,
+            -13
+          ],
+          [
+            0.4,
+            -17,
+            0
+          ],
+          [
+            0.89,
+            -49,
+            12
+          ]
+        ],
+        "line": [
+          [
+            0,
+            -11,
+            -3
+          ],
+          [
+            0.32,
+            -29,
+            5
+          ],
+          [
+            0.84,
+            -59,
+            26
+          ]
+        ]
+      },
+      "locations": {
+        "horse": "Southeast of Quiévrain",
+        "reserve": "Northeast of Valenciennes road",
+        "support": "Northeast of Valenciennes road",
+        "line": "Near Valenciennes road"
+      }
+    }
+  ],
+  "related": [
+    "marquain"
+  ]
+}
