@@ -43,6 +43,26 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.65892,2.74460,42.82108,2.96540,urn:ogc:def:crs:EPSG::4326",
       "Modern Agly and Têt valleys north and south of the heights."
+    ],
+    [
+      "Gazeta de Madrid · No. 79 · 1 October 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/079/A01014-01017.pdf",
+      "Pp. 1015–16. The first Spanish account of Courten’s departure for Le Vernet, two repulses at the camp and receipt of the withdrawal order at 8.30 p.m."
+    ],
+    [
+      "Gazeta de Madrid · No. 83 · 15 October 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/083/A01070-01084.pdf",
+      "Pp. 1071–76. Courten’s orders, columns and hours of movement, the composition of the afternoon front, loss of Adorno in the first action and the retirement by night."
+    ],
+    [
+      "George F. Nafziger · 793ICC · French Army of the Eastern Pyrenees, 1 September 1793",
+      "https://web.archive.org/web/20161224024052id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ICC.pdf",
+      "P. 1. Army list of 1 September, including the 61st and volunteer battalions. It does not divide the columns for the attack."
+    ],
+    [
+      "George F. Nafziger · 793ICR · French Army of the Eastern Pyrenees, 1 September 1793",
+      "https://web.archive.org/web/20161224024240id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ICR.pdf",
+      "Pp. 1–2. Perpignan and camp of Salses on 1 September. The distant division had both infantry and mounted troops."
     ]
   ],
   "view": [
@@ -746,20 +766,19 @@
         "label": "Spain",
         "flag": "red",
         "commanders": [
-          "Jerónimo Girón-Moctezuma, marquis of Las Amarillas",
           "Juan de Courten"
         ],
-        "commandNote": "Antonio Ricardos had other forces south of the Têt. The markers follow the isolated northern command.",
+        "commandNote": "Las Amarillas helped establish the northern position. The Spanish journal specifically gives Courten command on 16 and 17 September. Ricardos remained south of the Têt.",
         "units": [
           {
             "id": "cu",
-            "name": "Forward column",
-            "short": "Courten",
+            "name": "Centre on the Perpignan road",
+            "short": "Belvís",
             "kind": "Toward Perpignan",
             "commanders": [
-              "Juan de Courten"
+              "Valentín de Belvís"
             ],
-            "note": "Courten went down from the camp toward Le Vernet in the early morning.",
+            "note": "Courten accompanied the advance. Belvís had the middle column. Its marker follows the return to camp and later represents the southern edge of the defence.",
             "at": [
               10,
               12
@@ -767,17 +786,35 @@
             "location": "Near Southern slope",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "5th Spanish Guards",
+                "role": "Battalion with the centre"
+              },
+              {
+                "name": "Príncipe, España and Córdoba",
+                "role": "Infantry on the main road"
+              },
+              {
+                "name": "Castile and Andalusia",
+                "role": "Provincial grenadiers and chasseurs"
+              },
+              {
+                "name": "Mounted support",
+                "role": "Four hundred with the train on the road"
+              }
+            ]
           },
           {
             "id": "am",
-            "name": "Main camp",
-            "short": "Las Amarillas",
+            "name": "Peyrestortes garrison",
+            "short": "Arias",
             "kind": "Plateau",
             "commanders": [
-              "Jerónimo Girón-Moctezuma, marquis of Las Amarillas"
+              "Ildefonso Arias"
             ],
-            "note": "Las Amarillas occupied the heights on 8 September. His force eventually fell back toward the upper crossings of the Têt.",
+            "note": "Arias guarded the heights at dawn. The returning infantry strengthened the position in the afternoon. The marker follows the men who eventually reached the upper crossings of the Têt.",
             "at": [
               0,
               4
@@ -785,30 +822,51 @@
             "location": "Near Spanish camp",
             "icon": "swiss",
             "columns": 5,
-            "rows": 3
+            "rows": 3,
+            "roster": [
+              {
+                "name": "Navarra",
+                "role": "Fusiliers left on the heights"
+              },
+              {
+                "name": "Castile chasseurs",
+                "role": "Men retained in camp"
+              },
+              {
+                "name": "España and Santiago",
+                "role": "Mounted troops with Francisco María Velarde"
+              }
+            ]
           },
           {
             "id": "ad",
             "name": "Cavalry in the hollow",
-            "short": "Adorno",
+            "short": "Spanish horse",
             "kind": "Mounted reserve",
-            "commanders": [
-              "Rafael Adorno"
-            ],
-            "note": "The cavalry came out from the valley and the Baixas side. Its retreat in the dark further disordered the defence.",
+            "note": "The journal credits the carabiniers and Cagigal’s men with part of the advance. The position in the hollow and line of retreat via Baixas follow the French account. Adorno had already fallen.",
             "at": [
               6,
               -7
             ],
             "location": "East of Village hollow",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Royal Carabiniers",
+                "role": "Part of the afternoon advance"
+              },
+              {
+                "name": "Fernando Cagigal’s light horse",
+                "role": "Also engaged in the advance"
+              }
+            ]
           },
           {
             "id": "we",
-            "name": "Western front",
+            "name": "Front before the plateau",
             "short": "Camp guard",
             "kind": "Facing the cuts",
-            "note": "The western front of the camp faced d’Aoust’s main attack. The marker stands for the defenders at the head of the paired ravines.",
+            "note": "The afternoon defence came out through the cuts. The journal places Guards on the right and Navarra on the left. Men who held the heights at dawn are included in this deployment.",
             "at": [
               -9,
               5
@@ -816,23 +874,751 @@
             "location": "Near Twin ravines",
             "icon": "swiss",
             "columns": 3,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Spanish Guards",
+                "role": "Battalion on the right"
+              },
+              {
+                "name": "Navarra",
+                "role": "Battalion on the left"
+              }
+            ]
+          },
+          {
+            "id": "rs",
+            "name": "Right column towards Le Vernet",
+            "short": "Crespo",
+            "kind": "West of the road",
+            "commanders": [
+              "José Simón de Crespo"
+            ],
+            "note": "The Catalans and grenadiers led. Antonio de Córdoba’s mounted detachment was still farther out on the right. The marker ends when the columns regroup at the camp.",
+            "at": [
+              3,
+              14
+            ],
+            "location": "Southern slope",
+            "columns": 3,
+            "rows": 2,
+            "icon": "swiss",
+            "roster": [
+              {
+                "name": "Catalan volunteers",
+                "role": "Two hundred at the head of the right"
+              },
+              {
+                "name": "Spanish Guards, Navarra and Córdoba",
+                "role": "Grenadier companies"
+              },
+              {
+                "name": "3rd Spanish Guards",
+                "role": "Battalion in support"
+              },
+              {
+                "name": "Royal Carabiniers and Pavía",
+                "role": "Mounted support under Antonio de Córdoba"
+              }
+            ]
+          },
+          {
+            "id": "ls",
+            "name": "Left column towards Le Vernet",
+            "short": "Adorno",
+            "kind": "East of the road",
+            "commanders": [
+              "Rafael Adorno"
+            ],
+            "note": "Adorno fell in the first action according to the journal. His column went back with Courten. Its survivors are included with the defenders after the morning withdrawal.",
+            "at": [
+              16,
+              9
+            ],
+            "location": "Southeast of Eastern shoulder",
+            "columns": 3,
+            "rows": 2,
+            "icon": "swiss",
+            "roster": [
+              {
+                "name": "Catalan volunteers",
+                "role": "Two hundred with the left"
+              },
+              {
+                "name": "Grenadiers and Castile chasseurs",
+                "role": "Drawn from several corps"
+              },
+              {
+                "name": "Extremadura",
+                "role": "Supporting battalion"
+              },
+              {
+                "name": "Mounted detachment",
+                "role": "Two hundred on the outer flank"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          9,
+          10
+        ]
+      },
+      "summary": "Courten’s account places Crespo, Belvís and Adorno abreast at Le Vernet and records Adorno’s death there. Some later accounts associate him with the evening cavalry. The journal also gives the camp guard. The two sides give different estimates for the chapel post. The station list at Salses precedes the battle by sixteen days.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Eustache Charles d’Aoust",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Jacques Gilles Henri Goguet",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia, northern camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Courten",
+              "rating": "documented",
+              "sources": [
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "so": {
+          "name": "Post at Le Vernet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine Soulheirac",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Volunteer post",
+              "role": "About 100 men around the chapel",
+              "rating": "disputed",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Observation force",
+              "role": "Two battalions and sixty mounted gendarmes later in the day",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "da": {
+          "name": "Sortie from Perpignan",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "people": {
+            "value": 2000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Eustache Charles d’Aoust",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Lemoine",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lamartillière",
+              "role": "Artillery of position with the left",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "pe": {
+          "name": "Central column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "ba": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Banel",
+              "rating": "disputed",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pyrenees chasseurs",
+              "role": "Two squadrons with Ramel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Tirailleurs",
+              "role": "Two battalions followed the horse against the Spanish cavalry",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Mission to Salses",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Cassanyes",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "go": {
+          "name": "Salses division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "people": {
+            "value": 3500,
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Gilles Henri Goguet",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Pierre Poinsot de Chansac",
+              "rating": "documented",
+              "sources": [
+                1,
+                3,
+                9,
+                10
+              ]
+            }
+          ],
+          "note": "The 1 September return lists the 53rd, 79th, volunteers and mounted detachments at Salses. It does not specify who marched on the 17th."
+        },
+        "cu": {
+          "name": "Centre on the Perpignan road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Valentín de Belvís",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "5th Spanish Guards",
+              "role": "Battalion with the centre",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Príncipe, España and Córdoba",
+              "role": "Infantry on the main road",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Castile and Andalusia",
+              "role": "Provincial grenadiers and chasseurs",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Mounted support",
+              "role": "Four hundred with the train on the road",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "am": {
+          "name": "Peyrestortes garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ildefonso Arias",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Navarra",
+              "role": "Fusiliers left on the heights",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Castile chasseurs",
+              "role": "Men retained in camp",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "España and Santiago",
+              "role": "Mounted troops with Francisco María Velarde",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "ad": {
+          "name": "Cavalry in the hollow",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Royal Carabiniers",
+              "role": "Part of the afternoon advance",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Fernando Cagigal’s light horse",
+              "role": "Also engaged in the advance",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "note": "Only the evening mounted force is shown here. The Spanish journal places Adorno with the morning left."
+        },
+        "we": {
+          "name": "Front before the plateau",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "Battalion on the right",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Navarra",
+              "role": "Battalion on the left",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "rs": {
+          "name": "Right column towards Le Vernet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Simón de Crespo",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Catalan volunteers",
+              "role": "Two hundred at the head of the right",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Spanish Guards, Navarra and Córdoba",
+              "role": "Grenadier companies",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "3rd Spanish Guards",
+              "role": "Battalion in support",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Royal Carabiniers and Pavía",
+              "role": "Mounted support under Antonio de Córdoba",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "ls": {
+          "name": "Left column towards Le Vernet",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rafael Adorno",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Catalan volunteers",
+              "role": "Two hundred with the left",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Grenadiers and Castile chasseurs",
+              "role": "Drawn from several corps",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Extremadura",
+              "role": "Supporting battalion",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            },
+            {
+              "name": "Mounted detachment",
+              "role": "Two hundred on the outer flank",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
-      "time": "04:00",
+      "time": "02:00–dawn",
       "title": "The alarm at Le Vernet",
-      "why": "Courten pushes down from the northern camp. The little post about the chapel falls back toward the Têt. Spanish fire can now reach Perpignan.",
+      "why": "Courten leaves at two. Crespo descends on the right, Belvís in the centre and Adorno on the left. At daybreak the chapel post gives way. Adorno falls during this first action.",
       "caption": "The post is at the fork between the two roads.",
       "focus": "Le Vernet",
       "watch": {
         "cu": "Descend from Peyrestortes",
         "so": "Withdraw toward the city",
-        "da": "Gather at the bridge"
+        "da": "Gather at the bridge",
+        "rs": "Approach from the west",
+        "ls": "Close from the east"
       },
       "move": {
         "cu": [
@@ -846,12 +1632,22 @@
         "da": [
           22,
           42
+        ],
+        "rs": [
+          11,
+          24
+        ],
+        "ls": [
+          24,
+          21
         ]
       },
       "locations": {
         "cu": "Near Le Vernet",
         "so": "South of Le Vernet",
-        "da": "Near Têt bridge"
+        "da": "Near Têt bridge",
+        "rs": "West of Le Vernet",
+        "ls": "Northeast of Le Vernet"
       },
       "mist": 0.18,
       "smoke": [
@@ -862,7 +1658,7 @@
       ]
     },
     {
-      "time": "Morning",
+      "time": "07:00–09:00",
       "title": "D’Aoust recovers the post",
       "why": "The French come over the bridge and drive Courten back. With Spanish forces also south of the city, d’Aoust hesitates to move farther away. A crowd from Perpignan calls for the march to Peyrestortes.",
       "cues": [
@@ -880,7 +1676,9 @@
       "watch": {
         "da": "Cross and recover Le Vernet",
         "so": "Rejoin the advance",
-        "cu": "Retire to the camp"
+        "cu": "Retire to the camp",
+        "rs": "Regain the plateau",
+        "ls": "Survivors withdraw"
       },
       "paths": {
         "da": [
@@ -932,12 +1730,22 @@
         "cu": [
           4,
           11
+        ],
+        "rs": [
+          -2,
+          14
+        ],
+        "ls": [
+          10,
+          9
         ]
       },
       "locations": {
         "da": "Near Le Vernet",
         "so": "Northeast of Le Vernet",
-        "cu": "Near Southern slope"
+        "cu": "Near Southern slope",
+        "rs": "South of the camp",
+        "ls": "East of the camp"
       },
       "smoke": [
         [
@@ -1006,12 +1814,16 @@
         "ca": "Southwest of Salses",
         "da": "North of Saint-Estève",
         "so": "North of Le Vernet"
-      }
+      },
+      "exit": [
+        "rs",
+        "ls"
+      ]
     },
     {
       "time": "Afternoon",
       "title": "Three columns and an observation force",
-      "why": "The enlarged force divides into three columns with Soulheirac farther east. Adorno’s cavalry presses the flanks but is driven back. A contradictory message has delayed Goguet.",
+      "why": "D’Aoust forms three columns with Soulheirac farther east. Carabiniers and light horse come out from the plateau. The foot hold their ground. A contradictory message has delayed Goguet.",
       "cues": [
         [
           0.0,
@@ -1358,7 +2170,7 @@
     {
       "time": "21:00–22:00",
       "title": "The divisions meet in the camp",
-      "why": "Goguet comes in from the east as Soulheirac climbs from the south. In the dark the two French parties briefly mistake one another for the enemy. The renewed advance across the ravines clears the rest of the camp.",
+      "why": "Courten reports receiving the order to withdraw at half past eight. As Goguet comes in from the east and Soulheirac from the south, the two French parties briefly mistake each other for the enemy. The western columns reach the camp.",
       "cues": [
         [
           0.0,

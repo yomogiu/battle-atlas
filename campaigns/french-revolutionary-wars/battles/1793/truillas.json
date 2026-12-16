@@ -43,6 +43,26 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.56305,2.74657,42.65495,2.87143,urn:ogc:def:crs:EPSG::4326",
       "Canterrane and Réart around Trouillas and Mas Deu."
+    ],
+    [
+      "Gazeta de Madrid · No. 80 · 4 October 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/080/A01026-01035.pdf",
+      "Pp. 1028–32. Ricardos’s own account. Reinforcement of Thuir, the gap beside the Guards, return of La Unión, four mounted regiments and the separate movements of Courten and Montellano."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. Spanish Guards, Pavía, Carabiniers and three of the recalled mounted regiments in Catalonia in March. The list cannot place España in September."
+    ],
+    [
+      "George F. Nafziger · 793ICC · French Army of the Eastern Pyrenees, 1 September 1793",
+      "https://web.archive.org/web/20161224024052id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ICC.pdf",
+      "P. 1. French army on 1 September, including the 7th and 61st Line, formerly Champagne and Vermandois."
+    ],
+    [
+      "George F. Nafziger · 793ICR · French Army of the Eastern Pyrenees, 1 September 1793",
+      "https://web.archive.org/web/20161224024240id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ICR.pdf",
+      "Pp. 1–2. The 2nd Gard at the citadel and the 61st in more than one detachment. Station return three weeks before the battle."
     ]
   ],
   "view": [
@@ -782,7 +802,7 @@
             "name": "Post of Thuir",
             "short": "Thuir",
             "kind": "Fortified town",
-            "note": "Thuir formed the western end of the Spanish position. Gilly watched it and Goguet stopped before it.",
+            "note": "Ricardos sent another battalion into the walled town the day before. Gilly watched it and Goguet stopped before it.",
             "at": [
               -46,
               -27
@@ -828,14 +848,20 @@
             "location": "Near Vauban position",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Spanish Guards",
+                "role": "A battalion held the adjoining wing of the position"
+              }
+            ]
           },
           {
             "id": "post",
             "name": "Post before headquarters",
             "short": "Guard chasseurs",
             "kind": "Outer work",
-            "note": "Chasseurs of the Spanish Guards gave ground when the volunteers entered the work.",
+            "note": "The chasseurs of the Guards defended the interval down to the ravine. Ricardos describes the sergeant of the outer post being cut off and the larger body retiring by the slope.",
             "at": [
               -3,
               -8
@@ -853,7 +879,7 @@
             "commanders": [
               "Luis Fermín de Carvajal, count of La Unión"
             ],
-            "note": "Ricardos sent La Unión to Thuir. The column returned against Dagobert when Goguet failed to press on.",
+            "note": "Ricardos sent four battalions and Pavía towards Thuir. La Unión came back against Dagobert. Ricardos brought up the carabiniers separately.",
             "at": [
               15,
               -19
@@ -937,7 +963,672 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          8,
+          9,
+          10
+        ]
+      },
+      "summary": "Ricardos dates the battle to 22 September and names the four mounted regiments, both mounted commanders, the battalions sent toward Thuir and the former French regiments Champagne and Vermandois. His account supports the sequence of Spanish movements. D’Aoust’s assigned wing remains disputed. The September stations do not settle the distribution on the 22nd.",
+      "sources": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Army of the Eastern Pyrenees",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish Army of Catalonia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antonio Ricardos",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gi": {
+          "name": "Detachment opposite Thuir",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Laurent Gilly",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ra": {
+          "name": "Advance guard on the heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Ramel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Three battalions",
+              "role": "Included a grenadier battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Pyrenees Legion",
+              "role": "Cavalry with Ramel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "go": {
+          "name": "Salses division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Gilles Henri Goguet",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Béthencourt",
+              "role": "Infantry of the division",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "du": {
+          "name": "Cavalry of the Salses division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles Dugua",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Champagne battalion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        },
+        "da": {
+          "name": "Men from Mont-Louis",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Gers",
+              "role": "Volunteer battalion with the advancing troops",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Gard volunteers",
+              "role": "With the attack on the central works",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ao": {
+          "name": "Division of the Camp de l’Union",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              2,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Eustache Charles d’Aoust",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "iso": {
+          "name": "Isolated battalions",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "61st Line",
+              "role": "Former Vermandois",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "2nd Gard",
+              "role": "Named among the isolated troops",
+              "rating": "documented",
+              "sources": [
+                1,
+                10
+              ]
+            },
+            {
+              "name": "Gers volunteers",
+              "role": "Also mentioned by witnesses",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "le": {
+          "name": "Demonstration on the main road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Lemoine",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Massia",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Catherine-Dominique de Pérignon",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Pyrenees Legion",
+              "role": "Infantry of the Legion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Requisition battalions",
+              "role": "New levy behind the troops of the camps",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "th": {
+          "name": "Post of Thuir",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        },
+        "cr": {
+          "name": "Right on the Réart",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "José Crespo",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "os": {
+          "name": "Defenders of the main position",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pedro Téllez-Girón, duke of Osuna",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Spanish Guards",
+              "role": "A battalion held the adjoining wing of the position",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "post": {
+          "name": "Post before headquarters",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          }
+        },
+        "un": {
+          "name": "Column called toward Thuir",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luis Fermín de Carvajal, count of La Unión",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Four battalions",
+              "role": "Sent toward Thuir",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Pavía Dragoons",
+              "role": "With the column",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Royal Carabiniers",
+              "role": "Part joined the counterattack",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "co": {
+          "name": "Reserve from Mas Deu",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Juan de Courten",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "ca": {
+          "name": "Regiments recalled from Thuir",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Diego Godoy",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Baron de Kessel",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Santiago and Montesa",
+              "role": "Two of the four recalled regiments",
+              "rating": "documented",
+              "sources": [
+                1,
+                7,
+                8
+              ]
+            },
+            {
+              "name": "Calatrava and España",
+              "role": "Also in the mounted body",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "mo": {
+          "name": "Six following battalions",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Montellano",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

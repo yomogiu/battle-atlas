@@ -1099,6 +1099,23 @@ test('the Bellegarde gate and the later pursuit at Canohès have separate detach
   assert.equal(unit(p, 'vel').pos.findIndex(Boolean), 5);
 });
 
+test('the relief at Olette follows the end of the French pursuit', () => {
+  const b = studies.get('olette');
+  assert.deepEqual(b.pack.orderOfBattle.sides[1].commanders, ['Rafael Vasco']);
+  assert.deepEqual(unit(b, 'cr').pos[4], b.pack.places.Villefranche);
+  assert.deepEqual(unit(b, 'n').pos[4], unit(b, 'n').pos[5]);
+  assert(unit(b, 'un').pos.at(-1)[0] > b.pack.places.Villefranche[0]);
+});
+
+test('the Le Vernet columns advance abreast and Adorno leaves before the afternoon', () => {
+  const b = studies.get('peyrestortes');
+  const centre = unit(b, 'cu').pos[0][0];
+  assert(unit(b, 'rs').pos[0][0] < centre);
+  assert(unit(b, 'ls').pos[0][0] > centre);
+  assert(b.pack.scenes[2].exit.includes('ls'));
+  assert.deepEqual(b.pack.orderOfBattle.sides[1].commanders, ['Juan de Courten']);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

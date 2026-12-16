@@ -8,7 +8,7 @@
   "date": "28 August 1793",
   "place": "Between Mont-Louis and the descent into Cerdagne",
   "overview": [
-    "Mont-Louis stood between two Spanish advances. Crespo was coming up the Têt from Villefranche. On the other side La Peña’s division lay across the broad pass into Cerdagne. Dagobert turned first against La Peña.",
+    "Mont-Louis stood between two Spanish advances. Spanish troops were coming up the Têt from Villefranche. On the other side La Peña’s division lay across the broad pass into Cerdagne. Dagobert turned first against La Peña.",
     "The columns had very different journeys. The French right started last but had the shortest distance to go. The road proved so bad that the decisive action was already in progress before the right could intervene."
   ],
   "review": "The three column estimates come from the French accounts. The numbered battalions in the roster indicate affiliations. Their establishments and strengths on the day cannot be inferred from the symbols.",
@@ -28,6 +28,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.44795,2.03391,42.53805,2.15609,urn:ogc:def:crs:EPSG::4326",
       "The Têt north of the plateau and the valley of the Riu d’Eina."
+    ],
+    [
+      "Gazeta de Madrid · No. 78 · 27 September 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/078/A00999-01003.pdf",
+      "Pp. 999–1000. The Spanish journal on 28 August. La Peña’s position, regimental losses, retirement from Puigcerdà towards La Seu d’Urgell and the Carol detachment."
+    ],
+    [
+      "George F. Nafziger · 793CCU · Spanish troops in Cataluna, 9 March 1793",
+      "https://web.archive.org/web/20170207004020id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/793CCU.pdf",
+      "P. 1. Reina, Sevilla, Gerona and Sagunto in the March distribution. Their casualties at the pass are in the Spanish journal."
     ]
   ],
   "view": [
@@ -573,9 +583,9 @@
         "label": "Spain",
         "flag": "red",
         "commanders": [
-          "La Peña"
+          "Diego de la Peña"
         ],
-        "commandNote": "Headquarters were at Eyne. The incomplete infantry battalions are listed together as their exact place in each line is uncertain.",
+        "commandNote": "Headquarters at Eyne. The line battalions are grouped because their exact places are uncertain. The Spanish report counts six to seven thousand Frenchmen. The three smaller column estimates follow the French narrative.",
         "units": [
           {
             "id": "bl",
@@ -598,7 +608,7 @@
             "short": "La Peña",
             "kind": "Centre",
             "commanders": [
-              "La Peña"
+              "Diego de la Peña"
             ],
             "note": "The centre was drawn up across the road in two lines. The forward houses have a separate marker.",
             "at": [
@@ -611,12 +621,20 @@
             "rows": 3,
             "roster": [
               {
-                "name": "Reina, Sevilla and Gerona",
-                "role": "Three incomplete battalions in the division"
+                "name": "Reina Infantry",
+                "role": "One battalion in the loss return"
+              },
+              {
+                "name": "Sevilla Infantry",
+                "role": "One battalion in the loss return"
+              },
+              {
+                "name": "Gerona Volunteers",
+                "role": "One battalion, including many missing"
               },
               {
                 "name": "Catalan volunteers",
-                "role": "About 600 reported by Chuquet"
+                "role": "About six hundred in Chuquet’s account. Possible overlap with Gerona."
               }
             ]
           },
@@ -665,7 +683,389 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The Spanish report names Diego de la Peña and lists losses for Reina, Sevilla, Gerona and the Sagunto Dragoons. Chuquet gives the three French column sizes. The Spanish estimate for all three is much higher. The March list confirms the same four Spanish formations in Catalonia.",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "sides": [
+        {
+          "name": "French troops of Cerdagne",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish division of Cerdanya",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Diego de la Peña",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "po": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Poinsot de Chansac",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Gard battalion",
+              "role": "In Poinsot’s line",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Grenadiers and chasseurs of Lodève",
+              "role": "With the left",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "David",
+              "role": "Aide sent to bring back fugitives",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "dg": {
+          "name": "Central column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "qu": {
+          "name": "Men of Quillan",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ar": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "D’Arbonneau",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Chrétien",
+              "role": "Dagobert’s aide, sent to urge the column forward",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mq": {
+          "name": "Detached miquelets",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "gd": {
+          "name": "Party with Dagobert",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "bl": {
+          "name": "Post of Bolquère",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ct": {
+          "name": "Line across the road",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Diego de la Peña",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Reina Infantry",
+              "role": "One battalion in the loss return",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Sevilla Infantry",
+              "role": "One battalion in the loss return",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Gerona Volunteers",
+              "role": "One battalion, including many missing",
+              "rating": "documented",
+              "sources": [
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Catalan volunteers",
+              "role": "About six hundred in Chuquet’s account. Possible overlap with Gerona.",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "hs": {
+          "name": "Post at the houses",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "rt": {
+          "name": "Infantry on the open wing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "dr": {
+          "name": "Sagunto Dragoons",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1047,7 +1447,7 @@
     {
       "time": "Afterward",
       "title": "No horse for the pursuit",
-      "why": "The French follow for a short distance on foot. Dagobert stops for the night on the French side of the border. Next morning his troops enter Puigcerdà, which La Peña has evacuated.",
+      "why": "On foot the French follow only a short way. They enter Puigcerdà next morning. La Peña has given it up and heads towards La Seu d’Urgell, where he hopes to collect his detachment from the Carol valley.",
       "caption": "The Spanish road leads down toward Saillagouse.",
       "focus": "Road to Saillagouse",
       "watch": {

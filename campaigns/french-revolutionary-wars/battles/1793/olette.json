@@ -8,7 +8,7 @@
   "date": "2–4 September 1793",
   "place": "Mont-Louis, the Llançades and Olette in the Conflent",
   "overview": [
-    "The road from Villefranche narrowed above Olette to a shelf in the gorge of the Têt. Crespo hoped to bring his siege train up to Mont-Louis by the plateau of the Llançades instead. The French had stripped the post on that plateau to fight La Peña at the Col de la Perche.",
+    "The road from Villefranche narrowed above Olette to a shelf in the gorge of the Têt. The Spanish hoped to bring their siege train up to Mont-Louis by the plateau of the Llançades instead. The French had stripped the post on that plateau to fight La Peña at the Col de la Perche.",
     "Dagobert had already crossed into Spain when he heard what had happened. On 3 September he turned back, passed through Mont-Louis at sunset and marched to the eastern end of the plateau in darkness."
   ],
   "review": "The French accounts agree on about 1,600 men at the final descent but give different figures for what was captured. The reference to men from the Capcir concerns an earlier guard, already replaced by the time of the attack.",
@@ -28,6 +28,21 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=42.42889,2.07128,42.64511,2.36472,urn:ogc:def:crs:EPSG::4326",
       "The Têt from the bend below Mont-Louis to the approach to Villefranche."
+    ],
+    [
+      "Gazeta de Madrid · No. 78 · 27 September 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/078/A00999-01003.pdf",
+      "Pp. 1000–1001. The field journal names Rafael Vasco with five battalions, records the French descent in fog and describes the absence of troops in neighbouring villages."
+    ],
+    [
+      "Gazeta de Madrid · No. 80 · 4 October 1793",
+      "https://www.boe.es/datos/pdfs/BOE//1793/080/A01026-01035.pdf",
+      "Pp. 1026 and 1028. Order to La Unión on 4 September and explicit identification of Vasco’s detachment at Olette."
+    ],
+    [
+      "George F. Nafziger · 793ICR · French Army of the Eastern Pyrenees, 1 September 1793",
+      "https://web.archive.org/web/20161224024240id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793ICR.pdf",
+      "P. 2. Olette, 1 September. One 3rd Mountain Chasseur Battalion. This entry alone cannot establish the later descent or the movements of the relief."
     ]
   ],
   "view": [
@@ -558,7 +573,7 @@
         "label": "Spain",
         "flag": "red",
         "commanders": [
-          "Crespo"
+          "Rafael Vasco"
         ],
         "units": [
           {
@@ -579,12 +594,12 @@
           {
             "id": "cr",
             "name": "Main camp at Olette",
-            "short": "Crespo",
-            "kind": "Conflent division",
+            "short": "Vasco",
+            "kind": "Conflent detachment",
             "commanders": [
-              "Crespo"
+              "Rafael Vasco"
             ],
-            "note": "Crespo had some 5,000 men and 600 horses at Olette according to Chuquet. Reinforcements had been sent after the defeat of La Peña.",
+            "note": "The Spanish journal sends five battalions with Vasco. Chuquet puts the entire force at about 5,000 with 600 horses. The reinforcements and troops already there may overlap.",
             "at": [
               37,
               -22
@@ -620,7 +635,7 @@
             "name": "Siege train",
             "short": "Train",
             "kind": "From Villefranche",
-            "note": "Crespo had required local people to work on the steep approach from Olette. The train was lost at the foot of the slope.",
+            "note": "The French accounts describe local men working on the steep approach from Olette. Much of the transport was lost at the foot of the slope.",
             "at": [
               51,
               -24
@@ -629,16 +644,318 @@
             "icon": "swiss",
             "columns": 5,
             "rows": 1
+          },
+          {
+            "id": "un",
+            "name": "Column sent towards Villefranche",
+            "short": "La Unión",
+            "kind": "Two battalions and horse",
+            "icon": "swiss",
+            "columns": 4,
+            "rows": 2,
+            "commanders": [
+              "Count of La Unión"
+            ],
+            "note": "Ordered towards the fortress after the French success. The marker shows the destination of the column. It took no part in the morning descent."
           }
-        ]
+        ],
+        "commandNote": "Chuquet and Fervel name Crespo, who had directed earlier operations in the Conflent. The Spanish army journal twice identifies Vasco as the commander of the detachment at Olette."
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "The Spanish operations journal twice identifies Vasco’s force, where both French narratives name Crespo. The order to La Unión follows the reverse. The September station list places a 3rd Mountain Chasseur Battalion at Olette. The exact equivalence with the Legion designation remains uncertain.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French troops of Cerdagne",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spanish division of the Conflent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rafael Vasco",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "mt": {
+          "name": "3rd Battalion, Legion of the Mountains",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "note": "The place and battalion number agree. The return uses a different designation and precedes the fighting."
+        },
+        "hv": {
+          "name": "Haute-Vienne battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "da": {
+          "name": "Column from Cerdagne",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Luc Siméon Auguste Dagobert",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Joseph Cassanyes",
+              "role": "Representative accompanying the return from Puigcerdà",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "n": {
+          "name": "Detachment on the upper slope",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "s": {
+          "name": "Detachment toward the ramp",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "ad": {
+          "name": "Troops sent up the slope",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          }
+        },
+        "cr": {
+          "name": "Main camp at Olette",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rafael Vasco",
+              "rating": "disputed",
+              "sources": [
+                1,
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Troops from Ponteilla",
+              "role": "Fervel reports five battalions and a mounted detachment",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "pg": {
+          "name": "Royal grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "tr": {
+          "name": "Siege train",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              4
+            ]
+          }
+        },
+        "un": {
+          "name": "Column sent towards Villefranche",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of La Unión",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "2 Sep",
       "title": "The plateau is uncovered",
-      "why": "The advance drives the new battalion away. The men fall back on Sauto and the Haute-Vienne battalion returns to the fortress. Crespo’s transport begins to move up.",
+      "why": "Vasco’s troops dislodge the new mountain battalion. Its men fall back on Sauto. The Haute-Vienne battalion returns to Mont-Louis. The Spanish transport begins to move up.",
       "cues": [
         [
           0.0,
@@ -894,7 +1211,7 @@
     {
       "time": "4 Sep 03:00",
       "title": "Three columns descend",
-      "why": "The fog persists. Men reach the camp before Crespo can form his division. Royal grenadiers stay by the train as the rest of the troops break east down the valley.",
+      "why": "The fog persists. Men reach the camp while Spanish parties are away collecting supplies. Royal grenadiers stay by the train as the rest of the force breaks east down the valley.",
       "cues": [
         [
           0.0,
@@ -1015,7 +1332,7 @@
       "cues": [
         [
           0.0,
-          "Crespo abandons the camp.",
+          "Vasco’s troops abandon the camp",
           "Camp"
         ],
         [
@@ -1026,7 +1343,7 @@
       ],
       "watch": {
         "cr": "Reach Villefranche",
-        "ad": "Join Crespo",
+        "ad": "Rejoins the survivors",
         "n": "Follow along the road",
         "s": "Remain by the train",
         "da": "Come down the valley"
@@ -1063,6 +1380,35 @@
         "n": "Near Serdinya",
         "da": "Near Road east",
         "s": "Near Foot of the ramp"
+      }
+    },
+    {
+      "time": "4 Sep",
+      "title": "La Unión receives new orders",
+      "why": "After the loss of Olette, Ricardos sends La Unión towards Villefranche with two battalions and horse. The Spanish journal orders him to occupy the approaches. It gives no time for his arrival.",
+      "caption": "The relief is directed towards Villefranche",
+      "focus": "Villefranche",
+      "watch": {
+        "un": "Approaches from down the valley",
+        "cr": "Reaches the fortress",
+        "n": "Has stopped the pursuit"
+      },
+      "paths": {
+        "un": [
+          [
+            0,
+            99,
+            -55
+          ],
+          [
+            0.96,
+            83,
+            -47
+          ]
+        ]
+      },
+      "locations": {
+        "un": "Northeast of Villefranche"
       }
     }
   ],
