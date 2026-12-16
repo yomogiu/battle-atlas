@@ -500,6 +500,21 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
       else field(working, 'overview', 'Overview', 3);
       field(working, 'accuracy', 'Reconstruction limits', 3);
       if (!working.terrain?.preset) {
+        select(
+          'Ground cover',
+          [
+            ['', 'Fields and pastures'],
+            ['upland', 'Mountain pasture and rock'],
+            ['alpine', 'Rock and high snow'],
+          ],
+          working.terrain?.surface ?? '',
+          (surface) => {
+            const spec = (working.terrain ??= {});
+            if (surface) spec.surface = surface;
+            else delete spec.surface;
+            markEdit();
+          }
+        );
         const add = row();
         select(
           'Add map feature',

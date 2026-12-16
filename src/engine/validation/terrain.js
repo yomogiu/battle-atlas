@@ -23,7 +23,7 @@ function coastCheck(spec) {
 }
 
 function terrainCheck(spec, presets) {
-  obj(spec, 'terrain', 'seed preset sea islands coasts hills rivers roads woods farms bridges walls');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts hills rivers roads woods farms bridges walls');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -32,6 +32,8 @@ function terrainCheck(spec, presets) {
     return;
   }
   if ('sea' in spec) check(typeof spec.sea === 'boolean', 'sea must be true or false.');
+  if ('surface' in spec)
+    check(['upland', 'alpine'].includes(spec.surface), 'Choose an upland or alpine surface.');
   coastCheck(spec);
   for (const island of list(spec.islands ?? [], 'islands', 0, 24)) {
     check(spec.sea, 'Islands need a sea.');

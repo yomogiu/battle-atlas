@@ -3,6 +3,7 @@ import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water } from '..
 import { house } from './buildings.js';
 import { coastMesh, landDepth } from './coast.js';
 import { Landscape } from './landscape.js';
+import { mountainSurface } from './surface.js';
 
 // Terrain motifs in atlas coordinates. Each field is generated once per visit.
 // Explicit landforms take precedence over procedural field and tree decoration.
@@ -22,23 +23,27 @@ function makeField(spec) {
     ? (x, z) => height(x, z, landDepth(spec, x, z))
     : (x, z) => height(x, z, 6));
   W.hasRelief = hills.length > 0;
+  const surface = spec.surface && mountainSurface(spec.surface);
+  function face(p, material, uv) {
+    W.face(p, typeof material === 'function' ? material(p) : material, uv);
+  }
   // A fine central mesh and coarse apron keep off-axis views covered.
   const tile = (a, b, c, d, m, dy = 0) => {
     const p = [a, b, c, d].map(([x, z]) => [x, z, H(x, z) + dy]);
     const uv = p.flatMap(([x, z]) => [x / 15, z / 15]);
-    W.face(p.slice(0, 3), m, uv.slice(0, 6));
-    W.face([p[0], p[2], p[3]], m, [...uv.slice(0, 2), ...uv.slice(4)]);
+    face(p.slice(0, 3), m, uv.slice(0, 6));
+    face([p[0], p[2], p[3]], m, [...uv.slice(0, 2), ...uv.slice(4)]);
   };
   W.ground(-1400, -1400, 2800, 2800, -45, spec.sea ? water : grass, 150, 150);
   const plots = new Map();
   function plot(x, z) {
     if (spec.sea) {
       const depth = landDepth(spec, x, z);
-      return depth < 0 ? water : depth < 3 ? sand : grass;
+      return depth < 0 ? water : depth < 3 ? sand : surface || grass;
     }
     const k = floor(x / 20) + ':' + floor(z / 16);
     if (!plots.has(k)) plots.set(k, r() < 0.31 ? grass : W.pick(fieldPalette));
-    return plots.get(k);
+    return surface || plots.get(k);
   }
   const stops = [];
   for (let i = -460; i < 460; i += i < -120 || i >= 120 ? 10 : 2.5) stops.push(i);
@@ -47,10 +52,10 @@ function makeField(spec) {
       const corners = polygon.map(([x, z, depth]) => [x, z, height(x, z, depth)]);
       for (let i = 2; i < corners.length; i++) {
         const tri = [corners[0], corners[i - 1], corners[i]];
-        W.face(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
+        face(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
       }
     };
-    coastMesh(spec, stops, draw, water, sand, grass);
+    coastMesh(spec, stops, draw, water, sand, surface || grass);
   } else {
     for (let i = 1; i < stops.length; i++)
       for (let j = 1; j < stops.length; j++) {
