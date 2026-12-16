@@ -1789,6 +1789,56 @@ test('the British pass Lannoy before the main garrison escapes through the Tourn
   assert.deepEqual(unit(b, 'he').pos.at(-1), p.Templeuve);
 });
 
+test('the Breucq column reaches Fresnoy as York loses access to both brigades', () => {
+  const b = studies.get('fresnoy');
+  const p = b.pack.places;
+  assert.deepEqual(b.pack.scenes[1].paths.no[1].slice(1, 3), p['Pont du Breucq']);
+  assert.deepEqual(unit(b, 'fr').pos[3], p.Fresnoy);
+  assert.ok(unit(b, 'cg').pos[3][0] < p.Fresnoy[0]);
+  assert.deepEqual(unit(b, 'yo').pos.at(-1), p.Wattrelos);
+});
+
+test('the Coldstream rejoin the march from Mouvaux before Wilson leaves the village', () => {
+  const b = studies.get('mouvaux-retreat');
+  const p = b.pack.places;
+  assert.ok(unit(b, 'co').pos[3][0] > unit(b, 'gu').pos[3][0]);
+  assert.ok(distance(unit(b, 'rg').pos[4], p['East entrance']) < 4);
+  assert.ok(distance(unit(b, 'rg').pos[5], p['West edge']) < 4);
+});
+
+test('at Roubaix the rear guard follows the hussars around the fork and over the stream', () => {
+  const b = studies.get('roubaix');
+  const p = b.pack.places;
+  const crossing = b.pack.scenes[5].paths;
+  const times = ['hs', 'pt', 'sx', 'wi'].map((id) =>
+    crossing[id].find(([, x, z]) => distance([x, z], p.Bridge) === 0)[0]
+  );
+  assert.deepEqual(times, [...times].sort((a, b) => a - b));
+  assert.deepEqual(unit(b, 'tr').pos[5], p['Blocked road']);
+  assert.ok(unit(b, 'wi').pos[6][0] < p['West ditch'][0]);
+});
+
+test('Fox leaves the Lannoy road with the 14th, 37th and 53rd for Leers', () => {
+  const b = studies.get('fox-leers');
+  const p = b.pack.places;
+  const side = b.pack.orderOfBattle.sides[1];
+  assert.equal(side.people, 1120);
+  assert.deepEqual(side.units[0].roster.map((r) => r.name), ['14th Foot', '37th Foot', '53rd Foot']);
+  assert.deepEqual(unit(b, 'ro').pos[2], p['Rue du Bois']);
+  assert.deepEqual(unit(b, 'fo').pos.at(-1), p.Leers);
+});
+
+test('at Leers Wackenitz leaves the second line and the Hungarian reserve comes away last', () => {
+  const b = studies.get('leers');
+  const p = b.pack.places;
+  const second = unit(b, 'se').pos;
+  assert.deepEqual(second[3], p['Left rear']);
+  assert.ok(second[4][0] < unit(b, 'fi').pos[4][0]);
+  assert.ok(second[5][0] > second[4][0]);
+  assert.ok(unit(b, 'hg').pos[6][1] < p.Leers[1]);
+  assert.ok(distance(unit(b, 'hg').pos[7], p.Néchin) < 5);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
