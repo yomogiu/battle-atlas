@@ -28,6 +28,26 @@
       "Arthur Chuquet · Hoche et la lutte pour l'Alsace, ch. 8",
       "https://www.mediterranee-antique.fr/Auteurs/Fichiers/ABC/Chuquet/G_Revolution/T09/Hoche_8.htm",
       "Conditions in blockaded Landau and the rival authorities in the garrison."
+    ],
+    [
+      "Jean-de-Dieu Soult · Mémoires du maréchal-général Soult, I",
+      "https://archive.org/details/mmoiresdumarcha14soulgoog/page/n114/mode/2up",
+      "Pp. 90–94. Hoche’s order of 5 Nivôse at Tieffenbach on p. 91 names four battalions and the commanders on either side of Soult. Letters from Championnet and Jacopin follow."
+    ],
+    [
+      "Laurent de Gouvion Saint-Cyr · Mémoires sur les campagnes des armées du Rhin et de Rhin-et-Moselle, I",
+      "https://archive.org/details/memoirescampag01gouv",
+      "Ch. XI, pp. 183–196. The mountain division and the three divisions of the Rhine on the Geisberg, dispositions near Altenstadt, Michaud and the entry into Lauterbourg on the 27th."
+    ],
+    [
+      "George F. Nafziger · 793LCK · French Army of the Rhine, 17-18 December 1793",
+      "https://web.archive.org/web/20161222182040id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793LCK.pdf",
+      "Pp. 1–2. Divisions of the Rhine on 17–18 December. The brigade of Soult belongs to the other army."
+    ],
+    [
+      "George F. Nafziger · 793LAG · Austrian Army at Geisberg, 26 December 1793",
+      "https://web.archive.org/web/20161222181931id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793LAG.pdf",
+      "P. 1. Austrian table for 26 December. Compare the strengths of Jordis, Kospoth, Aufsess and the detachment under Hohenlohe with the projected advance."
     ]
   ],
   "view": [
@@ -444,7 +464,7 @@
         "units": [
           {
             "id": "jac",
-            "name": "Brigades before the Pigeonnier",
+            "name": "Left before the Pigeonnier",
             "short": "Jacopin",
             "kind": "Mountain wing",
             "commanders": [
@@ -465,14 +485,64 @@
                 "role": "Left in the attack of the 25th"
               },
               {
-                "name": "Soult",
-                "role": "Middle brigade"
-              },
-              {
-                "name": "Championnet",
-                "role": "On Soult’s right"
+                "name": "Saint-Cyr and Grenier",
+                "role": "On the 26th Grenier’s brigade went toward Nothweiler, outside this map."
               }
             ]
+          },
+          {
+            "id": "sou",
+            "name": "Soult’s detached brigade",
+            "short": "Soult",
+            "kind": "Centre at the pass",
+            "commanders": [
+              "Nicolas Jean-de-Dieu Soult"
+            ],
+            "note": "Hoche’s order of 5 Nivôse places Soult between Jacopin on the left and Championnet on the right. The brigade reached the high ground. Fighting continued into the night.",
+            "at": [
+              -65,
+              15
+            ],
+            "location": "South of Climbach",
+            "icon": "guard",
+            "columns": 3,
+            "rows": 2,
+            "roster": [
+              {
+                "name": "55th Line",
+                "role": "One battalion"
+              },
+              {
+                "name": "1st Cher",
+                "role": "Volunteers"
+              },
+              {
+                "name": "17th Light Infantry",
+                "role": "One battalion"
+              },
+              {
+                "name": "2nd Haute-Saône",
+                "role": "Volunteers"
+              }
+            ]
+          },
+          {
+            "id": "ch",
+            "name": "Championnet’s command",
+            "short": "Championnet",
+            "kind": "Right at the pass",
+            "commanders": [
+              "Jean-Étienne Championnet"
+            ],
+            "note": "Soult had to maintain contact on this flank. The accounts give the order on the ridge more clearly than the exact ground each group reached.",
+            "at": [
+              -57,
+              22
+            ],
+            "location": "Southeast of Climbach",
+            "icon": "guard",
+            "columns": 3,
+            "rows": 2
           },
           {
             "id": "hat",
@@ -490,7 +560,21 @@
             "location": "Southwest of Steinseltz",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "33rd Line",
+                "role": "Both battalions on Hatry’s 17–18 December list. One also appears with the infantry of the centre."
+              },
+              {
+                "name": "1st Battalions of the 13th and 24th, 2nd of the 2nd and 103rd",
+                "role": "Other line battalions with Hatry in the return"
+              },
+              {
+                "name": "2nd Dordogne, 2nd Moselle, 4th Manche and 5th Meuse",
+                "role": "Volunteers in the earlier list"
+              }
+            ]
           },
           {
             "id": "cen",
@@ -542,7 +626,21 @@
             "location": "East of Riedseltz",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "6th and 7th Light, 9th, 10th and 15th Vosges",
+                "role": "Division list, 17–18 December. The composition of the 4,000 is uncertain."
+              },
+              {
+                "name": "27th and 105th Line",
+                "role": "Both battalions of each in the division list"
+              },
+              {
+                "name": "2nd Battalion, 46th and 2nd Battalion, 13th",
+                "role": "Other line battalions in the division"
+              }
+            ]
           },
           {
             "id": "mi",
@@ -560,7 +658,21 @@
             "location": "South of Schleithal",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "1st Battalions, 3rd and 46th Line, 2nd Battalion, 93rd",
+                "role": "Line battalions on 17–18 December"
+              },
+              {
+                "name": "1st and 6th Doubs, 1st Ain and 4th Saône-et-Loire",
+                "role": "Among the seven volunteer battalions listed"
+              },
+              {
+                "name": "10th Chasseurs, 4th and 8th Dragoons",
+                "role": "Division cavalry in the same return"
+              }
+            ]
           },
           {
             "id": "de",
@@ -578,7 +690,21 @@
             "location": "South of Lauterbourg",
             "icon": "guard",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "11th and 12th Light, Chasseurs du Rhin",
+                "role": "From the 17–18 December advance guard list"
+              },
+              {
+                "name": "75th Line and 1st Battalion, 88th",
+                "role": "Both battalions of the 75th listed"
+              },
+              {
+                "name": "2nd Battalions, 3rd and 37th",
+                "role": "Other line battalions on the earlier list"
+              }
+            ]
           }
         ]
       },
@@ -590,7 +716,7 @@
           "Dagobert von Wurmser",
           "Duke of Brunswick"
         ],
-        "commandNote": "The plan paired Kospoth and Aufsess at Oberseebach with a Prussian column under Hohenlohe. The command was divided. Brunswick later led part of the Austrian reserve himself.",
+        "commandNote": "Kospoth, Aufsess and Hohenlohe were to advance in three columns. The list assigns Archduke Ferdinand to Kospoth and calls him Kosroth. The retreat broke up the original dispositions.",
         "units": [
           {
             "id": "jo",
@@ -608,7 +734,25 @@
             "location": "Near Geisberg",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Kaiser and Huff Infantry",
+                "role": "Two battalions each in the division list"
+              },
+              {
+                "name": "Thurn, Tersy, Preiss and Székely",
+                "role": "One battalion each. Tersy also appears as Terzy."
+              },
+              {
+                "name": "Serbian corps and grenadiers",
+                "role": "One battalion and six battalions respectively"
+              },
+              {
+                "name": "Kaiser Dragoons, Mack Cuirassiers and Hessians",
+                "role": "Six, six and two squadrons. The return totals fifteen battalions and fourteen squadrons for Jordis."
+              }
+            ]
           },
           {
             "id": "fu",
@@ -630,11 +774,11 @@
             "roster": [
               {
                 "name": "Archduke Ferdinand",
-                "role": "Regiment on the summit"
+                "role": "Three battalions listed under Kospoth. Chuquet puts men of this regiment on the crest."
               },
               {
                 "name": "Terzy",
-                "role": "One battalion"
+                "role": "One battalion called Tersy on the list under Jordis."
               }
             ]
           },
@@ -657,12 +801,12 @@
             "rows": 1,
             "roster": [
               {
-                "name": "Wallachians",
-                "role": "In the initial recoil"
+                "name": "Wallachian horse",
+                "role": "In the first recoil. The Wallachian entry in the table is infantry."
               },
               {
                 "name": "Waldeck Dragoons",
-                "role": "A corporal helped Wurmser escape"
+                "role": "A corporal helped Wurmser escape. The list gives six squadrons under Aufsess."
               }
             ]
           },
@@ -717,7 +861,17 @@
               -9
             ],
             "location": "Northeast of Pigeonnier",
-            "icon": "rider"
+            "icon": "rider",
+            "roster": [
+              {
+                "name": "Kospoth",
+                "role": "Six battalions and eight squadrons in the plan. The table groups more men with him."
+              },
+              {
+                "name": "Hohenlohe",
+                "role": "Two Prussian battalions and fifteen squadrons in the plan. The Austrian list also attaches Lascy and De Vins."
+              }
+            ]
           },
           {
             "id": "au",
@@ -735,7 +889,21 @@
             "location": "South of Lauter",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Gyulai, Lascy and Wallis",
+                "role": "Two, one and two line battalions. The list uses Julay and Auszetz."
+              },
+              {
+                "name": "Gyulai Free Corps and Condé’s men",
+                "role": "One additional battalion of the free corps, two battalions and two squadrons from Condé"
+              },
+              {
+                "name": "Erdődy, Leopold, Waldeck and carabiniers",
+                "role": "Eight, four, six and six squadrons in the return. The plan assigns only twelve to the column."
+              }
+            ]
           },
           {
             "id": "lt",
@@ -757,13 +925,838 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "Jordis’s list totals fifteen battalions and fourteen squadrons, matching Chuquet. Aufsess’s allocation differs sharply from the cancelled order. The French return is eight days earlier. Hoche’s signed order gives the four battalions actually assigned to Soult on the 25th.",
+      "sources": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Armies of the Moselle and Rhine",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lazare Hoche",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Austrian and Prussian armies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dagobert von Wurmser",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "jac": {
+          "name": "Left before the Pigeonnier",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Baptiste Jacopin",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Jacopin",
+              "role": "Left in the attack of the 25th",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Saint-Cyr and Grenier",
+              "role": "On the 26th Grenier’s brigade went toward Nothweiler, outside this map.",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "sou": {
+          "name": "Soult’s detached brigade",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas Jean-de-Dieu Soult",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "55th Line",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "1st Cher",
+              "role": "Volunteers",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "17th Light Infantry",
+              "role": "One battalion",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "2nd Haute-Saône",
+              "role": "Volunteers",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "ch": {
+          "name": "Championnet’s command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Étienne Championnet",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "hat": {
+          "name": "Hatry’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques Maurice Hatry",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "33rd Line",
+              "role": "Both battalions on Hatry’s 17–18 December list. One also appears with the infantry of the centre.",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "1st Battalions of the 13th and 24th, 2nd of the 2nd and 103rd",
+              "role": "Other line battalions with Hatry in the return",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "2nd Dordogne, 2nd Moselle, 4th Manche and 5th Meuse",
+              "role": "Volunteers in the earlier list",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "cen": {
+          "name": "Infantry of the centre",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lazare Hoche",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "33rd and 102nd Line",
+              "role": "Battalions named in the assault",
+              "rating": "documented",
+              "sources": [
+                1,
+                6
+              ]
+            },
+            {
+              "name": "2nd Doubs",
+              "role": "Blondeau’s battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Chaumont",
+              "role": "Volunteer battalion",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "The earlier return has the 33rd with Hatry. The four battalions come from Chuquet’s note 7 on the assault."
+        },
+        "fer": {
+          "name": "Ferino’s detachments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "people": {
+            "value": 4000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Pierre Marie Barthélemy Ferino",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "6th and 7th Light, 9th, 10th and 15th Vosges",
+              "role": "Division list, 17–18 December. The composition of the 4,000 is uncertain.",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "27th and 105th Line",
+              "role": "Both battalions of each in the division list",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "2nd Battalion, 46th and 2nd Battalion, 13th",
+              "role": "Other line battalions in the division",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "mi": {
+          "name": "Michaud’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Claude Ignace François Michaud",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Battalions, 3rd and 46th Line, 2nd Battalion, 93rd",
+              "role": "Line battalions on 17–18 December",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "1st and 6th Doubs, 1st Ain and 4th Saône-et-Loire",
+              "role": "Among the seven volunteer battalions listed",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "10th Chasseurs, 4th and 8th Dragoons",
+              "role": "Division cavalry in the same return",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "de": {
+          "name": "Desaix’s division",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Charles Antoine Desaix",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "11th and 12th Light, Chasseurs du Rhin",
+              "role": "From the 17–18 December advance guard list",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "75th Line and 1st Battalion, 88th",
+              "role": "Both battalions of the 75th listed",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "2nd Battalions, 3rd and 37th",
+              "role": "Other line battalions on the earlier list",
+              "rating": "limited",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "jo": {
+          "name": "Austrian main line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General Jordis",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Kaiser and Huff Infantry",
+              "role": "Two battalions each in the division list",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Thurn, Tersy, Preiss and Székely",
+              "role": "One battalion each. Tersy also appears as Terzy.",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Serbian corps and grenadiers",
+              "role": "One battalion and six battalions respectively",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Kaiser Dragoons, Mack Cuirassiers and Hessians",
+              "role": "Six, six and two squadrons. The return totals fifteen battalions and fourteen squadrons for Jordis.",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "fu": {
+          "name": "Last troops on the height",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General Funk",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Archduke Ferdinand",
+              "role": "Three battalions listed under Kospoth. Chuquet puts men of this regiment on the crest.",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Terzy",
+              "role": "One battalion called Tersy on the list under Jordis.",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "wal": {
+          "name": "Imperial mounted troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dagobert von Wurmser",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Wallachian horse",
+              "role": "In the first recoil. The Wallachian entry in the table is infantry.",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Waldeck Dragoons",
+              "role": "A corporal helped Wurmser escape. The list gives six squadrons under Aufsess.",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "res": {
+          "name": "Jordis’s reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jordis",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "note": "These eight battalions are part of Jordis’s strength. The accounts do not identify all eight."
+        },
+        "go": {
+          "name": "Pigeonnier garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel von Götz",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "br": {
+          "name": "Brunswick and staff",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Kospoth",
+              "role": "Six battalions and eight squadrons in the plan. The table groups more men with him.",
+              "rating": "disputed",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Hohenlohe",
+              "role": "Two Prussian battalions and fifteen squadrons in the plan. The Austrian list also attaches Lascy and De Vins.",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "au": {
+          "name": "Aufsess’s column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General von Aufsess",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Gyulai, Lascy and Wallis",
+              "role": "Two, one and two line battalions. The list uses Julay and Auszetz.",
+              "rating": "disputed",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Gyulai Free Corps and Condé’s men",
+              "role": "One additional battalion of the free corps, two battalions and two squadrons from Condé",
+              "rating": "limited",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Erdődy, Leopold, Waldeck and carabiniers",
+              "role": "Eight, four, six and six squadrons in the return. The plan assigns only twelve to the column.",
+              "rating": "disputed",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "lt": {
+          "name": "Lauterbourg detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Schlegelhoffer",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
       "time": "25 Dec",
       "title": "The mountain post still holds",
-      "why": "Jacopin renews an attack that failed the day before. His men return to Climbach. In the evening the Allies agree on an advance out from their line next morning.",
+      "why": "Jacopin’s first battalions are surprised. Soult reaches the heights between Jacopin and Championnet. The three commands cannot move together. Fighting lasts into the night.",
       "cues": [
         [
           0.0,
@@ -778,8 +1771,9 @@
       ],
       "watch": {
         "jac": "Approach the post and withdraw",
-        "go": "Keep possession of the pass",
-        "jo": "Hold the front above the town"
+        "sou": "Reach the heights in the middle",
+        "ch": "Keep to Soult’s right",
+        "go": "Hold the pass"
       },
       "paths": {
         "jac": [
@@ -789,19 +1783,55 @@
             8
           ],
           [
-            0.46,
+            0.39,
             -53,
-            2
+            0
           ],
           [
-            0.93,
+            0.88,
             -65,
             8
+          ]
+        ],
+        "sou": [
+          [
+            0,
+            -65,
+            15
+          ],
+          [
+            0.52,
+            -46,
+            6
+          ],
+          [
+            0.98,
+            -61,
+            16
+          ]
+        ],
+        "ch": [
+          [
+            0,
+            -57,
+            22
+          ],
+          [
+            0.53,
+            -39,
+            11
+          ],
+          [
+            0.91,
+            -52,
+            20
           ]
         ]
       },
       "locations": {
-        "jac": "Climbach"
+        "jac": "Climbach",
+        "sou": "Southeast of Climbach",
+        "ch": "Southeast of Climbach"
       },
       "smoke": [
         [
@@ -832,6 +1862,10 @@
         "fer": "Approach on the right",
         "br": "Return to the pass"
       },
+      "exit": [
+        "sou",
+        "ch"
+      ],
       "move": {
         "au": [
           43,

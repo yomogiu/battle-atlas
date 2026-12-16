@@ -973,6 +973,21 @@ test('At Pirmasens the Guards follow Brunswick and the pursuit separates at the 
   assert(b.pack.places.Gersbach[1] < z && z < b.pack.places.Winzeln[1]);
 });
 
+test('Ambert’s overnight march sends Paillard to Huet, and Soult stays between the two wings at the pass', () => {
+  const b = studies.get('kaiserslautern');
+  const p = unit(b, 'pa');
+  assert.equal(p.pos[3], null);
+  assert(p.pos[4][1] < b.pack.places.Otterbach[1]);
+  assert(distance(p.pos[5], unit(b, 'hu').pos[5]) < 6);
+  const g = studies.get('geisberg');
+  const { jac, sou, ch } = g.story[0].paths;
+  for (const i of [0, 1, 2]) {
+    assert(jac[i][2] < sou[i][2] && sou[i][2] < ch[i][2]);
+  }
+  assert.equal(unit(g, 'sou').roster.length, 4);
+  assert.equal(unit(g, 'sou').pos[1], null);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -11,7 +11,7 @@
     "Hoche turned away from Kaiserslautern. He sent Taponier over the Vosges by Bitche to reach the right of Wurmser’s army while Pichegru kept it engaged on the Moder. The first French troops from the west came through the Jägerthal on 8 December. The fight for the ridge beyond took a fortnight.",
     "The loss of Frœschwiller on the 22nd drove Hotze back across the Sauer and left the neighbouring posts exposed. Wurmser gave up the Moder position. The Prussians at Lembach could no longer count on the Austrians holding the hill of Notre-Dame."
   ],
-  "review": "Rickard has the Austrians falling back to Wœrth on 18 December. The daily account in Chuquet leaves Funk in possession after the fighting on the 18th and gives the capture of Frœschwiller to Hoche on the 22nd. His account counts three divisions in the main advance. The symbols show their leading groups without assigning a whole division to each path.",
+  "review": "Soult describes success at Reichshoffen on the 18th. Chuquet keeps Huff there until news of the loss of Frœschwiller on the 22nd. The map shows Soult coming down the valley on the 18th and the final French entry on the 22nd.",
   "accuracy": "The map spans the approaches of 8–18 December and the decisive action on the 22nd. It widens the space between the wood, village and Sauer. The cavalry track illustrates the turn around the village. The exact circuit and the distribution of Hoche’s divisions between the two valleys remain uncertain. The approach from Bitche and withdrawal toward Haguenau continue off the map.",
   "sources": [
     [
@@ -23,6 +23,31 @@
       "J. Rickard · Battle of Froeschwiller, 18-22 December 1793",
       "https://www.historyofwar.org/articles/battles_froeschwiller.html",
       "The change of direction after Kaiserslautern, the earlier fighting on the Moder and contact between the two French armies."
+    ],
+    [
+      "Jean-de-Dieu Soult · Mémoires du maréchal-général Soult, I",
+      "https://archive.org/details/mmoiresdumarcha14soulgoog/page/n109/mode/2up",
+      "Pp. 85–89. Soult calls his battalion the 3rd Haut-Rhin, with fifty horse. He locates his party at Reichshoffen on the 18th and above Langensoultzbach afterward."
+    ],
+    [
+      "R. W. Phipps · The Armies of the First French Republic, vol. 2",
+      "https://archive.org/details/armiesoffirstfre0000phip",
+      "Soult’s first command, Jacob’s division and Lefebvre replacing him. Phipps identifies only two of the three divisions on the 22nd and qualifies both."
+    ],
+    [
+      "Georges Six · Dictionnaire biographique des généraux et amiraux français de la Révolution et de l’Empire, vol. 1 (1934)",
+      "https://archive.org/details/dictionnaire-biographique-des-generaux-et-t-1",
+      "Jacob, Philippe-Joseph, suspension on 18 December. Paul-Alexis Dubois, in the advance guard of the Moselle and wounded at Wœrth on 22 December."
+    ],
+    [
+      "George F. Nafziger · 793KDJ · Austrian forces under Wurmser, November 1793",
+      "https://web.archive.org/web/20161223083102id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793KDJ.pdf",
+      "P. 1. Earlier columns in Alsace. Two battalions each of Huff and Preiss in Splény’s sixth column in November."
+    ],
+    [
+      "George F. Nafziger · 793LAG · Austrian Army at Geisberg, 26 December 1793",
+      "https://web.archive.org/web/20161222181931id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793LAG.pdf",
+      "P. 1. Four days after Frœschwiller. Thurn, Kaiser, Huff, Székely, Preiss and the Serbian corps appear under Jordis."
     ]
   ],
   "view": [
@@ -418,24 +443,29 @@
             "rows": 2,
             "roster": [
               {
-                "name": "4th Haut-Rhin",
-                "role": "Battalion under Nicolas Soult at the Jägerthal"
+                "name": "Haut-Rhin volunteers",
+                "role": "Soult names the 3rd Battalion. Chuquet names the 4th."
+              },
+              {
+                "name": "Mounted detachment",
+                "role": "Fifty riders in Soult’s account"
               },
               {
                 "name": "Helmstetter and local guides",
-                "role": "With the advance through the valleys"
+                "role": "With Taponier through the valleys"
               }
             ]
           },
           {
             "id": "ja",
-            "name": "Jacob’s contingent",
-            "short": "Jacob",
+            "name": "Niederbronn contingent",
+            "short": "French right",
             "kind": "Western approach",
             "commanders": [
-              "General Jacob"
+              "Philippe-Joseph Jacob",
+              "François Joseph Lefebvre"
             ],
-            "note": "Jacob was to cooperate on the right of Taponier. He reported a broken route and a river across his march on 15 December.",
+            "note": "Jacob reported an impassable road and an unbridged river on 15 December. Lefebvre took over before the final advance. The last marker follows the occupation of Reichshoffen.",
             "at": [
               -69,
               3
@@ -453,7 +483,21 @@
                 "name": "14th Cavalry",
                 "role": "Assigned with the infantry in November"
               }
-            ]
+            ],
+            "commandNote": "The roster refers to the 23 November detachment. Hatry later supplied two battalions to Jacob. Six dates Jacob’s suspension to 18 December."
+          },
+          {
+            "id": "s",
+            "name": "Soult’s detachment",
+            "short": "Soult",
+            "kind": "From Jägerthal",
+            "commanders": [
+              "Nicolas Jean-de-Dieu Soult"
+            ],
+            "note": "On the 18th Soult brought his scouts down the valley by Hammer-Jägerthal to Reichshoffen. He then turned back toward Langensoultzbach to make contact with Grangeret.",
+            "icon": "veteran",
+            "columns": 3,
+            "rows": 1
           },
           {
             "id": "main",
@@ -466,7 +510,13 @@
             "note": "The leading groups entered the village between eleven and noon. The rest of the infantry filled the interval behind them.",
             "icon": "guard",
             "columns": 5,
-            "rows": 3
+            "rows": 3,
+            "roster": [
+              {
+                "name": "Three divisions",
+                "role": "Chuquet gives the number. Phipps provisionally includes Taponier and Lefebvre."
+              }
+            ]
           },
           {
             "id": "hor",
@@ -530,7 +580,17 @@
             "location": "Near Jägerthal",
             "icon": "swiss",
             "columns": 3,
-            "rows": 1
+            "rows": 1,
+            "roster": [
+              {
+                "name": "Jägerthal camp",
+                "role": "Two battalions according to Soult"
+              },
+              {
+                "name": "Hesse-Darmstadt",
+                "role": "Two battalions between Mattstall and Langensoultzbach in Chuquet’s opening dispositions"
+              }
+            ]
           },
           {
             "id": "th",
@@ -563,7 +623,13 @@
             "location": "Frœschwiller",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Emperor’s Regiment · Kaiser",
+                "role": "One battalion at Nehwiller on the 11th. Two companies at the village entrance on the 22nd."
+              }
+            ]
           },
           {
             "id": "ros",
@@ -581,7 +647,13 @@
             "location": "East of West wood",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Kaiser Infantry",
+                "role": "Nine companies between the wood and the village"
+              }
+            ]
           },
           {
             "id": "wood",
@@ -621,7 +693,13 @@
             "location": "Near Reichshoffen",
             "icon": "swiss",
             "columns": 4,
-            "rows": 2
+            "rows": 2,
+            "roster": [
+              {
+                "name": "Huff Infantry",
+                "role": "Two battalions in the November column and again on the 26 December list. Latscher led one on the 18th."
+              }
+            ]
           },
           {
             "id": "pr",
@@ -638,7 +716,538 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      "summary": "The battalion number at Jägerthal and the date of the loss of Reichshoffen differ in Soult and Chuquet. The November and late December lists bracket the fighting. They support regimental identities but do not establish the number of men left at each post on 22 December.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Army of the Moselle",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lazare Hoche",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Austrian right and Prussian posts",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dagobert von Wurmser",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "ta": {
+          "name": "Taponier’s leading troops",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexandre Taponier",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Haut-Rhin volunteers",
+              "role": "Soult names the 3rd Battalion. Chuquet names the 4th.",
+              "rating": "disputed",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Mounted detachment",
+              "role": "Fifty riders in Soult’s account",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Helmstetter and local guides",
+              "role": "With Taponier through the valleys",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "ja": {
+          "name": "Niederbronn contingent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Philippe-Joseph Jacob",
+              "rating": "documented",
+              "sources": [
+                1,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "François Joseph Lefebvre",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Infantry",
+              "role": "Five battalions in the Niederbronn detachment",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "14th Cavalry",
+              "role": "Assigned with the infantry in November",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Soult’s detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Nicolas Jean-de-Dieu Soult",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "main": {
+          "name": "Hoche’s assaulting infantry",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lazare Hoche",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Three divisions",
+              "role": "Chuquet gives the number. Phipps provisionally includes Taponier and Lefebvre.",
+              "rating": "documented",
+              "sources": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "hor": {
+          "name": "Dubois’s mounted regiments",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Paul-Alexis Dubois",
+              "rating": "documented",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "2nd Carabiniers",
+              "role": "Heavy cavalry",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "3rd Hussars",
+              "role": "Light cavalry",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "14th Dragoons",
+              "role": "Dragoons",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "lem": {
+          "name": "Lembach column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "post": {
+          "name": "Advance posts in the valleys",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Jägerthal camp",
+              "role": "Two battalions according to Soult",
+              "rating": "documented",
+              "sources": [
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Hesse-Darmstadt",
+              "role": "Two battalions between Mattstall and Langensoultzbach in Chuquet’s opening dispositions",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "th": {
+          "name": "Thurn battalion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "em": {
+          "name": "Imperial infantry at the entrance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Friedrich von Hotze",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Emperor’s Regiment · Kaiser",
+              "role": "One battalion at Nehwiller on the 11th. Two companies at the village entrance on the 22nd.",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "ros": {
+          "name": "Emperor’s Regiment in the works",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Roselmini",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Kaiser Infantry",
+              "role": "Nine companies between the wood and the village",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "wood": {
+          "name": "Light troops and support",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "Székely and Serbian troops",
+              "role": "Woodland posts",
+              "rating": "documented",
+              "sources": [
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Preiss",
+              "role": "One supporting battalion",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "huf": {
+          "name": "Huff Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "roster": [
+            {
+              "name": "Huff Infantry",
+              "role": "Two battalions in the November column and again on the 26 December list. Latscher led one on the 18th.",
+              "rating": "documented",
+              "sources": [
+                1,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "pr": {
+          "name": "Prussian northern position",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Brunswick",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -648,7 +1257,7 @@
       "cues": [
         [
           0.0,
-          "Soult and the volunteers from the Haut-Rhin help take the valley.",
+          "Soult and the Haut-Rhin volunteers help take the valley.",
           "Jägerthal"
         ],
         [
@@ -791,11 +1400,11 @@
     {
       "time": "15–18 Dec",
       "title": "The first attempts fail",
-      "why": "Jacob and Taponier cannot keep their movements together on difficult roads. Several days of fighting leave the Austrians exhausted but still in the villages. Brunswick takes charge of Lembach.",
+      "why": "Jacob misses the rendezvous on 15 December. Three days later Soult comes down the valley to join the fighting at Reichshoffen. The Austrians still hold Frœschwiller.",
       "cues": [
         [
           0.0,
-          "The French cannot dislodge Huff from the western village.",
+          "Taponier sets Jacob’s troops in motion too late. Lefebvre takes over the division.",
           "Reichshoffen"
         ],
         [
@@ -805,7 +1414,8 @@
         ]
       ],
       "watch": {
-        "ja": "Approach Reichshoffen",
+        "ja": "Move late from camp",
+        "s": "Descend from Jägerthal",
         "ta": "Test the village approaches",
         "pr": "Cover Lembach"
       },
@@ -815,13 +1425,24 @@
           -44
         ]
       },
-      "move": {
-        "ja": [
-          -51,
-          11
-        ]
-      },
       "paths": {
+        "s": [
+          [
+            0,
+            -34,
+            -32
+          ],
+          [
+            0.43,
+            -36,
+            11
+          ],
+          [
+            0.91,
+            4,
+            -32
+          ]
+        ],
         "ta": [
           [
             0,
@@ -840,8 +1461,15 @@
           ]
         ]
       },
+      "move": {
+        "ja": [
+          -51,
+          11
+        ]
+      },
       "locations": {
         "pr": "West of Lembach",
+        "s": "Northwest of Langensoultzbach",
         "ja": "Northwest of Reichshoffen",
         "ta": "Near Nehwiller"
       },
@@ -874,6 +1502,9 @@
         "em": "Cover the entrance",
         "ta": "Close from Nehwiller"
       },
+      "exit": [
+        "s"
+      ],
       "paths": {
         "main": [
           [

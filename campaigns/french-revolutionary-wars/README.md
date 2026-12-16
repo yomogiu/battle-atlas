@@ -62,6 +62,8 @@ At Pirmasens compare the three Brunswick battalions with the two Guard battalion
 
 Hoche first tried to get through the Prussians at [Kaiserslautern](battles/1793/kaiserslautern.json). After three days of fighting he shifted the effort across the Vosges. Follow the new approach at [Frœschwiller](battles/1793/froeschwiller.json) and then the junction of the French armies at the [Geisberg](battles/1793/geisberg.json). The allies retired beyond the Lauter and the siege of Landau ended.
 
+For the return from Otterberg, compare [Ambert’s account in Saint-Cyr, I, pp. 331–335](https://archive.org/details/memoirescampag01gouv) with Chuquet’s criticism. The two brigades reunite near the glassworks before Paillard turns toward Huet. For the next two studies, [Soult’s memoir, I, pp. 86–93](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n109/mode/2up) gives a different battalion number at Jägerthal and reproduces the order assigning four battalions to Soult between Jacopin and Championnet on 25 December.
+
 ## The Vendée and the march north of the Loire
 
 ### From the levy to Cholet
