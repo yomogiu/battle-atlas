@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 371 studies contain 17,710 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 374 studies contain 17,837 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 218 | 21 | 183 | 14 |
+| [1794](oob/1794.md) | 221 | 21 | 185 | 15 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 371 | 51 | 281 | 39 |
+| **Total** | 374 | 51 | 283 | 40 |
 
 ## 1792
 
@@ -366,10 +366,13 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [Aywaille and Sougné](oob/1794.md#aywaille) · 18 September 1794
 - [Battle of Sprimont](oob/1794.md#sprimont) · 18 September 1794
 - [Mont-roig](oob/1794.md#mont-roig) · 21 September 1794
+- [The investment of Maastricht](oob/1794.md#maastricht-investment) · 22 September – 14 October 1794
 - [Battle of Aldenhoven](oob/1794.md#aldenhoven) · 2–3 October 1794
 - [The plateau before Jülich](oob/1794.md#aldenhoven-plateau) · 2–3 October 1794
 - [The fighting at Düren](oob/1794.md#dueren) · 2 October 1794
 - [Crossing at Ratheim](oob/1794.md#ratheim) · 2–3 October 1794
+- [Sortie from Fort Sint Pieter](oob/1794.md#sint-pieter) · 10–12 October 1794
+- [Siege of Maastricht](oob/1794.md#maastricht-1794) · 14 October – 7 November 1794
 - [The western advance to Lekunberri](oob/1794.md#lekunberri) · 15–18 October 1794
 - [Delaborde at Mezkiritz](oob/1794.md#mezkiritz) · 15–17 October 1794
 - [Orbaizeta and the escape from Roncesvalles](oob/1794.md#orbaizeta) · 15–18 October 1794

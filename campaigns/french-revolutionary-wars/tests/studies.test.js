@@ -2898,6 +2898,51 @@ test('At Ratheim the first party gets across before either completed bridge or t
   assert.ok(unit(b, 'ri').pos[7][1] < 0 && unit(b, 'fr').pos[7][1] > 0);
 });
 
+test('The Maastricht investment leaves Duhesme four brigades on two banks after the departure for the Roer', () => {
+  const b = studies.get('maastricht-investment');
+  for (const id of ['fr', 'ri', 'be', 'to', 'ch']) assert.equal(unit(b, id).pos[4], null);
+  for (const id of ['da', 'po']) assert.ok(unit(b, id).pos[4][0] < 8);
+  for (const id of ['ha', 'ba']) assert.ok(unit(b, id).pos[4][0] > 25);
+  assert.ok(unit(b, 'kl').pos[7] && !unit(b, 'kl').pos[6]);
+});
+
+test('The Sint Pieter sortie reaches the plateau opposite the château and returns to the fort', () => {
+  const b = studies.get('sint-pieter');
+  const p = b.pack.places;
+  const party = unit(b, 'in').pos;
+  assert.deepEqual(party[1], p.Ravine);
+  assert.ok(party[1][0] > p.Jeker[0] && p.Neercanne[0] < p.Jeker[0]);
+  assert.deepEqual(party[2], p['Plateau post']);
+  assert.deepEqual(unit(b, 'po').pos[2], p['Rally point']);
+  assert.deepEqual(unit(b, 'po').pos[4], p['Plateau post']);
+  assert.deepEqual(party[4], p['Fort Sint Pieter']);
+  assert.equal(unit(b, 'ho').pos[5], null);
+});
+
+test('Maastricht opens the hill front two nights later and separates capitulation from departure', () => {
+  const b = studies.get('maastricht-1794');
+  const lines = b.pack.terrain.earthworks;
+  const groups = lines.filter(([first]) => first === 4);
+  assert.ok(groups.every(([, ...points]) => points.every(([, z]) => z < 50)));
+  assert.ok(groups.some(([, [x]]) => x < 0) && groups.some(([, [x]]) => x > 30));
+  assert.ok(lines.some(([first, [, z]]) => first === 5 && z > 60));
+  assert.equal(unit(b, 'so').pos[3], null);
+  assert.ok(unit(b, 'so').pos[4]);
+  const field = b.build(2), initial = field.faces.length;
+  assert.ok(field.setTerrainScene(3));
+  const banks = field.faces.length;
+  assert.ok(banks > initial);
+  assert.ok(field.setTerrainScene(4) && field.faces.length > banks);
+  assert.ok(field.setTerrainScene(2) && field.faces.length === initial);
+  const p = b.pack.places;
+  assert.ok(unit(b, 'im').pos[9][0] < p['Stone bridge'][0]);
+  assert.ok(unit(b, 'im').pos[10][0] > p['Stone bridge'][0]);
+  assert.deepEqual(unit(b, 'nl').pos[10], p.Boschpoort);
+  assert.deepEqual(unit(b, 'nl').pos[11], p['Road to Grave']);
+  assert.deepEqual(unit(b, 'im').pos[11], p['Road to Aachen']);
+  assert.ok(unit(b, 'be').pos[11][0] < p['Stone bridge'][0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
