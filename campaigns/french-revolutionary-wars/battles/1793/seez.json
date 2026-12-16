@@ -38,6 +38,11 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=45.57344,6.74626,45.69056,6.91374,urn:ogc:def:crs:EPSG::4326",
       "Course of the Isère and its northern tributaries the Versoyen and the Reclus."
+    ],
+    [
+      "George F. Nafziger · 793JBY · French Army of the Alps, Department of Mont-Blanc, forces under General de brigade Badelone, 7 October 1793",
+      "https://web.archive.org/web/20161223082916id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793JBY.pdf",
+      "The 1st Hussars, 8th Light and grenadier battalions in Badelaune’s 7 October list. The return is later than the pursuit."
     ]
   ],
   "view": [
@@ -627,7 +632,318 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          6
+        ]
+      },
+      "summary": "Pinelli names the Royal Grenadiers and the two Avogadros. The French narrative and Phipps support the date of 3 October. Badelaune’s list four days later includes the 1st Hussars and two grenadier battalions. It cannot identify the parties on both flanks at Séez.",
+      "sources": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Christophe Kellermann",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Montferrat",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Chevalier Latour",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "a": {
+          "name": "Chambarlhac’s advance",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jacques-Antoine de Chambarlhac",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "h": {
+          "name": "Mounted advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        },
+        "k": {
+          "name": "Main column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              3
+            ]
+          },
+          "commanders": [
+            {
+              "name": "François-Christophe Kellermann",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "l": {
+          "name": "Column on the left",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "r": {
+          "name": "Column on the right",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "m": {
+          "name": "Main column and train",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Duke of Montferrat",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "g": {
+          "name": "Saint-Germain guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Chevalier Latour",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Royal Grenadiers",
+              "role": "Forward defence",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Montferrat and Rockmondet",
+              "role": "Line and Swiss infantry",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Turin",
+              "role": "Grenadiers",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Captain Sappa",
+              "role": "Artillery of the rear guard",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "o": {
+          "name": "Cover on the ascent",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Avogadro di Ronco",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            },
+            {
+              "name": "Avogadro di Valdengo",
+              "rating": "documented",
+              "sources": [
+                2
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "Support on the mountain",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

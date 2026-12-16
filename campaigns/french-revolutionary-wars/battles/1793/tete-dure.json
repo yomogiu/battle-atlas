@@ -43,6 +43,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=44.35072,6.76798,44.50928,6.99002,urn:ogc:def:crs:EPSG::4326",
       "Course of the Ubayette and direction of the Rouchouse ravine."
+    ],
+    [
+      "George F. Nafziger · 793HAS · French Army of the Alps, 15 August 1793",
+      "https://web.archive.org/web/20161222181519id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793HAS.pdf",
+      "Ubaye sector on 15 August during the last part of the study. The totals cover the whole district."
+    ],
+    [
+      "George F. Nafziger · 793IAR · French forces, Camp de Tournoux, 1 September 1793",
+      "https://web.archive.org/web/20161222181613id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IAR.pdf",
+      "The distribution on 1 September, including the Isère chasseurs at Serennes. Post assignments had changed again."
     ]
   ],
   "view": [
@@ -726,7 +736,444 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "The August Ubaye section includes the 10th, 35th, 1st Basses-Alpes and 1st Isère chasseurs. The Tournoux list of 1 September separates Saint-Ours, the main camp and the detached parties. Only part of the Sautron force can be identified in the account of the climb.",
+      "sources": [
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Joseph-Marie Rogon de Carcaradec",
+              "rating": "documented",
+              "sources": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Louis-Jean-Baptiste Gouvion",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia and Austria",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "General Strassoldo",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "f": {
+          "name": "Cover at Larche",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "r": {
+          "name": "Grenadier reserve",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Battalion commander Rivrot",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Bréda",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "l": {
+          "name": "Left column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Captain Lecomte",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "i": {
+          "name": "Detachment at Sautron",
+          "identity": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "j": {
+          "name": "Second day’s attack",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "g": {
+          "name": "Western slope guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "u": {
+          "name": "Lower camp",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "v": {
+          "name": "Maison-Méane post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "p": {
+          "name": "Sautron guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 70,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Marquis Spinola",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "o": {
+          "name": "Mondovì grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count of Saint-Michel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Lieutenant Ortel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "a": {
+          "name": "5th Grenadiers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "c": {
+          "name": "Company from Mondovì",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count Montaud",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Courten detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Céberg",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Free corps",
+              "role": "50 volunteers under Radowanowich",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Fusiliers",
+              "role": "50 men in the centre",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Grenadiers",
+              "role": "50 Piedmontese under Ricca",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "e": {
+          "name": "Rouchouse detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 150,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Baron Ortel",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {

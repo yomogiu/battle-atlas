@@ -43,6 +43,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=44.35072,6.76798,44.50928,6.99002,urn:ogc:def:crs:EPSG::4326",
       "Course of the Ubayette and direction of the Rouchouse ravine."
+    ],
+    [
+      "George F. Nafziger · 793HAS · French Army of the Alps, 15 August 1793",
+      "https://web.archive.org/web/20161222181519id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793HAS.pdf",
+      "Ubaye, 15 August. The 35th, 4th Isère and 2nd Battalion of the 10th."
+    ],
+    [
+      "George F. Nafziger · 793IAR · French forces, Camp de Tournoux, 1 September 1793",
+      "https://web.archive.org/web/20161222181613id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793IAR.pdf",
+      "1 September. Saint-Ours and the Tournoux camp, with the 4th Isère now at Mirandole."
     ]
   ],
   "view": [
@@ -606,7 +616,262 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          7,
+          8
+        ]
+      },
+      "summary": "The 4th Isère, the 35th and one battalion of the 10th appear under Ubaye in August. The September list separates the two battalions of the 35th between Saint-Ours and Tournoux. The earlier action report, including Santerre’s role, is the basis for the detachments on the 26th.",
+      "sources": [
+        1,
+        2,
+        7,
+        8
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Antoine-François de Rossi",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Camille de Rossi",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Louis-Jacques Ruelle de Santerre",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Austria and the Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Count Strassoldo",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Colonel Cantu",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "i": {
+          "name": "4th Isère",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "t": {
+          "name": "Battalion of the 10th Line",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "s": {
+          "name": "Mallemort support",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis-Jacques Ruelle de Santerre",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "c": {
+          "name": "Chasseur companies",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "l": {
+          "name": "Certamussat party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "a": {
+          "name": "Reconnaissance from the pass",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "people": {
+            "value": 1000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Major Count Strassoldo",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "b": {
+          "name": "Reinforcements from the pass",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colonel Cantu",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "h": {
+          "name": "Party on the heights",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

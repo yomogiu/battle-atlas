@@ -33,6 +33,16 @@
       "SANDRE · BD TOPAGE 2024, tronçons hydrographiques",
       "https://services.sandre.eaufrance.fr/geo/topage2024?service=WFS&version=2.0.0&request=GetFeature&typeNames=sa:TronconHydrographique_FXX_Topage2024&bbox=43.95874,7.30481,44.08126,7.47519,urn:ogc:def:crs:EPSG::4326",
       "Drainage of the Gordolasque and alignments of the Graus and Planchette valleys."
+    ],
+    [
+      "George F. Nafziger · 793FAO · French Army of Italy, 7 June 1793",
+      "https://web.archive.org/web/20161224023647id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793FAO.pdf",
+      "Roquebillière and Belvédère immediately before the march, including the Marseille grenadiers and three companies of the 6th Bouches-du-Rhône."
+    ],
+    [
+      "George F. Nafziger · 793FAM · Austro-Sardinian Army, 8 June 1793",
+      "https://web.archive.org/web/20161222181311id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/793FAM.pdf",
+      "Right division. Acqui at Raous, Lombardy and Casale on the Authion. Compare the changes in the posts in the narrative."
     ]
   ],
   "view": [
@@ -651,7 +661,376 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5,
+          6
+        ]
+      },
+      "summary": "The two tables put the 5th Bouches-du-Rhône at Roquebillière and Acqui at Raus. The 50th and 42nd are in the Belvédère camp list. The narrative supplies the change from Sérurier to Micas between attacks. The camp roster is wider than a single marching column.",
+      "sources": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "sides": [
+        {
+          "name": "French Republic",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "people": {
+            "value": 3000,
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Mathieu-Philibert Sérurier",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Jean-François Micas",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kingdom of Sardinia",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Michelangelo Colli",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "General Dellera",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "m": {
+          "name": "Left column and later command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-François Micas",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "g": {
+          "name": "5th Bouches-du-Rhône",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Battalion commander Garan",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "s": {
+          "name": "Column up the Graus valley",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              2
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Mathieu-Philibert Sérurier",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "50th Line",
+              "role": "1st and 2nd battalions",
+              "rating": "limited",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "42nd Line",
+              "role": "1st and 2nd battalions",
+              "rating": "limited",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Marseille",
+              "role": "Grenadiers from both battalions",
+              "rating": "limited",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "6th Bouches-du-Rhône",
+              "role": "Three companies",
+              "rating": "limited",
+              "sources": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "Independent company",
+              "role": "One company",
+              "rating": "limited",
+              "sources": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "r": {
+          "name": "Terres Rouges post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Rosi",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "a": {
+          "name": "Ruger post",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Auda",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "p": {
+          "name": "Capelet detachment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "c": {
+          "name": "Acqui Regiment",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "h": {
+          "name": "Officer from headquarters",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count d’Aglian",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "l": {
+          "name": "Light Legion",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          }
+        },
+        "e": {
+          "name": "Reinforcements at Raus",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1
+            ]
+          },
+          "roster": [
+            {
+              "name": "8th Grenadiers",
+              "role": "Attached to the defence of the pass",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            },
+            {
+              "name": "Saluzzo Regiment",
+              "role": "Additional infantry",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
