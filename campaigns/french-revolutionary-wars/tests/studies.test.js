@@ -337,6 +337,29 @@ test('at Bàscara the two Spanish mounted columns join on the north bank before 
   assert(distance(unit(b, 'be').pos[6], b.pack.places['Borrassà']) < 4);
 });
 
+test('the two commanders leave Camprodon by different passes during the Ripoll expedition', () => {
+  const b = studies.get('ripoll');
+  const p = b.pack.places;
+  assert(distance(unit(b, 'dp').pos[2], p.Ripoll) < 5);
+  assert(distance(unit(b, 'ch').pos[2], p.Camprodon) < 5);
+  assert.deepEqual(unit(b, 'ch').pos.at(-1), p.Villefranche);
+  assert.deepEqual(unit(b, 'dp').pos.at(-1), p['Prats-de-Mollo']);
+});
+
+test('the same outpost holds in 1794 and surrenders in 1795 at Bellver', () => {
+  const first = studies.get('bellver-1794');
+  const last = studies.get('bellver-1795');
+  assert.deepEqual(first.pack.places, last.pack.places);
+  assert.deepEqual(unit(first, 'be').pos[2], first.pack.places['Talltendre rock']);
+  assert.deepEqual(unit(first, 'be').pos.at(-1), first.pack.places.Talltendre);
+  assert.deepEqual(unit(last, 'td').pos[2], last.pack.places['Talltendre rock']);
+  assert.equal(unit(last, 'td').pos[3], null);
+  assert(unit(last, 'tr').pos[2][1] < last.pack.places['Bellver bridge'][1]);
+  assert(distance(unit(last, 'tr').pos[3], last.pack.places.Bellver) < 7);
+  assert.equal(unit(last, 'cr').pos[4], null);
+  assert(unit(last, 'cr').pos[5]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -386,6 +409,7 @@ const crossings = new Map([
   ['besalu', ['Main road ford']],
   ['pontos', ['Arenys ford', 'Torroella ford', 'Armentera passage']],
   ['bascara', ['Vilert ford', 'Torroella ford', 'Sant Miquel ford']],
+  ['bellver-1795', ['Passage below Baltarga']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
