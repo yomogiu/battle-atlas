@@ -377,6 +377,24 @@ test('the two French columns of June 1794 reach different passes above Baigorri'
   assert(distance(b.pack.places['Casa Fuerte'], b.pack.places.Izpegi) > 40);
 });
 
+test('Frégeville follows Dessein over the ford while Moncey is still on Aya', () => {
+  const b = studies.get('san-marcial');
+  const [ford] = b.pack.places['Upper ford'];
+  assert(unit(b, 'des').pos[1][0] < ford);
+  assert(unit(b, 'fre').pos[1][0] > ford);
+  assert(unit(b, 'fre').pos[2][0] < ford);
+  assert.deepEqual(unit(b, 'mon').pos[2], b.pack.places['Aiako Harria']);
+  assert.deepEqual(unit(b, 'lam').pos[3], null);
+});
+
+test('the garrison leaves San Sebastián for Oiartzun after the signed agreement', () => {
+  const b = studies.get('donostia');
+  assert.deepEqual(unit(b, 'cit').pos[2], b.pack.places['Mount Urgull']);
+  assert(distance(unit(b, 'town').pos[3], b.pack.places.Glacis) < 5);
+  assert.deepEqual(unit(b, 'town').pos[4], b.pack.places.Oiartzun);
+  assert(distance(unit(b, 'occ').pos[4], b.pack.places['San Sebastián']) < 3);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -428,6 +446,7 @@ const crossings = new Map([
   ['bascara', ['Vilert ford', 'Torroella ford', 'Sant Miquel ford']],
   ['bellver-1795', ['Passage below Baltarga']],
   ['sare', ['Bidasoa crossing']],
+  ['san-marcial', ['Upper ford']],
 ]);
 
 test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
