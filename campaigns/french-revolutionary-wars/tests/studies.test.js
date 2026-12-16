@@ -2278,6 +2278,74 @@ test('the council separates the old guard, replacements and May transfers', () =
   assert.ok(!unit(b, 'h').pos[3] && unit(b, 'h').pos[4]);
 });
 
+test('the second Sambre passage has separate routes and dates for the new bridges', () => {
+  const b = studies.get('erquelinnes-march');
+  const [, ghoy, labuissiere, , , , landelies] = b.pack.terrain.bridges;
+  for (const [bridge, when] of [[ghoy, 4], [labuissiere, 3], [landelies, 1]]) {
+    assert.equal(bridgeType(bridge, when - 1), 'absent');
+    assert.equal(bridgeType(bridge, when), 'pontoon');
+  }
+  assert.deepEqual(unit(b, 'v').pos[1], b.pack.places.Leernes);
+  assert.ok(unit(b, 'r').pos[2][1] < 0 && unit(b, 'm').pos[2][1] > 0);
+  assert.ok(unit(b, 'm').pos[3][1] < 0 && unit(b, 's').pos[3][1] > 0);
+  assert.deepEqual(unit(b, 'h').pos.at(-1), b.pack.places.Buvrinnes);
+});
+
+test('the three battalions recover Erquelinnes independently of the Assevent sortie', () => {
+  const b = studies.get('erquelinnes');
+  assert.deepEqual(unit(b, 'r').pos[0], b.pack.places.Erquelinnes);
+  assert.deepEqual(unit(b, 'p').pos[4], b.pack.places.Erquelinnes);
+  assert.deepEqual(unit(b, 'p').roster.map(e => e.name), unit(studies.get('grand-reng-town'), 'p').roster.map(e => e.name));
+  assert.equal(unit(b, 'g').people, 2000);
+  assert.deepEqual(unit(b, 'g').pos[6], b.pack.places.Assevent);
+  assert.deepEqual(unit(b, 'y').pos[5], b.pack.places.Binche);
+});
+
+test('Kléber gathers at Anderlues while Baillet stays outside the five columns', () => {
+  const b = studies.get('erquelinnes-eve');
+  assert.deepEqual(unit(b, 'v').pos[2], b.pack.places.Leernes);
+  assert.equal(unit(b, 'v').roster.length, 5);
+  assert.deepEqual(unit(b, 'k').pos.at(-1), b.pack.places['Meeting ground']);
+  const columns = ['i', 'q', 'd', 'r', 's'];
+  assert.equal(b.sides[1].units.length, columns.length + 2);
+  for (const id of [...columns, 'n']) assert.equal(unit(b, id).roster.length, 2);
+  assert.deepEqual(unit(b, 'b').pos[4], b.pack.places['Boussois heights']);
+});
+
+test('Montaigu and both streams of Muller withdraw separately on 24 May', () => {
+  const b = studies.get('erquelinnes-1794');
+  for (const step of [3, 4]) {
+    const [solre, ghoy, labuissiere] = ['f', 's', 'm'].map(id => unit(b, id).pos[step]);
+    assert.ok(solre[0] < ghoy[0] && ghoy[0] < labuissiere[0]);
+  }
+  assert.deepEqual(unit(b, 'f').pos.at(-1), b.pack.places.Jeumont);
+  assert.deepEqual(unit(b, 'm').pos.at(-1), b.pack.places['French bank']);
+  assert.equal(unit(b, 'c').name, '22nd Cavalry');
+});
+
+test('the turn at Anderlues precedes the reunion on the Lobbes plateau', () => {
+  const a = studies.get('anderlues');
+  assert.deepEqual(unit(a, 'u').pos[2], a.pack.places['Mont-Sainte-Geneviève']);
+  assert.deepEqual(unit(a, 's').pos[3], a.pack.places.Binche);
+  assert.deepEqual(unit(a, 's').pos.at(-1), a.pack.places.Anderlues);
+  assert.deepEqual(unit(a, 'r').pos.at(-1), a.pack.places.Bienne);
+  const b = studies.get('lobbes-1794');
+  assert.equal(unit(b, 'v').name, '5th Vosges');
+  assert.equal(unit(b, 'b').name, '71st demi-brigade');
+  assert.ok(!unit(b, 'b').pos[2] && unit(b, 'b').pos[3]);
+  assert.ok(unit(b, 'y').pos.at(-1)[1] > b.pack.places['Thuin bridge'][1]);
+  assert.ok(unit(b, 'd').pos.at(-1)[1] < b.pack.places['Lobbes bridge'][1]);
+});
+
+test('Schröder passes Marchienne while Wartensleben stays north and reinforcements arrive late', () => {
+  const b = studies.get('marchienne-may');
+  const bridge = b.pack.places['Marchienne bridge'];
+  assert.ok(unit(b, 's').pos[2][1] < bridge[1] && unit(b, 's').pos[3][1] > bridge[1]);
+  assert.deepEqual(unit(b, 'w').pos.at(-1), b.pack.places.Leernes);
+  assert.ok(!unit(b, 'r').pos[4]);
+  assert.deepEqual(unit(b, 'r').pos[5], b.pack.places['Espinette heights']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

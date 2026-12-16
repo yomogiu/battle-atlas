@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 300 studies contain 14,722 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 307 studies contain 15,033 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 147 | 15 | 119 | 13 |
+| [1794](oob/1794.md) | 154 | 15 | 126 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 300 | 45 | 217 | 38 |
+| **Total** | 307 | 45 | 224 | 38 |
 
 ## 1792
 
@@ -269,11 +269,18 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 113 
 - [Battle of Wattrelos](oob/1794.md#wattrelos) · 18 May 1794
 - [The castle of Bouillon](oob/1794.md#bouillon) · 19–20 May 1794
 - [Jourdan returns to Arlon](oob/1794.md#arlon-may) · 20–23 May 1794
+- [A second advance from the Sambre](oob/1794.md#erquelinnes-march) · 20 May 1794
+- [The first fight at Erquelinnes](oob/1794.md#erquelinnes) · 21 May 1794
+- [The council at Merbes and the five columns](oob/1794.md#erquelinnes-eve) · 22–24 May 1794
 - [The boat bridge at Pecq](oob/1794.md#pecq) · 22 May 1794
 - [The fight for Pont-à-Chin](oob/1794.md#pont-a-chin) · 22 May 1794
 - [Templeuve and Blandain](oob/1794.md#templeuve-1794) · 22 May 1794
 - [Battle of Tournai](oob/1794.md#tournai-1794) · 22 May 1794
 - [The encounter at Neufchâteau](oob/1794.md#neufchateau) · 23–24 May 1794
+- [Kléber turns back at Anderlues](oob/1794.md#anderlues) · 24 May 1794
+- [The surprise at Erquelinnes](oob/1794.md#erquelinnes-1794) · 24 May 1794
+- [Bernadotte and the Vosges at Lobbes](oob/1794.md#lobbes-1794) · 24 May 1794
+- [Schröder crosses at Marchienne](oob/1794.md#marchienne-may) · 25–26 May 1794
 - [Saint-Hubert and Rochefort](oob/1794.md#saint-hubert) · 25–26 May 1794
 - [The march through Marche and Ciney](oob/1794.md#marche-1794) · 26–30 May 1794
 - [Lefebvre takes Dinant](oob/1794.md#dinant) · 29 May 1794
