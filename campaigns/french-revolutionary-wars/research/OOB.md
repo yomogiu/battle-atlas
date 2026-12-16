@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 261 studies contain 12,909 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 265 studies contain 13,126 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 120 | 23 | 81 | 16 |
-| [1794](oob/1794.md) | 110 | 13 | 84 | 13 |
+| [1794](oob/1794.md) | 114 | 13 | 88 | 13 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 261 | 43 | 180 | 38 |
+| **Total** | 265 | 43 | 184 | 38 |
 
 ## 1792
 
@@ -249,6 +249,10 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 105 
 - [The passage of Roubaix](oob/1794.md#roubaix) · 18 May 1794
 - [The fighting in Tourcoing](oob/1794.md#tourcoing-town) · 18 May 1794
 - [Battle of Wattrelos](oob/1794.md#wattrelos) · 18 May 1794
+- [The boat bridge at Pecq](oob/1794.md#pecq) · 22 May 1794
+- [The fight for Pont-à-Chin](oob/1794.md#pont-a-chin) · 22 May 1794
+- [Templeuve and Blandain](oob/1794.md#templeuve-1794) · 22 May 1794
+- [Battle of Tournai](oob/1794.md#tournai-1794) · 22 May 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
 - [The expedition to Ripoll](oob/1794.md#ripoll) · 4–21 June 1794
 - [Combat of the Llobregat](oob/1794.md#llobregat) · 7 June 1794

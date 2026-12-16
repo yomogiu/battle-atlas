@@ -1938,6 +1938,50 @@ test('at Geluwe the suburb falls before the sortie, and the 9th leaves the road'
   assert.deepEqual(unit(b, 'hq').pos[7], p['Beselare road']);
 });
 
+test('Daendels stays at the Pecq crossing while Macdonald follows the west bank', () => {
+  const b = studies.get('pecq');
+  const p = b.pack.places;
+  assert.equal(bridgeType(b.pack.terrain.bridges[3], 3), 'pontoon');
+  const east = unit(b, 'ea').pos;
+  assert.ok(east[2][0] > p['Boat bridge'][0] && east[3][0] < p['Boat bridge'][0]);
+  assert.ok(distance(unit(b, 'da').pos.at(-1), p.Pecq) < 4);
+  assert.ok(distance(unit(b, 'ca').pos.at(-1), p.Ramegnies) < 10);
+});
+
+test('Wallmoden returns to Pont-à-Chin twice before Fox joins the third attack', () => {
+  const b = studies.get('pont-a-chin');
+  const [x, z] = b.pack.places['Brook bridge'];
+  const line = unit(b, 'wa').pos;
+  for (const i of [3, 5, 8]) {
+    assert.ok(line[i - 1][1] > z + 15 && line[i][1] < z + 8);
+  }
+  const fox = unit(b, 'fo');
+  assert.deepEqual(fox.roster.map(r => r.name), ['14th Foot', '37th Foot', '53rd Foot']);
+  assert.ok(!fox.pos[6] && fox.pos[7][1] > z && fox.pos[8][1] < z);
+  assert.ok(b.pack.places.Scheldt[0] > x);
+});
+
+test('Thierry crosses without Compère and Salme reaches Blandain on the other road', () => {
+  const b = studies.get('templeuve-1794');
+  const p = b.pack.places;
+  assert.ok(unit(b, 'th').pos[2][1] > p['East crossing'][1]);
+  assert.ok(unit(b, 'co').pos[2][1] < p['East crossing'][1]);
+  assert.deepEqual(unit(b, 'sa').pos[3], p.Blandain);
+  assert.ok(unit(b, 'sa').pos[4][1] < p['West crossing'][1]);
+  assert.deepEqual(unit(b, 'ha').pos.at(-1), p['Lamain works']);
+});
+
+test('the Tournai overview separates Pecq, Pont-à-Chin and the transfer from York', () => {
+  const b = studies.get('tournai-1794');
+  const p = b.pack.places;
+  assert.ok(p['Boat bridge'][1] < p['Chin bridge'][1]);
+  assert.deepEqual(unit(b, 'da').pos[5], p.Pecq);
+  assert.deepEqual(unit(b, 'ma').pos[5], p['Pont-à-Chin']);
+  assert.deepEqual(unit(b, 'bo').pos[4], p.Blandain);
+  for (const k of ['fo', 'yo']) assert.ok(!unit(b, k).pos[5] && unit(b, k).pos[6]);
+  assert.deepEqual(unit(b, 'ch').pos.at(-1), p.Lamain);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
