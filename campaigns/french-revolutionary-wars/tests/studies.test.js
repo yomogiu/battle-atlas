@@ -478,6 +478,17 @@ test('the January and May operations in the Sulcis use the same bridge and oppos
   assert(distance(unit(b, 'g').pos.at(-1), p.Carloforte) < 6);
 });
 
+test('the Calamosca detachment stays afloat and the Quartu brigades separate at dusk', () => {
+  const sea = studies.get('cagliari'), beach = studies.get('quartu');
+  assert(isVessel(unit(sea, 'pat').icon));
+  assert.deepEqual(unit(sea, 'cov').pos[5], sea.pack.places.Calamosca);
+  assert.deepEqual(unit(beach, 'two').pos[5], beach.pack.places.Ford);
+  assert(unit(beach, 'two').pos[5][0] < unit(beach, 'v').pos[5][0]);
+  assert(unit(beach, 'three').pos[5][0] > unit(beach, 'one').pos[5][0]);
+  assert.deepEqual(unit(beach, 'ret').pos[7], beach.pack.places['First camp']);
+  assert.deepEqual(unit(beach, 'p').pos[7], unit(beach, 'p').pos[5]);
+});
+
 // The renderer draws channels as strips and islands as ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
