@@ -1603,6 +1603,42 @@ test('the two columns on the Heulebeek take different roads to Roeselare', () =>
   assert.deepEqual(unit(b, 'ha').pos.at(-1), b.pack.places.Eeklo);
 });
 
+test('the Roeselare patrol and the main body reunite before crossing toward Menin', () => {
+  const b = studies.get('roeselare');
+  assert.ok(unit(b, 'p').pos[2]);
+  assert.equal(unit(b, 'p').pos[3], null);
+  const south = b.pack.places['Menin bridge'][1];
+  const p = unit(b, 'l').pos;
+  assert.ok(p[3][1] < south && p[4][1] > south && p[5][1] < south);
+});
+
+test('the first withdrawal at Espierres goes to the brook, the second past Pecq', () => {
+  const b = studies.get('espierres');
+  const p = b.pack.places;
+  assert.equal(unit(b, 'ce').people + unit(b, 'ho').people, b.sides[1].people);
+  assert.deepEqual(unit(b, 'le').pos[1], p.Dottignies);
+  assert.deepEqual(unit(b, 'mc').pos[2], p.Windmill);
+  assert.deepEqual(unit(b, 'te').pos[3], p.Templeuve);
+  assert.ok(unit(b, 'ce').pos[2][1] > p['Main road bridge'][1]);
+  assert.deepEqual(unit(b, 'ce').pos[4], p['Beyond Pecq']);
+  assert.ok(unit(b, 'ce').pos[5][1] < p.Pecq[1]);
+  assert.deepEqual(unit(b, 'ce').pos[7], p.Warcoing);
+  assert.deepEqual(unit(b, 'lt').pos[7], p.Dottignies);
+});
+
+test('Willems follows both Marque roads and Calvert’s two different infantry movements', () => {
+  const b = studies.get('willems');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'cy').pos[0], p.Cysoing);
+  assert.deepEqual(unit(b, 'sa').pos[2], p.Baisieux);
+  assert.deepEqual(unit(b, 'pi').pos[2], p.Camphin);
+  assert.deepEqual(unit(b, 'fo').pos[6], p['Between the villages']);
+  assert.ok(unit(b, 'ig').pos[6][1] > p.Camphin[1]);
+  assert.deepEqual(unit(b, 'du').pos[8], p['South of Willems']);
+  assert.deepEqual(unit(b, 'pi').pos.at(-1), p.Anstaing);
+  assert.ok(unit(b, 'cy').pos.at(-1)[0] < p['Bouvines bridge'][0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
