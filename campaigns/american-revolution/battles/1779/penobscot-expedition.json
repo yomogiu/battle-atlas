@@ -11,7 +11,7 @@
     "Massachusetts still included the coast of Maine in 1779. When Francis McLean landed at the mouth of the Penobscot in June, the state acted quickly. Militia, private vessels and ships of three public navies left Boston on July 19.",
     "Solomon Lovell directed the troops. Dudley Saltonstall commanded at sea. Those different responsibilities would shape the siege of Fort George and the inquiry into the loss of the fleet."
   ],
-  "review": "The Trust and the article agree on nineteen armed vessels. Paullin counts twenty including thirteen privateers. The Trust and Paullin give twenty transports while the article counts 25 support vessels. Check the smaller ships, the disputed assignment of fault, the date of first sighting and individual fates upriver. The display groups ships by service. The two proposed squadrons would divide them differently.",
+  "review": "Allen and the Marine Corps history support 19 armed vessels across the expedition. Beatson lists Nancy and Rover separately. The privateer names vary and two ships may have left early. The 400 at Dyce’s Head may describe only part of the landing. The estimate for the British specialists remains uncertain.",
   "accuracy": "The peninsula and mainland are simplified. Land parties appear on arrival ashore and disappear on reembarkation. Ship exits mark removal from the action, including capture and abandonment. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -33,6 +33,36 @@
       "American Battlefield Trust · Penobscot · A siege and a lost fleet",
       "https://www.battlefields.org/learn/revolutionary-war/battles/penobscot-expedition",
       "Checks the Massachusetts leadership, the role of Paul Revere, nineteen armed vessels, twenty transports and the August 14 retreat."
+    ],
+    [
+      "George F. Nafziger · 779NHAB · Battle of Penobscot August 1779",
+      "https://web.archive.org/web/20170125181105id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779NHAB.PDF",
+      "The August compilation from Schomberg gives ten British vessels and nineteen American. Compare Nancy, Rover and Springbird with the American records."
+    ],
+    [
+      "Charles R. Smith · Marines in the Revolution, U.S. Marine Corps History and Museums Division",
+      "https://archive.org/details/marinesinrevolut00wash",
+      "Pages 204–213. McLean’s revised force, Navy Board records, table of chartered vessels and its note on Renown or Revenge, Welsh, Hamilton and Moore."
+    ],
+    [
+      "Gilbert Nash, ed. · The Original Journal of General Solomon Lovell, Kept during the Penobscot Expedition",
+      "https://archive.org/details/solomonlowell00nashrich",
+      "Pages 56–58 and 64–68, composition of the fleet, staff and landing. Compare Lovell’s entries on the muster, July 28 and August 1."
+    ],
+    [
+      "John Calef · The Siege of Penobscot by the Rebels (1781)",
+      "https://archive.org/details/siegepenobscot00calerich",
+      "British journal from June onward, regimental notes, Mowat’s account and notes to the return on the captains and names of privateers."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Notes 135–136, Collier, vessels on station, and American ships. Nancy and Rover are separately listed as privateers taken on the voyage."
+    ],
+    [
+      "Gardner W. Allen · A Naval History of the American Revolution, vol. 2",
+      "https://archive.org/details/navalhistoryofam02alleuoft",
+      "Chapter XII, pp. 419–435, composition of the expedition, Revere’s account of his station and the neighboring divisions, and naval correspondence."
     ]
   ],
   "view": [
@@ -178,7 +208,7 @@
   ],
   "fitScenes": true,
   "orderOfBattle": {
-    "fleetAt": "Named armed vessels over the expedition including Collier, excluding transports",
+    "fleetAt": "Armed vessels across the expedition, including relief ships and early departures",
     "sides": [
       {
         "name": "American",
@@ -219,7 +249,7 @@
             "children": [
               {
                 "name": "Diligent",
-                "role": "Brig",
+                "role": "Brig, Captain Brown. Listed as Diligence in some returns",
                 "offset": [
                   -4,
                   0
@@ -227,7 +257,7 @@
               },
               {
                 "name": "Providence",
-                "role": "Sloop",
+                "role": "Sloop, Captain Hacker",
                 "offset": [
                   4,
                   0
@@ -250,7 +280,7 @@
             "children": [
               {
                 "name": "Tyrannicide",
-                "role": "Massachusetts Navy",
+                "role": "Massachusetts Navy, Captain John Cathcart",
                 "offset": [
                   -8,
                   0
@@ -258,7 +288,7 @@
               },
               {
                 "name": "Hazard",
-                "role": "Massachusetts Navy",
+                "role": "Massachusetts Navy, Captain Williams",
                 "offset": [
                   0,
                   0
@@ -266,7 +296,7 @@
               },
               {
                 "name": "Active",
-                "role": "Massachusetts Navy",
+                "role": "Massachusetts Navy, Captain Allen Hallet",
                 "offset": [
                   8,
                   0
@@ -280,20 +310,23 @@
             "name": "Hampden · New Hampshire",
             "short": "Hampden",
             "kind": "New Hampshire Navy",
-            "note": "Hampden was captured during the retreat. Paullin records the New Hampshire contribution separately.",
+            "note": "New Hampshire chartered this privateer for the expedition. Salter commanded her. Beatson lists her among the vessels taken.",
             "at": [
               -44,
               19
             ],
             "icon": "ship",
-            "location": "West of Penobscot Bay"
+            "location": "West of Penobscot Bay",
+            "commanders": [
+              "Titus Salter"
+            ]
           },
           {
             "id": "pri",
             "name": "Private vessels · First group",
             "short": "Private vessels",
             "kind": "Massachusetts service",
-            "note": "Six of the other named vessels. Hunter and Sky Rocket supported the July 28 landing. Names and categories of the smaller vessels vary.",
+            "note": "The Marine Corps list and Nash include Pallas and Charming Polly. Beatson lists Rover with separate captures on the voyage. Springbird in the compilation is uncertain. These two groups identify vessels by service, not fixed battle stations.",
             "at": [
               -45,
               32
@@ -325,16 +358,16 @@
                 ]
               },
               {
-                "name": "Rover",
-                "role": "Massachusetts service",
+                "name": "Pallas",
+                "role": "James Johnston, reported to have left before relief",
                 "offset": [
                   -8,
                   4.5
                 ]
               },
               {
-                "name": "Springbird",
-                "role": "Massachusetts service",
+                "name": "Charming Polly",
+                "role": "John Palmer, separate from Charming Sally",
                 "offset": [
                   0,
                   4.5
@@ -356,7 +389,7 @@
             "name": "Private vessels · Second group",
             "short": "Private vessels",
             "kind": "Massachusetts service",
-            "note": "Six more vessels from the published list. The markers omit the transport fleet and are grouped for identification.",
+            "note": "The Marine Corps list gives Renown and discusses Revenge as an alternative. Beatson lists Nancy separately among captures on the voyage. The shorter name Sally refers to Charming Sally in the notes to Calef.",
             "at": [
               -13,
               45
@@ -388,8 +421,8 @@
                 ]
               },
               {
-                "name": "Nancy",
-                "role": "Massachusetts service",
+                "name": "Renown or Revenge",
+                "role": "Name disputed, may have returned to Boston early",
                 "offset": [
                   -8,
                   4.5
@@ -422,19 +455,29 @@
             "commanders": [
               "Solomon Lovell"
             ],
-            "note": "Brigadier General Solomon Lovell led the land expedition of more than a thousand militia. His requests to Saltonstall continued into August.",
+            "note": "Lovell commanded the army with Wadsworth second. Allen distinguishes 1,500 intended militia from fewer than a thousand apparently embarked. Lovell’s journal notes the shortfall.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Colonel McCobb and Colonel Mitchell",
+                "role": "Lincoln and Cumberland County regiments"
+              },
+              {
+                "name": "Major Littlefield",
+                "role": "Detachment of 150 in Lovell’s journal"
+              }
+            ]
           },
           {
             "id": "wad",
-            "name": "Wadsworth · Dyce’s Head landing",
-            "short": "Wadsworth",
+            "name": "Dyce’s Head · Landing",
+            "short": "Landing",
             "kind": "Combined landing party",
             "commanders": [
               "Peleg Wadsworth"
             ],
-            "note": "Brigadier General Peleg Wadsworth brought two bodies ashore on July 28. The parties here and at the Half-Moon overlap.",
+            "note": "The figure of 400 comes from the article. Lovell records bringing the troops ashore and the Marine Corps history describes three divisions. Revere puts marines on the right, McCobb in the center and Mitchell on the left. Wadsworth was second in command.",
             "people": 400,
             "estimate": true,
             "rows": 2,
@@ -442,7 +485,7 @@
             "children": [
               {
                 "name": "Marines",
-                "role": "About 200",
+                "role": "Right, strength disputed",
                 "offset": [
                   -2.1,
                   0
@@ -450,11 +493,21 @@
               },
               {
                 "name": "Militia",
-                "role": "About 200",
+                "role": "McCobb and Mitchell, center and left",
                 "offset": [
                   2.1,
                   0
                 ]
+              }
+            ],
+            "roster": [
+              {
+                "name": "Captain John Welsh",
+                "role": "Marines on the right on July 28, killed"
+              },
+              {
+                "name": "Lieutenant William Hamilton",
+                "role": "Wounded on July 28"
               }
             ]
           },
@@ -472,13 +525,13 @@
           },
           {
             "id": "car",
-            "name": "Carnes · Marines",
-            "short": "Carnes",
+            "name": "Marines · Island and outwork",
+            "short": "Marines",
             "kind": "Landing party",
             "commanders": [
               "Thomas Carnes"
             ],
-            "note": "Captain Thomas Carnes led the left column on August 1. Marines had previously taken Nautilus Island. The earlier marker represents that contingent collectively.",
+            "note": "The marker combines two dates. Lovell records the marines on Nautilus Island and places Wadsworth over about 300 men including sailors and marines on August 1. The article gives Carnes the left on the latter date. His identity remains to be confirmed.",
             "rows": 3,
             "columns": 4
           },
@@ -490,7 +543,7 @@
             "commanders": [
               "Samuel McCobb"
             ],
-            "note": "Colonel Samuel McCobb led his regiment in the center of the August 1 action.",
+            "note": "Lovell identifies Colonel McCobb in his journal. Revere confirms the center at the July 28 landing. The position on August 1 follows the article.",
             "rows": 3,
             "columns": 4
           },
@@ -510,7 +563,7 @@
         "label": "British",
         "commanders": [
           "Francis McLean",
-          "Mowat",
+          "Henry Mowat",
           "George Collier"
         ],
         "vessels": 10,
@@ -537,8 +590,8 @@
             "name": "74th Foot · Highlanders",
             "short": "74th Foot",
             "kind": "British infantry",
-            "note": "The largest contingent ashore came from the 74th Foot. Its detached pickets are included here.",
-            "people": 450,
+            "note": "The Marine Corps history gives Campbell 440 of the 74th on the expedition. The article rounds to 450. This includes men later detached on picket duty.",
+            "people": 440,
             "estimate": true,
             "at": [
               27,
@@ -546,7 +599,10 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Fort George"
+            "location": "West of Fort George",
+            "commanders": [
+              "John Campbell"
+            ]
           },
           {
             "id": "foo",
@@ -621,7 +677,7 @@
             "short": "Mowat",
             "kind": "Royal Navy",
             "commanders": [
-              "Mowat"
+              "Henry Mowat"
             ],
             "note": "Henry Mowat of Albany kept naval support in the harbor. These three ships were present before the relief fleet arrived.",
             "at": [
@@ -728,7 +784,1140 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The ten British vessels match Beatson’s lists of three on station and seven coming to relieve them. Nineteen American armed vessels match the Marine Corps composite total. Its list includes Pallas, Charming Polly and Renown, the last also called Revenge, instead of Rover, Springbird and Nancy in the compilation. Beatson separates Rover and Nancy from the squadron. The total covers early departures and excludes transports.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "American",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Solomon Lovell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Dudley Saltonstall",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                10
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 19,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              10
+            ]
+          }
+        },
+        {
+          "name": "British",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis McLean",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "name": "Henry Mowat",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "George Collier",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 10,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              9
+            ]
+          }
+        }
+      ],
+      "units": {
+        "war": {
+          "name": "Warren · Dudley Saltonstall",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Dudley Saltonstall",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        "con": {
+          "name": "Continental · Two smaller vessels",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Diligent",
+              "role": "Brig, Captain Brown. Listed as Diligence in some returns",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                7,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Providence",
+              "role": "Sloop, Captain Hacker",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                7,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "mas": {
+          "name": "Massachusetts · State vessels",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Tyrannicide",
+              "role": "Massachusetts Navy, Captain John Cathcart",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Hazard",
+              "role": "Massachusetts Navy, Captain Williams",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Active",
+              "role": "Massachusetts Navy, Captain Allen Hallet",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "ham": {
+          "name": "Hampden · New Hampshire",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              7,
+              9,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Titus Salter",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        "pri": {
+          "name": "Private vessels · First group",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Hunter",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Sky Rocket",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Defence",
+              "role": "Massachusetts service",
+              "rating": "documented",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Pallas",
+              "role": "James Johnston, reported to have left before relief",
+              "rating": "documented",
+              "sources": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "name": "Charming Polly",
+              "role": "John Palmer, separate from Charming Sally",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Black Prince",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            }
+          ],
+          "note": "The privateers are historical. Their division into two markers is illustrative."
+        },
+        "sec": {
+          "name": "Private vessels · Second group",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "illustrative",
+            "sources": [
+              6,
+              7
+            ]
+          },
+          "children": [
+            {
+              "name": "Monmouth",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Putnam",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Hector",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Renown or Revenge",
+              "role": "Name disputed, may have returned to Boston early",
+              "rating": "disputed",
+              "sources": [
+                6,
+                9
+              ]
+            },
+            {
+              "name": "Vengeance",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "name": "Charming Sally",
+              "role": "Massachusetts service",
+              "rating": "corroborated",
+              "sources": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "lov": {
+          "name": "Lovell · Massachusetts troops",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Solomon Lovell",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Colonel McCobb and Colonel Mitchell",
+              "role": "Lincoln and Cumberland County regiments",
+              "rating": "corroborated",
+              "sources": [
+                6,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Major Littlefield",
+              "role": "Detachment of 150 in Lovell’s journal",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "wad": {
+          "name": "Dyce’s Head · Landing",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Peleg Wadsworth",
+              "rating": "limited",
+              "sources": [
+                3,
+                6,
+                7,
+                10
+              ]
+            }
+          ],
+          "people": {
+            "value": 400,
+            "rating": "disputed",
+            "sources": [
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "children": [
+            {
+              "name": "Marines",
+              "role": "Right, strength disputed",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                6,
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Militia",
+              "role": "McCobb and Mitchell, center and left",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                6,
+                7,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captain John Welsh",
+              "role": "Marines on the right on July 28, killed",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Lieutenant William Hamilton",
+              "role": "Wounded on July 28",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "The 400 estimate and identification of Wadsworth as leader of this particular landing are less secure than his role on August 1."
+        },
+        "rev": {
+          "name": "Revere · State artillery",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Paul Revere",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                6,
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        "car": {
+          "name": "Marines · Island and outwork",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Carnes",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "mcc": {
+          "name": "McCobb · Lincoln County",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Samuel McCobb",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "sai": {
+          "name": "Fleet sailors · Right column",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              7
+            ]
+          }
+        },
+        "mcl": {
+          "name": "McLean · Fort George",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Francis McLean",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "hig": {
+          "name": "74th Foot · Highlanders",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Campbell",
+              "rating": "documented",
+              "sources": [
+                6,
+                8
+              ]
+            }
+          ],
+          "people": {
+            "value": 440,
+            "rating": "disputed",
+            "sources": [
+              3,
+              6
+            ]
+          }
+        },
+        "foo": {
+          "name": "82nd Foot · Detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "people": {
+            "value": 200,
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          }
+        },
+        "eng": {
+          "name": "Artillery and engineers · Fort George",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "people": {
+            "value": 50,
+            "rating": "limited",
+            "sources": [
+              3
+            ]
+          },
+          "children": [
+            {
+              "name": "Royal Engineers",
+              "role": "Garrison detachments",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            },
+            {
+              "name": "Royal Artillery",
+              "role": "Garrison detachments",
+              "rating": "limited",
+              "sources": [
+                3
+              ]
+            }
+          ]
+        },
+        "moo": {
+          "name": "Moore · Pickets",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Moore",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "mow": {
+          "name": "Mowat · Harbor squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              5,
+              6,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Mowat",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                6,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Albany",
+              "role": "Henry Mowat",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Nautilus",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "North",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "col": {
+          "name": "Collier · Relief from New York",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Collier",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Raisonnable",
+              "role": "Sir George Collier",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Blonde",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Virginia",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Greyhound",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Camilla",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Galatea",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            },
+            {
+              "name": "Otter",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                9
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -827,8 +2016,8 @@
       "time": "28 Jul",
       "title": "Wadsworth climbs the bluff",
       "focus": "Dyce’s Head",
-      "caption": "Wadsworth lands some four hundred marines and militia before dawn. The pickets give ground. The troops reach the heights west of Fort George, where Lovell orders a halt.",
-      "why": "Tyrannicide, Hunter and Sky Rocket support the landing. The Americans begin a siege on land while Mowat’s ships stay in the harbor.",
+      "caption": "Marines and militia land on the peninsula as daylight breaks. The pickets give ground. The Americans reach the heights west of Fort George, where Lovell orders a halt.",
+      "why": "Revere describes three divisions. Accounts differ on the number ashore and the supporting ships. The Marine Corps history names Hazard, Active, Tyrannicide and Charming Sally off the beaches.",
       "watch": {
         "wad": "Gains the bluff",
         "moo": "Falls back toward the fort"
@@ -884,7 +2073,7 @@
       "time": "1 Aug",
       "title": "The Half-Moon changes hands",
       "focus": "Half-Moon",
-      "caption": "McCobb’s center turns back. Carnes’s marines and sailors from the ships briefly take the outwork. At daybreak the British regain it. The Americans bring prisoners back to their lines.",
+      "caption": "Wadsworth leads a mixed party toward the outwork. Some turn back while others briefly occupy it and bring prisoners back to the American lines. The British regain the position.",
       "why": "The parties here draw from the same soldiers and crews shown earlier. The fight does not settle the siege.",
       "watch": {
         "car": "Withdraws from the outwork",

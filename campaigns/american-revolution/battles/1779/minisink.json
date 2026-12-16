@@ -11,7 +11,7 @@
     "Joseph Brant’s volunteers struck the Minisink settlement on July 20. Residents who could reach the fort found shelter there. Riders carried the news to Goshen, and militia from New York and New Jersey set out in pursuit.",
     "The battle two days later took place well upriver from the settlement, on high ground east of the Delaware near the mouth of the Lackawaxen. Follow the two columns as the hills hide each from the other."
   ],
-  "review": "The modern article gives about 120 militia and 87 with Brant. The older accounts differ in both numbers and the cause of first contact. Check the Sussex detachment, Captain Tyler’s fate and the conflicting returns of dead and wounded. Do not infer the nations of every volunteer from Brant’s leadership.",
+  "review": "Clinton’s August 5 letter estimates 120 New Yorkers. Ker also mentions New Jersey participants. Other accounts count 149 militia. Owen’s departure list supports roughly 60 Indigenous and 27 Loyalist volunteers, with uncertainties about whether he counted himself. County strengths, first contact and losses remain unclear.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -28,6 +28,26 @@
       "Wikipedia · Battle of Minisink",
       "https://en.wikipedia.org/wiki/Battle_of_Minisink",
       "Numbers for the combined pursuit and Brant’s two contingents, movement from Goshen, Hathorn’s arrival from Warwick and Brant’s correspondence."
+    ],
+    [
+      "State of New York · Public Papers of George Clinton, V",
+      "https://archive.org/details/georgeclinton05newy",
+      "Pages 162–164, Nathan Ker to Clinton, July 29, with the examination of Moabary Owen. Also George Clinton to James Clinton, August 5, on about 120 militia."
+    ],
+    [
+      "Centennial Celebration of the Minisink Battle, July 22, 1879",
+      "https://archive.org/details/centennialcelebr00john",
+      "Pages 28–30, Goshen, Warwick and the scouts Tyler and Cuddeback. Compare the later address on New Jersey parties and the differing estimates."
+    ],
+    [
+      "Charles E. Stickney · A History of the Minisink Region (1867)",
+      "https://archive.org/details/historyofminisin00stic",
+      "Pages 100–104, Hathorn’s arrival, scouts and list of dead including Captain Bezaliel Tyler."
+    ],
+    [
+      "New York State Comptroller · New York in the Revolution as Colony and State, vol. 1",
+      "https://archive.org/details/newyorkinrevolut01newyuoft",
+      "Orange County militia, Fourth Regiment, p. 161, Colonel John Hathorn. A service roll, not a list of those present on July 22."
     ]
   ],
   "view": [
@@ -202,7 +222,16 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Southeast of Road from Minisink"
+            "location": "Southeast of Road from Minisink",
+            "commanders": [
+              "Benjamin Tusten"
+            ],
+            "roster": [
+              {
+                "name": "Captains Wood, Little and Jones",
+                "role": "Reported missing with Tusten, exact companies uncertain"
+              }
+            ]
           },
           {
             "id": "hat",
@@ -212,7 +241,7 @@
             "commanders": [
               "John Hathorn"
             ],
-            "note": "Colonel John Hathorn joined from Warwick and took command as the senior officer. He survived and reported the defeat.",
+            "note": "Hathorn commanded the 4th Orange County militia. Later accounts say he arrived from Warwick with a small party and took command by seniority. The entire regiment is not implied.",
             "at": [
               61,
               24
@@ -223,10 +252,10 @@
           },
           {
             "id": "nj",
-            "name": "Sussex · New Jersey volunteers",
-            "short": "Sussex",
+            "name": "New Jersey volunteers",
+            "short": "New Jersey",
             "kind": "County militia",
-            "note": "A detachment from Sussex County joined the New York militia. Its exact position on the ridge is uncertain.",
+            "note": "Nathan Ker reported New Jersey participants as well as Orange and Ulster men. He does not identify a company. The Sussex attribution depends on the article. Placement is illustrative.",
             "at": [
               31,
               36
@@ -241,11 +270,17 @@
             "short": "Tyler",
             "kind": "Detached militia",
             "commanders": [
-              "Tyler"
+              "Bezaliel Tyler"
             ],
-            "note": "Captain Tyler was sent ahead according to Stone. His party is drawn from the following militia and is not an addition to the total.",
+            "note": "Stickney’s list of the dead names Captain Bezaliel Tyler. His text also calls Tyler a colonel. A centennial account pairs him with Cuddeback. The timing and place of first contact remain uncertain.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Captain Cuddeback",
+                "role": "Named with Tyler in the centennial account"
+              }
+            ]
           }
         ]
       },
@@ -253,7 +288,7 @@
         "name": "Brant’s volunteers",
         "label": "Haudenosaunee and Loyalists",
         "commanders": [
-          "Brant"
+          "Joseph Brant"
         ],
         "people": 87,
         "estimate": true,
@@ -264,7 +299,7 @@
             "short": "Brant",
             "kind": "Warriors from several communities",
             "commanders": [
-              "Brant"
+              "Joseph Brant"
             ],
             "note": "Joseph Brant, Thayendanegea, was a Mohawk leader. The reported sixty are grouped without assigning all of them to the Mohawk nation.",
             "people": 60,
@@ -282,7 +317,7 @@
             "name": "Loyalist volunteers · Brant’s party",
             "short": "Loyalist volunteers",
             "kind": "Loyalists",
-            "note": "Loyalist volunteers familiar with the upper Delaware country served with Brant. Their route near his main body is approximate.",
+            "note": "Moabary Owen named thirteen Loyalists and counted fourteen others leaving Chemung. Stone also quotes a lower estimate of twenty. The men present at the crossing may have differed from the departing party.",
             "people": 27,
             "estimate": true,
             "at": [
@@ -295,7 +330,334 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Ker estimates Brant’s party at 85. Owen names thirteen Loyalists and fourteen more with about sixty Indigenous volunteers at departure. Stone also records a lower Loyalist count. Clinton gives about 120 Orange and Ulster militia. Ker mentions New Jersey men and later accounts give different totals. The state roll identifies Hathorn’s regiment. No corresponding battlefield return was found in the collection.",
+      "sources": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "John Hathorn’s assembled militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hathorn",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 120,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              4,
+              6
+            ]
+          }
+        },
+        {
+          "name": "Brant’s volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Brant",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 87,
+            "rating": "limited",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          }
+        }
+      ],
+      "units": {
+        "tus": {
+          "name": "Tusten · Goshen party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Tusten",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captains Wood, Little and Jones",
+              "role": "Reported missing with Tusten, exact companies uncertain",
+              "rating": "documented",
+              "sources": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        "hat": {
+          "name": "Hathorn · Warwick detachment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Hathorn",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "nj": {
+          "name": "New Jersey volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        "tyl": {
+          "name": "Tyler · Scouting party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              1,
+              5,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bezaliel Tyler",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Captain Cuddeback",
+              "role": "Named with Tyler in the centennial account",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "bra": {
+          "name": "Brant · Haudenosaunee volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Joseph Brant",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "people": {
+            "value": 60,
+            "rating": "limited",
+            "sources": [
+              1,
+              3,
+              4
+            ]
+          }
+        },
+        "loy": {
+          "name": "Loyalist volunteers · Brant’s party",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          "people": {
+            "value": 27,
+            "rating": "disputed",
+            "sources": [
+              1,
+              3,
+              4,
+              5
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

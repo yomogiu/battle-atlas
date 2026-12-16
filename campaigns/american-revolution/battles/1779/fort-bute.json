@@ -11,7 +11,7 @@
     "Spain entered the war against Britain in 1779 as an ally of France. Louisiana’s governor Bernardo de Gálvez already helped American merchants send supplies upriver. Securing New Orleans and removing the British posts on the lower Mississippi were Spanish objectives in their own right.",
     "A hurricane on 18 August badly damaged the vessels assembled at New Orleans. On the 27th Gálvez set out overland. Regular troops, local militia, free men of color, American volunteers, Acadians and Native allies made the march. Their first destination was the worn stockade at Bayou Manchac."
   ],
-  "review": "The article lists about 670 at departure, another 600 on the road and a peak over 1,400. The figures do not reconcile. Many men fell behind before 7 September. The British entry gives 23 Waldeckers in one place and 20 in another. Review the St. Maxent attribution, the participating Native communities and the strength on arrival. Published summaries also give May, June or August for different stages of Spain’s entry.",
+  "review": "Gayarré reconciles the march totals. The 670 from New Orleans were joined by 600 recruits and 160 Indigenous allies, or 1,430 before attrition. The fort had 20 privates and three officers. Its captain’s name, the Waldeck company and the strength of the militia present still need a contemporary roll.",
   "accuracy": "The route from New Orleans is compressed. Baton Rouge appears for context only. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -53,6 +53,36 @@
       "National Park Service · Edwin C. Bearss, The Colbert Raid (PDF)",
       "https://www.nps.gov/arpo/learn/historyculture/upload/Colbert_Raid_Study_508.pdf",
       "Pages 12–13 of the PDF distinguish receipt of the news in August from the action on 7 September and confirm the mixed force of regulars, militia and American volunteers."
+    ],
+    [
+      "Charles Gayarré · History of Louisiana, The Spanish Domination (1854)",
+      "https://archive.org/details/historylouisian04gayagoog",
+      "Pages 126–127, account attributed to the Madrid Gazette supplement. Departure, additions, march losses, Saint Maxent and garrison by rank."
+    ],
+    [
+      "François-Xavier Martin · History of Louisiana, vol. II (1827)",
+      "https://archive.org/details/historyoflouisia02mart",
+      "Pages 48–49, roughly 1,400 before attrition, September 7 capture of Fort Bute and Dickson at Baton Rouge."
+    ],
+    [
+      "A Representation of the Case of Oliver Pollock (1803)",
+      "https://archive.org/details/representationof00wood",
+      "Pages 40–41, Pollock’s account of his service as an aide during the Mississippi expedition."
+    ],
+    [
+      "Manuel Olmedo Checa, Real Academia de Bellas Artes de San Telmo · Bernardo de Gálvez, In memoriam (2009)",
+      "https://archive.org/details/2009bernardodegalvez",
+      "Commentary on the third printed item by Julián Poydras, departure and Gilberto Antonio de Saint Maxent at Manchac."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Page 516, Dickson of the 16th and the withdrawal to Baton Rouge."
+    ],
+    [
+      "James A. James, ed. · George Rogers Clark Papers, 1771–1781",
+      "https://archive.org/details/georgerogersclar0008clar",
+      "Editorial introduction on Gálvez’s Mississippi operations. Pollock and nine others, 1,430 and the alternative date September 8. The author cites Gayarré."
     ]
   ],
   "view": [
@@ -264,21 +294,31 @@
             "commanders": [
               "Bernardo de Gálvez"
             ],
-            "note": "Governor Bernardo de Gálvez commanded the march. The narrative gives 520 regulars leaving New Orleans, many of them new recruits. It does not say how many reached the stockade fit for duty.",
+            "note": "Gayarré gives 170 veterans, 330 recruits and 20 carabiniers at departure. These 520 were part of an initial 670. He names the militia as the troops that entered the fort. There is no reliable count of regulars fit for duty on September 7.",
             "at": [
               -1,
               31
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of New Orleans"
+            "location": "West of New Orleans",
+            "roster": [
+              {
+                "name": "Veterans and recruits",
+                "role": "170 and 330 at departure"
+              },
+              {
+                "name": "Carabiniers",
+                "role": "20 at departure"
+              }
+            ]
           },
           {
             "id": "mil",
             "name": "Louisiana militia · New Orleans",
             "short": "Louisiana militia",
             "kind": "Local militia",
-            "note": "The departing column included approximately 60 in this category. Other militia joined farther up the river. The categories are those of the published narrative.",
+            "note": "Gayarré counts 60 militia at departure. More joined on the march. He identifies militia at the fort but does not say which companies entered.",
             "at": [
               8,
               35
@@ -292,7 +332,7 @@
             "name": "Free men of color · New Orleans",
             "short": "Free men of color",
             "kind": "Louisiana volunteers",
-            "note": "The article counts 80 free Black and mixed-race men separately at departure. Their individual company assignments at the fort remain uncertain.",
+            "note": "Gayarré records 80 free men of color separately at departure and describes them among the advance parties. Their individual companies at the fort remain uncertain.",
             "at": [
               15,
               29
@@ -306,7 +346,7 @@
             "name": "Pollock · American volunteers",
             "short": "Pollock",
             "kind": "American party",
-            "note": "Oliver Pollock was Congress’s commercial agent in New Orleans. The narrative associates about ten American volunteers with him. Their presence did not make the expedition a Continental command.",
+            "note": "Pollock and nine other Americans marched as volunteers. His published case describes him as an aide to Gálvez on this campaign. Their position on September 7 remains uncertain.",
             "at": [
               5,
               25
@@ -320,7 +360,7 @@
             "name": "Acadians · Recruits on the march",
             "short": "Acadians",
             "kind": "Louisiana militia",
-            "note": "Acadian settlers joined on the river road. The combined estimate of 600 additional people also includes Indigenous allies. No separate number is assigned here.",
+            "note": "The reinforcements came from several districts, including the Acadian Coast. Gayarré’s 600 recruits include people from all these places. He counts 160 Indigenous allies separately.",
             "rows": 3,
             "columns": 4
           },
@@ -329,9 +369,15 @@
             "name": "Native allies · River settlements",
             "short": "Native allies",
             "kind": "Allied parties",
-            "note": "The Manchac article associates these parties with Gilbert Antoine de St. Maxent. The evidence here does not establish the nation or leader of each contingent.",
+            "note": "Gayarré adds 160 Indigenous allies to the other 600 recruits. He and Olmedo Checa identify Saint Maxent at the fort. They do not establish his personal command of every party or identify each community.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Gilbert Antoine de Saint Maxent",
+                "role": "Reported first inside the fort, authority over these parties uncertain"
+              }
+            ]
           }
         ]
       },
@@ -350,14 +396,26 @@
             "commanders": [
               "Georg von Haake"
             ],
-            "note": "Captain Georg von Haake’s small detachment remained at Manchac after most British troops left. One man was reported killed. Six escaped, leaving most of the detachment in Spanish hands.",
+            "note": "Gayarré lists a captain, two lieutenants and twenty privates. One man died, five escaped with a lieutenant and the remainder were captured. The specific name and Waldeck affiliation follow the article.",
             "at": [
               1,
               -8
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Fort Bute"
+            "location": "Fort Bute",
+            "people": 23,
+            "estimate": true,
+            "roster": [
+              {
+                "name": "Three officers",
+                "role": "Captain, first lieutenant and second lieutenant"
+              },
+              {
+                "name": "Twenty privates",
+                "role": "In addition to the officers"
+              }
+            ]
           },
           {
             "id": "dic",
@@ -387,7 +445,377 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "Gayarré’s figures add up. The original 670 include 520 regulars, 60 militia, 80 free men of color and ten Americans. Six hundred more recruits and 160 Indigenous allies brought the force to 1,430 before illness and fatigue. The 20 and 23 for Fort Bute can be reconciled as privates alone and all ranks. The September 7 date follows Martin, Gayarré and Bearss. No matching collection return was found.",
+      "sources": [
+        3,
+        4,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sides": [
+        {
+          "name": "Louisiana",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernardo de Gálvez",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                8,
+                9,
+                10,
+                11,
+                12,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "British West Florida",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              10,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              10,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Dickson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                8,
+                10,
+                13
+              ]
+            }
+          ],
+          "note": "District command. Dickson was already at Baton Rouge."
+        }
+      ],
+      "units": {
+        "gal": {
+          "name": "Gálvez · Governor’s column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9,
+              10,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              8,
+              9,
+              10,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Bernardo de Gálvez",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                4,
+                8,
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Veterans and recruits",
+              "role": "170 and 330 at departure",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Carabiniers",
+              "role": "20 at departure",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Louisiana militia · New Orleans",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9,
+              10
+            ]
+          }
+        },
+        "fre": {
+          "name": "Free men of color · New Orleans",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              9,
+              10
+            ]
+          }
+        },
+        "pol": {
+          "name": "Pollock · American volunteers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              9,
+              11,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              9,
+              11,
+              14
+            ]
+          }
+        },
+        "aca": {
+          "name": "Acadians · Recruits on the march",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              3,
+              9
+            ]
+          }
+        },
+        "nat": {
+          "name": "Native allies · River settlements",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Gilbert Antoine de Saint Maxent",
+              "role": "Reported first inside the fort, authority over these parties uncertain",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                12
+              ]
+            }
+          ]
+        },
+        "hac": {
+          "name": "Von Haake · Fort Bute",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Georg von Haake",
+              "rating": "documented",
+              "sources": [
+                3
+              ]
+            }
+          ],
+          "people": {
+            "value": 23,
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Three officers",
+              "role": "Captain, first lieutenant and second lieutenant",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Twenty privates",
+              "role": "In addition to the officers",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "dic": {
+          "name": "Dickson · Baton Rouge",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              10,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              8,
+              10,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Alexander Dickson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                8,
+                10,
+                13
+              ]
+            }
+          ]
+        },
+        "esc": {
+          "name": "Survivors · Road to Baton Rouge",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              9
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {

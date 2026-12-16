@@ -11,7 +11,7 @@
     "In 1778 the British prepared to send Seaforth’s Highlanders to India. The fall of Pondicherry changed their orders. Five companies went to Jersey and five to Guernsey. In May 1779 the five on Jersey hurried to the west coast when a French expedition appeared in St Ouen’s Bay.",
     "The British naval response reached beyond the island. Ships bound for North America interrupted their voyage to investigate the alarm."
   ],
-  "review": "Cannon confirms five companies and credits Major Humberston. Check his exact role alongside Lieutenant Governor Corbet. The five large vessels, the fate of one landing boat and the numbers drowned or captured depend on the article’s account of Corbet’s letter. Verify Rullecourt’s assignment, the ships with Ford and the length of the delay to Arbuthnot’s convoy.",
+  "review": "Cannon confirms the five companies and Humberston. Mulcaster gives 55–60 sail including small craft. Beatson and Plees differ on French numbers. The loss of a boat and twenty captured rely on the invasion article. Beatson places Ford with the later response. Rullecourt’s role in 1779 is uncertain.",
   "accuracy": "Only Jersey and the adjacent water are shown. Torbay, Guernsey and the convoy lie outside this view. The last scene combines the message and subsequent arrival of the relief squadron. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -48,6 +48,21 @@
       "Wikipedia · Mariot Arbuthnot",
       "https://en.wikipedia.org/wiki/Mariot_Arbuthnot",
       "Vice admiral from March 1779. His North American command and later role at Charleston."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 538–540. The five large vessels, militia and Highlanders, Arbuthnot’s May 2 diversion and arrival at Guernsey, then the relief squadrons."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. VI",
+      "https://archive.org/details/navalandmilitar01beatgoog",
+      "Appendix, notes 149–150. Convoy escort, later divisions under Gidoin and Wallace and Captain Mulcaster’s May 2 report from Jersey."
+    ],
+    [
+      "W. Plees · An Account of the Island of Jersey (1817)",
+      "https://archive.org/details/accountofislando00pleeiala",
+      "Pages 198–199. Prince of Nassau, 78th Foot, militia and French estimates. Distinguish the later attempt under Rullecourt."
     ]
   ],
   "view": [
@@ -147,7 +162,7 @@
             "name": "Corbet · Island command",
             "short": "Corbet",
             "kind": "Lieutenant governor",
-            "note": "Major Moses Corbet reported the approach to the island. His location here represents the seat of government. His own route on the day is uncertain.",
+            "note": "Lieutenant Governor Corbet reported the alarm. Beatson records the dispatch to Portsmouth. Cannon credits Major Humberston with the work at the shore. Corbet’s personal movements remain unclear.",
             "at": [
               26,
               10
@@ -155,7 +170,10 @@
             "rows": 1,
             "columns": 1,
             "location": "East of West shore",
-            "icon": "officer"
+            "icon": "officer",
+            "commanders": [
+              "Moses Corbet"
+            ]
           },
           {
             "id": "sea",
@@ -209,13 +227,20 @@
             "name": "Unicorn · Ford",
             "short": "Unicorn",
             "kind": "Royal Navy",
-            "note": "The invasion account credits Captain Ford with attending to the situation before the arrival of the relief squadron. His precise movements off the island need checking.",
+            "note": "Beatson’s later relief list places Ford in Unicorn under Wallace. His account has Arbuthnot receiving news at Guernsey. The precise role of Unicorn on May 2 remains uncertain.",
             "icon": "ship",
             "roster": [
               {
-                "name": "John Ford",
-                "role": "Captain of Unicorn"
+                "name": "Sir James Wallace",
+                "role": "Experiment, subsequent reinforcement"
+              },
+              {
+                "name": "Captain Gidoin",
+                "role": "Richmond, separate division from Portsmouth"
               }
+            ],
+            "commanders": [
+              "John Ford"
             ]
           },
           {
@@ -226,7 +251,7 @@
             "commanders": [
               "Mariot Arbuthnot"
             ],
-            "note": "Admiral Mariot Arbuthnot, also Marriot, was taking a convoy out of the Channel to North America. He turned aside when a vessel from the island brought news of the attack.",
+            "note": "Arbuthnot turned aside on May 2. Beatson puts him at Guernsey on the 4th and leaving to rejoin the convoy on the 6th. The map ends with his decision to divert.",
             "icon": "ship"
           }
         ]
@@ -246,7 +271,7 @@
             "commanders": [
               "Prince of Nassau-Siegen"
             ],
-            "note": "The Prince of Nassau-Siegen led the expedition. Corbet’s account reports five large vessels with many smaller ones. The ships remain grouped pending identification.",
+            "note": "Beatson gives five large vessels and about 2,500 men. Plees estimates 5,000–6,000. Captain Mulcaster estimated 55–60 sail including many small craft. Rullecourt’s presence here is unconfirmed. He commanded the later 1781 attempt.",
             "at": [
               -51,
               -13
@@ -261,6 +286,14 @@
               {
                 "name": "Philippe de Rullecourt",
                 "role": "Listed in the invasion summary, assignment uncertain"
+              },
+              {
+                "name": "Three frigates",
+                "role": "Seen by Mulcaster, with a fourth vessel he thought a privateer"
+              },
+              {
+                "name": "Five cutters and two prams",
+                "role": "Reported by Mulcaster"
               }
             ]
           },
@@ -298,7 +331,409 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "No matching Nafziger return for St Ouen. Cannon specifies five companies, and Plees and Beatson confirm the Highlanders and militia. Beatson distinguishes Arbuthnot’s diversion from the later relief. Mulcaster describes vessels and small craft. Neither the later squadron list nor the broader French estimates confirm how many came ashore.",
+      "sources": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Jersey garrison and relief",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Moses Corbet",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "French expedition",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Nassau-Siegen",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                5,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "cor": {
+          "name": "Corbet · Island command",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Moses Corbet",
+              "rating": "documented",
+              "sources": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        "sea": {
+          "name": "Humberston · Seaforth’s",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Thomas Frederick Mackenzie Humberston",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Thomas Frederick Mackenzie Humberston",
+              "role": "Second major since 22 March",
+              "rating": "documented",
+              "sources": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Five companies",
+              "role": "Jersey contingent of the 78th, later 72nd Foot",
+              "rating": "documented",
+              "sources": [
+                1
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Jersey · Militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              8,
+              10
+            ]
+          },
+          "roster": [
+            {
+              "name": "Le Sire du Parcq",
+              "role": "Rector of St Ouen, associated with the defence of the bay",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "uni": {
+          "name": "Unicorn · Ford",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              6,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Ford",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                9
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Sir James Wallace",
+              "role": "Experiment, subsequent reinforcement",
+              "rating": "documented",
+              "sources": [
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Captain Gidoin",
+              "role": "Richmond, separate division from Portsmouth",
+              "rating": "documented",
+              "sources": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "arb": {
+          "name": "Arbuthnot · Relief",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              7,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Mariot Arbuthnot",
+              "rating": "documented",
+              "sources": [
+                4,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        "nas": {
+          "name": "Nassau · Large vessels",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              8,
+              10
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              8,
+              10
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Prince of Nassau-Siegen",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                5,
+                8,
+                10
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Prince of Nassau-Siegen",
+              "role": "Expedition commander",
+              "rating": "documented",
+              "sources": [
+                4,
+                5,
+                8,
+                10
+              ]
+            },
+            {
+              "name": "Philippe de Rullecourt",
+              "role": "Listed in the invasion summary, assignment uncertain",
+              "rating": "limited",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Three frigates",
+              "role": "Seen by Mulcaster, with a fourth vessel he thought a privateer",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            },
+            {
+              "name": "Five cutters and two prams",
+              "role": "Reported by Mulcaster",
+              "rating": "documented",
+              "sources": [
+                9
+              ]
+            }
+          ]
+        },
+        "tra": {
+          "name": "Transports · Crossing",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          }
+        },
+        "boa": {
+          "name": "Boats · St Ouen’s Bay",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4,
+              8,
+              9
+            ]
+          }
+        },
+        "lan": {
+          "name": "Survivors · On the beach",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "people": {
+            "value": 20,
+            "rating": "limited",
+            "sources": [
+              4
+            ]
+          },
+          "note": "The reports of fifteen to eighteen drowned and twenty captured need a casualty return."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -427,11 +862,11 @@
       "time": "2 May",
       "title": "A convoy changes course",
       "focus": "Western approaches",
-      "caption": "A vessel from Jersey reaches Vice Admiral Arbuthnot on his way to North America. He sends his convoy toward Torbay and turns aside. He finds that Captain Ford of Unicorn already has the situation in hand.",
-      "why": "The relief ships arrive after the landing attempt has failed. The interruption ties a local alarm in the Channel Islands to the schedule of a reinforcement convoy crossing the Atlantic.",
+      "caption": "A vessel from Jersey brings news of the attempt to Arbuthnot on his way to North America. He sends the convoy toward Torbay and turns aside. British ships reinforce the island after the French withdraw.",
+      "why": "The response is compressed here. Beatson places Arbuthnot at Guernsey on May 4. Unicorn appears in a later list of the vessels with Wallace. The exact date of Ford’s arrival is unclear.",
       "watch": {
         "arb": "Responds to news",
-        "uni": "Already off the island"
+        "uni": "Relief ship, timing uncertain"
       },
       "exit": [
         "lan",

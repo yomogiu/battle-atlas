@@ -11,7 +11,7 @@
     "Lachlan McIntosh hoped to continue toward the Sandusky country when he advanced from Pittsburgh in 1778. Winter and shortages ended the march on the Tuscarawas. He left John Gibson to hold a new post on its west bank.",
     "Fort Laurens depended on a long supply route from the east. The fate of one escort in January and a work party in February shows how difficult it became to keep people at the post fed."
   ],
-  "review": "Check the work party date. The modern article puts the loss on February 22. The Journal’s siege account places it the next day and says all nineteen died. Its separate archaeological article distinguishes seventeen killed and two taken, as does Wikipedia. The garrison count differs depending on whether officers are included.",
+  "review": "McIntosh reports February 23, a wagoner and eighteen guards. Individual fates differ across reports. His March 19 column numbered just over 500. Gibson’s old 13th was the 9th Virginia despite the Pennsylvania label in the return. Bird’s letter and Kellogg’s note put his physical presence at the siege in doubt.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -33,6 +33,21 @@
       "Journal of the American Revolution · Ambushed! Victim’s Bones at Fort Laurens",
       "https://allthingsliberty.com/2014/02/ambushed-victims-bones-at-fort-laurens/",
       "Uses the evidence for the seventeen dead and distinguishes the two prisoners. Locates the clearing south of the fort."
+    ],
+    [
+      "George F. Nafziger · 779BAA · Continental forces, return for February 1779",
+      "https://web.archive.org/web/20161223080120id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779BAA.pdf",
+      "Fort Pitt, Western Department. Compare Brodhead’s 8th Pennsylvania and Gibson’s entry, printed as 9th Pennsylvania."
+    ],
+    [
+      "Louise Phelps Kellogg, ed. · Frontier Advance on the Upper Ohio, 1778–1779",
+      "https://archive.org/details/frontieradvanceo0023kell",
+      "Fort Pitt report of January 29, McIntosh’s March 12 and 19 letters, Bird’s March 12–13 letter and p. 251 note 2, Biggs and White recollections, and Vernon’s March 28 correspondence."
+    ],
+    [
+      "Francis B. Heitman · Historical Register of Officers of the Continental Army, 1914",
+      "https://archive.org/details/historicalregist0000heit",
+      "Entries for John Gibson of Virginia, Benjamin Biggs, Richard Taylor and Frederick Vernon. See the September 1778 redesignation."
     ]
   ],
   "view": [
@@ -208,13 +223,13 @@
         "units": [
           {
             "id": "gib",
-            "name": "Gibson · 13th Virginia",
+            "name": "Gibson · 9th Virginia",
             "short": "Gibson",
             "kind": "Continental infantry",
             "commanders": [
               "John Gibson"
             ],
-            "note": "Colonel John Gibson led the winter garrison. One account gives 152 men and twenty officers. Captain Benjamin Biggs recalled how food ran out.",
+            "note": "The 13th Virginia became the 9th Virginia on September 14, 1778. Both names occur in accounts of this force. The February departmental list calls Gibson’s regiment Pennsylvania. Heitman identifies the Virginia officers. Biggs’s recollection survives through his widow.",
             "at": [
               -7,
               0
@@ -239,8 +254,8 @@
                 ]
               },
               {
-                "name": "13th Virginia",
-                "role": "Garrison companies",
+                "name": "9th Virginia",
+                "role": "Former 13th Virginia, garrison companies",
                 "offset": [
                   4.2,
                   0
@@ -257,23 +272,39 @@
             "commanders": [
               "John Clark"
             ],
-            "note": "Captain John Clark delivered supplies in January. His escort ran into Girty’s party on the return journey.",
+            "note": "On January 29 a report from Fort Pitt identified Captain John Clark of the 8th Pennsylvania. McIntosh says Clark returned with a sergeant and fourteen privates before Girty’s party intercepted the escort.",
             "at": [
               39,
               -14
             ],
             "rows": 3,
             "columns": 4,
-            "location": "West of Road to Fort McIntosh"
+            "location": "West of Road to Fort McIntosh",
+            "roster": [
+              {
+                "name": "8th Pennsylvania",
+                "role": "Clark’s company, escort drawn from the regiment"
+              }
+            ]
           },
           {
             "id": "wor",
             "name": "Work party · From the fort",
             "short": "Work party",
             "kind": "Garrison detachment",
-            "note": "Nineteen men left to gather wood. The archaeological study identifies seventeen killed and two taken away alive.",
+            "note": "McIntosh’s March 12 letter reports a wagoner and eighteen guards on February 23, all believed killed. The archaeological account distinguishes seventeen killed and two captives.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Wagoner",
+                "role": "Sent for horses"
+              },
+              {
+                "name": "Eighteen guards",
+                "role": "Escort described in the messenger’s report"
+              }
+            ]
           },
           {
             "id": "tay",
@@ -295,11 +326,21 @@
             "commanders": [
               "Lachlan McIntosh"
             ],
-            "note": "Brigadier General Lachlan McIntosh set out on March 19 with a new overland supply column.",
+            "note": "McIntosh wrote to Washington on March 19 as the relief column was leaving. His estimate totals just over 500. A later recollection by Jacob White gives 800.",
             "people": 500,
             "estimate": true,
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Militia",
+                "role": "About 200 at departure"
+              },
+              {
+                "name": "Continental troops",
+                "role": "More than 300 from Fort McIntosh and Fort Pitt"
+              }
+            ]
           },
           {
             "id": "ver",
@@ -309,7 +350,7 @@
             "commanders": [
               "Frederick Vernon"
             ],
-            "note": "Major Frederick Vernon replaced Gibson with men from the 8th Pennsylvania brought with the relief effort.",
+            "note": "Vernon’s letters of March 28 and afterward confirm his command at Fort Laurens. The Journal gives 106 men of the 8th Pennsylvania. Correspondence describes roughly 100.",
             "people": 106,
             "estimate": true,
             "rows": 3,
@@ -322,7 +363,7 @@
         "label": "British and allies",
         "commanders": [
           "Henry Bird",
-          "Girty"
+          "Simon Girty"
         ],
         "units": [
           {
@@ -331,9 +372,9 @@
             "short": "Girty",
             "kind": "British Indian Department",
             "commanders": [
-              "Girty"
+              "Simon Girty"
             ],
-            "note": "Interpreter Simon Girty came with twenty to thirty Mingo warriors in January. He then returned to Detroit and came back with Bird.",
+            "note": "McIntosh names Girty in the encounter with Clark and identifies the accompanying party as Mingo. Accounts of the size of his party and his authority during the later siege vary.",
             "at": [
               27,
               -30
@@ -344,15 +385,21 @@
           },
           {
             "id": "bir",
-            "name": "Bird · King’s Regiment volunteers",
-            "short": "Bird",
-            "kind": "8th Foot",
+            "name": "Sandusky party · Reported volunteers",
+            "short": "Volunteers",
+            "kind": "British support",
             "commanders": [
               "Henry Bird"
             ],
-            "note": "Captain Henry Bird brought volunteers from Detroit with Girty. Their small number is uncertain.",
+            "note": "The marker follows the account placing volunteers near the fort. Bird’s letter describes chiefs returning to him. Kellogg concludes he probably stayed at Sandusky. The path cannot be taken as a personal track for Bird.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "8th Foot",
+                "role": "Volunteers reported with Bird, station disputed"
+              }
+            ]
           },
           {
             "id": "min",
@@ -372,9 +419,462 @@
             "rows": 3,
             "columns": 4
           }
-        ]
+        ],
+        "commandNote": "Bird organized support from Sandusky. Kellogg questions his presence at the fort. Girty is named in the January reports. The authority of either man over the whole force is uncertain."
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "context",
+        "sources": [
+          5
+        ]
+      },
+      "summary": "The February return is departmental. The label for Gibson conflicts with the service register. McIntosh’s reports identify Clark’s escort and date the later loss to February 23. They also separate militia and Continentals in the relief. Bird’s letter describes chiefs returning to him. Kellogg places him at Sandusky, in conflict with the siege narrative. The movement of his reported party is tentative.",
+      "sources": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sides": [
+        {
+          "name": "Gibson and the relief columns",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Gibson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bird, Girty and allied parties",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Bird",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                6
+              ]
+            },
+            {
+              "name": "Simon Girty",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "gib": {
+          "name": "Gibson · 9th Virginia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Gibson",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "John Gibson",
+              "role": "Colonel",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "Benjamin Biggs",
+              "role": "Captain",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "name": "9th Virginia",
+              "role": "Former 13th Virginia, garrison companies",
+              "rating": "documented",
+              "sources": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "cla": {
+          "name": "John Clark · Supply escort",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Clark",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "8th Pennsylvania",
+              "role": "Clark’s company, escort drawn from the regiment",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "wor": {
+          "name": "Work party · From the fort",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              4,
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Wagoner",
+              "role": "Sent for horses",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Eighteen guards",
+              "role": "Escort described in the messenger’s report",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ]
+        },
+        "tay": {
+          "name": "Taylor · River convoy",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Richard Taylor",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "mac": {
+          "name": "McIntosh · Relief column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lachlan McIntosh",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "people": {
+            "value": 500,
+            "rating": "documented",
+            "sources": [
+              6
+            ]
+          },
+          "roster": [
+            {
+              "name": "Militia",
+              "role": "About 200 at departure",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            },
+            {
+              "name": "Continental troops",
+              "role": "More than 300 from Fort McIntosh and Fort Pitt",
+              "rating": "documented",
+              "sources": [
+                6
+              ]
+            }
+          ],
+          "note": "About 500 is a rounded departure strength. The later figure of 800 is not used."
+        },
+        "ver": {
+          "name": "Vernon · Replacement garrison",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              7
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Frederick Vernon",
+              "rating": "documented",
+              "sources": [
+                3,
+                6,
+                7
+              ]
+            }
+          ],
+          "people": {
+            "value": 106,
+            "rating": "limited",
+            "sources": [
+              3,
+              6
+            ]
+          }
+        },
+        "gir": {
+          "name": "Girty · January party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Simon Girty",
+              "rating": "documented",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        "bir": {
+          "name": "Sandusky party · Reported volunteers",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Henry Bird",
+              "rating": "disputed",
+              "sources": [
+                2,
+                3,
+                6
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "8th Foot",
+              "role": "Volunteers reported with Bird, station disputed",
+              "rating": "limited",
+              "sources": [
+                3,
+                6
+              ]
+            }
+          ],
+          "note": "The 8th was Bird’s regiment. There is no independently verified roster of regulars at the fort."
+        },
+        "min": {
+          "name": "Mingo · Allied party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6
+            ]
+          },
+          "note": "The January party is better attested than its size and composition in February."
+        },
+        "wya": {
+          "name": "Wyandot · Upper Sandusky",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              2,
+              3,
+              6
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              2,
+              6
+            ]
+          }
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -437,11 +937,11 @@
       "time": "22–23 Feb",
       "title": "A party fails to return",
       "focus": "South clearing",
-      "caption": "Girty returns with Bird and allied warriors. A work party goes south of the fort. Seventeen men are killed and two taken, according to the study of the burial site.",
-      "why": "The incident begins a blockade. The two Journal accounts differ about the fate of the nineteen men and the precise date.",
+      "caption": "A party sent for horses comes under attack near the fort. McIntosh’s messenger reported nineteen dead. The later study of the burial site reports seventeen dead and two captured.",
+      "why": "McIntosh’s letter and the archaeological account support February 23. The map shows a reported British party. Bird himself may have stayed at Sandusky.",
       "watch": {
         "wor": "Leaves to collect wood",
-        "bir": "Reaches the clearing"
+        "bir": "Reported position only"
       },
       "exit": [
         "cla"
@@ -577,7 +1077,7 @@
       "time": "Spring",
       "title": "The garrison changes",
       "focus": "Road to Fort McIntosh",
-      "caption": "Vernon and 106 Pennsylvanians take over. Gibson’s Virginians return east. Daniel Brodhead succeeds McIntosh and orders Fort Laurens abandoned. The last men leave on August 2.",
+      "caption": "Vernon takes over with about a hundred Pennsylvanians. Gibson’s Virginians return east. Daniel Brodhead succeeds McIntosh and orders Fort Laurens abandoned. The last men leave in August.",
       "why": "The post survived the winter siege. Maintaining a permanent force on the Tuscarawas proved a separate problem.",
       "watch": {
         "ver": "Takes command",

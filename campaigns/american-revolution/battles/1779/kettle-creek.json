@@ -11,7 +11,7 @@
     "Colonel Boyd hoped to bring a regiment of Loyalist recruits to the British at Augusta. Andrew Pickens and Georgia militia officers John Dooly and Elijah Clarke gave chase across the Savannah River. Boyd halted on the north side of Kettle Creek while his pursuers were still close.",
     "The encounter was fought between militia forces. Campbell had already begun withdrawing from Augusta that morning, before he could have heard the outcome."
   ],
-  "review": "The New Georgia Encyclopedia names James Boyd and gives 340 against 600. The Trust and Wikipedia give John Boyd. The Trust’s text suggests 350 with Pickens. Its table lists 420 against 700 but a total of 1,050. Lossing and Wikipedia put Dooly on the right and Clarke on the left. The encyclopedia reverses them. Check Spurgeon or Spurgen and distinguish immediate from later prisoners.",
+  "review": "McCall gives 400 under Pickens and places Dooly on the right. The Georgia encyclopedia gives 340 and puts Dooly on the left. Boyd’s given name and Spurgeon’s seniority are disputed. Pickens names two participants in a March letter. Contemporary references to prisoners awaiting trial do not establish the count on the field.",
   "accuracy": "The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -43,6 +43,26 @@
       "New Georgia Encyclopedia · Battle of Kettle Creek",
       "https://www.georgiaencyclopedia.org/articles/history-archaeology/battle-of-kettle-creek/",
       "Robert Scott Davis gives James Boyd, reverses the two wings and separates losses on the day from later surrenders. He also confirms the withdrawal had begun that morning."
+    ],
+    [
+      "R. W. Gibbes, ed. · Documentary History of the American Revolution, vol. 2",
+      "https://archive.org/details/documentaryhisto02gibb",
+      "Andrew Pickens, March 12, 1779, orders about prisoners at Ninety Six and reference to Elijah and Samuel Moore at Kettle Creek."
+    ],
+    [
+      "Hugh McCall · The History of Georgia, vol. II",
+      "https://archive.org/details/historyofgeorgia02mcca",
+      "Pages 199–202. Wings, advance guard, Captain McCall, Lieutenant Colonel Moore and Major Spurgen. Distinguish prisoners taken from those later tried."
+    ],
+    [
+      "Charles C. Jones Jr. · History of Georgia, vol. II",
+      "https://archive.org/details/historyofgeorgia02jone",
+      "Kettle Creek, paragraph beginning with Boyd’s halt at the farm and the account of the pursuit. Closely parallels McCall on seniority."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Page 338, separation of the action against Hamilton from Kettle Creek, subsequent trials and executions."
     ]
   ],
   "view": [
@@ -205,14 +225,24 @@
             "commanders": [
               "Andrew Pickens"
             ],
-            "note": "Colonel Andrew Pickens commanded the pursuit. About 250 South Carolinians had joined the Georgians before the final chase. His center advanced ahead of the wings.",
+            "note": "McCall puts 200 in the center and 100 in each wing. Other estimates are lower. Pickens’s March 12 letter names two participants among his men but gives no complete field roll.",
             "at": [
               0,
               -34
             ],
             "rows": 3,
             "columns": 4,
-            "location": "North of Forward position"
+            "location": "North of Forward position",
+            "roster": [
+              {
+                "name": "Elijah Moore",
+                "role": "Named by Pickens as present, company unknown"
+              },
+              {
+                "name": "Samuel Moore",
+                "role": "Named by Pickens as present, company unknown"
+              }
+            ]
           },
           {
             "id": "doo",
@@ -222,7 +252,7 @@
             "commanders": [
               "John Dooly"
             ],
-            "note": "Colonel John Dooly led the right as the militia moved south. Lossing and the article agree on this assignment. The New Georgia Encyclopedia places Dooly on the left.",
+            "note": "The map follows McCall and Lossing in placing Dooly on the right. The Georgia encyclopedia assigns him to the left. Both accounts identify him with the Georgia militia.",
             "at": [
               -28,
               -27
@@ -239,7 +269,7 @@
             "commanders": [
               "Elijah Clarke"
             ],
-            "note": "Lieutenant Colonel Elijah Clarke led the left through wet ground. The modern article describes him crossing the creek with part of his force.",
+            "note": "The map follows McCall and Lossing in placing Clarke on the left. The Georgia encyclopedia puts him on the right. McCall describes part of his wing crossing the creek.",
             "at": [
               29,
               -28
@@ -255,7 +285,13 @@
             "kind": "Detached militia",
             "note": "The exchange between the advance and Boyd’s guards gave the camp warning. These men belong to the pursuing militia.",
             "rows": 3,
-            "columns": 4
+            "columns": 4,
+            "roster": [
+              {
+                "name": "Captain McCall",
+                "role": "Sent ahead to report on the camp"
+              }
+            ]
           }
         ]
       },
@@ -281,7 +317,13 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "Northwest of North bank camp"
+            "location": "Northwest of North bank camp",
+            "roster": [
+              {
+                "name": "Lieutenant Colonel Moore",
+                "role": "North Carolina officer, listed second by McCall and Jones"
+              }
+            ]
           },
           {
             "id": "spu",
@@ -292,7 +334,7 @@
               "William Augustus Spurgeon Jr."
             ],
             "commandNote": "William Augustus Spurgeon Jr. took over after Boyd was mortally wounded.",
-            "note": "The Trust identifies Major William Augustus Spurgeon Jr. as the second in command. He took over when Boyd was mortally wounded.",
+            "note": "The Trust calls Spurgeon second in command. McCall and Jones place Lieutenant Colonel Moore second and Major Spurgen third. Both describe the major forming troops after Boyd fell. His field role is clearer than his seniority.",
             "at": [
               1,
               11
@@ -331,7 +373,379 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "none",
+        "sources": []
+      },
+      "summary": "No matching formation list in the collection. Pickens confirms his presence and names two men in his March orders. McCall and Jones place Moore above Spurgen, while the Trust makes Spurgeon second. Their closely related accounts cannot be counted as independent returns. The chart follows the older wing assignments and flags the contrary reading. McCall’s 75 prisoners differ from the 22 immediate captures in the Georgia encyclopedia.",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sides": [
+        {
+          "name": "Pickens and the Georgia militia",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Boyd’s new regiment",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Boyd",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "Only the surname is used. The Trust gives John and the Georgia encyclopedia gives James."
+        }
+      ],
+      "units": {
+        "pic": {
+          "name": "Pickens · Center",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Andrew Pickens",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Elijah Moore",
+              "role": "Named by Pickens as present, company unknown",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            },
+            {
+              "name": "Samuel Moore",
+              "role": "Named by Pickens as present, company unknown",
+              "rating": "documented",
+              "sources": [
+                7
+              ]
+            }
+          ]
+        },
+        "doo": {
+          "name": "Dooly · Right column",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Dooly",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "Dooly’s presence is well established. His wing is disputed."
+        },
+        "cla": {
+          "name": "Clarke · Left column",
+          "identity": {
+            "rating": "disputed",
+            "sources": [
+              2,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              5,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Elijah Clarke",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                5,
+                6,
+                8
+              ]
+            }
+          ],
+          "note": "Accounts agree on Clarke’s participation and differ on his flank."
+        },
+        "sco": {
+          "name": "Scouts · Advance party",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8,
+              9
+            ]
+          },
+          "roster": [
+            {
+              "name": "Captain McCall",
+              "role": "Sent ahead to report on the camp",
+              "rating": "documented",
+              "sources": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "boy": {
+          "name": "Boyd · Regiment command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              5,
+              6,
+              8
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Boyd",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                5,
+                6,
+                8
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Lieutenant Colonel Moore",
+              "role": "North Carolina officer, listed second by McCall and Jones",
+              "rating": "documented",
+              "sources": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        "spu": {
+          "name": "Spurgeon · Main body",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              5,
+              8,
+              9
+            ]
+          },
+          "commanders": [
+            {
+              "name": "William Augustus Spurgeon Jr.",
+              "rating": "documented",
+              "sources": [
+                3,
+                5,
+                8,
+                9
+              ]
+            }
+          ],
+          "note": "The full name follows the Trust. McCall writes Spurgen and ranks him third."
+        },
+        "gua": {
+          "name": "Camp guards · Pickets",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              6,
+              8
+            ]
+          }
+        },
+        "cro": {
+          "name": "Creek party · Part of the regiment",
+          "identity": {
+            "rating": "illustrative",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              8,
+              9
+            ]
+          },
+          "note": "The creek party illustrates the dispersal of part of the force."
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -339,7 +753,7 @@
       "title": "An unexpected halt",
       "focus": "North bank camp",
       "caption": "Boyd’s recruits rest and forage near the creek. Pickens approaches in three columns. The center makes better progress than the wings in the swampy ground.",
-      "why": "Facing south, Dooly’s right is on the west side of the chart. Clarke’s left is on the east.",
+      "why": "The display follows McCall, with Dooly on the right and Clarke on the left as they face south. The New Georgia Encyclopedia reverses them.",
       "watch": {
         "pic": "Leads the center",
         "boy": "Halts near the creek"
@@ -420,7 +834,7 @@
       "time": "Later",
       "title": "A change of command",
       "focus": "Camp hill",
-      "caption": "Boyd is mortally wounded. His party falls back. Spurgeon takes command as Dooly and Clarke emerge from the low ground on either side of Pickens.",
+      "caption": "Boyd is mortally wounded. His party falls back. Major Spurgeon rallies part of the main body as Dooly and Clarke emerge from the low ground on either side of Pickens.",
       "why": "The loss of the commander is followed by continued resistance on the hill. Contemporary and later accounts differ over the casualties.",
       "watch": {
         "spu": "Takes command",

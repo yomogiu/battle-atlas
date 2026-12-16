@@ -11,7 +11,7 @@
     "When Spain entered the war against Britain, the French and Spanish governments attempted to bring a combined fleet into the English Channel. An army would cross from northern France once the British Channel fleet was out of the way. Spain hoped to bargain for Gibraltar.",
     "The fleets made contact and one British ship was captured. The army never crossed. Watch the days lost between leaving Brest and reaching Plymouth, then follow the two fleets in the last week of August."
   ],
-  "review": "The Journal puts 30 ships at sea initially out of Hardy’s 36, the naval histories give him 35 and the article lists 38. The comparison uses 35. Check the assigned, sailed and present totals. The main Spanish arrival falls on 22–26 July depending on the source. French army estimates range from an original 20,000 to Mahan’s 50,000. Compare changing plans with embarkation returns. Check Marlborough’s movements against Ardent’s log.",
+  "review": "Compare Hardy’s June 35 with the 37 in the August 31 list. Chevalier distinguishes Saint-Michel and Auguste, joined in one entry in the combined fleet compilation. The date and port for eight Spanish ships vary. French army figures cover changing plans. Details of Ardent’s capture still need the ships’ logs.",
   "accuracy": "Cornwall and southern England are at the top. Brittany and Normandy share a coast at lower right. Galicia is brought close to Brittany and the voyage from Cádiz starts off the chart. Separate markers track national contingents despite the mixed sailing order. Positions are schematic. The chart compresses distances and shows selected ships or squadrons. Tracks indicate the sequence of events, with no precise bearings.",
   "sources": [
     [
@@ -43,6 +43,41 @@
       "Wikipedia · Noël Jourda de Vaux",
       "https://en.wikipedia.org/wiki/No%C3%ABl_Jourda_de_Vaux",
       "Date of his appointment and the assignments of Rochambeau and Lafayette to the planned expedition."
+    ],
+    [
+      "George F. Nafziger · 779NHAA · Royal Navy Channel Fleet meeting Combined Fleet 31 August 1779",
+      "https://web.archive.org/web/20170126224656id_/http://usacac.army.mil/cac2/CGSC/CARL/nafziger/779NHAA.pdf",
+      "August 31, pp. 1–2. Count the van, centre and rear separately. The source is Schomberg’s Appendix 178."
+    ],
+    [
+      "George F. Nafziger · 779NXAB · Franco-Spanish Combined Fleets, 1779",
+      "https://web.archive.org/web/20170128111903id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779NXAB.PDF",
+      "Combined fleet, pp. 1–2. The table joins San Miguel and Auguste on a single line. Compare the distinct names in Chevalier."
+    ],
+    [
+      "George F. Nafziger · 779NXAA · The Spanish Navy 1779",
+      "https://web.archive.org/web/20170210122710id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779NXAA.PDF",
+      "Annual Spanish list. Compare the spellings of Princesa and Miño. Annual membership alone does not put either ship off Plymouth."
+    ],
+    [
+      "Isaac Schomberg · Naval Chronology, vol. IV",
+      "https://archive.org/details/navalchronologyo04schoiala",
+      "Appendix 178, Channel fleet and attached vessels, including Romney. Appendix 179, combined fleets. The two compilations draw on these tables."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Channel operations, pp. 542–546, Darby and the June sailing under Hardy, the combined fleet and the fates of Marlborough and Ardent."
+    ],
+    [
+      "Édouard Chevalier · Histoire de la marine française pendant la guerre de l’indépendance américaine",
+      "https://archive.org/details/histoiredelamar00chevgoog",
+      "Channel campaign, the rendezvous in Galicia, sailing order for July 30, observation squadron and the capture on August 17."
+    ],
+    [
+      "Lafayette · Memoirs, Correspondence and Manuscripts, 1837",
+      "https://archive.org/details/memoirscorrespon00lafarich",
+      "Pages 249–250, preparations for an expedition under the comte de Vaux and Lafayette’s assignment."
     ]
   ],
   "view": [
@@ -177,7 +212,7 @@
     "ushant-1781"
   ],
   "orderOfBattle": {
-    "fleetAt": "Ships of the line, combined fleet and Hardy’s force in the naval histories",
+    "fleetAt": "Combined fleet on July 30 and Hardy’s June sailing estimate. Later lists differ.",
     "sides": [
       {
         "name": "France and Spain",
@@ -219,6 +254,10 @@
               {
                 "name": "Palmier",
                 "role": "330 reported sick in the Journal"
+              },
+              {
+                "name": "Victoire and Bourgogne",
+                "role": "Joined at sea, included among the 30 French ships by July 30"
               }
             ]
           },
@@ -236,14 +275,24 @@
               40
             ],
             "icon": "ship",
-            "location": "Southwest of Sisargas Islands"
+            "location": "Southwest of Sisargas Islands",
+            "roster": [
+              {
+                "name": "Observation squadron",
+                "role": "Córdova’s command after the junction"
+              },
+              {
+                "name": "Santísima Trinidad",
+                "role": "Listed with that squadron"
+              }
+            ]
           },
           {
             "id": "fer",
-            "name": "Ferrol · Eight ships",
+            "name": "Galicia · Eight ships",
             "short": "Ferrol",
             "kind": "Spanish squadron",
-            "note": "The eight ships from Ferrol reached the rendezvous first. After the junction, Spanish and French ships sailed intermixed. The three groups preserve the separate places of origin.",
+            "note": "The Journal puts eight arrivals from Ferrol on July 2. Chevalier gives Corunna in late June and also records detachments returning from both ports in late July. The marker represents the Galician contingent.",
             "at": [
               -15,
               36
@@ -368,6 +417,26 @@
               {
                 "name": "Lord Sandwich",
                 "role": "First Lord of the Admiralty, ashore"
+              },
+              {
+                "name": "Van, 12 ships of the line",
+                "role": "August 31, includes Marlborough"
+              },
+              {
+                "name": "Centre, 13 ships of the line",
+                "role": "August 31, includes Victory. Schomberg lists Romney separately with the attachments."
+              },
+              {
+                "name": "Rear, 12 ships of the line",
+                "role": "August 31, includes Prince George"
+              },
+              {
+                "name": "Robert Digby",
+                "role": "Rear admiral, Prince George"
+              },
+              {
+                "name": "Sir John Lockhart Ross",
+                "role": "Rear admiral in the June sailing account"
               }
             ]
           },
@@ -379,7 +448,7 @@
             "commanders": [
               "George Darby"
             ],
-            "note": "Vice Admiral George Darby brought ten ships back from convoy duty in June according to the Journal. Their marker later moves with Hardy. They are included in the fleet estimate.",
+            "note": "Beatson and the Journal associate Darby with ten ships on convoy service. He served under Hardy in the June fleet. The marker joins Hardy and does not add another ten ships to the total.",
             "at": [
               33,
               -4
@@ -401,7 +470,10 @@
             "short": "Ardent",
             "kind": "Ship of the line",
             "note": "Captain Phillip Boteler had only recently taken command. Ardent set out from Plymouth to join Hardy and instead met ships of the combined fleet. She remained in French service until 1782.",
-            "icon": "ship"
+            "icon": "ship",
+            "commanders": [
+              "Phillip Boteler"
+            ]
           },
           {
             "id": "amh",
@@ -438,7 +510,641 @@
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          7,
+          8,
+          9
+        ]
+      },
+      "summary": "Chevalier counts 30 French and 36 Spanish ships of the line on July 30. His table separates Saint-Michel and Auguste, run together in the compilation. Beatson’s 35 British ships refer to June. The August 31 list has 12 in the van, 13 in the centre and 12 in the rear, counting Romney among the attachments as Schomberg does. The article’s 38 may use a different convention. The landing force stayed ashore.",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sides": [
+        {
+          "name": "France and Spain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "D’Orvilliers",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Córdova",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                12
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 66,
+            "rating": "corroborated",
+            "sources": [
+              1,
+              11,
+              12
+            ]
+          }
+        },
+        {
+          "name": "Britain",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sir Charles Hardy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                7,
+                11
+              ]
+            }
+          ],
+          "vessels": {
+            "value": 35,
+            "rating": "documented",
+            "sources": [
+              1,
+              2,
+              11
+            ]
+          },
+          "note": "The estimate uses the June sailing. The Journal distinguishes a smaller initial sailing and a larger assignment."
+        }
+      ],
+      "units": {
+        "orb": {
+          "name": "D’Orvilliers · From Brest",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              8,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "D’Orvilliers",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                11,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "28 ships of the line",
+              "role": "From Brest",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                12
+              ]
+            },
+            {
+              "name": "2 ships of the line",
+              "role": "Arrived from Toulon",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Ville de Paris",
+              "role": "560 reported sick in the Journal",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Palmier",
+              "role": "330 reported sick in the Journal",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Victoire and Bourgogne",
+              "role": "Joined at sea, included among the 30 French ships by July 30",
+              "rating": "documented",
+              "sources": [
+                8,
+                12
+              ]
+            }
+          ]
+        },
+        "cor": {
+          "name": "Córdova · From Cádiz",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Córdova",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                12
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Observation squadron",
+              "role": "Córdova’s command after the junction",
+              "rating": "documented",
+              "sources": [
+                8,
+                12
+              ]
+            },
+            {
+              "name": "Santísima Trinidad",
+              "role": "Listed with that squadron",
+              "rating": "documented",
+              "sources": [
+                8
+              ]
+            }
+          ]
+        },
+        "fer": {
+          "name": "Galicia · Eight ships",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              12
+            ]
+          },
+          "note": "The eight ships agree across the accounts. Their exact departure port and arrival date are disputed."
+        },
+        "jun": {
+          "name": "Junon · Outlying ships",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              5,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              5
+            ]
+          },
+          "children": [
+            {
+              "name": "Junon",
+              "role": "French frigate",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Gentille",
+              "role": "French frigate, illustration",
+              "rating": "limited",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Princesa",
+              "role": "Spanish ship of the line",
+              "rating": "documented",
+              "sources": [
+                5,
+                8,
+                9,
+                12
+              ]
+            }
+          ],
+          "note": "The combined list places the Spanish ship in the observation squadron. The ship history alone places her at the capture. Gentille appears in the illustration."
+        },
+        "vau": {
+          "name": "Vaux · Invasion force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              13
+            ]
+          },
+          "roster": [
+            {
+              "name": "Noël Jourda de Vaux",
+              "role": "Commander of the projected landing force",
+              "rating": "documented",
+              "sources": [
+                4,
+                6,
+                13
+              ]
+            },
+            {
+              "name": "Comte de Rochambeau",
+              "role": "Eastney in an early plan",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Marquis de Lafayette",
+              "role": "Assigned to the projected expedition",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                13
+              ]
+            },
+            {
+              "name": "50 infantry battalions",
+              "role": "Revised proposal",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "5 grenadier battalions",
+              "role": "Revised proposal",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "3,400 cavalry",
+              "role": "Revised proposal",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "1,200 artillerymen",
+              "role": "Revised proposal",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        },
+        "har": {
+          "name": "Hardy · Channel fleet",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Sir Charles Hardy",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                7,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Richard Kempenfelt",
+              "role": "On Hardy’s staff",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "George Darby",
+              "role": "Vice admiral, ten ships on return from convoy duty",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Lord Sandwich",
+              "role": "First Lord of the Admiralty, ashore",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Van, 12 ships of the line",
+              "role": "August 31, includes Marlborough",
+              "rating": "documented",
+              "sources": [
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Centre, 13 ships of the line",
+              "role": "August 31, includes Victory. Schomberg lists Romney separately with the attachments.",
+              "rating": "documented",
+              "sources": [
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Rear, 12 ships of the line",
+              "role": "August 31, includes Prince George",
+              "rating": "documented",
+              "sources": [
+                7,
+                10
+              ]
+            },
+            {
+              "name": "Robert Digby",
+              "role": "Rear admiral, Prince George",
+              "rating": "documented",
+              "sources": [
+                10,
+                11
+              ]
+            },
+            {
+              "name": "Sir John Lockhart Ross",
+              "role": "Rear admiral in the June sailing account",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "dar": {
+          "name": "Darby · Convoy division",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              11
+            ]
+          },
+          "commanders": [
+            {
+              "name": "George Darby",
+              "rating": "corroborated",
+              "sources": [
+                4,
+                11
+              ]
+            }
+          ]
+        },
+        "mar": {
+          "name": "Marlborough · Sailing west",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              7,
+              11
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              7,
+              11
+            ]
+          },
+          "note": "Marlborough appears in the van on August 31. Her exact track before the capture is uncertain."
+        },
+        "ard": {
+          "name": "Ardent · Boteler",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              4,
+              5,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Phillip Boteler",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "amh": {
+          "name": "Amherst · Home defence",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              4
+            ]
+          },
+          "roster": [
+            {
+              "name": "Dragoons",
+              "role": "Kent and Sussex coasts",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Infantry and militia",
+              "role": "Thames corridor",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Household Cavalry",
+              "role": "London",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            },
+            {
+              "name": "Foot Guards",
+              "role": "London",
+              "rating": "documented",
+              "sources": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -515,7 +1221,7 @@
       "time": "July",
       "title": "The fleets finally join",
       "focus": "Off Corunna",
-      "caption": "The squadron from Ferrol arrives first. The ships from Cádiz struggle north against the wind. By late July sixty-six ships of the line are together. The French have already been waiting six weeks.",
+      "caption": "The squadron from Galicia arrives first. The ships from Cádiz struggle north against the wind. By late July sixty-six ships of the line are together. The French have already been waiting six weeks.",
       "why": "The Journal counts thirty French ships and thirty-six Spanish. Different dates for the final junction may reflect arrivals spread over several days. Many of the crews are already ill.",
       "watch": {
         "fer": "First arrivals",

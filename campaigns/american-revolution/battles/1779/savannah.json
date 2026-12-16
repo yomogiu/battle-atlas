@@ -11,7 +11,7 @@
     "After the Caribbean campaign the French fleet under Charles Henri d’Estaing came to Georgia. Benjamin Lincoln marched from South Carolina to join him. At Savannah the British commander Augustine Prévost asked for a day to answer the French demand for surrender.",
     "In that interval John Maitland brought troops from Beaufort. The siege lasted into October. The allied force included Continental regiments, militia, soldiers from France and its Caribbean colonies, and a mounted legion under the Polish officer Casimir Pulaski. Enslaved people were forced to build much of the British line."
   ],
-  "review": "Separate total forces in the region from effective troops and the columns on October 9. The Journal gives up to 7,722 allies before losses and 3,346 British fit for duty. Marshall has about 4,500 attackers. Check French company attachments, Laurens and McIntosh’s regiments, total casualties, the role of the Saint-Domingue volunteers during the withdrawal and the individual British vessels.",
+  "review": "The September 21 list warns that some American entries may be absent. The October columns follow the battlefield report, including the temporary transfer of Georgia militia. The British grenadier regiment, DeLancey battalions, volunteer strength and some vessel names or losses remain disputed.",
   "accuracy": "The chart follows the town and river. Sea approaches, Daufuskie and Beaulieu lie beyond it. The French column lists are provisional. Check them against company returns. The field compresses distances. Positions and routes are approximate. Grouped detachments share a marker, even where their exact stations are unknown.",
   "sources": [
     [
@@ -53,6 +53,51 @@
       "New Georgia Encyclopedia · Siege of Savannah",
       "https://www.georgiaencyclopedia.org/articles/history-archaeology/siege-of-savannah/",
       "Checks the American columns at Spring Hill, Dillon’s guide, route of withdrawal and Pulaski’s last advance. The figures for deaths diverge sharply from the other accounts."
+    ],
+    [
+      "George F. Nafziger · 779IAA · Siege of Savannah, 24 September - 19 October 1779",
+      "https://web.archive.org/web/20161224021426id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779IAA.pdf",
+      "Pages 1–2. The catalog dates the siege to 1779. The heading misprints 1799. The footnote dates American strengths to September 21 and warns that listed regiments need not have been at Savannah."
+    ],
+    [
+      "George F. Nafziger · 779NXAC · Battle of Savannah, 1779",
+      "https://web.archive.org/web/20170125181113id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/779NXAC.PDF",
+      "Naval list, both sides. Derived from Schomberg, Appendix 182. Compare spellings, galleys and ships still offshore with the river accounts."
+    ],
+    [
+      "Rita Folse Elliott and Daniel T. Elliott · Savannah Under Fire, 1779, Coastal Heritage Society (2009)",
+      "https://web.archive.org/web/20210917143010id_/http://thelamarinstitute.org/images/PDFs/publication_173.pdf",
+      "Report for the NPS American Battlefield Protection Program. Chapter 3, particularly the American columns and pp. 67–70 on French companies. Includes Wilson’s reconstruction. Compare chapter 4 on the river."
+    ],
+    [
+      "Charles C. Jones, Jr., ed. · The Siege of Savannah in 1779, as Described in Two Contemporaneous Journals",
+      "https://archive.org/details/cu31924032753307",
+      "October 9, pp. 28–32, Béthisy, Dillon, Steding, Noailles, Sablière and the guide. Compare the September journals and the editor’s estimates, pp. 38–41."
+    ],
+    [
+      "Robert Beatson · Naval and Military Memoirs of Great Britain, vol. IV",
+      "https://archive.org/details/navalmilitarymem04beatuoft",
+      "Pages 516 onward, Prévost, Maitland, British naval movements, sinking of Rose and Savannah, and Graham’s sortie."
+    ],
+    [
+      "Edward McCrady · History of South Carolina in the Revolution, 1775–1780",
+      "https://archive.org/details/historyofsouthca00mccr",
+      "Pages 410–414, British positions, grenadiers of the 16th, the American orders on October 8 and Huger."
+    ],
+    [
+      "Charles C. Jones Jr. · History of Georgia, vol. II",
+      "https://archive.org/details/historyofgeorgia02jone",
+      "Savannah chapter, assault formation, assignment of the two American columns, Huger and the reserves."
+    ],
+    [
+      "Franklin B. Hough, ed. · The Siege of Savannah (1866)",
+      "https://archive.org/details/siegeofsavannah00houg",
+      "September 19 and 24 journal entries. Appendix, pp. 172–173, French regiments and a lower count of Saint-Domingue chasseurs."
+    ],
+    [
+      "Onésime-Joachim Troude · Batailles navales de la France",
+      "https://archive.org/details/bataillesnavale02trougoog",
+      "Volume II, 1779, French fleet list after Grenada and the September 9 arrival at the Savannah bar. Chimère and Trolong Durumain."
     ]
   ],
   "view": [
@@ -310,13 +355,27 @@
             "name": "D’Estaing’s fleet · Coastal force",
             "short": "D’Estaing’s fleet",
             "kind": "French Navy",
-            "note": "The fleet came from the Caribbean. Marshall counts twenty-two ships of the line and eleven frigates leaving for the expedition. This marker represents the offshore force.",
+            "note": "D’Estaing brought the fleet from the Caribbean. Marshall’s total at departure, the siege compilation and Schomberg’s named list differ in scope. The marker does not assume that every ship entered the river.",
             "at": [
               62,
               -30
             ],
             "icon": "ship",
-            "location": "French fleet"
+            "location": "French fleet",
+            "roster": [
+              {
+                "name": "Languedoc",
+                "role": "D’Estaing’s flagship"
+              },
+              {
+                "name": "Guerrier, Magnifique and César",
+                "role": "Among the ships on the Savannah list"
+              },
+              {
+                "name": "Dauphin-Royal and Hector",
+                "role": "Named at Savannah, distinct from the July Grenada list"
+              }
+            ]
           },
           {
             "id": "rum",
@@ -326,20 +385,20 @@
             "commanders": [
               "Charles-Marie de Trolong du Rumain"
             ],
-            "note": "Charles-Marie de Trolong du Rumain brought ships up the Savannah on September 19. South Carolina galleys, including Revenge, also fought here.",
+            "note": "Troude associates Du Rumain with Chimère. A French journal records two galleys joining from Charleston. The marker groups their river service, including the September 19 encounter.",
             "icon": "ship",
             "children": [
               {
-                "name": "French river squadron",
-                "role": "Du Rumain",
+                "name": "Chimère",
+                "role": "Trolong du Rumain",
                 "offset": [
                   -4,
                   0
                 ]
               },
               {
-                "name": "Revenge",
-                "role": "South Carolina galley",
+                "name": "Two American galleys",
+                "role": "From Charleston, individual names unresolved",
                 "offset": [
                   4,
                   0
@@ -387,7 +446,7 @@
             "name": "Béthisy · Advance guard",
             "short": "Béthisy",
             "kind": "French composite companies",
-            "note": "The compiled French order lists Jules de Béthisy with volunteer and regimental companies. Locations within the main attack remain approximate.",
+            "note": "The Coastal Heritage Society report gives Béthisy’s seven companies. The French journal puts him in advance of the general’s column. The precise order within the group is uncertain.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -447,6 +506,9 @@
                   2
                 ]
               }
+            ],
+            "commanders": [
+              "Jules de Béthisy"
             ]
           },
           {
@@ -457,13 +519,13 @@
             "commanders": [
               "Count Arthur Dillon"
             ],
-            "note": "Count Arthur Dillon led the column toward the river end of the British line. The published company list includes men from Caribbean garrisons. The Georgia encyclopedia identifies Major Romand de l’Isle as guide.",
+            "note": "The right column follows the Coastal Heritage Society roster. A French journal puts Roman with sixty volunteers at the head of Stedingk’s column. Accounts of who guided each group differ.",
             "rows": 2,
             "columns": 2,
             "children": [
               {
                 "name": "Volunteer grenadiers",
-                "role": "Advance party",
+                "role": "Captain Moëdermotte",
                 "offset": [
                   -6.3,
                   -4
@@ -648,6 +710,15 @@
                   4
                 ]
               }
+            ],
+            "commanders": [
+              "Curt von Stedingk"
+            ],
+            "roster": [
+              {
+                "name": "Condé and Belzunce",
+                "role": "Dismounted detachments also assigned to the left column"
+              }
             ]
           },
           {
@@ -658,7 +729,7 @@
             "commanders": [
               "Louis Marie de Noailles"
             ],
-            "note": "Louis Marie de Noailles commanded a reserve drawn from the field columns with support from Metz. Those troops overlap the main regimental list.",
+            "note": "The French journal places Noailles with a reserve and field artillery. The Coastal Heritage Society lists troops from the two leading columns. The identification of the artillery as Metz follows the article.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -672,7 +743,7 @@
               },
               {
                 "name": "Metz",
-                "role": "Artillery detachment",
+                "role": "Artillery detachment, regimental name less certain",
                 "offset": [
                   2.1,
                   0
@@ -688,7 +759,7 @@
             "commanders": [
               "Laurent-François Le Noir, marquis de Rouvray"
             ],
-            "note": "Laurent-François Le Noir, marquis de Rouvray, led Black volunteers from present-day Haiti. Free men of color and enslaved men promised freedom enlisted. The Journal reports about 750 embarked. The famous tradition about the young Henri Christophe is uncertain.",
+            "note": "Rouvray led Black volunteers from Saint-Domingue, present-day Haiti. The French journal names him on September 24. Jones estimates 750 in his strength table, while the Paris account reprinted by Hough counts 545. Accounts of recruitment, embarkation and combat cover different groups.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -775,6 +846,9 @@
                   2
                 ]
               }
+            ],
+            "commanders": [
+              "Jean-Claude-Louis de Sablières"
             ]
           },
           {
@@ -785,7 +859,7 @@
             "commanders": [
               "Benjamin Lincoln"
             ],
-            "note": "Major General Benjamin Lincoln joined d’Estaing after crossing the Savannah farther upriver. The chart groups troops for the October assault. The Georgia encyclopedia lists 600 Continentals, 750 militia and 200 legionnaires when he reached Cherokee Hill.",
+            "note": "Lincoln commanded the Americans. The September compilation names the 4th South Carolina. Jones also lists Heyward’s artillery and the Coastal Heritage Society identifies a Charleston detachment under William Hasell Gibbes. Their assignments on October 9 are less clear.",
             "at": [
               -57,
               4
@@ -820,7 +894,7 @@
             "commanders": [
               "John Laurens"
             ],
-            "note": "Lieutenant Colonel John Laurens led the first column in the British Battles account. Francis Marion commanded the 2nd South Carolina. Sergeant William Jasper was mortally wounded.",
+            "note": "The Coastal Heritage Society places Laurens, Marion’s 2nd South Carolina, Parker’s Virginia levies and Simons’s 1st Charleston militia together. The division in Lincoln’s orders as printed by McCrady differs. The marker follows the battlefield report.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -834,7 +908,7 @@
               },
               {
                 "name": "1st Charleston militia",
-                "role": "Battalion",
+                "role": "Colonel Maurice Simons",
                 "offset": [
                   0,
                   0
@@ -848,6 +922,12 @@
                   0
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "1st Virginia Continental levies",
+                "role": "Colonel Richard Parker, right column in the battlefield report"
+              }
             ]
           },
           {
@@ -858,57 +938,31 @@
             "commanders": [
               "Lachlan McIntosh"
             ],
-            "note": "Brigadier General Lachlan McIntosh brought up the next American column. The 1st and 5th follow British Battles. The article’s brigade list also identifies reduced 3rd and 6th South Carolina detachments. The Georgia companies are from the brigade list. The New Georgia Encyclopedia describes Georgia regulars with the column.",
+            "note": "The 1st and 5th South Carolina appear in the October column, with Georgia Continentals in Jones. The September return lists the 1st, 3rd and 6th. Georgia militia normally attached here were assigned to Huger on October 9.",
             "rows": 2,
             "columns": 2,
             "children": [
               {
                 "name": "1st South Carolina",
-                "role": "Continental and Georgia militia",
+                "role": "Colonel Charles Pinckney",
                 "offset": [
-                  -4.2,
-                  -2
+                  -2.1,
+                  0
                 ]
               },
               {
                 "name": "5th South Carolina",
-                "role": "Continental and Georgia militia",
+                "role": "Lieutenant Colonel Alexander McIntosh",
                 "offset": [
-                  0,
-                  -2
+                  2.1,
+                  0
                 ]
-              },
+              }
+            ],
+            "roster": [
               {
-                "name": "Few’s militia",
-                "role": "Georgia",
-                "offset": [
-                  4.2,
-                  -2
-                ]
-              },
-              {
-                "name": "Dooly’s militia",
-                "role": "Georgia",
-                "offset": [
-                  -4.2,
-                  2
-                ]
-              },
-              {
-                "name": "Twiggs’s militia",
-                "role": "Georgia",
-                "offset": [
-                  0,
-                  2
-                ]
-              },
-              {
-                "name": "Middleton’s militia",
-                "role": "Georgia",
-                "offset": [
-                  4.2,
-                  2
-                ]
+                "name": "Georgia Continentals",
+                "role": "Attached according to Jones and the Georgia encyclopedia"
               }
             ]
           },
@@ -920,21 +974,21 @@
             "commanders": [
               "Isaac Huger"
             ],
-            "note": "Brigadier General Isaac Huger led the eastern diversion. The Georgia encyclopedia identifies 500 militia. The listed brigade units come from the article’s broader roster. Their presence in the diversion is unconfirmed.",
+            "note": "The October 9 column follows the battlefield report. The September compilation lists Georgia militia with McIntosh. The report identifies their temporary transfer, the 2nd Charleston battalion and the South Carolina militia. Strength estimates vary.",
             "rows": 2,
             "columns": 2,
             "children": [
               {
-                "name": "1st Virginia detachment",
-                "role": "Col. Richard Parker",
+                "name": "2nd Charleston militia",
+                "role": "Second battalion, distinct from Simons’s first",
                 "offset": [
                   -4.2,
                   -2
                 ]
               },
               {
-                "name": "Huger’s Continentals",
-                "role": "Continental and militia",
+                "name": "Georgia militia",
+                "role": "Temporarily assigned from McIntosh, October 9",
                 "offset": [
                   0,
                   -2
@@ -964,6 +1018,28 @@
                   2
                 ]
               }
+            ],
+            "roster": [
+              {
+                "name": "William Few",
+                "role": "Georgia militia with Huger on October 9"
+              },
+              {
+                "name": "John Dooly",
+                "role": "Georgia militia with Huger on October 9"
+              },
+              {
+                "name": "John Twiggs",
+                "role": "Georgia militia with Huger on October 9"
+              },
+              {
+                "name": "Robert Middleton",
+                "role": "Georgia militia with Huger on October 9"
+              },
+              {
+                "name": "Leonard Marbury",
+                "role": "Georgia militia with Huger on October 9"
+              }
             ]
           },
           {
@@ -974,7 +1050,7 @@
             "commanders": [
               "Casimir Pulaski"
             ],
-            "note": "The Polish volunteer Casimir Pulaski led about two hundred horsemen. He was mortally wounded. The New Georgia Encyclopedia places him forward of his waiting cavalry, while Lossing describes an advance with them.",
+            "note": "Pulaski commanded the mounted troops and was mortally wounded. Jones estimates 250 cavalry for the siege. The Georgia encyclopedia places Pulaski ahead of his waiting cavalry. The marker represents the command.",
             "rows": 2,
             "columns": 2,
             "icon": "rider"
@@ -1013,7 +1089,7 @@
             "commanders": [
               "James Moncrief"
             ],
-            "note": "James Moncrief directed construction. Hundreds of enslaved people were compelled to labor on the defenses. Their work is distinct from the troop roster.",
+            "note": "The battlefield report identifies James Moncrief and his assistant John Wilson. Hough’s editorial note gives a different first name. Enslaved people were compelled to work on the defenses.",
             "at": [
               14,
               -2
@@ -1030,13 +1106,13 @@
             "commanders": [
               "John Maitland"
             ],
-            "note": "Lieutenant Colonel John Maitland brought about eight hundred men by the waterways near Daufuskie. The two battalions below belong to the siege roster. The precise arrivals of each require checking.",
+            "note": "The battlefield report places McArthur and McDonald with the two battalions. It gives 800 reinforcements. Beatson estimates over a thousand. The two battalions are siege formations. The exact number arriving together remains unclear.",
             "rows": 2,
             "columns": 2,
             "children": [
               {
                 "name": "71st Foot",
-                "role": "1st Battalion",
+                "role": "1st Battalion, Major McArthur",
                 "offset": [
                   -2.1,
                   0
@@ -1044,7 +1120,7 @@
               },
               {
                 "name": "71st Foot",
-                "role": "2nd Battalion",
+                "role": "2nd Battalion, Major McDonald",
                 "offset": [
                   2.1,
                   0
@@ -1067,14 +1143,20 @@
             ],
             "rows": 3,
             "columns": 4,
-            "location": "East of Spring Hill"
+            "location": "East of Spring Hill",
+            "roster": [
+              {
+                "name": "Light companies",
+                "role": "16th, 60th and 71st Foot in the battlefield report"
+              }
+            ]
           },
           {
             "id": "gla",
             "name": "Grenadiers and marines · Spring Hill",
             "short": "Grenadiers and marines",
             "kind": "British reserve",
-            "note": "Marshall names Major Glaziers as leading the counterattack. British Battles places the 60th’s grenadiers and marines here.",
+            "note": "Jones lists 74 grenadiers of the 60th and 37 marines. McCrady names the 16th instead. The Nafziger sheet’s 16th entry also pairs Glazier with that regiment, but does not specify the grenadier companies.",
             "rows": 2,
             "columns": 2,
             "children": [
@@ -1101,7 +1183,7 @@
             "name": "Provincials · Western works",
             "short": "Provincials",
             "kind": "Loyalist troops",
-            "note": "Loyalist troops formed much of the garrison. The published lists disagree on DeLancey’s battalions. These groupings identify members of the garrison. Their precise assignments remain uncertain.",
+            "note": "The September sheet and McCrady give one DeLancey battalion. The battlefield report lists two and places Cruger at Savannah. The New Jersey contingent is distinct from DeLancey’s. The marker groups units from several posts.",
             "at": [
               -24,
               -4
@@ -1242,7 +1324,7 @@
             "name": "River craft · East Florida galleys",
             "short": "River craft",
             "kind": "British naval force",
-            "note": "The article distinguishes Comet and Thunder from two merchantmen. Savannah and Venus were destroyed early in the river fighting.",
+            "note": "Schomberg’s list as compiled by Nafziger calls the second galley Thunder. The September 19 journal entry in Hough calls her Thunderer. They count here as one vessel.",
             "at": [
               -4,
               -29
@@ -1258,8 +1340,8 @@
                 ]
               },
               {
-                "name": "Thunder",
-                "role": "East Florida",
+                "name": "Thunder or Thunderer",
+                "role": "Name differs across the accounts",
                 "offset": [
                   4,
                   0
@@ -1273,7 +1355,7 @@
             "name": "Merchant vessels · Savannah and Venus",
             "short": "Merchant vessels",
             "kind": "British service",
-            "note": "Two merchant vessels served in the river. Both were destroyed as the French advanced.",
+            "note": "Hough names Savannah with the transport Venus on September 19. Beatson describes Savannah being sunk. The battlefield report describes both vessels burning. Their exact fates are uncertain.",
             "at": [
               27,
               -29
@@ -1282,7 +1364,7 @@
             "children": [
               {
                 "name": "Savannah",
-                "role": "Merchant vessel",
+                "role": "Armed vessel",
                 "offset": [
                   -4,
                   0
@@ -1290,7 +1372,7 @@
               },
               {
                 "name": "Venus",
-                "role": "Merchant vessel",
+                "role": "Transport in the September 19 journal",
                 "offset": [
                   4,
                   0
@@ -1328,11 +1410,1931 @@
                 ]
               }
             ],
-            "location": "North of Augusta road"
+            "location": "North of Augusta road",
+            "roster": [
+              {
+                "name": "Fowey",
+                "role": "At Savannah with Keppel and Comet in Beatson"
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "verification": {
+      "checked": "2026-12-16",
+      "nafziger": {
+        "coverage": "direct",
+        "sources": [
+          9,
+          10
+        ]
+      },
+      "summary": "The September 21 return and the October 9 columns cover different formations. The battlefield report puts Parker with Laurens and transfers Georgia militia temporarily from McIntosh to Huger. It identifies both DeLancey battalions where the compilation gives one. Its French companies draw on Wilson. Jones prints conflicting totals, including 2,350 and 2,360 defenders fit for duty. The regional and siege totals are omitted from the attack comparison.",
+      "sources": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "sides": [
+        {
+          "name": "French and American",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "D’Estaing",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                5,
+                6,
+                9,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Benjamin Lincoln",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Prévost’s garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Augustine Prévost",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                6,
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "units": {
+        "fle": {
+          "name": "D’Estaing’s fleet · Coastal force",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9,
+              10,
+              11,
+              12,
+              13,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              9,
+              10,
+              11,
+              12,
+              13,
+              17
+            ]
+          },
+          "roster": [
+            {
+              "name": "Languedoc",
+              "role": "D’Estaing’s flagship",
+              "rating": "documented",
+              "sources": [
+                10,
+                17
+              ]
+            },
+            {
+              "name": "Guerrier, Magnifique and César",
+              "role": "Among the ships on the Savannah list",
+              "rating": "documented",
+              "sources": [
+                10,
+                17
+              ]
+            },
+            {
+              "name": "Dauphin-Royal and Hector",
+              "role": "Named at Savannah, distinct from the July Grenada list",
+              "rating": "documented",
+              "sources": [
+                10,
+                17
+              ]
+            }
+          ]
+        },
+        "rum": {
+          "name": "Du Rumain · River squadron",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              12,
+              13,
+              17
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              12,
+              13,
+              17
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Charles-Marie de Trolong du Rumain",
+              "rating": "documented",
+              "sources": [
+                3,
+                12,
+                17
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Chimère",
+              "role": "Trolong du Rumain",
+              "rating": "documented",
+              "sources": [
+                10,
+                12,
+                17
+              ]
+            },
+            {
+              "name": "Two American galleys",
+              "role": "From Charleston, individual names unresolved",
+              "rating": "corroborated",
+              "sources": [
+                12,
+                13,
+                16
+              ]
+            }
+          ]
+        },
+        "est": {
+          "name": "D’Estaing · French command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              3,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "D’Estaing",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "D’Estaing",
+              "role": "Expedition commander",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                3,
+                9,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Antoine O’Connor",
+              "role": "Engineer",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ]
+        },
+        "van": {
+          "name": "Béthisy · Advance guard",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jules de Béthisy",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Volunteer grenadiers",
+              "role": "Capt. Aubery",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Volunteer grenadiers",
+              "role": "Capt. Herneville",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Volunteer grenadiers",
+              "role": "Capt. de Veone",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Armagnac",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Armagnac",
+              "role": "Chasseur company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Agénois",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Gâtinais",
+              "role": "Chasseur company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ]
+        },
+        "dil": {
+          "name": "Dillon · Column toward the river",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              8,
+              11,
+              12,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              8,
+              11,
+              12,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Count Arthur Dillon",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                7,
+                8,
+                11,
+                12,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Volunteer grenadiers",
+              "role": "Captain Moëdermotte",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Auxerrois",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Foix",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Dillon",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Guadeloupe",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Guadeloupe",
+              "role": "Chasseur company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Cambrésis",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Hainaut",
+              "role": "Grenadier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Champagne",
+              "role": "Chasseur company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Du Cap",
+              "role": "Chasseur company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Port-au-Prince",
+              "role": "Chasseur company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Condé and Belzunce",
+              "role": "Dismounted detachments",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ],
+          "note": "The French journal confirms the command. Individual company assignments follow the battlefield report."
+        },
+        "ste": {
+          "name": "Stedingk · French column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              11,
+              12,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              11,
+              12,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Curt von Stedingk",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                7,
+                11,
+                12,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Armagnac",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Auxerrois",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Foix",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Dillon",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Walsh",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Cambrésis",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Hainaut",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Du Cap",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Guadeloupe",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Port-au-Prince",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Condé and Belzunce",
+              "role": "Dismounted detachments also assigned to the left column",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ]
+        },
+        "noa": {
+          "name": "Noailles · Reserve",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              11,
+              12,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              11,
+              12,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Louis Marie de Noailles",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                7,
+                11,
+                12,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Composite reserve",
+              "role": "From both columns",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Metz",
+              "role": "Artillery detachment, regimental name less certain",
+              "rating": "limited",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "rou": {
+          "name": "Rouvray · Chasseurs-Volontaires de Saint-Domingue",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              12,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              12,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Laurent-François Le Noir, marquis de Rouvray",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                5,
+                11,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st battalion",
+              "role": "Saint-Domingue volunteers",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "2nd battalion",
+              "role": "Saint-Domingue volunteers",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            },
+            {
+              "name": "Humphrey O’Dunne",
+              "role": "Lieutenant colonel",
+              "rating": "documented",
+              "sources": [
+                5
+              ]
+            }
+          ]
+        },
+        "sab": {
+          "name": "Sablières · Siege lines",
+          "identity": {
+            "rating": "documented",
+            "sources": [
+              3,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "documented",
+            "sources": [
+              3,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Jean-Claude-Louis de Sablières",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Grenadiers-Volontaires",
+              "role": "Des Français · Saint-Domingue",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Royal Marine Corps",
+              "role": "Detachment",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Martinique",
+              "role": "Chasseur company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Martinique",
+              "role": "Fusilier company",
+              "rating": "documented",
+              "sources": [
+                3,
+                11
+              ]
+            },
+            {
+              "name": "Condé and Belzunce",
+              "role": "Dismounted detachments",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "Metz and naval personnel",
+              "role": "Siege duty",
+              "rating": "limited",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ]
+        },
+        "lin": {
+          "name": "Lincoln · Southern army",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              6,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Benjamin Lincoln",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                9,
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "Lincoln",
+              "role": "Army command",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                6,
+                9,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "4th South Carolina",
+              "role": "Artillery detachment",
+              "rating": "limited",
+              "sources": [
+                3,
+                9
+              ]
+            }
+          ]
+        },
+        "lau": {
+          "name": "Laurens · First American column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              8,
+              9,
+              11,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              8,
+              9,
+              11,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Laurens",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                7,
+                8,
+                9,
+                11,
+                14,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "2nd South Carolina",
+              "role": "Francis Marion",
+              "rating": "documented",
+              "sources": [
+                7,
+                8,
+                11,
+                15
+              ]
+            },
+            {
+              "name": "1st Charleston militia",
+              "role": "Colonel Maurice Simons",
+              "rating": "disputed",
+              "sources": [
+                7,
+                8,
+                11,
+                14,
+                15
+              ]
+            },
+            {
+              "name": "Light troops",
+              "role": "John Laurens",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                11,
+                14
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "1st Virginia Continental levies",
+              "role": "Colonel Richard Parker, right column in the battlefield report",
+              "rating": "disputed",
+              "sources": [
+                3,
+                11
+              ]
+            }
+          ]
+        },
+        "mci": {
+          "name": "McIntosh · Supporting column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              8,
+              9,
+              11,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              8,
+              9,
+              11,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Lachlan McIntosh",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                7,
+                8,
+                9,
+                11,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "1st South Carolina",
+              "role": "Colonel Charles Pinckney",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                8,
+                9,
+                11,
+                15
+              ]
+            },
+            {
+              "name": "5th South Carolina",
+              "role": "Lieutenant Colonel Alexander McIntosh",
+              "rating": "documented",
+              "sources": [
+                7,
+                8,
+                11,
+                12,
+                15
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Georgia Continentals",
+              "role": "Attached according to Jones and the Georgia encyclopedia",
+              "rating": "documented",
+              "sources": [
+                8,
+                15
+              ]
+            }
+          ],
+          "note": "The September list gives different South Carolina numbers. It explicitly cautions against assuming attendance."
+        },
+        "hug": {
+          "name": "Huger · Eastern column",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              2,
+              7,
+              8,
+              9,
+              11,
+              12,
+              14,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Isaac Huger",
+              "rating": "corroborated",
+              "sources": [
+                2,
+                7,
+                8,
+                9,
+                11,
+                12,
+                14,
+                15
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "2nd Charleston militia",
+              "role": "Second battalion, distinct from Simons’s first",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Georgia militia",
+              "role": "Temporarily assigned from McIntosh, October 9",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            },
+            {
+              "name": "Skirving’s militia",
+              "role": "South Carolina",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Harden’s militia",
+              "role": "South Carolina",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Garden’s militia",
+              "role": "South Carolina",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                11
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "William Few",
+              "role": "Georgia militia with Huger on October 9",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            },
+            {
+              "name": "John Dooly",
+              "role": "Georgia militia with Huger on October 9",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            },
+            {
+              "name": "John Twiggs",
+              "role": "Georgia militia with Huger on October 9",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Robert Middleton",
+              "role": "Georgia militia with Huger on October 9",
+              "rating": "documented",
+              "sources": [
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Leonard Marbury",
+              "role": "Georgia militia with Huger on October 9",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "pul": {
+          "name": "Pulaski · Mounted legion",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              11,
+              12,
+              15
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              11,
+              12,
+              15
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Casimir Pulaski",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                8,
+                11,
+                12,
+                15
+              ]
+            }
+          ]
+        },
+        "pre": {
+          "name": "Prévost · Garrison command",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9,
+              11,
+              12
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Augustine Prévost",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                4,
+                5,
+                6,
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "mon": {
+          "name": "Moncrief · Engineers",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              5,
+              11,
+              13,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "James Moncrief",
+              "rating": "disputed",
+              "sources": [
+                5,
+                11,
+                16
+              ]
+            }
+          ]
+        },
+        "mai": {
+          "name": "Maitland · Beaufort reinforcements",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              9,
+              11,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              2,
+              4,
+              7,
+              9,
+              11,
+              13
+            ]
+          },
+          "commanders": [
+            {
+              "name": "John Maitland",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                2,
+                4,
+                7,
+                9,
+                11,
+                13
+              ]
+            }
+          ],
+          "children": [
+            {
+              "name": "71st Foot",
+              "role": "1st Battalion, Major McArthur",
+              "rating": "documented",
+              "sources": [
+                7,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "71st Foot",
+              "role": "2nd Battalion, Major McDonald",
+              "rating": "documented",
+              "sources": [
+                7,
+                11,
+                14
+              ]
+            }
+          ]
+        },
+        "gra": {
+          "name": "Graham · Light infantry",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              9,
+              11,
+              13,
+              14,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              5,
+              9,
+              11,
+              13,
+              14,
+              16
+            ]
+          },
+          "commanders": [
+            {
+              "name": "Colin Graham",
+              "rating": "documented",
+              "sources": [
+                5,
+                11,
+                14,
+                16
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Light companies",
+              "role": "16th, 60th and 71st Foot in the battlefield report",
+              "rating": "documented",
+              "sources": [
+                11
+              ]
+            }
+          ]
+        },
+        "gla": {
+          "name": "Grenadiers and marines · Spring Hill",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              1,
+              7,
+              11,
+              12,
+              14
+            ]
+          },
+          "children": [
+            {
+              "name": "60th Foot",
+              "role": "Three grenadier companies",
+              "rating": "disputed",
+              "sources": [
+                7,
+                11,
+                12,
+                14
+              ]
+            },
+            {
+              "name": "Royal Marines",
+              "role": "Company",
+              "rating": "corroborated",
+              "sources": [
+                1,
+                7,
+                12,
+                14
+              ]
+            }
+          ]
+        },
+        "loy": {
+          "name": "Provincials · Western works",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              9,
+              11,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              9,
+              11,
+              14
+            ]
+          },
+          "children": [
+            {
+              "name": "New York Volunteers",
+              "role": "Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                9,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "DeLancey’s Brigade",
+              "role": "Battalion count disputed",
+              "rating": "disputed",
+              "sources": [
+                3,
+                7,
+                9,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "New Jersey Volunteers",
+              "role": "Isaac Allen",
+              "rating": "documented",
+              "sources": [
+                7,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "Royal North Carolina Regiment",
+              "role": "Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                9,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "King’s Rangers",
+              "role": "Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                7,
+                9,
+                11,
+                14
+              ]
+            }
+          ]
+        },
+        "mil": {
+          "name": "Militia · Other posts",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              9,
+              11,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              9,
+              11,
+              14
+            ]
+          },
+          "children": [
+            {
+              "name": "Georgia militia",
+              "role": "Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "South Carolina militia",
+              "role": "Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                11,
+                14
+              ]
+            },
+            {
+              "name": "South Carolina dragoons",
+              "role": "Loyalist troops",
+              "rating": "documented",
+              "sources": [
+                3,
+                9,
+                11,
+                14
+              ]
+            }
+          ]
+        },
+        "hes": {
+          "name": "Hessians · Garrison",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              7,
+              9,
+              11,
+              12,
+              14
+            ]
+          },
+          "children": [
+            {
+              "name": "von Trumbach",
+              "role": "Hesse-Kassel",
+              "rating": "documented",
+              "sources": [
+                7,
+                11,
+                12
+              ]
+            },
+            {
+              "name": "von Wissenbach",
+              "role": "Hesse-Kassel",
+              "rating": "documented",
+              "sources": [
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "ros": {
+          "name": "Rose · In the channel",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              10,
+              11,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              10,
+              11,
+              13,
+              16
+            ]
+          }
+        },
+        "gal": {
+          "name": "River craft · East Florida galleys",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              10,
+              11,
+              13,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              10,
+              11,
+              13,
+              16
+            ]
+          },
+          "children": [
+            {
+              "name": "Comet",
+              "role": "East Florida",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                10,
+                11,
+                13,
+                16
+              ]
+            },
+            {
+              "name": "Thunder or Thunderer",
+              "role": "Name differs across the accounts",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11,
+                16
+              ]
+            }
+          ]
+        },
+        "mer": {
+          "name": "Merchant vessels · Savannah and Venus",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              11,
+              16
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              11,
+              16
+            ]
+          },
+          "children": [
+            {
+              "name": "Savannah",
+              "role": "Armed vessel",
+              "rating": "documented",
+              "sources": [
+                3,
+                10,
+                11,
+                13,
+                16
+              ]
+            },
+            {
+              "name": "Venus",
+              "role": "Transport in the September 19 journal",
+              "rating": "documented",
+              "sources": [
+                3,
+                11,
+                16
+              ]
+            }
+          ]
+        },
+        "ger": {
+          "name": "Germaine and Keppel · River defense",
+          "identity": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "participation": {
+            "rating": "corroborated",
+            "sources": [
+              3,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "children": [
+            {
+              "name": "Germaine",
+              "role": "East Florida",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "name": "Keppel",
+              "role": "Royal Navy",
+              "rating": "corroborated",
+              "sources": [
+                3,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "roster": [
+            {
+              "name": "Fowey",
+              "role": "At Savannah with Keppel and Comet in Beatson",
+              "rating": "documented",
+              "sources": [
+                10,
+                13
+              ]
+            }
+          ]
+        }
+      }
+    }
   },
   "scenes": [
     {
@@ -1484,7 +3486,7 @@
       "time": "19–20 Sep",
       "title": "The river closes",
       "focus": "Savannah River",
-      "caption": "Du Rumain’s ships encounter British galleys and armed merchantmen. Rose is sunk in the channel. Savannah and Venus are burned. French ships cannot come up to the town as intended.",
+      "caption": "The French and American vessels reach the British river force. Rose is sunk in the channel. Savannah and Venus are lost. Accounts differ over how they were destroyed.",
       "why": "Ship markers indicate the changing force afloat. Rose still obstructs the river after it disappears from the surface.",
       "watch": {
         "rum": "Stops below the town",
