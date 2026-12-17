@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 610 studies contain 29,734 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 613 studies contain 29,849 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 182 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 121 | 34 | 87 | 0 |
-| **Total** | 610 | 105 | 445 | 60 |
+| [1796](oob/1796.md) | 124 | 34 | 90 | 0 |
+| **Total** | 613 | 105 | 448 | 60 |
 
 ## 1792
 
@@ -615,12 +615,15 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 
 - [Battle of Bassano](oob/1796.md#bassano) · 8 September 1796
 - [The bridge at Bassano](oob/1796.md#ponte-vecchio) · 8 September 1796
 - [Battle of Cerea](oob/1796.md#cerea) · 10–11 September 1796
+- [The diversion at Neuburg](oob/1796.md#neuburg) · 10–16 September 1796
 - [Capitulation of Porto Legnago](oob/1796.md#legnago) · 11–13 September 1796
 - [Action of Castellaro](oob/1796.md#castellaro) · 12 September 1796
 - [The two roads at Castellaro](oob/1796.md#castellaro-roads) · 12 September 1796
 - [Kray’s attack at Gießen](oob/1796.md#giessen) · 13–16 September 1796
 - [Combat of Due Castelli](oob/1796.md#due-castelli) · 14 September 1796
 - [The battle of Limburg and Diez](oob/1796.md#limburg) · 14–17 September 1796
+- [Pöttmes and the retreat from Buch](oob/1796.md#poettmes) · 14–16 September 1796
+- [The fighting at Zell and Bruck](oob/1796.md#zell) · 14–15 September 1796
 - [Battle of San Giorgio](oob/1796.md#san-giorgio) · 15 September 1796
 - [The bridges of Limburg](oob/1796.md#limburg-bridges) · 16 September 1796
 - [The march across the Westerwald](oob/1796.md#westerwald) · 17–19 September 1796

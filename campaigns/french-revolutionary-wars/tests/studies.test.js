@@ -5075,6 +5075,36 @@ test('Wolfskehl reaches the Dachau park before it can leave and only the rear wa
   assert(unit(b, 'wa').pos[5] && !unit(b, 'tr').pos[5]);
 });
 
+test('Duhesme returns to Zell before the 7th and 20th pursue beyond the Ach', () => {
+  const { scenes, places } = studies.get('zell').pack;
+  assert(passes(scenes[2].paths.dh, places['Neuburg bridge']));
+  for (const id of ['hu', 'ch']) assert(passes(scenes[5].paths[id], places['Ach crossing']));
+  assert(passes(scenes[5].paths.hu, places.Lichtenau));
+  assert(passes(scenes[6].paths.ta, places.Bruck));
+});
+test('Demont finds the hussars at Buch after halting the third battalion behind them', () => {
+  const b = studies.get('poettmes');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[1].paths.ba, places.Buch));
+  assert(passes(scenes[2].paths.de, places.Ehekirchen));
+  assert.deepEqual(unit(b, 'th').pos[3], places['Battalion halt']);
+  assert(passes(scenes[4].paths.hu, places['High ground']));
+  assert(passes(scenes[5].paths.ra, places['Rain road blocked']));
+});
+test('Desaix and Nauendorf cross at different bridges while Delmas remains south of the Danube', () => {
+  const b = studies.get('neuburg');
+  const { scenes, places, terrain } = b.pack;
+  assert(passes(scenes[1].paths.de, places['Neuburg bridge']));
+  const crossing = terrain.bridges[4];
+  assert.equal(bridgeType(crossing, 1), 'absent');
+  assert.equal(bridgeType(crossing, 2), 'timber');
+  assert(passes(scenes[2].paths.na, places['Neustadt crossing']));
+  for (const id of ['be', 'ta', 'dh', 'rv']) assert(passes(scenes[3].paths[id], places['Neuburg bridge']));
+  assert(unit(b, 'dl').pos.every(p => !p || p[1] > 40));
+  assert(passes(scenes[5].paths.dh, places['Neuburg bridge']));
+  assert(passes(scenes[7].paths.rv, places['Neuburg bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
