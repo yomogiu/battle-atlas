@@ -5408,6 +5408,18 @@ test('The cavalry stays in the plain and Latour cannot bring his guns to Liel', 
   }
 });
 
+test('Ferino attacks first, then gives up Kandern while his men remain on the heights', () => {
+  const b = studies.get('kandern');
+  const { places } = b.pack;
+  assert.deepEqual(unit(b, 'bu2').pos[1], places.Bürgeln);
+  assert.deepEqual(unit(b, 'si').pos[2], places['High ground']);
+  assert.deepEqual(unit(b, 'na').pos[3], places.Sitzenkirch);
+  for (const id of ['we', 'na', 'ea']) assert.notDeepEqual(unit(b, id).pos[5], unit(b, id).pos[6]);
+  assert.deepEqual(unit(b, 'na').pos[7], places.Kandern);
+  assert.deepEqual(unit(b, 'ka').pos[7], places['Kandern heights']);
+  assert.deepEqual(unit(b, 'fe').pos[7], places.Riedlingen);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

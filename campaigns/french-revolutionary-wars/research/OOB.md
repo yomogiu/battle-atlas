@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 641 studies contain 30,841 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 642 studies contain 30,877 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 152 | 36 | 116 | 0 |
-| **Total** | 641 | 107 | 474 | 60 |
+| [1796](oob/1796.md) | 153 | 37 | 116 | 0 |
+| **Total** | 642 | 108 | 474 | 60 |
 
 ## 1792
 
@@ -656,6 +656,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 - [The defense of Nimburg](oob/1796.md#nimburg) · 20 October 1796
 - [The passage of Freiburg](oob/1796.md#freiburg-1796) · 21 October 1796
 - [Three roads to Schliengen](oob/1796.md#krozingen) · 21–22 October 1796
+- [Sitzenkirch and Kandern](oob/1796.md#kandern) · 23–24 October 1796
 - [Mauchen and the ravine of Liel](oob/1796.md#liel) · 24 October 1796
 - [The bridge at Steinenstadt](oob/1796.md#steinenstadt) · 24 October 1796
 - [San Michele and the Cembra valley](oob/1796.md#cembra) · 2–5 November 1796
