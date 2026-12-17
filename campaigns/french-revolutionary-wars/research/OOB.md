@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 651 studies contain 31,279 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 653 studies contain 31,340 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -13,7 +13,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
 | [1796](oob/1796.md) | 162 | 42 | 120 | 0 |
-| **Total** | 651 | 113 | 478 | 60 |
+| [1797](oob/1797.md) | 2 | 0 | 2 | 0 |
+| **Total** | 653 | 113 | 480 | 60 |
 
 ## 1792
 
@@ -680,3 +681,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 
 - [The boats off Bere Island](oob/1796.md#bere-island) · 22–26 December 1796
 - [Bedout makes for the Shannon](oob/1796.md#shannon) · 27 December 1796 – 2 January 1797
 - [The alarm at Whiddy Island](oob/1796.md#whiddy) · 30 December 1796 – 6 January 1797
+
+## 1797
+
+- [Action of the Droits de l’Homme](oob/1797.md#droits-homme) · 13–14 January 1797
+- [Wrecks in Audierne Bay](oob/1797.md#audierne) · 14–18 January 1797

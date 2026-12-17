@@ -1637,6 +1637,14 @@ Start with [the bay and its approaches](battles/1796/bantry.json). The ships adv
 
 The difference between returns largely reflects which ships were present. The army remained embarked. For earlier movements see [Brest](battles/1796/brest-1796.json) and [Fraternité](battles/1796/fraternite.json). For events in and beyond the bay see [Bere](battles/1796/bere-island.json), [the Shannon](battles/1796/shannon.json) and [Whiddy](battles/1796/whiddy.json).
 
+### From the Shannon to the wrecks in Audierne Bay, 13–18 January 1797
+
+Droits de l’Homme had been away from the main body with General Humbert and part of the Légion des Francs. On 5 January the 74 took Cumberland off the Shannon. Prisoners from that merchantman were still aboard during [the chase and night action](battles/1797/droits-homme.json). The marker changes when a squall takes down both topmasts. The loss of sail made the ship roll heavily, and the low gunports could scarcely be opened.
+
+[The second map](battles/1797/audierne.json) starts with the same ship between two frigates. [Pellew’s dispatch](https://www.thegazette.co.uk/London/issue/13972/data.pdf), p. 53, places Indefatigable at the starboard bow and Amazon at the port bow. It gives about 4.20 for the sighting of land. [Troude, p. 58](https://archive.org/details/bataillesnavale03trougoog/page/n67/mode/2up) gives 6.15. These clocks describe one warning. Indefatigable turned south, north and south again. Only she cleared the rocks.
+
+Lieutenant Pipon’s [account of the rescue](https://archive.org/details/navalhistoryofgr02jameuoft/page/n35/mode/2up) includes the cutter Aiguille and the evacuation of the surviving British officers with La Crosse and Humbert. [Troude](https://archive.org/details/bataillesnavale03trougoog/page/n68/mode/2up) puts 960 survivors out of 1,280 aboard the 74. He and Pipon give very different impressions of the scale of the loss. The replay avoids an exact death toll.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

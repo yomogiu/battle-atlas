@@ -5530,6 +5530,25 @@ test('Bantry keeps the army afloat as Grouchy leaves and Bedout holds a second c
   assert.equal(unit(b, 'pt').pos[8], null);
 });
 
+test('The frigates reach opposite bows and then take different escape routes in Audierne Bay', () => {
+  const action = studies.get('droits-homme');
+  assert.equal(action.pack.scenes[1].shipState.dh, 'damaged');
+  const north = unit(action, 'am').pos.at(-1);
+  const centre = unit(action, 'dh').pos.at(-1);
+  const south = unit(action, 'id').pos.at(-1);
+  assert(north[1] < centre[1] && centre[1] < south[1]);
+  const b = studies.get('audierne');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'am').pos[1], places['Amazon ashore']);
+  assert.deepEqual(unit(b, 'dh').pos[1], places['The last anchor']);
+  assert.deepEqual(unit(b, 'dh').pos[2], places['Droits de l’Homme ashore']);
+  assert.equal(scenes[3].shipState.dh, 'wreck');
+  assert(passes(scenes[2].paths.id, places['Back towards the wreck']));
+  assert.deepEqual(unit(b, 'id').pos[4], places['Clear of the reefs']);
+  assert.equal(unit(b, 'ai').pos[5], null);
+  assert.deepEqual(unit(b, 'ai').pos[6], [17, -7]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
