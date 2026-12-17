@@ -5797,6 +5797,26 @@ test('Malta separates the four landings, the halt at Żejtun and the two groups 
   assert.equal(scenes[11].paths.be[1][0], .56);
 });
 
+test('Shubra Khit puts two squares beyond the channel and keeps a reserve on the Delta bank', () => {
+  const b = studies.get('shubra-khit');
+  const { scenes, places, terrain } = b.pack;
+  assert.equal(terrain.surface, 'delta');
+  assert.equal(scenes[2].shipState.en, 'wreck');
+  assert.equal(unit(b, 'en').pos[3], null);
+  assert.equal(scenes[4].squares.length, 5);
+  const cut = places['Irrigation channel'][1];
+  for (const key of ['de', 'bo']) assert(unit(b, key).pos[4][1] > cut);
+  for (const key of ['du', 'vi', 're']) assert(unit(b, key).pos[4][1] < cut);
+  assert(passes(scenes[1].paths.bo, places['East passage']));
+  assert(passes(scenes[6].paths.re, [4, -23]));
+  assert.deepEqual(unit(b, 'bo').pos[6], places['Low rise']);
+  assert.equal(scenes[7].shipState.ex, 'burning');
+  assert.deepEqual(unit(b, 'rs').pos[8], places['Reserve knoll']);
+  const front = ['so', 'cex', 'no'].map(key => unit(b, key).pos[8]);
+  assert(front[0][0] < front[1][0] && front[1][0] < front[2][0]);
+  assert.deepEqual(unit(b, 'za').pos[9], places.Bivouac);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

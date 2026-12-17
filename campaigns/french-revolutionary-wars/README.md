@@ -1764,6 +1764,14 @@ On Gozo the boats had to pull in from well offshore about one. [Hardman](https:/
 
 The [convention and delivery conditions](https://archive.org/details/historyofmaltadu00hard/page/n125/mode/2up) distinguish the outlying works assigned for noon on the 12th from Ricasoli, Valletta and Floriana on the 13th. The final movements represent the two groups of transfers. The names of the individual French detachments receiving the keys are uncertain.
 
+### Shubra Khit, 13 July 1798
+
+Read [Shubra Khit](battles/1798/shubra-khit.json) looking upstream. The left bank of the Rosetta branch is west. The arrow on [Savary’s plan](https://archive.org/details/la-jonquiere-lexpedition-d-egypte-1798-1801-v-2/page/n172/mode/2up) points downstream. Turn it half a turn to compare it with the replay. Two squares face south beyond the irrigation cut and three cover the open side in echelon. [Sułkowski](https://archive.org/details/la-jonquiere-lexpedition-d-egypte-1798-1801-v-2/page/n171/mode/2up) puts Desaix in the village instead. The shallows locate the routes used in this reconstruction. No measured crossing sites survive in these accounts.
+
+Watch [Detroye’s description of the river action](https://archive.org/details/la-jonquiere-lexpedition-d-egypte-1798-1801-v-2/page/n175/mode/2up) alongside the fighting on the west bank. The soldiers from the boats left the river face of their square open. Hearing the French artillery and seeing the retreat across the water gave them the opportunity to take the opposite village in three bodies. The fourth stayed on the rise. The timing of the boarding and recovery comes less clearly from [Berthier](https://archive.org/details/la-jonquiere-lexpedition-d-egypte-1798-1801-v-2/page/n170/mode/2up). Compare his account of the horsemen with [Chanut of the 32nd](https://archive.org/details/bnf-bpt6k6494071z/page/n31/mode/2up), who remembers charges into canister.
+
+Use the list of 30 June for the parent demi-brigades. The July reports put Dugua and Vial in the places of Kléber and Menou. By 18 August the fifth division in the return is under Lannes. The crop plots and date palms on the floodplain mark the type of country. The accounts and sketch determine the river bend, channel, rear villages and two areas of higher ground.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

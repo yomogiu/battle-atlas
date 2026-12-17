@@ -16,7 +16,7 @@ function warmGround(surface) {
     // ground also works on the triangles cut off by a lake or a shoreline.
     return ([a, b, c]) => {
       const x = Math.floor((a[0] + b[0] + c[0]) / (3 * 20));
-      const z = Math.floor((a[1] + b[1] + c[1]) / (3 * 15));
+      const z = Math.floor((a[1] + b[1] + c[1]) / (3 * 20));
       return floodplain[Math.abs((x * 41 ^ z * 107) % floodplain.length)];
     };
   }
