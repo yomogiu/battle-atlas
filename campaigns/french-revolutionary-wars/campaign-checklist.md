@@ -86,7 +86,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 
 ## 1798
 
-- [ ] Malta
+- [x] [Malta](battles/1798/malta.json)
 - [ ] Shubra Khit
 - [ ] Pyramids
 - [ ] The Nile

@@ -5776,6 +5776,27 @@ test('Camperdown puts Story next to De Winter and separates the two breaks and t
   assert.equal(unit(b, 'cb').pos[11], null);
 });
 
+test('Malta separates the four landings, the halt at Żejtun and the two groups of harbor works', () => {
+  const b = studies.get('malta');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[2].paths.ma, [60, 24]));
+  assert.deepEqual(unit(b, 'nb').pos[2], places['Northern works']);
+  assert.deepEqual(unit(b, 'vc').pos[4], places.Mdina);
+  assert.equal(unit(b, 're').pos[4], null);
+  assert(passes(scenes[5].paths.re, places['Heights above Ramla']));
+  assert(passes(scenes[6].paths.re, places.Nadur));
+  assert(passes(scenes[6].paths.gf, places.Xagħra));
+  assert.equal(unit(b, 'be').pos[6], null);
+  assert(passes(scenes[7].paths.be, places['Landing inlet']));
+  assert.deepEqual(unit(b, 'be').pos[8], places.Żejtun);
+  assert.deepEqual(unit(b, 'ft').pos[8], places['Fort Rohan']);
+  assert.deepEqual(unit(b, 'ro').pos[9], places['Fort Rohan']);
+  assert.deepEqual(unit(b, 'pa').pos[9], places.Paola);
+  assert.deepEqual(unit(b, 'ma').pos[11], places.Valletta);
+  assert.deepEqual(unit(b, 'be').pos[11], [87, 36]);
+  assert.equal(scenes[11].paths.be[1][0], .56);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
