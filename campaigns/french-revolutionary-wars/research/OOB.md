@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 489 studies contain 24,164 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 492 studies contain 24,281 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 142 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 147 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,7 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 142 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| **Total** | 489 | 71 | 358 | 60 |
+| [1796](oob/1796.md) | 3 | 2 | 1 | 0 |
+| **Total** | 492 | 73 | 359 | 60 |
 
 ## 1792
 
@@ -514,3 +515,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 142 
 - [The terraces of Boissano](oob/1795.md#boissano) · 23 November 1795
 - [Rocca Barbena and Bardineto](oob/1795.md#rocca-barbena) · 23 November 1795
 - [The march on Ceva](oob/1795.md#tanaro-1795) · 27 November – early December 1795
+
+## 1796
+
+- [Battle of Voltri](oob/1796.md#voltri) · 10–11 April 1796
+- [The post of Monte Negino](oob/1796.md#monte-negino) · 11–12 April 1796
+- [The approaches to Montenotte](oob/1796.md#montenotte-approaches) · 11–12 April 1796

@@ -3866,6 +3866,30 @@ test('on the Tanaro the road column turns back before occupying Ceva', () => {
   assert.ok(distance(march.at(-1), b.pack.places.Ponte) < 4);
 });
 
+test('the 9 April return keeps the coast road detachments out of Cervoni’s 3,048', () => {
+  const v = studies.get('voltri');
+  assert.equal(v.pack.orderOfBattle.sides[0].people, 2711 + 337);
+  assert.equal(unit(v, 'gu').pos[5], null);
+  assert.ok(distance(unit(v, 'gu').pos[6], v.pack.places['Capuchin convent']) < 4);
+  assert.ok(distance(unit(v, 'gu').pos[7], v.pack.places.Arenzano) < 5);
+  assert.ok(unit(v, 'ce').pos.at(-1)[0] < unit(v, 'ra').pos.at(-1)[0]);
+});
+test('Lezeni stays at Stella when Preiss moves to the ridge after dark', () => {
+  const b = studies.get('montenotte-approaches');
+  assert.equal(unit(b, 'pr').pos[6], null);
+  assert.ok(distance(unit(b, 'pr').pos[7], b.pack.places['Bric Sportiole']) < 4);
+  assert.ok(unit(b, 'le').pos.at(-1)[0] > 60);
+  assert.ok(distance(unit(b, 'te').pos[7], b.pack.places['Bric Castlas']) < 4);
+});
+test('Rampon asks for guns on the 11th and only deploys them after the night march', () => {
+  const b = studies.get('monte-negino');
+  assert.deepEqual(b.story.map(s => s.visibleSymbols), [0, 0, 0, 0, 0, 0, 0, 0, 2]);
+  assert.equal(unit(b, 'ne').pos[6], null);
+  assert.ok(unit(b, 'ne').pos[7]);
+  assert.ok(distance(unit(b, 'ru').pos[2], b.pack.places['Forward work']) < 3);
+  assert.ok(distance(unit(b, 'fo').pos[4], b.pack.places['Main redoubt']) < 5);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
