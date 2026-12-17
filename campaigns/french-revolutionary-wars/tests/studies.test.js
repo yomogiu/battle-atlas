@@ -4516,6 +4516,22 @@ test('the rear guard at Bassano returns at the head of the Fontaniva column', ()
   assert.ok(passes(scenes[9].paths.al, places.Vicenza));
 });
 
+test('the battalion from Cadine can still use the Trento bridge after San Michele burns', () => {
+  const { scenes, terrain, places } = studies.get('cembra').pack;
+  assert.equal(bridgeType(terrain.bridges[0], 2), 'broken');
+  assert.equal(bridgeType(terrain.bridges[2], 7), 'timber');
+  assert.ok(passes(scenes[7].paths.ca, places['Trento bridge']));
+  assert.equal(bridgeType(terrain.bridges[2], 8), 'broken');
+});
+
+test('the party in trouble at Mori crosses only after the beam is laid', () => {
+  const { scenes, terrain, places } = studies.get('calliano-november').pack;
+  assert.equal(bridgeType(terrain.bridges[1], 3), 'pontoon');
+  assert.equal(bridgeType(terrain.bridges[1], 4), 'broken');
+  assert.equal(bridgeType(terrain.bridges[1], 5), 'beams');
+  for (const id of ['ga', 'su']) assert.ok(passes(scenes[5].paths[id], places['Below Mori']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
