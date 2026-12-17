@@ -48,7 +48,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Ceva](battles/1796/ceva.json)
 - [x] [Mondovì](battles/1796/mondovi.json)
 - [x] [Po crossing and Fombio](battles/1796/fombio.json)
-- [ ] Lodi
+- [x] [Lodi](battles/1796/lodi.json)
 - [ ] Borghetto
 - [ ] The siege of Mantua
 - [ ] Lonato

@@ -1212,10 +1212,11 @@ test('the reports from Roses distinguish the two withdrawals and name the last o
   assert.deepEqual(units.rgd.roster.slice(0, 2).map((u) => u.name), ['Nicolás Esparza', 'Cayetano Esparza']);
 });
 
+const passes = (line, [x, z]) => line.some(([, a, b]) => a === x && b === z);
+
 test('Arias leaves the intended ford for Calabuig in May and follows the bridge in June', () => {
   const may = studies.get('pontos').pack;
   const june = studies.get('bascara').pack;
-  const passes = (line, [x, z]) => line.some(([, a, b]) => a === x && b === z);
   const crossing = may.scenes[2].paths;
   assert(!passes(crossing.ar, may.places['Arenys ford']));
   assert(passes(crossing.ar, may.places['Calabuig ford']));
@@ -4089,6 +4090,30 @@ test('the five grenadiers enter Lodi as the stores cross ahead of the last batta
   assert.ok(distance(unit(b, 'ln').pos[6], b.pack.places['San Francesco']) < 3);
 });
 
+test('the 2nd Carabiniers head the bridge column and a detachment wades from the sandbank', () => {
+  const b = studies.get('lodi');
+  const { terrain, places, scenes } = b.pack;
+  const [bridge] = terrain.bridges;
+  assert.equal(bridgeType(bridge, 5), 'timber');
+  assert.equal(terrain.islands[0][4], 'sand');
+  assert.ok(landDepth(terrain, ...unit(b, 'sk').pos[6]) > 0);
+  assert.ok(landDepth(terrain, ...places['Shallow channel']) < 0);
+  assert.ok(passes(scenes[7].paths.sk, places['Shallow channel']));
+  assert.ok(unit(b, 'dp').pos[6][1] < unit(b, 'gr').pos[6][1]);
+  assert.ok(!unit(b, 'ba').pos[8] && unit(b, 'ms').pos[8][1] > 0);
+  assert.ok(unit(b, 'ms').pos[9][1] < 0);
+});
+test('the Lodi cavalry marker follows Ordener across the ford after the supporting infantry deploy', () => {
+  const b = studies.get('lodi-flanks');
+  const p = b.pack.places;
+  assert.ok(passes(b.pack.scenes[4].paths.or, p['Mozzanica ford']));
+  assert.ok(passes(b.pack.scenes[6].paths.be, p['Mozzanica ford']));
+  assert.ok(passes(b.pack.scenes[6].paths.ru, p['Rusca’s crossing']));
+  assert.ok(unit(b, 'ce').pos[5][0] > unit(b, 'jo').pos[5][0]);
+  assert.ok(unit(b, 'cp').pos[7][0] < unit(b, 'cp').pos[6][0]);
+  assert.ok(distance(unit(b, 'au').pos[8], p['Left bank exit']) < 2);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4124,6 +4149,8 @@ const crossings = new Map([
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
   ['po-march', ['Ferry']],
+  ['lodi', ['Shallow channel']],
+  ['lodi-flanks', ['Mozzanica ford', 'Rusca’s crossing']],
   ['cherasco', ['Alba ferry']],
   ['ellero', ['Ford of the Ellero']],
   ['mondovi', ['Prata crossing', 'Cavalry ford', 'Moline ford', 'Ellero ford']],
