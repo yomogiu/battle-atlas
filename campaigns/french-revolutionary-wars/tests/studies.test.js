@@ -5272,6 +5272,18 @@ test('the two detachments from Lecourbe and the Kandel movement leave distinct p
   assert.deepEqual(unit(b, 'co').pos[5], places['Sankt Märgen']);
 });
 
+test('the Landeck relief hands the same four positions to the Köndringen study', () => {
+  const first = studies.get('landeck');
+  const next = studies.get('koendringen');
+  for (const [start, end] of [['ga', 'ga'], ['fi', 'fi'], ['re', 're']])
+    assert.deepEqual(unit(first, start).pos.at(-1), unit(next, end).pos[0]);
+  assert.deepEqual(unit(first, 'mi').pos.at(-1), next.pack.scenes[0].paths.li[0].slice(1));
+  assert(passes(first.pack.scenes[2].paths.re, [-28, 59]));
+  assert(passes(next.pack.scenes[2].paths.fi, [-28, 59]));
+  assert(passes(next.pack.scenes[5].paths.li, next.pack.places.Mundingen));
+  assert.deepEqual(unit(next, 'li').pos[5], next.pack.places.Emmendingen);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
