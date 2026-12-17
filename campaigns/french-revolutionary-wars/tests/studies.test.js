@@ -3415,6 +3415,28 @@ test('The July recall reaches the forest only after the advance out of Schmalenb
   assert.deepEqual(unit(h, 'ba').pos[9], h.pack.places['West bank height']);
 });
 
+test('Trippstadt and Johanniskreuz separate the repulse, the temporary capture and the final withdrawal', () => {
+  const h = studies.get('hermersberg');
+  assert.deepEqual(unit(h, 'ar').pos[1], h.pack.places.Leimen);
+  assert.deepEqual(unit(h, 'ro').pos[3], h.pack.places.Hermersberg);
+  assert.equal(unit(h, 'pe').people, 3000);
+  const t = studies.get('trippstadt');
+  assert.deepEqual(unit(t, 'ma').pos[4], t.pack.places['The hollow']);
+  assert.ok(unit(t, 'ma').pos[6][1] > 21);
+  assert.equal(unit(t, 'wo').pos[9], null);
+  assert.ok(unit(t, 'gu').pos[9]);
+  assert.deepEqual(unit(t, 'ma').pos[10], t.pack.places.Trippstadt);
+  const s = studies.get('breiter-sand');
+  assert.deepEqual(unit(s, 'on').pos[5], s.pack.places.Saukopf);
+  assert.deepEqual(unit(s, 'kl').pos[4], s.pack.places.Johanniskreuz);
+  const j = studies.get('johanniskreuz');
+  assert.equal(unit(j, 'kl').pos[1], null);
+  assert.deepEqual(unit(j, 'ar').pos[4], j.pack.places.Johanniskreuz);
+  assert.deepEqual(unit(j, 'kl').pos[5], j.pack.places.Johanniskreuz);
+  for (const id of ['th', 'fo']) assert.equal(unit(j, id).pos[5], null);
+  assert.deepEqual(unit(j, 'ar').pos[9], j.pack.places.Johanniskreuz);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
