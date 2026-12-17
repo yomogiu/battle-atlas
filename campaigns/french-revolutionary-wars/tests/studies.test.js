@@ -4069,6 +4069,26 @@ test('seven riders enter Codogno and only the escort stays in the search', () =>
   assert.ok(!unit(b, 'pt').pos[6] && unit(b, 'me').pos[6] && unit(b, 'lt').pos[6]);
 });
 
+test('the 500 horse leave the Lodi road and the two formations approach from separate roads', () => {
+  const b = studies.get('lodi-road');
+  assert.equal(b.pack.orderOfBattle.sides[0].units.find(u => u.id === 'ki').people, 500);
+  assert.ok(distance(unit(b, 'ki').pos[4], b.pack.places['Sant’Angelo']) < 2);
+  assert.ok(distance(unit(b, 'bl').pos[1], b.pack.places.Crema) < 2);
+  assert.ok(distance(unit(b, 'da').pos[4], b.pack.places.Secugnago) < 2);
+  assert.ok(unit(b, 'au').pos[6][0] < unit(b, 'da').pos[6][0]);
+  assert.ok(unit(b, 'jo').pos[6][0] > unit(b, 'da').pos[6][0]);
+});
+test('the five grenadiers enter Lodi as the stores cross ahead of the last battalion', () => {
+  const b = studies.get('lodi-gates');
+  const wall = b.pack.orderOfBattle.sides[0].units.find(u => u.id === 'wa');
+  assert.equal(wall.roster.length, 5);
+  assert.equal(wall.people, 5);
+  assert.ok(unit(b, 'wa').pos[3][1] < b.pack.places['Wall party'][1]);
+  assert.ok(unit(b, 'tr').pos[3][1] < -54 && unit(b, 'ro').pos[3][1] > -33);
+  assert.ok(unit(b, 'ro').pos[5][1] < -54);
+  assert.ok(distance(unit(b, 'ln').pos[6], b.pack.places['San Francesco']) < 3);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

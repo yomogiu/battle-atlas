@@ -1,6 +1,6 @@
 # Reading an order of battle
 
-The review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md), [the Bastille](../campaigns/french-revolution/research/OOB.md) and [512 French Revolutionary Wars studies](../campaigns/french-revolutionary-wars/research/OOB.md). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
+The review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md), [the Bastille](../campaigns/french-revolution/research/OOB.md) and [514 French Revolutionary Wars studies](../campaigns/french-revolutionary-wars/research/OOB.md). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
 
 In the atlas, expand **Order of battle evidence** to see the comparison and the two sides. Select a formation and open **Formation evidence** to see its people, commanders, mapped entries and roster. Numbers in brackets identify sources in the study. Each link has a note about the passage, table or date used. The same numbers travel with **Export order of battle** and the command-line export.
 
@@ -11,19 +11,19 @@ In the atlas, expand **Order of battle evidence** to see the comparison and the 
 | Rating | Claims | Interpretation |
 | --- | ---: | --- |
 | Corroborated | 6,121 | Multiple accounts agree. At least two supporting works remain after setting aside Wikipedia and Nafziger. Some accounts may share earlier evidence. |
-| Documented | 30,711 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
+| Documented | 30,793 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
 | Limited | 1,807 | The source covers only part of the claim, a different date, a wider force or a detail still dependent on Wikipedia. |
-| Disputed | 585 | The evidence conflicts. Read the note before using the displayed name, role or number. |
-| Illustrative | 358 | A map grouping or representation is a reconstruction. |
+| Disputed | 589 | The evidence conflicts. Read the note before using the displayed name, role or number. |
+| Illustrative | 360 | A map grouping or representation is a reconstruction. |
 | Unverified | 0 | Reserved for a claim with no adequate citation. |
 
-Of the **39,582 assessments**, 21,166 concern identity or participation, 7,598 concern command, 1,168 concern people or vessels and 9,650 concern named subdivisions or roster entries. Wikipedia is the sole source for 907 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
+Of the **39,670 assessments**, 21,222 concern identity or participation, 7,621 concern command, 1,170 concern people or vessels and 9,657 concern named subdivisions or roster entries. Wikipedia is the sole source for 907 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
 
 ## The Nafziger comparison
 
 | Coverage | Studies | How to use it |
 | --- | ---: | --- |
-| Same action | 130 | A return concerns this engagement or an episode within the study. Check which side, date and echelon it covers. |
+| Same action | 132 | A return concerns this engagement or an episode within the study. Check which side, date and echelon it covers. |
 | Related forces only | 493 | The comparison uses a related army, station, campaign, expedition or adjacent date. It cannot establish attendance by itself. |
 | No matching return located | 130 | No usable match was found in the material screened. The study cites other evidence. New records may change this assessment. |
 
