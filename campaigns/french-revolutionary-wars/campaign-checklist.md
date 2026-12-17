@@ -28,7 +28,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 ## 1795
 
 - [x] [Crossing the frozen Waal and the winter retreat](battles/1795/waal.json)
-- [ ] The Dutch fleet at Den Helder
+- [x] [The Dutch fleet at Den Helder](battles/1795/den-helder.json)
 - [ ] Siege of Luxembourg
 - [ ] Battle of Genoa at sea
 - [ ] Battle of Groix

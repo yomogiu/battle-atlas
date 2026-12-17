@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 399 studies contain 18,942 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 400 studies contain 18,979 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 117 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
 | [1794](oob/1794.md) | 238 | 23 | 199 | 16 |
-| [1795](oob/1795.md) | 19 | 0 | 12 | 7 |
-| **Total** | 399 | 53 | 305 | 41 |
+| [1795](oob/1795.md) | 20 | 0 | 13 | 7 |
+| **Total** | 400 | 53 | 306 | 41 |
 
 ## 1792
 
@@ -413,6 +413,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 
 - [The interrupted march on Echteld](oob/1795.md#ochten) · 9–10 January 1795
 - [Wurmb waits outside Tiel](oob/1795.md#buren) · 10–11 January 1795
 - [Five columns across the Veluwe](oob/1795.md#veluwe) · 14–19 January 1795
+- [The Dutch fleet at Den Helder](oob/1795.md#den-helder) · 21–29 January 1795
 - [Besalú and the road to Banyoles](oob/1795.md#besalu) · 28 February – 2 March 1795
 - [The May action at Pontós](oob/1795.md#pontos) · 25–26 May 1795
 - [Battle of Bàscara](oob/1795.md#bascara) · 14 June 1795

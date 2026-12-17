@@ -3192,6 +3192,26 @@ test('The Veluwe replay preserves the delayed rear guard and the change of direc
   assert.ok(unit(v, 'ab').pos[12][1] < v.pack.places.Zutphen[1]);
 });
 
+test('Den Helder keeps five attested ships stationary and separates the expedition from the visits', () => {
+  const b = studies.get('den-helder');
+  const ships = b.sides[1].units;
+  assert.deepEqual(ships.map(s => s.name), ['Princes Louisa', 'Admiraal Piet Heyn', 'Dolphijn', 'Venus', 'Gelderland']);
+  assert.deepEqual(['li', 'hu', 'su'].map(id => unit(b, id).people), [780, 120, 39]);
+  for (const ship of ships) {
+    assert.ok(isVessel(ship.icon));
+    for (const [step, p] of ship.pos.entries()) {
+      assert.deepEqual(p, ship.pos[0]);
+      assert.ok(frozen(b.pack.terrain, 0, step) && landDepth(b.pack.terrain, ...p) < 0);
+    }
+  }
+  for (const id of ['li', 'hu', 'su'])
+    for (const p of unit(b, id).pos) if (p) assert.ok(landDepth(b.pack.terrain, ...p) >= 0);
+  assert.ok(landDepth(b.pack.terrain, ...unit(b, 'vi').pos[4]) < 0);
+  assert.ok(unit(b, 'of').pos[5] && !unit(b, 'se').pos[5]);
+  assert.ok(!unit(b, 'of').pos[6] && unit(b, 'se').pos[6] && !unit(b, 'wi').pos[6]);
+  assert.ok(unit(b, 'wi').pos[9]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3281,7 +3301,7 @@ const crossings = new Map([
   ['marchienne', ['Soland’s ford', 'Swimmers']],
 ]);
 
-test('land routes use mapped crossings and ships stay afloat throughout their tracks', () => {
+test('land routes use mapped crossings and ships stay on water or lie still in the ice', () => {
   for (const b of atlas) {
     const terrain = b.pack.terrain;
     if (!terrain.rivers && !terrain.sea && !terrain.lakes?.length) continue;
@@ -3290,6 +3310,8 @@ test('land routes use mapped crossings and ships stay afloat throughout their tr
       for (const [i, pos] of u.pos.entries()) {
         if (!pos) continue;
         const path = b.story[i].paths[u.id] ?? [[0, ...pos]];
+        const icebound = isVessel(u.icon) && terrain.sea && frozen(terrain, 0, i) &&
+          path.every(([, x, z]) => x === pos[0] && z === pos[1]);
         // Test the centre of a land symbol and the centre of each vessel.
         const offsets = isVessel(u.icon) && u.children ? u.children.map((c) => c.offset) : [[0, 0]];
         for (const [east, south] of track(path)) {
@@ -3297,6 +3319,7 @@ test('land routes use mapped crossings and ships stay afloat throughout their tr
             const x = east + dx;
             const z = south + dz;
             if (wet(terrain, x, z, i) === isVessel(u.icon)) continue;
+            if (icebound && landDepth(terrain, x, z) < 0) continue;
             if (!isVessel(u.icon)) {
               if (bridges.some(bridge => {
                 const [x1, z1, x2, z2, w] = bridge;

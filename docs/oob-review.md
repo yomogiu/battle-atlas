@@ -1,6 +1,6 @@
 # Reading an order of battle
 
-The review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md), [the Bastille](../campaigns/french-revolution/research/OOB.md) and [399 French Revolutionary Wars studies](../campaigns/french-revolutionary-wars/research/OOB.md). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
+The review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md), [the Bastille](../campaigns/french-revolution/research/OOB.md) and [400 French Revolutionary Wars studies](../campaigns/french-revolutionary-wars/research/OOB.md). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
 
 In the atlas, expand **Order of battle evidence** to see the comparison and the two sides. Select a formation and open **Formation evidence** to see its people, commanders, mapped entries and roster. Numbers in brackets identify sources in the study. Each link has a note about the passage, table or date used. The same numbers travel with **Export order of battle** and the command-line export.
 
@@ -11,20 +11,20 @@ In the atlas, expand **Order of battle evidence** to see the comparison and the 
 | Rating | Claims | Interpretation |
 | --- | ---: | --- |
 | Corroborated | 5,943 | Multiple accounts agree. At least two supporting works remain after setting aside Wikipedia and Nafziger. Some accounts may share earlier evidence. |
-| Documented | 24,747 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
+| Documented | 24,784 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
 | Limited | 1,775 | The source covers only part of the claim, a different date, a wider force or a detail still dependent on Wikipedia. |
 | Disputed | 543 | The evidence conflicts. Read the note before using the displayed name, role or number. |
 | Illustrative | 293 | A map grouping or representation is a reconstruction. |
 | Unverified | 0 | Reserved for a claim with no adequate citation. |
 
-Of the **33,301 assessments**, 17,194 concern identity or participation, 6,009 concern command, 1,062 concern people or vessels and 9,036 concern named subdivisions or roster entries. Wikipedia is the sole source for 899 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
+Of the **33,338 assessments**, 17,222 concern identity or participation, 6,015 concern command, 1,065 concern people or vessels and 9,036 concern named subdivisions or roster entries. Wikipedia is the sole source for 899 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
 
 ## The Nafziger comparison
 
 | Coverage | Studies | How to use it |
 | --- | ---: | --- |
 | Same action | 104 | A return concerns this engagement or an episode within the study. Check which side, date and echelon it covers. |
-| Related forces only | 425 | The comparison uses a related army, station, campaign, expedition or adjacent date. It cannot establish attendance by itself. |
+| Related forces only | 426 | The comparison uses a related army, station, campaign, expedition or adjacent date. It cannot establish attendance by itself. |
 | No matching return located | 111 | No usable match was found in the material screened. The study cites other evidence. New records may change this assessment. |
 
 The search used the [U.S. Army Combined Arms Research Library collection](https://auls.primo.exlibrisgroup.com/discovery/collectionDiscovery?vid=01AULS_INST%3ACARL&inst=01AULS_INST&collectionId=81240848620009191) and its [2012 finding aid](https://archive.org/details/NafzigerOrdersOfBattleCollectionFindingAid). The [Napoleon Series directory](https://www.napoleon-series.org/nafzigger/) presented a verification challenge. The comparisons use archived copies of the Army’s own PDFs. The catalog offers a second way to find a work if an archive link stops working.
