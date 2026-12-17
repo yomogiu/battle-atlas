@@ -5678,6 +5678,23 @@ test('Brune recoils, Motte leads over the ice and the trapped train yields after
   assert.equal(unit(b, 'tr').pos[9], null);
 });
 
+test('Neuwied separates the two closed works and both mounted pursuits', () => {
+  const b = studies.get('neuwied');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[3].paths.hu, places.Interval));
+  assert(passes(scenes[3].paths.ne, places['Left passage']));
+  assert(passes(scenes[4].paths.du, places['Saynbach crossing']));
+  for (const id of ['fw', 'cn']) {
+    assert(unit(b, id).pos[4]);
+    assert.equal(unit(b, id).pos[5], null);
+  }
+  assert.deepEqual(unit(b, 'ol').pos[5], places['Olivier’s redoubt']);
+  assert.deepEqual(unit(b, 'wa').pos[5], places['Five-gun redoubt']);
+  assert.deepEqual(unit(b, 'ri').pos[6], places['Road to Montabaur']);
+  assert.deepEqual(unit(b, 'ne').pos[6], places['Near bank']);
+  assert(passes(scenes[8].paths.ne, places.Dierdorf));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

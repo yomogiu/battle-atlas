@@ -1713,6 +1713,19 @@ The [orders of 21 March](https://archive.org/details/correspondancede02napouoft/
 - At Kluže, Bon and Verdier won the heights above Köblös. The [order of 22 March](https://archive.org/details/correspondancede02napouoft/page/n421/mode/2up) assigned this attack to Guieu for the next day. The preceding order sent Chabot, now commanding the sick Sérurier’s division, towards Bernadotte on the Ljubljana road. Some later accounts place Sérurier with the pursuit of the convoy.
 - The [report of 24 March](https://archive.org/details/correspondancede02napouoft/page/n423/mode/2up) still expresses a hope of taking the column. [The next report](https://archive.org/details/correspondancede02napouoft/page/n426/mode/2up) announces the capture and explicitly calls the account preliminary. Its 5,000 men, 30 guns and 400 wagons differ from the 3,000 to 4,000 men, 26 guns and 500 wagons in [Clausewitz](https://archive.org/details/lacampagnedeeni00claugoog/page/n329/mode/2up). The replay follows his 21–23 March sequence. Koch places the main counterattack at dawn on the 24th. The orders establish the intended movements more closely than the hours at which the troops reached each post.
 
+### Neuwied and Dierdorf, 18 April 1797
+
+On the [Neuwied map](battles/1797/neuwied.json) the Rhine crossing starts at the island from the [raft attack of June 1796](battles/1796/neuwied-rafts.json). Hoche could bring the main body out of the bridgehead with relatively little interference. Championnet’s move from the north across the Sieg had drawn Werneck towards Dierdorf. Kray was to follow him with most of the troops facing Neuwied before the [order was reversed](https://archive.org/details/histoirecritiqu24jomigoog/page/n102/mode/2up).
+
+Follow the six redoubts on the plain from the three on the plateau to the Rhine. Their relative arrangement follows [Jomini](https://archive.org/details/histoirecritiqu24jomigoog/page/n103/mode/2up). The individual sites and dimensions are estimates.
+
+| Sector | Troops and movement |
+| --- | --- |
+| Heddesdorf | Bastoul took nine companies of grenadiers over the palisades. The [memoirs of Ney](https://archive.org/details/mmoiresdumarcha01bulogoog/page/n252/mode/2up) distinguish the 2nd Hussars in the intervals facing the bridgehead from the 3rd and 4th with Ney among the works above the village. |
+| Center | The 9th Light and 37th Line of Olivier’s division took a redoubt closed at the rear on the third assault at about ten. [The account of the action](https://archive.org/details/histoirecritiqu24jomigoog/page/n104/mode/2up) identifies both units. The 5 April return lists them together. |
+| River end | Lefebvre passed a second closed work on his way to Bendorf. Watrin’s carabiniers entered it after the magazine exploded. At the village defile the 1st Chasseurs under Dubois-Crancé cut off a Gemmingen battalion and dragoons of Latour. Richepanse went on towards Montabaur. |
+| Dierdorf | [Hoche’s report as quoted in Ney’s memoirs](https://archive.org/details/mmoiresdumarcha01bulogoog/page/n254/mode/2up) gives fewer than 500 hussars against 6,000 men for four hours. [Bonnechose](https://archive.org/details/lazareh82west00bonnuoft/page/n118/mode/2up) gives about 8,000 opponents. [Jomini](https://archive.org/details/histoirecritiqu24jomigoog/page/n105/mode/2up) describes a short action behind a stream and the arrival of Grenier and d’Hautpoul. |
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
