@@ -37,7 +37,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Mannheim and Handschuhsheim](battles/1795/handschuhsheim.json)
 - [x] [Höchst and the retreat from the Main](battles/1795/hoechst.json)
 - [x] [Relief of Mainz](battles/1795/mainz-1795.json)
-- [ ] Loano
+- [x] [Loano](battles/1795/loano.json)
 
 ## 1796
 

@@ -3834,6 +3834,38 @@ test('the chasseurs return through the barrier before covering the withdrawal to
   assert.ok(unit(b, 'ho').pos[8][0] < -40 && ca[8][0] > -40 && ca[9][0] < -40);
 });
 
+test('Loano reproduces every French subtotal and counts the detached grenadiers once', () => {
+  const b = studies.get('loano');
+  const army = b.pack.orderOfBattle.sides[0];
+  assert.equal(army.people, 25392);
+  const corps = army.units.filter(u => u.people);
+  assert.deepEqual(corps.map(u => u.people), [5155, 5255, 3687, 4334, 6961]);
+  for (const u of corps) {
+    const total = u.roster.reduce((n, r) => n + Number(r.role.match(/[\d,]+/)[0].replace(',', '')), 0);
+    assert.equal(total, u.people);
+  }
+  assert.equal(corps.reduce((n, u) => n + u.people, 0), army.people);
+  assert.equal(unit(b, 'jo').pos[5], null);
+  assert.ok(distance(unit(b, 'jo').pos[6], b.pack.places['San Giacomo']) < 4);
+  assert.ok(distance(unit(b, 'tr').pos[8], b.pack.places['San Giacomo']) < 6);
+});
+test('the two Castellaro positions lie on different sides of the watershed', () => {
+  const hill = studies.get('rocca-barbena');
+  const coast = studies.get('boissano');
+  assert.ok(distance(unit(hill, 'ar').pos[8], hill.pack.places.Castellaro) < 4);
+  assert.ok(distance(unit(coast, 'rk').pos[6], coast.pack.places['Grand Castellaro']) < 4);
+  assert.ok(distance(unit(coast, 'rk').pos[7], coast.pack.places.Loano) < 5);
+  assert.ok(distance(unit(coast, 'te').pos[9], coast.pack.places.Chartreuse) < 3);
+});
+test('on the Tanaro the road column turns back before occupying Ceva', () => {
+  const b = studies.get('tanaro-1795');
+  const march = unit(b, 'se').pos;
+  assert.ok(distance(march[3], b.pack.places.Priola) < 3);
+  assert.ok(distance(march[5], b.pack.places.Bagnasco) < 3);
+  assert.ok(distance(march[7], b.pack.places['Ceva road']) < 3);
+  assert.ok(distance(march.at(-1), b.pack.places.Ponte) < 4);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3868,6 +3900,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['boissano', ['Rusca’s crossing', 'Reserve crossing', 'Coast passage']],
   ['mannheim-crossing', ['Ilvesheim ford']],
   ['carcare', ['Convent ford']],
   ['aywaille', ['Sougné ford', 'Nonceveux passage']],

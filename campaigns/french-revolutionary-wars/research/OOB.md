@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 485 studies contain 23,917 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 489 studies contain 24,164 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 140 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 142 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
-| [1795](oob/1795.md) | 52 | 8 | 24 | 20 |
-| **Total** | 485 | 68 | 357 | 60 |
+| [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
+| **Total** | 489 | 71 | 358 | 60 |
 
 ## 1792
 
@@ -510,3 +510,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 140 
 - [Relief of Mainz](oob/1795.md#mainz-1795) · 23–29 October 1795
 - [The landing behind Laubenheim](oob/1795.md#laubenheim) · 28–29 October 1795
 - [Saint-Cyr at Marienborn](oob/1795.md#marienborn) · 29 October 1795
+- [Battle of Loano](oob/1795.md#loano) · 22–25 November 1795
+- [The terraces of Boissano](oob/1795.md#boissano) · 23 November 1795
+- [Rocca Barbena and Bardineto](oob/1795.md#rocca-barbena) · 23 November 1795
+- [The march on Ceva](oob/1795.md#tanaro-1795) · 27 November – early December 1795
