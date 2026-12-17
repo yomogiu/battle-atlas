@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 386 studies contain 18,333 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 390 studies contain 18,474 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 233 | 21 | 197 | 15 |
+| [1794](oob/1794.md) | 237 | 22 | 199 | 16 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 386 | 51 | 295 | 40 |
+| **Total** | 390 | 52 | 297 | 41 |
 
 ## 1792
 
@@ -397,6 +397,10 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [The siege of Roses](oob/1794.md#roses) · 24 November 1794 – 3 February 1795
 - [The diversion at Bergara](oob/1794.md#bergara) · 26 November – 7 December 1794
 - [Elgeta and the return to Bergara](oob/1794.md#elgeta) · 28 November – 2 December 1794
+- [The boats from Keeken](oob/1794.md#bijland) · 11 December 1794
+- [Waal crossing at Kekerdom](oob/1794.md#kekerdom) · 11 December 1794
+- [Attempts on the Bommelerwaard](oob/1794.md#maas-boats) · 11 December 1794
+- [The frozen Maas at Hedel](oob/1794.md#bommelerwaard) · 27 December 1794
 
 ## 1795
 

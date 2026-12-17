@@ -3094,6 +3094,31 @@ test('Grave changes the watch by ferry, sends two delegations and keeps patients
   assert.deepEqual(unit(b, 'si').pos[14], b.pack.places.Hospital);
 });
 
+test('Boats return from Bijland without a landing while both battalions land below Hulhuizen', () => {
+  const a = studies.get('bijland');
+  assert.ok(unit(a, 'sm').pos[3][0] < unit(a, 'sm').pos[2][0]);
+  assert.ok(!unit(a, 'sm').pos[4] && unit(a, 're').pos[4]);
+  const b = studies.get('kekerdom');
+  assert.equal(b.pack.orderOfBattle.sides[0].people, 1540);
+  assert.ok(unit(b, 'al').pos[2][0] > unit(b, 'le').pos[2][0]);
+  assert.ok(!unit(b, 'al').pos[6] && unit(b, 'ba').pos[6]);
+  assert.ok(unit(b, 'al').pos[7] && !unit(b, 'ba').pos[7]);
+});
+
+test('The Dieze and Maas boat passages precede two distinct crossings of the frozen Waal', () => {
+  const before = studies.get('maas-boats');
+  const after = studies.get('bommelerwaard');
+  assert.deepEqual(before.pack.terrain.rivers, after.pack.terrain.rivers);
+  assert.equal(frozen(before.pack.terrain, 2, 1), false);
+  assert.equal(frozen(after.pack.terrain, 2, 1), true);
+  assert.ok(unit(before, 'la').pos[3] && !unit(before, 'la').pos[5]);
+  assert.deepEqual(unit(after, 'ho').pos[3], after.pack.places.Delwijnen);
+  assert.deepEqual(unit(after, 'ct').pos[4], after.pack.places.Tuil);
+  assert.deepEqual(unit(after, 'ga').pos[5], after.pack.places.Tuil);
+  assert.ok(unit(after, 'pr').pos[6][0] > after.pack.places.Opijnen[0]);
+  assert.ok(unit(after, 'pr').pos[6][0] < after.pack.places.Heesselt[0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
