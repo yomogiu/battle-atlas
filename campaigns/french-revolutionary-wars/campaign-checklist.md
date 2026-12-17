@@ -4,7 +4,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 
 ## 1793
 
-- [ ] Siege of Pondicherry
+- [x] [Siege of Pondicherry](battles/1793/pondicherry-1793.json)
 
 ## 1794
 

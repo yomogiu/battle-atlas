@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 401 studies contain 19,009 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 403 studies contain 19,122 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 117 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
-| [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
+| [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 238 | 23 | 199 | 16 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 401 | 53 | 306 | 42 |
+| **Total** | 403 | 53 | 306 | 44 |
 
 ## 1792
 
@@ -84,11 +84,13 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 117 
 - [Urrugne and the Croix des Bouquets](oob/1793.md#urrugne) · 22 June – 30 August 1793
 - [The fighting at Larche](oob/1793.md#larche) · 25–26 June 1793
 - [Battle of Nantes](oob/1793.md#nantes) · 29–30 June 1793
+- [The blockade of Pondicherry](oob/1793.md#pondicherry-roads) · 11–31 July 1793
 - [Battle of Perpignan](oob/1793.md#perpignan) · 17 July 1793
 - [Tête Dure and the Col de Sautron](oob/1793.md#tete-dure) · 17 July – 22 August 1793
 - [The evacuation of Avignon](oob/1793.md#avignon) · 25 July 1793
 - [The two valleys of Savoy](oob/1793.md#savoy-1793) · 30 July – 8 October 1793
 - [The crossing at Cadenet](oob/1793.md#cadenet) · 31 July – 11 August 1793
+- [The siege of Pondicherry](oob/1793.md#pondicherry-1793) · 31 July – 23 August 1793
 - [The investment of Lyon begins](oob/1793.md#lyon-aug) · 8 August – 11 September 1793
 - [Third Battle of Luçon](oob/1793.md#lucon) · 14 August 1793
 - [From Salon to Aix](oob/1793.md#salon) · 17–21 August 1793

@@ -3212,6 +3212,24 @@ test('Den Helder keeps five attested ships stationary and separates the expediti
   assert.ok(unit(b, 'wi').pos[9]);
 });
 
+test('Pondicherry keeps the three Company ships and separates the two gates on 23 August', () => {
+  const r = studies.get('pondicherry-roads');
+  assert.deepEqual(r.sides[1].units.filter(u => u.icon === 'ship').map(u => u.name),
+    ['HMS Minerva', 'Triton', 'Warley', 'Royal Charlotte']);
+  assert.ok(unit(r, 'cy').pos[2] && !unit(r, 'cy').pos[3]);
+  const b = studies.get('pondicherry-1793');
+  assert.deepEqual(['re', 'se'].map(id => unit(b, id).people), [512, 884]);
+  assert.deepEqual(unit(b, 'pe').pos[2], b.pack.places['River garden']);
+  assert.deepEqual(unit(b, 'vi').pos[3], b.pack.places.Mootalpet);
+  assert.deepEqual(unit(b, 'pe').pos[5], b.pack.places['Left of the line']);
+  for (const [id, gate] of [['wg', 'Villenore Gate'], ['ng', 'Madras Gate']]) {
+    const [x, z] = b.pack.places[gate];
+    assert.ok(b.pack.scenes[12].paths[id].some(([, u, v]) => x === u && z === v));
+  }
+  assert.deepEqual(unit(b, 're').pos[13], b.pack.places['Arian Coupang']);
+  assert.ok(!unit(b, 'se').pos[13]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
