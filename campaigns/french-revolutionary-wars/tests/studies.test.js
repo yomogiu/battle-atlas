@@ -3380,6 +3380,23 @@ test('The Corsican expedition changes force between ports and keeps its landing 
   assert.equal(unit(c, 'ca').pos[17], null);
 });
 
+test('On 23 May the detached companies, abandoned guns and two river crossings have distinct outcomes', () => {
+  const b = studies.get('kaiserslautern-may');
+  assert.deepEqual(unit(b, 'te').roster.slice(0, 2).map(x => x.name), ['1st Montagne', '2nd Allier']);
+  assert.equal(unit(b, 'ot').pos[4], null);
+  assert.equal(unit(b, 'ma').pos[11], null);
+  assert.ok(unit(b, 'pi').pos[10][1] < unit(b, 'pi').pos[9][1]);
+  const t = studies.get('trippstadt-may');
+  assert.equal(unit(t, 'ca').people, 80);
+  assert.ok(unit(t, 'ga').pos[6][1] > 21 && unit(t, 'ca').pos[6][1] < 21);
+  assert.ok(unit(t, 'ca').pos[8][1] > 21);
+  const r = studies.get('rehbach');
+  assert.deepEqual(unit(r, 'ce').pos[2], r.pack.places.Kohlhof);
+  assert.deepEqual(unit(r, 're').pos[5], r.pack.places.Kohlhof);
+  assert.ok(unit(r, 'ce').pos[5][1] < 0);
+  for (const id of ['ca', 'dr']) assert.ok(unit(r, id).pos[5][1] < unit(r, id).pos[4][1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

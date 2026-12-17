@@ -909,6 +909,24 @@ James gives 1,248 for the combined force exclusive of the allied Corsicans. On [
 
 **[Calvi](battles/1794/calvi.json)**. [Stuart](https://www.thegazette.co.uk/London/issue/13698/data.pdf) and [Hood](https://www.thegazette.co.uk/London/issue/13699/data.pdf) agree on the landing at Porto Agro on 19 June. The journal separates the [aborted work of 4 July](https://archive.org/details/dispatchesletter01nelsuoft/page/n482/mode/2up) from its successful renewal on 6–7 July. Follow [the two approaches on 19 July](https://archive.org/details/dispatchesletter01nelsuoft/page/n509/mode/2up) to see Wemyss at the Fountain battery, Moore at the breach of Mozello and Brereton moving past its right. [Casabianca’s report and the French roster in Jollivet](https://archive.org/details/lesanglaisdansl00jollgoog/page/n75/mode/2up) help distinguish the original garrison from the 300 troops and 247 armed Corsicans Nelson saw march out on 10 August. Nelson ordered six transports into harbour. [Casabianca records seven sailing](https://archive.org/details/lesanglaisdansl00jollgoog/page/n81/mode/2up) three days later.
 
+### The two wings on 23 May 1794
+
+[Second Kaiserslautern](battles/1794/kaiserslautern-may.json) begins before the recall. [Saint-Cyr’s account](https://archive.org/details/memoirescampag02gouv/page/n31/mode/2up) locates all eight battalions of Ambert’s division. The detachments on the map can be joined back into these eight.
+
+| Command or post | Infantry | What to follow |
+| --- | --- | --- |
+| Terray | 1st Montagne and 2nd Allier | Cut off from the town on the Hochspeyer road |
+| Erlenbach and Otterbach | 3rd Rhône-et-Loire | Five companies rejoin the column, four miss the recall |
+| Kaiserberg | 2nd Lot and 2nd Battalion of the 2nd Line | The Lot receives Eben’s hussars, then crosses before Oudinot |
+| Two wings | 3rd Ain | Separate assignments before the retirement |
+| Western valley and Galgenberg | 9th Vosges and 2nd Battalion of the 24th Line | Katt’s six squadrons are delayed by felled timber while Peyrimond loses his support |
+
+Return 794EBK lists five of these battalions in the transfer of 10 May. The 19 June return 794FCB places the Lot and Oudinot’s battalion with Ambert but the 11th Cavalry with Taponier by then. [Lufft](https://archive.org/details/bub_gb_lvoaAAAAYAAJ/page/n19/mode/2up) gives a useful check on the Prussian columns. The second appearance of the French infantry at the battery represents an attempt to recover the guns. They could take back the position without having the teams to move the pieces.
+
+[The pursuit through Trippstadt](battles/1794/trippstadt-may.json) picks up Terray and Saint-Cyr on opposite sides of the forest. Compare the road by Stüterhof with the route from Stelzenberg on [Saint-Cyr’s map](https://archive.org/details/memoirescampag02gouv/page/n49/mode/2up). The baggage and four pieces get across the Moosalbe before the descent of the mounted party. Only part of Terray’s original command reaches the meeting point.
+
+[The Rehbach](battles/1794/rehbach.json) shows the action on the Rhine plain. [Jomini](https://archive.org/details/histoirecritiqu25jomigoog/page/n194/mode/2up) places the breach near the mill at Rehhütte, followed by the loss and recovery of Kohlhof. The submerged crossing stands for a stretch of waist-deep water. The old stream continued through Neuhofen before its diversion in 1975. Return 794EBY gives the 17th Dragoons to Desaix and the 9th Cavalry to Delmas on 21 May. Delmas led both in the counterattack. The three battalions that recovered the post remain unnamed. The local recollection of losses on 24 May cannot establish a regimental strength for the previous day.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

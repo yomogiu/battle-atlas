@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 435 studies contain 21,052 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 438 studies contain 21,215 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 123 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 126 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 270 | 30 | 222 | 18 |
+| [1794](oob/1794.md) | 273 | 30 | 225 | 18 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 435 | 60 | 329 | 46 |
+| **Total** | 438 | 60 | 332 | 46 |
 
 ## 1792
 
@@ -300,7 +300,10 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 123 
 - [The fight for Pont-à-Chin](oob/1794.md#pont-a-chin) · 22 May 1794
 - [Templeuve and Blandain](oob/1794.md#templeuve-1794) · 22 May 1794
 - [Battle of Tournai](oob/1794.md#tournai-1794) · 22 May 1794
+- [The second battle of Kaiserslautern](oob/1794.md#kaiserslautern-may) · 23 May 1794
 - [The encounter at Neufchâteau](oob/1794.md#neufchateau) · 23–24 May 1794
+- [The battle on the Rehbach](oob/1794.md#rehbach) · 23 May 1794
+- [The retreat through Trippstadt](oob/1794.md#trippstadt-may) · 23 May 1794
 - [Kléber turns back at Anderlues](oob/1794.md#anderlues) · 24 May 1794
 - [The surprise at Erquelinnes](oob/1794.md#erquelinnes-1794) · 24 May 1794
 - [Bernadotte and the Vosges at Lobbes](oob/1794.md#lobbes-1794) · 24 May 1794
