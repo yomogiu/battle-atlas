@@ -4031,6 +4031,27 @@ test('the Piacenza boats land Lannes while the rear divisions are days away', ()
   assert.ok(b.pack.terrain.bridges.every(([x]) => x < -90));
 });
 
+test('Fombio reverses the first advance before the causeway attack and the divided pursuit', () => {
+  const b = studies.get('fombio');
+  const p = unit(b, 'pt');
+  assert.ok(p.pos[1][1] < 10 && p.pos[2][1] > 30);
+  const x = b.pack.places.Fombio[0];
+  assert.ok(unit(b, 'le').pos[5][0] < x && unit(b, 'ri').pos[5][0] > x);
+  assert.ok(distance(unit(b, 'ce').pos[5], b.pack.places.Causeway) < 5);
+  assert.ok(distance(unit(b, 're').pos[8], b.pack.places.Codogno) < 3);
+  assert.ok(unit(b, 'ri').pos[8][0] < 56 && unit(b, 'li').pos[8][0] > 56);
+  assert.ok(unit(b, 'lo').pos[9][1] < -100 && unit(b, 'cm').pos[9][0] > 100);
+});
+test('the loss of the Codogno post precedes the fatal volley and the recovery of the guns', () => {
+  const b = studies.get('codogno');
+  for (const id of ['se', 'so', 'fo', 'sc', 'be']) assert.ok(unit(b, id).pos[1]);
+  assert.ok(unit(b, 'gg').pos[2] && !unit(b, 'gg').pos[3] && unit(b, 'gg').pos[5]);
+  assert.ok(unit(b, 'lh').pos[4] && !unit(b, 'lh').pos[5]);
+  assert.ok(unit(b, 'da').pos[5][0] < unit(b, 'da').pos[4][0]);
+  assert.ok(distance(unit(b, 'da').pos.at(-1), b.pack.places.Zorlesco) < 3);
+  assert.ok(distance(unit(b, 'rd').pos.at(-1), b.pack.places['Road to Maleo']) < 3);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 508 studies contain 25,067 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 510 studies contain 25,154 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 153 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 154 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 153 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 19 | 8 | 11 | 0 |
-| **Total** | 508 | 79 | 369 | 60 |
+| [1796](oob/1796.md) | 21 | 8 | 13 | 0 |
+| **Total** | 510 | 79 | 371 | 60 |
 
 ## 1792
 
@@ -537,3 +537,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 153 
 - [The armistice of Cherasco](oob/1796.md#cherasco) · 22–28 April 1796
 - [The march to the lower crossing](oob/1796.md#po-march) · 4–7 May 1796
 - [The crossing at Piacenza](oob/1796.md#piacenza) · 6–7 May 1796
+- [Battle of Fombio](oob/1796.md#fombio) · 7–8 May 1796
+- [The night action at Codogno](oob/1796.md#codogno) · 8–9 May 1796
