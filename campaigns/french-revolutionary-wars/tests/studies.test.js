@@ -5515,6 +5515,21 @@ test('The boats at Whiddy round the east point and board the merchantman while T
   assert.equal(unit(b, 'su').pos[7], null);
 });
 
+test('Bantry keeps the army afloat as Grouchy leaves and Bedout holds a second council', () => {
+  const b = studies.get('bantry');
+  const { places, scenes } = b.pack;
+  assert.equal(unit(b, 'ar').icon, 'ship');
+  assert.equal(unit(b, 'ar').roster.length, 8);
+  assert.equal(unit(b, 'bo').pos[7], null);
+  assert.deepEqual(unit(b, 'bo').pos[6], places['To the open sea']);
+  assert(passes(scenes[6].paths.bo, places.Separation));
+  assert.deepEqual(unit(b, 'in').pos[8], places['The last council']);
+  assert.deepEqual(unit(b, 'in').pos[9], places['For the Shannon']);
+  assert.deepEqual(unit(b, 'po').pos[9], [-19, 25]);
+  assert.equal(unit(b, 're').pos[8], null);
+  assert.equal(unit(b, 'pt').pos[8], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

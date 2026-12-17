@@ -70,7 +70,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Biberach](battles/1796/biberach.json)
 - [x] [Emmendingen](battles/1796/emmendingen.json)
 - [x] [Schliengen](battles/1796/schliengen.json)
-- [ ] Bantry Bay
+- [x] [Bantry Bay](battles/1796/bantry.json)
 
 ## 1797
 

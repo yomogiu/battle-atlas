@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 650 studies contain 31,217 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 651 studies contain 31,279 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 161 | 41 | 120 | 0 |
-| **Total** | 650 | 112 | 478 | 60 |
+| [1796](oob/1796.md) | 162 | 42 | 120 | 0 |
+| **Total** | 651 | 113 | 478 | 60 |
 
 ## 1792
 
@@ -676,6 +676,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 
 - [Arcole · the lower Alpone](oob/1796.md#alpone) · 16–17 November 1796
 - [The Brest fleet sails for Ireland](oob/1796.md#brest-1796) · 15–17 December 1796
 - [The missing flagship Fraternité](oob/1796.md#fraternite) · 16 December 1796 – 15 January 1797
+- [Bantry Bay](oob/1796.md#bantry) · 21–27 December 1796
 - [The boats off Bere Island](oob/1796.md#bere-island) · 22–26 December 1796
 - [Bedout makes for the Shannon](oob/1796.md#shannon) · 27 December 1796 – 2 January 1797
 - [The alarm at Whiddy Island](oob/1796.md#whiddy) · 30 December 1796 – 6 January 1797

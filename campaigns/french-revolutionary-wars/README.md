@@ -1624,6 +1624,19 @@ The [printed list in Schomberg](https://archive.org/details/10281677bsb/page/n57
 
 The [7 January dispatch](https://www.thegazette.co.uk/London/issue/13968/data.pdf) reports the departure of both divisions from their stations on 2 January. On that day Morgan describes the scuttling of Surveillante and the ships leaving their anchorage by Whiddy. He still records sails lower down the bay until 5 January. The only definite empty horizon in this later sequence comes on the 6th.
 
+### Bantry Bay, 21–27 December 1796
+
+Start with [the bay and its approaches](battles/1796/bantry.json). The ships advance from Cape Clear to Mizen Head, then turn northeast into a wind blowing down the length of the bay. White’s line of posts on the southern ridge runs towards Sheep’s Head. [Morgan’s entry for the 23rd](https://archive.org/details/bim_eighteenth-century_a-journal-of-the-moveme_morgan-edward_1797/page/n36/mode/2up) places the ships across the bay between that peninsula and Bere Island. The mounted messengers and the road to Cork explain why delay mattered even in the absence of a British battle fleet.
+
+| Stage | Evidence for the troops available |
+| --- | --- |
+| Intended embarkation | [Colomb, p. 21](https://archive.org/details/colomb-1892-sim-rusi-journal-1892-01-36-167/page/n4/mode/2up) gives 17,310. The roster on **Troop carriers** takes the contingents from [Troude, p. 8](https://archive.org/details/bataillesnavale03trougoog/page/n17/mode/2up). It covers all the ships. |
+| Before departure | [Tone, 15 December](https://archive.org/details/lifeoftheobaldwo02toneuoft/page/n259/mode/2up) gives 13,975. James’s estimate by vessel is 16,200 rank and file. Neither figure can be carried forward to the anchorage. |
+| Grouchy’s decision on 24 December | [Tone at the council](https://archive.org/details/lifeoftheobaldwo02toneuoft/page/n268/mode/2up) gives at most 6,500 with four pieces and no teams. Troude puts the force at about 6,000. |
+| Harty’s council on 27 December | [Tone’s return](https://archive.org/details/lifeoftheobaldwo02toneuoft/page/n274/mode/2up) gives 4,168, with two four-pounders. The fleet had lost contact with both acting commanders. |
+
+The difference between returns largely reflects which ships were present. The army remained embarked. For earlier movements see [Brest](battles/1796/brest-1796.json) and [Fraternité](battles/1796/fraternite.json). For events in and beyond the bay see [Bere](battles/1796/bere-island.json), [the Shannon](battles/1796/shannon.json) and [Whiddy](battles/1796/whiddy.json).
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
