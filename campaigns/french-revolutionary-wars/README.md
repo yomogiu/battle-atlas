@@ -1338,6 +1338,12 @@ Start the [Kuppenheim and Rastatt replay](battles/1796/rastatt.json) at Gernsbac
 
 For the afternoon of 5 July [Saint-Cyr names Joba’s 62nd and 103rd at Niederbühl](https://archive.org/details/memoirescampag03gouv/page/n85/mode/2up) and the three demi-brigades with Delmas towards Ottersdorf. [Charles credits Delmas at Niederbühl](https://archive.org/details/vol2principesdel00char/page/n150/mode/2up). The two assignments are recorded in the review. The 2nd Chasseurs reached the Rastatt crossing before the retreating troops could burn it.
 
+### The Alb valley, 9 July
+
+Use [Rothensol](battles/1796/rothensol.json) to follow the two paths above Herrenalb. The road from Loffenau lies west of the convent. The 106th pushes the outposts back and later sends the first two hundred skirmishers up the slope. Compare [the fourth attempt and the rest between advances](https://archive.org/details/memoirescampag03gouv/page/n96/mode/2up) with [the two columns climbing in pursuit](https://archive.org/details/memoirescampag03gouv/page/n98/mode/2up). Lecourbe’s grenadiers take the right road. Lambert’s 109th and 93rd take the left.
+
+[The end of p. 80](https://archive.org/details/memoirescampag03gouv/page/n99/mode/2up) prints the 81st under Houël. His column has the 84th on pp. 71, 76 and 77 and that demi-brigade is in the July 9 center return, 796GAJ. The 84th is used throughout the replay with the conflict recorded. Kaim’s isolated right wing leaves by Spielberg while the main withdrawal heads for the Pforzheim road.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

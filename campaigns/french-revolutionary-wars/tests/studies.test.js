@@ -4826,6 +4826,18 @@ test('the main attack follows Lecourbe and the chasseurs take the Rastatt bridge
   assert(time('re') < time('ch') && time('ch') < time('dm'));
 });
 
+test('on the Alb the 106th goes back through the grenadiers before Lambert crosses', () => {
+  const b = atlas.find((b) => b.id === 'rothensol');
+  const { scenes, places } = b.pack;
+  const reserve = unit(b, 'la').pos;
+  assert(reserve.slice(0, 8).every(([x]) => x < -24));
+  assert(unit(b, 'lc').pos[7][0] < unit(b, 'gr').pos[7][0]);
+  assert(passes(scenes[8].paths.gr, places['Right path']));
+  assert(passes(scenes[8].paths.la, places['Left path']));
+  assert(passes(scenes[9].paths.lc, [61, 7]));
+  assert(unit(b, 'fa').pos.at(-1)[0] < unit(b, 'ka').pos.at(-1)[0] - 90);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
