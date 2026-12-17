@@ -1332,6 +1332,12 @@ In [the Kork and Willstätt study](battles/1796/willstaett.json), follow the two
 
 [Saint-Cyr’s folding map](https://archive.org/details/memoirescampag03gouv/page/n63/mode/1up) shows how the roads fit together over the two days. On the [Renchen map](battles/1796/renchen.json), follow the 10th Light into the hills towards Oberkirch and the 10th Line with Sainte-Suzanne. Both appear in the left wing on 1 July in 796FAA. The 84th had by then been placed in the center. [Saint-Cyr](https://archive.org/details/memoirescampag03gouv/page/n67/mode/2up) puts the 84th in the pursuit on the 28th. Compare his two charges by Fauconnet with [Charles’s description of the flank attack](https://archive.org/details/vol2principesdel00char/page/n127/mode/2up). They disagree on the total number of captured guns.
 
+### The Murg, 5–6 July
+
+Start the [Kuppenheim and Rastatt replay](battles/1796/rastatt.json) at Gernsbach. The action there opened the upper valley while Decaen went against the bridge and Gazan took the heights near Kuppenheim. The streams and woods in the plain follow [the map between Rastatt and Neuenbürg](https://archive.org/details/memoirescampag03gouv/page/n83/mode/1up). Its troop symbols belong to 9 July.
+
+For the afternoon of 5 July [Saint-Cyr names Joba’s 62nd and 103rd at Niederbühl](https://archive.org/details/memoirescampag03gouv/page/n85/mode/2up) and the three demi-brigades with Delmas towards Ottersdorf. [Charles credits Delmas at Niederbühl](https://archive.org/details/vol2principesdel00char/page/n150/mode/2up). The two assignments are recorded in the review. The 2nd Chasseurs reached the Rastatt crossing before the retreating troops could burn it.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

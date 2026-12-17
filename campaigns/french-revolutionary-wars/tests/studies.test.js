@@ -4814,6 +4814,18 @@ test('the two 10th demi-brigades take different crossings on the Rench', () => {
   assert(unit(b, 'dn').pos.at(-2)[0] < -60);
 });
 
+test('the main attack follows Lecourbe and the chasseurs take the Rastatt bridge intact', () => {
+  const b = atlas.find((b) => b.id === 'rastatt');
+  const { scenes, terrain } = b.pack;
+  assert(passes(scenes[0].paths.le, terrain.bridges[0].slice(2, 4)));
+  assert(passes(scenes[2].paths.gr, terrain.bridges[1].slice(2, 4)));
+  assert(passes(scenes[4].paths.jo, terrain.bridges[2].slice(2, 4)));
+  const bridge = terrain.bridges[3];
+  assert.equal(bridgeType(bridge, 6), 'timber');
+  const time = id => scenes[6].paths[id].find(([, x, z]) => x === bridge[2] && z === bridge[3])[0];
+  assert(time('re') < time('ch') && time('ch') < time('dm'));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
