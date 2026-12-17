@@ -4586,6 +4586,53 @@ test('the two roads at Bova and the return from Porcile stay distinct', () => {
   for (const id of ['dr', 'at']) assert.ok(passes(scenes[11].paths[id], places.Porcile));
 });
 
+test('Guieu enters from the east after the headquarters party falls back on the western bank', () => {
+  const b = studies.get('arcole-bridge');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[6].paths.hq, places.Drain));
+  assert.ok(passes(scenes[7].paths.br, places['Timber bridge']));
+  assert.ok(!unit(b, 'hq').pos[8]);
+  for (const id of ['ri', 'le']) {
+    assert.ok(scenes[9].paths[id].every(([, x]) => x > 0));
+    assert.ok(unit(b, id).pos[10][1] > 100);
+  }
+  assert.ok(passes(scenes[9].paths.ri, places.Arcole));
+});
+
+test('the wading party returns before the lower bridge opens and Ronco is repaired separately', () => {
+  const b = studies.get('alpone');
+  const { scenes, places, terrain } = b.pack;
+  const [main, lower] = terrain.bridges;
+  assert.equal(bridgeType(lower, 3), 'absent');
+  assert.ok(passes(scenes[3].paths.wa, places['Far bank']));
+  assert.deepEqual(scenes[3].paths.wa.at(-1).slice(1), places['Near bank']);
+  assert.equal(bridgeType(lower, 4), 'pontoon');
+  assert.equal(bridgeType(main, 5), 'broken');
+  assert.equal(bridgeType(main, 6), 'pontoon');
+  assert.ok(passes(scenes[6].paths.vi, places['Adige bridge']));
+  for (const i of [7, 9, 10]) assert.ok(passes(scenes[i].paths.vi, places['Four pontoons']));
+  assert.equal(unit(b, 'gu').people, 25);
+});
+
+test('Arcole joins all four close views and preserves the order of the first and last crossings', () => {
+  const b = studies.get('arcole');
+  const { scenes, places, terrain, related } = b.pack;
+  for (const id of ['arcole-bridge', 'porcile', 'ronco', 'alpone']) {
+    assert.ok(related.includes(id));
+    assert.ok(studies.get(id).pack.related.includes('arcole'));
+  }
+  assert.ok(passes(scenes[2].paths.bg, places['Villanova bridge']));
+  assert.ok(passes(scenes[3].paths.gi, places['Albaredo ferry']));
+  assert.ok(passes(scenes[5].paths.gi, places.Arcole));
+  assert.equal(bridgeType(terrain.bridges[2], 9), 'pontoon');
+  assert.equal(bridgeType(terrain.bridges[0], 9), 'broken');
+  for (const i of [10, 11, 13]) assert.ok(passes(scenes[i].paths.au, places['Lower bridge']));
+  assert.ok(passes(scenes[12].paths.ga, places.Junction));
+  assert.ok(passes(scenes[15].paths.ga, places['Arcole bridge']));
+  assert.ok(passes(scenes[16].paths.de, places['East end']));
+  assert.equal(unit(b, 'es').people, 25);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4620,6 +4667,8 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['arcole', ['Albaredo ferry']],
+  ['alpone', ['Vial crossing']],
   ['ronco', ['Raft passage']],
   ['fontaniva', ['Old bed ford', 'Upper ford', 'Lower ford', 'Cavalry ford']],
   ['bassano-november', ['Upper ford']],

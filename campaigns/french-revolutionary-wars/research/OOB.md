@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 560 studies contain 27,579 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 563 studies contain 27,754 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 162 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 162 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 71 | 17 | 54 | 0 |
-| **Total** | 560 | 88 | 412 | 60 |
+| [1796](oob/1796.md) | 74 | 20 | 54 | 0 |
+| **Total** | 563 | 91 | 412 | 60 |
 
 ## 1792
 
@@ -588,4 +588,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 162 
 - [Combat of San Martino](oob/1796.md#san-martino) · 11 November 1796
 - [Battle of Caldiero](oob/1796.md#caldiero) · 12 November 1796
 - [The crossing at Ronco](oob/1796.md#ronco) · 14–15 November 1796
+- [Battle of Arcole](oob/1796.md#arcole) · 15–17 November 1796
+- [Arcole · the first day at the bridge](oob/1796.md#arcole-bridge) · 15 November 1796
 - [Arcole · the Porcile dike](oob/1796.md#porcile) · 15–17 November 1796
+- [Arcole · the lower Alpone](oob/1796.md#alpone) · 16–17 November 1796

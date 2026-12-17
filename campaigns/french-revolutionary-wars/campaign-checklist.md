@@ -58,7 +58,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [San Giorgio and Wurmser’s entry into Mantua](battles/1796/san-giorgio.json)
 - [x] [Second Bassano](battles/1796/bassano-november.json)
 - [x] [Caldiero](battles/1796/caldiero.json)
-- [ ] Arcole
+- [x] [Arcole](battles/1796/arcole.json)
 - [ ] Altenkirchen
 - [ ] Wetzlar
 - [ ] Kehl crossing
