@@ -1294,6 +1294,12 @@ At [Herborn](battles/1796/herborn.json), follow the squares until Ney finds them
 
 At [Neuwied](battles/1796/neuwied-rafts.json), the rafts belong to June 1796. The [burning boats](battles/1795/neuwied-bridges.json) belong to the previous October. This time [Tirlet restored the crossing](https://archive.org/details/mmoirespourserv00jourgoog/page/n55/mode/2up) and Bernadotte covered the army with cavalry and the 30th Line. [Charles](https://archive.org/details/vol2principesdel00char/page/n97/mode/2up) found only a few troops left on the right bank when the Austrian light troops came up. By the 19th the bridge had been taken up as far as the island.
 
+### Uckerath or Kircheib, 19 June
+
+Open the [return to Kircheib](battles/1796/uckerath.json) alongside [Kléber’s dispatch at eight](https://archive.org/details/mmoirespourserv00jourgoog/page/n264/mode/2up). He still needed to know if Jourdan held Neuwied. Compare the estimate of 40,000 opponents in [his later report](https://archive.org/details/mmoirespourserv00jourgoog/page/n266/mode/2up) with the editor’s correction and [the 14,000 in Charles](https://archive.org/details/vol2principesdel00char/page/n98/mode/2up). The supporting column came no farther than Weyerbusch.
+
+On the road through Kircheib, the cavalry makes its noon attack in three bodies. Once Bastoul turns the village, follow the grenadiers, 83rd and 96th up the rise. [Charles names the troops under Mylius](https://archive.org/details/vol2principesdel00char/page/n100/mode/2up). Their grouping had changed since the 15 June return that places Mylius at Giessen. [Kléber’s postscript](https://archive.org/details/mmoirespourserv00jourgoog/page/n268/mode/2up) gives three in the afternoon for the end of the fighting and distinguishes damaged guns from guns left behind.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

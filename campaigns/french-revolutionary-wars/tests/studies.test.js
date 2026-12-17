@@ -4730,6 +4730,21 @@ test('Tirlet restores the Neuwied passage before the rear guard removes its east
   }
 });
 
+test('At Uckerath the mounted attack precedes the climb and Mylius stops at Kircheib', () => {
+  const b = studies.get('uckerath');
+  const { scenes, places, orderOfBattle } = b.pack;
+  assert.equal(orderOfBattle.sides[1].people, 14000);
+  assert.equal(orderOfBattle.sides[1].estimate, true);
+  for (const id of ['cl', 'ri', 'cr']) {
+    const charge = scenes[5].paths[id];
+    assert(charge.some(([, x]) => x > charge.at(-1)[1] + 10));
+  }
+  assert(passes(scenes[6].paths.kl, places.Kircheib));
+  const summit = ['kl', 'et', 'ni'].map((id) => unit(b, id).pos[7][0]);
+  assert(summit[0] > summit[1] && summit[1] > summit[2]);
+  assert.deepEqual(unit(b, 'my').pos.at(-1).slice(0, 2), places.Kircheib.slice(0, 2));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
