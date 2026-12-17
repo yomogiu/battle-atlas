@@ -96,6 +96,7 @@ function terrainCheck(spec, presets, scenes) {
         check(total <= 120, 'Too many buildings.');
       } else {
         if (kind === 'bridges') list(v, k, 5, 6);
+        else if (kind === 'walls') list(v, k, 4, 5);
         else list(v, k, kind === 'hills' || kind === 'woods' ? 5 : 4);
         tuple(v.slice(0, 4), k, 4);
         if (kind === 'hills' || kind === 'woods') {
@@ -111,6 +112,7 @@ function terrainCheck(spec, presets, scenes) {
         } else {
           const length = Math.hypot(v[0] - v[2], v[1] - v[3]);
           check(length > 0.1, k + ' needs two distinct ends.');
+          if (kind === 'walls' && v.length === 5) count(v[4], k + ' breach scene', 2, scenes);
           if (kind === 'hedges' || kind === 'vines' || kind === 'ditches') {
             total += length;
             check(total <= 2000, 'Reduce the total length of ' + kind + '.');

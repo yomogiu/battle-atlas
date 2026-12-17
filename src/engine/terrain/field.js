@@ -1,6 +1,6 @@
 import { drawBridge } from './bridges.js';
 import { attachChanges } from './changes.js';
-import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
+import { TAU, clamp, cos, floor, max, mix, randomSource, sin, sqrt } from '../math.js';
 import { cap, grass, limestone, fieldPalette, palmArt, sand, shadeGrass, shoal, silt, water, winterBank } from '../rendering/materials.js';
 import { church, courtyardHouse, house, postMill } from './buildings.js';
 import { coastMesh, landDepth, regionCover } from './coast.js';
@@ -157,7 +157,9 @@ function makeField(spec, step = 0) {
   }
   for (const bridge of bridges)
     if (typeof bridge[5] !== 'object') drawBridge(W, bridge, bridge[5] ?? 'timber');
-  for (const [x, z, u, v] of spec.walls || []) {
+  const breaches = [];
+  for (const [x, z, u, v, first] of spec.walls || []) {
+    const start = W.faces.length;
     const n = Math.ceil(Math.hypot(x - u, z - v) / 1.8);
     for (let i = 0; i < n; i++) {
       let a = mix(x, u, i / n),
@@ -174,6 +176,22 @@ function makeField(spec, step = 0) {
         limestone,
         cap
       );
+    }
+    if (first !== undefined) {
+      // Keep both meshes. Breaking a wall must neither move nearby trees
+      // nor consume new random numbers when the player scrubs the timeline.
+      const intact = W.faces.splice(start);
+      const toss = randomSource(start + breaches.length);
+      for (let i = 0; i < n * 2; i++) {
+        const t = (i + 0.5) / (n * 2);
+        const a = mix(x, u, t) + (toss() - 0.5) * 1.6;
+        const b = mix(z, v, t) + (toss() - 0.5) * 1.6;
+        if (!dry(a, b, 0.4)) continue;
+        const h = H(a, b), w = 0.4 + toss() * 0.7;
+        const top = h + 0.22 + 0.32 * toss() + 0.35 * (2 * t - 1) ** 2;
+        W.block(a - w / 2, b - 0.35, w, 0.7, h - 0.35, top, limestone, cap);
+      }
+      breaches.push({ first, intact, rubble: W.faces.splice(start) });
     }
   }
   // Decorative trees and buildings must not occupy a channel or a ship track.
@@ -265,7 +283,7 @@ function makeField(spec, step = 0) {
   attachChanges(W, spec, step, points => {
     for (let i = 1; i < points.length; i++)
       ridge([...points[i - 1], ...points[i]], earthProfile, '#5b3827', '#b48757');
-  }, channels);
+  }, channels, breaches);
   return W;
 }
 

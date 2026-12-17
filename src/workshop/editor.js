@@ -620,7 +620,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         ice: 'River number, first scene, last scene. Count from one. Use zero for the sea and all lakes.',
         lakes: 'Trace the shore with at least three points. The last connects to the first.',
         bridges: 'Two endpoints, width and optional type. Choose "timber", "stone", "pontoon", "flooded", "ford", "swim", "beams", "covered", "covered-beams", "broken" or "absent". To change by scene use {"1":"broken","4":"timber"}.',
-        walls: 'Two endpoints',
+        walls: 'Two endpoints and an optional scene number when the wall is breached',
         hedges: 'Two endpoints, with a separate segment after each gap',
         vines: 'Two endpoints for one row of vines. Leave gaps for roads.',
         ditches: 'Two endpoints, with a separate segment after each gap',
@@ -781,6 +781,8 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             if (bridge[5] && typeof bridge[5] === 'object') delete bridge[5][working.scenes.length];
           }
           const spec = working.terrain;
+          for (const wall of spec?.walls ?? [])
+            if (wall[4] === working.scenes.length) wall.pop();
           if (spec?.earthworks)
             spec.earthworks = spec.earthworks.filter(([first]) => first !== working.scenes.length);
           if (spec?.ice) {
