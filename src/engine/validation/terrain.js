@@ -51,8 +51,10 @@ function terrainCheck(spec, presets, scenes) {
   shoreCheck(spec, 'lakes', coastPoints);
   for (const island of list(spec.islands ?? [], 'islands', 0, 24)) {
     check(spec.sea || spec.lakes?.length, 'Islands need a sea or lake.');
-    tuple(island, 'island', 4);
-    for (let r of island.slice(2)) num(r, 'island radius', 2, 150);
+    list(island, 'island', 4, 5);
+    point(island.slice(0, 2), 'island');
+    for (let r of island.slice(2, 4)) num(r, 'island radius', 2, 150);
+    if (island.length === 5) check(island[4] === 'sand', 'The optional island surface must be sand.');
   }
   if (spec.seed !== undefined) count(spec.seed, 'seed', 0, 2147483647);
   for (const row of list(spec.ice ?? [], 'ice', 0, 40)) {

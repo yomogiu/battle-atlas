@@ -25,6 +25,10 @@ function makeField(spec, step = 0) {
     return depth >= 6 ? y : mix(0.1, y, clamp(depth / 6, 0, 1));
   }
   const traced = spec.coasts?.length || spec.lakes?.length;
+  const bars = spec.islands?.filter(island => island[4] === 'sand');
+  function onSandbar(x, z) {
+    return bars?.some(([a, b, rx, rz]) => ((x - a) / rx) ** 2 + ((z - b) / rz) ** 2 <= 1);
+  }
   const H = (W.terrain = traced
     ? (x, z) => height(x, z, landDepth(spec, x, z))
     : (x, z) => height(x, z, 6));
@@ -52,7 +56,7 @@ function makeField(spec, step = 0) {
   function plot(x, z) {
     if (spec.sea) {
       const depth = landDepth(spec, x, z);
-      return depth < 0 ? water : depth < 3 ? sand : surface || grass;
+      return depth < 0 ? water : depth < 3 || onSandbar(x, z) ? sand : surface || grass;
     }
     const k = floor(x / 20) + ':' + floor(z / 16);
     if (!plots.has(k)) plots.set(k, r() < 0.31 ? grass : W.pick(fieldPalette));
@@ -62,6 +66,12 @@ function makeField(spec, step = 0) {
   for (let i = -460; i < 460; i += i < -120 || i >= 120 ? 10 : 2.5) stops.push(i);
   if (traced) {
     const draw = (polygon, material) => {
+      // Colour only the dry pieces left after clipping at the waterline.
+      if (bars?.length && material !== water) {
+        const x = polygon.reduce((s, p) => s + p[0], 0) / polygon.length;
+        const z = polygon.reduce((s, p) => s + p[1], 0) / polygon.length;
+        if (onSandbar(x, z)) material = sand;
+      }
       const corners = polygon.map(([x, z, depth]) => [x, z, height(x, z, depth)]);
       for (let i = 2; i < corners.length; i++) {
         const tri = [corners[0], corners[i - 1], corners[i]];
