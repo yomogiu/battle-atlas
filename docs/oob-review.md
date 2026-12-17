@@ -13,11 +13,11 @@ In the atlas, expand **Order of battle evidence** to see the comparison and the 
 | Corroborated | 6,124 | Multiple accounts agree. At least two supporting works remain after setting aside Wikipedia and Nafziger. Some accounts may share earlier evidence. |
 | Documented | 31,733 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
 | Limited | 1,810 | The source covers only part of the claim, a different date, a wider force or a detail still dependent on Wikipedia. |
-| Disputed | 595 | The evidence conflicts. Read the note before using the displayed name, role or number. |
+| Disputed | 596 | The evidence conflicts. Read the note before using the displayed name, role or number. |
 | Illustrative | 361 | A map grouping or representation is a reconstruction. |
 | Unverified | 0 | Reserved for a claim with no adequate citation. |
 
-Of the **40,623 assessments**, 21,818 concern identity or participation, 7,829 concern command, 1,203 concern people or vessels and 9,773 concern named subdivisions or roster entries. Wikipedia is the sole source for 907 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
+Of the **40,624 assessments**, 21,818 concern identity or participation, 7,830 concern command, 1,203 concern people or vessels and 9,773 concern named subdivisions or roster entries. Wikipedia is the sole source for 907 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
 
 ## The Nafziger comparison
 

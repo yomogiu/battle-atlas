@@ -12,7 +12,7 @@
     "The French had reinforced Guieu at Salò. While part of the force engaged Spork on the main road, another column went over the hills towards the bridge at Vobarno. The grenadiers, the Erbach battalions and the distant Devins battalion had different fates."
   ],
   "review": "Schels gives the rear guard by battalion and assigns the distant outposts to Devins. Monnier names the 32nd and two battalions of the 18th Line in the French assault. The dispatch gives a combined prisoner claim for the area around Gavardo.",
-  "accuracy": "The column over the hills is on the French right, but its commander and exact route are uncertain. The timings of the first movements are from Schels. The crossing south of Vobarno represents grenadiers who found a ford or swam. The sources give no precise site. Only the surviving party is followed across.",
+  "accuracy": "The column over the hills is on the French right, with Saint-Hilaire according to Koch. Its exact route is uncertain. The timings of the first movements are from Schels. The crossing south of Vobarno represents grenadiers who found a ford or swam. The sources give no precise site. Only the surviving party is followed across.",
   "sources": [
     [
       "Johann Baptist Schels · Die Operazionen des Feldmarschalls Grafen Wurmser, 1830, IV",
@@ -58,6 +58,11 @@
       "Johann Baptist Schels · Die Operazionen des Feldmarschalls Grafen Wurmser, 1830, IV, second copy",
       "https://archive.org/details/streffleursmili24unkngoog/page/n68/mode/2up",
       "P. 61. Herbin, Vogel, the orders to Ott, the outposts of Trach and the grenadiers and pioneers ordered to Vobarno and Sabbio."
+    ],
+    [
+      "André Masséna and Jean-Baptiste Frédéric Koch · Mémoires de Masséna, II",
+      "https://archive.org/details/mmoiresdemassen02massgoog/page/n158/mode/2up",
+      "P. 148. Saint-Hilaire above Vobarno, the ford, Knorr’s decision and march. Compare the party of 300 around headquarters with Victor on the height and the force on the Brescia road."
     ],
     [
       "Esri · World Topographic Map, Italy",
@@ -1400,9 +1405,12 @@
           {
             "id": "ri",
             "name": "Column over the heights",
-            "short": "Right column",
+            "short": "Saint-Hilaire",
             "kind": "Light troops",
-            "note": "A column moved across the hills to Vobarno while skirmishers occupied the heights. Schels does not give its commander. This is part of the force from Salò.",
+            "commanders": [
+              "Louis Saint-Hilaire"
+            ],
+            "note": "A column moved across the hills to Vobarno while skirmishers occupied the heights. Koch names Saint-Hilaire. Schels describes the column without naming the commander.",
             "at": [
               75,
               -20
@@ -1568,7 +1576,7 @@
       "nafziger": {
         "coverage": "context",
         "sources": [
-          14
+          15
         ]
       },
       "summary": "The Austrian rear guard list gives two Erbach battalions, one of Devins, two grenadier battalions and four additional grenadier companies. The two companies already at the bridge are shown separately. Monnier identifies the 32nd and the 18th Line. The July list establishes both formations under Masséna before Rampon’s march.",
@@ -1582,7 +1590,8 @@
         7,
         8,
         9,
-        14
+        10,
+        15
       ],
       "sides": [
         {
@@ -1686,7 +1695,8 @@
             "sources": [
               3,
               5,
-              8
+              8,
+              10
             ]
           },
           "participation": {
@@ -1694,7 +1704,8 @@
             "sources": [
               3,
               5,
-              8
+              8,
+              10
             ]
           },
           "commanders": [
@@ -1704,7 +1715,8 @@
               "sources": [
                 3,
                 5,
-                8
+                8,
+                10
               ]
             }
           ]
@@ -1717,7 +1729,7 @@
               3,
               6,
               7,
-              14
+              15
             ]
           },
           "participation": {
@@ -1736,7 +1748,7 @@
                 3,
                 6,
                 7,
-                14
+                15
               ]
             }
           ],
@@ -1748,7 +1760,7 @@
               "sources": [
                 6,
                 7,
-                14
+                15
               ]
             },
             {
@@ -1757,7 +1769,7 @@
               "rating": "documented",
               "sources": [
                 7,
-                14
+                15
               ]
             }
           ]
@@ -1767,15 +1779,26 @@
           "identity": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              10
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
-              3
+              3,
+              10
             ]
-          }
+          },
+          "commanders": [
+            {
+              "name": "Louis Saint-Hilaire",
+              "rating": "documented",
+              "sources": [
+                10
+              ]
+            }
+          ]
         },
         "va": {
           "name": "Two battalions sent ahead",
@@ -1895,14 +1918,16 @@
             "rating": "documented",
             "sources": [
               3,
-              7
+              7,
+              10
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               3,
-              7
+              7,
+              10
             ]
           }
         },
@@ -1912,14 +1937,16 @@
             "rating": "documented",
             "sources": [
               2,
-              4
+              4,
+              10
             ]
           },
           "participation": {
             "rating": "documented",
             "sources": [
               2,
-              4
+              4,
+              10
             ]
           },
           "commanders": [
@@ -1928,7 +1955,8 @@
               "rating": "documented",
               "sources": [
                 2,
-                4
+                4,
+                10
               ]
             }
           ]
@@ -2054,7 +2082,7 @@
     {
       "time": "After 05.00",
       "title": "The attack divides",
-      "why": "Guieu’s reinforced division attacked on the road. A column on the French right took to the hills above the east bank. Its objective was the crossing at Vobarno, ahead of Spork’s retreat.",
+      "why": "Guieu’s reinforced division attacked on the road. Saint-Hilaire’s column on the French right took to the hills above the east bank. Its objective was the crossing at Vobarno, ahead of Spork’s retreat.",
       "cues": [
         [
           0.0,
