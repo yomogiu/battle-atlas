@@ -3922,6 +3922,30 @@ test('Cosseria holds through the assault and the 8th Light arrives after the tru
   assert.ok(unit(b, 'pr').pos[7][0] < 10 && unit(b, 'pr').pos[8][0] > 120);
 });
 
+test('Dego uses the bridge upstream before the columns return by Pra Marenco', () => {
+  const b = studies.get('dego');
+  const probe = studies.get('dego-reconnaissance');
+  assert.equal(probe.pack.terrain.bridges.length, 1);
+  assert.ok(unit(probe, 'ce').pos[3][0] > 0 && unit(probe, 'ce').pos[5][0] < -85);
+  for (const id of ['cs', 'ce', 'bo', 're']) {
+    assert.ok(b.pack.scenes[1].paths[id].some(([, x, z]) => distance([x, z], b.pack.places['Rocchetta bridge']) < 7));
+    assert.ok(b.pack.scenes[6].paths[id].some(([, x, z]) => distance([x, z], b.pack.places['Pra Marenco ford']) < 1));
+  }
+  assert.ok(distance(unit(b, 'ba').pos[6], b.pack.places['River battery']) < 3);
+  assert.ok(distance(unit(b, 'ro').pos[3], b.pack.places['Bric del Caret']) < 3);
+});
+test('Dego on the 15th separates the loss of the redoubt, Causse and the final assault', () => {
+  const b = studies.get('dego-second');
+  assert.equal(unit(b, 'du').pos[2], null);
+  assert.deepEqual(unit(b, 'cs').pos[6], b.pack.scenes[7].paths.nn[0].slice(1, 3));
+  assert.equal(unit(b, 'cs').pos[7], null);
+  assert.equal(b.pack.scenes[9].paths.ma.filter(([, x]) => x > 48).length, 3);
+  assert.equal(unit(b, 'do').pos[11], null);
+  assert.ok(distance(unit(b, 'do').pos[12], b.pack.places.Majani) < 3);
+  assert.ok(distance(unit(b, 'le').pos[13], b.pack.places['Casan redoubt']) < 2);
+  assert.ok(distance(unit(b, 'le').pos[14], b.pack.places['Bric del Caret']) < 6);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3956,6 +3980,8 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['dego', ['Pra Marenco ford']],
+  ['dego-second', ['Pra Marenco ford']],
   ['boissano', ['Rusca’s crossing', 'Reserve crossing', 'Coast passage']],
   ['mannheim-crossing', ['Ilvesheim ford']],
   ['carcare', ['Convent ford']],

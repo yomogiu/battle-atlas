@@ -44,7 +44,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Voltri and the Monte Negino post](battles/1796/voltri.json)
 - [x] [Montenotte](battles/1796/montenotte.json)
 - [x] [Millesimo and Cosseria](battles/1796/millesimo.json)
-- [ ] Dego
+- [x] [Dego](battles/1796/dego.json)
 - [ ] Ceva
 - [ ] Mondovì
 - [ ] Po crossing and Fombio

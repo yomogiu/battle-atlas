@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 495 studies contain 24,411 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 498 studies contain 24,570 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 148 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 149 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 148 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 6 | 5 | 1 | 0 |
-| **Total** | 495 | 76 | 359 | 60 |
+| [1796](oob/1796.md) | 9 | 5 | 4 | 0 |
+| **Total** | 498 | 76 | 362 | 60 |
 
 ## 1792
 
@@ -524,3 +524,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 148 
 - [Battle of Millesimo](oob/1796.md#millesimo) · 12–14 April 1796
 - [Battle of Montenotte](oob/1796.md#montenotte) · 12 April 1796
 - [The ruins of Cosseria](oob/1796.md#cosseria) · 13–14 April 1796
+- [Reconnaissance of Dego](oob/1796.md#dego-reconnaissance) · 13 April 1796
+- [Battle of Dego](oob/1796.md#dego) · 14 April 1796
+- [Dego changes hands again](oob/1796.md#dego-second) · 15 April 1796
