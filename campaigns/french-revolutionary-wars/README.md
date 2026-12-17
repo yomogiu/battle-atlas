@@ -1312,6 +1312,20 @@ In the [redoubts replay](battles/1796/kehl-redoubts.json), the river battery and
 
 [The Swabian critique](https://archive.org/details/10404833bsb/page/n51/mode/2up) names the first battalion of Wolfegg and the Baden infantry. Its battalions are shown in succession, with their tracks through the plain approximate. The cavalry requested by Sandberg never made its advance. The separate charge by Condé’s squadrons met [a company of the 31st](https://archive.org/details/memoirescampag03gouv/page/n53/mode/2up). Look upstream from the new crossing for the piles of the old bridge. [The officer’s note on the two spans](https://archive.org/details/case_frc_11334/page/n38/mode/2up) counts 37 boats on the main arm and ten on the Kehl arm, plus a separate crossing to replace the planks at Erlenkopf.
 
+### Moreau’s two divisions at the Rhine, 23–25 June
+
+The [crossing overview](battles/1796/kehl.json) links the two detailed views and extends the front to Meißenheim and Gambsheim. The parties commanded by Pellegard, Viellard and Mangin are identified in [the 1797 account](https://archive.org/details/case_frc_11334/page/n23/mode/2up). Beaupuy intended a substantial passage downstream. When high water stopped his men in the islands, the division returned to Strasbourg.
+
+Compare the mounted arm in [Charles’s table](https://archive.org/details/vol2principesdel00char/page/n113/mode/2up) and 796FAE. Both give 25,906 infantry and 108 artillerymen in total.
+
+| Division | Infantry | Mounted in Charles | Mounted in 796FAE | Artillerymen | Total in Charles | Sum of entries in 796FAE |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Ferino | 15,095 | 619 | 630 | 49 | 15,763 | 15,774 |
+| Beaupuy | 10,811 | 859 | 830 | 59 | 11,729 | 11,700 |
+| Both divisions | 25,906 | 1,478 | 1,460 | 108 | 27,492 | 27,474 |
+
+The main count uses Charles for the intended force. Neither total describes who fought on the east bank on the morning of the 24th. [Saint-Cyr, p. 39](https://archive.org/details/memoirescampag03gouv/page/n54/mode/2up), names the 4th Dragoons in print. The two squadrons crossed before most of the cavalry. His sequence puts Beaupuy’s infantry after the horse and light guns, later than the arrival described by Charles. The [Swabian author](https://archive.org/details/10404833bsb/page/n54/mode/2up) puts 3,600 in the camp, well below the 6,000 estimated by the French officer. The 7,600 given by Charles covered the entire Swabian front.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

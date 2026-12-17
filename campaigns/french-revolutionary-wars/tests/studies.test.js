@@ -4777,6 +4777,24 @@ test('Raglowich returns to the disputed work before Condé charges and the bridg
   }
 });
 
+test('Beaupuy returns from Gambsheim before crossing after the mounted column at Kehl', () => {
+  const b = atlas.find((b) => b.id === 'kehl');
+  const { orderOfBattle, places, scenes, terrain } = b.pack;
+  const [ferino, beaupuy] = orderOfBattle.sides[0].units;
+  assert.deepEqual([ferino.people, beaupuy.people], [15763, 11729]);
+  assert.equal(ferino.people + beaupuy.people, orderOfBattle.sides[0].people);
+  assert.deepEqual([ferino.roster.length, beaupuy.roster.length], [11, 8]);
+  assert.deepEqual(unit(b, 'be').pos[0].slice(0, 2), places.Gambsheim.slice(0, 2));
+  assert(ferino.roster.some((u) => u.name === '4th Dragoons'));
+  assert(unit(b, 'dr').pos[6][0] > -20);
+  assert(unit(b, 'be').pos[7][0] < -45);
+  assert.equal(bridgeType(terrain.bridges[0], 7), 'absent');
+  assert.equal(bridgeType(terrain.bridges[0], 8), 'pontoon');
+  const crossed = (id) => scenes[8].paths[id].find(([, x]) => x === -23)[0];
+  assert(crossed('mo') < crossed('be'));
+  assert.deepEqual(unit(b, 'la').pos[9].slice(0, 2), places.Neumühl.slice(0, 2));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
