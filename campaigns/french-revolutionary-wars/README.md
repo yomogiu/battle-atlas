@@ -1360,6 +1360,14 @@ Start with the [whole battle](battles/1796/ettlingen.json). The two names appear
 
 The [French distribution](https://archive.org/details/memoirescampag03gouv/page/n88/mode/2up) also needs a date. Saint-Cyr left six battalions near Freudenstadt. Twelve others joined six from the reserve at Gernsbach. Six went with Taponier towards Wildbad. The six under Lambert are already included in the force that remained with Saint-Cyr. On the morning of the 10th the Austrian columns retired [by Ettlingen and Mühlburg](https://archive.org/details/vol2principesdel00char/page/n165/mode/2up).
 
+### Neresheim, 10–14 August
+
+The [army map](battles/1796/neresheim.json) opens before the storm. Compare [Charles’s assignments](https://archive.org/details/vol2principesdel00char/page/n290/mode/1up) with the total on the following page. The center had 13,500 infantry, the demonstration from Nördlingen 4,000 and Riese 6,900. These add up to 24,400 against 24,000 in the text. The corresponding cavalry figures do sum to 10,600. Möttingen near the Wörnitz supplied reinforcements for the center. The similarly named monastery of Mödingen lay on Mercantin’s approach in the south.
+
+At [Dunstelkingen](battles/1796/dunstelkingen.json), follow the carabiniers, then Lambert. Of the twenty-four battalions of Saint-Cyr’s center, six were with Duhesme, six had scattered with Lambert and three held Dischingen. [Saint-Cyr counts nine in line](https://archive.org/details/memoirescampag03gouv/page/n177/mode/2up), as does the note to [Charles, p. 277](https://archive.org/details/vol2principesdel00char/page/n296/mode/1up). The 7 August return still groups the 84th with the 106th and Laroche with Duhesme. Four days later the 84th held Dischingen, the 106th the left of the village and Laroche the right. The winter stream left a hollow shallow enough to cross in line. The burning houses blocked the direct road from Eglingen.
+
+The [Brenz valley](battles/1796/giengen.json) shows how the loss of Heidenheim outlasted the occupation. The ammunition park had already left for Aalen by the time Houël took the town back. [Saint-Cyr recalls](https://archive.org/details/memoirescampag03gouv/page/n191/mode/2up) that concern about ammunition helped persuade Moreau to call off the attack the next morning. The two Austrian marches across the Danube on the 13th left Liechtenstein to cover the crossing until the 14th.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

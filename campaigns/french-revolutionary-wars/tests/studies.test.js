@@ -4860,6 +4860,29 @@ test('the Murg assignments and the two retirement roads remain distinct at Ettli
   assert(passes(scenes[8].paths.sc, terrain.bridges[6].slice(2, 4)));
 });
 
+test('the cavalry at Dunstelkingen only emerges for the second assault on Laroche', () => {
+  const b = atlas.find(b => b.id === 'dunstelkingen');
+  const { scenes, orderOfBattle } = b.pack;
+  const french = id => orderOfBattle.sides[0].units.find(u => u.id === id);
+  assert.equal(french('ca').people, 150);
+  assert.deepEqual(french('lr').roster.map(row => row.name), ['21st Light', '31st Line']);
+  assert(unit(b, 'sq').pos.slice(0, 6).every(p => !p));
+  assert(passes(scenes[6].paths.sq, [-16, 30]));
+  assert(unit(b, 'la').pos.slice(4).every(p => !p));
+});
+test('the train leaves before Houël returns and the rear guard follows Charles a day later', () => {
+  const g = atlas.find(b => b.id === 'giengen');
+  const b = atlas.find(b => b.id === 'neresheim');
+  assert(passes(g.pack.scenes[3].paths.pk, g.pack.places['Aalen road']));
+  assert(passes(g.pack.scenes[5].paths.ho, [-60, -51]));
+  assert.equal(unit(g, 'pk').pos[5], null);
+  const { scenes, terrain } = b.pack;
+  assert(passes(scenes[8].paths.ri, terrain.bridges[3].slice(2, 4)));
+  for (const [id, scene] of [['ch', 8], ['ht', 8], ['li', 9]]) {
+    assert(passes(scenes[scene].paths[id], terrain.bridges[4].slice(2, 4)));
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
