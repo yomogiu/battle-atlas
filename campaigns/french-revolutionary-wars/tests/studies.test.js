@@ -5633,6 +5633,22 @@ test('The two passages of the Tagliamento lead towards different villages', () =
   assert.deepEqual(unit(b, 'gb').pos[6], places.Gradisca);
 });
 
+test('Gradisca falls after the ford and the eastern heights are secured', () => {
+  const b = studies.get('gradisca');
+  const { scenes, places } = b.pack;
+  for (const [scene, id] of [[2, 'an'], [3, 'se']]) {
+    assert(passes(scenes[scene].paths[id], places['San Pietro ford']));
+    assert(!passes(scenes[scene].paths[id], places['Lower bridge']));
+  }
+  assert.deepEqual(unit(b, 'ja').pos[4], places.Battery);
+  assert.deepEqual(unit(b, 'se').pos[4], places['High ground']);
+  assert(unit(b, 'au').pos[4]);
+  assert.equal(unit(b, 'au').pos[5], null);
+  assert.deepEqual(unit(b, 'gu').pos[6], places.Cormons);
+  assert.deepEqual(unit(b, 'be').pos[6], places.Lucinico);
+  assert.deepEqual(unit(b, 'se').pos[6], places['Sant’Andrea']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

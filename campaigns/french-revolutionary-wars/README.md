@@ -1687,6 +1687,22 @@ In the [passage opposite Valvasone](battles/1797/tagliamento.json), watch the 27
 
 The [account of the countercharges](https://archive.org/details/mmoiresdemassen02massgoog/page/n350/mode/2up) identifies the 24th Chasseurs by what they did on the field. The divisional lists of 10 and 11 March put them under different commands. Their pursuit carried them past the French line and left them exposed to Seckendorf. The village taken that night was Gradisca near Sedegliano, still west of Udine.
 
+### Gradisca on the Isonzo, 18–20 March 1797
+
+A second [Gradisca](battles/1797/gradisca.json) guarded the route to Gorizia. Read the [two orders for Sérurier](https://archive.org/details/correspondancede02napouoft/page/n407/mode/2up) in turn. On the evening of the 18th he was to find local guides and have the Villesse road examined at first light. On the 19th he was sent that way with his whole division. Andréossy waded across the Isonzo and back above the bridge of Cassegliano. The division then passed in close columns.
+
+An angled outwork protected the Palmanova gate from Bernadotte’s guns. [Bonaparte](https://archive.org/details/correspondancede02napouoft/page/n409/mode/2up) describes a diversion carried too far by the skirmishers. [Marmont](https://archive.org/details/mmoiresdumarchal01marm/page/n281/mode/2up) blamed Bernadotte for trying to take the place himself. The garrison held the gate until Sérurier reached the heights behind it.
+
+| Account | Men | Guns |
+| --- | ---: | ---: |
+| [Clausewitz’s estimate of the garrison before the assault](https://archive.org/details/lacampagnedeeni00claugoog/page/n328/mode/2up) | 2,000 | 10 |
+| [Koch on Augustinetz’s surrender](https://archive.org/details/mmoiresdemassen02massgoog/page/n354/mode/2up) | 2,500 | 10 |
+| [Report to the Directory](https://archive.org/details/correspondancede02napouoft/page/n409/mode/2up) | 3,000 | 10 |
+| [General order of 20 March](https://archive.org/details/correspondancede02napouoft/page/n413/mode/2up) | 3,700 | 7 |
+| [Orders to Guieu and Masséna](https://archive.org/details/correspondancede02napouoft/page/n411/mode/2up) | 4,000 | 7 |
+
+The last scene follows [the orders for the two banks](https://archive.org/details/correspondancede02napouoft/page/n410/mode/2up). Two battalions of the 88th stayed in the town. The third had taken prisoners back to Palmanova and was ordered on to Mantua. Guieu’s move to Cormons is dated by the order to him, although some narratives put him there on the day of the surrender.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
