@@ -1524,6 +1524,24 @@ At [Nimburg](battles/1796/nimburg.json), [Decaen’s temporary brigade](https://
 
 At [Riegel](battles/1796/riegel.json), the cannonade on the 19th kept Sainte-Suzanne occupied. On the 20th [Fürstenberg attacked the flank from the lower Elz](https://archive.org/details/11751330bsb/page/n283/mode/2up), winning both the bridge and the village. [Decaen](https://archive.org/details/mmoiresetjournau01deca/page/n226/mode/2up) connects the retreat of Sainte-Suzanne’s advance guard to the withdrawal of the whole wing that night. Both banks are shown without the later flood canal.
 
+### Emmendingen, 19–20 October
+
+Start with [the full field](battles/1796/emmendingen.json). Two French divisions had the swollen Elz behind them, one in front of Emmendingen and one towards Malterdingen. Detachments sent to help Ferino left Ambert short of troops in the upper valley. On the second day Charles took over Wartensleben’s column and joined Nauendorf at the exit. Latour had a foothold beyond the small stream before Nimburg but the French still held the village. The loss of Riegel exposed their left.
+
+The following comparison keeps all parties within their parent columns. The two German printings are editions of the same book. Saint-Cyr explicitly quotes Charles when describing the Austrian plan.
+
+| Column and objective | Battalions | Squadrons, German text | Squadrons, French edition |
+| --- | ---: | ---: | ---: |
+| Nauendorf towards Waldkirch | 8 | 12 | 14 |
+| Wartensleben towards Emmendingen | 12½ | 23 | 23 |
+| Latour towards Köndringen | 8½ | 15 | 15 |
+| Fürstenberg towards Riegel | 5 | 32 | 3 |
+| Total | 34 | 82 | 55 |
+
+The [1814](https://archive.org/details/11751330bsb/page/n277/mode/2up) and [1819](https://archive.org/details/10946842bsb/page/n277/mode/2up) German editions agree. The [French text for Nauendorf](https://archive.org/details/vol3principesdel00char/page/n266/mode/2up) and [the other three columns](https://archive.org/details/vol3principesdel00char/page/n267/mode/2up) matches [Saint-Cyr’s quotation](https://archive.org/details/memoirescampag04gouv/page/n24/mode/2up). The roster follows the German figures. In [Charles’s later discussion of the first three columns](https://archive.org/details/11751330bsb/page/n289/mode/2up), his fifty squadrons match 12 + 23 + 15. That passage also says that the Austrians should have left the Köndringen bridge broken, which supports Decaen’s account of the interruption at Teningen.
+
+Charles gives ten for the general attack and [Saint-Cyr gives nine](https://archive.org/details/memoirescampag04gouv/page/n27/mode/2up). Local action had begun earlier. On the 20th [Saint-Cyr’s estimate](https://archive.org/details/memoirescampag04gouv/page/n39/mode/2up) of approximately 38,000 French troops covers the center, left and reserve, excluding Ferino. The French return on 21 October and the Austrian one on 24 October provide useful checks on names. The Austrian column numbers changed by Schliengen.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

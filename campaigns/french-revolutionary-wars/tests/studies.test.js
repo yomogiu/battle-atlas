@@ -5328,6 +5328,21 @@ test('Riegel distinguishes the first demonstration from the later turning moveme
   assert(passes(scenes[3].paths.fu, [4, 5]));
 });
 
+test('Emmendingen keeps the two bridge states, relief and change of command in order', () => {
+  const b = studies.get('emmendingen');
+  const { places, terrain, scenes } = b.pack;
+  const [teningen, town] = terrain.bridges;
+  assert.deepEqual(unit(b, 'tu').pos[3], places.Tennenbach);
+  assert.deepEqual([4, 5, 6].map(i => bridgeType(teningen, i)), ['timber', 'broken', 'timber']);
+  assert.deepEqual([5, 6, 7, 8].map(i => bridgeType(town, i)), ['timber', 'broken', 'broken', 'timber']);
+  assert.deepEqual(unit(b, 'du').pos[7], places.Suggental);
+  assert.deepEqual(unit(b, 'am').pos[7], places.Denzlingen);
+  assert.equal(unit(b, 'wa').pos[8], null);
+  assert(passes(scenes[8].paths.ch, [-27, 17]));
+  assert.deepEqual(unit(b, 'dc').pos[11], places['Breisach road']);
+  assert.deepEqual(unit(b, 'du').pos[11], places.Freiburg);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

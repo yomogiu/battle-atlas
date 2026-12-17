@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 635 studies contain 30,590 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 636 studies contain 30,658 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 146 | 34 | 112 | 0 |
-| **Total** | 635 | 105 | 470 | 60 |
+| [1796](oob/1796.md) | 147 | 34 | 113 | 0 |
+| **Total** | 636 | 105 | 471 | 60 |
 
 ## 1792
 
@@ -646,6 +646,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 - [The turn at Kollnau](oob/1796.md#kollnau) · 17–19 October 1796
 - [The posts at Landeck](oob/1796.md#landeck) · 17–18 October 1796
 - [The heights of Sankt Peter](oob/1796.md#sankt-peter) · 18–19 October 1796
+- [Battle of Emmendingen](oob/1796.md#emmendingen) · 19–20 October 1796
 - [The death of Beaupuy](oob/1796.md#koendringen) · 19 October 1796
 - [Mundingen and the road through Tennenbach](oob/1796.md#mundingen) · 19 October 1796
 - [The French left at Riegel](oob/1796.md#riegel) · 19–20 October 1796

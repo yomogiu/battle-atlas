@@ -68,7 +68,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Würzburg](battles/1796/wurzburg.json)
 - [x] [Limburg and the retreat to the Rhine](battles/1796/limburg.json)
 - [x] [Biberach](battles/1796/biberach.json)
-- [ ] Emmendingen
+- [x] [Emmendingen](battles/1796/emmendingen.json)
 - [ ] Schliengen
 - [ ] Bantry Bay
 
