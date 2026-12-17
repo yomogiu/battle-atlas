@@ -1288,6 +1288,12 @@ There are two useful checks on 796FDA in the [foldout for 15 June](https://archi
 * The return covers the Lower Rhine army. It includes units as far away as the lower Lahn. The 45,243 infantry and 18,493 cavalry give the printed total of 63,736. The transcription prints 63,493 on its last page. Neither total is a strength for Wetzlar.
 * Read Anhalt-Zerbst across to the squadron column. Compare Zeschwitz’s Kurland dragoons and carabiniers with the light horse and hussars named in [the pursuit at Berghausen](https://archive.org/details/vol2principesdel00char/page/n93/mode/2up). The map follows the commander without identifying the squadrons. The transcription cites Charles and cannot count as independent corroboration.
 
+### Two routes out of the Lahn position, 16–19 June
+
+At [Herborn](battles/1796/herborn.json), follow the squares until Ney finds them with his small escort. [Soult](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n323/mode/2up) reports seven charges over almost six hours and says that he lost nobody. [Charles](https://archive.org/details/vol2principesdel00char/page/n94/mode/2up) describes a close column and the loss of a gun. He also gives the strength of Bastoul’s relief force at Hachenburg. The two accounts identify the endpoints more precisely than the ground between them.
+
+At [Neuwied](battles/1796/neuwied-rafts.json), the rafts belong to June 1796. The [burning boats](battles/1795/neuwied-bridges.json) belong to the previous October. This time [Tirlet restored the crossing](https://archive.org/details/mmoirespourserv00jourgoog/page/n55/mode/2up) and Bernadotte covered the army with cavalry and the 30th Line. [Charles](https://archive.org/details/vol2principesdel00char/page/n97/mode/2up) found only a few troops left on the right bank when the Austrian light troops came up. By the 19th the bridge had been taken up as far as the island.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

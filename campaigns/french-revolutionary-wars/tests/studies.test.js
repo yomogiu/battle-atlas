@@ -4705,6 +4705,31 @@ test('Wetzlar keeps the abbey assaults apart from the attack along the Dill', ()
   assert(passes(scenes[4].paths.in, places['Passage through the wood']));
 });
 
+test('Soult keeps both squares together until Ney reaches him, apart from Bastoul', () => {
+  const b = studies.get('herborn');
+  const { scenes } = b.pack;
+  for (const scene of scenes.slice(1, 6)) assert.deepEqual(scene.squares, ['a', 'b']);
+  assert.equal(scenes[6].squares, undefined);
+  assert(unit(b, 'ny').pos[5][0] > 0);
+  assert(unit(b, 'bt').pos[5][0] < -100);
+  for (const id of ['ca', 'a', 'b'])
+    assert(passes(scenes[7].paths[id], [-93, 8]));
+});
+
+test('Tirlet restores the Neuwied passage before the rear guard removes its eastern span', () => {
+  const b = studies.get('neuwied-rafts');
+  const { scenes, terrain, places } = b.pack;
+  const [, east, west] = terrain.bridges;
+  assert.deepEqual(scenes.map((_, i) => bridgeType(east, i)), [
+    'pontoon', 'pontoon', 'broken', 'broken', 'pontoon', 'pontoon', 'pontoon', 'absent'
+  ]);
+  assert(scenes.every((_, i) => bridgeType(west, i) === 'pontoon'));
+  for (const [i, id] of [[4, 'gr'], [4, 'ch'], [5, 'be'], [6, 'ln'], [6, 'ca']]) {
+    assert(passes(scenes[i].paths[id], places['Island landing']));
+    assert(passes(scenes[i].paths[id], places['West bank']));
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
