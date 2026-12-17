@@ -5343,6 +5343,30 @@ test('Emmendingen keeps the two bridge states, relief and change of command in o
   assert.deepEqual(unit(b, 'du').pos[11], places.Freiburg);
 });
 
+test('Decaen crosses at Breisach before the pursuit and Vandamme closes the passage', () => {
+  const b = studies.get('breisach');
+  const { places, terrain, scenes } = b.pack;
+  assert(passes(scenes[2].paths.dc, places['Old Breisach']));
+  assert.deepEqual(unit(b, 'dc').pos[2], places['Neuf-Brisach']);
+  assert.equal(unit(b, 'lt').pos[2], null);
+  assert(passes(scenes[5].paths.va, places['Old Breisach']));
+  assert.deepEqual(unit(b, 'va').pos[5], places.Volgelsheim);
+  assert.deepEqual([5, 6].map(i => bridgeType(terrain.bridges[0], i)), ['pontoon', 'absent']);
+});
+
+test('Both Freiburg rear guards use the southern gate after the trains and the main bodies', () => {
+  const b = studies.get('freiburg-1796');
+  const { places, scenes } = b.pack;
+  for (const [i, id] of [[0, 'tr'], [1, 'ce'], [1, 'fe'], [4, 'la'], [4, 'ab']]) {
+    assert(passes(scenes[i].paths[id], places['Southern gate']));
+    assert(passes(scenes[i].paths[id], [-39, 36]));
+    assert(passes(scenes[i].paths[id], [-46, 50]));
+  }
+  assert.equal(unit(b, 'tr').pos[2], null);
+  assert.deepEqual(unit(b, 'no').pos[5], places.Martinstor);
+  assert.deepEqual(scenes[5].flashes.map(f => f[0]), [0, 1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

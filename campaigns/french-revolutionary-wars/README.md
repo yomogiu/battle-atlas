@@ -1542,6 +1542,14 @@ The [1814](https://archive.org/details/11751330bsb/page/n277/mode/2up) and [1819
 
 Charles gives ten for the general attack and [Saint-Cyr gives nine](https://archive.org/details/memoirescampag04gouv/page/n27/mode/2up). Local action had begun earlier. On the 20th [Saint-Cyr’s estimate](https://archive.org/details/memoirescampag04gouv/page/n39/mode/2up) of approximately 38,000 French troops covers the center, left and reserve, excluding Ferino. The French return on 21 October and the Austrian one on 24 October provide useful checks on names. The Austrian column numbers changed by Schliengen.
 
+### Two routes out of the Breisgau, 20–21 October
+
+At [Breisach](battles/1796/breisach.json), [Decaen](https://archive.org/details/mmoiresetjournau01deca/page/n227/mode/2up) crossed as soon as he arrived, between four and five in the morning. His unopposed passage fits the [report by Moreau](https://archive.org/details/memoirescampag04gouv/page/n247/mode/2up) of a later charge by Vandamme against the pursuit. The loss of part of the bridge of boats and the loss of a reserve of about twelve ammunition wagons were separate incidents. Old Breisach stands on the right bank. The walled town across the plain in Alsace is Neuf-Brisach.
+
+[The passage of Freiburg](battles/1796/freiburg-1796.json) brings the two remaining bodies of the army together. Compare [the orders issued on the 20th](https://archive.org/details/memoirescampag04gouv/page/n244/mode/2up), which allowed troops to skirt the town if possible, with [Saint-Cyr’s account of the bottleneck](https://archive.org/details/memoirescampag04gouv/page/n44/mode/2up). The wagons went first. Both rear guards fought in town after the army had formed behind the Dreisam. [Charles](https://archive.org/details/vol3principesdel00char/page/n282/mode/2up) records the junction with Fröhlich coming out of the Höllental.
+
+Moreau identifies Abbatucci and Laboissière. Their respective approaches follow the right and center in the army list for 21 October. The street corners and gun sites are illustrative. The [southern exit](https://de.wikipedia.org/wiki/Breisacher_Tor) and the [old wooden crossing](https://de.wikipedia.org/wiki/Kronenbr%C3%BCcke) follow the Basel trade route by Gartenstraße. Saint-Cyr identifies the gate by the road to Huningue. After [an hour’s halt](https://archive.org/details/memoirescampag04gouv/page/n45/mode/2up) the center moved first, its left having farthest to go.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

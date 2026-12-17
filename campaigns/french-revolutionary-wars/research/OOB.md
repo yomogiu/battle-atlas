@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 636 studies contain 30,658 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 638 studies contain 30,717 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 147 | 34 | 113 | 0 |
-| **Total** | 636 | 105 | 471 | 60 |
+| [1796](oob/1796.md) | 149 | 34 | 115 | 0 |
+| **Total** | 638 | 105 | 473 | 60 |
 
 ## 1792
 
@@ -652,7 +652,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 - [The French left at Riegel](oob/1796.md#riegel) · 19–20 October 1796
 - [The bridge at Teningen](oob/1796.md#teningen) · 19 October 1796
 - [The narrows behind Waldkirch](oob/1796.md#waldkirch) · 19 October 1796
+- [The night march to Breisach](oob/1796.md#breisach) · 20–21 October 1796
 - [The defense of Nimburg](oob/1796.md#nimburg) · 20 October 1796
+- [The passage of Freiburg](oob/1796.md#freiburg-1796) · 21 October 1796
 - [San Michele and the Cembra valley](oob/1796.md#cembra) · 2–5 November 1796
 - [Second Battle of Bassano](oob/1796.md#bassano-november) · 4–8 November 1796
 - [Battle of Calliano](oob/1796.md#calliano-november) · 6–8 November 1796
