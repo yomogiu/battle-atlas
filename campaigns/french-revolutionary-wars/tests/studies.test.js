@@ -5284,6 +5284,30 @@ test('the Landeck relief hands the same four positions to the Köndringen study'
   assert.deepEqual(unit(next, 'li').pos[5], next.pack.places.Emmendingen);
 });
 
+test('Teningen lets the last battalion over before demolition and holds Latour until repair', () => {
+  const b = studies.get('teningen');
+  const { scenes, terrain, places } = b.pack;
+  const bridge = terrain.bridges[0];
+  for (const id of ['fi', 'lg', 'de']) {
+    assert(passes(scenes[3].paths[id], [-30, 13]));
+    assert(passes(scenes[3].paths[id], [-38, 31]));
+  }
+  assert.deepEqual([3, 4, 5, 6].map(i => bridgeType(bridge, i)), ['timber', 'broken', 'broken', 'timber']);
+  assert(passes(scenes[6].paths.ma, [-38, 31]));
+  assert.deepEqual(unit(b, 'ma').pos[6], places.Teningen);
+});
+test('Mundingen keeps the Tennenbach route and the two crossings distinct', () => {
+  const b = studies.get('mundingen');
+  const { places, terrain, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'tu').pos[2], places.Tennenbach);
+  assert.deepEqual(unit(b, 'wa').pos[2], places.Mundingen);
+  assert(passes(scenes[3].paths.du, [-28, 74]));
+  assert.equal(bridgeType(terrain.bridges[0], 4), 'broken');
+  assert.equal(bridgeType(terrain.bridges[1], 4), 'timber');
+  assert.deepEqual(unit(b, 'du').pos[5], places['Buchholz road']);
+  assert.equal(bridgeType(terrain.bridges[0], 6), 'timber');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
