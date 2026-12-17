@@ -5214,6 +5214,26 @@ test('Biberach keeps Ferino detached and distinguishes two retreats through town
   for (const key of ['de', 'dc']) assert(passes(scenes[12].paths[key], places['Riedlingen crossing']));
 });
 
+test('Villingen separates Taponier on the Breg from the move towards the Brigach', () => {
+  const b = studies.get('villingen');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[2].paths.ta, places.Pfohren));
+  assert(passes(scenes[3].paths.ta, places['Brigach bridge']));
+  assert(passes(scenes[4].paths.de, places['Villingen bridge']));
+  assert(passes(scenes[4].paths.ro, places['Neckar crossing']));
+  assert.deepEqual(unit(b, 'ad').pos[5], places.Eisenbach);
+});
+test('the Höllental separates the three approaches and holds Girard short of Freiburg overnight', () => {
+  const b = studies.get('hollental');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[2].paths.so, places.Alpersbach));
+  assert.deepEqual(unit(b, 'le').pos[4], places['Sankt Märgen']);
+  assert(passes(scenes[4].paths.gi, places.Himmelreich));
+  assert(passes(scenes[5].paths.gi, [-53, -28]));
+  assert(passes(scenes[6].paths.gi, places.Freiburg));
+  assert.deepEqual(unit(b, 'gi').pos[6], places['Waldkirch road']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
