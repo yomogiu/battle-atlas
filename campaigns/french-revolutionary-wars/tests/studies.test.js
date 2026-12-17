@@ -3304,6 +3304,17 @@ test('Grande-Terre distinguishes the 43rd company, three columns and the race to
   assert.deepEqual(unit(b, 'ce').pos[6], b.pack.places.Carénage);
 });
 
+test('Basse-Terre keeps the two Houël posts separate until the garrison marches out', () => {
+  const first = studies.get('petit-bourg');
+  assert.equal(unit(first, 'du').icon, 'ship');
+  const b = studies.get('palmiste');
+  assert.deepEqual(unit(b, 'ho').pos[0], b.pack.places['Morne Houël']);
+  assert.deepEqual(unit(b, 'hm').pos[8], b.pack.places['Houëlmont']);
+  assert.deepEqual(unit(b, 'ga').pos[9], b.pack.places['Fort Saint-Charles']);
+  assert.deepEqual(unit(b, 'ed').pos[10], b.pack.places['Fort Saint-Charles']);
+  assert.match(unit(b, 'ga').roster[1].role, /818/);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

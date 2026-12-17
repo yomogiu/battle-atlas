@@ -832,6 +832,12 @@ Compare the [dispatches of Grey and Jervis](https://www.thegazette.co.uk/London/
 
 [Bellin’s island chart and inset](https://archive.org/details/dr_carte-reduite-des-isles-de-guadeloupe-marie-galante-et-les-saintes-inset-12059108) show the entrance by Fort Louis and Îlet à Cochons. The [French heritage inventory](https://pop.culture.gouv.fr/notice/merimee/IA97100809) dates the conversion of the battery on Fleur d’Épée to Collot’s command and the completion of the permanent work to the Empire. Compare [Plan IGN](https://www.geoportail.gouv.fr/carte) for the modern district of Mascotte and the shape of Grande Baie.
 
+### Guadeloupe, the roads to Fort Saint-Charles, 10–22 April 1794
+
+[Petit-Bourg and Bananier](battles/1794/petit-bourg.json) follows the French withdrawals before Prince Edward came ashore. [Collot, pp. 25–30](https://archive.org/details/bim_eighteenth-century_precis-des-evenemens-qui_collot-georges-henri-vi_1795/page/n26/mode/2up) describes companies leaving without orders, Lieutenant François staying with fifteen men and the difficult transmission of orders to the coastal posts. The 43rd stayed on Grande-Terre. Dundas took the sea route to the western shore of Basse-Terre.
+
+[Palmiste and Fort Saint-Charles](battles/1794/palmiste.json) uses [Grey’s landing at Vieux-Habitants on the night of the 17th](https://www.thegazette.co.uk/London/issue/13659/data.pdf). [Lacour, II, p. 253](https://archive.org/details/histoiredelaguad02laco/page/n268/mode/2up) places the landing at Val-de-l’Orge on the 16th. The two names for high ground matter here. Dundas reached Morne Houël north of town. Collot ordered the men on Houëlmont south of the Galion back to the fort on the 21st, after agreeing terms the previous evening. Grey counted 55 regulars and 818 National Guards and others marching out at eight on the 22nd. The island returns cover a much larger population. Fort Saint-Charles became Fort Matilda under British occupation.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

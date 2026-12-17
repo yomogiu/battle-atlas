@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 418 studies contain 19,880 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 420 studies contain 19,988 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 253 | 26 | 210 | 17 |
+| [1794](oob/1794.md) | 255 | 28 | 210 | 17 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 418 | 56 | 317 | 45 |
+| **Total** | 420 | 58 | 317 | 45 |
 
 ## 1792
 
@@ -193,6 +193,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [The post on the Tenarda ridge](oob/1794.md#tenarda) · 9–10 April 1794
 - [The Colombier above La Giandola](oob/1794.md#giandola) · 10–15 April 1794
 - [The landing at Le Gosier](oob/1794.md#gosier) · 10–11 April 1794
+- [From Petit-Bourg to Bananier](oob/1794.md#petit-bourg) · 10–16 April 1794
 - [The storming of Fleur d’Épée](oob/1794.md#fleur-epee) · 12 April 1794
 - [The outpost above Triora](oob/1794.md#pellegrino) · 14–27 April 1794
 - [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
@@ -201,6 +202,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [Hatry takes Arlon](oob/1794.md#arlon-1794) · 17–18 April 1794
 - [The heights of Vaux and Prémont](oob/1794.md#bohain) · 17–18 April 1794
 - [The retreat to Grand-Fayt](oob/1794.md#catillon-april) · 17–18 April 1794
+- [Palmiste and Fort Saint-Charles](oob/1794.md#palmiste) · 17–22 April 1794
 - [Abscon and the diversion at Denain](oob/1794.md#denain-1794) · 19–27 April 1794
 - [The entrenched camp at Landrecies](oob/1794.md#landrecies-camp) · 19–20 April 1794
 - [The siege of Landrecies](oob/1794.md#landrecies) · 20–30 April 1794
