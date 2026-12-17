@@ -3272,6 +3272,22 @@ test('Fort Bourbon keeps the covering battalions, guard at the gates and evacuat
   assert.deepEqual(unit(b, 'ga').pos[12], b.pack.places.Parade);
 });
 
+test('Saint Lucia keeps Pigeon Island separate and stops the light companies short of the fort', () => {
+  const s = studies.get('saint-lucia-1794');
+  for (const p of unit(s, 'pi').pos) assert.deepEqual(p, s.pack.places['Pigeon Island']);
+  assert.deepEqual(['du', 'ch', 'ma', 'by'].map(id => unit(s, id).roster.length), [3, 3, 3, 2]);
+  assert.ok(unit(s, 'cl').pos[1] && !unit(s, 'bl').pos[1]);
+  assert.ok(unit(s, 'bl').pos[2] && !unit(s, 'ed').pos[2]);
+  assert.ok(unit(s, 'ed').pos[3] && !unit(s, 'co').pos[3]);
+  const b = studies.get('morne-fortune');
+  assert.equal(unit(b, 'ri').people, 300);
+  assert.ok(unit(b, 'ri').estimate);
+  assert.deepEqual(unit(b, 'li').pos[6], b.pack.places['Morne Ferré']);
+  assert.deepEqual(unit(b, 'ri').pos[8], b.pack.places['Morne Fortuné']);
+  assert.deepEqual(unit(b, 'ri').pos[9], b.pack.places.Glacis);
+  assert.deepEqual(unit(b, 'ed').pos[9], b.pack.places['Morne Fortuné']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

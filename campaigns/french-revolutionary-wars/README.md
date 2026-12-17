@@ -814,6 +814,14 @@ Follow the strip between **Haarlemmermeer and the IJ** on [Kraijenhoff’s map](
 
 The island view uses a simplified outline from [Wessel and Smith, GSHHG 2.3.7](https://www.soest.hawaii.edu/pwessel/gshhg/). [Plan IGN](https://www.geoportail.gouv.fr/carte) and [Mapzen terrain tiles](https://registry.opendata.aws/terrain-tiles/) locate the ridges, passes and modern bays. The shore at Fort Royal predates the present quays. The positions of plantations, the old canal, outworks and paths between named posts are approximate.
 
+### Saint Lucia, 1–4 April 1794
+
+[The landings on Saint Lucia](battles/1794/saint-lucia-1794.json) follow [Jervis’s dispatch from Barrington Bay, pp. 437–438](https://www.thegazette.co.uk/London/issue/13656/data.pdf). Compare [Willyams, pp. 77–81](https://www.gutenberg.org/cache/epub/38178/pg38178-images.html#Page_77) on the battalions. The northern landing appears as Bécune in Jervis and Anse du Cap in Willyams. They disagree on the hour and Kelly’s part in it. Jervis assigns the boats to Garlies and says Kelly was ill. His eleven named vessels fall into four groups. The West Indies list, 794NXAH, includes the ten naval vessels. The eleventh was the transport *London*.
+
+[The march around the Grand Cul de Sac](battles/1794/morne-fortune.json) brings the grenadiers to the foot of Morne Fortuné. Coote’s four companies came back from the outworks on the 3rd. The agreement precluded the proposed assault next day. The gates passed into British hands at nine in the evening and the garrison marched out at nine the next morning. [Willyams, note 33](https://www.gutenberg.org/cache/epub/38178/pg38178-images.html#Footnote_33_33) puts 125 men of “d’Aunai” among about 300 prisoners. [Louis Susane, IV, p. 326](https://archive.org/details/histoiredelanci01susagoog/page/n344/mode/2up) connects the 2nd Battalion of Aunis with the island in his account of 1793. The identification remains tentative.
+
+[Thomas Jefferys’s 1775 chart](https://archive.org/details/dr_st-lucia-done-from-surveys-and-observations-made-by-the-english-whilst-in-00314065) shows Pigeon Island offshore and gives a separate plan of the Carénage. The chart predates the later defences. Compare the modern names at [GeoNames](https://www.geonames.org/) and the relief in [Mapzen’s terrain tiles](https://registry.opendata.aws/terrain-tiles/). Anse Feré suggests the general position of Morne Ferré. The fort, lower posts, ravine passage and the approach to the redoubt are schematic.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

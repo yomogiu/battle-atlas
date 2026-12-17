@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 413 studies contain 19,648 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 415 studies contain 19,752 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 118 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 118 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 248 | 23 | 208 | 17 |
+| [1794](oob/1794.md) | 250 | 23 | 210 | 17 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 413 | 53 | 315 | 45 |
+| **Total** | 415 | 53 | 317 | 45 |
 
 ## 1792
 
@@ -181,6 +181,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 118 
 - [Catillon and the crossings at Ors](oob/1794.md#catillon) · 29 March 1794
 - [Le Cateau and the redoubts at Pommereuil](oob/1794.md#le-cateau) · 29 March 1794
 - [The pastures between Catillon and Ors](oob/1794.md#catillon-outposts) · 30 March 1794
+- [Morne Fortuné](oob/1794.md#morne-fortune) · 1–4 April 1794
+- [The landings on Saint Lucia](oob/1794.md#saint-lucia-1794) · 1–4 April 1794
 - [Masséna crosses into the Nervia valley](oob/1794.md#nervia) · 5–9 April 1794
 - [From the Ligurian coast to the Col de Tende](oob/1794.md#saorge-campaign) · 5 April – mid-May 1794
 - [Bizanet returns to Authion](oob/1794.md#authion-1794) · 6–27 April 1794
