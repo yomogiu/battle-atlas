@@ -4414,6 +4414,27 @@ test('At Bassano the Austrian sortie returns before the 4th Line crosses', () =>
   assert.ok(unit(b, 'ta').pos[6][0] > unit(b, 'tr').pos[6][0]);
 });
 
+test('Pijon reaches the Menago before Victor and Ott reopens the Cerea road', () => {
+  const b = studies.get('cerea');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[0].paths.pi, places['Ronco ferry']));
+  assert.ok(passes(scenes[1].paths.pi, places.Roverchiara));
+  assert.ok(distance(unit(b, 'pi').pos[3], places['Menago bridge']) < 4);
+  assert.ok(distance(unit(b, 'vi').pos[3], places['Menago bridge']) > 35);
+  assert.ok(passes(scenes[6].paths.wu, places['Menago bridge']));
+  assert.ok(passes(scenes[7].paths.wu, places.Sanguinetto));
+});
+
+test('Juch releases the Cerea prisoners separately before the garrison leaves Legnago', () => {
+  const b = studies.get('legnago');
+  const { scenes, places } = b.pack;
+  assert.equal(unit(b, 'of').people + unit(b, 'pr').people, 736);
+  assert.ok(passes(scenes[2].paths.of, places['Mantua gate']));
+  assert.ok(passes(scenes[5].paths.pr, places['Mantua gate']));
+  assert.ok(passes(scenes[6].paths.ga, places.Bridge));
+  assert.ok(passes(scenes[6].paths.ga, places['Porto exit']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4449,6 +4470,7 @@ const crossings = new Map([
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
   ['lavis', ['Cavalry ford']],
+  ['cerea', ['Ronco ferry']],
   ['primolano', ['Ford of the 4th']],
   ['vobarno', ['Chiese ford']],
   ['valeggio', ['Adige ferry']],
