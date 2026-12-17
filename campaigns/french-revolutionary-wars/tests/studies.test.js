@@ -5393,6 +5393,21 @@ test('At Steinenstadt the twenty-five riders reach an intact bridge behind the r
   assert.deepEqual(unit(b, 'ca').pos[7], places.Plain);
 });
 
+test('The cavalry stays in the plain and Latour cannot bring his guns to Liel', () => {
+  const b = studies.get('liel');
+  const { places, terrain, scenes } = b.pack;
+  assert(terrain.vines.length > 0);
+  assert.deepEqual(unit(b, 'la').pos[2], [17, -1]);
+  assert.deepEqual(unit(b, 'ad').pos[2], [58, -9]);
+  assert(passes(scenes[3].paths.ad, [22, 11]));
+  assert.deepEqual(unit(b, 'du').pos[4], places.Liel);
+  assert.deepEqual(unit(b, 'su2').pos[6], places.Sitzenkirch);
+  for (const id of ['lg', 'ho']) {
+    const p = unit(b, id).pos;
+    assert(p.slice(2).every(([x, z]) => x === p[1][0] && z === p[1][1]));
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

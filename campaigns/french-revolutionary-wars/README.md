@@ -1564,6 +1564,12 @@ Moreau identifies Abbatucci and Laboissière. Their respective approaches follow
 
 [Rickard](https://www.historyofwar.org/articles/battles_schliengen.html) associates Nansouty with this sector. The [entry for Nansouty in Six](https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images) confirms service under Saint-Cyr at Schliengen and dates his promotion to general to 1799. The 9th Cavalry appears under Ambert in the French return for 21 October. Its precise station on the 24th is uncertain.
 
+### The highway and the Eggenen valley, 24 October
+
+[Mauchen and Liel](battles/1796/liel.json) follow the second and third columns. In [Charles’s account](https://archive.org/details/vol3principesdel00char/page/n289/mode/2up) Fürstenberg leaves his cavalry in the plain, takes Mauchen and faces Schliengen. The [Austrian table](https://archive.org/details/11751330bsb/page/n298/mode/2up) assigns him 30 squadrons. [D’Ecquevilly’s account of the orders](https://archive.org/details/campagnesducorp00unkngoog/page/n168/mode/2up) gives 26. The unit lists follow the table, including the squadrons attached to Bolza and Kempf.
+
+Latour occupied Niedereggenen and Obereggenen, the Unter- and Ober-Eckenen of the narrative. He could get infantry down the tracks after the rain. He could not get the guns down. The French batteries covered the exit around Liel. The rows of vines stand for the cultivated slopes described by Charles. [His criticism of Latour](https://archive.org/details/11751330bsb/page/n301/mode/2up) distinguishes the small detachment that went east from the much larger movement he would have preferred. On the other side [Moreau](https://archive.org/details/memoirescampag04gouv/page/n249/mode/2up) reports support for Ferino, which [Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n52/mode/2up) describes as a limited shift of Duhesme’s right.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
