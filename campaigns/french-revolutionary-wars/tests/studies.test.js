@@ -5156,6 +5156,29 @@ test('Appendorf shows only a small party across the river before the bridge is l
   assert.equal(bridgeType(terrain.bridges[0], 6), 'broken');
 });
 
+test('Desaix approaches by two roads and borrows horse before his own arrive', () => {
+  const b = studies.get('gutershofen');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'av').pos[1], places.Ahlen);
+  assert.deepEqual(unit(b, 'rt').pos[1], places.Seekirch);
+  assert(passes(scenes[2].paths.av, places.Gutershofen));
+  assert(passes(scenes[2].paths.bo, places.Tiefenbach));
+  assert.deepEqual(unit(b, 'ho').pos[0], unit(b, 'ho').pos[2]);
+  assert(passes(scenes[3].paths.ko, places.Mittelbiberach));
+});
+test('the party on the Warthausen road reaches Biberach before its parent column', () => {
+  const b = studies.get('galgenberg');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[1].paths.ri, places.Oberdorf));
+  assert(passes(scenes[1].paths.le, places.Birkenhard));
+  assert(passes(scenes[2].paths.de, places['Warthausen road']));
+  assert(passes(scenes[4].paths.de, places['North gate']));
+  for (const key of ['he', 'cv']) assert(passes(scenes[4].paths[key], places['Riß bridge']));
+  assert.deepEqual(unit(b, 'le').pos[4], places.Lindenberg);
+  assert(passes(scenes[5].paths.le, places['West gate']));
+  assert.deepEqual(unit(b, 're').pos[5], places['Town approach']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

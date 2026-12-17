@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 618 studies contain 30,019 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 620 studies contain 30,076 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 185 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 185 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 129 | 34 | 95 | 0 |
-| **Total** | 618 | 105 | 453 | 60 |
+| [1796](oob/1796.md) | 131 | 34 | 97 | 0 |
+| **Total** | 620 | 105 | 455 | 60 |
 
 ## 1792
 
@@ -633,6 +633,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 185 
 - [Marceau at Höchstenbach](oob/1796.md#hoechstenbach) · 19 September 1796
 - [The crossings of the Sieg and the Rhine](oob/1796.md#sieg-retreat) · 20–22 September 1796
 - [The pursuit to Appendorf](oob/1796.md#appendorf) · 2 October 1796
+- [The two flanks of the Galgenberg](oob/1796.md#galgenberg) · 2 October 1796
+- [Desaix east of the Federsee](oob/1796.md#gutershofen) · 2 October 1796
 - [The turn through Olzreute](oob/1796.md#olzreute) · 2 October 1796
 - [The charge at Steinhausen](oob/1796.md#steinhausen) · 2 October 1796
 - [San Michele and the Cembra valley](oob/1796.md#cembra) · 2–5 November 1796
