@@ -1474,6 +1474,20 @@ For the attack on the [Galgenberg](battles/1796/galgenberg.json), compare the [G
 
 The [action at Schussenried](battles/1796/schussenried.json) shows the same ground as Steinhausen with the armies moving the other way on 30 September. [Latour’s letter of 1 October](https://archive.org/details/memoirescampag03gouv/page/n473/mode/2up) distinguishes the previous day’s action from the quiet of the day on which he wrote. He describes a French attack at about ten and says he arrived with his troops at three. [Saint-Cyr](https://archive.org/details/memoirescampag03gouv/page/n303/mode/2up) recalls an Austrian attack in the evening. Both name Latour’s brother Baillet and the duke of Enghien. Saint-Cyr adds Lecourbe’s move against Baillet’s right and the conversations between the outposts on 1 October.
 
+On the [Grodt heights](battles/1796/grodt.json), three French brigades form two attack columns with supporting battalions and horse. The columns climb under fire. [Charles](https://archive.org/details/11751330bsb/page/n250/mode/2up) puts the warning from the patrols about five and the next attempt to cover the retreat after six. [Saint-Cyr](https://archive.org/details/memoirescampag03gouv/page/n328/mode/2up) describes an uphill charge and the effect of hearing gunfire in the rear. In the woods, two officers of the Kaiser Dragoons asked for terms for their squadrons. When they returned the men had gone. The map deliberately ends those paths in the woods. [Saint-Cyr](https://archive.org/details/memoirescampag03gouv/page/n331/mode/2up) could give only one hussar’s account of the way out.
+
+Use the [Battle of Biberach](battles/1796/biberach.json) to follow both approaches together, from the first contact to Desaix’s passage of the Danube. [Phipps, pp. 371–73](https://archive.org/details/armiesoffirstfre0000phip/page/n390/mode/2up), estimates about 39,000 against 26,000 on the field. He calls the commander of the detachment of the 44th Mainoni and gives him one battalion. Saint-Cyr writes Meinoni. The French and German editions of Charles are two versions of one work. For the dispositions, read [pp. 233](https://archive.org/details/11751330bsb/page/n240/mode/2up) and [234](https://archive.org/details/11751330bsb/page/n241/mode/2up) of the German edition together.
+
+| Austrian command | Battalions | Squadrons | Infantry | Horses |
+| --- | ---: | ---: | ---: | ---: |
+| Baillet in front of Steinhausen | 6½ | 12 | 3,768 | 1,436 |
+| Mercandin including Condé | 7½ | 19 | 6,574 | 3,327 |
+| Latour at Grodt | 3 | 2 | 1,954 | 266 |
+| Kospoth at Stafflangen | 6 | 10 | 4,664 | 1,452 |
+| Total in these commands | 23 | 43 | 16,960 | 6,481 |
+
+The two strength columns count different things. They cannot establish the total number of people on the field. Saint-Cyr gives Kospoth seven battalions. Accounts of the losses also vary. Charles records five battalions and sixteen guns taken across the battle, Saint-Cyr five thousand prisoners and twenty guns, and Phipps four or five thousand prisoners and eighteen guns. The [orders of 4 October](https://archive.org/details/memoirescampag03gouv/page/n476/mode/2up) put the left wing towards Scheer and the center behind the marshes. Ferino was still on the Schussen. His intended turn through the Essendorfs appears only in the explanation of the plan.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

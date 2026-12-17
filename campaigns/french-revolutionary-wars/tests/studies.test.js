@@ -5190,6 +5190,30 @@ test('the Schussenried contact precedes the return along the Steinhausen road', 
   assert.deepEqual(unit(b, 'ba').pos[3], unit(b, 'ba').pos[4]);
 });
 
+test('Grodt keeps both columns on the crossing and ends uncertain tracks in the woods', () => {
+  const b = studies.get('grodt');
+  const { scenes, places, terrain } = b.pack;
+  for (const key of ['lt', 'ba']) assert(passes(scenes[5].paths[key], places['Riß bridge']));
+  assert.deepEqual(unit(b, 'wd').pos[6], places['West wood']);
+  assert.deepEqual(unit(b, 'dh').pos[6], places['East wood']);
+  assert.deepEqual(unit(b, 'ff').pos[6], places.Grodt);
+  assert.equal(bridgeType(terrain.bridges[3], 6), 'broken');
+  assert(scenes[7].exit.includes('wd') && scenes[7].exit.includes('dh'));
+});
+test('Biberach keeps Ferino detached and distinguishes two retreats through town', () => {
+  const b = studies.get('biberach');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(b.sides.map(headcount), ['≈39,000', '≈26,000']);
+  assert(unit(b, 'fe').pos.every((p) => p[1] > places.Aulendorf[1]));
+  assert(passes(scenes[5].paths.de, places.Burren));
+  assert(passes(scenes[5].paths.ko, places.Mittelbiberach));
+  assert(passes(scenes[7].paths.me, places.Oberessendorf));
+  assert(passes(scenes[7].paths.co, places.Hochdorf));
+  assert(passes(scenes[9].paths.ko, places['Riß crossing']));
+  for (const key of ['lt', 'ba']) assert(passes(scenes[10].paths[key], places['Riß crossing']));
+  for (const key of ['de', 'dc']) assert(passes(scenes[12].paths[key], places['Riedlingen crossing']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
