@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 615 studies contain 29,915 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 618 studies contain 30,019 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 184 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 185 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 184 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 126 | 34 | 92 | 0 |
-| **Total** | 615 | 105 | 450 | 60 |
+| [1796](oob/1796.md) | 129 | 34 | 95 | 0 |
+| **Total** | 618 | 105 | 453 | 60 |
 
 ## 1792
 
@@ -632,6 +632,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 184 
 - [The retreat through Altenkirchen](oob/1796.md#altenkirchen-september) · 19 September 1796
 - [Marceau at Höchstenbach](oob/1796.md#hoechstenbach) · 19 September 1796
 - [The crossings of the Sieg and the Rhine](oob/1796.md#sieg-retreat) · 20–22 September 1796
+- [The pursuit to Appendorf](oob/1796.md#appendorf) · 2 October 1796
+- [The turn through Olzreute](oob/1796.md#olzreute) · 2 October 1796
+- [The charge at Steinhausen](oob/1796.md#steinhausen) · 2 October 1796
 - [San Michele and the Cembra valley](oob/1796.md#cembra) · 2–5 November 1796
 - [Second Battle of Bassano](oob/1796.md#bassano-november) · 4–8 November 1796
 - [Battle of Calliano](oob/1796.md#calliano-november) · 6–8 November 1796

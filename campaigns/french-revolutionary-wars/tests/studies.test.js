@@ -5126,6 +5126,36 @@ test('Kehl relief crosses both working spans upstream of the old abutment', () =
   assert.deepEqual(unit(b, 'li').pos[6], places.Fort);
 });
 
+test('Steinhausen keeps the 44th in the wood and the 106th ahead of the 84th', () => {
+  const b = studies.get('steinhausen');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[0].paths.mn, places.Sattenbeuren));
+  assert.deepEqual(unit(b, 'mn').pos[2], places['Track in the wood']);
+  assert(passes(scenes[3].paths.le, places['Forward guns']));
+  for (const i of [2, 3, 4, 5]) assert(unit(b, 'le').pos[i][0] > unit(b, 'ee').pos[i][0]);
+  assert(passes(scenes[6].paths.rv, places.Muttensweiler));
+});
+test('Duhesme turns through the woods and the two parts of the Austrian left diverge', () => {
+  const b = studies.get('olzreute');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[2].paths.du, places['Chapel path']));
+  assert(passes(scenes[4].paths.sq, places.Ingoldingen));
+  assert(passes(scenes[5].paths.me, places.Oberessendorf));
+  assert(passes(scenes[5].paths.co, places.Hochdorf));
+  assert.deepEqual(unit(b, 'le').pos[5], unit(b, 'le').pos[1]);
+});
+test('Appendorf shows only a small party across the river before the bridge is lost', () => {
+  const b = studies.get('appendorf');
+  const { scenes, places, terrain } = b.pack;
+  const bridge = places['Appendorf bridge'];
+  assert(passes(scenes[3].paths.fe, bridge));
+  for (const u of ['fe', 'wa']) assert(passes(scenes[4].paths[u], bridge));
+  assert(unit(b, 'ch').pos[3][0] < bridge[0]);
+  assert(unit(b, 'ni').pos[3][0] < unit(b, 'ch').pos[3][0]);
+  assert.equal(bridgeType(terrain.bridges[0], 4), 'timber');
+  assert.equal(bridgeType(terrain.bridges[0], 6), 'broken');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
