@@ -4140,6 +4140,40 @@ test('Liptay leaves Peschiera by four roads while Colli separates his horse from
   assert.ok(passes(b.pack.scenes[9].paths.sb, p['Adige ferry']));
 });
 
+test('the Mantua sector return balances without counting the San Giorgio guard a second time', () => {
+  const b = studies.get('mantua-posts');
+  const side = b.pack.orderOfBattle.sides[1];
+  const strength = (id) => side.units.find(u => u.id === id).people;
+  assert.equal(side.people, 13753);
+  assert.equal(['ro', 'vu', 'sa', 'ru', 'st'].reduce((sum, id) => sum + strength(id), 0), 12345);
+  assert.equal(side.units.reduce((sum, u) => sum + (u.people || 0), 0), side.people);
+  assert.equal(strength('po'), undefined);
+  assert.equal(strength('fl'), 66);
+  assert.equal(strength('hq'), 111);
+  const { places, terrain, scenes } = b.pack;
+  assert.ok(passes(scenes[5].paths.po, places.Drawbridge));
+  for (const bridge of terrain.bridges.slice(1, 3)) {
+    assert.equal(bridgeType(bridge, 5), 'timber');
+    assert.equal(bridgeType(bridge, 6), 'broken');
+  }
+  assert.ok(unit(b, 'da').pos[6][0] > places.Drawbridge[0]);
+  assert.ok(unit(b, 'da').pos[7][0] > places['Village gate'][0]);
+});
+test('the mill bridges are restored while Pietole remains broken and San Giorgio is closed', () => {
+  const b = studies.get('cerese');
+  const { places, terrain, scenes } = b.pack;
+  const bridges = terrain.bridges;
+  for (const bridge of bridges.slice(5, 7)) {
+    assert.equal(bridgeType(bridge, 3), 'timber');
+    assert.equal(bridgeType(bridge, 4), 'broken');
+    assert.equal(bridgeType(bridge, 5), 'timber');
+  }
+  for (const p of ['Mill bridge', 'Inner mill bridge']) assert.ok(passes(scenes[5].paths.sc, places[p]));
+  assert.equal(bridgeType(bridges[2], 2), 'timber');
+  assert.equal(bridgeType(bridges[2], 7), 'absent');
+  assert.ok(scenes.every((s, i) => bridgeType(bridges[7], i) === 'broken'));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

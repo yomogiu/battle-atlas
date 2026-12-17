@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 519 studies contain 25,568 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 521 studies contain 25,711 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 156 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 156 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 30 | 12 | 18 | 0 |
-| **Total** | 519 | 83 | 376 | 60 |
+| [1796](oob/1796.md) | 32 | 12 | 20 | 0 |
+| **Total** | 521 | 83 | 378 | 60 |
 
 ## 1792
 
@@ -548,3 +548,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 156 
 - [The approach to the Mincio](oob/1796.md#mincio) · 28–30 May 1796
 - [Battle of Borghetto](oob/1796.md#borghetto) · 30 May 1796
 - [The retreat from Valeggio](oob/1796.md#valeggio) · 30–31 May 1796
+- [The investment of Mantua](oob/1796.md#mantua-posts) · 3–4 June 1796
+- [The mills of Cerese](oob/1796.md#cerese) · 4–8 June 1796
