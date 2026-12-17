@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 510 studies contain 25,154 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 512 studies contain 25,223 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 154 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 154 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 21 | 8 | 13 | 0 |
-| **Total** | 510 | 79 | 371 | 60 |
+| [1796](oob/1796.md) | 23 | 8 | 15 | 0 |
+| **Total** | 512 | 79 | 373 | 60 |
 
 ## 1792
 
@@ -539,3 +539,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 154 
 - [The crossing at Piacenza](oob/1796.md#piacenza) · 6–7 May 1796
 - [Battle of Fombio](oob/1796.md#fombio) · 7–8 May 1796
 - [The night action at Codogno](oob/1796.md#codogno) · 8–9 May 1796
+- [The square at Codogno](oob/1796.md#codogno-square) · Night of 8–9 May 1796
+- [The causeways of Fombio](oob/1796.md#fombio-causeways) · 8 May 1796

@@ -4052,6 +4052,23 @@ test('the loss of the Codogno post precedes the fatal volley and the recovery of
   assert.ok(distance(unit(b, 'rd').pos.at(-1), b.pack.places['Road to Maleo']) < 3);
 });
 
+test('the Fombio village attacks repeat before Lanusse reaches San Fiorano', () => {
+  const b = studies.get('fombio-causeways');
+  const path = b.pack.scenes[3].paths.le;
+  assert.ok(path[0][1] > path[1][1] && path[1][1] < path[2][1] && path[2][1] > path[3][1]);
+  assert.ok(distance(unit(b, 'le').pos[4], b.pack.places.Fombio) < 4);
+  assert.ok(distance(unit(b, 'ce').pos[5], b.pack.places['San Fiorano']) < 3);
+  assert.ok(unit(b, 'hr').pos[6][0] < unit(b, 'ne').pos[6][0]);
+});
+test('seven riders enter Codogno and only the escort stays in the search', () => {
+  const b = studies.get('codogno-square');
+  const fr = b.pack.orderOfBattle.sides[0].units;
+  assert.equal(fr.find(u => u.id === 'es').people, 6);
+  assert.ok(unit(b, 'lh').pos[3] && !unit(b, 'lh').pos[4] && unit(b, 'es').pos[5]);
+  assert.ok(unit(b, 'cb').pos[4][0] < 0 && unit(b, 'pt').pos[4][0] > 0);
+  assert.ok(!unit(b, 'pt').pos[6] && unit(b, 'me').pos[6] && unit(b, 'lt').pos[6]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
