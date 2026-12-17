@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 645 studies contain 31,008 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 646 studies contain 31,067 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 156 | 38 | 118 | 0 |
-| **Total** | 645 | 109 | 476 | 60 |
+| [1796](oob/1796.md) | 157 | 39 | 118 | 0 |
+| **Total** | 646 | 110 | 476 | 60 |
 
 ## 1792
 
@@ -674,3 +674,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 - [Arcole · the first day at the bridge](oob/1796.md#arcole-bridge) · 15 November 1796
 - [Arcole · the Porcile dike](oob/1796.md#porcile) · 15–17 November 1796
 - [Arcole · the lower Alpone](oob/1796.md#alpone) · 16–17 November 1796
+- [The Brest fleet sails for Ireland](oob/1796.md#brest-1796) · 15–17 December 1796

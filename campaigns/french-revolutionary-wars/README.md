@@ -1604,6 +1604,12 @@ The original table for [the first two columns](https://archive.org/details/11751
 
 [Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n45/mode/2up) gives Moreau 39 battalions and 64 weak squadrons, excluding Dufour. The French return 796JAT is dated 21 October. Desaix’s troops had gone over the river at [Breisach](battles/1796/breisach.json), and Tharreau fought separately at [Rheinfelden](battles/1796/rheinfelden.json). The [fighting in Freiburg](battles/1796/freiburg-1796.json), [approach from Krozingen](battles/1796/krozingen.json) and [withdrawal at Huningue](battles/1796/huningue.json) complete the sequence.
 
+### The expedition to Ireland, December 1796
+
+[The departure from Brest](battles/1796/brest-1796.json) takes two days. On 15 December the fleet anchored outside the Goulet. The next afternoon Nestor led towards the Raz de Sein. Fraternité turned out into the Iroise, leaving Bouvet and Grouchy to make the passage in the dark. The ship cards distinguish the flag officers’ actual berths from the ships listed under them on paper.
+
+The [printed list in Schomberg](https://archive.org/details/10281677bsb/page/n571/mode/2up), appendix 324, pp. 526–528, says **16 December**. Its later extract, 796NLAB, gives February and leaves off some smaller vessels. [Wolfe Tone](https://archive.org/details/lifeoftheobaldwo02toneuoft/page/n262/mode/2up) agrees on all seventeen ships of the line. His total of 43 includes the transports. [James](https://archive.org/details/navalhistoryofgr02jameuoft/page/n18/mode/2up) has 44 and differs over several names. The replay uses Tone’s total.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

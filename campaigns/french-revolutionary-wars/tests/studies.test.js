@@ -5457,6 +5457,19 @@ test('Schliengen links the two screens on the plain to the late struggle for Kan
   assert.equal(unit(b, 'st').pos[8], null);
 });
 
+test('The Brest signal separates the commanders from their deputies before the wreck', () => {
+  const b = studies.get('brest-1796');
+  const { scenes, terrain, places } = b.pack;
+  assert.deepEqual(terrain.islands[0].slice(0, 2), places['Grand-Stévenec']);
+  assert(unit(b, 'fr').pos[3][0] < 0);
+  assert(unit(b, 'bo').pos[3][0] > 0);
+  assert(passes(scenes[4].paths.in, [28, 75]));
+  assert.deepEqual(unit(b, 'se').pos[4], [23, 54]);
+  assert.equal(unit(b, 'se').pos[6], null);
+  assert.equal(unit(b, 'dy').pos[5], null);
+  assert.deepEqual(unit(b, 'dy').pos[6], [-54, -89]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
