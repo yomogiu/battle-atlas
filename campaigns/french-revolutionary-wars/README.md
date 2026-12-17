@@ -1326,6 +1326,12 @@ Compare the mounted arm in [Charles’s table](https://archive.org/details/vol2p
 
 The main count uses Charles for the intended force. Neither total describes who fought on the east bank on the morning of the 24th. [Saint-Cyr, p. 39](https://archive.org/details/memoirescampag03gouv/page/n54/mode/2up), names the 4th Dragoons in print. The two squadrons crossed before most of the cavalry. His sequence puts Beaupuy’s infantry after the horse and light guns, later than the arrival described by Charles. The [Swabian author](https://archive.org/details/10404833bsb/page/n54/mode/2up) puts 3,600 in the camp, well below the 6,000 estimated by the French officer. The 7,600 given by Charles covered the entire Swabian front.
 
+### From Kork to the Rench, 26–28 June
+
+In [the Kork and Willstätt study](battles/1796/willstaett.json), follow the two light pieces the cuirassiers passed at the village exit. [Saint-Cyr describes the drivers remaining mounted](https://archive.org/details/memoirescampag03gouv/page/n56/mode/2up). The action of the 10th Light here is separate from the pursuit by the 6th Dragoons and 8th Chasseurs the following morning. On the afternoon of the 27th the mounted reserve had to go a long way round the fire from Bühl to reach Decaen. The camp was near Offenburg, a different Bühl from the town on the Rastatt road.
+
+[Saint-Cyr’s folding map](https://archive.org/details/memoirescampag03gouv/page/n63/mode/1up) shows how the roads fit together over the two days. On the [Renchen map](battles/1796/renchen.json), follow the 10th Light into the hills towards Oberkirch and the 10th Line with Sainte-Suzanne. Both appear in the left wing on 1 July in 796FAA. The 84th had by then been placed in the center. [Saint-Cyr](https://archive.org/details/memoirescampag03gouv/page/n67/mode/2up) puts the 84th in the pursuit on the 28th. Compare his two charges by Fauconnet with [Charles’s description of the flank attack](https://archive.org/details/vol2principesdel00char/page/n127/mode/2up). They disagree on the total number of captured guns.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

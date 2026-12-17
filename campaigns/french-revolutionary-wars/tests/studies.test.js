@@ -4795,6 +4795,25 @@ test('Beaupuy returns from Gambsheim before crossing after the mounted column at
   assert.deepEqual(unit(b, 'la').pos[9].slice(0, 2), places.Neumühl.slice(0, 2));
 });
 
+test('the Kork exit and the Bühl detour belong to separate days', () => {
+  const b = atlas.find((b) => b.id === 'willstaett');
+  const { scenes, terrain, places } = b.pack;
+  assert.equal(terrain.hedges.length, 4);
+  assert(passes(scenes[1].paths.an, [-50, -36]));
+  assert(passes(scenes[6].paths.rv, places['Reserve road']));
+  assert(unit(b, 'fe').pos[7][0] < 0);
+  assert(passes(scenes[8].paths.fe, [7, 85]));
+});
+test('the two 10th demi-brigades take different crossings on the Rench', () => {
+  const b = atlas.find((b) => b.id === 'renchen');
+  const { scenes, terrain } = b.pack;
+  assert(passes(scenes[3].paths.li, terrain.bridges[1].slice(2, 4)));
+  assert(passes(scenes[6].paths.ss, terrain.bridges[0].slice(2, 4)));
+  assert(unit(b, 'fl').pos[5][0] < unit(b, 'fa').pos[5][0]);
+  assert(unit(b, 'fr').pos[5][0] > unit(b, 'fa').pos[5][0]);
+  assert(unit(b, 'dn').pos.at(-2)[0] < -60);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
