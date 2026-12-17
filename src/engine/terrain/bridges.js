@@ -41,6 +41,32 @@ function cover(W, P, length, width, deck) {
   }
 }
 
+// Keep ripples just above the water strip. Vary their lengths without
+// consuming the landscape's random stream when a scene changes.
+function riverCrossing(W, P, length, width, shallow) {
+  const count = Math.ceil(length / 1.5);
+  const point = (t, side, lift = 0.4) => {
+    const [x, z] = P(t / count, width * side);
+    return [x, z, W.terrain(x, z) + lift];
+  };
+  const edge = i => [
+    point(i, -0.46 + 0.04 * Math.sin(i * 2)),
+    point(i, 0.46 + 0.04 * Math.cos(i * 3)),
+  ];
+  let [left, right] = edge(0);
+  for (let i = 0; i < count; i++) {
+    const [a, b] = edge(i + 1);
+    if (shallow) W.face([left, a, b, right], i % 3 ? '#70a59a' : '#77ab9e');
+    const t = i + 0.3, k = 0.24 * Math.sin(7 * i);
+    W.face([
+      point(t, k - 0.15, 0.43), point(t + 0.17, k - 0.08, 0.43),
+      point(t + 0.12, k + 0.15, 0.43), point(t, k + 0.1, 0.43),
+    ], '#bdd5bb');
+    left = a;
+    right = b;
+  }
+}
+
 export function drawBridge(W, [x, z, u, v, w], type) {
   if (type === 'absent') return;
   const H = W.terrain;
@@ -50,6 +76,7 @@ export function drawBridge(W, [x, z, u, v, w], type) {
     n = Math.ceil(d / 0.95),
     h = max(H(x, z), H(u, v)) + (type === 'flooded' ? 0.4 : 0.69);
   const P = (t, k) => [x + t * dx + (k * dz) / d, z + t * dz - (k * dx) / d];
+  if (type === 'ford' || type === 'swim') return riverCrossing(W, P, d, w, type === 'ford');
   if (type === 'covered' || type === 'covered-beams') cover(W, P, d, w, h);
   if (type === 'beams' || type === 'covered-beams') {
     for (const side of [-1, 0, 1]) {

@@ -29,6 +29,16 @@ test('legacy deck and explicit timber agree while submerged planks stay just abo
   assert.ok(wet.height > wet.level && wet.height < wet.level + 0.1);
 });
 
+test('a ford is a strip of shallow water with ripples and no elevated structure', () => {
+  const { level, points, deck } = crossing('ford');
+  assert.ok(points.length);
+  assert.ok(points.every(([x, z, h]) => Math.abs(x) <= 2 && Math.abs(z) <= 5 && h > level && h < level + 0.1));
+  assert.equal(new Set(deck.map(face => face.c)).size, 3);
+  assert.deepEqual(deck, crossing({ 1: 'ford' }).deck);
+  const wakes = crossing('swim').deck;
+  assert.deepEqual(wakes, deck.filter((_, i) => i % 2));
+});
+
 test('masonry has a paved deck and the boats extend beyond both edges of a pontoon bridge', () => {
   const paved = crossing('stone');
   assert.equal(paved.deck.filter(f => f.tex === stoneFloor).length, 1);

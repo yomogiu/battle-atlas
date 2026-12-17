@@ -23,7 +23,7 @@ function shoreCheck(spec, kind, vertices = 0) {
 }
 
 const bridgeTypes = new Set([
-  'timber', 'stone', 'flooded', 'pontoon', 'beams', 'covered', 'covered-beams', 'broken', 'absent',
+  'timber', 'stone', 'flooded', 'ford', 'swim', 'pontoon', 'beams', 'covered', 'covered-beams', 'broken', 'absent',
 ]);
 
 function crossingCheck(type, key, scenes) {

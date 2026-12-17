@@ -4912,7 +4912,7 @@ test('the two routes across the Main feed the separate arrivals at Euerfeld', ()
   const { scenes, terrain, orderOfBattle } = w.pack;
   assert.deepEqual(orderOfBattle.sides.map(s => s.people), [27000, 44000]);
   assert.equal(bridgeType(terrain.bridges[0], 3), 'pontoon');
-  assert.equal(bridgeType(terrain.bridges[1], 4), 'flooded');
+  assert.equal(bridgeType(terrain.bridges[1], 4), 'swim');
   assert(passes(scenes[4].paths.cu, [20, 15]));
   assert(passes(scenes[4].paths.wt, [22, 18]));
   assert.deepEqual(scenes[7].squares, ['sq']);
@@ -4982,7 +4982,7 @@ test('Poncet takes the ferry before the covering divisions cross the Sieg', () =
 test('the Lech ford closes before the guns cross the rebuilt bridge at Hochzoll', () => {
   const { terrain, scenes, places } = studies.get('lechhausen').pack;
   const [ford, , bridge] = terrain.bridges;
-  assert.equal(bridgeType(ford, 4), 'flooded');
+  assert.equal(bridgeType(ford, 4), 'ford');
   assert.equal(bridgeType(ford, 5), 'absent');
   assert.equal(bridgeType(bridge, 5), 'broken');
   assert.equal(bridgeType(bridge, 6), 'timber');
