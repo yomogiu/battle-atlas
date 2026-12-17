@@ -1300,6 +1300,12 @@ Open the [return to Kircheib](battles/1796/uckerath.json) alongside [Kléber’s
 
 On the road through Kircheib, the cavalry makes its noon attack in three bodies. Once Bastoul turns the village, follow the grenadiers, 83rd and 96th up the rise. [Charles names the troops under Mylius](https://archive.org/details/vol2principesdel00char/page/n100/mode/2up). Their grouping had changed since the 15 June return that places Mylius at Giessen. [Kléber’s postscript](https://archive.org/details/mmoirespourserv00jourgoog/page/n268/mode/2up) gives three in the afternoon for the end of the fighting and distinguishes damaged guns from guns left behind.
 
+### The boats above Kehl, 23–24 June
+
+Read the [1797 folding plan](https://archive.org/details/case_frc_11334/page/n132/mode/1up) with the top of the sheet to your right. The letters give the landings. The numbers primarily describe the later siege. On the [Erlenkopf replay](battles/1796/erlenkopf.json), follow the boats upstream from the Bras Mabile. Only Decaen turns up the branch into the fire of the three guns. The two halves of Montrichard’s column have to find ways off the island. The small party for the low islands explains why the officer describes four columns while Saint-Cyr describes three principal attacks.
+
+The [table of transports](https://archive.org/details/case_frc_11334/page/n20/mode/2up) allocates space for 3,540 men on the main passage. [About 2,500](https://archive.org/details/case_frc_11334/page/n32/mode/2up) gathered between the dikes. Ferino’s first two light battalions and the 31st all appear in the same-day list, 796FAE. Their full strengths would overstate that first assembly. The [account of the ferries](https://archive.org/details/case_frc_11334/page/n34/mode/2up) explains why the return trips mattered even after six in the morning.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

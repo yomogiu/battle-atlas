@@ -4745,6 +4745,22 @@ test('At Uckerath the mounted attack precedes the climb and Mylius stops at Kirc
   assert.deepEqual(unit(b, 'my').pos.at(-1).slice(0, 2), places.Kircheib.slice(0, 2));
 });
 
+test('four parties leave the Bras Mabile and three take separate plank crossings', () => {
+  const b = atlas.find((b) => b.id === 'erlenkopf');
+  const { scenes, terrain } = b.pack;
+  for (const id of ['ab', 'il', 'dc', 'mo']) {
+    assert.equal(unit(b, id).icon, 'boat');
+    assert(passes(scenes[1].paths[id], [-72, 64]));
+  }
+  assert(passes(scenes[3].paths.dc, [62, -15]));
+  for (const [i, id] of ['aa', 'mm', 'up'].entries()) {
+    const bridge = terrain.bridges[i];
+    assert.equal(bridgeType(bridge, 4), 'beams');
+    assert(passes(scenes[4].paths[id], bridge.slice(2, 4)));
+  }
+  assert(unit(b, 'ft').pos.at(-2)[0] < 0 && unit(b, 'ft').pos.at(-1)[0] > 0);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
