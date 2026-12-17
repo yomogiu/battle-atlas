@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 606 studies contain 29,616 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 608 studies contain 29,687 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 117 | 34 | 83 | 0 |
-| **Total** | 606 | 105 | 441 | 60 |
+| [1796](oob/1796.md) | 119 | 34 | 85 | 0 |
+| **Total** | 608 | 105 | 443 | 60 |
 
 ## 1792
 
@@ -598,12 +598,14 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 
 - [The heights of Friedberg](oob/1796.md#friedberg-heights) · 24 August 1796
 - [Ferino and the roads out of Friedberg](oob/1796.md#ottmaring) · 24 August 1796
 - [Battle of Geisenfeld](oob/1796.md#geisenfeld) · 31 August–1 September 1796
+- [The crossings of the Isar](oob/1796.md#isar) · 31 August–10 September 1796
 - [Langenbruck and the chapel](oob/1796.md#langenbruck) · 1 September 1796
 - [Lengfeld and the citadel of Würzburg](oob/1796.md#lengfeld) · 1–4 September 1796
 - [The cavalry action at Puch](oob/1796.md#puch) · 1 September 1796
 - [Battle of Würzburg](oob/1796.md#wurzburg) · 1–3 September 1796
 - [The cavalry action at Euerfeld](oob/1796.md#euerfeld) · 2–3 September 1796
 - [Battle of Rovereto](oob/1796.md#rovereto) · 2–4 September 1796
+- [The bridge at Freising](oob/1796.md#freising) · 3 September 1796
 - [The turn into the Brenta valley](oob/1796.md#brenta) · 4–7 September 1796
 - [The defile at Calliano](oob/1796.md#calliano) · 4 September 1796
 - [Trento and the battle of Lavis](oob/1796.md#lavis) · 5 September 1796

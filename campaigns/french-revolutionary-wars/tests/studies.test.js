@@ -5040,6 +5040,23 @@ test('at Geisenfeld the two posts fall back while Delmas covers the separate Paa
   assert(passes(scenes[7].paths.dl, places['Halt of Delmas']));
 });
 
+test('the 21st Light follows the defenders over the old Freising bridge while the mounted pursuit stops in town', () => {
+  const b = studies.get('freising');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[4].paths.lt, places.Ziegeltor));
+  for (const id of ['ho', 'lt']) assert(passes(scenes[5].paths[id], places['Isar bridge']));
+  assert(passes(scenes[5].paths.lt, places.Isartor));
+  assert(!passes(scenes[5].paths.ch, places['Isar bridge']));
+  assert.deepEqual(unit(b, 'lt').pos[6], places['Erding road']);
+});
+test('the center gives up the Isar crossing after relief and Jordi opens the Moosburg crossing', () => {
+  const { scenes, places } = studies.get('isar').pack;
+  for (const i of [1, 3]) assert(passes(scenes[i].paths.cy, places['Freising crossing']));
+  for (const id of ['jo', 'ms']) assert(passes(scenes[5].paths[id], places['Moosburg crossing']));
+  assert(passes(scenes[6].paths.jo, places['Moosburg crossing']));
+  assert(!passes(scenes[6].paths.ab, places['City bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
