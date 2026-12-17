@@ -30,7 +30,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Crossing the frozen Waal and the winter retreat](battles/1795/waal.json)
 - [x] [The Dutch fleet at Den Helder](battles/1795/den-helder.json)
 - [x] [Siege of Luxembourg](battles/1795/luxembourg-1795.json)
-- [ ] Battle of Genoa at sea
+- [x] [Battle of Genoa at sea](battles/1795/genoa-1795.json)
 - [ ] Battle of Groix
 - [ ] Quiberon expedition
 - [ ] Hyères Islands

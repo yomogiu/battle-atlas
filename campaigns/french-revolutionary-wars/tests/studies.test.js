@@ -3530,6 +3530,40 @@ test('Luxembourg distinguishes the three sortie gates, the handover and three de
   }
 });
 
+test('off Cap Corse and Cape Noli, the prize and the tow change hands in sequence', () => {
+  const a = studies.get('berwick-1795');
+  const b = studies.get('ca-ira');
+  assert.deepEqual(unit(a, 'be').pos[3], a.story[4].paths.pr[0].slice(1, 3));
+  assert.equal(unit(a, 'be').pos[4], null);
+  assert.equal(unit(b, 'me').pos[1], null);
+  assert.ok(unit(b, 've').pos[7]);
+  assert.equal(unit(b, 'ce').pos[8], null);
+  assert.ok(unit(b, 'ce').pos[9][0] < unit(b, 'ca').pos[9][0]);
+  assert.ok(unit(b, 'sa').pos[10][1] < unit(b, 'ce').pos[10][1]);
+});
+
+test('Genoa separates the sailing list, line of battle, relief and captured ships', () => {
+  const b = studies.get('genoa-1795');
+  assert.deepEqual(b.pack.orderOfBattle.sides.map((s) => s.vessels), [13, 14]);
+  assert.equal(unit(b, 'me'), undefined);
+  assert.equal(unit(b, 'sa'), undefined);
+  const order = (ids, scene) =>
+    [...ids].sort((a, c) => unit(b, c).pos[scene][0] - unit(b, a).pos[scene][0]);
+  const opening = ['cp', 'be', 'ta', 'pr', 'ag', 'il', 'co', 'br', 'eg', 'wi', 'di', 'sg', 'te', 'fo'];
+  assert.deepEqual(order(opening, 0), opening);
+  const line = ['il', 'co', 'pr', 'ag', 'br'];
+  assert.deepEqual(order(line, 7), line);
+  for (const id of line.slice(0, 4)) {
+    const z = unit(b, id).pos[7][1];
+    assert.ok(unit(b, 'du').pos[7][1] < z && z < unit(b, 'ca').pos[7][1]);
+  }
+  for (const [ship, prize] of [['ca', 'pz1'], ['ce', 'pz2']]) {
+    assert.equal(unit(b, prize).pos[10], null);
+    assert.deepEqual(unit(b, ship).pos[10], unit(b, prize).pos[11]);
+    assert.equal(unit(b, ship).pos[11], null);
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

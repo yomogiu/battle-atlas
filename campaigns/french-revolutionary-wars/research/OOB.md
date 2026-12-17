@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 456 studies contain 22,121 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 459 studies contain 22,324 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 131 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 133 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
-| [1795](oob/1795.md) | 23 | 0 | 14 | 9 |
-| **Total** | 456 | 60 | 347 | 49 |
+| [1795](oob/1795.md) | 26 | 1 | 16 | 9 |
+| **Total** | 459 | 61 | 349 | 49 |
 
 ## 1792
 
@@ -470,6 +470,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 131 
 - [From Utrecht to Den Helder](oob/1795.md#holland) · 16–24 January 1795
 - [The Dutch fleet at Den Helder](oob/1795.md#den-helder) · 21–29 January 1795
 - [Besalú and the road to Banyoles](oob/1795.md#besalu) · 28 February – 2 March 1795
+- [The chase off Cap Corse](oob/1795.md#berwick-1795) · 1–12 March 1795
+- [The fight for Ça Ira](oob/1795.md#ca-ira) · 13 March 1795
+- [Battle of Genoa](oob/1795.md#genoa-1795) · 14 March 1795
 - [The surrender of Luxembourg](oob/1795.md#luxembourg-1795) · 15 April – 12 June 1795
 - [The May action at Pontós](oob/1795.md#pontos) · 25–26 May 1795
 - [Battle of Bàscara](oob/1795.md#bascara) · 14 June 1795
