@@ -3978,6 +3978,33 @@ test('The Tanaro stops the brigade and Guieu takes another route across the Cors
   assert.ok(by(10, 'du', 'Main bridge') && by(11, 'du', 'Return through the torrent'));
 });
 
+test('Mondovì follows the 21 April orders before the report dated the 22nd', () => {
+  const b = studies.get('mondovi');
+  assert.equal(b.pack.start, '1796-04-21');
+  const [wood, stone, village] = b.pack.terrain.bridges;
+  assert.equal(bridgeType(wood, 0), 'broken');
+  assert.equal(bridgeType(wood, 1), 'timber');
+  assert.equal(bridgeType(stone, 0), 'stone');
+  assert.equal(bridgeType(village, 4), 'broken');
+  assert.equal(bridgeType(village, 5), 'timber');
+  assert.ok(distance(unit(b, 'me').pos[5], b.pack.places.Bicocca) < 3);
+  const work = studies.get('brichetto');
+  const grenadiers = work.pack.orderOfBattle.sides[1].units.filter(u => u.kind === 'Grenadiers');
+  const total = grenadiers.reduce((n, u) => n + u.people, 0);
+  assert.equal(total, 331 + 510 + 412 + 182);
+  assert.equal(b.pack.orderOfBattle.sides[1].units.find(u => u.id === 'di').people, total);
+  assert.ok(distance(unit(work, 'dm').pos[6], work.pack.places.Brichetto) > 18);
+  assert.ok(distance(unit(work, 'dm').pos[9], work.pack.places.Brichetto) < 6);
+});
+test('Chaffardon turns Stengel before the 20th passes the Ellero', () => {
+  const b = studies.get('ellero');
+  assert.equal(b.pack.orderOfBattle.sides[1].units.find(u => u.id === 'ki').people, 125);
+  assert.ok(unit(b, 'st').pos[4] && !unit(b, 'wo').pos[4]);
+  assert.ok(unit(b, 'wo').pos[5] && !unit(b, 'st').pos[5]);
+  assert.ok(unit(b, 'be').pos[5][0] > 79 && unit(b, 'be').pos[6][0] < 0);
+  assert.ok(distance(unit(b, 'wo').pos.at(-1), b.pack.places.Carassone) < 2);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4012,6 +4039,8 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['ellero', ['Ford of the Ellero']],
+  ['mondovi', ['Prata crossing', 'Cavalry ford', 'Moline ford', 'Ellero ford']],
   ['san-michele', ['Ford below the farm', 'Return through the torrent']],
   ['corsaglia', ['Tanaro attempt', 'Goretti passage']],
   ['ceva', ['Belbo passage']],
