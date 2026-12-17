@@ -5253,6 +5253,25 @@ test('Waldkirch brings the relief from the south through the wood as Girard leav
   assert(passes(scenes[4].paths.le, [40, 30]));
 });
 
+test('Hecklingen keeps the infantry short of the road while Rémy pursues', () => {
+  const b = studies.get('hecklingen');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'dr').pos[2], places.Hecklingen);
+  assert.deepEqual(unit(b, 'ga').pos[2], [20, 42]);
+  assert(passes(scenes[3].paths.cu, [-66, -2]));
+  assert.deepEqual(unit(b, 'fo').pos[4], places['Kenzingen road']);
+});
+test('the two detachments from Lecourbe and the Kandel movement leave distinct posts', () => {
+  const b = studies.get('sankt-peter');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'so').pos[0], places.Windeck);
+  assert(passes(scenes[1].paths.so, places.Alpersbach));
+  assert(passes(scenes[4].paths.gi, places.Simonswald));
+  assert.deepEqual(unit(b, 'gl').pos[4], places['Kandel ridge']);
+  assert.deepEqual(unit(b, 'po').pos[5], places['Sankt Peter']);
+  assert.deepEqual(unit(b, 'co').pos[5], places['Sankt Märgen']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
