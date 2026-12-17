@@ -4928,6 +4928,57 @@ test('Simon leaves the valley before the citadel capitulates', () => {
   assert(unit(b, 'ga').pos[6] && !unit(b, 'ga').pos[7]);
 });
 
+test('Wißmar and Gießen are separate attacks on Grenier', () => {
+  const { scenes, places } = studies.get('giessen').pack;
+  assert(passes(scenes[2].paths.fo, places['Wißmar ford']));
+  assert(passes(scenes[4].paths.fo, places['Wißmar ford']));
+  assert(passes(scenes[4].paths.ba, places['Gießen bridge']));
+  assert(passes(scenes[7].paths.ba, places['Gießen bridge']));
+});
+test('Limburg retains the suburb through three attacks before the retreat in fog', () => {
+  const { scenes, terrain } = studies.get('limburg-bridges').pack;
+  for (const i of [1, 3, 5]) assert(passes(scenes[i].paths.st, terrain.bridges[0].slice(2, 4)));
+  assert(passes(scenes[1].paths.wo, terrain.bridges[1].slice(2, 4)));
+  assert(passes(scenes[5].paths.st, terrain.bridges[0].slice(0, 2)));
+  const b = studies.get('limburg');
+  assert(passes(b.pack.scenes[8].paths.ma, [-65, -112]));
+  assert(passes(b.pack.scenes[9].paths.br, b.pack.places['Road to Merenberg']));
+});
+test('three columns cross at Herborn while the right wing stays south of the Dill', () => {
+  const { scenes, places } = studies.get('westerwald').pack;
+  for (const [id, i] of [['gr', 2], ['ch', 3], ['le', 3]]) {
+    assert(passes(scenes[i].paths[id], places.Herborn));
+  }
+  for (const scene of scenes) {
+    if (scene.paths?.ma) assert(!passes(scene.paths.ma, places.Herborn));
+  }
+});
+test('the troops return to the wood and follow the wounded general over the stone arch', () => {
+  const b = studies.get('altenkirchen-september').pack;
+  const bridge = b.places['Bridge over the Wied'];
+  assert(passes(b.scenes[3].paths.re, bridge));
+  assert(passes(b.scenes[4].paths.ma, b.places['Forest exit']));
+  assert(passes(b.scenes[7].paths.st, bridge));
+  assert(passes(b.scenes[8].paths.ma, bridge));
+  for (const id of ['altenkirchen', 'wied-bridge', 'altenkirchen-september']) {
+    assert.equal(bridgeType(studies.get(id).pack.terrain.bridges[0], 0), 'stone');
+  }
+  const h = studies.get('hoechstenbach');
+  assert(unit(h, 'ma').pos[5] && !unit(h, 'ma').pos[6]);
+  assert(unit(h, 'st').pos[6]);
+});
+
+test('Poncet takes the ferry before the covering divisions cross the Sieg', () => {
+  const b = studies.get('sieg-retreat');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[3].paths.fe, places['Rhine ferry']));
+  assert(!unit(b, 'po').pos[3] && unit(b, 'po').pos[4][0] < places['Rhine ferry'][0]);
+  assert(!unit(b, 'fe').pos[5]);
+  for (const [id, i] of [['ch', 1], ['gr', 2], ['be', 5], ['le', 5]]) {
+    assert(passes(scenes[i].paths[id], places['Sieg crossing']));
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

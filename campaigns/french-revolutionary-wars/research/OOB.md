@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 592 studies contain 29,118 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 599 studies contain 29,370 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 177 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 180 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 177 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 103 | 34 | 69 | 0 |
-| **Total** | 592 | 105 | 427 | 60 |
+| [1796](oob/1796.md) | 110 | 34 | 76 | 0 |
+| **Total** | 599 | 105 | 434 | 60 |
 
 ## 1792
 
@@ -607,8 +607,15 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 177 
 - [Capitulation of Porto Legnago](oob/1796.md#legnago) · 11–13 September 1796
 - [Action of Castellaro](oob/1796.md#castellaro) · 12 September 1796
 - [The two roads at Castellaro](oob/1796.md#castellaro-roads) · 12 September 1796
+- [Kray’s attack at Gießen](oob/1796.md#giessen) · 13–16 September 1796
 - [Combat of Due Castelli](oob/1796.md#due-castelli) · 14 September 1796
+- [The battle of Limburg and Diez](oob/1796.md#limburg) · 14–17 September 1796
 - [Battle of San Giorgio](oob/1796.md#san-giorgio) · 15 September 1796
+- [The bridges of Limburg](oob/1796.md#limburg-bridges) · 16 September 1796
+- [The march across the Westerwald](oob/1796.md#westerwald) · 17–19 September 1796
+- [The retreat through Altenkirchen](oob/1796.md#altenkirchen-september) · 19 September 1796
+- [Marceau at Höchstenbach](oob/1796.md#hoechstenbach) · 19 September 1796
+- [The crossings of the Sieg and the Rhine](oob/1796.md#sieg-retreat) · 20–22 September 1796
 - [San Michele and the Cembra valley](oob/1796.md#cembra) · 2–5 November 1796
 - [Second Battle of Bassano](oob/1796.md#bassano-november) · 4–8 November 1796
 - [Battle of Calliano](oob/1796.md#calliano-november) · 6–8 November 1796

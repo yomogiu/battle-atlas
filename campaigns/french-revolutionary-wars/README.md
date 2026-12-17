@@ -1395,6 +1395,23 @@ At [Euerfeld](battles/1796/euerfeld.json) look for the interval between the arri
 
 [Grenier’s last square](https://archive.org/details/mmoirespourserv00jourgoog/page/n185/mode/2up) is shown as four companies of the 67th Line under Chauchard. Jourdan says he consulted Grenier about the claim that two battalions were lost. He also contests Charles’s account of the losses in the woods near Güntersleben. On pp. 170–171 Jourdan estimates at most 27,000 French on the field, excluding the garrison, Lefebvre, prior losses and detachments. Charles estimates 30,000.
 
+### The Lahn, the Westerwald and the Rhine, 13–22 September
+
+Read [Gießen](battles/1796/giessen.json) beside [Limburg and Diez](battles/1796/limburg.json). At Gießen the withdrawal of Kray’s men at the Wißmar ford led to a second attack through the town. Olivier held the heights alone until Bonnaud’s cavalry intervened. Leval helped recover them. At the other end of the army, Marceau needed the very cavalry Jourdan had sent to Gießen.
+
+| Point of comparison | Reading used in the maps |
+| --- | --- |
+| Who held Diez | Jourdan gives Bonnet five of Poncet’s twelve battalions, the other seven at Limburg. Charles and Soult associate Diez with Castelverd. His own [letter of 16 September](https://archive.org/details/mmoirespourserv00jourgoog/page/n354/mode/2up) places his command on the lower river. |
+| Number of attacks | [The two bridges at Limburg](battles/1796/limburg-bridges.json) separate the entry by the town from the second passage. [Marceau’s own count](https://archive.org/details/mmoirespourserv00jourgoog/page/n353/mode/2up) gives three attacks on the suburb. His counterattack towards Diez failed. |
+| Time of departure | Charles places the withdrawal at night. [Marceau was writing on the heights at nine on the 17th](https://archive.org/details/mmoirespourserv00jourgoog/page/n355/mode/2up). Bernadotte’s report puts his own departure from the Offheim fighting at half past twelve. |
+| The northern column | The [Westerwald map](battles/1796/westerwald.json) follows the march by Herborn. Charles gives departures at eight and ten in the evening for Grenier and Championnet, two in the morning for Lefebvre. At Hachenburg on the 19th he assigns the covering role to Championnet until eleven. Jourdan puts Lefebvre last. |
+
+At [Höchstenbach](battles/1796/hoechstenbach.json) the cavalry first covered the retreat of the infantry. Only after the foot had cleared the trees did Jourdan’s message bring part of the column back. [Jourdan names Captain Souhait](https://archive.org/details/mmoirespourserv00jourgoog/page/n219/mode/2up), two orderlies and six light pieces on two knolls. The exact gun positions and the side turned by the Imperial squadrons are uncertain. The later memorial fixes a locality for the shot.
+
+[The defile of Altenkirchen](battles/1796/altenkirchen-september.json) shows the reason for the halt. Klein’s wagons passed early with the [8th Light and 12th Chasseurs](https://archive.org/details/mmoirespourserv00jourgoog/page/n217/mode/2up). The divisions took much longer. The July return shows the 8th under Leval and the 12th Chasseurs with Klein. The 12th Dragoons also appear there, but Jourdan specifies the chasseurs for this escort. Johnson describes [a single stone arch](https://archive.org/details/francoisseverinm00john/page/n339/mode/2up) and puts the meeting with Jourdan on it. The June maps use the same crossing. Jourdan gives no precise meeting place.
+
+Follow [the last two river passages](battles/1796/sieg-retreat.json) separately. Poncet used the flying ferry at Bonn. Charles places the burning of the ferry on 21 September. That morning Marceau died at Altenkirchen, at five according to Jourdan and six according to Johnson. The Austrian cavalry escorted his remains to Neuwied. The rest of the French army drew back from the Sieg to the Porz–Bensberg position, where Beurnonville took over. [Charles records one more attack at Neuwied](https://archive.org/details/vol3principesdel00char/page/n191/mode/2up) on the 29th before the local convention.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
