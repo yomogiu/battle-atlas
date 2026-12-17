@@ -3497,6 +3497,39 @@ test('First Dego separates the two road guns from the batteries covering the ben
   assert.deepEqual(unit(b, 'se').pos.at(-1), p.Gerini);
 });
 
+test('the Luxembourg investment and the December reinforcement use different sectors', () => {
+  const a = studies.get('gruenewald');
+  const b = studies.get('luxembourg-lines');
+  assert.deepEqual(a.pack.terrain.rivers, b.pack.terrain.rivers);
+  assert.deepEqual(unit(a, 'le').pos[8], a.pack.places.Heisdorf);
+  assert.deepEqual(unit(a, 'da').pos[9], a.pack.places.Strassen);
+  assert.deepEqual(unit(a, 'hu').pos[7], a.pack.places.Sandweiler);
+  assert.equal(unit(b, 'ta').pos[3], null);
+  assert.deepEqual(unit(b, 'ta').pos[5], b.pack.places.Sandweiler);
+  assert.deepEqual(unit(b, 'am').pos[5], b.pack.places.Hesperange);
+  assert.equal(unit(b, 'hq').pos.at(-1), null);
+  assert.ok(unit(b, 'hs').pos.at(-1));
+});
+
+test('Luxembourg distinguishes the three sortie gates, the handover and three departures', () => {
+  const a = studies.get('faiencerie');
+  const b = studies.get('luxembourg-1795');
+  const p = b.pack.places;
+  assert.deepEqual(a.pack.terrain.walls, b.pack.terrain.walls);
+  assert.ok(unit(a, 'da').pos[7]);
+  assert.equal(unit(a, 'da').pos[10], null);
+  for (const [id, gate] of [['ng', 'Porte-Neuve'], ['eg', 'Eich gate'], ['sg', 'Siechenhof gate']])
+    assert.deepEqual(unit(a, id).pos[13], p[gate]);
+  assert.deepEqual(unit(b, 'ne').pos[15], p['Porte-Neuve']);
+  assert.deepEqual(unit(b, 'ch').pos[15], p['Fort Saint-Charles']);
+  for (const [i, id] of ['a1', 'a2', 'a3'].entries()) {
+    assert.equal(unit(b, id).pos[15 + i], null);
+    assert.ok(b.story[16 + i].paths[id].some(([, x, z]) =>
+      distance([x, z], p['Fetschenhof glacis']) < 1));
+    assert.equal(unit(b, id).pos[17 + i], null);
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

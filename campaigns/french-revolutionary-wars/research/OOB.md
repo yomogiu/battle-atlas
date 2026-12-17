@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 452 studies contain 21,886 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 456 studies contain 22,121 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 130 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 131 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 287 | 30 | 239 | 18 |
-| [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 452 | 60 | 346 | 46 |
+| [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
+| [1795](oob/1795.md) | 23 | 0 | 14 | 9 |
+| **Total** | 456 | 60 | 347 | 49 |
 
 ## 1792
 
@@ -443,7 +443,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 130 
 - [Battle of the Black Mountain](oob/1794.md#black-mountain) · 17–20 November 1794
 - [El Roure and Pont de Molins](oob/1794.md#el-roure) · 20 November 1794
 - [The surrender of Sant Ferran](oob/1794.md#figueres) · 20–28 November 1794
+- [The investment of Luxembourg](oob/1794.md#gruenewald) · 20–22 November 1794
 - [A dragoon at Sant Ferran](oob/1794.md#paredes) · 20–29 November 1794
+- [Winter before Luxembourg](oob/1794.md#luxembourg-lines) · 23 November 1794 – February 1795
 - [The fighting at Ostiz](oob/1794.md#ostiz) · 24–25 November 1794
 - [The siege of Roses](oob/1794.md#roses) · 24 November 1794 – 3 February 1795
 - [The diversion at Bergara](oob/1794.md#bergara) · 26 November – 7 December 1794
@@ -459,6 +461,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 130 
 - [The advance to Geldermalsen](oob/1795.md#geldermalsen) · 4–5 January 1795
 - [Varik and the gates of Tiel](oob/1795.md#tiel) · 4–8 January 1795
 - [The frozen Waal and the winter retreat](oob/1795.md#waal) · 4–21 January 1795
+- [The sorties from Luxembourg](oob/1795.md#faiencerie) · 7 January – 19 March 1795
 - [Buurmalsen and the burnt bridge](oob/1795.md#buurmalsen) · 8 January 1795
 - [Gendt, Bemmel and Lent](oob/1795.md#gendt) · 9–10 January 1795
 - [The interrupted march on Echteld](oob/1795.md#ochten) · 9–10 January 1795
@@ -467,6 +470,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 130 
 - [From Utrecht to Den Helder](oob/1795.md#holland) · 16–24 January 1795
 - [The Dutch fleet at Den Helder](oob/1795.md#den-helder) · 21–29 January 1795
 - [Besalú and the road to Banyoles](oob/1795.md#besalu) · 28 February – 2 March 1795
+- [The surrender of Luxembourg](oob/1795.md#luxembourg-1795) · 15 April – 12 June 1795
 - [The May action at Pontós](oob/1795.md#pontos) · 25–26 May 1795
 - [Battle of Bàscara](oob/1795.md#bascara) · 14 June 1795
 - [The crossing of the Deba](oob/1795.md#deba) · 28–30 June 1795
