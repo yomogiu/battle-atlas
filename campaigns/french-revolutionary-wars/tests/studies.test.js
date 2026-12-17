@@ -4364,12 +4364,54 @@ test('At Calliano the Preiss battalions leave the highway before the camp is rea
 test('The 25th at Lavis uses the beams while the mounted party fords the Avisio', () => {
   const b = studies.get('lavis');
   const { places, scenes, terrain, orderOfBattle } = b.pack;
-  assert.equal(bridgeType(terrain.bridges[0], 3), 'beams');
+  assert.equal(bridgeType(terrain.bridges[0], 3), 'covered-beams');
   assert.ok(passes(scenes[3].paths.da, places['Avisio bridge']));
   assert.ok(passes(scenes[3].paths.mu, places['Cavalry ford']));
   assert.equal(orderOfBattle.verification.units.mu.commanders[0].rating, 'disputed');
   assert.ok(unit(b, 'va').pos[5][1] > places['Avisio bridge'][1]);
   assert.ok(unit(b, 'da').pos[5][1] < places['Avisio bridge'][1]);
+});
+
+test('The Valsorda and Pergine marches meet and leave Vaubois at Lavis', () => {
+  const b = studies.get('brenta');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[2].paths.au, places.Valsorda));
+  assert.ok(passes(scenes[2].paths.ma, places.Pergine));
+  assert.ok(distance(unit(b, 'va').pos.at(-1), places.Lavis) < 2);
+  assert.ok(distance(unit(b, 'ma').pos.at(-1), places.Cismon) < 6);
+});
+
+test('The 4th detaches a river party before the pursuit beyond Covolo', () => {
+  const b = studies.get('primolano');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[3].paths.de, places['Ford of the 4th']));
+  assert.ok(distance(unit(b, 'de').pos[3], places['Opposite heights']) < 3);
+  assert.ok(passes(scenes[4].paths.dr, places['Gate on the road']));
+  assert.ok(unit(b, 'dr').pos[5][1] > unit(b, 'ga').pos[5][1]);
+});
+
+test('Bassano keeps the two advanced posts distinct from the camp', () => {
+  const b = studies.get('bassano');
+  const { places } = b.pack;
+  assert.ok(distance(unit(b, 're').pos[0], places.Campolongo) < 3);
+  assert.ok(distance(unit(b, 'ba').pos[0], places.Solagna) < 3);
+  assert.equal(unit(b, 'se').people, 2307);
+  assert.equal(unit(b, 'ba').people, 1817);
+  assert.equal(unit(b, 'qu').people, undefined);
+  assert.ok(unit(b, 'fo').pos[4][0] < places['Ponte Vecchio'][0]);
+  assert.ok(unit(b, 'fo').pos[5][0] > places['Ponte Vecchio'][0]);
+});
+
+test('At Bassano the Austrian sortie returns before the 4th Line crosses', () => {
+  const b = studies.get('ponte-vecchio');
+  const { places, scenes, terrain } = b.pack;
+  assert.equal(bridgeType(terrain.bridges[0], 0), 'covered');
+  for (const [i, id] of [[1, 'fi'], [2, 'fi'], [3, 'fo'], [4, 'ma']])
+    assert.ok(passes(scenes[i].paths[id], places['Ponte Vecchio']));
+  assert.ok(unit(b, 'fi').pos[1][0] < places['Ponte Vecchio'][0]);
+  assert.ok(unit(b, 'fi').pos[2][0] > places['Ponte Vecchio'][0]);
+  assert.ok(unit(b, 'tr').pos[3][1] < unit(b, 'tr').pos[2][1]);
+  assert.ok(unit(b, 'ta').pos[6][0] > unit(b, 'tr').pos[6][0]);
 });
 
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
@@ -4407,6 +4449,7 @@ const crossings = new Map([
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
   ['lavis', ['Cavalry ford']],
+  ['primolano', ['Ford of the 4th']],
   ['vobarno', ['Chiese ford']],
   ['valeggio', ['Adige ferry']],
   ['borghetto', ['Gardanne’s ford']],

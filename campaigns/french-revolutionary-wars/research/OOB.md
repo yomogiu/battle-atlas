@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 541 studies contain 26,611 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 545 studies contain 26,796 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 52 | 14 | 38 | 0 |
-| **Total** | 541 | 85 | 396 | 60 |
+| [1796](oob/1796.md) | 56 | 14 | 42 | 0 |
+| **Total** | 545 | 85 | 400 | 60 |
 
 ## 1792
 
@@ -568,5 +568,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 - [Battle of Castiglione](oob/1796.md#castiglione) · 5 August 1796
 - [The attack on Monte Medolano](oob/1796.md#monte-medolano) · 5 August 1796
 - [Battle of Rovereto](oob/1796.md#rovereto) · 2–4 September 1796
+- [The turn into the Brenta valley](oob/1796.md#brenta) · 4–7 September 1796
 - [The defile at Calliano](oob/1796.md#calliano) · 4 September 1796
 - [Trento and the battle of Lavis](oob/1796.md#lavis) · 5 September 1796
+- [Battle of Primolano](oob/1796.md#primolano) · 7 September 1796
+- [Battle of Bassano](oob/1796.md#bassano) · 8 September 1796
+- [The bridge at Bassano](oob/1796.md#ponte-vecchio) · 8 September 1796
