@@ -11,6 +11,7 @@ import { groundSurface } from './surface.js';
 
 const earthProfile = [[-1.65, 0.11], [-0.88, 0.92], [-0.56, 0.15], [0.56, 0.15], [0.88, 0.92], [1.65, 0.11]];
 const drainProfile = [[-1, 0.09], [-0.6, 0.48], [-0.35, 0.09], [0.35, 0.09], [0.6, 0.48], [1, 0.09]];
+const vineProfile = [[-0.3, 0], [-0.65, 0.5], [-0.4, 1.08], [0.4, 1.08], [0.65, 0.5], [0.3, 0]];
 
 // Terrain motifs in atlas coordinates. Each field is generated once per visit.
 // Explicit landforms take precedence over procedural field and tree decoration.
@@ -216,8 +217,8 @@ function makeField(spec, step = 0) {
       if (dry(a, b, 1)) W.tree(a, b, 1.7 + r() * 0.55, H(a, b) - 0.45);
     }
   }
-  // Both field drains and dated earthworks follow the local slope.
-  function banks([x, z, u, v], profile, bed, bank) {
+  // Trace a cross section along the slope. The middle face has its own colour.
+  function ridge([x, z, u, v], profile, middle, sides, margin = 1) {
     const length = Math.hypot(u - x, v - z),
       n = Math.ceil(length / 1.5);
     function section(t) {
@@ -231,16 +232,27 @@ function makeField(spec, step = 0) {
     for (let i = 1; i <= n; i++) {
       const next = section(i / n),
         t = (i - 0.5) / n;
-      if (dry(mix(x, u, t), mix(z, v, t), 1))
+      if (dry(mix(x, u, t), mix(z, v, t), margin))
         for (let k = 0; k < prev.length - 1; k++)
-          W.face([prev[k], next[k], next[k + 1], prev[k + 1]], k === 2 ? bed : bank);
+          W.face([prev[k], next[k], next[k + 1], prev[k + 1]], k === 2 ? middle : sides);
       prev = next;
     }
   }
-  for (const row of spec.ditches || []) banks(row, drainProfile, '#485039', bank);
+  for (const row of spec.ditches || []) ridge(row, drainProfile, '#485039', bank);
+  for (const row of spec.vines || []) {
+    const [x, z, u, v] = row;
+    const count = Math.ceil(Math.hypot(u - x, v - z) / 6);
+    ridge(row, vineProfile, '#a4ab48', '#687331', 1.4);
+    for (let i = 0; i <= count; i++) {
+      const a = mix(x, u, i / count), b = mix(z, v, i / count);
+      if (!dry(a, b, 1.4)) continue;
+      const h = H(a, b);
+      W.block(a - 0.16, b - 0.16, 0.32, 0.32, h - 0.3, h + 1.5, '#735136');
+    }
+  }
   attachChanges(W, spec, step, points => {
     for (let i = 1; i < points.length; i++)
-      banks([...points[i - 1], ...points[i]], earthProfile, '#5b3827', '#b48757');
+      ridge([...points[i - 1], ...points[i]], earthProfile, '#5b3827', '#b48757');
   }, channels);
   return W;
 }

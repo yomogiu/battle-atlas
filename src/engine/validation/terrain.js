@@ -38,7 +38,7 @@ function crossingCheck(type, key, scenes) {
 }
 
 function terrainCheck(spec, presets, scenes) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes marshes hills rivers roads causeways woods farms mills churches bridges walls hedges ditches earthworks ice');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes marshes hills rivers roads causeways woods farms mills churches bridges walls hedges vines ditches earthworks ice');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -66,7 +66,7 @@ function terrainCheck(spec, presets, scenes) {
     count(row[1], 'ice first scene', 1, scenes);
     count(row[2], 'ice last scene', row[1], scenes);
   }
-  for (let kind of ['hills', 'rivers', 'roads', 'causeways', 'woods', 'farms', 'mills', 'churches', 'bridges', 'walls', 'hedges', 'ditches', 'earthworks']) {
+  for (let kind of ['hills', 'rivers', 'roads', 'causeways', 'woods', 'farms', 'mills', 'churches', 'bridges', 'walls', 'hedges', 'vines', 'ditches', 'earthworks']) {
     let total = 0;
     for (let [i, v] of list(spec[kind] ?? [], kind, 0, 40).entries()) {
       const k = kind + '[' + i + ']';
@@ -108,7 +108,7 @@ function terrainCheck(spec, presets, scenes) {
         } else {
           const length = Math.hypot(v[0] - v[2], v[1] - v[3]);
           check(length > 0.1, k + ' needs two distinct ends.');
-          if (kind === 'hedges' || kind === 'ditches') {
+          if (kind === 'hedges' || kind === 'vines' || kind === 'ditches') {
             total += length;
             check(total <= 2000, 'Reduce the total length of ' + kind + '.');
           }

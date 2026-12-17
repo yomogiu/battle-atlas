@@ -537,6 +537,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             ['bridges', 'Bridge'],
             ['walls', 'Stone wall'],
             ['hedges', 'Hedgerow'],
+            ['vines', 'Vine row'],
             ['ditches', 'Drainage ditch'],
             ['earthworks', 'Earthwork'],
             ['places', 'Named place'],
@@ -567,6 +568,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
                   bridges: [-6, 3, 6, 3, 5],
                   walls: [-20, 0, 0, 0],
                   hedges: [-20, 6, 0, 6],
+                  vines: [-20, 10, 0, 10],
                   ditches: [-20, 9, 0, 9],
                   earthworks: [1, [-20, 14], [-10, 10], [0, 14]],
                 }[kind]
@@ -620,6 +622,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         bridges: 'Two endpoints, width and optional type. Choose "timber", "stone", "pontoon", "flooded", "beams", "covered", "covered-beams", "broken" or "absent". To change by scene use {"1":"broken","4":"timber"}.',
         walls: 'Two endpoints',
         hedges: 'Two endpoints, with a separate segment after each gap',
+        vines: 'Two endpoints for one row of vines. Leave gaps for roads.',
         ditches: 'Two endpoints, with a separate segment after each gap',
         earthworks: 'First visible scene number, then at least two points',
         places: 'East, south, optional label height',

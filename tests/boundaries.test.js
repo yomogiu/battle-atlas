@@ -39,8 +39,22 @@ test('the sides of each drain sit above its bed and stop short of the channel', 
   }
 });
 
-test('field boundaries require bounded segments with distinct endpoints', () => {
-  for (const key of ['hedges', 'ditches']) {
+test('vine rows and their stakes follow the slope without crossing the water or moving trees', () => {
+  const terrain = {
+    hills: [[12, 0, 8, 11, 6]], rivers: [[6, [0, -20], [0, 20]]],
+    woods: [[-35, 5, 9, 7, 6]], hedges: [[10, -12, 20, -12]],
+  };
+  const base = study(terrain).build();
+  const field = study({ ...terrain, vines: [[-20, 0, 20, 0]] }).build();
+  assert.deepEqual(field.trees, base.trees);
+  const points = field.faces.slice(base.faces.length).flatMap(face => face.p);
+  assert.ok(points.every(([x]) => Math.abs(x) > 3));
+  assert.ok(points.some(([x, , y]) => x < 0 && y > 1.5 && y < 2));
+  assert.ok(points.some(([x, , y]) => x > 0 && y > 7));
+});
+
+test('field boundaries and vines require bounded segments with distinct endpoints', () => {
+  for (const key of ['hedges', 'ditches', 'vines']) {
     for (const row of [[1, 2, 1, 2], [1, 2, 3], [0, 0, 0, 10, 5], [0, 0, 301, 0]])
       assert.throws(() => study({ [key]: [row] }), new RegExp(key));
     assert.throws(() => study({ [key]: Array(8).fill([-150, 0, 150, 0]) }), /total length/);

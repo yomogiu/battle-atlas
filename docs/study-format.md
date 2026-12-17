@@ -34,6 +34,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | bridges | [east1,south1,east2,south2,width,optional type] |
 | walls | [east1,south1,east2,south2] |
 | hedges | [east1,south1,east2,south2] |
+| vines | [east1,south1,east2,south2] for one row of vines on stakes |
 | ditches | [east1,south1,east2,south2] |
 | earthworks | [first scene, point, point, …] |
 | farms | [east,south,building count] |
@@ -45,7 +46,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 
 Count rivers and scenes from one. For example, `"ice":[[2,3,5]]` turns the second river pale blue during scenes 3 through 5. Its banks stay in place. Add a separate interval for a second freeze or a separate river for a reach that froze at a different time. Use up to 40 intervals. Cite the evidence for the particular crossings shown.
 
-Draw hedges and field drains as straight segments. Break them at lanes and farm entrances. A ditch has a dark bed with low turf banks and can be crossed on foot. Use a river for a watercourse that needs an explicit crossing. Each feature accepts up to 40 segments totalling 2,000 map units.
+Draw hedges, vine rows and field drains as straight segments. Break them at lanes and farm entrances. For a vineyard, place several parallel rows three or four units apart. The vines follow the slope and leave gaps over water. A ditch has a dark bed with low turf banks and can be crossed on foot. Use a river for a watercourse that needs an explicit crossing. Each feature accepts up to 40 segments totalling 2,000 map units.
 
 For an earthwork, give the first scene in which the line exists, followed by two or more points. A row such as `[3,[-25,10],[-18,5],[-11,9]]` appears in scene 3 and remains visible through the end. Add a separate row for each later extension. Use up to 40 rows of 2–39 points each, with at most 2,000 map units of line in total. The map draws the banks in brown and leaves gaps at watercourses.
 
