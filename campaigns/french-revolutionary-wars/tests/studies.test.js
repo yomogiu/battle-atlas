@@ -5549,6 +5549,34 @@ test('The frigates reach opposite bows and then take different escape routes in 
   assert.deepEqual(unit(b, 'ai').pos[6], [17, -7]);
 });
 
+test('Sundheim forces the Schutter twice while the reserve is crossing the Rhine', () => {
+  const b = studies.get('sundheim');
+  const { pack } = b;
+  const { scenes, places } = pack;
+  assert(passes(scenes[2].paths.si, places['Lower bridge']));
+  assert(passes(scenes[3].paths.si, places['Lower bridge']));
+  assert.deepEqual(unit(b, 'du').pos[3], places['Boat bridge']);
+  assert(passes(scenes[4].paths.si, places.Sundheim));
+  assert.deepEqual(unit(b, 'ix').pos[4], places.IX);
+});
+
+test('At Kehl the pile bridge fails first and the last repair allows evacuation', () => {
+  const a = studies.get('kehl-approaches').pack.terrain.bridges;
+  assert.equal(bridgeType(a[2], 2), 'timber');
+  assert.equal(bridgeType(a[2], 3), 'broken');
+  assert.equal(bridgeType(a[0], 3), 'pontoon');
+  const { terrain, scenes, places } = studies.get('kehl-siege').pack;
+  assert.deepEqual([0, 1, 2, 7, 8, 9, 10].map(i => bridgeType(terrain.bridges[0], i)),
+    ['pontoon', 'broken', 'pontoon', 'broken', 'pontoon', 'pontoon', 'broken']);
+  assert(passes(scenes[6].paths.ss, places.Redan));
+  const escape = scenes[9].paths;
+  for (const id of ['gu', 'rs', 'ss', 'fo']) {
+    assert(passes(escape[id], places['Pontoon head']));
+    assert(passes(escape[id], places['Strasbourg bank']));
+  }
+  assert.equal(bridgeType(terrain.bridges[2], 9), 'broken');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
