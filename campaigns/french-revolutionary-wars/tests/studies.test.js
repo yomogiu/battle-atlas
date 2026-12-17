@@ -4174,6 +4174,24 @@ test('the mill bridges are restored while Pietole remains broken and San Giorgio
   assert.ok(scenes.every((s, i) => bridgeType(bridges[7], i) === 'broken'));
 });
 
+test('the Porto sortie brings the loads in before the guard, under cover of the upper lake boats', () => {
+  const b = studies.get('porto-sortie');
+  const p = b.pack.places;
+  assert.ok(unit(b, 'wa').pos[5][1] > p['Citadel gate'][1]);
+  assert.ok(unit(b, 'pe').pos[5][1] < p['Citadel gate'][1]);
+  assert.ok(passes(b.pack.scenes[6].paths.pe, p['Citadel gate']));
+  assert.ok(unit(b, 'sl').pos[4][0] < p['Upper quay'][0]);
+});
+test('the three columns outside Pradella remain in action after the parties from Migliaretto return', () => {
+  const b = studies.get('pradella');
+  assert.ok(unit(b, 'rt').pos[1][1] > b.pack.places['Mill bridge'][1]);
+  assert.ok(unit(b, 'rt').pos[5][1] < 0 && unit(b, 'ca').pos[5][1] < 0);
+  for (const id of ['fe', 'iv', 'me']) {
+    assert.ok(unit(b, id).pos[5][0] < b.pack.places['Pradella road'][0]);
+    assert.ok(unit(b, id).pos[7][0] >= b.pack.places.Hornwork[0]);
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
