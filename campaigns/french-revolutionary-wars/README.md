@@ -822,6 +822,16 @@ The island view uses a simplified outline from [Wessel and Smith, GSHHG 2.3.7](h
 
 [Thomas Jefferys’s 1775 chart](https://archive.org/details/dr_st-lucia-done-from-surveys-and-observations-made-by-the-english-whilst-in-00314065) shows Pigeon Island offshore and gives a separate plan of the Carénage. The chart predates the later defences. Compare the modern names at [GeoNames](https://www.geonames.org/) and the relief in [Mapzen’s terrain tiles](https://registry.opendata.aws/terrain-tiles/). Anse Feré suggests the general position of Morne Ferré. The fort, lower posts, ravine passage and the approach to the redoubt are schematic.
 
+### Guadeloupe, the approaches to Pointe-à-Pitre, 9–12 April 1794
+
+Compare the [dispatches of Grey and Jervis](https://www.thegazette.co.uk/London/issue/13657/data.pdf), [Willyams, pp. 85–92](https://www.gutenberg.org/cache/epub/38178/pg38178-images.html#Page_85) and [Collot’s account to the Convention, pp. 25–26](https://archive.org/details/bim_eighteenth-century_precis-des-evenemens-qui_collot-georges-henri-vi_1795/page/n26/mode/2up). The squadron list 794NXAF covers the expedition. The dispatches identify the ships at each landing.
+
+- [Les Saintes](battles/1794/les-saintes.json) follows Rogers with *Quebec*, *Ceres*, *Blanche* and *Rose*. Read **Blanhce** in the squadron list as *Blanche*. Collot’s 52 sails concern the wider fleet. The position of each flag above the anchorage is tentative.
+- [Le Gosier](battles/1794/gosier.json) follows Symes and George Grey from the transports to the camp. The image of [Grey’s dispatch, p. 449](https://www.thegazette.co.uk/London/issue/13657/data.pdf) reads **500 seamen and marines**. Jervis gives **400 seamen and 50 marines**, as does Willyams. At a quarter past five that afternoon Collot received La Folie’s report of the landing.
+- [Fleur d’Épée](battles/1794/fleur-epee.json) divides the six battalions among three routes. James [names Faulknor with Dundas](https://archive.org/details/navalhistorygre01chamgoog/page/n281/mode/2up). Follow the escaping boats relative to *Ceres* and the two gunboats. [Allan’s return dated 13 April](https://www.thegazette.co.uk/London/issue/13657/data.pdf#page=3) counts **67 killed, 55 wounded and 110 prisoners**. Willyams gives **250** losses. No initial garrison strength is inferred from either figure.
+
+[Bellin’s island chart and inset](https://archive.org/details/dr_carte-reduite-des-isles-de-guadeloupe-marie-galante-et-les-saintes-inset-12059108) show the entrance by Fort Louis and Îlet à Cochons. The [French heritage inventory](https://pop.culture.gouv.fr/notice/merimee/IA97100809) dates the conversion of the battery on Fleur d’Épée to Collot’s command and the completion of the permanent work to the Empire. Compare [Plan IGN](https://www.geoportail.gouv.fr/carte) for the modern district of Mascotte and the shape of Grande Baie.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 415 studies contain 19,752 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 418 studies contain 19,880 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 118 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 250 | 23 | 210 | 17 |
+| [1794](oob/1794.md) | 253 | 26 | 210 | 17 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 415 | 53 | 317 | 45 |
+| **Total** | 418 | 56 | 317 | 45 |
 
 ## 1792
 
@@ -189,8 +189,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 118 
 - [The return to La Cerisière](oob/1794.md#lantosque-1794) · 6 April 1794
 - [The capture of Oneglia](oob/1794.md#oneglia) · 6–11 April 1794
 - [Dagobert’s last expedition](oob/1794.md#montella) · 8–13 April 1794
+- [The capture of Les Saintes](oob/1794.md#les-saintes) · 9–10 April 1794
 - [The post on the Tenarda ridge](oob/1794.md#tenarda) · 9–10 April 1794
 - [The Colombier above La Giandola](oob/1794.md#giandola) · 10–15 April 1794
+- [The landing at Le Gosier](oob/1794.md#gosier) · 10–11 April 1794
+- [The storming of Fleur d’Épée](oob/1794.md#fleur-epee) · 12 April 1794
 - [The outpost above Triora](oob/1794.md#pellegrino) · 14–27 April 1794
 - [The passes above Ponte di Nava](oob/1794.md#ponte-nava) · 15–17 April 1794
 - [Eight columns from Le Cateau](oob/1794.md#eight-columns) · 16–19 April 1794

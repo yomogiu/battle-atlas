@@ -3288,6 +3288,22 @@ test('Saint Lucia keeps Pigeon Island separate and stops the light companies sho
   assert.deepEqual(unit(b, 'ed').pos[9], b.pack.places['Morne Fortuné']);
 });
 
+test('Grande-Terre distinguishes the 43rd company, three columns and the race to the Carénage', () => {
+  const s = studies.get('les-saintes');
+  for (const id of ['qu', 'ce', 'bl', 'rs']) assert.equal(unit(s, id).icon, 'ship');
+  const g = studies.get('gosier');
+  assert.match(unit(g, 'sy').roster[2].role, /One company/);
+  const b = studies.get('fleur-epee');
+  for (const [id, names] of [['ed', ['1st Grenadiers', '2nd Grenadiers']],
+    ['du', ['1st Light Infantry', '2nd Light Infantry']], ['sy', ['3rd Grenadiers', '3rd Light Infantry']]]) {
+    assert.deepEqual(unit(b, id).roster.slice(0, 2).map(r => r.name), names);
+  }
+  assert.deepEqual(unit(b, 'ed').pos[2], b.pack.places['Morne Mascot']);
+  assert.deepEqual(unit(b, 'ce').pos[5], b.pack.places['The narrows']);
+  assert.ok(unit(b, 'bo').pos[5][0] < b.pack.places.Carénage[0]);
+  assert.deepEqual(unit(b, 'ce').pos[6], b.pack.places.Carénage);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
