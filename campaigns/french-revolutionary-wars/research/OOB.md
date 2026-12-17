@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 547 studies contain 26,872 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 548 studies contain 26,941 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 58 | 14 | 44 | 0 |
-| **Total** | 547 | 85 | 402 | 60 |
+| [1796](oob/1796.md) | 59 | 14 | 45 | 0 |
+| **Total** | 548 | 85 | 403 | 60 |
 
 ## 1792
 
@@ -576,3 +576,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 - [The bridge at Bassano](oob/1796.md#ponte-vecchio) · 8 September 1796
 - [Battle of Cerea](oob/1796.md#cerea) · 10–11 September 1796
 - [Capitulation of Porto Legnago](oob/1796.md#legnago) · 11–13 September 1796
+- [Action of Castellaro](oob/1796.md#castellaro) · 12 September 1796

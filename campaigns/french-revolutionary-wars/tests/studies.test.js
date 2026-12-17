@@ -4435,6 +4435,18 @@ test('Juch releases the Cerea prisoners separately before the garrison leaves Le
   assert.ok(passes(scenes[6].paths.ga, places['Porto exit']));
 });
 
+test('Wurmser uses Villimpenta and Vogel reaches the rear before Charton forms square', () => {
+  const b = studies.get('castellaro');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[1].paths.wu, places.Villimpenta));
+  assert.ok(passes(scenes[1].paths.wu, places['Lower bridge']));
+  assert.ok(passes(scenes[2].paths.wu, places.Roncoferraro));
+  assert.equal(unit(b, 'fu').people, 2484);
+  assert.ok(distance(unit(b, 'vo').pos[5], places['Retreat road']) < 2);
+  assert.deepEqual(scenes[6].squares, ['ct']);
+  assert.ok(!unit(b, 'ct').pos[7]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
