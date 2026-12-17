@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 679 studies contain 33,245 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 680 studies contain 33,361 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -15,8 +15,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
-| [1799](oob/1799.md) | 1 | 0 | 0 | 1 |
-| **Total** | 679 | 116 | 493 | 70 |
+| [1799](oob/1799.md) | 2 | 0 | 0 | 2 |
+| **Total** | 680 | 116 | 493 | 71 |
 
 ## 1792
 
@@ -720,3 +720,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 
 ## 1799
 
 - [Siege of Jaffa](oob/1799.md#jaffa) · 3–10 March 1799
+- [Siege of Acre](oob/1799.md#acre) · 19 March – 21 May 1799
