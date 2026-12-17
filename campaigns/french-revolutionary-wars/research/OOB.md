@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 558 studies contain 27,498 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 560 studies contain 27,579 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 161 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 162 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 161 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 69 | 15 | 54 | 0 |
-| **Total** | 558 | 86 | 412 | 60 |
+| [1796](oob/1796.md) | 71 | 17 | 54 | 0 |
+| **Total** | 560 | 88 | 412 | 60 |
 
 ## 1792
 
@@ -587,3 +587,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 161 
 - [Combat of Nove](oob/1796.md#nove) · 6 November 1796
 - [Combat of San Martino](oob/1796.md#san-martino) · 11 November 1796
 - [Battle of Caldiero](oob/1796.md#caldiero) · 12 November 1796
+- [The crossing at Ronco](oob/1796.md#ronco) · 14–15 November 1796
+- [Arcole · the Porcile dike](oob/1796.md#porcile) · 15–17 November 1796

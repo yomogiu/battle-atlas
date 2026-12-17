@@ -4562,6 +4562,30 @@ test('the 75th deploys before covering the retirement over the Illasi', () => {
   for (const id of ['au', 'vn', 'du', 'la']) assert.ok(arrival(id) < arrival('ro'));
 });
 
+test('the 51st crosses by raft before the bridge at Ronco opens, then only the 18th Line comes back', () => {
+  const b = studies.get('ronco');
+  const { terrain, places, scenes } = b.pack;
+  assert.equal(bridgeType(terrain.bridges[0], 1), 'absent');
+  assert.ok(passes(scenes[1].paths.fi, places['Raft passage']));
+  assert.equal(bridgeType(terrain.bridges[0], 2), 'pontoon');
+  assert.ok(passes(scenes[4].paths.ma, places['Zerpa bend']));
+  for (const id of ['ln', 'li']) assert.ok(passes(scenes[4].paths[id], places['Boat bridge']));
+  assert.ok(passes(scenes[5].paths.ln, places['Boat bridge']));
+  assert.ok(unit(b, 'li').pos[5][0] > places['Chiave Nova'][0]);
+});
+
+test('the two roads at Bova and the return from Porcile stay distinct', () => {
+  const b = studies.get('porcile');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[2].paths.fl, places.Bova));
+  assert.ok(passes(scenes[4].paths.gd, places.Porcile));
+  assert.ok(passes(scenes[5].paths.gd, places['Ronco bridge']));
+  assert.ok(passes(scenes[6].paths.gd, places['Ronco bridge']));
+  assert.ok(passes(scenes[7].paths.gr, places.Reeds));
+  assert.equal(unit(b, 'dr').people, 20);
+  for (const id of ['dr', 'at']) assert.ok(passes(scenes[11].paths[id], places.Porcile));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4596,6 +4620,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['ronco', ['Raft passage']],
   ['fontaniva', ['Old bed ford', 'Upper ford', 'Lower ford', 'Cavalry ford']],
   ['bassano-november', ['Upper ford']],
   ['lavis', ['Cavalry ford']],
