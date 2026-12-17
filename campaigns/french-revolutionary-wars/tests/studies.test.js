@@ -3647,6 +3647,44 @@ test('at Carnac the carts precede the rear guard and the first sortie reverses d
   assert.ok(unit(a, 'dh').pos.at(-1)[1] > south);
 });
 
+test('Sainte-Barbe keeps the failed diversion apart from the diagonal march', () => {
+  const a = studies.get('sainte-barbe');
+  assert.ok(unit(a, 'la').pos[3]);
+  assert.equal(unit(a, 'la').pos[4], null);
+  assert.ok(unit(a, 'dh').pos[4][0] < unit(a, 'dr').pos[4][0]);
+  assert.ok(unit(a, 'dr').pos[4][0] < unit(a, 'he').pos[4][0]);
+  for (const id of ['dr', 'he']) assert.ok(unit(a, id).pos[6][0] < unit(a, id).pos[5][0]);
+  assert.ok(unit(a, 'lv').pos[6][0] > unit(a, 'he').pos[6][0]);
+  const rear = unit(a, 'dh').pos;
+  assert.ok(rear[9][1] < rear[10][1] && rear[10][1] < rear[11][1]);
+  assert.ok(unit(a, 'wo').pos[11][1] >= a.pack.places['Fort Penthièvre'][1]);
+});
+
+test('Mesnage reaches the high battery while the bay column is falling back', () => {
+  const b = studies.get('penthievre-night');
+  const x = b.pack.places['Fort Penthièvre'][0];
+  assert.ok(unit(b, 'me').pos[5][0] < x && unit(b, 'hu').pos[5][0] > x);
+  assert.ok(unit(b, 'hu').pos[6][1] < unit(b, 'hu').pos[4][1]);
+  assert.ok(unit(b, 'ba').pos[7]);
+  assert.equal(unit(b, 'fl').pos[9], null);
+  assert.ok(unit(b, 'se').pos[9] && unit(b, 'at').pos[10]);
+  assert.deepEqual(unit(b, 'gr').pos.at(-1), b.pack.places['Fort Penthièvre']);
+  assert.deepEqual(unit(b, 'hu').pos.at(-1), b.pack.places.Kerhostin);
+});
+
+test('the final Quiberon pursuit leaves a guard and distinguishes both embarkations', () => {
+  const b = studies.get('quiberon');
+  const t = b.pack.terrain;
+  assert.deepEqual(t.coasts, studies.get('penthievre').pack.terrain.coasts);
+  assert.deepEqual(t.mills[0], b.pack.places['The mill']);
+  assert.ok(unit(b, 'fg').pos.every(p => distance(p, b.pack.places['Fort Penthièvre']) === 0));
+  assert.ok(unit(b, 'or').pos[2][1] < unit(b, 'ke').pos[2][1]);
+  assert.deepEqual(unit(b, 'pu').pos[4], b.pack.places['Port-Haliguen']);
+  assert.equal(unit(b, 'pu').pos[5], null);
+  assert.ok(unit(b, 'po').pos[5]);
+  assert.ok(distance(unit(b, 'so').pos[10], unit(b, 'ho').pos[10]) < 6);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

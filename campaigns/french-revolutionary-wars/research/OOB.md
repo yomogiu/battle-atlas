@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 468 studies contain 22,920 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 471 studies contain 23,122 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 135 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 136 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
-| [1795](oob/1795.md) | 35 | 3 | 18 | 14 |
-| **Total** | 468 | 63 | 351 | 54 |
+| [1795](oob/1795.md) | 38 | 3 | 19 | 16 |
+| **Total** | 471 | 63 | 352 | 56 |
 
 ## 1792
 
@@ -489,6 +489,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 135 
 - [The retreat from Carnac](oob/1795.md#carnac-retreat) · 6–8 July 1795
 - [Combat of Irurtzun](oob/1795.md#irurtzun) · 6 July 1795
 - [The race for Vitoria and Bilbao](oob/1795.md#vitoria) · 12–19 July 1795
+- [The attack on Sainte-Barbe](oob/1795.md#sainte-barbe) · 15–16 July 1795
+- [The night at Fort Penthièvre](oob/1795.md#penthievre-night) · 20–21 July 1795
+- [The end of the Quiberon expedition](oob/1795.md#quiberon) · 21 July 1795
 - [The bridge at Miranda de Ebro](oob/1795.md#miranda) · 22 July – 5 August 1795
 - [Combat at Ollaregi](oob/1795.md#ollaregi) · 22 July 1795
 - [The capitulation of Bellver](oob/1795.md#bellver-1795) · 25–27 July 1795
