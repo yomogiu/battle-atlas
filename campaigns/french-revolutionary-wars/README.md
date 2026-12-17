@@ -1550,6 +1550,12 @@ At [Breisach](battles/1796/breisach.json), [Decaen](https://archive.org/details/
 
 Moreau identifies Abbatucci and Laboissière. Their respective approaches follow the right and center in the army list for 21 October. The street corners and gun sites are illustrative. The [southern exit](https://de.wikipedia.org/wiki/Breisacher_Tor) and the [old wooden crossing](https://de.wikipedia.org/wiki/Kronenbr%C3%BCcke) follow the Basel trade route by Gartenstraße. Saint-Cyr identifies the gate by the road to Huningue. After [an hour’s halt](https://archive.org/details/memoirescampag04gouv/page/n45/mode/2up) the center moved first, its left having farthest to go.
 
+### Krozingen and the three roads south, 21–22 October
+
+[The march to Schliengen](battles/1796/krozingen.json) starts on the routes to the Neumagen. [Reynier’s order](https://archive.org/details/memoirescampag04gouv/page/n244/mode/2up) places the reserve at Tiengen until Saint-Cyr reaches his new line. It then lists Heitersheim, Bremgarten and Weinstetten. [Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n45/mode/2up) gives Eschbach in place of Bremgarten for the actual quarters.
+
+[Charles’s three routes](https://archive.org/details/11751330bsb/page/n293/mode/2up) are the Rhine road, the main road with the guns and reserve, and Ferino’s route along the foothills through Staufen, Dottingen, Britzingen and Niederweiler. Charles does not name the divisions on the first two roads. On 22 October his left reached Heitersheim and his advance guard reached Müllheim. [The outposts](https://archive.org/details/11751330bsb/page/n294/mode/2up) extended from Steinenstadt into the hills. Six battalions and two cavalry regiments detached for Kehl were unavailable at Schliengen.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

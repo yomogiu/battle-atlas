@@ -5367,6 +5367,19 @@ test('Both Freiburg rear guards use the southern gate after the trains and the m
   assert.deepEqual(scenes[5].flashes.map(f => f[0]), [0, 1]);
 });
 
+test('The Krozingen withdrawal separates the Rhine road, highway and foothill column', () => {
+  const b = studies.get('krozingen');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 're').pos[1], places.Tiengen);
+  assert.deepEqual(unit(b, 're').pos[2], places.Heitersheim);
+  assert(passes(scenes[3].paths.ri, places.Bremgarten));
+  assert(passes(scenes[3].paths.pa, places.Buggingen));
+  assert(passes(scenes[4].paths.fe, places.Britzingen));
+  assert.deepEqual(unit(b, 'fe').pos[4], places.Niederweiler);
+  assert.deepEqual(unit(b, 'co').pos[4], places.Hartheim);
+  assert.deepEqual(unit(b, 'ad').pos[4], places.Müllheim);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
