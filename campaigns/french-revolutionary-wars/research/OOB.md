@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 459 studies contain 22,324 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 463 studies contain 22,653 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 133 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 135 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
-| [1795](oob/1795.md) | 26 | 1 | 16 | 9 |
-| **Total** | 459 | 61 | 349 | 49 |
+| [1795](oob/1795.md) | 30 | 3 | 18 | 9 |
+| **Total** | 463 | 63 | 351 | 49 |
 
 ## 1792
 
@@ -475,7 +475,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 133 
 - [Battle of Genoa](oob/1795.md#genoa-1795) · 14 March 1795
 - [The surrender of Luxembourg](oob/1795.md#luxembourg-1795) · 15 April – 12 June 1795
 - [The May action at Pontós](oob/1795.md#pontos) · 25–26 May 1795
+- [The chase to Belle-Île](oob/1795.md#belle-ile) · 8–16 June 1795
 - [Battle of Bàscara](oob/1795.md#bascara) · 14 June 1795
+- [Cornwallis’s retreat](oob/1795.md#cornwallis-retreat) · 16–17 June 1795
+- [An escort turns to chase](oob/1795.md#groix-chase) · 18–23 June 1795
+- [Battle of Groix](oob/1795.md#groix) · 23 June 1795
 - [The crossing of the Deba](oob/1795.md#deba) · 28–30 June 1795
 - [The return to Lekunberri](oob/1795.md#lekunberri-1795) · 1–3 July 1795
 - [Combat of Irurtzun](oob/1795.md#irurtzun) · 6 July 1795

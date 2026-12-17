@@ -3564,6 +3564,40 @@ test('Genoa separates the sailing list, line of battle, relief and captured ship
   }
 });
 
+test('the Belle-Île convoy takes Kingfisher away before Cornwallis turns to save Mars', () => {
+  const a = studies.get('belle-ile');
+  const b = studies.get('cornwallis-retreat');
+  assert.ok(unit(a, 'ki').pos[6]);
+  assert.equal(unit(a, 'ki').pos[7], null);
+  assert.equal(unit(b, 'ki'), undefined);
+  assert.deepEqual(b.pack.orderOfBattle.sides.map((s) => s.vessels), [12, 5]);
+  const order = (i) => ['ro', 'br', 'be', 'tr', 'ma']
+    .sort((a, c) => unit(b, a).pos[i][1] - unit(b, c).pos[i][1]);
+  assert.deepEqual(order(4), ['br', 'ro', 'be', 'tr', 'ma']);
+  assert.deepEqual(order(6), ['br', 'be', 'ro', 'tr', 'ma']);
+  for (const id of ['ro', 'tr']) {
+    const gap = (i) => distance(unit(b, id).pos[i], unit(b, 'ma').pos[i]);
+    assert.ok(gap(9) < gap(8));
+  }
+});
+
+test('Groix separates the escort and the three distinct surrenders', () => {
+  const a = studies.get('groix-chase');
+  const b = studies.get('groix');
+  assert.ok(unit(a, 'su').pos.at(-1));
+  assert.equal(unit(b, 'su'), undefined);
+  assert.deepEqual(b.pack.orderOfBattle.sides.map((s) => s.vessels), [12, 14]);
+  for (const [ship, prize, i] of [['fm', 'fp', 5], ['al', 'ap', 6], ['ti', 'tp', 7]]) {
+    assert.deepEqual(unit(b, ship).pos[i], unit(b, prize).pos[i + 1]);
+    assert.equal(unit(b, ship).pos[i + 1], null);
+    assert.equal(unit(b, prize).pos[i], null);
+  }
+  const point = b.pack.places['Pointe de Pen-Men'];
+  assert.ok(b.story[11].paths.rg.some(([, x, z]) => distance([x, z], point) < 9));
+  assert.ok(unit(b, 'tp').pos[11]);
+  assert.ok(unit(b, 'pe').pos.at(-1)[0] > point[0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
