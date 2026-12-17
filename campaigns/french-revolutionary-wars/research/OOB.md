@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 505 studies contain 24,937 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 506 studies contain 24,982 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 151 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 152 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 151 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 16 | 8 | 8 | 0 |
-| **Total** | 505 | 79 | 366 | 60 |
+| [1796](oob/1796.md) | 17 | 8 | 9 | 0 |
+| **Total** | 506 | 79 | 367 | 60 |
 
 ## 1792
 
@@ -534,3 +534,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 151 
 - [Vico and the Brichetto](oob/1796.md#brichetto) · 21 April 1796
 - [Stengel beyond the Ellero](oob/1796.md#ellero) · 21 April 1796
 - [Battle of Mondovì](oob/1796.md#mondovi) · 21 April 1796
+- [The armistice of Cherasco](oob/1796.md#cherasco) · 22–28 April 1796

@@ -4005,6 +4005,18 @@ test('Chaffardon turns Stengel before the 20th passes the Ellero', () => {
   assert.ok(distance(unit(b, 'wo').pos.at(-1), b.pack.places.Carassone) < 2);
 });
 
+test('Brempt leaves Cherasco before the garrison and Masséna waits for repairs', () => {
+  const b = studies.get('cherasco');
+  const span = b.pack.terrain.bridges[4];
+  assert.equal(b.pack.orderOfBattle.sides[1].units.find(u => u.id === 'ga').people, 760 + 30);
+  assert.ok(unit(b, 'br').pos[4][1] < -60 && unit(b, 'ga').pos[4][1] > -55);
+  assert.equal(bridgeType(span, 4), 'pontoon');
+  assert.equal(bridgeType(span, 5), 'beams');
+  assert.equal(bridgeType(span, 6), 'pontoon');
+  assert.ok(unit(b, 'ma').pos[6][1] > -55 && unit(b, 'ma').pos[7][1] < -95);
+  assert.ok(distance(unit(b, 'hq').pos[8], b.pack.places['Salmatoris palace']) < 3);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4039,6 +4051,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['cherasco', ['Alba ferry']],
   ['ellero', ['Ford of the Ellero']],
   ['mondovi', ['Prata crossing', 'Cavalry ford', 'Moline ford', 'Ellero ford']],
   ['san-michele', ['Ford below the farm', 'Return through the torrent']],
