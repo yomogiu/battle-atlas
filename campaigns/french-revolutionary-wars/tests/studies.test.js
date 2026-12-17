@@ -4633,6 +4633,30 @@ test('Arcole joins all four close views and preserves the order of the first and
   assert.equal(unit(b, 'es').people, 25);
 });
 
+test('Colaud and Lefebvre reach opposite banks before the march on Uckerath', () => {
+  const b = studies.get('siegburg');
+  const { scenes, places } = b.pack;
+  const fords = scenes[1].paths;
+  assert(passes(fords.co, places['Meindorf ford']));
+  assert(passes(fords.me, places['Menden ford']));
+  assert(passes(scenes[2].paths.le, places['Lower Agger']));
+  assert(passes(scenes[2].paths.lo, places['Lohmar passage']));
+  assert(unit(b, 'co').pos[6][1] > places.Hennef[1]);
+  assert(unit(b, 'le').pos[6][1] < places.Happerschoß[1]);
+  for (const id of ['le', 'lo'])
+    assert(passes(scenes[7].paths[id], places['Blankenberg passage']));
+});
+
+test('Gottesheim joins short of the pass while Finke reaches the Neustadt crossing', () => {
+  const b = studies.get('kircheib-june');
+  const { places } = b.pack;
+  for (const id of ['ki', 'go']) assert(unit(b, id).pos[3][0] > places.Pass[0]);
+  assert(unit(b, 'fr').pos[3][0] < places.Pass[0]);
+  assert(unit(b, 'fi').pos[3][1] > places['Neustadt bridge'][1]);
+  assert(unit(b, 'fi').pos[4][1] < places['Neustadt bridge'][1]);
+  assert.deepEqual(unit(b, 'go').pos[5].slice(0, 2), places.Wissen.slice(0, 2));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4667,6 +4691,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['siegburg', ['Meindorf ford', 'Menden ford', 'Lower Agger', 'Lohmar passage', 'Blankenberg passage']],
   ['arcole', ['Albaredo ferry']],
   ['alpone', ['Vial crossing']],
   ['ronco', ['Raft passage']],

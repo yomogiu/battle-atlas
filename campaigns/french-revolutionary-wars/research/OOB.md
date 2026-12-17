@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 563 studies contain 27,754 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 565 studies contain 27,809 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 162 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 165 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 162 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 74 | 20 | 54 | 0 |
-| **Total** | 563 | 91 | 412 | 60 |
+| [1796](oob/1796.md) | 76 | 20 | 56 | 0 |
+| **Total** | 565 | 91 | 414 | 60 |
 
 ## 1792
 
@@ -548,6 +548,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 162 
 - [The approach to the Mincio](oob/1796.md#mincio) · 28–30 May 1796
 - [Battle of Borghetto](oob/1796.md#borghetto) · 30 May 1796
 - [The retreat from Valeggio](oob/1796.md#valeggio) · 30–31 May 1796
+- [The crossing of the Sieg](oob/1796.md#siegburg) · 1–2 June 1796
+- [The missed junction at Kircheib](oob/1796.md#kircheib-june) · 3 June 1796
 - [The investment of Mantua](oob/1796.md#mantua-posts) · 3–4 June 1796
 - [The mills of Cerese](oob/1796.md#cerese) · 4–8 June 1796
 - [The first siege of Mantua](oob/1796.md#mantua) · 4 June – 1 August 1796
