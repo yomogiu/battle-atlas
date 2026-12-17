@@ -2,7 +2,7 @@ import { drawBridge } from './bridges.js';
 import { attachChanges } from './changes.js';
 import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
 import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water, winterBank } from '../rendering/materials.js';
-import { house, postMill } from './buildings.js';
+import { church, house, postMill } from './buildings.js';
 import { coastMesh, landDepth } from './coast.js';
 import { raisedSurface } from './causeways.js';
 import { marshGround } from './marsh.js';
@@ -202,6 +202,9 @@ function makeField(spec, step = 0) {
   }
   for (const [x, z] of spec.mills || []) {
     if (dry(x, z, 3.6)) postMill(W, x, z);
+  }
+  for (const [x, z] of spec.churches || []) {
+    if (dry(x, z, 5.8)) church(W, x, z);
   }
   // Draw field boundaries last so adding them never moves an existing tree or house.
   for (const [x, z, u, v] of spec.hedges || []) {

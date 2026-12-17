@@ -75,7 +75,13 @@ export async function exerciseWorkshop(page, downloadJSON, offline) {
   await mappedRow.getByLabel('Role or command').fill('Battalion');
   await field('East offset').last().fill('5');
   await field('South offset').last().fill('6');
+  await tab('overview');
+  await field('Add map feature').selectOption('churches');
+  const church = page.locator('#fields').getByText('churches', { exact: true });
+  await church.locator('xpath=following-sibling::*[2]').getByLabel('Shape').fill('[51, 25]');
+  await page.getByRole('button', { name: 'Apply and return' }).click();
   const saved = await read();
+  assert.deepEqual(saved.terrain.churches, [[51, 25]]);
   const u = unit(saved);
   assert.deepEqual(saved.orderOfBattle.sides[0].commanders, ['A. North', 'B. West']);
   assert.equal(saved.orderOfBattle.sides[0].commandNote, 'Command changed overnight.');

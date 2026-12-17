@@ -87,4 +87,46 @@ function postMill(W, x, z, siding = '#a87248', west = false) {
   }
 }
 
-export { house, postMill };
+// A small landmark for a church or chapel. Fixed materials avoid advancing
+// the field's random sequence and changing nearby trees or hedges.
+function church(W, x, z) {
+  const h = W.terrain(x, z);
+  const stone = '#d6b787', lime = '#ffe5b3', trim = '#824330';
+  const roof = (cx, width, depth, base, rise, ridge, material) => {
+    const corners = (a, b, y) => [
+      [cx - a, z - b, y], [cx + a, z - b, y],
+      [cx + a, z + b, y], [cx - a, z + b, y],
+    ];
+    const eaves = corners(width / 2, depth / 2, base);
+    const top = corners(ridge / 2, 0.15, base + rise);
+    for (let i = 0; i < 4; i++) {
+      const j = (i + 1) % 4;
+      W.face([top[i], top[j], eaves[j], eaves[i]], material);
+    }
+    W.ground(cx - ridge / 2, z - 0.15, ridge, 0.3, base + rise, material);
+  };
+  // Nave, lancet windows and a lower chancel on the east end.
+  W.block(x - 4.9, z - 2.7, 9.8, 5.4, h - 4, h + 0.4, stone);
+  W.block(x - 3, z - 2.6, 6.5, 5.2, h + 0.4, h + 5.5, lime);
+  W.block(x + 3.5, z - 1.9, 1.4, 3.8, h + 0.4, h + 4.5, lime);
+  roof(x + 4, 2.4, 4.5, h + 4.5, 2, 0.5, slate[6]);
+  for (const a of [-0.6, 1.1, 2.8]) {
+    W.block(x + a - 0.32, z - 2.65, 0.64, 5.3, h + 2, h + 4.6, towerSlot);
+  }
+  roof(x + 0.25, 7.2, 6, h + 5.5, 3.2, 5.8, slate[7]);
+  // West tower with paired openings, spire and finial.
+  const t = x - 3.1;
+  W.block(t - 1.8, z - 1.8, 3.6, 3.6, h + 0.4, h + 10.7, lime);
+  W.wall(t - 1.85, z + 0.75, t - 1.85, z - 0.75, h + 0.4, h + 3.5, door);
+  W.block(t - 2, z - 2, 4, 4, h + 7.6, h + 8, stone);
+  for (const a of [-0.8, 0.3]) {
+    W.block(t + a, z - 1.85, 0.5, 3.7, h + 8.35, h + 10.25, towerSlot);
+    W.block(t - 1.85, z + a, 3.7, 0.5, h + 8.35, h + 10.25, towerSlot);
+  }
+  W.block(t - 2.1, z - 2.1, 4.2, 4.2, h + 10.7, h + 11.1, trim);
+  roof(t, 4.2, 4.2, h + 11.1, 5.2, 0.3, slate[2]);
+  W.block(t - 0.2, z - 0.2, 0.4, 0.4, h + 16.2, h + 17.7, trim);
+  W.block(t - 0.75, z - 0.2, 1.5, 0.4, h + 16.8, h + 17.15, trim);
+}
+
+export { church, house, postMill };
