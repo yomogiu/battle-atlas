@@ -4532,6 +4532,36 @@ test('the party in trouble at Mori crosses only after the beam is laid', () => {
   for (const id of ['ga', 'su']) assert.ok(passes(scenes[5].paths[id], places['Below Mori']));
 });
 
+test('the pursuit crosses the Fibbio but stops at the stone bridge until the night', () => {
+  const { scenes, places, terrain } = studies.get('san-martino').pack;
+  assert.ok(passes(scenes[3].paths.li, places['Fibbio bridge']));
+  assert.equal(bridgeType(terrain.bridges[1], 4), 'stone');
+  assert.ok(scenes[4].paths.li.every(([, x]) => x < places['Vago bridge'][0]));
+  assert.ok(passes(scenes[6].paths.li, places['Vago bridge']));
+});
+
+test('at Caldiero Dupuy turns Colognola before the arrival of the three columns', () => {
+  const b = studies.get('caldiero');
+  const { scenes, places } = b.pack;
+  const path = scenes[2].paths.du;
+  assert.ok(passes(path, places['Heights of Colognola']));
+  assert.deepEqual(path.at(-1).slice(1), places.Colognola);
+  assert.ok(passes(scenes[2].paths.la, places['Monte Zovo']));
+  for (const id of ['br', 'sc', 'pr']) {
+    assert.ok(!unit(b, id).pos[4]);
+    assert.ok(unit(b, id).pos[5]);
+  }
+  assert.ok(passes(scenes[9].paths.ga, places['La Rotta']));
+});
+
+test('the 75th deploys before covering the retirement over the Illasi', () => {
+  const b = studies.get('caldiero');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[9].paths.ro, places['Rally ground']));
+  const arrival = id => scenes[10].paths[id].find(([, x, z]) => x === places['Illasi bridge'][0] && z === places['Illasi bridge'][1])[0];
+  for (const id of ['au', 'vn', 'du', 'la']) assert.ok(arrival(id) < arrival('ro'));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
