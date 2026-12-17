@@ -1279,6 +1279,15 @@ On [the Neuwied and Limburg map](battles/1796/neuwied-june.json) watch the race 
 
 [The line at Hadamar](https://archive.org/details/mmoirespourserv00jourgoog/page/n49/mode/2up) explains Jourdan’s intended attack on the crossings around Limburg. [Soult’s recollection](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n320/mode/2up) puts some of the arrivals two days later. The last scene shows the positions before the planned attack. The crossings Jourdan ordered for the 17th never took place as intended.
 
+### Wetzlar, 15 June 1796
+
+Follow the [two approaches to Wetzlar](battles/1796/wetzlar.json) to the position at four. On the right the French have just taken Altenberg Abbey on the third attempt. On the left they hold the [heights above the Dill](battles/1796/altenstaedten.json). The smaller map shows why Charles chose this part of the plateau and how far the Saxons had to come from camp. [The account on pp. 80–82](https://archive.org/details/vol2principesdel00char/page/n91/mode/2up) gives six squadrons in the order, three on the flank and two in front. The sixth remains unplaced.
+
+There are two useful checks on 796FDA in the [foldout for 15 June](https://archive.org/details/vol2principesdel00char/page/n87/mode/2up).
+
+* The return covers the Lower Rhine army. It includes units as far away as the lower Lahn. The 45,243 infantry and 18,493 cavalry give the printed total of 63,736. The transcription prints 63,493 on its last page. Neither total is a strength for Wetzlar.
+* Read Anhalt-Zerbst across to the squadron column. Compare Zeschwitz’s Kurland dragoons and carabiniers with the light horse and hussars named in [the pursuit at Berghausen](https://archive.org/details/vol2principesdel00char/page/n93/mode/2up). The map follows the commander without identifying the squadrons. The transcription cites Charles and cannot count as independent corroboration.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

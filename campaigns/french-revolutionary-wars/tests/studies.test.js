@@ -4690,6 +4690,21 @@ test('Grenier crosses in boats a day before the army bridge is ready at Neuwied'
   assert(unit(b, 'rs').pos[7][0] > places.Hadamar[0]);
 });
 
+test('Wetzlar keeps the abbey assaults apart from the attack along the Dill', () => {
+  const b = studies.get('wetzlar');
+  const abbey = b.pack.places['Altenberg Abbey'];
+  assert.deepEqual(unit(b, 'ri').pos[3].slice(0, 2), abbey.slice(0, 2));
+  assert.deepEqual(unit(b, 'sr').pos[7].slice(0, 2), abbey.slice(0, 2));
+  assert.equal(b.pack.orderOfBattle.verification.nafziger.coverage, 'direct');
+  const close = studies.get('altenstaedten');
+  const { places, scenes } = close.pack;
+  assert(passes(scenes[1].paths.fl, places['Dill bank']));
+  assert(passes(scenes[1].paths.fr, places.Ravine));
+  assert(unit(close, 'we').pos[2][1] > places['Altstädten heights'][1]);
+  assert.deepEqual(unit(close, 'we').pos[4].slice(0, 2), places['Altstädten heights'].slice(0, 2));
+  assert(passes(scenes[4].paths.in, places['Passage through the wood']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
