@@ -5882,6 +5882,22 @@ test('Castlebar separates the forward pairs, the town guns and the two stages of
   assert.deepEqual(unit(b, 'sg').pos[9], places['Road to Hollymount']);
 });
 
+test('Ballinamuck separates the two surrenders and keeps Cornwallis off the field', () => {
+  const b = studies.get('ballinamuck');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'sa').pos[0], places['Croppies Gap']);
+  assert(scenes[2].exit.includes('sa'));
+  assert(passes(scenes[2].paths.cp, places['Valley road']));
+  assert.deepEqual(unit(b, 'jo').pos[4], places['Bog below the fork']);
+  assert(passes(scenes[6].paths.ca, places['Covered approach']));
+  assert.deepEqual(unit(b, 'li').pos[7], places['Western brow']);
+  assert.deepEqual(unit(b, 're').pos[8], places['Croppies Gap']);
+  assert.deepEqual(unit(b, 'hu').pos[8], places['Ground behind the crest']);
+  assert(scenes[9].exit.includes('hu'));
+  assert.deepEqual(unit(b, 'mg').pos[9], places['Bog edge']);
+  assert(!b.pack.orderOfBattle.sides[1].commanders.includes('Cornwallis'));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
