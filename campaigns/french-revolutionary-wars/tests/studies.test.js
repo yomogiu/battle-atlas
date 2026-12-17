@@ -5817,6 +5817,25 @@ test('Shubra Khit puts two squares beyond the channel and keeps a reserve on the
   assert.deepEqual(unit(b, 'za').pos[9], places.Bivouac);
 });
 
+test('the Pyramids separates the circuit of Bashtil from the attack by the Nile', () => {
+  const b = studies.get('pyramids');
+  const { scenes, places, orderOfBattle } = b.pack;
+  const left = ['de', 're', 'du', 'vi', 'bo'].map(key => unit(b, key).pos[1][0]);
+  assert.deepEqual(left, left.toSorted((x, y) => x - y));
+  const vial = orderOfBattle.sides[0].units.find(u => u.id === 'vi');
+  assert.deepEqual(vial.roster.map(u => u.name), ['22nd Light Demi-Brigade', '13th Line Demi-Brigade']);
+  assert(passes(scenes[2].paths.in, places['Open interval']));
+  assert(passes(scenes[2].paths.dy, places.Dyke));
+  assert.deepEqual(unit(b, 'ou').pos[3], places['Garden wall']);
+  assert.deepEqual(unit(b, 'dy').pos[4], places.Mosque);
+  assert(passes(scenes[7].paths.vg, places['Rear angle']));
+  assert(passes(scenes[7].paths.bo, places['North works']));
+  assert.deepEqual(unit(b, 'ma').pos[8], places['Nile gate']);
+  assert.equal(unit(b, 'pe').pos[9], null);
+  assert.deepEqual(unit(b, 'du').pos[10], places['Bulaq al-Dakrur']);
+  assert.deepEqual(unit(b, 'ib').pos[10], places['Road to Syria']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
