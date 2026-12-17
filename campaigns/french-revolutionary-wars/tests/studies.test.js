@@ -3624,6 +3624,29 @@ test('the reconnaissance stops at Saint-Goustan before the later crossings at Au
   assert.ok(unit(b, 'va').pos[4][0] > x && unit(b, 'va').pos[5][0] < x);
 });
 
+test('the approaches to Penthièvre converge before the prisoners leave for Quiberon', () => {
+  const a = studies.get('penthievre');
+  const [x, z] = a.pack.places['Fort Penthièvre'];
+  assert.equal(a.pack.orderOfBattle.sides[0].people, 450);
+  assert.ok(unit(a, 'dh').pos[7][1] < z);
+  assert.ok(unit(a, 'le').pos[7][1] > z);
+  assert.equal(unit(a, 'fl').pos[7], null);
+  assert.deepEqual(unit(a, 'fo').pos[9], [x, z]);
+  assert.deepEqual(unit(a, 'pr').pos[9], a.pack.places['Church of Quiberon']);
+  assert.equal(unit(a, 'of').pos[9], null);
+  assert.ok(unit(a, 'of').pos[10]);
+});
+
+test('at Carnac the carts precede the rear guard and the first sortie reverses direction', () => {
+  const a = studies.get('carnac-retreat');
+  assert.deepEqual(a.pack.terrain.coasts, studies.get('carnac').pack.terrain.coasts);
+  const south = a.pack.places['Fort Penthièvre'][1];
+  assert.ok(unit(a, 'ct').pos[6][1] > south && unit(a, 'ge').pos[6][1] < south);
+  assert.equal(unit(a, 'ct').pos[9], null);
+  assert.ok(unit(a, 'ch').pos[10][1] < unit(a, 'dh').pos[10][1]);
+  assert.ok(unit(a, 'dh').pos.at(-1)[1] > south);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 466 studies contain 22,792 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 468 studies contain 22,920 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 135 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -11,8 +11,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 135 
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
-| [1795](oob/1795.md) | 33 | 3 | 18 | 12 |
-| **Total** | 466 | 63 | 351 | 52 |
+| [1795](oob/1795.md) | 35 | 3 | 18 | 14 |
+| **Total** | 468 | 63 | 351 | 54 |
 
 ## 1792
 
@@ -481,10 +481,12 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 135 
 - [An escort turns to chase](oob/1795.md#groix-chase) · 18–23 June 1795
 - [Battle of Groix](oob/1795.md#groix) · 23 June 1795
 - [The landing at Carnac](oob/1795.md#carnac) · 25–28 June 1795
+- [The first surrender of Fort Penthièvre](oob/1795.md#penthievre) · 27 June–5 July 1795
 - [Hoche reconnoitres the Auray road](oob/1795.md#pont-sal) · 27–30 June 1795
 - [The crossing of the Deba](oob/1795.md#deba) · 28–30 June 1795
 - [The inland fighting at Auray and Landévant](oob/1795.md#auray-1795) · 30 June – 5 July 1795
 - [The return to Lekunberri](oob/1795.md#lekunberri-1795) · 1–3 July 1795
+- [The retreat from Carnac](oob/1795.md#carnac-retreat) · 6–8 July 1795
 - [Combat of Irurtzun](oob/1795.md#irurtzun) · 6 July 1795
 - [The race for Vitoria and Bilbao](oob/1795.md#vitoria) · 12–19 July 1795
 - [The bridge at Miranda de Ebro](oob/1795.md#miranda) · 22 July – 5 August 1795
