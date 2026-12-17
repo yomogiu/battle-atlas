@@ -5009,6 +5009,37 @@ test('Ferino takes the Paar bend before the retreat splits', () => {
   assert(!unit(b, 'de').pos[6]);
 });
 
+test('the Puch charge crosses the stream before the French converge from two directions', () => {
+  const { scenes, places } = studies.get('puch').pack;
+  assert(passes(scenes[1].paths.av, places['Meadow crossing']));
+  assert(passes(scenes[2].paths.gu, places['Guns on the crest']));
+  assert(passes(scenes[4].paths.ca, [-15, -4]));
+  assert(passes(scenes[4].paths.ch, [2, -10]));
+  assert.deepEqual(unit(studies.get('puch'), 'av').pos[5], [-10, -36]);
+});
+test('two attempts from Langenbruck precede Puch and one follows it before the chapel changes hands', () => {
+  const b = studies.get('langenbruck');
+  const { scenes, places, terrain } = b.pack;
+  assert.deepEqual(terrain.churches[0], places['Sankt Kastl']);
+  for (const i of [2, 3, 5]) {
+    const route = scenes[i].paths.co;
+    assert(route.some(([, , z]) => z >= 12));
+    assert(route.at(-1)[2] < 0);
+  }
+  assert(passes(scenes[4].paths.ca, places['Wet ground']));
+  assert(!unit(b, 'ba').pos[4]);
+  assert(passes(scenes[6].paths.ba, places['Path to the chapel']));
+});
+test('at Geisenfeld the two posts fall back while Delmas covers the separate Paar crossing', () => {
+  const b = studies.get('geisenfeld');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[1].paths.av, [14, -47]));
+  assert(passes(scenes[2].paths.vo, places.Ernsgaden));
+  assert(passes(scenes[4].paths.pa, [-51, 3]));
+  assert(!unit(b, 'vo').pos[5]);
+  assert(passes(scenes[7].paths.dl, places['Halt of Delmas']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

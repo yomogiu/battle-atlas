@@ -1431,6 +1431,13 @@ The printed rows agree with [the army summary](https://archive.org/details/memoi
 
 On [the Ottmaring map](battles/1796/ottmaring.json) the old village of Kissing is on the east bank of the Paar below St. Stephan. The modern station district lies on the other bank. Ferino reached the bend at Ottmaring before Latour could open the Munich road. The accounts disagree about whether the northern road had already been cut. [Charles describes the split near Rinnenthal](https://archive.org/details/vol3principesdel00char/page/n62/mode/2up) and the escape of part of the column towards Aichach.
 
+### Geisenfeld, 31 August–1 September
+
+The [army map](battles/1796/geisenfeld.json) opens with [Reynier’s instructions of 31 August](https://archive.org/details/memoirescampag03gouv/page/n452/mode/2up). Count three battalions of the 97th in two posts, one at Vohburg and two at the Schwaig on the Neustadt road. The earlier [July organization](research/nafziger.json) places that demi-brigade and the 17th Dragoons with Delmas. Both were now with Beaupuy. The 10th Light delayed the Austrians in the forest while the 10th Line defended the Paar with the 4th Chasseurs. The map ends the Paar opposite Großmehring and the Ilm below Pförring, before the two channels were extended downstream.
+
+- [Langenbruck and Sankt Kastl](battles/1796/langenbruck.json) positions the chapel above the Imperial left. [Charles](https://archive.org/details/vol3principesdel00char/page/n99/mode/2up) gives Latour the village. [Saint-Cyr](https://archive.org/details/memoirescampag03gouv/page/n251/mode/2up) leaves skirmishers at one end. Watch two attempts uphill, the cavalry action and then a third attempt. One battalion of the 97th took the chapel and a howitzer.
+- [Puch](battles/1796/puch.json) follows one battalion of the 62nd, four light pieces and three regiments as they come up behind the crest. [Saint-Cyr prints both 6th and 8th Dragoons](https://archive.org/details/memoirescampag03gouv/page/n252/mode/2up). The July list supports the 6th beside the 8th Chasseurs. One dragoon regiment appears. The carabiniers strike the front and the other two regiments take the flank.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
