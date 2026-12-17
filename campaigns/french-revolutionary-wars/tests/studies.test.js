@@ -4838,6 +4838,28 @@ test('on the Alb the 106th goes back through the grenadiers before Lambert cross
   assert(unit(b, 'fa').pos.at(-1)[0] < unit(b, 'ka').pos.at(-1)[0] - 90);
 });
 
+test('Decaen takes Malsch twice and gives it up before the five o’clock advance', () => {
+  const b = atlas.find((b) => b.id === 'malsch');
+  const { scenes, places } = b.pack;
+  const village = places.Malsch.slice(0, 2);
+  assert(passes(scenes[1].paths.dc, village));
+  assert.deepEqual(unit(b, 'sz').pos[2].slice(0, 2), village);
+  assert.deepEqual(unit(b, 'dc').pos[3].slice(0, 2), village);
+  assert.deepEqual(unit(b, 'sz').pos[4].slice(0, 2), village);
+  assert(passes(scenes[5].paths.ar, [-39, -4]));
+});
+test('the Murg assignments and the two retirement roads remain distinct at Ettlingen', () => {
+  const b = atlas.find((b) => b.id === 'ettlingen');
+  const { scenes, terrain, orderOfBattle } = b.pack;
+  const column = id => orderOfBattle.sides[1].units.find(u => u.id === id);
+  assert.deepEqual(['ka', 'sz', 'lt', 'ms'].map(id => column(id).roster.length), [9, 12, 11, 5]);
+  assert.equal(column('lt').roster.find(r => r.name === 'Emperor’s Dragoons').role.includes('six squadrons'), true);
+  assert(unit(b, 'ms').pos[0] && unit(b, 'ms').pos.slice(1).every(p => !p));
+  assert(passes(scenes[8].paths.sz, terrain.bridges[3].slice(2, 4)));
+  assert(passes(scenes[8].paths.lt, terrain.bridges[4].slice(2, 4)));
+  assert(passes(scenes[8].paths.sc, terrain.bridges[6].slice(2, 4)));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

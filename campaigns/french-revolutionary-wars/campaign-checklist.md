@@ -62,7 +62,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Altenkirchen](battles/1796/altenkirchen.json)
 - [x] [Wetzlar](battles/1796/wetzlar.json)
 - [x] [Kehl crossing](battles/1796/kehl.json)
-- [ ] Ettlingen
+- [x] [Ettlingen](battles/1796/ettlingen.json)
 - [ ] Neresheim
 - [ ] Amberg
 - [ ] Würzburg

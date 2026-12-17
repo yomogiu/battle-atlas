@@ -1344,6 +1344,22 @@ Use [Rothensol](battles/1796/rothensol.json) to follow the two paths above Herre
 
 [The end of p. 80](https://archive.org/details/memoirescampag03gouv/page/n99/mode/2up) prints the 81st under Houël. His column has the 84th on pp. 71, 76 and 77 and that demi-brigade is in the July 9 center return, 796GAJ. The 84th is used throughout the replay with the conflict recorded. Kaim’s isolated right wing leaves by Spielberg while the main withdrawal heads for the Pforzheim road.
 
+### Ettlingen or Malsch, 9–10 July
+
+Start with the [whole battle](battles/1796/ettlingen.json). The two names appear in [Saint-Cyr’s note on p. 86](https://archive.org/details/memoirescampag03gouv/page/n105/mode/2up). Open [Malsch](battles/1796/malsch.json) for Decaen’s two occupations of the village. Both 10th demi-brigades fought there. The Austrian advance into the interval between the French divisions brought Moreau down from the heights at five. His army had lost ground on both roads in the plain when the outcome at [Rothensol](battles/1796/rothensol.json) reached the commanders in the night.
+
+[Charles’s printed order of battle](https://archive.org/details/vol2principesdel00char/page/n157/mode/1up) describes troops assigned to pass the Murg. The heading of 796GAK can give the impression they had already crossed. It derives from Charles. [His text](https://archive.org/details/vol2principesdel00char/page/n164/mode/2up) says that he brought the second and third columns forward in the order planned for the following day. The fourth column appears only in the opening dispositions.
+
+| Column | Battalion equivalents | Squadrons | Check against 796GAK |
+| --- | ---: | ---: | --- |
+| Kaim | 10⅙ | 5 | The print gives half a battalion of the 2nd Slavonian. The transcription gives two companies. |
+| Sztáray | 13⅓ | 29 | The print includes Szekler foot and Wenkheim and gives two thirds for the 2nd Serbian. |
+| Latour | 9⅙ | 28 | Six squadrons of the Emperor’s Dragoons in print and three in the transcription. The d’Alton line is unclear. |
+| Mosel | 3⅓ | 4 | The print includes one third of the 1st Serbian. |
+| Printed recap | 36 | 66 | Lindt’s Saxons had separate orders. |
+
+The [French distribution](https://archive.org/details/memoirescampag03gouv/page/n88/mode/2up) also needs a date. Saint-Cyr left six battalions near Freudenstadt. Twelve others joined six from the reserve at Gernsbach. Six went with Taponier towards Wildbad. The six under Lambert are already included in the force that remained with Saint-Cyr. On the morning of the 10th the Austrian columns retired [by Ettlingen and Mühlburg](https://archive.org/details/vol2principesdel00char/page/n165/mode/2up).
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
