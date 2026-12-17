@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 384 studies contain 18,228 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 386 studies contain 18,333 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 231 | 21 | 195 | 15 |
+| [1794](oob/1794.md) | 233 | 21 | 197 | 15 |
 | [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 384 | 51 | 293 | 40 |
+| **Total** | 386 | 51 | 295 | 40 |
 
 ## 1792
 
@@ -376,6 +376,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [The fighting at Düren](oob/1794.md#dueren) · 2 October 1794
 - [Crossing at Ratheim](oob/1794.md#ratheim) · 2–3 October 1794
 - [Sortie from Fort Sint Pieter](oob/1794.md#sint-pieter) · 10–12 October 1794
+- [Investment of Grave](oob/1794.md#grave-investment) · 14 October – 8 November 1794
 - [Siege of Maastricht](oob/1794.md#maastricht-1794) · 14 October – 7 November 1794
 - [The western advance to Lekunberri](oob/1794.md#lekunberri) · 15–18 October 1794
 - [Delaborde at Mezkiritz](oob/1794.md#mezkiritz) · 15–17 October 1794
@@ -386,6 +387,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 115 
 - [Siege of Nijmegen](oob/1794.md#nijmegen) · 27 October – 8 November 1794
 - [Sortie from Nijmegen](oob/1794.md#nijmegen-sortie) · 4–5 November 1794
 - [Evacuation of Nijmegen](oob/1794.md#waal-bridge) · 7–8 November 1794
+- [Siege of Grave](oob/1794.md#grave) · 15 November – 30 December 1794
 - [The Magdalena and La Fita](oob/1794.md#magdalena) · 16–17 November 1794
 - [Battle of the Black Mountain](oob/1794.md#black-mountain) · 17–20 November 1794
 - [El Roure and Pont de Molins](oob/1794.md#el-roure) · 20 November 1794

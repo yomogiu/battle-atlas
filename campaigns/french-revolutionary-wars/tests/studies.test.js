@@ -3067,6 +3067,33 @@ test('The lower column turns uphill and Bentinck’s party stays behind when De 
   assert.ok(workers[6][0] < b.pack.places.Hunnerpoort[0]);
 });
 
+test('Grave loses its bridge after Damas leaves and keeps a ferry during the investment', () => {
+  const b = studies.get('grave-investment');
+  const [bridge] = b.pack.terrain.bridges;
+  assert.deepEqual(unit(b, 'da').pos[1], b.pack.places.Nederasselt);
+  assert.deepEqual(unit(b, 'da').pos[2], b.pack.places.Nijmegen);
+  assert.equal(bridgeType(bridge, 2), 'pontoon');
+  assert.equal(bridgeType(bridge, 3), 'absent');
+  assert.deepEqual(unit(b, 'by').pos[3], b.pack.places.Niftrik);
+  assert.ok(unit(b, 'fe').pos[3]);
+  assert.deepEqual(unit(b, 'ad').pos[4], b.pack.places.Nederasselt);
+  assert.deepEqual(unit(b, 'so').pos[5], b.pack.places.Wijchen);
+});
+
+test('Grave changes the watch by ferry, sends two delegations and keeps patients after the march', () => {
+  const b = studies.get('grave');
+  assert.equal(b.pack.orderOfBattle.sides[1].people, 1579);
+  assert.ok(unit(b, 'co').pos[4] && !unit(b, 'co').pos[5]);
+  assert.ok(unit(b, 'rl').pos[5] && unit(b, 'fe').pos[5]);
+  assert.equal(frozen(b.pack.terrain, 1, 5), false);
+  assert.ok(frozen(b.pack.terrain, 1, 8) && !unit(b, 'fe').pos[8]);
+  assert.deepEqual(unit(b, 'dg').pos[10], unit(b, 'le').pos[11]);
+  assert.deepEqual(unit(b, 'mg').pos[12], b.pack.places.Maaspoort);
+  assert.ok(unit(b, 'bo').pos[13][1] < b.pack.places.Hampoort[1]);
+  assert.deepEqual(unit(b, 'bo').pos[14], b.pack.places['Reek road']);
+  assert.deepEqual(unit(b, 'si').pos[14], b.pack.places.Hospital);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
