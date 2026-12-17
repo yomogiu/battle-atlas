@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 449 studies contain 21,719 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 452 studies contain 21,886 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 129 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 130 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 284 | 30 | 236 | 18 |
+| [1794](oob/1794.md) | 287 | 30 | 239 | 18 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 449 | 60 | 343 | 46 |
+| **Total** | 452 | 60 | 346 | 46 |
 
 ## 1792
 
@@ -409,9 +409,12 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 129 
 - [Battle of Boxtel](oob/1794.md#boxtel) · 14–16 September 1794
 - [The two bridges at Boxtel](oob/1794.md#boxtel-bridges) · 14 September 1794
 - [From Sint-Oedenrode to Veghel](oob/1794.md#sint-oedenrode) · 14–15 September 1794
+- [The expedition to Dego](oob/1794.md#dego-expedition) · 17–27 September 1794
 - [Aywaille and Sougné](oob/1794.md#aywaille) · 18 September 1794
 - [Battle of Sprimont](oob/1794.md#sprimont) · 18 September 1794
+- [The turning movement at Carcare](oob/1794.md#carcare) · 20–21 September 1794
 - [Siege of ’s-Hertogenbosch](oob/1794.md#den-bosch) · 20 September – 12 October 1794
+- [First battle of Dego](oob/1794.md#dego-1794) · 21–22 September 1794
 - [Mont-roig](oob/1794.md#mont-roig) · 21 September 1794
 - [The investment of Maastricht](oob/1794.md#maastricht-investment) · 22 September – 14 October 1794
 - [Siege of Fort Crèvecoeur](oob/1794.md#crevecoeur) · 23–28 September 1794

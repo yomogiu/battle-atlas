@@ -15,7 +15,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Calvi and the Corsican campaign](battles/1794/calvi.json)
 - [x] [The second battle of Kaiserslautern](battles/1794/kaiserslautern-may.json)
 - [x] [Schänzel, Trippstadt and the Palatinate](battles/1794/trippstadt.json)
-- [ ] First Dego
+- [x] [First Dego](battles/1794/dego-1794.json)
 - [x] [Ostend, Moira and the withdrawal through Ghent](battles/1794/ostend.json)
 - [x] [Montagne de Fer and the road past Leuven](battles/1794/leuven.json)
 - [x] [Siege of Sluis](battles/1794/sluis.json)

@@ -3463,6 +3463,40 @@ test('In July the Schänzel, Kesselberg and Edesheim have different crossings, r
   assert.deepEqual(unit(p, 'my').pos[11], p.pack.places.Kaiserslautern);
 });
 
+test('the September columns use both Bormida valleys and reach Cairo at different times', () => {
+  const a = studies.get('dego-expedition');
+  assert.equal(unit(a, 'la').roster.length, 4);
+  assert.deepEqual(unit(a, 'la').pos[5], a.pack.places.Montezemolo);
+  assert.deepEqual(unit(a, 'dr').pos[5], a.pack.places.Calizzano);
+  assert.ok(unit(a, 'gu').pos[9][0] < a.pack.places.Millesimo[0]);
+  assert.ok(distance(unit(a, 'gu').pos[11], a.pack.places.Cairo) < 3);
+  assert.deepEqual(unit(a, 'va').pos.at(-1), a.pack.places['The heights behind Vado']);
+  const c = studies.get('carcare');
+  assert.deepEqual(unit(c, 'fo').pos[4], c.pack.places['Castle of Cosseria']);
+  assert.deepEqual(unit(c, 'ku').pos[5], c.pack.places['West of Tapol']);
+  assert.deepEqual(unit(c, 'sm').pos[8], c.pack.places['Santa Margherita']);
+  assert.deepEqual(unit(c, 'mg').pos[8], c.pack.places['Madonna delle Grazie']);
+});
+
+test('First Dego separates the two road guns from the batteries covering the bend', () => {
+  const b = studies.get('dego-1794');
+  const p = b.pack.places;
+  assert.deepEqual(unit(b, 'ri').pos[5], p['Roadside guns']);
+  assert.equal(unit(b, 'gu').pos[5], null);
+  assert.deepEqual(unit(b, 'gu').pos[6], p['Road below the hill']);
+  for (const id of ['gb', 'ga']) {
+    assert.deepEqual(unit(b, id).pos[12], unit(b, id).pos[0]);
+  }
+  assert.ok(unit(b, 'dr').pos[7][0] < p['Planca ravine'][0]);
+  assert.ok(unit(b, 'gu').pos[7][0] > p['Planca ravine'][0]);
+  assert.deepEqual(unit(b, 'ri').pos[10], p.Dego);
+  assert.deepEqual(unit(b, 'ma').pos[11], p['Hollow at Frassone']);
+  assert.deepEqual(unit(b, 'la').pos[13], p['Mont Bri']);
+  assert.deepEqual(unit(b, 're').pos[13], p['Bric Vaderno']);
+  assert.deepEqual(unit(b, 'ma').pos.at(-1), p.Dego);
+  assert.deepEqual(unit(b, 'se').pos.at(-1), p.Gerini);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3497,6 +3531,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['carcare', ['Convent ford']],
   ['aywaille', ['Sougné ford', 'Nonceveux passage']],
   ['aldenhoven', ['Mariaweiler ford', 'Southern crossing', 'Winden passage', 'Ratheim passage']],
   ['dueren', ['Mariaweiler passage', 'Düren approach', 'Lendersdorf passage', 'Winden ford']],
