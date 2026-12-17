@@ -1726,6 +1726,14 @@ Follow the six redoubts on the plain from the three on the plateau to the Rhine.
 | River end | Lefebvre passed a second closed work on his way to Bendorf. Watrin’s carabiniers entered it after the magazine exploded. At the village defile the 1st Chasseurs under Dubois-Crancé cut off a Gemmingen battalion and dragoons of Latour. Richepanse went on towards Montabaur. |
 | Dierdorf | [Hoche’s report as quoted in Ney’s memoirs](https://archive.org/details/mmoiresdumarcha01bulogoog/page/n254/mode/2up) gives fewer than 500 hussars against 6,000 men for four hours. [Bonnechose](https://archive.org/details/lazareh82west00bonnuoft/page/n118/mode/2up) gives about 8,000 opponents. [Jomini](https://archive.org/details/histoirecritiqu24jomigoog/page/n105/mode/2up) describes a short action behind a stream and the arrival of Grenier and d’Hautpoul. |
 
+### The pursuit beyond Gießen, 21 April 1797
+
+The [second Gießen map](battles/1797/gruningen.json) extends south of the ground fought over in [September 1796](battles/1796/giessen.json). Soult recalls leading Championnet’s column [across the Sieg on 17 April](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n373/mode/2up) and [on through Gießen](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n374/mode/2up). Here his infantry advanced on the front of the heights while the dragoons and guns used the Heuchelheim ford. Elsnitz got away across the bridge.
+
+It is easy to lose three days between the cavalry actions in [Ney’s memoirs](https://archive.org/details/mmoiresdumarcha01bulogoog/page/n254/mode/2up). Jomini follows the hussars [beyond Hachenburg on the 19th](https://archive.org/details/histoirecritiqu24jomigoog/page/n107/mode/2up), [down the Dill on the 20th](https://archive.org/details/histoirecritiqu24jomigoog/page/n110/mode/2up) and [past Steinberg on the 21st](https://archive.org/details/histoirecritiqu24jomigoog/page/n112/mode/2up). This sequence places Ney’s capture in the fighting by Grüningen. The memoirs supply the details of the gun among the skirmishers, the intervention of the Coburg dragoons and the fall of his horse. The position of the hollow is illustrative.
+
+The fighting stopped as word arrived of the preliminaries signed at Leoben. Soult recalls the halt from the march towards Hungen. [Jomini](https://archive.org/details/histoirecritiqu24jomigoog/page/n115/mode/2up) follows Hoche to Friedberg and records the subsequent agreement on the Nidda.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

@@ -5695,6 +5695,20 @@ test('Neuwied separates the two closed works and both mounted pursuits', () => {
   assert(passes(scenes[8].paths.ne, places.Dierdorf));
 });
 
+test('Elsnitz uses the town bridge while the turning force crosses at Heuchelheim', () => {
+  const b = studies.get('gruningen');
+  const { scenes, places } = b.pack;
+  for (const id of ['sa', 'ar']) {
+    assert(passes(scenes[1].paths[id], places.Ford));
+    assert(!passes(scenes[1].paths[id], places['Gießen bridge']));
+  }
+  assert(passes(scenes[1].paths.el, places['Gießen bridge']));
+  assert(passes(scenes[2].paths.ne, places.Steinberg));
+  assert.deepEqual(unit(b, 'ne').pos[4], places['Prisoner point']);
+  assert.equal(unit(b, 'ne').pos[5], null);
+  assert.deepEqual(unit(b, 'so').pos[5], places.Gießen);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
