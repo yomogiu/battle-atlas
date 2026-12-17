@@ -28,8 +28,8 @@ export function attachChanges(W, spec, step, drawWork, channels) {
     if (next.every((value, i) => value === previous[i])) return false;
     W.faces.length = base;
     for (const [n, faces] of channels) {
-      const material = frozen(spec, n, index) ? ice : water;
-      for (const face of faces) face.tex = material;
+      const solid = frozen(spec, n, index);
+      for (const face of faces) face.tex = solid ? ice : face.thaw ?? water;
     }
     for (const [first, ...points] of works) if (first <= index + 1) drawWork(points);
     bridges.forEach((bridge, i) => {

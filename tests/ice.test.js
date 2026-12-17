@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { compile } from '../src/engine/index.js';
 import { frozen, terrainPhase } from '../src/engine/terrain/changes.js';
-import { ice, water } from '../src/engine/rendering/materials.js';
+import { ice, shoal, water } from '../src/engine/rendering/materials.js';
 import { draft } from './fixtures.js';
 
 const rivers = [[6, [-40, -10], [40, -10]], [8, [-40, 15], [40, 15]]];
@@ -57,4 +57,25 @@ test('ice intervals must name existing water and inclusive whole scenes', () => 
     assert.throws(() => study({ rivers, ice: [row] }), /ice/);
   assert.throws(() => study({ ice: [[1, 1, 3]] }), /ice/);
   assert.throws(() => study({ rivers, ice: Array(41).fill([1, 1, 3]) }), /ice/);
+});
+
+test('submerged banks follow the shore and return after ice melts', () => {
+  const shoals = [[[-22, -35], [32, -35], [32, 35], [-22, 35]]];
+  for (const basin of [
+    { sea: true, coasts: [[[-55, -50], [2, -50], [2, 50], [-55, 50]]] },
+    { lakes: [[[2, -45], [66, -45], [66, 45], [2, 45]]] },
+  ]) {
+    const field = study({ ...basin, shoals, ice: [[0, 2, 2]] }).build();
+    const banks = field.faces.filter(f => f.tex === shoal);
+    const deep = field.faces.filter(f => f.tex === water);
+    assert(banks.length && deep.length);
+    for (const { p } of banks)
+      for (const [x, z, h] of p) assert(x >= 2 - 1e-8 && x <= 32 + 1e-8 && Math.abs(z) <= 35 && h === 0.1);
+    field.setTerrainScene(1);
+    assert(banks.every(f => f.tex === ice) && deep.every(f => f.tex === ice));
+    field.setTerrainScene(2);
+    assert(banks.every(f => f.tex === shoal) && deep.every(f => f.tex === water));
+  }
+  assert.throws(() => study({ shoals }), /sea or lake/);
+  assert.throws(() => study({ sea: true, shoals: Array(25).fill(shoals[0]) }), /shoals/);
 });

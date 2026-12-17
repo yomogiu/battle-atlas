@@ -46,6 +46,7 @@ const grass = noise('#97ad56', 42, 2350),
 // A separate seed keeps the art of existing studies unchanged.
 const winterBank = materialTools(randomSource(179501)).noise('#988f7d', 44, 1600);
 const ice = materialTools(randomSource(1795)).noise('#b1d5e1', 48, 860, 3);
+const shoal = materialTools(randomSource(17980801)).noise('#85b7a3', 53, 980, 3);
 const silt = materialTools(randomSource(179807)).noise('#997650', 46, 1800);
 const slate = ['#51617c', '#64728a', '#485976', '#657183', '#566580', '#797680', '#99594a', '#b86042'].map(
   (c) => bricks(c, 72, 72, 6, 3, 18, 13)
@@ -191,6 +192,7 @@ export {
   leafArt,
   palmArt,
   silt,
+  shoal,
   limestone,
   plaster,
   sand,

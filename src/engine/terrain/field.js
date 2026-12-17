@@ -1,11 +1,11 @@
 import { drawBridge } from './bridges.js';
 import { attachChanges } from './changes.js';
 import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
-import { cap, grass, limestone, fieldPalette, palmArt, sand, shadeGrass, silt, water, winterBank } from '../rendering/materials.js';
+import { cap, grass, limestone, fieldPalette, palmArt, sand, shadeGrass, shoal, silt, water, winterBank } from '../rendering/materials.js';
 import { church, courtyardHouse, house, postMill } from './buildings.js';
-import { coastMesh, landDepth } from './coast.js';
+import { coastMesh, landDepth, regionCover } from './coast.js';
 import { raisedSurface } from './causeways.js';
-import { marshGround } from './marsh.js';
+import { marshMaterial } from './marsh.js';
 import { Landscape } from './landscape.js';
 import { groundSurface } from './surface.js';
 
@@ -46,10 +46,19 @@ function makeField(spec, step = 0) {
   let freezable = channels.get(0);
   function face(p, material, uv) {
     W.face(p, typeof material === 'function' ? material(p) : material, uv);
-    if (freezable && material === water) freezable.push(W.faces.at(-1));
+    if (freezable && (material === water || material === shoal)) {
+      const surfaceFace = W.faces.at(-1);
+      if (material === shoal) surfaceFace.thaw = shoal;
+      freezable.push(surfaceFace);
+    }
   }
   // Apply wet meadows only to the dry ground left by the shoreline pass.
-  const cover = spec.marshes?.length ? marshGround(spec.marshes, face) : face;
+  const cover = spec.marshes?.length ? regionCover(spec.marshes, marshMaterial(), face) : face;
+  const sea = spec.shoals?.length ? regionCover(spec.shoals, shoal, face) : face;
+  function drawGround(material) {
+    if (material === water) return sea;
+    return material === sand || material === bank ? face : cover;
+  }
   // A fine central mesh and coarse apron keep off-axis views covered.
   const tile = (a, b, c, d, m, dy = 0, drawTile = face) => {
     const p = [a, b, c, d].map(([x, z, lift = dy]) => [x, z, H(x, z) + lift]);
@@ -82,7 +91,7 @@ function makeField(spec, step = 0) {
       const corners = polygon.map(([x, z, depth]) => [x, z, height(x, z, depth)]);
       for (let i = 2; i < corners.length; i++) {
         const tri = [corners[0], corners[i - 1], corners[i]];
-        const render = material === water || material === sand || material === bank ? face : cover;
+        const render = drawGround(material);
         render(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
       }
     };
@@ -95,7 +104,7 @@ function makeField(spec, step = 0) {
           u = stops[i],
           v = stops[j];
         const material = spec.sea ? plot((x + u) / 2, (z + v) / 2) : plot(x, z);
-        tile([x, z], [u, z], [u, v], [x, v], material, 0, material === water || material === sand ? face : cover);
+        tile([x, z], [u, z], [u, v], [x, v], material, 0, drawGround(material));
       }
   }
   // Joined strips share the bisector at bends. Split their width on slopes.

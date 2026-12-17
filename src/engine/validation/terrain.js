@@ -4,10 +4,12 @@ import { check, count, list, num, obj, point, slug, tuple } from './values.js';
 function shoreCheck(spec, kind, vertices = 0) {
   for (const [i, ring] of list(spec[kind] ?? [], kind, 0, 24).entries()) {
     if (kind === 'coasts') check(spec.sea, 'Coasts need a sea.');
+    if (kind === 'shoals') check(spec.sea || spec.lakes?.length, 'Shoals need a sea or lake.');
     const key = kind + '[' + i + ']';
     list(ring, key, 3, 120);
     vertices += ring.length;
-    check(vertices <= 320, kind === 'marshes' ? 'Reduce the total number of marsh points.' : 'Reduce the total number of coast and lake points.');
+    const type = kind === 'marshes' ? 'marsh' : kind === 'shoals' ? 'shoal' : 'coast and lake';
+    check(vertices <= 320, 'Reduce the total number of ' + type + ' points.');
     for (const p of ring) point(p, key);
     let area = 0;
     let [a, b] = ring.at(-1);
@@ -38,7 +40,7 @@ function crossingCheck(type, key, scenes) {
 }
 
 function terrainCheck(spec, presets, scenes) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes marshes hills rivers roads causeways woods farms mills churches bridges walls hedges vines ditches earthworks ice');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes marshes shoals hills rivers roads causeways woods farms mills churches bridges walls hedges vines ditches earthworks ice');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -52,6 +54,7 @@ function terrainCheck(spec, presets, scenes) {
   const coastPoints = shoreCheck(spec, 'coasts');
   shoreCheck(spec, 'lakes', coastPoints);
   shoreCheck(spec, 'marshes');
+  shoreCheck(spec, 'shoals');
   for (const island of list(spec.islands ?? [], 'islands', 0, 24)) {
     check(spec.sea || spec.lakes?.length, 'Islands need a sea or lake.');
     list(island, 'island', 4, 5);

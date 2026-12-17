@@ -1,6 +1,5 @@
-import { floor, max, randomSource } from '../math.js';
+import { floor, randomSource } from '../math.js';
 import { texture, tint } from '../rendering/color.js';
-import { divide, shoreDistance } from './coast.js';
 
 // Patchy pools with short strokes for rushes. A private seed preserves the
 // layout of farms, trees and fields when a marsh is added to an existing map.
@@ -31,34 +30,4 @@ function marshTile() {
 let reeds;
 export function marshMaterial() {
   return reeds ??= marshTile();
-}
-
-export function marshGround(rings, draw) {
-  const cover = marshMaterial();
-  const regions = rings.map(points => {
-    const x = points.map(p => p[0]), z = points.map(p => p[1]);
-    return { points, west: Math.min(...x), east: max(...x), north: Math.min(...z), south: max(...z) };
-  });
-  // Only evaluate around each polygon. Include a margin for the coarse mesh.
-  function depth(x, z) {
-    let d = -16;
-    for (const r of regions)
-      if (x >= r.west - 16 && x <= r.east + 16 && z >= r.north - 16 && z <= r.south + 16)
-        d = max(d, shoreDistance(r.points, x, z));
-    return d;
-  }
-  function part(points, material) {
-    for (let i = 2; i < points.length; i++) {
-      const tri = [points[0], points[i - 1], points[i]].map(([x, z, , h]) => [x, z, h]);
-      draw(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
-    }
-  }
-  return (p, material, uv) => {
-    const ds = p.map(([x, z]) => depth(x, z));
-    if (ds.every(d => d <= 0)) return draw(p, material, uv);
-    if (ds.every(d => d >= 0)) return draw(p, cover, uv);
-    const [dry, wet] = divide(p.map(([x, z, h], i) => [x, z, ds[i], h]), 0);
-    part(dry, material);
-    part(wet, cover);
-  };
 }
