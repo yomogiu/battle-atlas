@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 397 studies contain 18,800 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 399 studies contain 18,942 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -11,8 +11,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
 | [1794](oob/1794.md) | 238 | 23 | 199 | 16 |
-| [1795](oob/1795.md) | 17 | 0 | 10 | 7 |
-| **Total** | 397 | 53 | 303 | 41 |
+| [1795](oob/1795.md) | 19 | 0 | 12 | 7 |
+| **Total** | 399 | 53 | 305 | 41 |
 
 ## 1792
 
@@ -407,10 +407,12 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 
 
 - [The advance to Geldermalsen](oob/1795.md#geldermalsen) · 4–5 January 1795
 - [Varik and the gates of Tiel](oob/1795.md#tiel) · 4–8 January 1795
+- [The frozen Waal and the winter retreat](oob/1795.md#waal) · 4–21 January 1795
 - [Buurmalsen and the burnt bridge](oob/1795.md#buurmalsen) · 8 January 1795
 - [Gendt, Bemmel and Lent](oob/1795.md#gendt) · 9–10 January 1795
 - [The interrupted march on Echteld](oob/1795.md#ochten) · 9–10 January 1795
 - [Wurmb waits outside Tiel](oob/1795.md#buren) · 10–11 January 1795
+- [Five columns across the Veluwe](oob/1795.md#veluwe) · 14–19 January 1795
 - [Besalú and the road to Banyoles](oob/1795.md#besalu) · 28 February – 2 March 1795
 - [The May action at Pontós](oob/1795.md#pontos) · 25–26 May 1795
 - [Battle of Bàscara](oob/1795.md#bascara) · 14 June 1795

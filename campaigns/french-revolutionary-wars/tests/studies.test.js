@@ -3167,6 +3167,31 @@ test('The columns for Echteld turn away while the order for Buren travels via tw
   assert.deepEqual(unit(b, 'oc').pos[10], b.pack.places.Buren);
 });
 
+test('The Waal campaign links its separate sectors and keeps the boat passage open', () => {
+  const w = studies.get('waal');
+  for (const id of ['bommelerwaard', 'tuil', 'geldermalsen', 'tiel', 'buurmalsen', 'gendt', 'ochten', 'buren', 'veluwe']) {
+    assert.ok(w.pack.related.includes(id));
+    assert.ok(studies.get(id).pack.related.includes('waal'));
+  }
+  assert.deepEqual([1, 2, 3, 4].map(n => frozen(w.pack.terrain, n, 5)), [true, true, false, true]);
+  assert.deepEqual(unit(w, 'ni').pos[5], w.pack.places.Lent);
+  assert.deepEqual(unit(w, 'ab').pos[6], w.pack.places.Aalst);
+  assert.deepEqual(unit(w, 'ab').pos[7], w.pack.places.Rhenen);
+  assert.deepEqual(unit(w, 'ab').pos[14], w.pack.places.Deventer);
+});
+
+test('The Veluwe replay preserves the delayed rear guard and the change of direction after Doesburg', () => {
+  const v = studies.get('veluwe');
+  assert.equal(v.pack.terrain.surface, 'snow');
+  assert.equal(unit(v, 'bg').icon, 'wagon');
+  assert.deepEqual(unit(v, 'oc').pos[4], v.pack.places.Bavoort);
+  assert.deepEqual(unit(v, 'be').pos[6], v.pack.places.Ugchelen);
+  assert.deepEqual(unit(v, 'oc').pos[7], v.pack.places['Near Ugchelen']);
+  assert.deepEqual(unit(v, 'oc').pos[9], v.pack.places.Ugchelen);
+  assert.deepEqual(unit(v, 'da').pos[12], v.pack.places.Zutphen);
+  assert.ok(unit(v, 'ab').pos[12][1] < v.pack.places.Zutphen[1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
