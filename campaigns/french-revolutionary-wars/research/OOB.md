@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 672 studies contain 32,681 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 672 studies contain 32,680 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 198 appear in the studies below. Choose a study to see the comparison and open its sources.
 
