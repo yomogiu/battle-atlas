@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 620 studies contain 30,076 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 621 studies contain 30,103 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 185 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 185 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 131 | 34 | 97 | 0 |
-| **Total** | 620 | 105 | 455 | 60 |
+| [1796](oob/1796.md) | 132 | 34 | 98 | 0 |
+| **Total** | 621 | 105 | 456 | 60 |
 
 ## 1792
 
@@ -632,6 +632,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 185 
 - [The retreat through Altenkirchen](oob/1796.md#altenkirchen-september) · 19 September 1796
 - [Marceau at Höchstenbach](oob/1796.md#hoechstenbach) · 19 September 1796
 - [The crossings of the Sieg and the Rhine](oob/1796.md#sieg-retreat) · 20–22 September 1796
+- [Contact at Schussenried](oob/1796.md#schussenried) · 30 September – 1 October 1796
 - [The pursuit to Appendorf](oob/1796.md#appendorf) · 2 October 1796
 - [The two flanks of the Galgenberg](oob/1796.md#galgenberg) · 2 October 1796
 - [Desaix east of the Federsee](oob/1796.md#gutershofen) · 2 October 1796

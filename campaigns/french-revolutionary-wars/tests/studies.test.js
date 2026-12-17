@@ -5179,6 +5179,17 @@ test('the party on the Warthausen road reaches Biberach before its parent column
   assert.deepEqual(unit(b, 're').pos[5], places['Town approach']);
 });
 
+test('the Schussenried contact precedes the return along the Steinhausen road', () => {
+  const b = studies.get('schussenried');
+  const attack = studies.get('steinhausen').pack;
+  const { scenes, places } = b.pack;
+  assert.deepEqual(places.Steinhausen, attack.places.Steinhausen);
+  assert.deepEqual(places['Schussen spring'], attack.places['Schussen spring']);
+  assert(passes(scenes[0].paths.ba, places.Muttensweiler));
+  assert(passes(scenes[2].paths.le, places['Road to Biberach']));
+  assert.deepEqual(unit(b, 'ba').pos[3], unit(b, 'ba').pos[4]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
