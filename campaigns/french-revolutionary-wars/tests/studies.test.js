@@ -5470,6 +5470,27 @@ test('The Brest signal separates the commanders from their deputies before the w
   assert.deepEqual(unit(b, 'dy').pos[6], [-54, -89]);
 });
 
+test('Nestor takes the western exit and the flagship misses a second junction on 8 January', () => {
+  const b = studies.get('brest-1796');
+  assert(unit(b, 'ne').pos[3][0] < 0);
+  assert(unit(b, 'in').pos[3][0] > 0);
+  const f = studies.get('fraternite');
+  const { places, scenes } = f.pack;
+  assert(passes(scenes[5].paths.fr, places['8 January']));
+  assert.deepEqual(unit(f, 'sa').pos[5], places['French sails to windward']);
+  assert.equal(unit(f, 'sc').pos[5], null);
+});
+
+test('Three different boat parties at Bere and no landing of the army staff', () => {
+  const b = studies.get('bere-island');
+  for (const id of ['pi', 'yo', 'st']) assert.equal(unit(b, id).icon, 'boat');
+  assert.equal(unit(b, 'pi').pos[3], null);
+  assert.equal(unit(b, 'st').pos[4], null);
+  assert.deepEqual(unit(b, 'yo').pos[6], [-17, 8]);
+  assert(passes(b.pack.scenes[5].paths.bo, b.pack.places['The hail']));
+  assert.deepEqual(unit(b, 'in').pos[6], [15, 16]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

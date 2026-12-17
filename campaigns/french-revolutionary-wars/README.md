@@ -1610,6 +1610,12 @@ The original table for [the first two columns](https://archive.org/details/11751
 
 The [printed list in Schomberg](https://archive.org/details/10281677bsb/page/n571/mode/2up), appendix 324, pp. 526–528, says **16 December**. Its later extract, 796NLAB, gives February and leaves off some smaller vessels. [Wolfe Tone](https://archive.org/details/lifeoftheobaldwo02toneuoft/page/n262/mode/2up) agrees on all seventeen ships of the line. His total of 43 includes the transports. [James](https://archive.org/details/navalhistoryofgr02jameuoft/page/n18/mode/2up) has 44 and differs over several names. The replay uses Tone’s total.
 
+### The commanders at sea and the boats off Bere
+
+[Fraternité](battles/1796/fraternite.json) follows the commander in chief past Ireland, through the rescue from Scévola and home to the Charente. [Troude, p. 11](https://archive.org/details/bataillesnavale03trougoog/page/n20/mode/2up) explains why Nestor, initially at the head of the convoy for the Raz, was with the admiral on the morning of the 17th. Linois anticipated the change of course. [James, p. 10](https://archive.org/details/navalhistoryofgr02jameuoft/page/n23/mode/2up) gives a fix for 8 January and explains how the flagship missed another group of French ships. The day of the earlier chase is less certain.
+
+[The boats off Bere Island](battles/1796/bere-island.json) follow three quite different journeys. Chérin, Waudre and Tone returned from the council on Immortalité. White’s volunteers were detained. Nielly’s boat from Résolue was driven ashore, and O’Sullivan brought the officer to Seafield. [Morgan’s account from Bantry](https://archive.org/details/bim_eighteenth-century_a-journal-of-the-moveme_morgan-edward_1797/page/n40/mode/2up) dates the collision to the 22nd. He describes a 74 without naming it. James names Indomptable, Troude names Révolution, and the later account of the boat names Redoutable.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
