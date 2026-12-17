@@ -3598,6 +3598,32 @@ test('Groix separates the escort and the three distinct surrenders', () => {
   assert.ok(unit(b, 'pe').pos.at(-1)[0] > point[0]);
 });
 
+test('Carnac separates the two lifts and follows the meeting on the mound', () => {
+  const b = studies.get('carnac');
+  assert.ok(unit(b, 'a1').pos[3][0] < unit(b, 'a2').pos[3][0]);
+  for (const id of ['a1', 'a2']) assert.equal(unit(b, id).pos[4], null);
+  for (const id of ['ly', 'rl']) assert.ok(unit(b, id).pos[4]);
+  assert.deepEqual(unit(b, 'ti').pos[4], b.pack.places['Saint-Michel']);
+  assert.ok(unit(b, 'a3').pos[6]);
+  assert.equal(unit(b, 'a3').pos[7], null);
+  for (const id of ['he', 'dr', 'ar']) {
+    assert.equal(unit(b, id).pos[6], null);
+    assert.ok(unit(b, id).pos[7]);
+  }
+});
+
+test('the reconnaissance stops at Saint-Goustan before the later crossings at Auray', () => {
+  const a = studies.get('pont-sal');
+  const b = studies.get('auray-1795');
+  for (const key of ['bridges', 'roads']) assert.deepEqual(a.pack.terrain[key], b.pack.terrain[key]);
+  assert.deepEqual(a.story.map(s => s.visibleSymbols), [0, 0, 0, 0, 0, 1, 0, 0]);
+  assert.deepEqual(unit(a, 'ge').pos[3], a.pack.places['Sainte-Anne']);
+  assert.deepEqual(unit(a, 'de').pos[4], a.pack.places['Saint-Goustan']);
+  const [x] = b.pack.places['Bridge of Auray'];
+  assert.ok(unit(a, 'de').pos.every(p => !p || p[0] > x));
+  assert.ok(unit(b, 'va').pos[4][0] > x && unit(b, 'va').pos[5][0] < x);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
