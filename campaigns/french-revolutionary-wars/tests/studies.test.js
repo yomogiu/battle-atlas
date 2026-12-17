@@ -5308,6 +5308,26 @@ test('Mundingen keeps the Tennenbach route and the two crossings distinct', () =
   assert.equal(bridgeType(terrain.bridges[0], 6), 'timber');
 });
 
+test('Nimburg keeps the small bridge distinct from the exit on the Glotter', () => {
+  const b = studies.get('nimburg');
+  const { places, terrain, scenes } = b.pack;
+  const bridge = terrain.bridges[0];
+  assert.deepEqual([0, 2, 4, 5].map(i => bridgeType(bridge, i)), ['stone', 'timber', 'broken', 'timber']);
+  assert(passes(scenes[3].paths.gu, [-66, 16]));
+  assert(passes(scenes[5].paths.ag, [-28, -15]));
+  assert.deepEqual(unit(b, 'ag').pos[8], [-33, -7]);
+  assert.deepEqual(unit(b, 'ma').pos[8], [16, -50]);
+  assert.deepEqual(unit(b, 'ba').pos[0], places['Bahlingen road']);
+});
+test('Riegel distinguishes the first demonstration from the later turning movement', () => {
+  const b = studies.get('riegel');
+  const { scenes, places } = b.pack;
+  assert.equal(unit(b, 'fl').pos[1], null);
+  assert.deepEqual(unit(b, 'fi').pos[2], places.Bahlingen);
+  assert(passes(scenes[3].paths.fl, [-10, 3]));
+  assert(passes(scenes[3].paths.fu, [4, 5]));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
