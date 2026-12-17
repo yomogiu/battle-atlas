@@ -1655,6 +1655,18 @@ The [sortie of 22 November](battles/1796/sundheim.json) shows why taking the fir
 
 In the [final ten days](battles/1797/kehl-siege.json) the Austrians used the captured ditch as a trench. Sainte-Suzanne recovered the cemetery redoubt on the night of 6–7 January but the besiegers kept the ground they needed for their guns. [Saint-Cyr, pp. 119–120](https://archive.org/details/memoirescampag04gouv/page/n132/mode/2up) places the loss of five boats in the night of 8–9 January. The [1797 account, pp. 95–97](https://archive.org/details/case_frc_11334/page/n98/mode/2up) reports the interruption by nine on the morning of the 9th. They differ by an hour over the reopening. The repairs allowed the defenders to remove their guns and stores before four on the 10th.
 
+### Rivoli and La Corona, 14–15 January 1797
+
+On the [plateau at Rivoli](battles/1797/rivoli.json), the road from Incanale turns uphill below San Marco. Follow the fifth column from that bend. Some of the advance guard had room to deploy before the rest came up. When Joubert and the cavalry forced it back, the guns and horse still on the road blocked its retreat. Vukassovich could support the attack by fire from the other bank. The [French plan](https://gallica.bnf.fr/ark:/12148/btv1b53078321j) also shows how the heights south of Rivoli threatened the road behind the French.
+
+| Point to check | Reading used in the replay |
+| --- | --- |
+| Which 18th came from Garda | [Order 1381](https://archive.org/details/correspondancede02napouoft/page/n249/mode/2up) sends Monnier with the 18th Line to Garda. Two battalions of the 18th Light stayed in Verona with the 25th. A third went to Bussolengo. [Koch, p. 295](https://archive.org/details/mmoiresdemassen02massgoog/page/n305/mode/2up) puts two battalions of the Line near Calcina. |
+| Arrival of the 32nd | The start of arrivals in [797AAA](https://web.archive.org/web/20161222184053id_/http://usacac.army.mil/CAC2/CGSC/CARL/nafziger/797AAA.PDF) precedes Masséna’s intervention on the left. Koch sets that attack near nine, [Clausewitz](https://archive.org/details/lacampagnedeeni00claugoog/page/n281/mode/2up) around ten. |
+| Rey and Lusignan | The list gives the 59th. [Koch, p. 297](https://archive.org/details/mmoiresdemassen02massgoog/page/n307/mode/2up) has Rey attack with the 58th. [Bonaparte](https://archive.org/details/correspondancede02napouoft/page/n265/mode/2up) puts Rey in position behind Lusignan. The map shows him closing the road. |
+
+In the [second day’s fight](battles/1797/corona.json), the 18th, 32nd, 57th and 75th were already ordered south. Baraguay d’Hilliers checked his pace at San Martino. Vaux and Murat met on the western side, while Vial followed the crest. [Koch, pp. 301–303](https://archive.org/details/mmoiresdemassen02massgoog/page/n311/mode/2up) distinguishes the men blocked on the ladder of Brentino from Saint-Julien’s rear guard, which was already down on the Adige road.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

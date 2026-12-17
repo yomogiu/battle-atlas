@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 656 studies contain 31,488 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 658 studies contain 31,630 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 188 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,8 +13,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
-| [1797](oob/1797.md) | 3 | 0 | 2 | 1 |
-| **Total** | 656 | 113 | 480 | 63 |
+| [1797](oob/1797.md) | 5 | 1 | 3 | 1 |
+| **Total** | 658 | 114 | 481 | 63 |
 
 ## 1792
 
@@ -689,3 +689,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 187 
 - [The siege of Kehl](oob/1797.md#kehl-siege) · 1–10 January 1797
 - [Action of the Droits de l’Homme](oob/1797.md#droits-homme) · 13–14 January 1797
 - [Wrecks in Audierne Bay](oob/1797.md#audierne) · 14–18 January 1797
+- [Battle of Rivoli](oob/1797.md#rivoli) · 14 January 1797
+- [Rivoli · the return to La Corona](oob/1797.md#corona) · 15 January 1797

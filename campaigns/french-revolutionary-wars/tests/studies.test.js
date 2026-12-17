@@ -5577,6 +5577,26 @@ test('At Kehl the pile bridge fails first and the last repair allows evacuation'
   assert.equal(bridgeType(terrain.bridges[2], 9), 'broken');
 });
 
+test('At Rivoli the head of the valley force reaches the exit before its train', () => {
+  const b = studies.get('rivoli');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'qu').pos[5], places['Plateau exit']);
+  assert(passes(scenes[5].paths.ta, places['Dogana bend']));
+  assert(passes(scenes[6].paths.qu, places.Osteria));
+  assert.deepEqual(unit(b, 'vu').pos[6], places['Valley battery']);
+  assert.deepEqual(unit(b, 'ry').pos[6], places.Orza);
+  assert(passes(scenes[9].paths.lu, places['Road to Garda']));
+});
+
+test('On 15 January the valley rear guard and the mountain column retire on separate tracks', () => {
+  const b = studies.get('corona');
+  const { places } = b.pack;
+  assert.deepEqual(unit(b, 'co').pos[4], places['Descent to Brentino']);
+  assert.deepEqual(unit(b, 'sj').pos[4], places.Belluno);
+  assert.deepEqual(unit(b, 'sk').pos[4], places['Below the sanctuary']);
+  for (const id of ['li', 'ko', 'oc']) assert.equal(unit(b, id).pos[4], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

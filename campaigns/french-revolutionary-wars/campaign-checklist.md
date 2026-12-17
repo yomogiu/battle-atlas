@@ -75,7 +75,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 ## 1797
 
 - [x] [Siege of Kehl](battles/1797/kehl-siege.json)
-- [ ] Rivoli
+- [x] [Rivoli](battles/1797/rivoli.json)
 - [ ] La Favorita and the fall of Mantua
 - [ ] Tagliamento
 - [ ] Tarvis and the retreat from Italy
