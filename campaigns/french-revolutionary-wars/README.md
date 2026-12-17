@@ -1273,6 +1273,12 @@ On the [general map](battles/1796/altenkirchen.json) look north of the main road
 
 Compare [the bridge and the slope](battles/1796/wied-bridge.json) with the [Austrian account](https://archive.org/details/vol2principesdel00char/page/n61/mode/2up). The chasseurs charge twice. During the interval a battalion of grenadiers comes over the bridge and the right takes Almersbach. The first regiment across is unnamed. The separate fighting around the Hachenburg road comes from [Soult’s account of the left](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n318/mode/2up). His three counterattacks are shown in sequence with approximate positions. The two battalions lost on the heights in Charles and the three battalions of Jordis claimed among Jourdan’s prisoners are overlapping accounts. No totals are added together.
 
+### From the Rhine to the Lahn, 4–14 June
+
+On [the Neuwied and Limburg map](battles/1796/neuwied-june.json) watch the race between Ney and Finke. Then return to the Rhine. [Grenier passed in boats](https://archive.org/details/vol2principesdel00char/page/n64/mode/2up) near Neuwied and Leutesdorf on 6 June. The bridge appears on 7 June. Jourdan’s reinforcements from the Nahe come over it later. Keep the infantry watching Ehrenbreitstein under Bonnard separate from Bonnaud’s cavalry reserve behind the left.
+
+[The line at Hadamar](https://archive.org/details/mmoirespourserv00jourgoog/page/n49/mode/2up) explains Jourdan’s intended attack on the crossings around Limburg. [Soult’s recollection](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n320/mode/2up) puts some of the arrivals two days later. The last scene shows the positions before the planned attack. The crossings Jourdan ordered for the 17th never took place as intended.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

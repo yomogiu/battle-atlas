@@ -4673,6 +4673,23 @@ test('Altenkirchen follows the printed column list and separates the two mounted
   assert(passes(scenes[6].paths.ca, places['Eastern shoulder']));
 });
 
+test('Grenier crosses in boats a day before the army bridge is ready at Neuwied', () => {
+  const b = studies.get('neuwied-june');
+  const { scenes, places, terrain } = b.pack;
+  const bridge = terrain.bridges[0];
+  assert.equal(bridgeType(bridge, 3), 'absent');
+  assert.equal(bridgeType(bridge, 4), 'pontoon');
+  assert(passes(scenes[3].paths.gr, places['Neuwied passage']));
+  assert(passes(scenes[3].paths.lt, places['Leutesdorf passage']));
+  for (const id of ['be', 'ch', 'rs']) {
+    const path = scenes[6].paths[id];
+    assert(passes(path, bridge.slice(0, 2)));
+    assert(passes(path, bridge.slice(2, 4)));
+  }
+  assert(unit(b, 'bo').pos[7][0] < places.Vallendar[0] + 10);
+  assert(unit(b, 'rs').pos[7][0] > places.Hadamar[0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4709,6 +4726,7 @@ const crossings = new Map([
   ['venlo-approach', ['Roermond ferry']],
   ['siegburg', ['Meindorf ford', 'Menden ford', 'Lower Agger', 'Lohmar passage', 'Blankenberg passage']],
   ['wied-bridge', ['Lower passage']],
+  ['neuwied-june', ['Leutesdorf passage', 'Neuwied passage']],
   ['arcole', ['Albaredo ferry']],
   ['alpone', ['Vial crossing']],
   ['ronco', ['Raft passage']],

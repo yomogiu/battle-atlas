@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 567 studies contain 27,903 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 568 studies contain 27,950 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 165 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 165 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 78 | 20 | 58 | 0 |
-| **Total** | 567 | 91 | 416 | 60 |
+| [1796](oob/1796.md) | 79 | 20 | 59 | 0 |
+| **Total** | 568 | 91 | 417 | 60 |
 
 ## 1792
 
@@ -554,6 +554,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 165 
 - [Battle of Altenkirchen](oob/1796.md#altenkirchen) · 4 June 1796
 - [The mills of Cerese](oob/1796.md#cerese) · 4–8 June 1796
 - [The first siege of Mantua](oob/1796.md#mantua) · 4 June – 1 August 1796
+- [Jourdan reaches the Lahn](oob/1796.md#neuwied-june) · 4–14 June 1796
 - [The bridge at Altenkirchen](oob/1796.md#wied-bridge) · 4 June 1796
 - [The forage sortie from Porto](oob/1796.md#porto-sortie) · 6 July 1796
 - [The sortie from Pradella](oob/1796.md#pradella) · 16 July 1796
