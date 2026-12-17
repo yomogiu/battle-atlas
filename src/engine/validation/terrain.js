@@ -22,7 +22,9 @@ function shoreCheck(spec, kind, vertices = 0) {
   return vertices;
 }
 
-const bridgeTypes = new Set(['timber', 'stone', 'flooded', 'pontoon', 'beams', 'broken', 'absent']);
+const bridgeTypes = new Set([
+  'timber', 'stone', 'flooded', 'pontoon', 'beams', 'covered', 'covered-beams', 'broken', 'absent',
+]);
 
 function crossingCheck(type, key, scenes) {
   const validate = value => check(bridgeTypes.has(value), key + ' has an unknown bridge type.');

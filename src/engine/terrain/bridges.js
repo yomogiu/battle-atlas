@@ -1,5 +1,5 @@
-import { max } from '../math.js';
-import { limestone, stoneFloor } from '../rendering/materials.js';
+import { max, min } from '../math.js';
+import { limestone, slate, stoneFloor } from '../rendering/materials.js';
 
 // Pack keys use the scene numbers printed in the viewer. Resolving from
 // the start makes a jump or a rewind equivalent to forward playback.
@@ -13,6 +13,34 @@ export function bridgeType([, , , , , type = 'timber'], step) {
   return current;
 }
 
+// Keep the roof and supporting frame in place if the deck is stripped.
+// P measures distance along the span as a fraction and across it in map units.
+function cover(W, P, length, width, deck) {
+  const half = width / 2, eave = deck + 3.5, ridge = eave + min(2.4, half * 0.68);
+  const bays = min(16, Math.ceil(length / 3.5));
+  const wood = '#733d2c';
+  for (const sign of [-1, 1]) {
+    const rail = sign * (half - 0.15), edge = sign * (half + 0.36);
+    W.rod(...P(0, rail), ...P(1, rail), 0.32, deck + 0.75, deck + 1, wood);
+    for (let i = 0; i <= bays; i++) {
+      const [x, z] = P(i / bays, rail);
+      W.block(x - 0.2, z - 0.2, 0.4, 0.4, -0.4, eave, wood);
+    }
+    W.rod(...P(0, rail), ...P(1, rail), 0.43, eave - 0.4, eave, wood);
+    W.face([
+      [...P(0, 0), ridge], [...P(1, 0), ridge],
+      [...P(1, edge), eave], [...P(0, edge), eave],
+    ], slate[7], [0, 0, length / 7, 0, length / 7, 1, 0, 1]);
+  }
+  for (const end of [0, 1]) {
+    W.face([
+      [...P(end, end ? -half : half), eave],
+      [...P(end, end ? half : -half), eave],
+      [...P(end, 0), ridge],
+    ], wood);
+  }
+}
+
 export function drawBridge(W, [x, z, u, v, w], type) {
   if (type === 'absent') return;
   const H = W.terrain;
@@ -22,7 +50,8 @@ export function drawBridge(W, [x, z, u, v, w], type) {
     n = Math.ceil(d / 0.95),
     h = max(H(x, z), H(u, v)) + (type === 'flooded' ? 0.4 : 0.69);
   const P = (t, k) => [x + t * dx + (k * dz) / d, z + t * dz - (k * dx) / d];
-  if (type === 'beams') {
+  if (type === 'covered' || type === 'covered-beams') cover(W, P, d, w, h);
+  if (type === 'beams' || type === 'covered-beams') {
     for (const side of [-1, 0, 1]) {
       const offset = side * w * 0.4;
       W.rod(...P(0, offset), ...P(1, offset), w * 0.13, h - 0.4, h, '#663e2c', '#c89762');

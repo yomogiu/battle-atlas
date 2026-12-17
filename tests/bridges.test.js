@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { draft } from './fixtures.js';
 import { compile } from '../src/engine/index.js';
-import { stoneFloor, water } from '../src/engine/rendering/materials.js';
+import { slate, stoneFloor, water } from '../src/engine/rendering/materials.js';
 
 function crossing(...type) {
   const terrain = { rivers: [[4, [-50, 0], [50, 0]]], bridges: [[0, -5, 0, 5, 4, ...type]] };
@@ -35,6 +35,18 @@ test('masonry has a paved deck and the boats extend beyond both edges of a ponto
   const { points } = crossing('pontoon');
   assert.ok(points.some(([x]) => x < -3));
   assert.ok(points.some(([x]) => x > 3));
+});
+
+test('the roof and frame survive removal of the deck on a covered bridge', () => {
+  const full = crossing('covered');
+  const stripped = crossing('covered-beams');
+  const roof = full.deck.filter(face => face.tex === slate[7]);
+  assert.equal(roof.length, 2);
+  assert.ok(roof.every(face => face.p.every(p => p[2] > full.level + 3)));
+  assert.deepEqual(stripped.deck.filter(face => face.tex === slate[7]), roof);
+  assert.ok(full.deck.length > stripped.deck.length);
+  const beams = crossing('beams').deck;
+  assert.deepEqual(stripped.deck.slice(-beams.length), beams);
 });
 
 test('a constant bridge type is an optional final string from a closed list', () => {
