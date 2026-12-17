@@ -3145,6 +3145,28 @@ test('The Tiel reconnaissance and the two passages at Buurmalsen end back north 
   assert.deepEqual(unit(b, 'te').pos[8], unit(b, 'te').pos[10]);
 });
 
+test('On 10 January boats at Nijmegen use open water between two frozen reaches of the Waal', () => {
+  const b = studies.get('gendt');
+  const terrain = b.pack.terrain;
+  assert.deepEqual([1, 2, 3].map(n => frozen(terrain, n, 5)), [true, false, true]);
+  assert.ok(unit(b, 'bt').pos[5] && !unit(b, 'gr').pos[5]);
+  assert.ok(!unit(b, 'bt').pos[6] && unit(b, 'gr').pos[6]);
+  assert.deepEqual(unit(b, 'ct').pos[11], b.pack.places.Elden);
+});
+
+test('The columns for Echteld turn away while the order for Buren travels via two headquarters', () => {
+  const o = studies.get('ochten');
+  assert.ok(unit(o, 'oc').pos[5][0] < unit(o, 'op').pos[5][0]);
+  assert.deepEqual(unit(o, 'ab').pos[6], o.pack.places.Aalst);
+  assert.ok(unit(o, 'ha').pos[8][0] > unit(o, 'au').pos[8][0]);
+  const b = studies.get('buren');
+  for (const [index, place] of [[4, 'Amerongen'], [5, 'Doorn'], [7, 'Wijk bij Duurstede'], [8, 'Buren']])
+    assert.deepEqual(unit(b, 'or').pos[index], b.pack.places[place]);
+  assert.deepEqual(unit(b, 'ja').pos[10], b.pack.places.Rijswijk);
+  assert.deepEqual(unit(b, 'fu').pos[10], b.pack.places.Ravenswaaij);
+  assert.deepEqual(unit(b, 'oc').pos[10], b.pack.places.Buren);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
