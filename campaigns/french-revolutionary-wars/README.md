@@ -1412,6 +1412,25 @@ At [Höchstenbach](battles/1796/hoechstenbach.json) the cavalry first covered th
 
 Follow [the last two river passages](battles/1796/sieg-retreat.json) separately. Poncet used the flying ferry at Bonn. Charles places the burning of the ferry on 21 September. That morning Marceau died at Altenkirchen, at five according to Jourdan and six according to Johnson. The Austrian cavalry escorted his remains to Neuwied. The rest of the French army drew back from the Sieg to the Porz–Bensberg position, where Beurnonville took over. [Charles records one more attack at Neuwied](https://archive.org/details/vol3principesdel00char/page/n191/mode/2up) on the 29th before the local convention.
 
+### Friedberg, 23–24 August
+
+Start with the [army map](battles/1796/friedberg.json). At [Amberg](battles/1796/amberg.json) Charles had concentrated against Jourdan. At Friedberg the rest of the Imperial army had to guard the Lech over a very long front. Of the thirteen battalions and twenty-eight squadrons under Latour in [the 22 August table](https://archive.org/details/memoirescampag03gouv/page/n518/mode/2up), seven and sixteen were at Rain under Mercandin. That left six and twelve in front of Moreau. Condé was separate at Landsberg. Charles reports four battalions and three cavalry regiments over the Lech at Langweid. Saint-Cyr describes Desaix with only his staff and a few horsemen. Neither account brings those troops into action at Friedberg.
+
+[Reynier’s orders](https://archive.org/details/memoirescampag03gouv/page/n444/mode/2up) set the passage for half past three. The postscript warns Saint-Cyr that neither wing may get artillery across. Follow Robin’s 21st Light at [Lechhausen](battles/1796/lechhausen.json). The 31st detached a battalion for a separate attempt. Houël came back after losing both guides at Gersthofen, crossed behind Laroche and drowned trying to return for his own troops. The bridge at Hochzoll had to be repaired before the guns could cross.
+
+On [the heights](battles/1796/friedberg-heights.json) two columns came from Duhesme and one from Laroche. Only one followed the road with the guns. The account leaves the allocation of routes open. [Duhesme’s dispatch](https://archive.org/details/memoirescampag03gouv/page/n445/mode/2up) names the detached companies of the 17th and 100th, the 20th Chasseurs and 11th Hussars. Saint-Cyr also praises the 2nd Chasseurs and identifies the captured battalion as Charles Schröder. He describes twelve captured pieces on the heights and another six in the pursuit. Charles records twelve.
+
+| August 27 return | [Saint-Cyr, table 115](https://archive.org/details/memoirescampag03gouv/page/n514/mode/2up) | Nafziger 796HAQ |
+| --- | ---: | ---: |
+| 17th Line | 2,140 | 2,510 |
+| 100th Line | 2,510 | 2,140 |
+| 106th Line | 2,393 | 3,393 |
+| Sum of the center’s rows, including artillery | 21,161 | 22,161 |
+
+The printed rows agree with [the army summary](https://archive.org/details/memoirescampag03gouv/page/n512/mode/2up). Its 64,190 men cover the whole army three days after the fight. The 7 August return puts Laroche with Duhesme, the 27 August return with Taponier. Follow the brigade separately on the day.
+
+On [the Ottmaring map](battles/1796/ottmaring.json) the old village of Kissing is on the east bank of the Paar below St. Stephan. The modern station district lies on the other bank. Ferino reached the bend at Ottmaring before Latour could open the Munich road. The accounts disagree about whether the northern road had already been cut. [Charles describes the split near Rinnenthal](https://archive.org/details/vol3principesdel00char/page/n62/mode/2up) and the escape of part of the column towards Aichach.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

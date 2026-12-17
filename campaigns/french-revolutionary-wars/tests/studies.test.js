@@ -4979,6 +4979,36 @@ test('Poncet takes the ferry before the covering divisions cross the Sieg', () =
   }
 });
 
+test('the Lech ford closes before the guns cross the rebuilt bridge at Hochzoll', () => {
+  const { terrain, scenes, places } = studies.get('lechhausen').pack;
+  const [ford, , bridge] = terrain.bridges;
+  assert.equal(bridgeType(ford, 4), 'flooded');
+  assert.equal(bridgeType(ford, 5), 'absent');
+  assert.equal(bridgeType(bridge, 5), 'broken');
+  assert.equal(bridgeType(bridge, 6), 'timber');
+  for (const [i, id] of [[2, 'lr'], [3, 'ch'], [3, 'th'], [4, 'ho']]) {
+    assert(passes(scenes[i].paths[id], places['Main ford']));
+  }
+  for (const id of ['gu', 'du']) assert(passes(scenes[6].paths[id], places['Hochzoll bridge']));
+  assert(passes(scenes[7].paths.rv, places['Hochzoll bridge']));
+});
+test('three columns take the Ach defile and only the road column takes the guns through town', () => {
+  const { scenes, places } = studies.get('friedberg-heights').pack;
+  for (const [i, id] of [[1, 'rd'], [2, 'gu'], [2, 'i1'], [2, 'i2']]) {
+    assert(passes(scenes[i].paths[id], places['Ach defile']));
+    assert.equal(passes(scenes[2].paths[id], places['Road through town']), id === 'rd' || id === 'gu');
+  }
+});
+test('Ferino takes the Paar bend before the retreat splits', () => {
+  const { scenes, places } = studies.get('ottmaring').pack;
+  assert(passes(scenes[2].paths.ft, [-40, 38]));
+  assert(passes(scenes[3].paths.ft, places.Ottmaring));
+  assert(passes(scenes[6].paths.rg, places['Road to Aichach']));
+  const b = studies.get('friedberg');
+  assert(passes(b.pack.scenes[1].paths.de, b.pack.places['Langweid ford']));
+  assert(!unit(b, 'de').pos[6]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
