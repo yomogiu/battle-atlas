@@ -1267,6 +1267,12 @@ Jourdan wanted to draw the archduke down the Rhine and ease Moreau’s crossing 
 
 At [Kircheib on 3 June](battles/1796/kircheib-june.json) follow Gottesheim from Wissen. His men reached Kienmayer short of the wood. They were supposed to come in on the far side. [Charles’s account of the changing orders](https://archive.org/details/vol2principesdel00char/page/n58/mode/2up) also explains the importance of the other crossing, at Neustadt on the Wied. The fighting around this wood during the French retreat is a separate action.
 
+### Altenkirchen, 4 June 1796
+
+On the [general map](battles/1796/altenkirchen.json) look north of the main road for the column coming by Hilgenroth. [Charles](https://archive.org/details/vol2principesdel00char/page/n60/mode/2up) gives the routes and numbers in each column. The [printed order in Jourdan](https://archive.org/details/mmoirespourserv00jourgoog/page/n44/mode/2up) supplies the units. The page image matters. The centre reads 83rd and 105th. Both flank columns include battalions of the 25th Light. The July list in 796GAB has the 105th with Soult and the 25th **Line** with Mortier. Those later assignments stay in the notes.
+
+Compare [the bridge and the slope](battles/1796/wied-bridge.json) with the [Austrian account](https://archive.org/details/vol2principesdel00char/page/n61/mode/2up). The chasseurs charge twice. During the interval a battalion of grenadiers comes over the bridge and the right takes Almersbach. The first regiment across is unnamed. The separate fighting around the Hachenburg road comes from [Soult’s account of the left](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n318/mode/2up). His three counterattacks are shown in sequence with approximate positions. The two battalions lost on the heights in Charles and the three battalions of Jordis claimed among Jourdan’s prisoners are overlapping accounts. No totals are added together.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

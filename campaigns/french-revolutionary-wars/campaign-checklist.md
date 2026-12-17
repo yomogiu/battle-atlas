@@ -59,7 +59,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Second Bassano](battles/1796/bassano-november.json)
 - [x] [Caldiero](battles/1796/caldiero.json)
 - [x] [Arcole](battles/1796/arcole.json)
-- [ ] Altenkirchen
+- [x] [Altenkirchen](battles/1796/altenkirchen.json)
 - [ ] Wetzlar
 - [ ] Kehl crossing
 - [ ] Ettlingen

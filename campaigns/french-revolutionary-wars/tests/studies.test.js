@@ -4657,6 +4657,22 @@ test('Gottesheim joins short of the pass while Finke reaches the Neustadt crossi
   assert.deepEqual(unit(b, 'go').pos[5].slice(0, 2), places.Wissen.slice(0, 2));
 });
 
+test('Altenkirchen follows the printed column list and separates the two mounted attacks', () => {
+  const b = studies.get('altenkirchen');
+  const troops = b.pack.orderOfBattle.sides[0].units;
+  const roster = (id) => troops.find((u) => u.id === id).roster.map((r) => r.name);
+  assert.deepEqual(roster('ce').slice(0, 2), ['83rd Line', '105th Line']);
+  for (const id of ['so', 'br']) assert(roster(id).includes('25th Light'));
+  assert.deepEqual(roster('ca'), ['1st Chasseurs', '6th Chasseurs', '9th Chasseurs']);
+  const { scenes, places } = studies.get('wied-bridge').pack;
+  for (const [index, id] of [[2, 'le'], [3, 'ca'], [4, 'gr']])
+    assert(passes(scenes[index].paths[id], places['Wied bridge']));
+  const charge = scenes[4].paths.ca;
+  assert(charge.some(([, , z]) => z > charge.at(-1)[2] + 20));
+  assert(passes(scenes[5].paths.bu, places.Almersbach));
+  assert(passes(scenes[6].paths.ca, places['Eastern shoulder']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4692,6 +4708,7 @@ const crossings = new Map([
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
   ['siegburg', ['Meindorf ford', 'Menden ford', 'Lower Agger', 'Lohmar passage', 'Blankenberg passage']],
+  ['wied-bridge', ['Lower passage']],
   ['arcole', ['Albaredo ferry']],
   ['alpone', ['Vial crossing']],
   ['ronco', ['Raft passage']],
