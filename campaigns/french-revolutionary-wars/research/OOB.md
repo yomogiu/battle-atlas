@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 482 studies contain 23,736 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 485 studies contain 23,917 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 140 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -11,8 +11,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 140 
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
-| [1795](oob/1795.md) | 49 | 6 | 24 | 19 |
-| **Total** | 482 | 66 | 357 | 59 |
+| [1795](oob/1795.md) | 52 | 8 | 24 | 20 |
+| **Total** | 485 | 68 | 357 | 60 |
 
 ## 1792
 
@@ -507,3 +507,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 140 
 - [Rear guards from the Main to the Rhine](oob/1795.md#main-retreat) · 12–20 October 1795
 - [The bridge at Nied](oob/1795.md#nied) · 12 October 1795
 - [The burning bridges at Neuwied](oob/1795.md#neuwied-bridges) · 17–19 October 1795
+- [Relief of Mainz](oob/1795.md#mainz-1795) · 23–29 October 1795
+- [The landing behind Laubenheim](oob/1795.md#laubenheim) · 28–29 October 1795
+- [Saint-Cyr at Marienborn](oob/1795.md#marienborn) · 29 October 1795

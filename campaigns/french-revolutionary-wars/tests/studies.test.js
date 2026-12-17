@@ -3805,6 +3805,35 @@ test('only one Neuwied crossing reopens after the burning boats arrive', () => {
   assert.equal(bridgeType(spans[0], 9), 'absent');
 });
 
+test('the Mainz totals distinguish the 23 October return from later reinforcements', () => {
+  const b = studies.get('mainz-1795');
+  const count = ids => ids.split(' ').reduce((sum, id) => sum + unit(b, id).people, 0);
+  assert.equal(count('co sc mg re'), 30867);
+  assert.equal(count('wi ne st cl kl mo ho gr'), 30600);
+  assert.ok(unit(b, 're').roster.some(r => r.name === '19th Dragoons'));
+  for (const id of ['pl', 'pr']) {
+    assert.equal(unit(b, id).pos[0], null);
+    assert.ok(unit(b, id).pos[1]);
+    assert.equal(unit(b, id).pos[2], null);
+  }
+});
+test('Williams leaves a line of boats and remains at Bodenheim as the lancers go on', () => {
+  const b = studies.get('laubenheim');
+  assert.equal(b.pack.terrain.bridges?.length ?? 0, 0);
+  assert.ok(unit(b, 'g2').pos[3]);
+  assert.ok(unit(b, 't').pos[3][1] < unit(b, 'g').pos[3][1]);
+  assert.ok(distance(unit(b, 'w').pos.at(-1), b.pack.places.Bodenheim) < 3);
+  assert.ok(unit(b, 'u').pos[7][1] > 100);
+});
+test('the chasseurs return through the barrier before covering the withdrawal to the Selz', () => {
+  const b = studies.get('marienborn');
+  assert.equal(bridgeType(b.pack.terrain.bridges[0], 0), 'stone');
+  const ca = unit(b, 'ca').pos;
+  assert.ok(ca[0][1] > -37 && ca[1][1] < -37 && ca[2][1] > -37);
+  assert.ok(unit(b, 'du').pos[7][1] > 60 && unit(b, 'ho').pos[7][1] < 10);
+  assert.ok(unit(b, 'ho').pos[8][0] < -40 && ca[8][0] > -40 && ca[9][0] < -40);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
