@@ -64,7 +64,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Kehl crossing](battles/1796/kehl.json)
 - [x] [Ettlingen](battles/1796/ettlingen.json)
 - [x] [Neresheim](battles/1796/neresheim.json)
-- [ ] Amberg
+- [x] [Amberg](battles/1796/amberg.json)
 - [ ] Würzburg
 - [ ] Limburg and the retreat to the Rhine
 - [ ] Biberach

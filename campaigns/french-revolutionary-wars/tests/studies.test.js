@@ -4883,6 +4883,29 @@ test('the train leaves before Houël returns and the rear guard follows Charles 
   }
 });
 
+test('Deining and Neumarkt keep the late column and the western detachment off the village road', () => {
+  const d = atlas.find(b => b.id === 'deining');
+  const n = atlas.find(b => b.id === 'neumarkt');
+  assert.equal(d.pack.orderOfBattle.sides[0].people, 6000);
+  assert(unit(d, 're').pos.slice(0, 4).every(p => !p));
+  assert(passes(n.pack.scenes[1].paths.li, n.pack.places.Freystadt));
+  assert(passes(n.pack.scenes[4].paths.be, [-15, -45]));
+});
+test('Schwandorf is delayed and the 23rd forms square after Colaud clears the Vils', () => {
+  const a = atlas.find(b => b.id === 'amberg');
+  const b = atlas.find(b => b.id === 'amberg-rearguard');
+  const { terrain, scenes } = a.pack;
+  assert.equal(bridgeType(terrain.bridges[1], 4), 'broken');
+  assert.equal(bridgeType(terrain.bridges[1], 5), 'timber');
+  assert(passes(scenes[5].paths.sw, [81, 52]));
+  assert(passes(b.pack.scenes[0].paths.gr, [17, -29]));
+  assert(passes(b.pack.scenes[2].paths.co, [17, -29]));
+  assert(passes(b.pack.scenes[3].paths.tl, [7, -52]));
+  for (const s of b.pack.scenes.slice(5, 8)) assert.deepEqual(s.squares, ['sq']);
+  assert.equal(unit(b, 'sq').pos[8], null);
+  assert(unit(b, 'tl').pos[8]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

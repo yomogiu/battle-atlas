@@ -1368,6 +1368,14 @@ At [Dunstelkingen](battles/1796/dunstelkingen.json), follow the carabiniers, the
 
 The [Brenz valley](battles/1796/giengen.json) shows how the loss of Heidenheim outlasted the occupation. The ammunition park had already left for Aalen by the time Houël took the town back. [Saint-Cyr recalls](https://archive.org/details/memoirescampag03gouv/page/n191/mode/2up) that concern about ammunition helped persuade Moreau to call off the attack the next morning. The two Austrian marches across the Danube on the 13th left Liechtenstein to cover the crossing until the 14th.
 
+### Amberg, 22–24 August
+
+Start at [Deining](battles/1796/deining.json), called Teining by both commanders. Jourdan gives Bernadotte 6,000 men, including 1,200 mounted. Charles’s 28,000 in the return of 22 August covered several roads. Only three battalions and six squadrons made the first reconnaissance. Charles places the French withdrawal towards evening. [Jourdan’s note](https://archive.org/details/mmoirespourserv00jourgoog/page/n141/mode/2up) puts it at eleven at night. At [Neumarkt](battles/1796/neumarkt.json) the French made a second stand behind the town, then a third at Berg before retreating through Altdorf.
+
+[The order sent at eight on the 22nd](https://archive.org/details/mmoirespourserv00jourgoog/page/n326/mode/2up) explains why Jourdan halted at [Amberg](battles/1796/amberg.json). He had sent Bonnaud to find Bernadotte. The instructions included a route back to Amberg if the roads were closed. When Jourdan wanted him to bypass the town, Austrian hussars were already intercepting the messengers. Compare [the written order of march](https://archive.org/details/mmoirespourserv00jourgoog/page/n328/mode/2up) with the editor’s note two pages later. Grenier actually went ahead of Colaud.
+
+In [Ney’s rear guard](battles/1796/amberg-rearguard.json), the two battalions under Deshayes belong to the 23rd Line. [Charles, p. 42](https://archive.org/details/vol3principesdel00char/page/n51/mode/2up) names the 20th Light in the text. The correction below it says the 20th reached the woods. [Jourdan, p. 130](https://archive.org/details/mmoirespourserv00jourgoog/page/n147/mode/2up) identifies the 23rd by number and names its commander. [Soult](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n335/mode/2up) confirms the loss of two battalions from Colaud. Both units appear in the July return. The location of the square on the open ground below the Erzberg is approximate.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
