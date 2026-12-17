@@ -4300,6 +4300,44 @@ test('Knorr reaches Ponte San Marco before the envoy arrives in Lonato', () => {
   assert.ok(unit(b, 'pt').pos[5] && !unit(b, 'kn').pos[5]);
 });
 
+test('the two parties leaving Castiglione divide before Robert goes round and Augereau takes the bridge', () => {
+  const b = studies.get('castiglione-august');
+  const { places, scenes } = b.pack;
+  assert.ok(distance(unit(b, 'va').pos[0], places.Montichiari) < 6);
+  assert.ok(distance(unit(b, 'vg').pos[0], places['Ponte San Marco road']) < 6);
+  assert.ok(distance(unit(b, 'ro').pos[1], places.Grole) < 5);
+  assert.ok(distance(unit(b, 've').pos[3], places.Castle) < 4);
+  assert.ok(passes(scenes[4].paths.au, places.Drawbridge));
+  assert.ok(!unit(b, 'ki').pos[5] && unit(b, 'ki').pos[6]);
+});
+test('the redoubt falls before the Austrian second line turns to face Fiorella', () => {
+  const b = studies.get('castiglione');
+  const { places } = b.pack;
+  assert.ok(distance(unit(b, 've').pos[4], places['Monte Medolano']) < 3);
+  assert.ok(distance(unit(b, 'fi').pos[4], places.Guidizzolo) < 6);
+  assert.ok(unit(b, 'se').pos[5][1] > unit(b, 'se').pos[4][1] + 15);
+  assert.ok(unit(b, 'ri').pos[1][1] < 0 && unit(b, 'ri').pos[5][1] > 0);
+  assert.ok(distance(unit(b, 'le').pos[8], places['Tower of Solferino']) < 4);
+});
+test('Marmont’s artillery passes the defile and the two flanks meet near San Cassiano', () => {
+  const b = studies.get('monte-medolano');
+  const { places, scenes } = b.pack;
+  for (const id of ['ar', 'ot']) assert.ok(passes(scenes[1].paths[id], places['The defile']));
+  assert.ok(distance(unit(b, 've').pos[4], places.Redoubt) < 3);
+  assert.ok(distance(unit(b, 'be').pos[4], places['San Cassiano']) < 11);
+  assert.ok(distance(unit(b, 'fi').pos[4], places.Guidizzolo) < 4);
+});
+test('Schubirz crosses last at Borghetto and only then is the bridge broken', () => {
+  const b = studies.get('borghetto-retreat');
+  const { places, scenes, terrain } = b.pack;
+  for (const [i, id] of [[3, 'ce'], [3, 'lt'], [4, 'ri'], [4, 'sc'], [5, 'we'], [6, 'hu']]) {
+    assert.ok(passes(scenes[i].paths[id], places['Borghetto bridge']));
+    assert.equal(bridgeType(terrain.bridges[0], i), 'timber');
+  }
+  assert.equal(bridgeType(terrain.bridges[0], 7), 'broken');
+  assert.ok(passes(scenes[7].paths.me, places['Goito bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
