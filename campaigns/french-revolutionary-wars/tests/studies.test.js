@@ -4761,6 +4761,22 @@ test('four parties leave the Bras Mabile and three take separate plank crossings
   assert(unit(b, 'ft').pos.at(-2)[0] < 0 && unit(b, 'ft').pos.at(-1)[0] > 0);
 });
 
+test('Raglowich returns to the disputed work before Condé charges and the bridge train comes down', () => {
+  const b = atlas.find((b) => b.id === 'kehl-redoubts');
+  const { places, scenes, terrain } = b.pack;
+  const work = places['Swabian battery'].slice(0, 2);
+  assert.deepEqual(unit(b, 'ra').pos[4].slice(0, 2), work);
+  assert.deepEqual(unit(b, 'ri').pos[5].slice(0, 2), work);
+  assert(passes(scenes[5].paths.co, [45, 26]));
+  assert(passes(scenes[6].paths.tu, [54, -75]));
+  const types = (i) => terrain.bridges.slice(0, 4).map((bridge) => bridgeType(bridge, i));
+  assert.deepEqual(types(7), ['broken', 'absent', 'absent', 'beams']);
+  assert.deepEqual(types(8), ['broken', 'pontoon', 'pontoon', 'pontoon']);
+  for (const bridge of terrain.bridges.slice(1, 3)) {
+    assert(passes(scenes[8].paths.lo, bridge.slice(2, 4)));
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

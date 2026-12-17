@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 574 studies contain 28,203 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 575 studies contain 28,260 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 167 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 167 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 85 | 23 | 62 | 0 |
-| **Total** | 574 | 94 | 420 | 60 |
+| [1796](oob/1796.md) | 86 | 24 | 62 | 0 |
+| **Total** | 575 | 95 | 420 | 60 |
 
 ## 1792
 
@@ -562,6 +562,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 167 
 - [Rafts against the bridge at Neuwied](oob/1796.md#neuwied-rafts) · 17–19 June 1796
 - [Battle of Uckerath](oob/1796.md#uckerath) · 19 June 1796
 - [Landing at Erlenkopf](oob/1796.md#erlenkopf) · 24 June 1796
+- [The redoubts of Kehl](oob/1796.md#kehl-redoubts) · 24–25 June 1796
 - [The forage sortie from Porto](oob/1796.md#porto-sortie) · 6 July 1796
 - [The sortie from Pradella](oob/1796.md#pradella) · 16 July 1796
 - [The attack on Migliaretto](oob/1796.md#migliaretto) · 17–19 July 1796

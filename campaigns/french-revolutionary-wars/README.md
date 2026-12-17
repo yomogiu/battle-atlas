@@ -1306,6 +1306,12 @@ Read the [1797 folding plan](https://archive.org/details/case_frc_11334/page/n13
 
 The [table of transports](https://archive.org/details/case_frc_11334/page/n20/mode/2up) allocates space for 3,540 men on the main passage. [About 2,500](https://archive.org/details/case_frc_11334/page/n32/mode/2up) gathered between the dikes. Ferino’s first two light battalions and the 31st all appear in the same-day list, 796FAE. Their full strengths would overstate that first assembly. The [account of the ferries](https://archive.org/details/case_frc_11334/page/n34/mode/2up) explains why the return trips mattered even after six in the morning.
 
+### From the dikes to the Kinzig, 24–25 June
+
+In the [redoubts replay](battles/1796/kehl-redoubts.json), the river battery and the dike explain the quick loss of the cemetery. Compare [the 1797 description of the five-gun work](https://archive.org/details/case_frc_11334/page/n36/mode/2up) with [Charles on Raglowich’s counterattack](https://archive.org/details/vol2principesdel00char/page/n119/mode/2up). Both place the loss of the redoubts before the advance into Kehl. The printed accounts differ on the shape of the rear of the second work. Its connection with later French defenses complicates a reading of the siege plan.
+
+[The Swabian critique](https://archive.org/details/10404833bsb/page/n51/mode/2up) names the first battalion of Wolfegg and the Baden infantry. Its battalions are shown in succession, with their tracks through the plain approximate. The cavalry requested by Sandberg never made its advance. The separate charge by Condé’s squadrons met [a company of the 31st](https://archive.org/details/memoirescampag03gouv/page/n53/mode/2up). Look upstream from the new crossing for the piles of the old bridge. [The officer’s note on the two spans](https://archive.org/details/case_frc_11334/page/n38/mode/2up) counts 37 boats on the main arm and ten on the Kehl arm, plus a separate crossing to replace the planks at Erlenkopf.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
