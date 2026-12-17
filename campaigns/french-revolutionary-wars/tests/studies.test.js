@@ -4192,6 +4192,39 @@ test('the three columns outside Pradella remain in action after the parties from
   }
 });
 
+test('the cancelled landing at Migliaretto precedes the new bridge and the advance along both dykes', () => {
+  const b = studies.get('migliaretto');
+  const { terrain, places, scenes } = b.pack;
+  const span = terrain.bridges.at(-1);
+  assert.equal(bridgeType(span, 0), 'broken');
+  assert.equal(bridgeType(span, 2), 'pontoon');
+  assert.ok(unit(b, 'ld').pos[0] && !unit(b, 'ld').pos[1]);
+  assert.ok(passes(scenes[3].paths.mu, places['Pietole cut']));
+  assert.ok(passes(scenes[3].paths.da, places['Inner bridge']));
+  assert.ok(unit(b, 'gi').pos[3][0] > places['Mill island'][0]);
+  assert.ok(passes(scenes[5].paths.da, places.Palisades));
+  assert.ok(terrain.earthworks.some(([first]) => first === 8));
+});
+test('the withdrawal leaves the first parallel empty before the patrol enters', () => {
+  const b = studies.get('mantua');
+  const { places, scenes } = b.pack;
+  assert.ok(unit(b, 'gt').pos[8][1] < unit(b, 'gt').pos[7][1]);
+  assert.ok(unit(b, 'no').pos[10][0] < 0);
+  assert.ok(passes(scenes[11].paths.ch, places['Molino Cerese']));
+  assert.ok(passes(scenes[11].paths.gu, places['Molino Cerese']));
+  assert.ok(!unit(b, 'pa').pos[11] && distance(unit(b, 'pa').pos[12], places['French parallel']) < 2);
+  assert.ok(unit(b, 'se').pos[12][0] < -120);
+});
+test('the two northern brigades use Goito and the southern convoy crosses the Oglio at Marcaria', () => {
+  const b = studies.get('marcaria');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[2].paths.pe, places['Goito bridge']));
+  assert.ok(passes(scenes[3].paths.da, places['Goito bridge']));
+  assert.ok(passes(scenes[5].paths.wa, places['Oglio bridge']));
+  assert.ok(unit(b, 'se').pos[7][0] < places['Oglio bridge'][0]);
+  assert.ok(distance(unit(b, 'kl').pos[6], places['Reserve park']) < 5);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
