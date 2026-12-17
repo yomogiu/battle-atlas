@@ -3328,6 +3328,24 @@ test('Pointe-à-Pitre keeps the light battalions, Caille reserve and covering gr
   assert.deepEqual(unit(s, 'fo').pos[8], s.pack.places['Fort Fleur d’Épée']);
 });
 
+test('Guadeloupe holds Bures on the eastern bank and separates the final covering companies', () => {
+  for (const [id, index] of [['guadeloupe', 13], ['berville', 4]]) {
+    const s = studies.get(id);
+    const bridge = s.pack.terrain.bridges.at(-1);
+    assert.equal(bridgeType(bridge, index - 1), 'absent');
+    assert.equal(bridgeType(bridge, index), 'pontoon');
+    const channel = s.pack.places['La Gabarre'][0];
+    assert.ok(unit(s, 'bu').pos[index - 1][0] > channel && unit(s, 'bu').pos[index][0] < channel);
+  }
+  const b = studies.get('fort-matilda');
+  for (const [id, place] of [['li', 'Town beach'], ['ma', 'River guard'], ['ft', 'Circular battery']]) {
+    assert.deepEqual(unit(b, id).pos[8], b.pack.places[place]);
+  }
+  assert.equal(unit(b, 'ga').roster.length + unit(b, 'ar').roster.length + unit(b, 'na').roster.length + 2, 14);
+  assert.match(unit(b, 'ga').roster[6].name, /Black Corps/);
+  assert.deepEqual(unit(b, 'pe').pos.at(-1), b.pack.places['Fort Saint-Charles']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

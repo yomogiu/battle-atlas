@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 423 studies contain 20,157 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 426 studies contain 20,365 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 258 | 28 | 212 | 18 |
+| [1794](oob/1794.md) | 261 | 28 | 215 | 18 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 423 | 58 | 319 | 46 |
+| **Total** | 426 | 58 | 322 | 46 |
 
 ## 1792
 
@@ -189,6 +189,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [The return to La Cerisière](oob/1794.md#lantosque-1794) · 6 April 1794
 - [The capture of Oneglia](oob/1794.md#oneglia) · 6–11 April 1794
 - [Dagobert’s last expedition](oob/1794.md#montella) · 8–13 April 1794
+- [The Guadeloupe campaign](oob/1794.md#guadeloupe) · 9 April–11 December 1794
 - [The capture of Les Saintes](oob/1794.md#les-saintes) · 9–10 April 1794
 - [The post on the Tenarda ridge](oob/1794.md#tenarda) · 9–10 April 1794
 - [The Colombier above La Giandola](oob/1794.md#giandola) · 10–15 April 1794
@@ -392,12 +393,14 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [The investment of Maastricht](oob/1794.md#maastricht-investment) · 22 September – 14 October 1794
 - [Siege of Fort Crèvecoeur](oob/1794.md#crevecoeur) · 23–28 September 1794
 - [The bridge boats at Heerewaarden](oob/1794.md#heerewaarden) · 23–25 September 1794
+- [The fall of Camp Berville](oob/1794.md#berville) · 26 September–6 October 1794
 - [Moreau on the Maas](oob/1794.md#venlo-approach) · 29 September – 15 October 1794
 - [Battle of Aldenhoven](oob/1794.md#aldenhoven) · 2–3 October 1794
 - [The plateau before Jülich](oob/1794.md#aldenhoven-plateau) · 2–3 October 1794
 - [The fighting at Düren](oob/1794.md#dueren) · 2 October 1794
 - [Crossing at Ratheim](oob/1794.md#ratheim) · 2–3 October 1794
 - [Sortie from Fort Sint Pieter](oob/1794.md#sint-pieter) · 10–12 October 1794
+- [The evacuation of Fort Matilda](oob/1794.md#fort-matilda) · 14 October–11 December 1794
 - [Investment of Grave](oob/1794.md#grave-investment) · 14 October – 8 November 1794
 - [Siege of Maastricht](oob/1794.md#maastricht-1794) · 14 October – 7 November 1794
 - [The western advance to Lekunberri](oob/1794.md#lekunberri) · 15–18 October 1794
