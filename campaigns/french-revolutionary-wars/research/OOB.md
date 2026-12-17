@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 526 studies contain 25,959 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 529 studies contain 26,064 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 157 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 157 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 37 | 13 | 24 | 0 |
-| **Total** | 526 | 84 | 382 | 60 |
+| [1796](oob/1796.md) | 40 | 14 | 26 | 0 |
+| **Total** | 529 | 85 | 384 | 60 |
 
 ## 1792
 
@@ -554,4 +554,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 157 
 - [The forage sortie from Porto](oob/1796.md#porto-sortie) · 6 July 1796
 - [The sortie from Pradella](oob/1796.md#pradella) · 16 July 1796
 - [The attack on Migliaretto](oob/1796.md#migliaretto) · 17–19 July 1796
+- [The fighting at Salò](oob/1796.md#salo) · 29–31 July 1796
+- [The capture of Brescia](oob/1796.md#brescia-1796) · 30 July 1796
 - [The withdrawal from Mantua](oob/1796.md#marcaria) · 30 July – 1 August 1796
+- [The first fight at Lonato](oob/1796.md#lonato-july) · 31 July 1796

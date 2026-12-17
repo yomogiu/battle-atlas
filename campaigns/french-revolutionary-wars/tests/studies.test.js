@@ -4225,6 +4225,34 @@ test('the two northern brigades use Goito and the southern convoy crosses the Og
   assert.ok(distance(unit(b, 'kl').pos[6], places['Reserve park']) < 5);
 });
 
+test('Guieu holds at Salò while Ott goes south and the relief reaches the two guns', () => {
+  const b = studies.get('salo');
+  const { places } = b.pack;
+  assert.ok(distance(unit(b, 'gu').pos[6], places['Old refuge']) < 3);
+  assert.ok(distance(unit(b, 'ot').pos[6], places['Ponte San Marco']) < 3);
+  assert.ok(distance(unit(b, 'sq').pos[8], places['Gun position']) < 3);
+  assert.ok(distance(unit(b, 'la').pos[9], places.Sirmione) < 3);
+});
+test('at Brescia the right party reaches the fair while the gate party bars the exit', () => {
+  const b = studies.get('brescia-1796');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[2].paths.de, places['Porta Pile']));
+  assert.ok(distance(unit(b, 'de').pos[3], places['Bergamo gate']) < 4);
+  assert.ok(distance(unit(b, 'st').pos[3], places['Campo Fiera']) < 7);
+  assert.ok(unit(b, 'le').pos[2][0] > places['East gate'][0]);
+  assert.ok(!unit(b, 'in').pos[4]);
+});
+test('Despinoy places Bertin on the heights before Frontin and Dallemagne enter Lonato', () => {
+  const b = studies.get('lonato-july');
+  const { places } = b.pack;
+  assert.ok(distance(unit(b, 'gr').pos[1], places['Lonato heights']) < 3);
+  assert.ok(unit(b, 'be').pos[3][1] < -20);
+  assert.ok(unit(b, 'da').pos[3][0] > 40);
+  assert.ok(unit(b, 'fr').pos[4][0] < unit(b, 'da').pos[4][0]);
+  assert.ok(distance(unit(b, 'da').pos[5], places.Lonato) < 4);
+  assert.ok(distance(unit(b, 'ot').pos[7], places['Ponte San Marco']) < 4);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
