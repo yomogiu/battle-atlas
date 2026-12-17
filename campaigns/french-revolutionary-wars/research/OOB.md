@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 613 studies contain 29,849 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 615 studies contain 29,915 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 182 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 184 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 182 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 124 | 34 | 90 | 0 |
-| **Total** | 613 | 105 | 448 | 60 |
+| [1796](oob/1796.md) | 126 | 34 | 92 | 0 |
+| **Total** | 615 | 105 | 450 | 60 |
 
 ## 1792
 
@@ -625,8 +625,10 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 182 
 - [Pöttmes and the retreat from Buch](oob/1796.md#poettmes) · 14–16 September 1796
 - [The fighting at Zell and Bruck](oob/1796.md#zell) · 14–15 September 1796
 - [Battle of San Giorgio](oob/1796.md#san-giorgio) · 15 September 1796
+- [The September attack on Kehl](oob/1796.md#kehl-september) · 16–18 September 1796
 - [The bridges of Limburg](oob/1796.md#limburg-bridges) · 16 September 1796
 - [The march across the Westerwald](oob/1796.md#westerwald) · 17–19 September 1796
+- [The bridges of Kehl](oob/1796.md#kehl-bridges) · 18 September 1796
 - [The retreat through Altenkirchen](oob/1796.md#altenkirchen-september) · 19 September 1796
 - [Marceau at Höchstenbach](oob/1796.md#hoechstenbach) · 19 September 1796
 - [The crossings of the Sieg and the Rhine](oob/1796.md#sieg-retreat) · 20–22 September 1796

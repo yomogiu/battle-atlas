@@ -5105,6 +5105,27 @@ test('Desaix and Nauendorf cross at different bridges while Delmas remains south
   assert(passes(scenes[7].paths.rv, places['Neuburg bridge']));
 });
 
+test('Petrasch’s turning force crosses two rivers while the 68th returns downstream of the Kinzig bridge', () => {
+  const { scenes, places } = studies.get('kehl-september').pack;
+  assert(passes(scenes[1].paths.ma, places['Willstätt bridge']));
+  assert(passes(scenes[2].paths.ma, places['Schutter crossing']));
+  assert(passes(scenes[3].paths.ca, places['Kinzig bridge']));
+  assert(passes(scenes[4].paths.sc, places['Kinzig ford']));
+});
+test('Kehl relief crosses both working spans upstream of the old abutment', () => {
+  const b = studies.get('kehl-bridges');
+  const { scenes, places, terrain } = b.pack;
+  assert(places['New landing'][1] > places['Old abutment'][1]);
+  assert.equal(bridgeType(terrain.bridges[2], 2), 'broken');
+  assert(passes(scenes[2].paths.cu, places['Cut bridge approach']));
+  for (const key of ['Small bridge', 'Boat bridge']) {
+    assert(passes(scenes[2].paths.ga, places[key]));
+    assert(passes(scenes[6].paths.wk, places[key]));
+  }
+  for (const i of [3, 4, 5]) assert(passes(scenes[i].paths.li, places['Street entrance']));
+  assert.deepEqual(unit(b, 'li').pos[6], places.Fort);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
