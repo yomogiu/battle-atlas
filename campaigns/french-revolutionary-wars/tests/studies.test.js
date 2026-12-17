@@ -4447,6 +4447,18 @@ test('Wurmser uses Villimpenta and Vogel reaches the rear before Charton forms s
   assert.ok(!unit(b, 'ct').pos[7]);
 });
 
+test('Sahuguet keeps a bridge guard while two roads come under attack', () => {
+  const b = studies.get('castellaro-roads');
+  const { scenes, places } = b.pack;
+  assert.equal(unit(b, 'br').people, 200);
+  assert.equal(unit(b, 'ad').people, 80);
+  assert.equal(unit(b, 'dg').people, 250);
+  assert.ok(passes(scenes[3].paths.st, places['Left road']));
+  assert.ok(passes(scenes[3].paths.ct, places['Right road']));
+  assert.ok(passes(scenes[7].paths.ev, places.Junction));
+  assert.deepEqual(unit(b, 'br').pos[7], unit(b, 'br').pos[0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
