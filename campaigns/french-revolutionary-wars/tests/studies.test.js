@@ -6001,6 +6001,23 @@ test('Aboukir separates the village, redoubt and fort, with a second fight at th
   assert.deepEqual(unit(b, 'gd').pos[21], places.Castle);
 });
 
+test('At Ostrach the restored Jettkofen bridge and the village ford carry different columns', () => {
+  const b = studies.get('ostrach');
+  const { scenes, places, terrain } = b.pack;
+  assert(passes(scenes[5].paths.fo, places.Riedhausen));
+  assert.deepEqual(unit(b, 'fo').pos[5], places.Pfrungen);
+  assert.equal(bridgeType(terrain.bridges[3], 4), 'broken');
+  assert.equal(bridgeType(terrain.bridges[3], 8), 'timber');
+  assert(passes(scenes[9].paths.bt, places['Bridge at Ostrach']));
+  assert.deepEqual(unit(b, 'bt').pos[9], places['Eastern entrance']);
+  assert.equal(bridgeType(terrain.bridges[0], 12), 'broken');
+  assert(passes(scenes[12].paths.gr, places['High water']));
+  assert(passes(scenes[12].paths.jt, places['Jettkofen bridge']));
+  assert(passes(scenes[12].paths.ap, places['Southern ford']));
+  assert.equal(bridgeType(terrain.bridges[7], 16), 'timber');
+  assert.equal(bridgeType(terrain.bridges[7], 17), 'broken');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 682 studies contain 33,534 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 683 studies contain 33,639 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 202 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,8 +15,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
-| [1799](oob/1799.md) | 4 | 0 | 0 | 4 |
-| **Total** | 682 | 116 | 493 | 73 |
+| [1799](oob/1799.md) | 5 | 1 | 0 | 4 |
+| **Total** | 683 | 117 | 493 | 73 |
 
 ## 1792
 
@@ -721,5 +721,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 
 
 - [Siege of Jaffa](oob/1799.md#jaffa) · 3–10 March 1799
 - [Siege of Acre](oob/1799.md#acre) · 19 March – 21 May 1799
+- [Battle of Ostrach](oob/1799.md#ostrach) · 21 March 1799
 - [Battle of Mount Tabor](oob/1799.md#mount-tabor) · 15–17 April 1799
 - [Battle of Aboukir](oob/1799.md#aboukir) · 14 July – 2 August 1799

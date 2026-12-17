@@ -101,7 +101,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Acre](battles/1799/acre.json)
 - [x] [Mount Tabor](battles/1799/mount-tabor.json)
 - [x] [Aboukir on land](battles/1799/aboukir.json)
-- [ ] Ostrach
+- [x] [Ostrach](battles/1799/ostrach.json)
 - [ ] Stockach
 - [ ] Feldkirch
 - [ ] Winterthur
