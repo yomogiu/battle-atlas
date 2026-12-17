@@ -3735,6 +3735,34 @@ test('the attempted tow at Alcide fails before the rescue boats go in', () => {
   assert.ok(unit(a, 'rs').pos.at(-1));
 });
 
+test('the French bridge at Mannheim and the ford downstream of Ladenburg serve different movements', () => {
+  const b = studies.get('mannheim-crossing');
+  const [rhine, neckar] = b.pack.terrain.bridges;
+  assert.equal(bridgeType(rhine, 1), 'absent');
+  assert.equal(bridgeType(rhine, 2), 'pontoon');
+  assert.equal(bridgeType(neckar, 0), 'pontoon');
+  assert.ok(unit(b, 'd').pos[3][1] < -30 && unit(b, 'a').pos[3][1] > 30);
+  assert.ok(unit(b, 'f').pos[9][1] < -10 && unit(b, 'f').pos[10][1] > -10);
+});
+test('Klenau reaches the chasseurs before the artillery and infantry', () => {
+  const b = studies.get('handschuhsheim');
+  const right = unit(b, 'r').pos;
+  const guns = unit(b, 'g').pos;
+  assert.ok(right[4][0] < guns[4][0] && guns[4][0] < unit(b, 'h').pos[4][0]);
+  assert.ok(unit(b, 'h').pos[5][0] < right[5][0]);
+  assert.ok(guns[6]);
+  assert.equal(guns[7], null);
+  assert.ok(right[7][0] < 0);
+});
+test('the Wiesloch cavalry moves north while Karaczay remains behind the Leimbach', () => {
+  const b = studies.get('wieblingen');
+  const reserve = unit(b, 'no').pos;
+  assert.equal(reserve[6], null);
+  assert.ok(reserve[7][1] > 0 && reserve[8][1] < 0);
+  assert.deepEqual(unit(b, 'ka').pos[6], unit(b, 'ka').pos[9]);
+  assert.ok(distance(unit(b, 'b').pos[8], reserve[8]) < 8);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3769,6 +3797,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['mannheim-crossing', ['Ilvesheim ford']],
   ['carcare', ['Convent ford']],
   ['aywaille', ['Sougné ford', 'Nonceveux passage']],
   ['aldenhoven', ['Mariaweiler ford', 'Southern crossing', 'Winden passage', 'Ratheim passage']],
