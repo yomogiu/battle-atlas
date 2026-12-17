@@ -1679,6 +1679,14 @@ The [January replay of La Favorita](battles/1797/favorita.json) uses the lake sh
 | Fortress, 2 February | Read the proposals alongside the French answers in the [articles of capitulation](https://archive.org/details/correspondancede02napouoft/page/n303/mode/2up). The French required the garrison to leave by the main gate of the citadel and surrender its arms outside the barriers. Wurmser could retain two hundred cavalry and five hundred other men under conditions. |
 | Evacuation, 3–6 February | [Article XIII](https://archive.org/details/correspondancede02napouoft/page/n306/mode/2up) allowed a transfer the next morning if it grew too late. [Koch](https://archive.org/details/mmoiresdemassen02massgoog/page/n327/mode/2up) records the transfer on 3 February and three columns marching out over the next three days. The last two markers divide the same garrison. |
 
+### The Tagliamento, 16 March 1797
+
+In the [passage opposite Valvasone](battles/1797/tagliamento.json), watch the 27th Light. The first time into the water it went only a few channels across to help Croisier’s guides come back. At the signal it crossed the whole bed farther upstream. The dragoons came through the intervals as the Austrian horse charged. The pale ripples show where the troops could wade. The channels through the gravel shift with the floods.
+
+[Bonaparte’s first message](https://archive.org/details/correspondancede02napouoft/page/n400/mode/2up) to Masséna names Sérurier and Bernadotte and reports eight guns and about 250 prisoners. [His account for the Directory](https://archive.org/details/correspondancede02napouoft/page/n402/mode/2up) places Guieu and Bernadotte in front with Sérurier arriving in reserve and gives six guns and 400 to 500 prisoners. [Marmont](https://archive.org/details/mmoiresdumarchal01marm/page/n280/mode/2up) supports the second deployment. The order to [send six captured pieces to Palmanova](https://archive.org/details/correspondancede02napouoft/page/n406/mode/2up) establishes what the French could put to use there.
+
+The [account of the countercharges](https://archive.org/details/mmoiresdemassen02massgoog/page/n350/mode/2up) identifies the 24th Chasseurs by what they did on the field. The divisional lists of 10 and 11 March put them under different commands. Their pursuit carried them past the French line and left them exposed to Seckendorf. The village taken that night was Gradisca near Sedegliano, still west of Udine.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

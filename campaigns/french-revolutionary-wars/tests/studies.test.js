@@ -5620,6 +5620,19 @@ test('Wurmser remains in Mantua after Provera capitulates and leaves through Por
   }
 });
 
+test('The two passages of the Tagliamento lead towards different villages', () => {
+  const b = studies.get('tagliamento');
+  const { places, scenes } = b.pack;
+  for (const [id, lane] of [['lf', 'Upper'], ['mr', 'Lower']]) {
+    assert(passes(scenes[2].paths[id], places[lane + ' ford']));
+    assert.deepEqual(unit(b, id).pos[2], places[lane + ' exit']);
+  }
+  assert.equal(unit(b, 'se').pos[2], null);
+  assert.equal(unit(b, 'sh').pos[6], null);
+  assert.deepEqual(unit(b, 'se').pos[6], places['Reserve position']);
+  assert.deepEqual(unit(b, 'gb').pos[6], places.Gradisca);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

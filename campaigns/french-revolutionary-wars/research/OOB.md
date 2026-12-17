@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 660 studies contain 31,743 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 661 studies contain 31,806 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 188 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 190 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,8 +13,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 188 
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
-| [1797](oob/1797.md) | 7 | 1 | 4 | 2 |
-| **Total** | 660 | 114 | 482 | 64 |
+| [1797](oob/1797.md) | 8 | 1 | 5 | 2 |
+| **Total** | 661 | 114 | 483 | 64 |
 
 ## 1792
 
@@ -693,3 +693,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 188 
 - [Battle of Rivoli](oob/1797.md#rivoli) · 14 January 1797
 - [Rivoli · the return to La Corona](oob/1797.md#corona) · 15 January 1797
 - [La Favorita and the fall of Mantua](oob/1797.md#favorita) · 15 January – 6 February 1797
+- [Battle of the Tagliamento](oob/1797.md#tagliamento) · 16 March 1797
