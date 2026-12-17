@@ -51,7 +51,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Lodi](battles/1796/lodi.json)
 - [x] [Borghetto](battles/1796/borghetto.json)
 - [x] [The siege of Mantua](battles/1796/mantua.json)
-- [ ] Lonato
+- [x] [Lonato](battles/1796/lonato.json)
 - [ ] Castiglione
 - [ ] Rovereto
 - [ ] Bassano

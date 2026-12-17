@@ -4253,6 +4253,53 @@ test('Despinoy places Bertin on the heights before Frontin and Dallemagne enter 
   assert.ok(distance(unit(b, 'ot').pos[7], places['Ponte San Marco']) < 4);
 });
 
+test('at Lonato the 18th Light falls back before the 18th and 32nd Line advance from the west', () => {
+  const b = studies.get('lonato');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[1].paths.li, places['Fossa Lonata']));
+  assert.ok(unit(b, 'li').pos[1][0] < places['Fossa Lonata'][0]);
+  for (const id of ['ei', 'ra']) {
+    assert.ok(unit(b, id).pos[3][0] < -35);
+    assert.ok(unit(b, id).pos[5][0] > places['West gate'][0]);
+  }
+  assert.ok(distance(unit(b, 'gu').pos[5], places['Lost guns']) < 2);
+  assert.ok(unit(b, 'dr').pos[5][0] > unit(b, 'gu').pos[5][0]);
+});
+test('Reuss reaches the bay after Ocskay is cut off and Malcamp takes men back to Sirmione', () => {
+  const b = studies.get('desenzano');
+  const { places } = b.pack;
+  assert.ok(!unit(b, 'oc').pos[3] && unit(b, 'oc').pos[2]);
+  assert.ok(distance(unit(b, 're').pos[3], places.Desenzano) < 4);
+  assert.ok(distance(unit(b, 'fl').pos[4], places['Landing place']) < 8);
+  assert.ok(distance(unit(b, 'fl').pos[5], places.Sirmione) < 12);
+  assert.ok(distance(unit(b, 're').pos[6], places.Gavardo) < 9);
+});
+test('Guieu reaches the park before the two entries of Dallemagne into Gavardo', () => {
+  const b = studies.get('gavardo');
+  const { places } = b.pack;
+  assert.ok(distance(unit(b, 'gu').pos[2], places['Artillery park']) < 6);
+  const entry = unit(b, 'da').pos.map(point => distance(point, places.Gavardo) < 6);
+  assert.deepEqual(entry, [false, false, false, true, false, true, false, false]);
+  assert.ok(distance(unit(b, 'es').pos[6], places.Gavardo) < 3);
+});
+test('only the survivors cross at the ford while Knorr turns back to meet Devins', () => {
+  const b = studies.get('vobarno');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[4].paths.fo, places['Chiese ford']));
+  assert.ok(passes(scenes[5].paths.kn, places['Gavardo bridge']));
+  assert.ok(distance(unit(b, 'kn').pos[5], places.Gavardo) < 4);
+  assert.ok(unit(b, 'fo').pos[5][1] < places.Sabbio[1]);
+});
+test('Knorr reaches Ponte San Marco before the envoy arrives in Lonato', () => {
+  const b = studies.get('lonato-surrender');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[1].paths.kn, places['Gavardo bridge']));
+  assert.ok(passes(scenes[2].paths.po, places['Chiese bridge']));
+  assert.ok(distance(unit(b, 'kn').pos[2], places['Ponte San Marco']) < 4);
+  assert.ok(!unit(b, 'en').pos[2] && distance(unit(b, 'en').pos[3], places.Lonato) < 3);
+  assert.ok(unit(b, 'pt').pos[5] && !unit(b, 'kn').pos[5]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4287,6 +4334,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['vobarno', ['Chiese ford']],
   ['valeggio', ['Adige ferry']],
   ['borghetto', ['Gardanne’s ford']],
   ['po-march', ['Ferry']],

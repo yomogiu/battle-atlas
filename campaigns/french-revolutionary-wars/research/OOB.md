@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 529 studies contain 26,064 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 534 studies contain 26,264 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 157 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 157 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 40 | 14 | 26 | 0 |
-| **Total** | 529 | 85 | 384 | 60 |
+| [1796](oob/1796.md) | 45 | 14 | 31 | 0 |
+| **Total** | 534 | 85 | 389 | 60 |
 
 ## 1792
 
@@ -558,3 +558,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 157 
 - [The capture of Brescia](oob/1796.md#brescia-1796) · 30 July 1796
 - [The withdrawal from Mantua](oob/1796.md#marcaria) · 30 July – 1 August 1796
 - [The first fight at Lonato](oob/1796.md#lonato-july) · 31 July 1796
+- [Pursuit to Desenzano](oob/1796.md#desenzano) · 3 August 1796
+- [The fighting at Gavardo](oob/1796.md#gavardo) · 3 August 1796
+- [Battle of Lonato](oob/1796.md#lonato) · 3 August 1796
+- [The surrender at Lonato](oob/1796.md#lonato-surrender) · 4 August 1796
+- [The defile of Vobarno](oob/1796.md#vobarno) · 4 August 1796
