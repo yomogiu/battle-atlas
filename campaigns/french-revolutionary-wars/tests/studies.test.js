@@ -5597,6 +5597,29 @@ test('On 15 January the valley rear guard and the mountain column retire on sepa
   for (const id of ['li', 'ko', 'oc']) assert.equal(unit(b, id).pos[4], null);
 });
 
+test('At Angiari the first boats precede the bridge and Point beats the rear guard to the road', () => {
+  const b = studies.get('angiari');
+  const { places, terrain } = b.pack;
+  assert(unit(b, 'bo2').pos[1]);
+  assert.deepEqual([1, 2, 7].map(i => bridgeType(terrain.bridges[0], i)), ['absent', 'pontoon', 'broken']);
+  assert.deepEqual(unit(b, 'pt').pos[5], places['Road junction']);
+  assert.deepEqual(unit(b, 'br').pos[6], places.Dike);
+});
+
+test('Wurmser remains in Mantua after Provera capitulates and leaves through Porto', () => {
+  const b = studies.get('favorita');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'ot').pos[4], places['Sant’Antonio']);
+  assert.deepEqual(unit(b, 'br').pos[5], places['Sant’Antonio']);
+  assert.equal(unit(b, 'pr').pos[8], null);
+  assert(unit(b, 'wu').pos[8]);
+  for (const path of Object.values(scenes[11].paths)) {
+    assert(passes(path, places['Citadel end']));
+    assert(passes(path, places['Citadel gate']));
+    assert(!passes(path, places['San Giorgio']));
+  }
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

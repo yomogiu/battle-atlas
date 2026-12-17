@@ -1667,6 +1667,18 @@ On the [plateau at Rivoli](battles/1797/rivoli.json), the road from Incanale tur
 
 In the [second day’s fight](battles/1797/corona.json), the 18th, 32nd, 57th and 75th were already ordered south. Baraguay d’Hilliers checked his pace at San Martino. Vaux and Murat met on the western side, while Vial followed the crest. [Koch, pp. 301–303](https://archive.org/details/mmoiresdemassen02massgoog/page/n311/mode/2up) distinguishes the men blocked on the ladder of Brentino from Saint-Julien’s rear guard, which was already down on the Adige road.
 
+### The last relief of Mantua, 13 January – 6 February 1797
+
+[Angiari](battles/1797/angiari.json) appears as Anghiari in the reports. [Adjutant General Wolf](https://archive.org/details/mmoiresdemassen02massgoog/page/n539/mode/2up) counted twelve of the 107 men in the light infantry detachment at the point of passage. He saw three boats. [Koch](https://archive.org/details/mmoiresdemassen02massgoog/page/n315/mode/2up) describes two hundred men on ten pontoons. Bon’s dragoons ran up against the wagons barring the road. A second attack broke through but the infantry could not support it. Augereau and Point then caught the rear guard between the river and the road west through Cerea. Provera was already on his way to Mantua.
+
+The [January replay of La Favorita](battles/1797/favorita.json) uses the lake shores and villa enclosure of [San Giorgio in September](battles/1796/san-giorgio.json). The positions had changed hands. Miollis could now close the direct road into Mantua. On 16 January the garrison sortied towards Sant’Antonio and Montata while Provera came at the villa from outside. Victor struck the relief force. Masséna recovered Sant’Antonio. Miollis then came out against Hohenzollern.
+
+| Event | Evidence and limits |
+| --- | --- |
+| Relief corps, 16 January | [Bonaparte](https://archive.org/details/correspondancede02napouoft/page/n267/mode/2up) reports 6,000 prisoners and twenty guns. [Clausewitz](https://archive.org/details/lacampagnedeeni00claugoog/page/n293/mode/2up) gives 6,700. [Koch](https://archive.org/details/mmoiresdemassen02massgoog/page/n320/mode/2up) gives 7,000 and 22 guns and separates the signature at 11.30 from laying down arms at two. |
+| Fortress, 2 February | Read the proposals alongside the French answers in the [articles of capitulation](https://archive.org/details/correspondancede02napouoft/page/n303/mode/2up). The French required the garrison to leave by the main gate of the citadel and surrender its arms outside the barriers. Wurmser could retain two hundred cavalry and five hundred other men under conditions. |
+| Evacuation, 3–6 February | [Article XIII](https://archive.org/details/correspondancede02napouoft/page/n306/mode/2up) allowed a transfer the next morning if it grew too late. [Koch](https://archive.org/details/mmoiresdemassen02massgoog/page/n327/mode/2up) records the transfer on 3 February and three columns marching out over the next three days. The last two markers divide the same garrison. |
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
