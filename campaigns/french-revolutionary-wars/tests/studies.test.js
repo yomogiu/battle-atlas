@@ -4483,6 +4483,39 @@ test('Victor blocks San Giorgio before the retreat through Porto and the boat re
   assert.deepEqual(unit(b, 'vi').pos[14].slice(0, 2), places['San Giorgio']);
 });
 
+test('the old bed and the main Brenta channel lose their boat bridges separately', () => {
+  const b = studies.get('fontaniva');
+  const { terrain, scenes, places } = b.pack;
+  const types = (step) => terrain.bridges.map((span) => bridgeType(span, step));
+  assert.deepEqual(types(0), ['pontoon', 'pontoon']);
+  assert.deepEqual(types(1), ['absent', 'pontoon']);
+  assert.ok(passes(scenes[3].paths.sp, places['Old bed ford']));
+  assert.ok(passes(scenes[5].paths.hu, places['Cavalry ford']));
+  assert.deepEqual(types(7), ['absent', 'absent']);
+  assert.deepEqual(types(8), ['pontoon', 'pontoon']);
+  assert.ok(passes(scenes[8].paths.pr, places['Eastern bridge']));
+});
+
+test('Bon clears Nove after the French advance has gone on to Angarano', () => {
+  const b = studies.get('nove');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[1].paths.lt, places.Nove));
+  assert.ok(unit(b, 'lt').pos[3][1] < 0);
+  assert.equal(unit(b, 'no').people, 600);
+  assert.ok(!unit(b, 'no').pos[5]);
+  assert.ok(passes(scenes[5].paths.ba, places['North exit']));
+});
+
+test('the rear guard at Bassano returns at the head of the Fontaniva column', () => {
+  const b = studies.get('bassano-november');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[0].paths.le, places['Ponte Vecchio']));
+  assert.ok(unit(b, 'le').pos[3][0] > unit(b, 'du').pos[3][0]);
+  assert.ok(passes(scenes[5].paths.au, places.Nove));
+  assert.ok(passes(scenes[8].paths.pr, places['Eastern bridge']));
+  assert.ok(passes(scenes[9].paths.al, places.Vicenza));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4517,6 +4550,8 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['fontaniva', ['Old bed ford', 'Upper ford', 'Lower ford', 'Cavalry ford']],
+  ['bassano-november', ['Upper ford']],
   ['lavis', ['Cavalry ford']],
   ['cerea', ['Ronco ferry']],
   ['primolano', ['Ford of the 4th']],

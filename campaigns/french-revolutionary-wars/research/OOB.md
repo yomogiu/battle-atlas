@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 551 studies contain 27,145 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 554 studies contain 27,284 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 161 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 62 | 14 | 48 | 0 |
-| **Total** | 551 | 85 | 406 | 60 |
+| [1796](oob/1796.md) | 65 | 14 | 51 | 0 |
+| **Total** | 554 | 85 | 409 | 60 |
 
 ## 1792
 
@@ -580,3 +580,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 - [The two roads at Castellaro](oob/1796.md#castellaro-roads) · 12 September 1796
 - [Combat of Due Castelli](oob/1796.md#due-castelli) · 14 September 1796
 - [Battle of San Giorgio](oob/1796.md#san-giorgio) · 15 September 1796
+- [Second Battle of Bassano](oob/1796.md#bassano-november) · 4–8 November 1796
+- [Combat of Fontaniva](oob/1796.md#fontaniva) · 6–7 November 1796
+- [Combat of Nove](oob/1796.md#nove) · 6 November 1796
