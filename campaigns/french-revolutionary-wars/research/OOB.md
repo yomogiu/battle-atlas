@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 608 studies contain 29,687 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 610 studies contain 29,734 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 119 | 34 | 85 | 0 |
-| **Total** | 608 | 105 | 443 | 60 |
+| [1796](oob/1796.md) | 121 | 34 | 87 | 0 |
+| **Total** | 610 | 105 | 445 | 60 |
 
 ## 1792
 
@@ -608,7 +608,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 181 
 - [The bridge at Freising](oob/1796.md#freising) · 3 September 1796
 - [The turn into the Brenta valley](oob/1796.md#brenta) · 4–7 September 1796
 - [The defile at Calliano](oob/1796.md#calliano) · 4 September 1796
+- [Raid on the park at Dachau](oob/1796.md#dachau) · 5–7 September 1796
 - [Trento and the battle of Lavis](oob/1796.md#lavis) · 5 September 1796
+- [Action at Mainburg](oob/1796.md#mainburg) · 7 September 1796
 - [Battle of Primolano](oob/1796.md#primolano) · 7 September 1796
 - [Battle of Bassano](oob/1796.md#bassano) · 8 September 1796
 - [The bridge at Bassano](oob/1796.md#ponte-vecchio) · 8 September 1796

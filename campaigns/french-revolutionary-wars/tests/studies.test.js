@@ -5057,6 +5057,24 @@ test('the center gives up the Isar crossing after relief and Jordi opens the Moo
   assert(!passes(scenes[6].paths.ab, places['City bridge']));
 });
 
+test('the Mainburg flanking parties converge after the detachment has fallen back to its guns', () => {
+  const { scenes, places } = studies.get('mainburg').pack;
+  assert(passes(scenes[1].paths.fh, places['About turn']));
+  assert(passes(scenes[2].paths.hu, places['Northern flank']));
+  assert(passes(scenes[2].paths.ch, places['Southern flank']));
+  assert(passes(scenes[3].paths.fh, places['Line of retreat']));
+});
+test('Wolfskehl reaches the Dachau park before it can leave and only the rear wagons return', () => {
+  const b = studies.get('dachau');
+  const { places } = b.pack;
+  assert.deepEqual(unit(b, 'wo').pos[0], places.Weilheim);
+  assert.deepEqual(unit(b, 'wo').pos[1], places['Night halt']);
+  assert.deepEqual(unit(b, 'pa').pos[2], places.Park);
+  assert(!unit(b, 'pa').pos[3]);
+  assert(unit(b, 'tr').pos[4] && !unit(b, 'wa').pos[4]);
+  assert(unit(b, 'wa').pos[5] && !unit(b, 'tr').pos[5]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
