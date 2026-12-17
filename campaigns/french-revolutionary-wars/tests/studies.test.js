@@ -5709,6 +5709,30 @@ test('Elsnitz uses the town bridge while the turning force crosses at Heuchelhei
   assert.deepEqual(unit(b, 'so').pos[5], places.Gießen);
 });
 
+test('Diersheim requires two water crossings before and after the bridge opens', () => {
+  const first = studies.get('diersheim');
+  const { scenes, places, terrain } = first.pack;
+  assert.equal(bridgeType(terrain.bridges[0], 8), 'absent');
+  assert.equal(bridgeType(terrain.bridges[0], 9), 'pontoon');
+  assert(passes(scenes[2].paths.gr, places.Ford));
+  assert.equal(unit(first, 'hr').pos[6], null);
+  assert.deepEqual(unit(first, 'hr').pos[7], places['Reserve landing']);
+  assert(passes(scenes[8].paths.hr, places['Artillery crossing']));
+  const b = studies.get('diersheim-second');
+  assert.equal(bridgeType(b.pack.terrain.bridges[0], 0), 'pontoon');
+  assert.deepEqual(b.pack.terrain.lakes, terrain.lakes);
+  for (const id of ['gu', 'cc', 'lt', 'du']) {
+    assert(passes(b.pack.scenes[0].paths[id], places['Pontoon site']));
+  }
+  assert(passes(b.pack.scenes[0].paths.gu, places['Artillery crossing']));
+  assert(passes(b.pack.scenes[0].paths.lt, places.Footbridge));
+  assert(passes(b.pack.scenes[3].paths.le, places['Pontoon site']));
+  assert.equal(unit(b, 'bo').pos[4], null);
+  assert.deepEqual(unit(b, 'bo').pos[5], places['Gravel island B']);
+  assert.deepEqual(unit(b, 'lt').pos[6], places.Hohbühn);
+  assert.deepEqual(unit(b, 'wo').pos[7], unit(b, 'wo').pos[0]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

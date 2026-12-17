@@ -80,7 +80,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Tagliamento](battles/1797/tagliamento.json)
 - [x] [Tarvis and the retreat from Italy](battles/1797/tarvis.json)
 - [x] [Neuwied](battles/1797/neuwied.json)
-- [ ] Diersheim
+- [x] [Diersheim](battles/1797/diersheim.json)
 - [ ] Cape St Vincent
 - [ ] Camperdown
 
