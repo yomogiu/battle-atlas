@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 500 studies contain 24,681 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 502 studies contain 24,800 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 150 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 150 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 11 | 5 | 6 | 0 |
-| **Total** | 500 | 76 | 364 | 60 |
+| [1796](oob/1796.md) | 13 | 5 | 8 | 0 |
+| **Total** | 502 | 76 | 366 | 60 |
 
 ## 1792
 
@@ -529,3 +529,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 150 
 - [San Giovanni and Montezemolo](oob/1796.md#san-giovanni) · 14–15 April 1796
 - [Dego changes hands again](oob/1796.md#dego-second) · 15 April 1796
 - [Battle of Ceva](oob/1796.md#ceva) · 16–17 April 1796
+- [Two rivers before Mondovì](oob/1796.md#corsaglia) · 17–21 April 1796
+- [Battle of San Michele](oob/1796.md#san-michele) · 19 April 1796

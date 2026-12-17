@@ -1113,6 +1113,12 @@ The [plan of Dego](https://archive.org/details/campagnesdansles02kreb/page/n711/
 
 [Bonaparte’s account of 22 April](https://archive.org/details/correspondancede01napouoft/page/n178/mode/2up) claims most redoubts taken. The reports by sector put the French back at Paroldo before the withdrawal of Colli. [Orders for the following day](https://archive.org/details/correspondancede01napouoft/page/n169/mode/2up) still envisaged an attack with artillery. The replay ends with Sérurier inside the town and the fort still in Piedmontese hands.
 
+### The two rivers
+
+[The Corsaglia and the Tanaro](battles/1796/corsaglia.json) shows the consequences of leaving Ceva. The boat bridge near Arassi was gone, the bridge on the Lesegno road was broken and a thaw had swollen the Tanaro. [Martinel’s account](https://archive.org/details/campagnesdansles02kreb/page/n424/mode/2up) has Joubert swim over and return alone. His brigade stays on the bank. At the southern end of the line the intact bridge at Torre became important on the 20th. Compare [the orders for the concentration at Lesegno](https://archive.org/details/correspondancede01napouoft/page/n175/mode/2up).
+
+[San Michele on 19 April](battles/1796/san-michele.json) follows three distinct crossings. The leading grenadiers with Sérurier took the bridge. Guieu’s troops followed the Light Legion over the [aqueduct at Goretti](https://archive.org/details/campagnesdansles02kreb/page/n425/mode/2up) and then used the road bridge on the Groglio. A detachment crossed downstream of Ca dell’Isola. The exact sites of the aqueduct and the ford are approximate. [Despinoy’s message](https://archive.org/details/campagnesdansles02kreb/page/n426/mode/2up) gives the situation at half past one. The French had the village and castle, the defenders still had the heights. The six battalions on the plateau comprised 600 Guards, 331 Varax, 182 Du Tour and 241 Savoy. The small party of Savoy which pursued across the main bridge returned through the current.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

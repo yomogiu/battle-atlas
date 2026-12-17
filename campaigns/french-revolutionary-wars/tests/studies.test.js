@@ -3961,6 +3961,23 @@ test('Ceva separates the attack on the ridge from the later occupation of the to
   assert.ok(distance(unit(b, 'se').pos.at(-1), b.pack.places.Ceva) < 3);
 });
 
+test('The Tanaro stops the brigade and Guieu takes another route across the Corsaglia', () => {
+  const b = studies.get('corsaglia');
+  assert.deepEqual(unit(b, 'jo').pos[3], unit(b, 'jo').pos[2]);
+  assert.ok(b.pack.scenes[3].paths.sw.some(([, x]) => x <= 30));
+  assert.equal(unit(b, 'sw').pos[4], null);
+  assert.equal(bridgeType(b.pack.terrain.bridges[1], 0), 'broken');
+  assert.ok(distance(unit(b, 'gi').pos[7], b.pack.places['Stone bridge at Torre']) < 5);
+  const s = studies.get('san-michele');
+  const by = (i, id, key) => s.pack.scenes[i].paths[id].some(([, x, z]) => distance([x, z], s.pack.places[key]) < 8);
+  assert.ok(by(2, 'se', 'Main bridge'));
+  assert.ok(by(3, 'lg', 'Goretti aqueduct') && by(4, 'gi', 'Goretti aqueduct'));
+  assert.ok(by(4, 'gi', 'Groglio bridge') && by(6, 'fo', 'Ford below the farm'));
+  assert.equal(unit(s, 'ru').pos[7], null);
+  assert.ok(distance(unit(s, 'gd').pos[8], s.pack.places['Rucchini battery']) < 2);
+  assert.ok(by(10, 'du', 'Main bridge') && by(11, 'du', 'Return through the torrent'));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3995,6 +4012,8 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['san-michele', ['Ford below the farm', 'Return through the torrent']],
+  ['corsaglia', ['Tanaro attempt', 'Goretti passage']],
   ['ceva', ['Belbo passage']],
   ['dego', ['Pra Marenco ford']],
   ['dego-second', ['Pra Marenco ford']],
