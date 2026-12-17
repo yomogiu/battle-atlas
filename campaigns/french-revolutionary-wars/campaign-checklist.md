@@ -97,7 +97,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 
 ## 1799
 
-- [ ] Jaffa
+- [x] [Jaffa](battles/1799/jaffa.json)
 - [ ] Acre
 - [ ] Mount Tabor
 - [ ] Aboukir on land

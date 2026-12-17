@@ -5932,6 +5932,22 @@ test('Civita Castellana splits the 15th Light and 19th Chasseurs across the thre
   assert.deepEqual(unit(b, 'ga').pos[10], unit(b, 'ga').pos[9]);
 });
 
+test('At Jaffa only the square house opens to the assault while the tower holds', () => {
+  const b = studies.get('jaffa');
+  const { terrain, scenes, places } = b.pack;
+  assert.deepEqual(terrain.walls.filter(w => w.length === 5), [[-39, 0, -27, 0, 8]]);
+  assert(scenes[2].exit.includes('kl') && scenes[2].exit.includes('mu'));
+  assert(passes(scenes[4].paths.ns, places['Low gate']));
+  assert(passes(scenes[7].paths.sp, places['Square house']));
+  assert(passes(scenes[8].paths.gr, places['Square house']));
+  assert.deepEqual(unit(b, 'gr').pos[8], places.Roof);
+  assert.deepEqual(unit(b, 'gr').pos[9], unit(b, 'to').pos[8]);
+  assert.deepEqual(unit(b, 'bo').pos[10], places.Harbour);
+  assert.deepEqual(unit(b, 'pr').pos[11], places.Captives);
+  assert.deepEqual(unit(b, 'pr').pos[12], places['Shore south of town']);
+  assert.deepEqual(unit(b, 'es').pos[12], places['Gaza road']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
