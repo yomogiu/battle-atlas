@@ -8,7 +8,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 
 ## 1794
 
-- [ ] Martinique
+- [x] [Martinique](battles/1794/martinique-1794.json)
 - [ ] Guadeloupe
 - [x] [Fleurus](battles/1794/fleurus.json)
 - [ ] Glorious First of June

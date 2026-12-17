@@ -3230,6 +3230,48 @@ test('Pondicherry keeps the three Company ships and separates the two gates on 2
   assert.ok(!unit(b, 'se').pos[13]);
 });
 
+test('Martinique links three landings to the inland posts, the fleet and the two sieges', () => {
+  const b = studies.get('martinique-1794');
+  for (const id of ['le-marin', 'la-trinite', 'ramiers', 'case-navire', 'matilde', 'saint-pierre-1794',
+    'sourriere', 'carenage', 'fort-bourbon']) {
+    assert.ok(b.pack.related.includes(id));
+    assert.ok(studies.get(id).pack.related.includes('martinique-1794'));
+  }
+  assert.deepEqual(unit(b, 'pr').pos[1], b.pack.places['Rivière-Salée']);
+  assert.deepEqual(unit(b, 'du').pos[2], b.pack.places['Gros-Morne']);
+  assert.deepEqual(unit(b, 'go').pos[5], b.pack.places['La Coste']);
+  assert.deepEqual(unit(b, 'du').pos[6], b.pack.places['La Trinité']);
+  assert.deepEqual(unit(b, 'ca').pos[6], b.pack.places['Bois-le-Buc']);
+  assert.equal(unit(studies.get('le-marin'), 'pr').people, 2484);
+  assert.equal(unit(studies.get('ramiers'), 'pi').people, 203);
+  assert.ok(unit(b, 'is').pos[4] && !unit(b, 'is').pos[5]);
+});
+
+test('The crew leaves Bienvenue in place and both accounts of the fort landing share a scene', () => {
+  const b = studies.get('carenage');
+  for (const p of unit(b, 'bi').pos) assert.deepEqual(p, b.pack.places['Anchorage of Bienvenue']);
+  for (const id of ['fa', 'nu']) {
+    assert.ok(!unit(b, id).pos[6] && unit(b, id).pos[7]);
+  }
+  assert.ok(!unit(b, 'ro').pos[7] && unit(b, 'ro').pos[8]);
+});
+
+test('Fort Bourbon keeps the covering battalions, guard at the gates and evacuation distinct', () => {
+  const b = studies.get('fort-bourbon');
+  assert.equal(unit(b, 'ga').people, 900);
+  for (const id of ['co', 'bu', 'st', 'cl']) {
+    const column = unit(b, id);
+    assert.equal(Boolean(column.pos[6]), ['co', 'bu'].includes(id));
+    assert.ok(column.pos[11]);
+  }
+  assert.deepEqual(unit(b, 'ga').pos[11], unit(b, 'ga').pos[0]);
+  for (const place of ['Great gate', 'Road up the hill']) {
+    const [x, z] = b.pack.places[place];
+    assert.ok(b.pack.scenes[12].paths.ga.some(([, u, v]) => x === u && z === v));
+  }
+  assert.deepEqual(unit(b, 'ga').pos[12], b.pack.places.Parade);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

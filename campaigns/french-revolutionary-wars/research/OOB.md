@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 403 studies contain 19,122 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 413 studies contain 19,648 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 117 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 118 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 238 | 23 | 199 | 16 |
+| [1794](oob/1794.md) | 248 | 23 | 208 | 17 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 403 | 53 | 306 | 44 |
+| **Total** | 413 | 53 | 315 | 45 |
 
 ## 1792
 
@@ -167,7 +167,17 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 117 
 ## 1794
 
 - [Recapture of Noirmoutier](oob/1794.md#noirmoutier) · 3 January 1794
+- [Le Galion and La Trinité](oob/1794.md#la-trinite) · 5–7 February 1794
+- [The landings at Le Marin and Sainte-Luce](oob/1794.md#le-marin) · 5–8 February 1794
+- [The invasion of Martinique](oob/1794.md#martinique-1794) · 5 February – 25 March 1794
 - [Battle of the Sans-Culottes camp](oob/1794.md#sans-culottes) · 5 February and 23 June 1794
+- [Îlet à Ramiers](oob/1794.md#ramiers) · 6–12 February 1794
+- [The ravines of Case-Navire](oob/1794.md#case-navire) · 8–12 February 1794
+- [Matilde and Poste Colon](oob/1794.md#matilde) · 9–12 February 1794
+- [The march on Saint-Pierre](oob/1794.md#saint-pierre-1794) · 13–17 February 1794
+- [The heights of Sourrière](oob/1794.md#sourriere) · 18 February – 4 March 1794
+- [The siege of Fort Bourbon](oob/1794.md#fort-bourbon) · 6–25 March 1794
+- [The Carénage and Fort Louis](oob/1794.md#carenage) · 17–20 March 1794
 - [Catillon and the crossings at Ors](oob/1794.md#catillon) · 29 March 1794
 - [Le Cateau and the redoubts at Pommereuil](oob/1794.md#le-cateau) · 29 March 1794
 - [The pastures between Catillon and Ors](oob/1794.md#catillon-outposts) · 30 March 1794
