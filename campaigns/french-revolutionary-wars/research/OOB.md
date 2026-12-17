@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 420 studies contain 19,988 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 423 studies contain 20,157 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 255 | 28 | 210 | 17 |
+| [1794](oob/1794.md) | 258 | 28 | 212 | 18 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 420 | 58 | 317 | 45 |
+| **Total** | 423 | 58 | 319 | 46 |
 
 ## 1792
 
@@ -318,6 +318,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [From the Meuse to Saint-Gérard](oob/1794.md#stave) · 31 May – 3 June 1794
 - [The relief from Diksmuide](oob/1794.md#diksmuide) · 2–14 June 1794
 - [Marceau at Fontaine-l’Évêque](oob/1794.md#marceau-fontaine) · 2–3 June 1794
+- [The return to Grande-Terre](oob/1794.md#salines) · 2–8 June 1794
 - [The battle of Gosselies](oob/1794.md#gosselies) · 3 June 1794
 - [Three roads back from Gosselies](oob/1794.md#gosselies-retreat) · 3 June 1794
 - [Izpegi and Berdaritz](oob/1794.md#izpegi) · 2–4 June 1794
@@ -332,6 +333,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [The defence of Bellver](oob/1794.md#bellver-1794) · 8–26 June 1794
 - [Jourdan takes command at Nalinnes](oob/1794.md#nalinnes) · 8–11 June 1794
 - [Kléber’s order for two bridges](oob/1794.md#kleber-marchienne) · 11–12 June 1794
+- [The fight for Morne Mascot](oob/1794.md#mascot) · 11–29 June 1794
 - [Hatry at the second siege](oob/1794.md#charleroi-second) · 12–16 June 1794
 - [Fourth crossing of the Sambre](oob/1794.md#sambre-june) · 12 June 1794
 - [Beveren and the third column](oob/1794.md#beveren-1794) · 13 June 1794
@@ -368,6 +370,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [Fleurus · The farms before Heppignies](oob/1794.md#saint-fiacre) · 26 June 1794
 - [Fleurus · The loss of Trazegnies](oob/1794.md#trazegnies-fleurus) · 26 June 1794
 - [Fleurus · Wespes and the heights of Leernes](oob/1794.md#wespes) · 26 June 1794
+- [The night attack on Pointe-à-Pitre](oob/1794.md#pointe-a-pitre) · 1–2 July 1794
 - [Siege of Nieuwpoort](oob/1794.md#nieuwpoort) · 3–19 July 1794
 - [The camp on Argintzu](oob/1794.md#argintzu) · 10 July 1794
 - [Montagne de Fer and the road past Leuven](oob/1794.md#leuven) · 13–17 July 1794

@@ -3315,6 +3315,19 @@ test('Basse-Terre keeps the two Houël posts separate until the garrison marches
   assert.match(unit(b, 'ga').roster[1].role, /818/);
 });
 
+test('Pointe-à-Pitre keeps the light battalions, Caille reserve and covering grenadiers distinct', () => {
+  const a = studies.get('salines');
+  const s = studies.get('pointe-a-pitre');
+  assert.deepEqual(unit(a, 'dr').pos[6], a.pack.places['Road to Petit-Canal']);
+  assert.deepEqual(unit(a, 'fe').pos[6], a.pack.places['Grande-Terre bank']);
+  assert.equal(unit(s, 'go').name, '1st Battalion of Light Infantry');
+  assert.equal(unit(s, 'ro').name, '2nd Battalion of Light Infantry');
+  assert.deepEqual(unit(s, 're').pos[3], s.pack.places['Morne à Caille']);
+  assert.ok(s.pack.places['Morne du Gouvernement'][0] < s.pack.places['Place Sartine'][0]);
+  assert.deepEqual(unit(s, 'cg').pos[7], s.pack.places['Coffee ravine']);
+  assert.deepEqual(unit(s, 'fo').pos[8], s.pack.places['Fort Fleur d’Épée']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
