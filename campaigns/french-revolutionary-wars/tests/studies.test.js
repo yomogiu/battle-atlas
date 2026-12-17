@@ -3685,6 +3685,16 @@ test('the final Quiberon pursuit leaves a guard and distinguishes both embarkati
   assert.ok(distance(unit(b, 'so').pos[10], unit(b, 'ho').pos[10]) < 6);
 });
 
+test('the inland columns miss Sainte-Barbe and the garrison keeps the château at Josselin', () => {
+  const b = studies.get('armee-rouge');
+  assert.equal(unit(b, 'je').pos[5], null);
+  assert.deepEqual(unit(b, 'jo').pos[6], b.pack.places['The castle']);
+  assert.deepEqual(unit(b, 'ti').pos[7], b.pack.places.Mohon);
+  assert.ok(unit(b, 'ti').pos[6][1] < 0 && unit(b, 'lm').pos[6][1] > 0);
+  assert.equal(unit(b, 'ti').pos.at(-1), null);
+  assert.ok(unit(b, 'pb').pos.at(-1));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
