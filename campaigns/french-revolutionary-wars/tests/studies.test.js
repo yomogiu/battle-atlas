@@ -3901,6 +3901,27 @@ test('Montenotte keeps the 8th Light short of Tavernin until Rondeau is on Castl
   assert.ok(distance(unit(b, 'me').pos.at(-1), ridge['To Ferrania']) < 4);
 });
 
+test('Beyrand relieves Ménard at Millesimo before the fight for the ridge', () => {
+  const b = studies.get('millesimo');
+  const town = b.pack.places.Millesimo;
+  assert.ok(distance(unit(b, 'me').pos[3], town) < 4);
+  assert.ok(distance(unit(b, 'be').pos[4], town) < 4);
+  assert.ok(distance(unit(b, 'me').pos[6], b.pack.places['Bric del Monte']) < 5);
+  assert.ok(distance(unit(b, 'va').pos[8], b.pack.places['Cengio Castle']) < 4);
+  assert.ok(distance(unit(b, 'pr').pos.at(-1), b.pack.places.Carcare) < 3);
+});
+test('Cosseria holds through the assault and the 8th Light arrives after the truce', () => {
+  const b = studies.get('cosseria');
+  const garrison = b.pack.orderOfBattle.sides[1];
+  assert.equal(garrison.people, 313 + 597);
+  assert.equal(garrison.units.reduce((n, u) => n + u.people, 0), garrison.people);
+  assert.ok(b.pack.scenes[5].paths.jo.some(([, x, z]) => distance([x, z], b.pack.places['First enclosure']) < 3));
+  assert.ok(unit(b, 'jo').pos[5][1] < -30);
+  assert.equal(unit(b, 'me').pos[6], null);
+  assert.ok(unit(b, 'me').pos[7]);
+  assert.ok(unit(b, 'pr').pos[7][0] < 10 && unit(b, 'pr').pos[8][0] > 120);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
