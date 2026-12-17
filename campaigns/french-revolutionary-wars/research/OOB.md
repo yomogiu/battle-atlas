@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 516 studies contain 25,426 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 519 studies contain 25,568 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 154 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 156 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 154 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 27 | 12 | 15 | 0 |
-| **Total** | 516 | 83 | 373 | 60 |
+| [1796](oob/1796.md) | 30 | 12 | 18 | 0 |
+| **Total** | 519 | 83 | 376 | 60 |
 
 ## 1792
 
@@ -545,3 +545,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 154 
 - [Battle of Lodi](oob/1796.md#lodi) · 10 May 1796 · noon to evening
 - [The fighting beyond the Lodi bridge](oob/1796.md#lodi-flanks) · 10 May 1796 · afternoon and evening
 - [Through the gates of Lodi](oob/1796.md#lodi-gates) · 10 May 1796 · morning
+- [The approach to the Mincio](oob/1796.md#mincio) · 28–30 May 1796
+- [Battle of Borghetto](oob/1796.md#borghetto) · 30 May 1796
+- [The retreat from Valeggio](oob/1796.md#valeggio) · 30–31 May 1796

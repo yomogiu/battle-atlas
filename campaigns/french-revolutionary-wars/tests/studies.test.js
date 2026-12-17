@@ -4114,6 +4114,32 @@ test('the Lodi cavalry marker follows Ordener across the ford after the supporti
   assert.ok(distance(unit(b, 'au').pos[8], p['Left bank exit']) < 2);
 });
 
+test('Borghetto keeps the ford open while the wooden span is cut and restores the deck before Dallemagne crosses', () => {
+  const b = studies.get('borghetto');
+  const { places, terrain, scenes } = b.pack;
+  const span = terrain.bridges[0];
+  assert.equal(bridgeType(span, 4), 'timber');
+  assert.ok(passes(scenes[4].paths.we, places['Wooden bridge']));
+  assert.equal(bridgeType(span, 5), 'broken');
+  assert.ok(passes(scenes[5].paths.ga, places['Gardanne’s ford']));
+  assert.equal(bridgeType(span, 6), 'timber');
+  assert.ok(passes(scenes[6].paths.gu, places['Wooden bridge']));
+  assert.ok(passes(scenes[7].paths.da, places['Wooden bridge']));
+  assert.ok(unit(b, 'ga').pos[8][1] > places['Scaliger castle'][1]);
+  assert.ok(unit(b, 'jo').pos[10][1] < places.Valeggio[1]);
+});
+test('Liptay leaves Peschiera by four roads while Colli separates his horse from his guns', () => {
+  const b = studies.get('valeggio');
+  const p = b.pack.places;
+  for (const [id, town] of [['la', 'Lazise'], ['cl', 'Colà'], ['sa', 'Sandrà']]) {
+    assert.ok(distance(unit(b, id).pos[7], p[town]) < 4);
+  }
+  assert.ok(distance(unit(b, 'li').pos[8], p.Castelnuovo) < 6);
+  assert.ok(distance(unit(b, 'in').pos[8], p['Towards Mantua']) < 4);
+  assert.ok(distance(unit(b, 'co').pos[8], p.Villafranca) < 5);
+  assert.ok(passes(b.pack.scenes[9].paths.sb, p['Adige ferry']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4148,6 +4174,8 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['valeggio', ['Adige ferry']],
+  ['borghetto', ['Gardanne’s ford']],
   ['po-march', ['Ferry']],
   ['lodi', ['Shallow channel']],
   ['lodi-flanks', ['Mozzanica ford', 'Rusca’s crossing']],
