@@ -90,7 +90,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Shubra Khit](battles/1798/shubra-khit.json)
 - [x] [Pyramids](battles/1798/pyramids.json)
 - [x] [The Nile](battles/1798/nile.json)
-- [ ] Castlebar
+- [x] [Castlebar](battles/1798/castlebar.json)
 - [ ] Ballinamuck
 - [ ] Tory Island
 - [ ] Civita Castellana

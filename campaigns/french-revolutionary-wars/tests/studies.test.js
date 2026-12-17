@@ -5867,6 +5867,21 @@ test('the Nile separates the turn inside Guerrier, the grounding, the explosion 
   assert.equal(scenes[16].shipState.ti, 'burning');
 });
 
+test('Castlebar separates the forward pairs, the town guns and the two stages of the defence of the bridge', () => {
+  const b = studies.get('castlebar');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'sh').pos[0], places['Shortall’s guns']);
+  assert.deepEqual(unit(b, 'kg').pos[0], places['Kilkenny guns']);
+  assert.deepEqual(unit(b, 'bl').pos[4], places['Open square']);
+  assert.deepEqual(unit(b, 'lo').pos[4], places.Churchyard);
+  assert(passes(scenes[5].paths.ro, places['Stone bridge']));
+  assert(passes(scenes[6].paths.sx, places['Stone bridge']));
+  assert.deepEqual(unit(b, 'gi').pos[6], places['Stone bridge']);
+  assert(unit(b, 'ch').pos[7][1] < places['Stone bridge'][1]);
+  assert(passes(scenes[8].paths.ch, places['Stone bridge']));
+  assert.deepEqual(unit(b, 'sg').pos[9], places['Road to Hollymount']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
