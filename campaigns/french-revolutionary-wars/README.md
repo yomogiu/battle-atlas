@@ -1576,6 +1576,12 @@ Latour occupied Niedereggenen and Obereggenen, the Unter- and Ober-Eckenen of th
 
 [The final attack](https://archive.org/details/11751330bsb/page/n302/mode/2up) came on the front and both flanks. The individual paths on the wooded heights are illustrative. [Moreau’s report](https://archive.org/details/memoirescampag04gouv/page/n249/mode/2up) stresses that Ferino frustrated the attempt to reach Riedlingen. [Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n52/mode/2up) distinguishes the loss of Kandern itself from possession of the heights. [Charles](https://archive.org/details/11751330bsb/page/n303/mode/2up) concedes that the Austrian advance had yet to turn the French position.
 
+### Möhlin and Rheinfelden, 24 October
+
+[Tharreau’s withdrawal](battles/1796/rheinfelden.json) takes place east of the main battlefield. [Charles](https://archive.org/details/vol3principesdel00char/page/n253/mode/2up) gives Wolf six battalions and four squadrons when he sets out towards Stühlingen on the 14th. [Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n48/mode/2up) excludes Wolf and the nine battalions and four squadrons with Dufour from the comparison at Schliengen. [Six](https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images) records Tharreau under Dufour by 20 October and his retreat to Rheinfelden on the 24th.
+
+The [German account](https://archive.org/details/11751330bsb/page/n302/mode/2up) places the action at Möhling, identified here with Möhlin in the Fricktal. The French withdrew from the walled town on the south bank to the opposite bank. [Moreau](https://archive.org/details/memoirescampag04gouv/page/n249/mode/2up) says the troops had time to cut the bridge. [Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n52/mode/2up) says they blew it up. The game shows a broken crossing. The road across the Dinkelberg is illustrative. The [junction at Lörrach](https://archive.org/details/vol3principesdel00char/page/n293/mode/2up) is reported by Charles.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

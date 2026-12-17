@@ -5420,6 +5420,17 @@ test('Ferino attacks first, then gives up Kandern while his men remain on the he
   assert.deepEqual(unit(b, 'fe').pos[7], places.Riedlingen);
 });
 
+test('Tharreau breaks the bridge at Rheinfelden only after the rear party has crossed', () => {
+  const b = studies.get('rheinfelden');
+  const { terrain, places, scenes } = b.pack;
+  assert(passes(scenes[2].paths.th, places['North landing']));
+  assert.deepEqual(unit(b, 're').pos[3], places['North landing']);
+  assert.deepEqual([3, 4].map(i => bridgeType(terrain.bridges[0], i)), ['timber', 'broken']);
+  assert.equal(bridgeType(terrain.bridges[1], 4), 'covered');
+  assert.deepEqual(unit(b, 'th').pos[4], places.Lörrach);
+  assert.deepEqual(unit(b, 'ad').pos[4], terrain.bridges[0].slice(0, 2));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
