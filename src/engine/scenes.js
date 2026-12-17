@@ -23,7 +23,7 @@ function compileScenes(pack, { ids, current, location }, { landmarks, places, re
     obj(
       s,
       p,
-      'time title seconds why caption focus cues watch move enter exit locations paths camera mist smoke exchange blast visibleSymbols follow flashes lull scatter trim'
+      'time title seconds why caption focus cues watch move enter exit locations paths camera mist smoke exchange blast visibleSymbols follow flashes lull scatter trim squares'
     );
     str(s.time, p + ' time', 12);
     str(s.title, p + ' title', 95);
@@ -159,6 +159,22 @@ function compileScenes(pack, { ids, current, location }, { landmarks, places, re
       const u = live(s.trim[0]);
       count(s.trim[1], p, 0, (u.children?.length || 1) - 1);
       count(s.trim[2], p, 1, u.columns);
+    }
+    const squares = new Set();
+    for (const id of list(s.squares ?? [], p + ' squares', 0, 100)) {
+      const u = live(id);
+      const n = u.rows * u.columns;
+      check(!squares.has(id), p + ' repeats the square for ' + id + '.');
+      squares.add(id);
+      check(
+        ['swiss', 'guard', 'prussian', 'veteran', 'officer'].includes(u.icon) &&
+          n >= 8 && n <= 32 && n % 4 === 0,
+        p + ' square needs 8–32 foot figures in multiples of four per marker.'
+      );
+      check(
+        s.trim?.[0] !== id && s.scatter?.[0] !== id,
+        p + ' cannot trim or scatter a square.'
+      );
     }
     if (s.lull) {
       tuple(s.lull, p + ' lull', 2);

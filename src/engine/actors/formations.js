@@ -1,6 +1,17 @@
-import { randomSource } from '../math.js';
+import { mix, randomSource } from '../math.js';
 import { positionAt, riderDirection } from '../movement/paths.js';
 import { isVessel } from '../order-of-battle.js';
+
+// Split the ranks into two halves and wrap them around opposite sides of
+// a hollow square. Assign each corner once and retain every figure's seed.
+function squareOffset(i, n) {
+  const edge = n / 4;
+  const start = Math.floor(edge / 2);
+  const d = (start + (i < n / 2 ? -i : i - n / 2 + 1) + n) % n;
+  const x = d <= edge ? d : d <= 2 * edge ? edge : d <= 3 * edge ? 3 * edge - d : 0;
+  const z = d <= edge ? 0 : d <= 2 * edge ? d - edge : d <= 3 * edge ? edge : n - d;
+  return [(x - edge / 2) * 2.35, (z - edge / 2) * 2.35];
+}
 
 // Generic formation and animated symbol sampler. There are no battle IDs or dates here.
 function fieldActors(W, step, battle, t = 1) {
@@ -30,6 +41,12 @@ function fieldActors(W, step, battle, t = 1) {
         rider = u.icon === 'rider',
         wagon = u.icon === 'wagon';
       const direction = rider || wagon ? riderDirection(battle, step, u.id, t) : undefined;
+      const square = scene.squares?.includes(u.id) ?? false;
+      const previous = u.pos[step - 1]
+        ? (battle.story[step - 1].squares?.includes(u.id) ?? false)
+        : square;
+      const change = square !== previous && t < 1 / 3;
+      const amount = change ? mix(+previous, +square, t * 3) : +square;
       if (vessel) shipCount += parts.length;
       for (let [
         sub,
@@ -42,6 +59,11 @@ function fieldActors(W, step, battle, t = 1) {
             if (trim && sub === scene.trim[1] && col >= scene.trim[2]) continue;
             let X = x + i + (row - (u.rows - 1) * 0.5) * (wagon ? 7 : rider ? 4.5 : 2.2),
               Z = z + j + (col - (u.columns - 1) * 0.5) * (rider || wagon ? 3 : 1.99);
+            if (amount) {
+              const [dx, dz] = squareOffset(row * u.columns + col, u.rows * u.columns);
+              X = mix(X, x + i + dx, amount);
+              Z = mix(Z, z + j + dz, amount);
+            }
             if (scatter) {
               const [a, b] = u.pos[step];
               if (sub === scene.scatter[1]) {
@@ -63,7 +85,7 @@ function fieldActors(W, step, battle, t = 1) {
               scale: 0.73,
               ...(u.icon === 'balloon' && { anchor: W.terrain(X, Z) }),
               sub,
-              walking,
+              walking: change || walking,
               direction,
               squadron: vessel && parts.length > 1,
             });
