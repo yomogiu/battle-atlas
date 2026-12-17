@@ -3346,6 +3346,18 @@ test('Guadeloupe holds Bures on the eastern bank and separates the final coverin
   assert.deepEqual(unit(b, 'pe').pos.at(-1), b.pack.places['Fort Saint-Charles']);
 });
 
+test('The June fleet changes three stations, breaks the line and brings home six ships', () => {
+  const b = studies.get('first-of-june');
+  assert.deepEqual(b.pack.orderOfBattle.sides.map(s => [s.vessels, s.units.length]), [[26, 26], [25, 25]]);
+  for (const [a, c] of [['rso', 'mar'], ['bar', 'inv'], ['mtg', 'rge']]) {
+    assert.ok(unit(b, a).pos[0][0] > unit(b, c).pos[0][0]);
+    assert.ok(unit(b, a).pos[1][0] < unit(b, c).pos[1][0]);
+  }
+  assert.ok(unit(b, 'def').pos[3][1] < b.pack.places['Passage of Defence'][1]);
+  assert.equal(unit(b, 'ven').pos[11], null);
+  assert.equal(unit(studies.get('atlantic-convoy'), 'pr').roster.length, 6);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

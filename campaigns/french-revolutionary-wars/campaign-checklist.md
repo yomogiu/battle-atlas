@@ -11,7 +11,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Martinique](battles/1794/martinique-1794.json)
 - [x] [Guadeloupe](battles/1794/guadeloupe.json)
 - [x] [Fleurus](battles/1794/fleurus.json)
-- [ ] Glorious First of June
+- [x] [Glorious First of June](battles/1794/first-of-june.json)
 - [ ] Calvi and the Corsican campaign
 - [ ] The second battle of Kaiserslautern
 - [ ] Schänzel, Trippstadt and the Palatinate

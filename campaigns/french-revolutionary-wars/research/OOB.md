@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 426 studies contain 20,365 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 431 studies contain 20,759 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 122 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 261 | 28 | 215 | 18 |
+| [1794](oob/1794.md) | 266 | 30 | 218 | 18 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 426 | 58 | 322 | 46 |
+| **Total** | 431 | 60 | 325 | 46 |
 
 ## 1792
 
@@ -236,6 +236,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [Two roads from Menin to Roeselare](oob/1794.md#menin-road) · 30 April – 1 May 1794
 - [Montesquieu and the Trompettes](oob/1794.md#montesquieu) · 30 April – 1 May 1794
 - [The changing garrisons around Tende](oob/1794.md#tende-posts) · 1–6 May 1794
+- [The Atlantic grain convoy](oob/1794.md#atlantic-convoy) · 2 May–13 June 1794
 - [Siege of Collioure](oob/1794.md#collioure) · 2–27 May 1794
 - [The two marches on Courtrai](oob/1794.md#courtrai-march) · 4–12 May 1794
 - [Three divisions for the Sambre](oob/1794.md#maubeuge-may) · 4–9 May 1794
@@ -306,9 +307,11 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [The march through Marche and Ciney](oob/1794.md#marche-1794) · 26–30 May 1794
 - [Montigny and the camp of La Tombe](oob/1794.md#la-tombe) · 27 May 1794
 - [The third passage of the Sambre](oob/1794.md#marchienne) · 28 May 1794
+- [The fight of Révolutionnaire](oob/1794.md#revolutionnaire) · 28–29 May 1794
 - [Four battalions at the first siege](oob/1794.md#charleroi-first) · 29 May–2 June 1794
 - [The first investment of Charleroi](oob/1794.md#charleroi-may) · 29 May 1794
 - [Lefebvre takes Dinant](oob/1794.md#dinant) · 29 May 1794
+- [Howe gains the weather gauge](oob/1794.md#weather-gage) · 29 May 1794
 - [Siege of Ypres](oob/1794.md#ypres-1794) · 29 May – 19 June 1794
 - [The race to relieve Ypres](oob/1794.md#ypres-relief) · 29 May – 19 June 1794
 - [The relief march by Nivelles](oob/1794.md#charleroi-relief) · 30 May–2 June 1794
@@ -317,6 +320,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 119 
 - [Hardy’s column at Forchies](oob/1794.md#forchies) · 31 May 1794
 - [Poncet from Aulne to Jumet](oob/1794.md#poncet) · 31 May–2 June 1794
 - [From the Meuse to Saint-Gérard](oob/1794.md#stave) · 31 May – 3 June 1794
+- [The Glorious First of June](oob/1794.md#first-of-june) · 1 June 1794
+- [The loss of Vengeur du Peuple](oob/1794.md#vengeur) · 1 June 1794
 - [The relief from Diksmuide](oob/1794.md#diksmuide) · 2–14 June 1794
 - [Marceau at Fontaine-l’Évêque](oob/1794.md#marceau-fontaine) · 2–3 June 1794
 - [The return to Grande-Terre](oob/1794.md#salines) · 2–8 June 1794

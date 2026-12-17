@@ -852,6 +852,47 @@ Compare the [dispatches of Grey and Jervis](https://www.thegazette.co.uk/London/
 
 [Fort Matilda](battles/1794/fort-matilda.json) returns to the old Fort Saint-Charles. Compare [Pélardy’s positions in Lacour, pp. 338–340](https://archive.org/details/histoiredelaguad02laco/page/n355/mode/2up) with [Prescott’s report and return, pp. 145–147](https://www.thegazette.co.uk/London/issue/13751/data.pdf#page=5). On 10 December one company of the 21st held the ramparts, Patterson’s light company guarded the town side and Mackay covered the Galion. The 15th protected the sea gate. The fourteen lines of the return give **481 rank and file plus 45 sick**, including 29 and one sick in the Black Corps. Staff, other ranks and the exclusions under Prescott’s total must be read separately. He puts completion near ten that night. [Willyams, p. 147](https://www.gutenberg.org/cache/epub/38178/pg38178-images.html#Page_147) says eleven.
 
+### The Atlantic grain convoy and the Glorious First of June, 1794
+
+[The ocean chart](battles/1794/atlantic-convoy.json) follows Howe’s departure on 2 May through the return of the prizes on 13 June. The ships’ reckonings refer to different times and meridians. For 24 and 28 May the chart follows James. The [French report for 29 May](https://archive.org/details/bataillesnavale02trougoog/page/n377/mode/2up) gives 47°27′ N and 17°28′ west of Paris, about 15°08′ west of Greenwich. [Clowes](https://archive.org/details/royalnavyhistory04clowuoft/page/n248/mode/2up) gives 47°48′ N, 18°30′ W at dawn on 1 June. The fleet tracks join sightings and encounters. Vanstabel brought 116 merchantmen to Bertheaume on 12 June according to [James](https://archive.org/details/navalhistorygre01chamgoog/page/n228/mode/2up). The British reported six captured ships of the line off Dunnose the following day.
+
+- [Révolutionnaire on 28 May](battles/1794/revolutionnaire.json) fell astern. Parker’s British *Audacious* fought her. The French *Audacieux* helped her back to the roads of Aix, where they arrived on 8 June. See [Troude, II, pp. 333–334](https://archive.org/details/bataillesnavale02trougoog/page/n359/mode/2up).
+- [The weather gauge on 29 May](battles/1794/weather-gage.json) follows the attempt to cut the French rear, the passage by *Éole* and the return of Villaret to protect *Indomptable*. Compare [James, I, pp. 136–140](https://archive.org/details/navalhistorygre01chamgoog/page/n193/mode/2up) with [Howe’s supplementary account](https://www.thegazette.co.uk/London/issue/13675/data.pdf).
+- [The battle on 1 June](battles/1794/first-of-june.json) follows all 51 ships of the line individually. Each ship has a captain and a station. The British order below follows the exchanges that brought *Royal Sovereign*, *Barfleur* and *Montagu* ahead of *Marlborough*, *Invincible* and *Royal George* respectively. For the French line the replay follows [James’s reconstruction](https://archive.org/details/navalhistorygre01chamgoog/page/n203/mode/2up). [Troude’s order](https://archive.org/details/bataillesnavale02trougoog/page/n364/mode/2up) gives a different station to several of the ships. Reading across a row compares positions in the lines. Opponents changed as ships broke through or turned.
+
+| Station from the van | British after exchanges | French in James | French in Troude |
+|---:|---|---|---|
+| 1 | Caesar | Trajan | Convention |
+| 2 | Bellerophon | Éole | Gasparin |
+| 3 | Leviathan | America | America |
+| 4 | Russell | Téméraire | Téméraire |
+| 5 | Royal Sovereign | Terrible | Terrible |
+| 6 | Marlborough | Impétueux | Impétueux |
+| 7 | Defence | Mucius | Mucius |
+| 8 | Impregnable | Tourville | Éole |
+| 9 | Tremendous | Gasparin | Tourville |
+| 10 | Barfleur | Convention | Trajan |
+| 11 | Invincible | Trente-et-un Mai | Tyrannicide |
+| 12 | Culloden | Tyrannicide | Juste |
+| 13 | Gibraltar | Juste | Montagne |
+| 14 | Queen Charlotte | Montagne | Jacobin |
+| 15 | Brunswick | Jacobin | Achille |
+| 16 | Valiant | Achille | Vengeur du Peuple |
+| 17 | Orion | Vengeur du Peuple | Northumberland |
+| 18 | Queen | Patriote | Patriote |
+| 19 | Ramillies | Northumberland | Entreprenant |
+| 20 | Alfred | Entreprenant | Neptune |
+| 21 | Montagu | Jemmapes | Jemmapes |
+| 22 | Royal George | Neptune | Trente-et-un Mai |
+| 23 | Majestic | Pelletier | Républicain |
+| 24 | Glory | Républicain | Sans Pareil |
+| 25 | Thunderer | Sans Pareil | Scipion |
+| 26 | — | Scipion | Pelletier |
+
+The [prize return](https://www.thegazette.co.uk/London/issue/13669/data.pdf) and [Clowes’s list](https://archive.org/details/royalnavyhistory04clowuoft/page/n249/mode/2up) give *Impétueux* 74 guns. The compiled list 794NFAB gives 110, retains *Indomptable*, *Mont Blanc* and *Montagnard*, and lacks *Terrible* and *Trente-et-un Mai*. The British [casualty return](https://www.thegazette.co.uk/London/issue/13671/data.pdf) combines the three days of fighting.
+
+[The loss of Vengeur du Peuple](battles/1794/vengeur.json) follows the entanglement with *Brunswick*, the intervention of *Ramillies* and the boats sent to the sinking vessel. British accounts record about 320 rescued. The [statement signed at Tavistock](https://archive.org/details/bataillesnavale02trougoog/page/n380/mode/2up) traces 367 survivors among 723 aboard before the first action. The difference of 356 includes casualties from earlier fighting. The number who drowned when the ship went down remains uncertain.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
