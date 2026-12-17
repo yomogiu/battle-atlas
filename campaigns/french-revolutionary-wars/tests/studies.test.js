@@ -5491,6 +5491,30 @@ test('Three different boat parties at Bere and no landing of the army staff', ()
   assert.deepEqual(unit(b, 'in').pos[6], [15, 16]);
 });
 
+test('Bedout leaves the bay, loses three ships of the line and turns back before the later sighting', () => {
+  const b = studies.get('shannon');
+  assert.deepEqual(unit(b, 'in').pos[3], b.pack.places.Rendezvous);
+  assert.equal(unit(b, 'th').pos[1], null);
+  assert.equal(unit(b, 'th').pos[3], null);
+  assert.equal(unit(b, 'co').pos[3], null);
+  assert.equal(unit(b, 'ot').pos[5], null);
+  assert.equal(unit(b, 'in').pos[6], null);
+  assert.deepEqual(unit(b, 'ot').pos[6], b.pack.places['Later sighting']);
+});
+
+test('The boats at Whiddy round the east point and board the merchantman while Trench stays ashore', () => {
+  const b = studies.get('whiddy');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'tr').pos[3], places['Young’s Point']);
+  assert.deepEqual(unit(b, 'ca').pos[3], places.Beach);
+  assert(passes(scenes[3].paths.one, [41, -45]));
+  assert(passes(scenes[3].paths.two, [49, -40]));
+  assert.deepEqual(unit(b, 'be').pos[4], places.Beaver);
+  assert.deepEqual(unit(b, 'one').pos[4], [56, 22]);
+  assert.deepEqual(unit(b, 'two').pos[4], [52, 18]);
+  assert.equal(unit(b, 'su').pos[7], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

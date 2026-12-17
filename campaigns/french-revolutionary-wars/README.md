@@ -1616,6 +1616,14 @@ The [printed list in Schomberg](https://archive.org/details/10281677bsb/page/n57
 
 [The boats off Bere Island](battles/1796/bere-island.json) follow three quite different journeys. Chérin, Waudre and Tone returned from the council on Immortalité. White’s volunteers were detained. Nielly’s boat from Résolue was driven ashore, and O’Sullivan brought the officer to Seafield. [Morgan’s account from Bantry](https://archive.org/details/bim_eighteenth-century_a-journal-of-the-moveme_morgan-edward_1797/page/n40/mode/2up) dates the collision to the 22nd. He describes a 74 without naming it. James names Indomptable, Troude names Révolution, and the later account of the boat names Redoutable.
 
+### The Shannon and the second alarm at Bantry
+
+[Bedout’s run to the Shannon](battles/1796/shannon.json) follows [Tone’s journal for 27 December](https://archive.org/details/lifeoftheobaldwo02toneuoft/page/n274/mode/2up). In the time one ship took to prepare to sail, Harty’s council reviewed a force reduced to 4,168 men with two four-pounders. Ten ships left the bay, four lost contact, and Coquille joined during daylight. Tone names seven vessels arriving together at Brest on 1 January.
+
+[Whiddy Island](battles/1796/whiddy.json) covers the next arrivals. [Morgan](https://archive.org/details/bim_eighteenth-century_a-journal-of-the-moveme_morgan-edward_1797/page/n44/mode/2up) gives the names of the two trading vessels. The boats he saw on 31 December appear in two groups. The first made repeated trips to Sister. Two others went out to Beaver. While the garrison came down to meet an expected landing, the French took the mate and the ship’s papers and rowed back.
+
+The [7 January dispatch](https://www.thegazette.co.uk/London/issue/13968/data.pdf) reports the departure of both divisions from their stations on 2 January. On that day Morgan describes the scuttling of Surveillante and the ships leaving their anchorage by Whiddy. He still records sails lower down the bay until 5 January. The only definite empty horizon in this later sequence comes on the 6th.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
