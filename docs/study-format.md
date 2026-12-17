@@ -28,6 +28,8 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | surface | Optional ground cover. Use `upland` for mountain pasture and exposed rock, `alpine` for snow on the upper slopes or `snow` for winter snow down to the valley floor. Omit it for the usual fields. Cover follows the relief and has no effect on elevation, tree positions or movement. Snow is illustrative. Specify `ice` separately for any frozen water. |
 | woods | [east,south,east radius,south radius,tree count] |
 | roads, rivers | [width,[east,south],[east,south],…] |
+| causeways | Same path format as roads. Width is the flat top of an embankment with sloping sides. Each end descends to ground level. Break the path at each bridge and continue it on the opposite bank. |
+| marshes | Outline wet meadows, reed beds or flooded pasture with polygons in the same format as coasts. Use up to 24 polygons and 320 points for marshes. They change the ground cover on land. Rivers and lakes still define the open water. |
 | ice | [river number, first scene, last scene]. Use 0 for the sea and all lakes together. |
 | bridges | [east1,south1,east2,south2,width,optional type] |
 | walls | [east1,south1,east2,south2] |

@@ -4,6 +4,8 @@ import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
 import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water, winterBank } from '../rendering/materials.js';
 import { house, postMill } from './buildings.js';
 import { coastMesh, landDepth } from './coast.js';
+import { raisedSurface } from './causeways.js';
+import { marshGround } from './marsh.js';
 import { Landscape } from './landscape.js';
 import { groundSurface } from './surface.js';
 
@@ -43,12 +45,14 @@ function makeField(spec, step = 0) {
     W.face(p, typeof material === 'function' ? material(p) : material, uv);
     if (freezable && material === water) freezable.push(W.faces.at(-1));
   }
+  // Apply wet meadows only to the dry ground left by the shoreline pass.
+  const cover = spec.marshes?.length ? marshGround(spec.marshes, face) : face;
   // A fine central mesh and coarse apron keep off-axis views covered.
-  const tile = (a, b, c, d, m, dy = 0) => {
-    const p = [a, b, c, d].map(([x, z]) => [x, z, H(x, z) + dy]);
+  const tile = (a, b, c, d, m, dy = 0, drawTile = face) => {
+    const p = [a, b, c, d].map(([x, z, lift = dy]) => [x, z, H(x, z) + lift]);
     const uv = p.flatMap(([x, z]) => [x / 15, z / 15]);
-    face(p.slice(0, 3), m, uv.slice(0, 6));
-    face([p[0], p[2], p[3]], m, [...uv.slice(0, 2), ...uv.slice(4)]);
+    drawTile(p.slice(0, 3), m, uv.slice(0, 6));
+    drawTile([p[0], p[2], p[3]], m, [...uv.slice(0, 2), ...uv.slice(4)]);
   };
   W.ground(-1400, -1400, 2800, 2800, -45, spec.sea ? water : grass, 150, 150);
   if (spec.sea && freezable) freezable.push(W.faces.at(-1));
@@ -75,7 +79,8 @@ function makeField(spec, step = 0) {
       const corners = polygon.map(([x, z, depth]) => [x, z, height(x, z, depth)]);
       for (let i = 2; i < corners.length; i++) {
         const tri = [corners[0], corners[i - 1], corners[i]];
-        face(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
+        const render = material === water || material === sand || material === bank ? face : cover;
+        render(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
       }
     };
     coastMesh(spec, stops, draw, water, spec.sea ? sand : bank, surface || grass, spec.sea ? null : plot);
@@ -86,11 +91,12 @@ function makeField(spec, step = 0) {
           z = stops[j - 1],
           u = stops[i],
           v = stops[j];
-        tile([x, z], [u, z], [u, v], [x, v], spec.sea ? plot((x + u) / 2, (z + v) / 2) : plot(x, z));
+        const material = spec.sea ? plot((x + u) / 2, (z + v) / 2) : plot(x, z);
+        tile([x, z], [u, z], [u, v], [x, v], material, 0, material === water || material === sand ? face : cover);
       }
   }
   // Joined strips share the bisector at bends. Split their width on slopes.
-  function strip([width, ...points], mat, lift) {
+  function strip([width, ...points], mat, lift, raised = false) {
     const normals = points.slice(1).map(([x, z], i) => {
       const dx = x - points[i][0],
         dz = z - points[i][1],
@@ -106,15 +112,32 @@ function makeField(spec, step = 0) {
     for (let i = 1; i < spans.length; i++) {
       const a = spans[i - 1],
         b = spans[i],
-        n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 2);
+        n = max(raised ? 2 : 1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 2));
       const m = Math.ceil(width / 2.5);
-      const P = (t, k) =>
-        [0, 1].map((j) => mix(a[j], b[j], t / n) + ((2 * k) / m - 1) * mix(a[j + 2], b[j + 2], t / n));
+      const P = (t, k) => {
+        const side = k < 0 || k > m;
+        const offset = side ? (k < 0 ? -1 : 1) * (1 + 3 / width) : (2 * k) / m - 1;
+        const p = [0, 1].map(j => mix(a[j], b[j], t / n) + offset * mix(a[j + 2], b[j + 2], t / n));
+        if (raised) {
+          const ramp = (i === 1 && !t) || (i === spans.length - 1 && t === n);
+          p.push(side ? 0.07 : ramp ? 0.19 : lift);
+        }
+        return p;
+      };
+      const extra = raised ? 1 : 0;
       for (let t = 0; t < n; t++)
-        for (let k = 0; k < m; k++) tile(P(t, k), P(t + 1, k), P(t + 1, k + 1), P(t, k + 1), mat, lift);
+        for (let k = -extra; k < m + extra; k++) {
+          const top = k >= 0 && k < m;
+          tile(P(t, k), P(t + 1, k), P(t + 1, k + 1), P(t, k + 1), top ? mat : bank, lift);
+        }
     }
   }
   for (let road of roads) strip(road, sand, 0.19);
+  if (spec.causeways?.length) {
+    const start = W.faces.length;
+    for (const road of spec.causeways) strip(road, sand, 1.25, true);
+    W.terrain = raisedSurface(H, W.faces.slice(start));
+  }
   for (const [i, river] of rivers.entries()) {
     freezable = channels.get(i + 1);
     strip([river[0] + 2.5, ...river.slice(1)], bank, 0.26);

@@ -7,7 +7,7 @@ function shoreCheck(spec, kind, vertices = 0) {
     const key = kind + '[' + i + ']';
     list(ring, key, 3, 120);
     vertices += ring.length;
-    check(vertices <= 320, 'Reduce the total number of coast and lake points.');
+    check(vertices <= 320, kind === 'marshes' ? 'Reduce the total number of marsh points.' : 'Reduce the total number of coast and lake points.');
     for (const p of ring) point(p, key);
     let area = 0;
     let [a, b] = ring.at(-1);
@@ -38,7 +38,7 @@ function crossingCheck(type, key, scenes) {
 }
 
 function terrainCheck(spec, presets, scenes) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes hills rivers roads woods farms mills bridges walls hedges ditches earthworks ice');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes marshes hills rivers roads causeways woods farms mills bridges walls hedges ditches earthworks ice');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -51,6 +51,7 @@ function terrainCheck(spec, presets, scenes) {
     check(['upland', 'alpine', 'snow'].includes(spec.surface), 'Choose an upland, alpine or snow surface.');
   const coastPoints = shoreCheck(spec, 'coasts');
   shoreCheck(spec, 'lakes', coastPoints);
+  shoreCheck(spec, 'marshes');
   for (const island of list(spec.islands ?? [], 'islands', 0, 24)) {
     check(spec.sea || spec.lakes?.length, 'Islands need a sea or lake.');
     list(island, 'island', 4, 5);
@@ -65,11 +66,11 @@ function terrainCheck(spec, presets, scenes) {
     count(row[1], 'ice first scene', 1, scenes);
     count(row[2], 'ice last scene', row[1], scenes);
   }
-  for (let kind of ['hills', 'rivers', 'roads', 'woods', 'farms', 'mills', 'bridges', 'walls', 'hedges', 'ditches', 'earthworks']) {
+  for (let kind of ['hills', 'rivers', 'roads', 'causeways', 'woods', 'farms', 'mills', 'bridges', 'walls', 'hedges', 'ditches', 'earthworks']) {
     let total = 0;
     for (let [i, v] of list(spec[kind] ?? [], kind, 0, 40).entries()) {
       const k = kind + '[' + i + ']';
-      if (['rivers', 'roads', 'earthworks'].includes(kind)) {
+      if (['rivers', 'roads', 'causeways', 'earthworks'].includes(kind)) {
         const dated = kind === 'earthworks';
         list(v, k, 3, 40);
         if (dated) count(v[0], k + ' first scene', 1, scenes);

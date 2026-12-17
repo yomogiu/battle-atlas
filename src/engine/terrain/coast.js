@@ -2,7 +2,7 @@ import { clamp, max, min } from '../math.js';
 
 // Positive inland, zero on shore. Measure to the nearest segment, including
 // the closing edge. A half-open ray test counts a shared vertex only once.
-function shoreDistance(points, x, z) {
+export function shoreDistance(points, x, z) {
   let inside = false;
   let nearest = Infinity;
   let [a, b] = points.at(-1);
@@ -31,7 +31,7 @@ export function landDepth(spec, x, z) {
 
 // Split a terrain triangle at a depth contour. Both faces share every
 // intersection, even when a vertex falls exactly on the contour.
-function divide(points, depth) {
+export function divide(points, depth) {
   const low = [];
   const high = [];
   let a = points.at(-1);
@@ -39,6 +39,8 @@ function divide(points, depth) {
     if ((a[2] - depth) * (b[2] - depth) < 0) {
       const t = (depth - a[2]) / (b[2] - a[2]);
       const p = [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]), depth];
+      // A ground-cover boundary also carries the original triangle elevation.
+      if (a.length === 4) p.push(a[3] + t * (b[3] - a[3]));
       low.push(p);
       high.push(p);
     }
