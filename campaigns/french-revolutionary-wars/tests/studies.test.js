@@ -3397,6 +3397,24 @@ test('On 23 May the detached companies, abandoned guns and two river crossings h
   for (const id of ['ca', 'dr']) assert.ok(unit(r, id).pos[5][1] < unit(r, id).pos[4][1]);
 });
 
+test('The July recall reaches the forest only after the advance out of Schmalenberg', () => {
+  const s = studies.get('schwegenheim');
+  assert.equal(unit(s, 'ag').pos[1], null);
+  assert.deepEqual(unit(s, 'ag').pos[4], unit(s, 'ag').pos[0]);
+  assert.deepEqual(unit(s, 'ch').pos[4], s.pack.places.Germersheim);
+  assert.equal(s.pack.scenes.at(-1).time, '4 pm');
+  const w = studies.get('kaeshofen');
+  assert.deepEqual(unit(w, 'hm').pos[5], w.pack.places.Kübelberg);
+  assert.deepEqual(unit(w, 'wo').pos[5], w.pack.places.Landstuhl);
+  const h = studies.get('heltersberg');
+  assert.equal(h.pack.scenes[4].time, '3 Jul · 7:30');
+  assert.deepEqual(unit(h, 'fl').pos[5], h.pack.places.Stelzenberg);
+  assert.equal(h.pack.scenes[6].time, '10 am');
+  assert.equal(unit(h, 'gu').pos[8], null);
+  assert.ok(unit(h, 'he').pos[8] && unit(h, 'ge').pos[8]);
+  assert.deepEqual(unit(h, 'ba').pos[9], h.pack.places['West bank height']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

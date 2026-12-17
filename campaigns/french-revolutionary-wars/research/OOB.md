@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 438 studies contain 21,215 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 441 studies contain 21,346 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 126 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 128 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 273 | 30 | 225 | 18 |
+| [1794](oob/1794.md) | 276 | 30 | 228 | 18 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 438 | 60 | 332 | 46 |
+| **Total** | 441 | 60 | 335 | 46 |
 
 ## 1792
 
@@ -384,6 +384,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 126 
 - [Fleurus · The loss of Trazegnies](oob/1794.md#trazegnies-fleurus) · 26 June 1794
 - [Fleurus · Wespes and the heights of Leernes](oob/1794.md#wespes) · 26 June 1794
 - [The night attack on Pointe-à-Pitre](oob/1794.md#pointe-a-pitre) · 1–2 July 1794
+- [The withdrawal through Heltersberg](oob/1794.md#heltersberg) · 2–3 July 1794
+- [Zweibrücken and the heights of Käshofen](oob/1794.md#kaeshofen) · 2–4 July 1794
+- [Schwegenheim and Freisbach](oob/1794.md#schwegenheim) · 2 July 1794
 - [Siege of Nieuwpoort](oob/1794.md#nieuwpoort) · 3–19 July 1794
 - [The camp on Argintzu](oob/1794.md#argintzu) · 10 July 1794
 - [Montagne de Fer and the road past Leuven](oob/1794.md#leuven) · 13–17 July 1794
