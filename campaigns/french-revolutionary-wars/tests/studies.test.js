@@ -3763,6 +3763,48 @@ test('the Wiesloch cavalry moves north while Karaczay remains behind the Leimbac
   assert.ok(distance(unit(b, 'b').pos[8], reserve[8]) < 8);
 });
 
+test('at Höchst the formation returns balance and the second pontoon moves to Offenbach', () => {
+  const b = studies.get('hoechst');
+  for (const [side, ids, total] of [[0, 'be ch p g t l h', 62645], [1, 'ma kr bo ha er', 53360]]) {
+    assert.equal(ids.split(' ').reduce((sum, id) => sum + unit(b, id).people, 0), total);
+    assert.equal(b.pack.orderOfBattle.sides[side].people, total);
+  }
+  const crossings = b.pack.terrain.bridges.slice(0, 3);
+  assert.deepEqual(crossings.map(p => bridgeType(p, 3)), ['pontoon', 'pontoon', 'absent']);
+  assert.deepEqual(crossings.map(p => bridgeType(p, 4)), ['pontoon', 'absent', 'pontoon']);
+  assert.ok(unit(b, 'kr').pos[3][1] < 0 && unit(b, 'ha').pos[3][1] > -12);
+  assert.ok(unit(b, 'ha').pos[5][1] < -12);
+});
+test('at Nied the reserve crosses to the houses and the flanking guns stay south of the Main', () => {
+  const b = studies.get('nied');
+  assert.ok(unit(b, 'w').pos[1][0] > -15 && unit(b, 'w').pos[2][0] < -15);
+  assert.ok(unit(b, 'na').pos.every(([, z]) => z >= 32));
+  assert.ok(unit(b, 'a').pos.every(([x]) => x < -19));
+});
+test('the Lahn crossings are interrupted separately, then the centre goes to Bonn', () => {
+  const b = studies.get('main-retreat');
+  const [nassau, diez, limburg, , , bonn, sieg] = b.pack.terrain.bridges;
+  assert.deepEqual([5, 6, 7].map(i => bridgeType(nassau, i)), ['pontoon', 'broken', 'pontoon']);
+  assert.equal(bridgeType(diez, 8), 'absent');
+  assert.deepEqual([7, 8, 9].map(i => bridgeType(limburg, i)), ['stone', 'broken', 'beams']);
+  assert.ok(unit(b, 'g').pos[11][0] < -90);
+  assert.equal(bridgeType(bonn, 12), 'absent');
+  assert.equal(bridgeType(sieg, 13), 'broken');
+});
+test('only one Neuwied crossing reopens after the burning boats arrive', () => {
+  const b = studies.get('neuwied-bridges');
+  const spans = b.pack.terrain.bridges.slice(1);
+  assert.deepEqual(spans.map(p => bridgeType(p, 3)), ['broken', 'broken']);
+  assert.deepEqual(spans.map(p => bridgeType(p, 6)), ['pontoon', 'broken']);
+  assert.equal(unit(b, 'bu').pos[3], null);
+  for (const id of ['be', 'ch', 'ma']) {
+    const path = unit(b, id).pos;
+    assert.ok(path[5][1] < 0 && path[7][1] > 0);
+  }
+  assert.ok(unit(b, 'ga').pos.at(-1)[1] < 0);
+  assert.equal(bridgeType(spans[0], 9), 'absent');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
