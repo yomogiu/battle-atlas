@@ -4459,6 +4459,30 @@ test('Sahuguet keeps a bridge guard while two roads come under attack', () => {
   assert.deepEqual(unit(b, 'br').pos[7], unit(b, 'br').pos[0]);
 });
 
+test('Ott leaves Mantua by the mills while the 20th Dragoons arrive later', () => {
+  const b = studies.get('due-castelli');
+  const { scenes, places } = b.pack;
+  assert.ok(passes(scenes[3].paths.ot, places['Mills causeway']));
+  assert.ok(passes(scenes[4].paths.ot, places['La Favorita']));
+  assert.ok(!unit(b, 'ki').pos[4] && unit(b, 'ki').pos[5]);
+  assert.deepEqual(unit(b, 'gu').pos[0], unit(b, 'gu').pos[7]);
+});
+
+test('Victor blocks San Giorgio before the retreat through Porto and the boat rescue', () => {
+  const b = studies.get('san-giorgio');
+  const { scenes, places } = b.pack;
+  assert.equal(b.sides[1].people, 7915 + 2452);
+  assert.equal(unit(b, 'ar').separate, true);
+  assert.match(unit(b, 'pi').name, /18th Light/);
+  assert.match(unit(b, 'vi').name, /18th Line/);
+  assert.ok(passes(scenes[6].paths.pi, places['Villanova Maiardina']));
+  assert.ok(passes(scenes[8].paths.ch, places['Eastern gate']));
+  assert.ok(passes(scenes[11].paths.wf, places['Citadel gate']));
+  assert.ok(passes(scenes[12].paths.bt, places['Fortress boats']));
+  assert.ok(passes(scenes[13].paths.ot, places['Citadel gate']));
+  assert.deepEqual(unit(b, 'vi').pos[14].slice(0, 2), places['San Giorgio']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

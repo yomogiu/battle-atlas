@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 549 studies contain 27,008 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 551 studies contain 27,145 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 60 | 14 | 46 | 0 |
-| **Total** | 549 | 85 | 404 | 60 |
+| [1796](oob/1796.md) | 62 | 14 | 48 | 0 |
+| **Total** | 551 | 85 | 406 | 60 |
 
 ## 1792
 
@@ -578,3 +578,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 160 
 - [Capitulation of Porto Legnago](oob/1796.md#legnago) · 11–13 September 1796
 - [Action of Castellaro](oob/1796.md#castellaro) · 12 September 1796
 - [The two roads at Castellaro](oob/1796.md#castellaro-roads) · 12 September 1796
+- [Combat of Due Castelli](oob/1796.md#due-castelli) · 14 September 1796
+- [Battle of San Giorgio](oob/1796.md#san-giorgio) · 15 September 1796
