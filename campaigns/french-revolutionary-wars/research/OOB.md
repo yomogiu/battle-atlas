@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 431 studies contain 20,759 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 435 studies contain 21,052 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 122 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 123 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
-| [1794](oob/1794.md) | 266 | 30 | 218 | 18 |
+| [1794](oob/1794.md) | 270 | 30 | 222 | 18 |
 | [1795](oob/1795.md) | 21 | 0 | 13 | 8 |
-| **Total** | 431 | 60 | 325 | 46 |
+| **Total** | 435 | 60 | 329 | 46 |
 
 ## 1792
 
@@ -167,17 +167,20 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 122 
 ## 1794
 
 - [Recapture of Noirmoutier](oob/1794.md#noirmoutier) · 3 January 1794
+- [The Corsican campaign](oob/1794.md#corsica) · 24 January–13 August 1794
 - [Le Galion and La Trinité](oob/1794.md#la-trinite) · 5–7 February 1794
 - [The landings at Le Marin and Sainte-Luce](oob/1794.md#le-marin) · 5–8 February 1794
 - [The invasion of Martinique](oob/1794.md#martinique-1794) · 5 February – 25 March 1794
 - [Battle of the Sans-Culottes camp](oob/1794.md#sans-culottes) · 5 February and 23 June 1794
 - [Îlet à Ramiers](oob/1794.md#ramiers) · 6–12 February 1794
+- [The capture of Saint-Florent](oob/1794.md#saint-florent) · 7–20 February 1794
 - [The ravines of Case-Navire](oob/1794.md#case-navire) · 8–12 February 1794
 - [Matilde and Poste Colon](oob/1794.md#matilde) · 9–12 February 1794
 - [The march on Saint-Pierre](oob/1794.md#saint-pierre-1794) · 13–17 February 1794
 - [The heights of Sourrière](oob/1794.md#sourriere) · 18 February – 4 March 1794
 - [The siege of Fort Bourbon](oob/1794.md#fort-bourbon) · 6–25 March 1794
 - [The Carénage and Fort Louis](oob/1794.md#carenage) · 17–20 March 1794
+- [The siege of Bastia](oob/1794.md#bastia) · 27 March–24 May 1794
 - [Catillon and the crossings at Ors](oob/1794.md#catillon) · 29 March 1794
 - [Le Cateau and the redoubts at Pommereuil](oob/1794.md#le-cateau) · 29 March 1794
 - [The pastures between Catillon and Ors](oob/1794.md#catillon-outposts) · 30 March 1794
@@ -357,6 +360,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 122 
 - [The garrison leaves Ypres](oob/1794.md#ypres-gates) · 17–19 June 1794
 - [Charleroi · The third investment](oob/1794.md#charleroi-third) · 18–24 June 1794
 - [Coburg marches from the Scheldt](oob/1794.md#coburg-march) · 18–24 June 1794
+- [The siege of Calvi](oob/1794.md#calvi) · 19 June–13 August 1794
 - [First action at Chapelle-Herlaimont](oob/1794.md#chapelle-herlaimont) · 20 June 1794
 - [L’Entreprenant · Maubeuge to Jumet](oob/1794.md#entreprenant) · 20–26 June 1794
 - [From Ostend to the Dyle](oob/1794.md#ostend) · 20 June – 9 July 1794

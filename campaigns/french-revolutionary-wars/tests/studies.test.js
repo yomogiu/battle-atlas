@@ -3358,6 +3358,28 @@ test('The June fleet changes three stations, breaks the line and brings home six
   assert.equal(unit(studies.get('atlantic-convoy'), 'pr').roster.length, 6);
 });
 
+test('The Corsican expedition changes force between ports and keeps its landing parties distinct', () => {
+  const first = studies.get('saint-florent');
+  assert.equal(unit(first, 'to').people, 33);
+  assert.equal(unit(first, 'mo').roster.length + unit(first, 're').roster.length + 2, 7);
+  assert.equal(unit(first, 'co').roster.length, 5);
+  assert.deepEqual(unit(first, 'al').pos[10], first.pack.places['Mortella Bay']);
+  const b = studies.get('bastia');
+  const landing = ['el', 'ch', 'ar'].reduce((n, id) => n + unit(b, id).people, 0);
+  assert.equal(landing + 123 + 146 + 261 + 218, 1183);
+  assert.equal(unit(b, 'ne').people, 250);
+  assert.equal(unit(b, 'and').people, 45);
+  assert.deepEqual(unit(b, 'and').pos[9], b.pack.places['New ridge']);
+  assert.equal(unit(b, 'pr').pos[5], null);
+  assert.equal(unit(b, 'br').pos[14], null);
+  const c = studies.get('calvi');
+  assert.deepEqual(unit(c, 'pa').pos[8], c.pack.places.Monachesco);
+  assert.deepEqual(unit(c, 'we').pos[11], c.pack.places['Fountain battery']);
+  assert.deepEqual(unit(c, 'mo').pos[11], c.pack.places['Fort Mozello']);
+  assert.ok(unit(c, 'tr').pos[17][0] > unit(c, 'tr').pos[16][0]);
+  assert.equal(unit(c, 'ca').pos[17], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
