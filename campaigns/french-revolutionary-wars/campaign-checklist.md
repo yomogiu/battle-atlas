@@ -33,7 +33,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Battle of Genoa at sea](battles/1795/genoa-1795.json)
 - [x] [Battle of Groix](battles/1795/groix.json)
 - [x] [Quiberon expedition](battles/1795/quiberon.json)
-- [ ] Hyères Islands
+- [x] [Hyères Islands](battles/1795/hyeres.json)
 - [ ] Mannheim and Handschuhsheim
 - [ ] Höchst and the retreat from the Main
 - [ ] Relief of Mainz

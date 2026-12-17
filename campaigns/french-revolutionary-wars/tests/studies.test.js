@@ -3695,6 +3695,46 @@ test('the inland columns miss Sainte-Barbe and the garrison keeps the château a
   assert.ok(unit(b, 'pb').pos.at(-1));
 });
 
+test('Hotham’s five detached vessels rejoin before Cyclops and Flèche report', () => {
+  const b = studies.get('cape-mele');
+  for (const id of ['ag', 'ml', 'ar', 'mo', 'mu']) {
+    assert.ok(unit(b, id).pos[4]);
+    assert.ok(distance(unit(b, id).pos[4], b.pack.places.Anchorage) < 23);
+  }
+  for (const id of ['cy', 'fl', 'in']) {
+    assert.equal(unit(b, id).pos[5], null);
+    assert.ok(unit(b, id).pos[6]);
+  }
+});
+
+test('the Hyères fleet list counts the line separately from the two frigates', () => {
+  const a = studies.get('hyeres');
+  const [fr, allied] = a.pack.orderOfBattle.sides;
+  const names = side => side.units.flatMap(u => u.roster?.map(r => r.name) ?? [u.name]);
+  const line = names(fr).filter(n => !['Justice', 'Alceste'].includes(n));
+  const fleet = names(allied);
+  assert.deepEqual([line.length, fleet.length], [17, 23]);
+  assert.deepEqual([fr.vessels, allied.vessels], [new Set(line).size, new Set(fleet).size]);
+  assert.ok(['Victory', 'Blenheim', 'Sannita', 'Guiscardo'].every(n => fleet.includes(n)));
+  assert.ok(!fleet.includes('Barfleur'));
+  assert.ok(!line.includes('Mercure'));
+  assert.ok(line.includes('Berwick') && !line.includes('Guerrier'));
+  const [x, z] = unit(a, 'vi').pos[8];
+  const [east, south] = a.pack.places['Cap Roux'];
+  assert.ok(east < x && south < z && x - east > z - south);
+});
+
+test('the attempted tow at Alcide fails before the rescue boats go in', () => {
+  const a = studies.get('alcide');
+  assert.ok(unit(a, 'bt').pos[4]);
+  assert.equal(unit(a, 'bt').pos[5], null);
+  assert.equal(unit(a, 'rs').pos[7], null);
+  assert.ok(unit(a, 'rs').pos[8]);
+  assert.ok(unit(a, 'al').pos[9]);
+  assert.equal(unit(a, 'al').pos[10], null);
+  assert.ok(unit(a, 'rs').pos.at(-1));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

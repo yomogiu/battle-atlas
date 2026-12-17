@@ -2,17 +2,17 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 472 studies contain 23,175 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 475 studies contain 23,377 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 136 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 138 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
-| [1795](oob/1795.md) | 39 | 3 | 19 | 17 |
-| **Total** | 472 | 63 | 352 | 57 |
+| [1795](oob/1795.md) | 42 | 5 | 20 | 17 |
+| **Total** | 475 | 65 | 353 | 57 |
 
 ## 1792
 
@@ -486,10 +486,13 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 136 
 - [The crossing of the Deba](oob/1795.md#deba) · 28–30 June 1795
 - [The inland fighting at Auray and Landévant](oob/1795.md#auray-1795) · 30 June – 5 July 1795
 - [The return to Lekunberri](oob/1795.md#lekunberri-1795) · 1–3 July 1795
+- [Nelson’s return from Cape Mele](oob/1795.md#cape-mele) · 4–13 July 1795
 - [The retreat from Carnac](oob/1795.md#carnac-retreat) · 6–8 July 1795
 - [Combat of Irurtzun](oob/1795.md#irurtzun) · 6 July 1795
 - [Tinténiac and the march to Josselin](oob/1795.md#armee-rouge) · 10–19 July 1795
 - [The race for Vitoria and Bilbao](oob/1795.md#vitoria) · 12–19 July 1795
+- [The loss of Alcide](oob/1795.md#alcide) · 13 July 1795
+- [Battle of the Hyères Islands](oob/1795.md#hyeres) · 13 July 1795
 - [The attack on Sainte-Barbe](oob/1795.md#sainte-barbe) · 15–16 July 1795
 - [The night at Fort Penthièvre](oob/1795.md#penthievre-night) · 20–21 July 1795
 - [The end of the Quiberon expedition](oob/1795.md#quiberon) · 21 July 1795
