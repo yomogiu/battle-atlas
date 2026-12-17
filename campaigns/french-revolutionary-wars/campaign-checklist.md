@@ -78,7 +78,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Rivoli](battles/1797/rivoli.json)
 - [x] [La Favorita and the fall of Mantua](battles/1797/favorita.json)
 - [x] [Tagliamento](battles/1797/tagliamento.json)
-- [ ] Tarvis and the retreat from Italy
+- [x] [Tarvis and the retreat from Italy](battles/1797/tarvis.json)
 - [ ] Neuwied
 - [ ] Diersheim
 - [ ] Cape St Vincent

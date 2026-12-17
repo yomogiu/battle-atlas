@@ -5649,6 +5649,35 @@ test('Gradisca falls after the ford and the eastern heights are secured', () => 
   assert.deepEqual(unit(b, 'se').pos[6], places['Sant’Andrea']);
 });
 
+test('The two Alpine barriers are on different roads to Tarvis', () => {
+  const b = studies.get('fella');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'la').pos[2], places['Chiusa Veneta']);
+  assert(passes(scenes[3].paths.gr, places.Casasola));
+  assert(passes(scenes[4].paths.go, places['Austrian Chiusa']));
+  assert.deepEqual(unit(b, 'li').pos[5], places.Tarvis);
+  assert(passes(scenes[6].paths.gu, places.Pulfero));
+  assert.deepEqual(unit(b, 'gu').pos[6], places.Caporetto);
+  assert.deepEqual(unit(b, 'cb').pos[6], places.Gorizia);
+});
+
+test('Brune recoils, Motte leads over the ice and the trapped train yields after Kluže', () => {
+  const b = studies.get('tarvis');
+  const { places, scenes } = b.pack;
+  const bridge = places['Icy bridge'];
+  const atBridge = ([, x, z]) => x === bridge[0] && z === bridge[1];
+  assert.equal(scenes[2].paths.br.filter(atBridge).length, 2);
+  assert(scenes[3].paths.mo.find(atBridge)[0] < scenes[3].paths.sr.find(atBridge)[0]);
+  assert(!passes(scenes[3].paths.nr, bridge));
+  assert.deepEqual(unit(b, 'nr').pos[3], places['North slope']);
+  assert.deepEqual(unit(b, 'sr').pos[3], places['South slope']);
+  assert.deepEqual(unit(b, 'lt').pos[5], places.Tarvis);
+  assert(passes(scenes[7].paths.ve, places['Kluže bridge']));
+  assert.equal(unit(b, 'kb').pos[7], null);
+  assert.deepEqual(unit(b, 'tr').pos[8], places['Pass road']);
+  assert.equal(unit(b, 'tr').pos[9], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

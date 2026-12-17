@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 662 studies contain 31,854 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 664 studies contain 31,971 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 191 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -13,8 +13,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 191 
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
-| [1797](oob/1797.md) | 9 | 1 | 6 | 2 |
-| **Total** | 662 | 114 | 484 | 64 |
+| [1797](oob/1797.md) | 11 | 1 | 8 | 2 |
+| **Total** | 664 | 114 | 486 | 64 |
 
 ## 1792
 
@@ -694,4 +694,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 191 
 - [Rivoli · the return to La Corona](oob/1797.md#corona) · 15 January 1797
 - [La Favorita and the fall of Mantua](oob/1797.md#favorita) · 15 January – 6 February 1797
 - [Battle of the Tagliamento](oob/1797.md#tagliamento) · 16 March 1797
+- [The race for the Julian Alps](oob/1797.md#fella) · 18–22 March 1797
 - [Passage of the Isonzo at Gradisca](oob/1797.md#gradisca) · 18–20 March 1797
+- [Battle of Tarvis](oob/1797.md#tarvis) · 21–23 March 1797
