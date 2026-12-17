@@ -5916,6 +5916,22 @@ test('Tory Island keeps Anson out of the first attack and Doris out of the battl
   assert.deepEqual(unit(b, 'do').pos[13], places['Entrance to Lough Swilly']);
 });
 
+test('Civita Castellana splits the 15th Light and 19th Chasseurs across the three approaches', () => {
+  const b = studies.get('civita-castellana');
+  const { scenes, places } = b.pack;
+  assert.match(unit(b, 'kl').name, /III\/15th/);
+  assert.match(unit(b, 'la').name, /15th/);
+  assert.match(unit(b, 'nt').name, /three squadrons/);
+  assert.equal(unit(b, 'dr').roster[1].role, 'One company');
+  assert(passes(scenes[2].paths.la, places['Rome road bridge']));
+  assert(passes(scenes[5].paths.kl, places['Nepi bridge']));
+  assert(passes(scenes[5].paths.ne, places['Upper crossing']));
+  assert.deepEqual(unit(b, 'kl').pos[8], places['Road behind Saxe']);
+  assert(passes(scenes[10].paths.nd, places['Upper crossing']));
+  assert.deepEqual(unit(b, 'nd').pos[10], places.Nepi);
+  assert.deepEqual(unit(b, 'ga').pos[10], unit(b, 'ga').pos[9]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

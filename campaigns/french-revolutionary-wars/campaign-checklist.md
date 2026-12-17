@@ -93,7 +93,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Castlebar](battles/1798/castlebar.json)
 - [x] [Ballinamuck](battles/1798/ballinamuck.json)
 - [x] [Tory Island](battles/1798/tory-island.json)
-- [ ] Civita Castellana
+- [x] [Civita Castellana](battles/1798/civita-castellana.json)
 
 ## 1799
 

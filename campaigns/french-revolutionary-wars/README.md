@@ -1812,6 +1812,14 @@ The [fire aboard Orient](https://archive.org/details/lettersdespatche00nelsiala/
 
 [Countess](https://www.thegazette.co.uk/London/issue/15078/data.pdf) followed the weather frigate Bellone while the main chase went to leeward. He still had 300 soldiers to account for aboard his prize in addition to her crew. The 12th cost the expedition Hoche, Embuscade, Coquille and Bellone. The five frigates that got past Anson were still at risk. Only Romaine, Sémillante and the schooner returned to France. The final two scenes return to the storm and [the rescue of Hoche](https://archive.org/details/navalhistoryofgr02jameuoft/page/n164/mode/2up).
 
+### Civita Castellana, 4–5 December 1798
+
+[The three approaches](battles/1798/civita-castellana.json) show why the army from Naples could reach the French outposts on a broad front and still attack in isolation. [Championnet’s dispatch](https://archive.org/details/reimpressiondela29unse/page/n571/mode/2up) is dated 15 Frimaire VII, 5 December. He describes the attacks of the preceding day. [Jomini](https://archive.org/details/histoirecritiqu18jomigoog/page/n52/mode/2up) agrees on 4 December. The replay starts with the dispositions on the 3rd and ends with Damas at Monterosi on the 5th.
+
+[Championnet’s list](https://archive.org/details/reimpressiondela29unse/page/n572/mode/2up) places III/15th Light, I/11th Line, three squadrons of 19th Chasseurs and two guns with Kellermann at Nepi. Watch the 15th Light on both roads. Lahure also covered the approach from Rignano. Kniaziewicz had a separate company of the 19th, two squadrons of 16th Dragoons, II and III/30th Line, the Polish and Roman legions and three guns. The French reported taking fifteen guns on the first road and eight at Falleri.
+
+[Damas](https://archive.org/details/memoirsofcomtero00damarich/page/n300/mode/2up) describes four commands across the whole theatre. Championnet counted five columns and gave details for three attacks here. Saxe divided his wing between Nepi and the turn towards Ponte Felice. [The account from the centre](https://archive.org/details/memoirsofcomtero00damarich/page/n302/mode/2up) explains why taking the heights did so little for the attack beyond the ravine. Damas saw the smoke recede across the valley. He needed a night and part of the next day to reach the scattered troops and had to leave his guns behind.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
