@@ -785,6 +785,12 @@ The [regional map](https://www.topotijdreis.nl/kaart/1815/6/183993/464623) locat
 - **24 January, six in the evening**. [Reyntjes’s letter](https://www.dbnl.org/tekst/_bij005188401_01/_bij005188401_01_0003.php#p63) describes the two visits in Lahure’s name, requesting muster lists and a statement of the ships. Reyntjes wrote from *Princes Louisa*. The letter leaves the precise location of the interviews open.
 - **28–29 January**. [Van Kinsbergen reported submission](https://www.dbnl.org/tekst/_bij005188401_01/_bij005188401_01_0003.php#p66) on the 28th. De Winter took the oath the following day. The wider naval lists cover other stations too. [De Jonge, pp. 197–198](https://www.dbnl.org/arch/jong102gesc11_01/pag/jong102gesc11_01.pdf#page=213) places *Frederik Willem* off Amsterdam on the 25th and discusses *Pallas* at the Vlie.
 
+### Two roads from Amsterdam, 16–24 January 1795
+
+[From Utrecht to Den Helder](battles/1795/holland.json) links the [Waal campaign](battles/1795/waal.json) to the [harbour](battles/1795/den-helder.json). [Sabron, pp. 215–216](https://archive.org/details/deoorlogvanophe00sabrgoog/page/n228/mode/2up) puts Salme in Utrecht a day earlier than [Jomini, VI, pp. 198–200](https://archive.org/details/histoirecritiqu16jomigoog/page/n568/mode/2up). The date range preserves both readings. [Sabron, pp. 228–231](https://archive.org/details/deoorlogvanophe00sabrgoog/page/n241/mode/2up) separates Krayenhoff’s mission, the night entry of Daendels, the arrival of French headquarters on the 20th and the escorts at The Hague.
+
+Follow the strip between **Haarlemmermeer and the IJ** on [Kraijenhoff’s map](https://www.topotijdreis.nl/kaart/1815/6/127677/499440). The road ran around water now largely reclaimed. [Lahure](https://www.dbnl.org/tekst/_bij005188401_01/_bij005188401_01_0003.php#p58) names Haarlem, Alkmaar and the dunes. [De Jonge, pp. 189–190](https://www.dbnl.org/arch/jong102gesc11_01/pag/jong102gesc11_01.pdf#page=205) helps fix the arrival on the coast. The plotted intermediate stages illustrate the route.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
