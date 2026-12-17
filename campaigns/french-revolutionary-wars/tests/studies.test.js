@@ -3890,6 +3890,17 @@ test('Rampon asks for guns on the 11th and only deploys them after the night mar
   assert.ok(distance(unit(b, 'fo').pos[4], b.pack.places['Main redoubt']) < 5);
 });
 
+test('Montenotte keeps the 8th Light short of Tavernin until Rondeau is on Castlas', () => {
+  const b = studies.get('montenotte');
+  const ridge = b.pack.places;
+  assert.ok(distance(unit(b, 'me').pos[4], ridge['Bric Tavernin']) > 20);
+  assert.ok(distance(unit(b, 'ro').pos[5], ridge['Bric Castlas']) < 3);
+  assert.ok(distance(unit(b, 'su').pos[7], ridge['Naso di Gatto']) < 3);
+  assert.equal(unit(b, 'su').pos[8], null);
+  assert.ok(distance(unit(b, 'ma').pos.at(-1), ridge['Cairo road']) < 5);
+  assert.ok(distance(unit(b, 'me').pos.at(-1), ridge['To Ferrania']) < 4);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

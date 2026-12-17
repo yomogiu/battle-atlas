@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 492 studies contain 24,281 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 493 studies contain 24,334 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 147 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 147 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 3 | 2 | 1 | 0 |
-| **Total** | 492 | 73 | 359 | 60 |
+| [1796](oob/1796.md) | 4 | 3 | 1 | 0 |
+| **Total** | 493 | 74 | 359 | 60 |
 
 ## 1792
 
@@ -521,3 +521,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 147 
 - [Battle of Voltri](oob/1796.md#voltri) · 10–11 April 1796
 - [The post of Monte Negino](oob/1796.md#monte-negino) · 11–12 April 1796
 - [The approaches to Montenotte](oob/1796.md#montenotte-approaches) · 11–12 April 1796
+- [Battle of Montenotte](oob/1796.md#montenotte) · 12 April 1796
