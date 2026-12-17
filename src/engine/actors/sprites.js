@@ -1,6 +1,6 @@
 import { abs, round } from '../math.js';
 
-function paintShip(pixel, side, selected = false, icon = 'ship') {
+function paintShip(pixel, side, selected = false, icon = 'ship', state) {
   const ink = '#392938',
     stripe = side ? '#ce3224' : '#234bac';
   if (icon === 'boat') {
@@ -22,19 +22,63 @@ function paintShip(pixel, side, selected = false, icon = 'ship') {
     pixel(1, 19, 18, 1, selected ? '#ffe34c' : '#bce5db');
     return;
   }
+  if (state === 'wreck') {
+    // Show the broken hull above the surf. Keep its stripe for identification.
+    pixel(1, 16, 16, 3, ink);
+    pixel(3, 15, 10, 2, ink);
+    pixel(12, 13, 7, 4, ink);
+    pixel(15, 11, 4, 2, ink);
+    pixel(2, 17, 9, 1, '#c4823c');
+    pixel(5, 16, 7, 1, stripe);
+    pixel(12, 15, 4, 1, stripe);
+    pixel(16, 12, 2, 2, '#c4823c');
+    for (let i = 0; i < 5; i++) pixel(2 + i * 2, 10 + i, 3, 1, ink);
+    pixel(1, 18, 5, 1, '#def5ec');
+    pixel(13, 18, 6, 1, '#def5ec');
+    pixel(3, 19, 13, 1, selected ? '#ffe34c' : '#bce5db');
+    return;
+  }
   pixel(1, 15, 18, 2, ink);
   pixel(3, 17, 14, 2, ink);
   pixel(2, 15, 16, 1, '#c4823c');
   pixel(4, 17, 12, 1, stripe);
   for (const x of [5, 11, 16]) {
+    if (state === 'dismasted' || (state === 'damaged' && x === 16)) {
+      const top = x === 11 ? 9 : 11;
+      pixel(x, top, 1, 15 - top, ink);
+      pixel(x - 1, top + 1, 1, 2, '#98562f');
+      pixel(x + 1, top - 1, 1, 2, ink);
+      continue;
+    }
     const y = x === 11 ? 1 : 4;
+    if (state === 'damaged') {
+      pixel(x, y + 3, 1, 11 - y, ink);
+      pixel(x - 3, y + 4, 6, 1, ink);
+      pixel(x - 2, y + 5, 4, 8 - y, '#fff3ce');
+      pixel(x + 1, 11, 1, 3, '#bb864b');
+      pixel(x - 2, 12, 1, 2, '#bb864b');
+      continue;
+    }
     pixel(x, y, 1, 14 - y, ink);
     pixel(x - 3, y + 3, 6, 1, ink);
+    if (state === 'furled' || state === 'burning') {
+      pixel(x - 2, y + 4, 5, 1, '#fff3ce');
+      pixel(x - 1, y + 5, 3, 1, '#bb864b');
+      pixel(x - 2, 12, 5, 1, ink);
+      continue;
+    }
     pixel(x - 2, y + 4, 4, 9 - y, '#fff3ce');
     pixel(x - 3, 10, 1, 3, '#e1be85');
     pixel(x - 2, 13, 4, 1, '#bb864b');
   }
-  pixel(11, 1, 6, 2, stripe);
+  if (state === 'burning') {
+    for (const [x, top] of [[4, 6], [8, 2], [13, 8]]) {
+      pixel(x + 1, top, 2, 15 - top, '#a42f1c');
+      pixel(x, top + 3, 4, 12 - top, '#f2671b');
+      pixel(x + 1, top + 5, 2, 10 - top, '#ffde52');
+    }
+  }
+  if (state !== 'dismasted') pixel(11, state === 'damaged' ? 4 : 1, 6, 2, stripe);
   pixel(0, 13, 3, 1, ink);
   pixel(2, 14, 2, 1, ink);
   pixel(1, 19, 18, 1, selected ? '#ffe34c' : '#bce5db');

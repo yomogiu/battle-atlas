@@ -86,7 +86,8 @@ function drawActors(ctx, base, cam, actors, time, active, hover, showTroops, sho
           (a, b, c, d, color) => rect(u + (a - 10) * k, y + (b - 19) * k, c * k, d * k, color),
           f.side,
           selected,
-          icon
+          icon,
+          f.shipState
         );
         ctx.globalAlpha = 1;
         continue;

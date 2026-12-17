@@ -84,6 +84,7 @@ function fieldActors(W, step, battle, t = 1) {
               id: u.id,
               scale: 0.73,
               ...(u.icon === 'balloon' && { anchor: W.terrain(X, Z) }),
+              ...(scene.shipState?.[u.id] && { shipState: scene.shipState[u.id] }),
               sub,
               walking: change || walking,
               direction,

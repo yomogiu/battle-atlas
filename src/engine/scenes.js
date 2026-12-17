@@ -23,7 +23,7 @@ function compileScenes(pack, { ids, current, location }, { landmarks, places, re
     obj(
       s,
       p,
-      'time title seconds why caption focus cues watch move enter exit locations paths camera mist smoke exchange blast visibleSymbols follow flashes lull scatter trim squares'
+      'time title seconds why caption focus cues watch move enter exit locations paths camera mist smoke exchange blast visibleSymbols follow flashes lull scatter trim squares shipState'
     );
     str(s.time, p + ' time', 12);
     str(s.title, p + ' title', 95);
@@ -159,6 +159,16 @@ function compileScenes(pack, { ids, current, location }, { landmarks, places, re
       const u = live(s.trim[0]);
       count(s.trim[1], p, 0, (u.children?.length || 1) - 1);
       count(s.trim[2], p, 1, u.columns);
+    }
+    if (s.shipState !== undefined) {
+      const states = obj(s.shipState, p + ' shipState');
+      for (const [id, state] of Object.entries(states)) {
+        check(live(id).icon === 'ship', p + ' shipState needs a ship marker for ' + id + '.');
+        check(
+          ['furled', 'damaged', 'dismasted', 'wreck', 'burning'].includes(state),
+          p + ' unknown ship state for ' + id + '.'
+        );
+      }
     }
     const squares = new Set();
     for (const id of list(s.squares ?? [], p + ' squares', 0, 100)) {
