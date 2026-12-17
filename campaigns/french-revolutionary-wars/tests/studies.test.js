@@ -3946,6 +3946,21 @@ test('Dego on the 15th separates the loss of the redoubt, Causse and the final a
   assert.ok(distance(unit(b, 'le').pos[14], b.pack.places['Bric del Caret']) < 6);
 });
 
+test('Ceva separates the attack on the ridge from the later occupation of the town', () => {
+  const s = studies.get('san-giovanni');
+  assert.ok(distance(unit(s, 'ru').pos[3], s.pack.places['San Giovanni']) < 2);
+  assert.ok(distance(unit(s, 'co').pos[4], s.pack.places.Montezemolo) < 2);
+  assert.ok(distance(unit(s, 'be').pos[6], s.pack.places.Montezemolo) < 2);
+  const b = studies.get('ceva');
+  assert.equal(b.pack.orderOfBattle.sides[1].units.find(u => u.id === 'vi').people, 2269);
+  assert.ok(distance(unit(b, 'rl').pos[6], b.pack.places.Jagonent) < 2);
+  assert.ok(distance(unit(b, 'be').pos[8], b.pack.places.Paroldo) < 2);
+  assert.equal(bridgeType(b.pack.terrain.bridges[0], 10), 'pontoon');
+  assert.equal(bridgeType(b.pack.terrain.bridges[0], 11), 'absent');
+  assert.ok(distance(unit(b, 'fo').pos.at(-1), b.pack.places['Fort of Ceva']) < 2);
+  assert.ok(distance(unit(b, 'se').pos.at(-1), b.pack.places.Ceva) < 3);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -3980,6 +3995,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['ceva', ['Belbo passage']],
   ['dego', ['Pra Marenco ford']],
   ['dego-second', ['Pra Marenco ford']],
   ['boissano', ['Rusca’s crossing', 'Reserve crossing', 'Coast passage']],

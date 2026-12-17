@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 498 studies contain 24,570 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 500 studies contain 24,681 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 149 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 150 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 149 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 9 | 5 | 4 | 0 |
-| **Total** | 498 | 76 | 362 | 60 |
+| [1796](oob/1796.md) | 11 | 5 | 6 | 0 |
+| **Total** | 500 | 76 | 364 | 60 |
 
 ## 1792
 
@@ -526,4 +526,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 149 
 - [The ruins of Cosseria](oob/1796.md#cosseria) · 13–14 April 1796
 - [Reconnaissance of Dego](oob/1796.md#dego-reconnaissance) · 13 April 1796
 - [Battle of Dego](oob/1796.md#dego) · 14 April 1796
+- [San Giovanni and Montezemolo](oob/1796.md#san-giovanni) · 14–15 April 1796
 - [Dego changes hands again](oob/1796.md#dego-second) · 15 April 1796
+- [Battle of Ceva](oob/1796.md#ceva) · 16–17 April 1796

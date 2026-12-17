@@ -1105,6 +1105,14 @@ The [plan of Dego](https://archive.org/details/campagnesdansles02kreb/page/n711/
 
 [On 15 April](battles/1796/dego-second.json) Vukassovich’s five battalions surprised the French. The exact bridge used to reach the three guns is uncertain. The [dispatch of 16 April](https://archive.org/details/correspondancede01napouoft/page/n164/mode/2up) names Lanusse. The [history of the 8th Light as quoted by Krebs and Moris](https://archive.org/details/campagnesdansles02kreb/page/n412/mode/2up) gives the leading role to the battalion commander, probably Destaing. The 21st in the centre became the 32nd, the 70th the 75th, and the 99th the 51st in the [change of numbering](https://archive.org/details/campagnesdansles02kreb/page/n388/mode/2up). The 99th reappears under its own number when Causse falls. The second sign shows the survivors.
 
+### The approach to Ceva
+
+[San Giovanni and Montezemolo](battles/1796/san-giovanni.json) follows the three routes of 14–15 April. On the Tanaro Guieu kept the western bank and Fiorella the eastern one. On the watershed Rusca took the redoubt above Murialdo. Read [the order sent directly to Rusca](https://archive.org/details/correspondancede01napouoft/page/n148/mode/2up) alongside [the unit histories](https://archive.org/details/campagnesdansles02kreb/page/n414/mode/2up). Meynier was still expected. The 4th, 6th and 18th Light together give 2,349 men on paper, against 2,600 with two named units in **796DBN**. About 2,000 went up from Calizzano.
+
+[Ceva](battles/1796/ceva.json) follows [the local returns](https://archive.org/details/campagnesdansles02kreb/page/n416/mode/2up) and [the report of Vital](https://archive.org/details/campagnesdansles02kreb/page/n418/mode/2up). **796DAA** gives an earlier disposition. Vital’s 2,269 include the troops under Bellegarde. The 125 in the fort on 16 April are distinct from the 125 on its ramp and the estimated 500 to 600 left under Tornaforte on the 17th. The estimates for the works at Pedaggera describe how many men each work could contain.
+
+[Bonaparte’s account of 22 April](https://archive.org/details/correspondancede01napouoft/page/n178/mode/2up) claims most redoubts taken. The reports by sector put the French back at Paroldo before the withdrawal of Colli. [Orders for the following day](https://archive.org/details/correspondancede01napouoft/page/n169/mode/2up) still envisaged an attack with artillery. The replay ends with Sérurier inside the town and the fort still in Piedmontese hands.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
