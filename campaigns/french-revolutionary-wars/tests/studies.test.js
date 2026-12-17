@@ -3437,6 +3437,32 @@ test('Trippstadt and Johanniskreuz separate the repulse, the temporary capture a
   assert.deepEqual(unit(j, 'ar').pos[9], j.pack.places.Johanniskreuz);
 });
 
+test('In July the Schänzel, Kesselberg and Edesheim have different crossings, reserves and outcomes', () => {
+  const k = studies.get('kesselberg');
+  assert.deepEqual(unit(k, 'bo').pos[9], k.pack.places.Edenkoben);
+  assert.deepEqual(unit(k, 'on').pos[9], k.pack.places.Kesselberg);
+  const s = studies.get('schaenzel');
+  assert.deepEqual(unit(s, 'pf').pos[7], s.pack.places['Pfau memorial']);
+  assert.equal(unit(s, 'pf').pos[8], null);
+  assert.deepEqual(unit(s, 'we').pos[8], s.pack.places['Main work I']);
+  assert.deepEqual(unit(s, 'so').pos[8], s.pack.places['Centre work II']);
+  assert.deepEqual(unit(s, 'so').pos[9], s.pack.places['Work III']);
+  const e = studies.get('edesheim');
+  assert.equal(unit(e, 'fe').pos[6], null);
+  assert.equal(unit(e, 'la').pos[6], null);
+  assert.ok(unit(e, 'to').pos[6][1] > -13);
+  for (const bridge of e.pack.terrain.bridges.slice(-4)) {
+    assert.equal(bridgeType(bridge, 6), 'absent');
+    assert.equal(bridgeType(bridge, 7), 'timber');
+  }
+  const p = studies.get('palatinate-1794');
+  assert.equal(unit(p, 'dt').roster.length, 4);
+  assert.deepEqual(unit(p, 'mm').pos[9], p.pack.places.Kirchheimbolanden);
+  assert.deepEqual(unit(p, 'mo').pos[10], p.pack.places.Kaiserslautern);
+  assert.equal(unit(p, 'my').pos[10], null);
+  assert.deepEqual(unit(p, 'my').pos[11], p.pack.places.Kaiserslautern);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
