@@ -1,8 +1,8 @@
 import { drawBridge } from './bridges.js';
 import { attachChanges } from './changes.js';
 import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
-import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water, winterBank } from '../rendering/materials.js';
-import { church, house, postMill } from './buildings.js';
+import { cap, grass, limestone, fieldPalette, palmArt, sand, shadeGrass, silt, water, winterBank } from '../rendering/materials.js';
+import { church, courtyardHouse, house, postMill } from './buildings.js';
 import { coastMesh, landDepth } from './coast.js';
 import { raisedSurface } from './causeways.js';
 import { marshGround } from './marsh.js';
@@ -37,7 +37,9 @@ function makeField(spec, step = 0) {
     : (x, z) => height(x, z, 6));
   W.hasRelief = hills.length > 0;
   const surface = spec.surface && groundSurface(spec.surface);
-  const bank = spec.surface === 'snow' ? winterBank : shadeGrass;
+  const warm = spec.surface === 'delta' || spec.surface === 'arid';
+  if (warm) W.canopy = palmArt;
+  const bank = warm ? silt : spec.surface === 'snow' ? winterBank : shadeGrass;
   // Keep references only to the faces that can freeze. The same bank edges
   // and elevations are used before, during and after the frost.
   const channels = new Map((spec.ice ?? []).map(([n]) => [n, []]));
@@ -197,7 +199,8 @@ function makeField(spec, step = 0) {
         h = H(a, b);
       if (!dry(a, b, 4.4)) continue;
       W.block(a - 3.5, b - 2.6, 7, 5.2, h - 4, h + 0.05, '#887266');
-      house(W, a - 3.5, b - 2.6, 7, 5.2, j ? 1 : 2, h, j % 2 === 1 ? 6 : 2, false);
+      if (warm) courtyardHouse(W, a - 3.5, b - 2.6, h, j ? 1 : 2);
+      else house(W, a - 3.5, b - 2.6, 7, 5.2, j ? 1 : 2, h, j % 2 === 1 ? 6 : 2, false);
       if (dry(a + 4.6, b - 2.9, 1)) W.tree(a + 4.6, b - 2.9, 4 + r() * 2);
     }
   }

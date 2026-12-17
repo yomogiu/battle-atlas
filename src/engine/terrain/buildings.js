@@ -64,6 +64,23 @@ function house(W, x, z, w, d, floors = 3, base = 0, roofStyle = -1, low = false)
   }
 }
 
+// The same footprint and five random draws as the pitched-roof farmhouse.
+function courtyardHouse(W, x, z, h, floors) {
+  const walls = W.pick(['#bc9267', '#ddb885', '#d9b078', '#d8c397']);
+  const roof = W.pick(['#b58c5e', '#c59d71', '#bc9369']);
+  const top = h + 2.5 * floors + 0.5 + W.r();
+  const jamb = x + (W.r() < 0.5 ? 1 : 4.4);
+  const parapet = top + 0.48 + W.r() * 0.38;
+  W.block(x, z, 7, 5.2, h, top, walls, roof);
+  for (const a of [x, x + 6.5]) W.block(a, z, 0.5, 5.2, top, parapet, walls);
+  for (const b of [z, z + 4.7]) W.block(x + 0.5, b, 6, 0.5, top, parapet, walls);
+  W.wall(jamb + 1.6, z + 5.25, jamb, z + 5.25, h, h + 2.65, door);
+  for (const a of [x + 1.3, x + 4.7]) {
+    W.wall(a, z - 0.05, a + 1, z - 0.05, top - 1.7, top - 0.65, towerSlot);
+    if (floors > 1) W.wall(a + 1, z + 5.25, a, z + 5.25, top - 1.7, top - 0.65, towerSlot);
+  }
+}
+
 // The original Valmy study has a west-facing hub. On the general field
 // the fixed sails face south so they remain visible in the starting view.
 function postMill(W, x, z, siding = '#a87248', west = false) {
@@ -129,4 +146,4 @@ function church(W, x, z) {
   W.block(t - 0.75, z - 0.2, 1.5, 0.4, h + 16.8, h + 17.15, trim);
 }
 
-export { church, house, postMill };
+export { church, courtyardHouse, house, postMill };

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { draft } from './fixtures.js';
 import { compile } from '../src/engine/index.js';
-import { water, sand, shadeGrass, winterBank, ice } from '../src/engine/rendering/materials.js';
+import { water, sand, shadeGrass, winterBank, ice, palmArt, silt } from '../src/engine/rendering/materials.js';
 import { groundSurface } from '../src/engine/terrain/surface.js';
 
 test('mountain cover follows the slope and only alpine ground gets a snow cap', () => {
@@ -40,6 +40,27 @@ test('ground covers survive import and preserve elevations, tree placement and c
   }
   for (const surface of ['rock', true, 1, null, ['alpine']])
     assert.throws(() => make({ ...spec, surface }), /surface/);
+});
+
+test('Nile fields and sand use palms and flat roofs without moving the trees or the banks', () => {
+  const terrain = {
+    farms: [[-16, 2, 3], [28, 10]], woods: [[15, 12, 6, 8, 12]],
+    rivers: [[6, [-45, 24], [45, 24]]],
+  };
+  const make = spec => compile({ ...draft(), terrain: spec }).build();
+  const plain = make(terrain);
+  const patch = [[0, 0, 0.1], [2.5, 0, 0.1], [2.5, 2.5, 0.1]];
+  assert.notEqual(groundSurface('delta')(patch), groundSurface('arid')(patch));
+  for (const surface of ['delta', 'arid']) {
+    const map = make({ ...terrain, surface });
+    assert.deepEqual(map.trees, plain.trees);
+    assert.equal(map.canopy, palmArt);
+    assert.ok(map.trees.every(t => map.canopy[t.id].a.some(Boolean)));
+    assert.equal(map.smoke.length, 0);
+    assert.equal(map.faces.filter(f => f.tex === silt).length, plain.faces.filter(f => f.tex === shadeGrass).length);
+    assert.deepEqual(map.faces.filter(f => f.tex === water), plain.faces.filter(f => f.tex === water));
+    assert.ok(map.faces.some(f => f.tex === groundSurface(surface)(patch)));
+  }
 });
 
 test('mountain textures stay on land in both forms of sea chart', () => {

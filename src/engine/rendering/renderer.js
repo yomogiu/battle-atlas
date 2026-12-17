@@ -100,12 +100,13 @@ function drawScene(world, cam, shadow) {
     if (left >= w || top >= h || right < 0 || bottom < 0) continue;
     for (let n = 2; n < p.length; n++) triangle(out, corners[0], corners[n - 1], corners[n], face, shadow);
   }
+  const canopy = world.canopy ?? leafArt;
   for (let tree of world.trees) {
     let { x, z, h, size, id } = tree,
       [u, v, d] = cam.point(x, z, h + size * 0.65);
     let r = size * scale * 0.52;
     if (u + r < 0 || v + r < 0 || u - r >= w || v - r >= cam.h) continue;
-    let f = { tex: leafArt[id], c: 0, f: 1, mask: true };
+    let f = { tex: canopy[id], c: 0, f: 1, mask: true };
     let p = [u - r, v - r, d, 0, 0],
       q = [u + r, v - r, d, 1, 0],
       j = [u + r, v + r, d, 1, 1],

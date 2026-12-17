@@ -46,6 +46,7 @@ const grass = noise('#97ad56', 42, 2350),
 // A separate seed keeps the art of existing studies unchanged.
 const winterBank = materialTools(randomSource(179501)).noise('#988f7d', 44, 1600);
 const ice = materialTools(randomSource(1795)).noise('#b1d5e1', 48, 860, 3);
+const silt = materialTools(randomSource(179807)).noise('#997650', 46, 1800);
 const slate = ['#51617c', '#64728a', '#485976', '#657183', '#566580', '#797680', '#99594a', '#b86042'].map(
   (c) => bricks(c, 72, 72, 6, 3, 18, 13)
 );
@@ -73,6 +74,26 @@ const leafArt = Array.from({ length: 12 }, (_, n) =>
             2.7 - d - (x - 24) / 17 - (y - 21) / 10 - (j / r) * 1.15 - (i / r) * 0.55 + artRand() * 1.4;
           R(round(x + i), round(y + j), 2, 2, colors[clamp(floor(c), 0, 5)]);
         }
+    }
+  })
+);
+// Arched date fronds. Draw the hanging, shaded leaves before the sunlit crown.
+const palmArt = Array.from({ length: 12 }, (_, n) =>
+  texture(52, 52, R => {
+    const rand = randomSource(179800 + n);
+    const greens = ['#324733', '#465934', '#587238', '#748a3b', '#93a34b', '#b1b65d'];
+    for (let i = 0; i < 15; i++) {
+      const angle = TAU * (i * 0.382 + n / 12);
+      const dx = cos(angle) * (22 - i * 0.46);
+      const dy = sin(angle) * 12 + 7 - i;
+      const lift = 6 + rand() * 6;
+      for (let j = 0; j <= 23; j++) {
+        const t = j / 23, width = 1 + sin(t * Math.PI) * 3;
+        const u = round(25 + t * dx), v = round(26 + t * dy - lift * 4 * t * (1 - t));
+        const index = floor(i / 5 + 1 + rand() * 1.5);
+        R(u - width / 2, v, width, width + 1, greens[index - 1]);
+        R(u - width / 2, v - 1, width, 2, greens[index + 1]);
+      }
     }
   })
 );
@@ -168,6 +189,8 @@ export {
   door,
   grass,
   leafArt,
+  palmArt,
+  silt,
   limestone,
   plaster,
   sand,

@@ -5,6 +5,30 @@ import { materialTools } from '../rendering/materials.js';
 // placements identical when an author changes the ground cover.
 let ramp;
 let winter;
+let floodplain;
+let desert;
+function warmGround(surface) {
+  const { noise } = materialTools(randomSource(17980713));
+  if (surface === 'delta') {
+    floodplain ??= ['#b6b160', '#c9ae73', '#b4a26a', '#a3a35a', '#929755', '#c8b87c', '#aba764']
+      .map(c => noise(c, 36, 1950, 2));
+    // Plot boundaries follow the field grid. Sample by centroid so the same
+    // ground also works on the triangles cut off by a lake or a shoreline.
+    return ([a, b, c]) => {
+      const x = Math.floor((a[0] + b[0] + c[0]) / (3 * 20));
+      const z = Math.floor((a[1] + b[1] + c[1]) / (3 * 15));
+      return floodplain[Math.abs((x * 41 ^ z * 107) % floodplain.length)];
+    };
+  }
+  desert ??= ['#d1ae74', '#d6b37a', '#dbb981', '#dfbe87', '#e2c18e', '#d1b480', '#bda074', '#a88c6f']
+    .map(c => noise(c, 32, 2200));
+  return ([a, b, c]) => {
+    const x = (a[0] + b[0] + c[0]) / 3, z = (a[1] + b[1] + c[1]) / 3;
+    const h = (a[2] + b[2] + c[2]) / 3;
+    const tone = 2 + sin(x * 0.08 + z * 0.16) + cos(x * 0.12 - z * 0.05) + 0.4 * h;
+    return desert[round(clamp(tone, 0, desert.length - 1))];
+  };
+}
 function mountainTiles() {
   const { noise } = materialTools(randomSource(6512));
   return [
@@ -17,6 +41,7 @@ function mountainTiles() {
 // Use actual face heights and grade. Break up bands slightly to read as
 // a continuous slope even at the change in grid spacing outside the field.
 export function groundSurface(surface) {
+  if (surface === 'delta' || surface === 'arid') return warmGround(surface);
   const snowfield = surface === 'snow';
   if (snowfield) {
     if (!winter) {

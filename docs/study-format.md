@@ -25,7 +25,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | Shape | Values |
 | --- | --- |
 | hills | [east,south,east radius,south radius,height]. Negative height creates a hollow. |
-| surface | Optional ground cover. Use `upland` for mountain pasture and exposed rock, `alpine` for snow on the upper slopes or `snow` for winter snow down to the valley floor. Omit it for the usual fields. Cover follows the relief and has no effect on elevation, tree positions or movement. Snow is illustrative. Specify `ice` separately for any frozen water. |
+| surface | Optional ground cover. Use `upland` for mountain pasture and exposed rock, `alpine` for snow on the upper slopes or `snow` for winter snow down to the valley floor. Use `delta` for cultivated Nile floodplain or `arid` for sand and bare ridges. Both of these draw palms, flat roofs and silt banks. Omit for the usual fields. Cover has no effect on elevation, tree positions or movement. Specify `ice` separately for any frozen water. |
 | woods | [east,south,east radius,south radius,tree count] |
 | roads, rivers | [width,[east,south],[east,south],…] |
 | causeways | Same path format as roads. Width is the flat top of an embankment with sloping sides. Each end descends to ground level. Break the path at each bridge and continue it on the opposite bank. |
