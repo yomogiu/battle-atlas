@@ -5234,6 +5234,25 @@ test('the Höllental separates the three approaches and holds Girard short of Fr
   assert.deepEqual(unit(b, 'gi').pos[6], places['Waldkirch road']);
 });
 
+test('Kollnau separates the two valleys from the turn on the right bank', () => {
+  const b = studies.get('kollnau');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[2].paths.ka, places.Simonswald));
+  assert.deepEqual(unit(b, 'si').pos[1], places.Siegelau);
+  assert(passes(scenes[3].paths.fl, [-62, 77]));
+  assert(passes(scenes[3].paths.fl, [-48, 79]));
+  assert.deepEqual(unit(b, 'gi').pos[2], [-4, 33]);
+});
+test('Waldkirch brings the relief from the south through the wood as Girard leaves', () => {
+  const b = studies.get('waldkirch');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'le').pos[0], places['Zähringen road']);
+  assert.deepEqual(unit(b, 'le').pos[2], places.Aichberg);
+  assert(passes(scenes[2].paths.bu, [-22, -3]));
+  assert(passes(scenes[3].paths.gi, [-17, 25]));
+  assert(passes(scenes[4].paths.le, [40, 30]));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

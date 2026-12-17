@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 625 studies contain 30,266 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 627 studies contain 30,324 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 136 | 34 | 102 | 0 |
-| **Total** | 625 | 105 | 460 | 60 |
+| [1796](oob/1796.md) | 138 | 34 | 104 | 0 |
+| **Total** | 627 | 105 | 462 | 60 |
 
 ## 1792
 
@@ -642,6 +642,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 - [The charge at Steinhausen](oob/1796.md#steinhausen) · 2 October 1796
 - [The action at Villingen](oob/1796.md#villingen) · 7–10 October 1796
 - [Through the Höllental](oob/1796.md#hollental) · 10–12 October 1796
+- [The turn at Kollnau](oob/1796.md#kollnau) · 17–19 October 1796
+- [The narrows behind Waldkirch](oob/1796.md#waldkirch) · 19 October 1796
 - [San Michele and the Cembra valley](oob/1796.md#cembra) · 2–5 November 1796
 - [Second Battle of Bassano](oob/1796.md#bassano-november) · 4–8 November 1796
 - [Battle of Calliano](oob/1796.md#calliano-november) · 6–8 November 1796
