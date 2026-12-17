@@ -5733,6 +5733,28 @@ test('Diersheim requires two water crossings before and after the bridge opens',
   assert.deepEqual(unit(b, 'wo').pos[7], unit(b, 'wo').pos[0]);
 });
 
+test('Cape St Vincent preserves the line ahead, the interval Nelson used and the two ships boarded', () => {
+  const b = studies.get('st-vincent');
+  const { scenes, places, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [24, 15]);
+  const line = ['cu', 'bl', 'pg', 'on', 'cl', 'ir', 'vi', 'eg', 'go', 'bf', 'bt', 'na', 'ca', 'di', 'ex'];
+  const south = (id, i) => unit(b, id).pos[i][1];
+  assert.deepEqual([...line].sort((a, c) => south(c, 1) - south(a, 1)), line);
+  assert(passes(scenes[3].paths.cu, places['Tacking point']));
+  assert.equal(scenes[3].shipState.cl, 'damaged');
+  const [t, , z] = scenes[5].paths.ca.find(([, x, y]) => x === 16 && y === -18);
+  const station = id => south(id, 4) * (1 - t) + south(id, 5) * t;
+  assert(station('di') > z && z > station('ex'));
+  assert.deepEqual(unit(b, 'si').pos[8], places['San Isidro']);
+  assert.deepEqual(unit(b, 'sm').pos[9], places['Salvador del Mundo']);
+  for (const [id, name] of [['ca', 'Captain alongside'], ['sn', 'San Nicolás'], ['sj', 'San José']]) {
+    assert.deepEqual(unit(b, id).pos[10], places[name]);
+    assert.equal(scenes[10].shipState[id], 'damaged');
+  }
+  assert.equal(scenes[11].shipState.tr, 'dismasted');
+  assert.deepEqual(unit(b, 'pe').pos[11], places.Rescue);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
