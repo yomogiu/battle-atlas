@@ -1588,6 +1588,22 @@ The [German account](https://archive.org/details/11751330bsb/page/n302/mode/2up)
 
 [Moreau’s report](https://archive.org/details/memoirescampag04gouv/page/n250/mode/2up) places the 3rd Light and 89th Line on the works with light artillery and the 56th Line and eight companies of grenadiers in reserve at Huningue. Ferino had overall responsibility. Abbatucci held the bridgehead itself. [Work resumed on 27 October](https://archive.org/details/memoirescampag04gouv/page/n140/mode/2up) with three battalions a day. Compare [Charles](https://archive.org/details/vol3principesdel00char/page/n328/mode/2up) on the forces at the bridge with [D’Ecquevilly](https://archive.org/details/campagnesducorp00unkngoog/page/n173/mode/2up) on the reinforcement of Fürstenberg by Condé.
 
+### Battle of Schliengen, 24 October 1796
+
+Start with [the full field](battles/1796/schliengen.json). The [map bound after p. 34 in Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n47/mode/2up) combines positions on the 22nd, 23rd and 24th. Reading every colored line as a simultaneous deployment would put some formations on the map twice. The replay opens on the 22nd and closes as the army starts for Haltingen in the night after the battle.
+
+| Austrian column on 24 October | Battalions | Squadrons | Ground and task |
+| --- | ---: | ---: | --- |
+| Condé | 3½ | 13 | Take [Steinenstadt](battles/1796/steinenstadt.json) and hold Ambert’s flank in place |
+| Fürstenberg | 9 | 30 | Advance down the highway, take Mauchen and face Schliengen |
+| Latour | 13 | 20 | Descend through Eggenen and try to emerge at [Liel](battles/1796/liel.json) |
+| Nauendorf | 9 | 15 | Gain the pass, force the gorge and threaten the rear via [Kandern](battles/1796/kandern.json) |
+| Total | 34½ | 78 | Excludes Wolf in the Forest Towns |
+
+The original table for [the first two columns](https://archive.org/details/11751330bsb/page/n298/mode/2up) and [the last two](https://archive.org/details/11751330bsb/page/n299/mode/2up) agrees with the [French foldout](https://archive.org/details/vol3principesdel00char/page/n287/mode/2up) on the total. Nafziger 796JAB gives Condé 3⅓ infantry battalions while retaining the total of 34½. The table above uses the original fraction. The German text also identifies Staader in Latour’s column and assigns half of the 3rd German Banat battalion to O’Reilly.
+
+[Saint-Cyr](https://archive.org/details/memoirescampag04gouv/page/n45/mode/2up) gives Moreau 39 battalions and 64 weak squadrons, excluding Dufour. The French return 796JAT is dated 21 October. Desaix’s troops had gone over the river at [Breisach](battles/1796/breisach.json), and Tharreau fought separately at [Rheinfelden](battles/1796/rheinfelden.json). The [fighting in Freiburg](battles/1796/freiburg-1796.json), [approach from Krozingen](battles/1796/krozingen.json) and [withdrawal at Huningue](battles/1796/huningue.json) complete the sequence.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

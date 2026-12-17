@@ -5444,6 +5444,19 @@ test('A single boat bridge at Huningue serves the passage and Abbatucci stays fo
   assert(terrain.earthworks.some(row => row[0] === 7));
 });
 
+test('Schliengen links the two screens on the plain to the late struggle for Kandern', () => {
+  const b = studies.get('schliengen');
+  const { places, terrain } = b.pack;
+  assert(terrain.vines.length > 0);
+  for (const [id, i, key] of [
+    ['li', 1, 'Bürgeln'], ['si', 3, 'Pass'], ['co', 3, 'Steinenstadt'],
+    ['na', 4, 'Sitzenkirch'], ['la', 4, 'Valley approach'], ['na', 7, 'Kandern'],
+    ['fe', 7, 'Kandern heights'], ['ka', 7, 'Riedlingen'], ['am', 8, 'Huningue road'],
+  ]) assert.deepEqual(unit(b, id).pos[i], places[key]);
+  assert.deepEqual(unit(b, 'na').pos[8], places.Kandern);
+  assert.equal(unit(b, 'st').pos[8], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
