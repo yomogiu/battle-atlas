@@ -506,6 +506,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             ['', 'Fields and pastures'],
             ['upland', 'Mountain pasture and rock'],
             ['alpine', 'Rock and high snow'],
+            ['snow', 'Snow to the valley floor'],
           ],
           working.terrain?.surface ?? '',
           (surface) => {

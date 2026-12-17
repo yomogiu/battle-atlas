@@ -2,20 +2,20 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { draft } from './fixtures.js';
 import { compile } from '../src/engine/index.js';
-import { water, sand, shadeGrass } from '../src/engine/rendering/materials.js';
-import { mountainSurface } from '../src/engine/terrain/surface.js';
+import { water, sand, shadeGrass, winterBank, ice } from '../src/engine/rendering/materials.js';
+import { groundSurface } from '../src/engine/terrain/surface.js';
 
 test('mountain cover follows the slope and only alpine ground gets a snow cap', () => {
-  const bare = mountainSurface('upland');
-  const snow = mountainSurface('alpine');
+  const bare = groundSurface('upland');
+  const snow = groundSurface('alpine');
   const patch = (h, rise) => [[0, 0, h], [2, 0, h + rise], [2, 2, h + rise]];
   assert.equal(bare(patch(1, 0)), snow(patch(1, 0)));
   assert.notEqual(bare(patch(1, 0)), bare(patch(1, 2)));
   assert.notEqual(bare(patch(19, 0)), snow(patch(19, 0)));
-  assert.equal(snow(patch(19, 0)), mountainSurface('alpine')(patch(19, 0)));
+  assert.equal(snow(patch(19, 0)), groundSurface('alpine')(patch(19, 0)));
 });
 
-test('mountain surfaces survive import and preserve elevations, tree placement and crossings', () => {
+test('ground covers survive import and preserve elevations, tree placement and crossings', () => {
   const spec = {
     seed: 351, hills: [[7, 13, 15, 12, 16]], woods: [[20, 10, 10, 10, 8]],
     rivers: [[4, [-84, 0], [84, 0]]], roads: [[3, [0, -65], [0, 65]]],
@@ -28,14 +28,14 @@ test('mountain surfaces survive import and preserve elevations, tree placement a
   };
   const count = (w, tile) => w.faces.filter(f => f.tex === tile).length;
   const plain = make(spec);
-  for (const surface of ['alpine', 'upland']) {
-    const mountains = make({ ...spec, surface });
-    assert.deepEqual(mountains.trees, plain.trees);
-    assert.equal(mountains.faces.length, plain.faces.length);
-    assert.equal(mountains.terrain(7, 13), plain.terrain(7, 13));
+  for (const surface of ['alpine', 'upland', 'snow']) {
+    const field = make({ ...spec, surface });
+    assert.deepEqual(field.trees, plain.trees);
+    assert.equal(field.faces.length, plain.faces.length);
+    assert.equal(field.terrain(7, 13), plain.terrain(7, 13));
     for (const tile of [water, sand, shadeGrass]) {
       assert.ok(count(plain, tile) > 0);
-      assert.equal(count(mountains, tile), count(plain, tile));
+      assert.equal(count(field, surface === 'snow' && tile === shadeGrass ? winterBank : tile), count(plain, tile));
     }
   }
   for (const surface of ['rock', true, 1, null, ['alpine']])
@@ -52,6 +52,25 @@ test('mountain textures stay on land in both forms of sea chart', () => {
     const textures = new Set(map.faces.map(f => f.tex));
     assert(textures.has(water));
     assert(textures.has(sand));
-    assert(textures.has(mountainSurface('alpine')([[0, 0, 24], [2, 0, 24], [2, 2, 24]])));
+    assert(textures.has(groundSurface('alpine')([[0, 0, 24], [2, 0, 24], [2, 2, 24]])));
   }
+});
+
+test('winter snow reaches flat land and leaves freezing to the ice calendar', () => {
+  const flat = [[0, 0, 0.1], [2.5, 0, 0.1], [2.5, 2.5, 0.1]];
+  const snow = groundSurface('snow')(flat);
+  assert.notEqual(snow, groundSurface('alpine')(flat));
+  assert.notEqual(snow, ice);
+  const terrain = {
+    surface: 'snow',
+    rivers: [[6, [-45, 24], [45, 24]]],
+    ice: [[1, 2, 2]],
+  };
+  const field = compile({ ...draft(), terrain }).build();
+  const has = tile => field.faces.some(f => f.tex === tile);
+  assert.ok(has(snow) && has(winterBank) && has(water) && !has(ice));
+  field.setTerrainScene(1);
+  assert.ok(has(snow) && has(winterBank) && !has(water) && has(ice));
+  field.setTerrainScene(0);
+  assert.ok(has(snow) && has(water) && !has(ice));
 });

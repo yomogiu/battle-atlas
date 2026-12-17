@@ -46,7 +46,7 @@ function terrainCheck(spec, presets, scenes) {
   }
   if ('sea' in spec) check(typeof spec.sea === 'boolean', 'sea must be true or false.');
   if ('surface' in spec)
-    check(['upland', 'alpine'].includes(spec.surface), 'Choose an upland or alpine surface.');
+    check(['upland', 'alpine', 'snow'].includes(spec.surface), 'Choose an upland, alpine or snow surface.');
   const coastPoints = shoreCheck(spec, 'coasts');
   shoreCheck(spec, 'lakes', coastPoints);
   for (const island of list(spec.islands ?? [], 'islands', 0, 24)) {

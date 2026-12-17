@@ -25,7 +25,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | Shape | Values |
 | --- | --- |
 | hills | [east,south,east radius,south radius,height]. Negative height creates a hollow. |
-| surface | Optional ground cover. Use `upland` for mountain pasture with exposed rock on steeper and higher ground. Use `alpine` for snow on the upper slopes. Omit it for the usual fields. Cover follows the relief and has no effect on elevation, tree positions or movement. Snow is illustrative. |
+| surface | Optional ground cover. Use `upland` for mountain pasture and exposed rock, `alpine` for snow on the upper slopes or `snow` for winter snow down to the valley floor. Omit it for the usual fields. Cover follows the relief and has no effect on elevation, tree positions or movement. Snow is illustrative. Specify `ice` separately for any frozen water. |
 | woods | [east,south,east radius,south radius,tree count] |
 | roads, rivers | [width,[east,south],[east,south],…] |
 | ice | [river number, first scene, last scene]. Use 0 for the sea and all lakes together. |

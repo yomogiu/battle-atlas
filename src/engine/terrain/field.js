@@ -1,11 +1,11 @@
 import { drawBridge } from './bridges.js';
 import { attachChanges } from './changes.js';
 import { TAU, clamp, cos, floor, max, mix, sin, sqrt } from '../math.js';
-import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water } from '../rendering/materials.js';
+import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water, winterBank } from '../rendering/materials.js';
 import { house, postMill } from './buildings.js';
 import { coastMesh, landDepth } from './coast.js';
 import { Landscape } from './landscape.js';
-import { mountainSurface } from './surface.js';
+import { groundSurface } from './surface.js';
 
 const earthProfile = [[-1.65, 0.11], [-0.88, 0.92], [-0.56, 0.15], [0.56, 0.15], [0.88, 0.92], [1.65, 0.11]];
 const drainProfile = [[-1, 0.09], [-0.6, 0.48], [-0.35, 0.09], [0.35, 0.09], [0.6, 0.48], [1, 0.09]];
@@ -29,7 +29,8 @@ function makeField(spec, step = 0) {
     ? (x, z) => height(x, z, landDepth(spec, x, z))
     : (x, z) => height(x, z, 6));
   W.hasRelief = hills.length > 0;
-  const surface = spec.surface && mountainSurface(spec.surface);
+  const surface = spec.surface && groundSurface(spec.surface);
+  const bank = spec.surface === 'snow' ? winterBank : shadeGrass;
   // Keep references only to the faces that can freeze. The same bank edges
   // and elevations are used before, during and after the frost.
   const channels = new Map((spec.ice ?? []).map(([n]) => [n, []]));
@@ -67,7 +68,7 @@ function makeField(spec, step = 0) {
         face(tri, material, tri.flatMap(([x, z]) => [x / 15, z / 15]));
       }
     };
-    coastMesh(spec, stops, draw, water, spec.sea ? sand : shadeGrass, surface || grass, spec.sea ? null : plot);
+    coastMesh(spec, stops, draw, water, spec.sea ? sand : bank, surface || grass, spec.sea ? null : plot);
   } else {
     for (let i = 1; i < stops.length; i++)
       for (let j = 1; j < stops.length; j++) {
@@ -106,7 +107,7 @@ function makeField(spec, step = 0) {
   for (let road of roads) strip(road, sand, 0.19);
   for (const [i, river] of rivers.entries()) {
     freezable = channels.get(i + 1);
-    strip([river[0] + 2.5, ...river.slice(1)], shadeGrass, 0.26);
+    strip([river[0] + 2.5, ...river.slice(1)], bank, 0.26);
     strip(river, water, 0.36);
   }
   for (const bridge of bridges)
@@ -200,7 +201,7 @@ function makeField(spec, step = 0) {
       prev = next;
     }
   }
-  for (const row of spec.ditches || []) banks(row, drainProfile, '#485039', shadeGrass);
+  for (const row of spec.ditches || []) banks(row, drainProfile, '#485039', bank);
   attachChanges(W, spec, step, points => {
     for (let i = 1; i < points.length; i++)
       banks([...points[i - 1], ...points[i]], earthProfile, '#5b3827', '#b48757');
