@@ -5898,6 +5898,24 @@ test('Ballinamuck separates the two surrenders and keeps Cornwallis off the fiel
   assert(!b.pack.orderOfBattle.sides[1].commanders.includes('Cornwallis'));
 });
 
+test('Tory Island keeps Anson out of the first attack and Doris out of the battle total', () => {
+  const b = studies.get('tory-island');
+  const { scenes, places, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [9, 8]);
+  assert.equal(scenes[1].shipState.an, 'damaged');
+  assert(scenes[2].exit.includes('an'));
+  assert.deepEqual(unit(b, 'ca').pos[3], places['Canada’s bearing']);
+  assert.deepEqual(unit(b, 'ru').pos[4], places['Robust alongside']);
+  assert.deepEqual(unit(b, 'ma').pos[5], places['Across the bow']);
+  assert.deepEqual(unit(b, 'be').pos[7], places['Bellone turns away']);
+  assert.equal(scenes[8].shipState.be, 'burning');
+  assert.deepEqual(unit(b, 'et').pos[9], places['Ethalion abreast']);
+  assert(passes(scenes[10].paths.lo, places['Anson’s bow']));
+  assert(passes(scenes[11].paths.rs, places['Lee passage']));
+  assert.equal(scenes[12].shipState.ho, 'dismasted');
+  assert.deepEqual(unit(b, 'do').pos[13], places['Entrance to Lough Swilly']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 676 studies contain 33,011 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 677 studies contain 33,078 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -14,8 +14,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
-| [1798](oob/1798.md) | 6 | 1 | 3 | 2 |
-| **Total** | 676 | 116 | 493 | 67 |
+| [1798](oob/1798.md) | 7 | 1 | 3 | 3 |
+| **Total** | 677 | 116 | 493 | 68 |
 
 ## 1792
 
@@ -713,3 +713,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 
 - [Battle of the Nile](oob/1798.md#nile) · 1–3 August 1798
 - [Battle of Castlebar](oob/1798.md#castlebar) · 27 August 1798
 - [Battle of Ballinamuck](oob/1798.md#ballinamuck) · 8 September 1798
+- [Battle of Tory Island](oob/1798.md#tory-island) · 12 October 1798
