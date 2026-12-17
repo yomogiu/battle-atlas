@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 390 studies contain 18,474 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 394 studies contain 18,664 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -10,9 +10,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 
 | --- | ---: | ---: | ---: | ---: |
 | [1792](oob/1792.md) | 20 | 7 | 11 | 2 |
 | [1793](oob/1793.md) | 122 | 23 | 83 | 16 |
-| [1794](oob/1794.md) | 237 | 22 | 199 | 16 |
-| [1795](oob/1795.md) | 11 | 0 | 4 | 7 |
-| **Total** | 390 | 52 | 297 | 41 |
+| [1794](oob/1794.md) | 238 | 23 | 199 | 16 |
+| [1795](oob/1795.md) | 14 | 0 | 7 | 7 |
+| **Total** | 394 | 53 | 300 | 41 |
 
 ## 1792
 
@@ -401,9 +401,13 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 116 
 - [Waal crossing at Kekerdom](oob/1794.md#kekerdom) · 11 December 1794
 - [Attempts on the Bommelerwaard](oob/1794.md#maas-boats) · 11 December 1794
 - [The frozen Maas at Hedel](oob/1794.md#bommelerwaard) · 27 December 1794
+- [Tuil and Meteren](oob/1794.md#tuil) · 27–31 December 1794
 
 ## 1795
 
+- [The advance to Geldermalsen](oob/1795.md#geldermalsen) · 4–5 January 1795
+- [Varik and the gates of Tiel](oob/1795.md#tiel) · 4–8 January 1795
+- [Buurmalsen and the burnt bridge](oob/1795.md#buurmalsen) · 8 January 1795
 - [Besalú and the road to Banyoles](oob/1795.md#besalu) · 28 February – 2 March 1795
 - [The May action at Pontós](oob/1795.md#pontos) · 25–26 May 1795
 - [Battle of Bàscara](oob/1795.md#bascara) · 14 June 1795

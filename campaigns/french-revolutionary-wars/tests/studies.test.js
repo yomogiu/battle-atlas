@@ -3119,6 +3119,32 @@ test('The Dieze and Maas boat passages precede two distinct crossings of the fro
   assert.ok(unit(after, 'pr').pos[6][0] < after.pack.places.Heesselt[0]);
 });
 
+test('Tuil, Meteren and Geldermalsen keep the Vliet separate from the frozen rivers', () => {
+  const t = studies.get('tuil');
+  const g = studies.get('geldermalsen');
+  assert.deepEqual(t.pack.terrain.rivers, g.pack.terrain.rivers);
+  assert.ok(frozen(t.pack.terrain, 1, 6) && !frozen(t.pack.terrain, 3, 6));
+  assert.ok(frozen(g.pack.terrain, 1, 3) && frozen(g.pack.terrain, 2, 3));
+  assert.ok(unit(t, 'ca').pos[6][0] < t.pack.places['Vliet bend'][0]);
+  assert.deepEqual(unit(t, 'du').pos[8], t.pack.places.Tuil);
+  assert.ok(unit(g, 'th').pos[0][1] > unit(g, 're').pos[0][1]);
+});
+
+test('The Tiel reconnaissance and the two passages at Buurmalsen end back north of the Linge', () => {
+  const t = studies.get('tiel');
+  assert.ok(unit(t, 'bg').pos[5] && !unit(t, 'bg').pos[9]);
+  assert.deepEqual(unit(t, 'ja').pos[11], t.pack.places.Buren);
+  const b = studies.get('buurmalsen');
+  assert.equal(bridgeType(b.pack.terrain.bridges[0], 6), 'broken');
+  assert.ok(frozen(b.pack.terrain, 1, 6));
+  for (const id of ['ts', 'ft']) {
+    const p = unit(b, id).pos;
+    assert.ok(p[5][1] < 10 && p[6][1] > 15 && p[9][1] < 0);
+  }
+  assert.ok(!unit(b, 'te').pos[7] && unit(b, 'te').pos[8][1] < 0);
+  assert.deepEqual(unit(b, 'te').pos[8], unit(b, 'te').pos[10]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
