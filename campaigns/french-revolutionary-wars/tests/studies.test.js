@@ -5755,6 +5755,27 @@ test('Cape St Vincent preserves the line ahead, the interval Nelson used and the
   assert.deepEqual(unit(b, 'pe').pos[11], places.Rescue);
 });
 
+test('Camperdown puts Story next to De Winter and separates the two breaks and the flagship surrender', () => {
+  const b = studies.get('camperdown');
+  const { scenes, places, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [16, 16]);
+  const dutch = ['ge', 'bs', 'he', 'dv', 'vr', 'st', 'wa', 'ba', 'br', 'le', 'ma', 'ce', 'ju', 'ha', 'al', 'de'];
+  const south = id => unit(b, id).pos[1][1];
+  assert.deepEqual([...dutch].sort((a, c) => south(a) - south(c)), dutch);
+  assert(south('wa') - south('st') > south('st') - south('vr'));
+  assert(south('ha') - south('ju') > south('al') - south('ha'));
+  assert(passes(scenes[3].paths.mo, places['Rear gap']));
+  assert(passes(scenes[4].paths.mt, places['Astern of Delft']));
+  assert(passes(scenes[5].paths.ve, places['Center gap']));
+  assert(!passes(scenes[5].paths.ve, places['Rear gap']));
+  assert.deepEqual(unit(b, 've').pos[6], places['Lee of Vrijheid']);
+  assert.equal(scenes[7].shipState.he, 'burning');
+  assert.equal(scenes[9].shipState.he, 'damaged');
+  assert.equal(scenes[10].shipState.vr, 'dismasted');
+  assert(passes(scenes[10].paths.cb, places['Final stand']));
+  assert.equal(unit(b, 'cb').pos[11], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

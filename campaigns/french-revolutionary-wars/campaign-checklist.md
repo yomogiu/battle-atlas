@@ -82,7 +82,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Neuwied](battles/1797/neuwied.json)
 - [x] [Diersheim](battles/1797/diersheim.json)
 - [x] [Cape St Vincent](battles/1797/st-vincent.json)
-- [ ] Camperdown
+- [x] [Camperdown](battles/1797/camperdown.json)
 
 ## 1798
 

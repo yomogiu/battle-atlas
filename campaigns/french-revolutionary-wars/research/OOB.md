@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 669 studies contain 32,367 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 670 studies contain 32,493 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 194 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 195 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,8 +13,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 194 
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
-| [1797](oob/1797.md) | 16 | 1 | 12 | 3 |
-| **Total** | 669 | 114 | 490 | 65 |
+| [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
+| **Total** | 670 | 115 | 490 | 65 |
 
 ## 1792
 
@@ -702,3 +702,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 194 
 - [Crossing of the Rhine at Diersheim](oob/1797.md#diersheim) · 19–20 April 1797
 - [Battle of Diersheim](oob/1797.md#diersheim-second) · 21 April 1797
 - [Pursuit past Gießen](oob/1797.md#gruningen) · 21 April 1797
+- [Battle of Camperdown](oob/1797.md#camperdown) · 11 October 1797
