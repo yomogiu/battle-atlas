@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 643 studies contain 30,896 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 644 studies contain 30,938 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 154 | 37 | 117 | 0 |
-| **Total** | 643 | 108 | 475 | 60 |
+| [1796](oob/1796.md) | 155 | 37 | 118 | 0 |
+| **Total** | 644 | 108 | 476 | 60 |
 
 ## 1792
 
@@ -660,6 +660,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 186 
 - [Mauchen and the ravine of Liel](oob/1796.md#liel) · 24 October 1796
 - [The bridge at Rheinfelden](oob/1796.md#rheinfelden) · 24 October 1796
 - [The bridge at Steinenstadt](oob/1796.md#steinenstadt) · 24 October 1796
+- [One bridge at Huningue](oob/1796.md#huningue) · 25–27 October 1796
 - [San Michele and the Cembra valley](oob/1796.md#cembra) · 2–5 November 1796
 - [Second Battle of Bassano](oob/1796.md#bassano-november) · 4–8 November 1796
 - [Battle of Calliano](oob/1796.md#calliano-november) · 6–8 November 1796

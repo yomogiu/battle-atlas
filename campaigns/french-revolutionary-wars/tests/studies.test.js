@@ -5431,6 +5431,19 @@ test('Tharreau breaks the bridge at Rheinfelden only after the rear party has cr
   assert.deepEqual(unit(b, 'ad').pos[4], terrain.bridges[0].slice(0, 2));
 });
 
+test('A single boat bridge at Huningue serves the passage and Abbatucci stays forward', () => {
+  const b = studies.get('huningue');
+  const { places, terrain, scenes } = b.pack;
+  assert.equal(terrain.bridges.filter(row => bridgeType(row, 1) === 'pontoon').length, 1);
+  for (const [i, id] of [[1, 're'], [2, 'ce'], [3, 'fe'], [4, 'th'], [5, 'lb']]) {
+    assert(passes(scenes[i].paths[id], places['Right landing']));
+    assert(passes(scenes[i].paths[id], places['Left landing']));
+  }
+  assert.deepEqual(unit(b, 'ab').pos[6], places.Bridgehead);
+  assert.deepEqual(unit(b, 'fu').pos[6], places.Weil);
+  assert(terrain.earthworks.some(row => row[0] === 7));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

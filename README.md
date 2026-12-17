@@ -44,7 +44,7 @@ The atlas includes source reviews for individual claims. Open **Order of battle 
 | --- | ---: | ---: | ---: | ---: |
 | [American Revolution](campaigns/american-revolution/research/OOB.md) | 240 | 51 | 120 | 69 |
 | [French Revolution](campaigns/french-revolution/research/OOB.md) | 1 | 0 | 0 | 1 |
-| [French Revolutionary Wars](campaigns/french-revolutionary-wars/research/OOB.md) | 643 | 108 | 475 | 60 |
+| [French Revolutionary Wars](campaigns/french-revolutionary-wars/research/OOB.md) | 644 | 108 | 476 | 60 |
 
 The [review guide](docs/oob-review.md) explains the evidence ratings, unresolved disagreements, archive links and checksums. Even a return for the same action can cover just one side or an earlier phase.
 
