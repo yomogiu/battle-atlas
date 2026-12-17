@@ -1376,6 +1376,25 @@ Start at [Deining](battles/1796/deining.json), called Teining by both commanders
 
 In [Ney’s rear guard](battles/1796/amberg-rearguard.json), the two battalions under Deshayes belong to the 23rd Line. [Charles, p. 42](https://archive.org/details/vol3principesdel00char/page/n51/mode/2up) names the 20th Light in the text. The correction below it says the 20th reached the woods. [Jourdan, p. 130](https://archive.org/details/mmoirespourserv00jourgoog/page/n147/mode/2up) identifies the 23rd by number and names its commander. [Soult](https://archive.org/details/mmoiresdumarcha14soulgoog/page/n335/mode/2up) confirms the loss of two battalions from Colaud. Both units appear in the July return. The location of the square on the open ground below the Erzberg is approximate.
 
+### Würzburg, 1–4 September
+
+[The army view](battles/1796/wurzburg.json) follows the Main from Schweinfurt round to Würzburg. [Jourdan names Simon](https://archive.org/details/mmoirespourserv00jourgoog/page/n173/mode/2up) as acting commander of Bernadotte’s division. [Lengfeld](battles/1796/lengfeld.json) shows why his success in reaching the mill failed to relieve Marienberg. Hotze held the town between the mill and the fortress. The fog lifted at seven in Charles’s account and at eight in Jourdan’s. The relief attempt failed on 3 September. The citadel surrendered on the 4th.
+
+[Charles’s printed table](https://archive.org/details/vol3principesdel00char/page/n108/mode/2up) includes the brigade observing Schweinfurt. It describes the wider army. The columns actually going to the Main had separate instructions.
+
+| Command | Battalions | Squadrons | Detail to check in the replays |
+| --- | ---: | ---: | --- |
+| Hotze | 8 | 13 | Kienmayer’s two battalions and four squadrons went to the other bank. |
+| Sztáray | 16 | 33 | The attack on Lengfeld left troops facing Championnet. |
+| Wartensleben | 12 | 26 | Eight grenadier battalions and twenty-four heavy squadrons were ordered to cross. |
+| Kray | 13 | 37 | Charles gives nine and thirty-three for the night march. |
+| Elsnitz | 5 | 17 | The brigade stayed farther up the Main opposite Lefebvre. |
+| Printed total | 54 | 126 | Charles estimates 31,000 foot and 13,000 horse in action. |
+
+At [Euerfeld](battles/1796/euerfeld.json) look for the interval between the arrival of Wartensleben’s cavalry and the head of the grenadier column at three. [Charles describes the swim](https://archive.org/details/vol3principesdel00char/page/n120/mode/2up). The infantry used the bridge. The table gives Mack to Rosenberg and Zeschwitz to the Prince of Württemberg. The 3 September compilation reverses them. It also puts twelve grenadier battalions under Werneck. The table shows four each with Kollowrath and Vogelsang. The map follows the eight in the narrative and leaves the identification of the twelve squadrons in the final charge open.
+
+[Grenier’s last square](https://archive.org/details/mmoirespourserv00jourgoog/page/n185/mode/2up) is shown as four companies of the 67th Line under Chauchard. Jourdan says he consulted Grenier about the claim that two battalions were lost. He also contests Charles’s account of the losses in the woods near Güntersleben. On pp. 170–171 Jourdan estimates at most 27,000 French on the field, excluding the garrison, Lefebvre, prior losses and detachments. Charles estimates 30,000.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

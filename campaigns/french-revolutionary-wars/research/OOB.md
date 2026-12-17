@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 589 studies contain 28,993 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 592 studies contain 29,118 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 175 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 177 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 175 
 | [1793](oob/1793.md) | 124 | 23 | 83 | 18 |
 | [1794](oob/1794.md) | 289 | 30 | 239 | 20 |
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
-| [1796](oob/1796.md) | 100 | 31 | 69 | 0 |
-| **Total** | 589 | 102 | 427 | 60 |
+| [1796](oob/1796.md) | 103 | 34 | 69 | 0 |
+| **Total** | 592 | 105 | 427 | 60 |
 
 ## 1792
 
@@ -593,6 +593,9 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 175 
 - [Bernadotte at Deining](oob/1796.md#deining) · 22 August 1796
 - [Bernadotte withdraws through Neumarkt](oob/1796.md#neumarkt) · 22–23 August 1796
 - [Ney and the square of the 23rd Line](oob/1796.md#amberg-rearguard) · 24 August 1796
+- [Lengfeld and the citadel of Würzburg](oob/1796.md#lengfeld) · 1–4 September 1796
+- [Battle of Würzburg](oob/1796.md#wurzburg) · 1–3 September 1796
+- [The cavalry action at Euerfeld](oob/1796.md#euerfeld) · 2–3 September 1796
 - [Battle of Rovereto](oob/1796.md#rovereto) · 2–4 September 1796
 - [The turn into the Brenta valley](oob/1796.md#brenta) · 4–7 September 1796
 - [The defile at Calliano](oob/1796.md#calliano) · 4 September 1796

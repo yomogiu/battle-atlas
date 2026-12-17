@@ -4906,6 +4906,28 @@ test('Schwandorf is delayed and the 23rd forms square after Colaud clears the Vi
   assert(unit(b, 'tl').pos[8]);
 });
 
+test('the two routes across the Main feed the separate arrivals at Euerfeld', () => {
+  const w = atlas.find(b => b.id === 'wurzburg');
+  const e = atlas.find(b => b.id === 'euerfeld');
+  const { scenes, terrain, orderOfBattle } = w.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.people), [27000, 44000]);
+  assert.equal(bridgeType(terrain.bridges[0], 3), 'pontoon');
+  assert.equal(bridgeType(terrain.bridges[1], 4), 'flooded');
+  assert(passes(scenes[4].paths.cu, [20, 15]));
+  assert(passes(scenes[4].paths.wt, [22, 18]));
+  assert.deepEqual(scenes[7].squares, ['sq']);
+  assert(unit(e, 'cu').pos[4] && !unit(e, 'gn').pos[4]);
+  assert(unit(e, 'gn').pos[5]);
+  assert(passes(e.pack.scenes[7].paths.rs, [31, -15]));
+});
+test('Simon leaves the valley before the citadel capitulates', () => {
+  const b = atlas.find(b => b.id === 'lengfeld');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[0].paths.ga, [-92, 6]));
+  assert(passes(scenes[6].paths.si, places['Rimpar road']));
+  assert(unit(b, 'ga').pos[6] && !unit(b, 'ga').pos[7]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
