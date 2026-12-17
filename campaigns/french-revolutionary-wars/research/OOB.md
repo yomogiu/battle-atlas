@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 673 studies contain 32,761 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 674 studies contain 32,878 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 198 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 199 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -14,8 +14,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 198 
 | [1795](oob/1795.md) | 56 | 11 | 25 | 20 |
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
-| [1798](oob/1798.md) | 3 | 0 | 3 | 0 |
-| **Total** | 673 | 115 | 493 | 65 |
+| [1798](oob/1798.md) | 4 | 1 | 3 | 0 |
+| **Total** | 674 | 116 | 493 | 65 |
 
 ## 1792
 
@@ -710,3 +710,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 198 
 - [French capture of Malta](oob/1798.md#malta) · 9–13 June 1798
 - [Battle of Shubra Khit](oob/1798.md#shubra-khit) · 13 July 1798
 - [Battle of the Pyramids](oob/1798.md#pyramids) · 21 July 1798
+- [Battle of the Nile](oob/1798.md#nile) · 1–3 August 1798

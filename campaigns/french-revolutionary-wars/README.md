@@ -1780,6 +1780,14 @@ For the attack on Embabeh, the [accounts from Dugua and Bon](https://archive.org
 
 Read [al-Jabarti’s account from Cairo](https://archive.org/details/la-jonquiere-lexpedition-d-egypte-1798-1801-v-2/page/n200/mode/2up) before concluding that nobody on the east bank tried to intervene. He describes crowds trying to get into boats and a crossing that came too late. The replay shows boats on the river and leaves the main force with Ibrahim on the east bank. The French flotilla arrived late too. Perrée had left the heavier craft downstream.
 
+### Aboukir Bay, 1–3 August 1798
+
+Open [the Battle of the Nile](battles/1798/nile.json) beside [Johnston’s chart](https://archive.org/details/dr_battle-of-the-nile-1-august-1798-ak-johnston-frgs-william-blackwood-13200033) and [James’s view at sunset](https://archive.org/details/navalhistoryofgr02jameuoft/page/n198/mode/2up). The island and reef are west of the French van. The pale green water marks the rocky tongue and the bank on the southern side. Alerte could cross the tongue. Culloden hit the tail of it. [Troubridge’s shipboard time](https://archive.org/details/navalhistoryofgr02jameuoft/page/n212/mode/2up) and [Miller’s account from Theseus](https://archive.org/details/lettersdespatche00nelsiala/page/n178/mode/2up) put the accident after Foley and Hood had passed.
+
+Follow the first five ships. Goliath went past her intended berth. Zealous stopped there. Orion made the wider turn and fought Sérieuse. Audacious came through the first interval and Theseus cut close ahead of Guerrier. Then follow Vanguard on the open side. [Nelson’s return](https://archive.org/details/lettersdespatche00nelsiala/page/n167/mode/2up) and Nafziger’s list both give thirteen ships of 74 guns or more on each side. Only twelve British 74s fought. Leander, the 50, later fired through the opening left by Peuple Souverain. The tactical order in James and Troude puts Timoléon last. Nafziger puts her between Heureux and Mercure.
+
+The [fire aboard Orient](https://archive.org/details/lettersdespatche00nelsiala/page/n174/mode/2up) drove ships away from the centre. Watch which ones end up on the southern bank. The four vessels escaping with Villeneuve and Decrès passed Zealous the following day. Theseus and Leander came up to Tonnant on the third. Her surrender and the burning of Timoléon account for the two French flags still flying at the end of the second day.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

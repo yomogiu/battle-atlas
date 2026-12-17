@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { headcount, isVessel } from '../../../src/engine/index.js';
 import { bridgeType } from '../../../src/engine/terrain/bridges.js';
 import { frozen } from '../../../src/engine/terrain/changes.js';
-import { landDepth } from '../../../src/engine/terrain/coast.js';
+import { landDepth, shoreDistance } from '../../../src/engine/terrain/coast.js';
 import { loadCatalog } from '../../../scripts/catalog.js';
 
 const { atlas } = loadCatalog(new URL('../', import.meta.url));
@@ -5834,6 +5834,37 @@ test('the Pyramids separates the circuit of Bashtil from the attack by the Nile'
   assert.equal(unit(b, 'pe').pos[9], null);
   assert.deepEqual(unit(b, 'du').pos[10], places['Bulaq al-Dakrur']);
   assert.deepEqual(unit(b, 'ib').pos[10], places['Road to Syria']);
+});
+
+test('the Nile separates the turn inside Guerrier, the grounding, the explosion and the four escapes', () => {
+  const b = studies.get('nile');
+  const { scenes, places, terrain, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [13, 13]);
+  assert.deepEqual(orderOfBattle.sides[0].units.slice(9, 13).map(u => u.id), ['me', 'gt', 'ge', 'ti']);
+  assert(passes(scenes[2].paths.go, places['Foley’s passage']));
+  assert(passes(scenes[3].paths.au, places['First interval']));
+  for (const id of ['go', 'ze', 'th', 'on', 'au']) {
+    const [x, z] = unit(b, id).pos[4];
+    assert(z > x - 15);
+  }
+  const [x, z] = unit(b, 'va').pos[4];
+  assert(z < x - 15);
+  const onBank = (id, scene) => shoreDistance(terrain.shoals[0], ...unit(b, id).pos[scene]) > 0;
+  assert(onBank('cu', 4) && onBank('cu', 10) && !onBank('cu', 11));
+  for (const id of ['go', 'th', 'le', 'ax', 'sw', 'ze']) {
+    assert(!unit(b, id).pos.some((p, i) => p && onBank(id, i)));
+  }
+  assert.equal(scenes[7].shipState.be, 'dismasted');
+  assert.deepEqual(unit(b, 'le').pos[8], places['Fifth berth']);
+  assert.equal(scenes[9].shipState.or, 'burning');
+  assert.deepEqual(scenes[10].blast, places['French flagship']);
+  assert.equal(scenes[10].shipState.or, 'wreck');
+  for (const id of ['he', 'me', 'ti', 'to']) assert(onBank(id, 15));
+  for (const id of ['gt', 'ge', 'ju', 'di']) {
+    assert(unit(b, id).pos[15][0] > 120);
+    assert.equal(unit(b, id).pos[16], null);
+  }
+  assert.equal(scenes[16].shipState.ti, 'burning');
 });
 
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
