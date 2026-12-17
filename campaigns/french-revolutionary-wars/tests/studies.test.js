@@ -5965,6 +5965,25 @@ test('Acre separates the tower from the curtain and sends the rear guard over th
   assert(passes(scenes[21].paths.mu, [118, 86]));
 });
 
+test('Mount Tabor joins the dawn squares at noon while Rampon and Vial turn the plain', () => {
+  const b = studies.get('mount-tabor');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[1].paths.kd, places['The Bazar']));
+  assert(passes(scenes[1].paths.kd, places['Eastern pass']));
+  assert.deepEqual(unit(b, 'po').pos[2], places['Venoux’s post']);
+  assert.deepEqual(scenes[2].squares, ['kd', 'ju']);
+  assert.deepEqual(scenes[7].squares, ['kd', 'ju', 'ra', 'vi']);
+  assert(scenes[8].exit.includes('ju') && scenes[8].exit.includes('kd'));
+  assert.deepEqual(scenes[8].squares, ['sq', 'ra', 'vi']);
+  assert.deepEqual(unit(b, 'sq').pos[8], unit(b, 'wa').pos[8]);
+  assert.deepEqual(unit(b, 'le').pos[8], places['Mamluk camp']);
+  assert.deepEqual(unit(b, 'ra').pos[8], places['Rampon’s approach']);
+  assert.deepEqual(unit(b, 'vi').pos[8], places['Vial’s approach']);
+  assert(passes(scenes[10].paths.ve, places['Fort at Fula']));
+  assert.deepEqual(unit(b, 'vi').pos[11], places.Nuris);
+  assert.deepEqual(unit(b, 'wa').pos[12], places.Convent);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
