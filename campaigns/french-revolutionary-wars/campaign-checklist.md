@@ -53,7 +53,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [The siege of Mantua](battles/1796/mantua.json)
 - [x] [Lonato](battles/1796/lonato.json)
 - [x] [Castiglione](battles/1796/castiglione.json)
-- [ ] Rovereto
+- [x] [Rovereto](battles/1796/rovereto.json)
 - [ ] Bassano
 - [ ] San Giorgio and Wurmser’s entry into Mantua
 - [ ] Second Bassano

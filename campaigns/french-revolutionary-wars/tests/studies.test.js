@@ -4338,6 +4338,40 @@ test('Schubirz crosses last at Borghetto and only then is the bridge broken', ()
   assert.ok(passes(scenes[7].paths.me, places['Goito bridge']));
 });
 
+test('Vaubois comes by the lakes while Victor and Rampon enter Rovereto separately', () => {
+  const b = studies.get('rovereto');
+  const { places, scenes, terrain } = b.pack;
+  assert.equal(terrain.lakes.length, 2);
+  assert.ok(isVessel(unit(b, 'bt').icon));
+  assert.ok(passes(scenes[0].paths.va, [-82, -32]));
+  assert.equal(unit(b, 'na').people, 1011);
+  assert.equal(unit(b, 'pr').people, 1700);
+  assert.ok(passes(scenes[8].paths.ra, [16, -29]));
+  assert.ok(passes(scenes[8].paths.vi, [24, -29]));
+  assert.ok(unit(b, 'va').pos[8][0] < places.Adige[0]);
+});
+
+test('At Calliano the Preiss battalions leave the highway before the camp is reached', () => {
+  const b = studies.get('calliano');
+  const { places, scenes } = b.pack;
+  assert.ok(passes(scenes[3].paths.co, places['The wall']));
+  assert.ok(passes(scenes[3].paths.pr, places['Track to Beseno']));
+  assert.ok(distance(unit(b, 'pr').pos[3], places['Castel Beseno']) < 5);
+  assert.ok(passes(scenes[4].paths.co, places.Calliano));
+  assert.equal(unit(b, 'sp').people + unit(b, 'vu').people, 4800);
+});
+
+test('The 25th at Lavis uses the beams while the mounted party fords the Avisio', () => {
+  const b = studies.get('lavis');
+  const { places, scenes, terrain, orderOfBattle } = b.pack;
+  assert.equal(bridgeType(terrain.bridges[0], 3), 'beams');
+  assert.ok(passes(scenes[3].paths.da, places['Avisio bridge']));
+  assert.ok(passes(scenes[3].paths.mu, places['Cavalry ford']));
+  assert.equal(orderOfBattle.verification.units.mu.commanders[0].rating, 'disputed');
+  assert.ok(unit(b, 'va').pos[5][1] > places['Avisio bridge'][1]);
+  assert.ok(unit(b, 'da').pos[5][1] < places['Avisio bridge'][1]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
@@ -4372,6 +4406,7 @@ const crossings = new Map([
   ['sprimont', ['Sougné ford', 'Halleux passage', 'Esneux crossing', 'Nonceveux crossing', 'Chanxhe passage']],
   ['puiflijk', ['Canal crossing']],
   ['venlo-approach', ['Roermond ferry']],
+  ['lavis', ['Cavalry ford']],
   ['vobarno', ['Chiese ford']],
   ['valeggio', ['Adige ferry']],
   ['borghetto', ['Gardanne’s ford']],
