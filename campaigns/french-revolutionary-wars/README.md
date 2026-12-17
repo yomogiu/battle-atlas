@@ -1556,6 +1556,14 @@ Moreau identifies Abbatucci and Laboissière. Their respective approaches follow
 
 [Charles’s three routes](https://archive.org/details/11751330bsb/page/n293/mode/2up) are the Rhine road, the main road with the guns and reserve, and Ferino’s route along the foothills through Staufen, Dottingen, Britzingen and Niederweiler. Charles does not name the divisions on the first two roads. On 22 October his left reached Heitersheim and his advance guard reached Müllheim. [The outposts](https://archive.org/details/11751330bsb/page/n294/mode/2up) extended from Steinenstadt into the hills. Six battalions and two cavalry regiments detached for Kehl were unavailable at Schliengen.
 
+### The first column at Steinenstadt, 24 October
+
+[Steinenstadt](battles/1796/steinenstadt.json) is the Steinstadt of the reports. [D’Ecquevilly](https://archive.org/details/campagnesducorp00unkngoog/page/n167/mode/2up) explains how Condé’s vanguard came to be farther forward at Neuenburg than the headquarters at Grißheim. The order arrived at one in the morning. [Hussars opened the action at seven](https://archive.org/details/campagnesducorp00unkngoog/page/n168/mode/2up). Fog kept Condé from seeing how far the other columns had come.
+
+[Enghien’s attack about ten](https://archive.org/details/campagnesducorp00unkngoog/page/n169/mode/2up) involved the infantry of Roger de Damas and Hohenlohe. La Conterie’s 25 hussars of Roger de Damas kept the Republicans from breaking the bridge. The account puts the crossing at the end of the village. The map places it on the stream shown on Cassini. [The cannonade and the fight in a wood](https://archive.org/details/campagnesducorp00unkngoog/page/n170/mode/2up) lasted from eleven to six. [The cavalry bivouacked in the plain](https://archive.org/details/campagnesducorp00unkngoog/page/n171/mode/2up) while the infantry stayed forward.
+
+[Rickard](https://www.historyofwar.org/articles/battles_schliengen.html) associates Nansouty with this sector. The [entry for Nansouty in Six](https://archive.org/details/dictionnaire-biographique-des-generaux-t-2-images) confirms service under Saint-Cyr at Schliengen and dates his promotion to general to 1799. The 9th Cavalry appears under Ambert in the French return for 21 October. Its precise station on the 24th is uncertain.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

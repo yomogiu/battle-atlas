@@ -5380,6 +5380,19 @@ test('The Krozingen withdrawal separates the Rhine road, highway and foothill co
   assert.deepEqual(unit(b, 'ad').pos[4], places.Müllheim);
 });
 
+test('At Steinenstadt the twenty-five riders reach an intact bridge behind the retiring guard', () => {
+  const b = studies.get('steinenstadt');
+  const { places, terrain, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'hu').pos[1], places['First posts']);
+  assert.deepEqual(unit(b, 'en').pos[3], places.Steinenstadt);
+  assert.equal(unit(b, 'pi').people, 25);
+  assert.equal(unit(b, 'pi').pos[3], null);
+  assert.deepEqual(unit(b, 'pi').pos[4], terrain.bridges[0].slice(0, 2));
+  assert(passes(scenes[4].paths.vi, terrain.bridges[0].slice(2, 4)));
+  assert.equal(bridgeType(terrain.bridges[0], 5), 'timber');
+  assert.deepEqual(unit(b, 'ca').pos[7], places.Plain);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
