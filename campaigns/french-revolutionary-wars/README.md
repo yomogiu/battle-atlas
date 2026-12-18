@@ -2074,6 +2074,12 @@ Laval goes east towards Donauwörth while the main effort swings west through H�
 
 The French army list of 22 November gives Bastoul the reserve. The report says Hardy assumed command on 30 November. His wound and Bastoul’s return are shown as a change of command within one division. The fight for two guns at Haigerloh is separate from the later ride of the 2nd Dragoons back through the defile to cover the gun teams. Boyer’s fresh brigade at Sachsenstätt buys time for the retreating battalions to pass through.
 
+### Hohenlinden, 3 December 1800
+
+[Two attacks meet on the forest road](battles/1800/hohenlinden.json) follows a highway and three much slower approaches. The march order from Haag gives three columns. Add Kienmayer coming separately by Isen and the four columns on the battle plan make sense. At the western end of the highway the 46th and 57th restore Grouchy’s position after the 108th loses its wooded flank. In the south the 8th, 1st Chasseurs and 48th pass through before the column divides in the snow.
+
+The French report points towards Albaching for the troops that cut off Drouet. A later narrative identifies grenadiers detached by Kollowrat. The map marks the break without assigning a regiment. At Maitenbeth Walther stays with the 8th while Richepanse takes the 48th west. The two French patrols that recognize each other inside the forest explain the loss of the Austrian centre. The scenes at Saint Christoph and Tading return to fighting that overlapped the action on the highway.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

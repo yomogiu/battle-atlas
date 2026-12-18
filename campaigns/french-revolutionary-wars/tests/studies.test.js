@@ -6475,6 +6475,21 @@ test('Ampfing changes command once and sends the dragoons back before the guns e
   assert.deepEqual(unit(b, 'gj').pos[9], places.Ramsau);
 });
 
+test('At Hohenlinden the 48th turns west while Walther holds and the Poles relieve Drouet', () => {
+  const b = studies.get('hohenlinden');
+  const { places, scenes, terrain } = b.pack;
+  assert.equal(terrain.surface, 'snow');
+  assert(terrain.roads[0][0] > terrain.roads[1][0]);
+  assert.deepEqual(unit(b, 'mc').pos[0], places['Forest exit']);
+  assert(passes(scenes[5].paths.ri, places['Saint Christoph']));
+  assert.deepEqual(unit(b, 'di').pos[5], places['Gap in the column']);
+  assert.deepEqual(unit(b, 'ri').pos[7], places['Road junction']);
+  assert.deepEqual(unit(b, 'ri').pos[9], places.Highway);
+  assert(unit(b, 'wa').pos[9][0] > places.Maitenbeth[0]);
+  assert.deepEqual(unit(b, 'po').pos[11], places['Polish advance']);
+  assert.deepEqual(unit(b, 'rs').pos.at(-1), places.Wasserburg);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
