@@ -2030,6 +2030,12 @@ At sea the two markers for La Prima follow a single galley before and after capt
 
 The upper work and the gorge are enlarged. Jomini describes the old masonry enclosure and protected batteries. The fortress now on the spur dates to the subsequent rebuilding. The approach paths, the church battery’s exact position and the side of the enclosure breached are approximate.
 
+### Montebello, 9 June 1800
+
+[Casteggio changes hands](battles/1800/montebello.json) brings Ott’s corps from the direction of Voghera against Lannes on the road from Stradella. Trace the 22nd into town, watch O’Reilly regain it and follow the 96th when Victor’s reinforcements arrive. On either side of the road the hills and the open plain call for different movements. Bagetti’s view from the French approach helps locate the upper settlement. The Coppa was subsequently diverted and the old channel is approximate.
+
+The 11 June return identifies the 6th and 24th as light infantry. The numbered regiments assigned to the reinforcing attack follow Thoumas with that correction. The direction of Rivaud’s attack follows Jomini, who sends him towards Montebello by the heights. Thoumas places Rivaud on the other flank. The two French claims for prisoners printed on the same page of the correspondence differ by two thousand.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

@@ -125,7 +125,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Heliopolis](battles/1800/heliopolis.json)
 - [x] [Siege of Genoa](battles/1800/genoa-siege.json)
 - [x] [Great St Bernard and Fort Bard](battles/1800/bard.json)
-- [ ] Montebello
+- [x] [Montebello](battles/1800/montebello.json)
 - [ ] Marengo
 - [ ] Engen and Stockach
 - [ ] Messkirch

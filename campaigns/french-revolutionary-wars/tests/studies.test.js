@@ -6356,6 +6356,17 @@ test('Bard separates the mountain bypass, two gun routes and the later breach', 
   assert.equal(terrain.walls.filter(w => w[4] === 10).length, 1);
 });
 
+test('Montebello alternates possession of Casteggio before Victor’s 96th enters', () => {
+  const b = studies.get('montebello');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'sc').pos[0], places.Casteggio);
+  assert.deepEqual(unit(b, 'wa').pos[3], places.Casteggio);
+  assert.deepEqual(unit(b, 'or').pos[4], places.Casteggio);
+  assert.deepEqual(unit(b, 'ct').pos[7], places.Casteggio);
+  assert(passes(scenes[7].paths.rv, places['Dordone sector']));
+  assert.deepEqual(unit(b, 'sc').pos[8], places.Genestrello);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
