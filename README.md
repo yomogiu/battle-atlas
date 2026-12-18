@@ -23,6 +23,12 @@ For a single HTML file with the studies, fonts and artwork embedded, run the fol
 node offline.cjs Battle-Atlas.html lexington
 ```
 
+To include only one campaign, add its folder name after the opening study. This builds the French Revolutionary Wars edition with Valmy selected.
+
+```sh
+node offline.cjs Battle-Atlas-French-Revolutionary-Wars.html valmy french-revolutionary-wars
+```
+
 ## Find your way around the repository
 
 | To work on | Start in |

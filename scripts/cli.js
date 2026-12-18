@@ -21,7 +21,7 @@ const usage = [
   'node atlas.cjs check [campaigns | files or directories]',
   'node atlas.cjs list',
   'node atlas.cjs build',
-  'node atlas.cjs offline [filename] [opening-id]',
+  'node atlas.cjs offline [filename] [opening-id] [campaign-id]',
 ].join('\n');
 
 function writeNew(file, pack) {
@@ -119,7 +119,14 @@ export async function run([cmd, ...args]) {
     console.log('Ready in dist/. Open dist/index.html in your browser.');
   } else if (cmd === 'offline') {
     const { buildOffline } = await import('./build.js');
-    buildOffline(args[0] ?? 'Battle Atlas.html', args[1]);
+    const [filename = 'Battle Atlas.html', opening, campaign] = args;
+    let catalog;
+    if (campaign !== undefined) {
+      const dir = path.join(campaignsDir, slug(campaign, 'Campaign'));
+      if (!fs.existsSync(path.join(dir, 'campaign.json'))) throw Error('Unknown campaign ' + campaign);
+      catalog = loadCatalog(dir);
+    }
+    buildOffline(filename, opening, catalog);
   } else if (cmd === 'list') {
     for (const b of loadCatalog().atlas) console.log(b.id + '   ' + b.name + ' · ' + b.campaign);
   } else {

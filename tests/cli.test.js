@@ -33,6 +33,21 @@ test('the CLI creates, checks, migrates and exports a study outside the repo', (
   assert.notEqual(run('oob', 'no-such-study').status, 0);
 });
 
+test('single-campaign offline exports use published IDs and require a matching opening study', (t) => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'atlas-export-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const run = (id, campaign) =>
+    spawnSync(process.execPath, [cli, 'offline', 'one.html', id, campaign], { cwd: dir, encoding: 'utf8' });
+  assert.match(run('bastille', '../french-revolution').stderr, /Campaign/);
+  assert.match(run('bastille', 'missing-campaign').stderr, /Unknown campaign/);
+  assert.match(run('valmy', 'french-revolution').stderr, /Unknown opening study/);
+  const result = run('bastille', 'french-revolution');
+  assert.equal(result.status, 0, result.stderr);
+  const html = readFileSync(path.join(dir, 'one.html'), 'utf8');
+  assert.match(html, /data-start="bastille"/);
+  assert.doesNotMatch(html, /French Revolutionary Wars|American Revolution/);
+});
+
 test('the CommonJS adapter still reads legacy headcount labels', async () => {
   const { default: kit } = await import('../kit.cjs');
   assert.equal(kit.headcount({ strength: '82 men' }), '82');
