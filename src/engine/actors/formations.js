@@ -114,7 +114,7 @@ function fieldActors(W, step, battle, t = 1) {
     guns.push({ x, z, side, h: W.terrain(x, z) + 0.3, target: [u, v, W.terrain(u, v) + 1.4], firing });
   }
   for (let [a, b, mode, reply = 0] of scene.exchange || []) {
-    const small = mode !== 'cannon';
+    const small = mode !== 'cannon' && mode !== 'friendly-fire';
     for (const [source, other] of [
       [a, b],
       [b, a],
@@ -144,6 +144,7 @@ function fieldActors(W, step, battle, t = 1) {
     shipCount,
     blast: scene.blast ? [...scene.blast, W.terrain(...scene.blast) + 1] : null,
     weather: scene.mist ?? 0,
+    night: scene.night ?? 0,
   };
 }
 

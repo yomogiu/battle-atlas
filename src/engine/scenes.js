@@ -23,13 +23,14 @@ function compileScenes(pack, { ids, current, location }, { landmarks, places, re
     obj(
       s,
       p,
-      'time title seconds why caption focus cues watch move enter exit locations paths camera mist smoke exchange blast visibleSymbols follow flashes lull scatter trim squares shipState'
+      'time title seconds why caption focus cues watch move enter exit locations paths camera mist night smoke exchange blast visibleSymbols follow flashes lull scatter trim squares shipState'
     );
     str(s.time, p + ' time', 12);
     str(s.title, p + ' title', 95);
     str(s.why, p + ' why');
     if (s.camera !== undefined) cameraCheck(s.camera, p + ' camera', true);
     num(s.mist ?? 0, p + ' mist', 0, 0.5);
+    range(s.night ?? 0, p + ' night');
     const paths = Object.create(null),
       used = new Set();
     const known = (id) => {
@@ -141,9 +142,14 @@ function compileScenes(pack, { ids, current, location }, { landmarks, places, re
     if (s.blast) point(s.blast, p + ' blast');
     for (let pair of list(s.exchange ?? [], p + ' exchange', 0, 12)) {
       list(pair, p + ' exchange', 2, 4);
-      check(live(pair[0]).side !== live(pair[1]).side, p + ' exchange needs opposing sides.');
+      const first = live(pair[0]), second = live(pair[1]);
+      if (pair[2] === 'friendly-fire') {
+        check(first !== second && first.side === second.side, p + ' friendly fire needs two units on the same side.');
+      } else {
+        check(first.side !== second.side, p + ' exchange needs opposing sides.');
+        if (pair.length >= 3) check(['cannon', 'small'].includes(pair[2]), p + ' unknown effect style.');
+      }
       if (pair.length === 4) range(pair[3], p + ' reply cue');
-      if (pair.length >= 3) check(['cannon', 'small'].includes(pair[2]), p + ' unknown effect style.');
     }
     if (s.follow) {
       list(s.follow, p + ' follow', 3);

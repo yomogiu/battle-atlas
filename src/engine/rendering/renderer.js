@@ -122,7 +122,7 @@ function shadowMap(world) {
   let cam = camera(n, n, n / world.shadowSize, Math.atan2(-x, z), Math.atan2(h, Math.hypot(x, z)), 0, 0, 0);
   world.shadows = { cam, depth: drawScene(world, cam, true).depth };
 }
-function renderMap(world, cam, weather = 0, contours = false) {
+function renderMap(world, cam, weather = 0, contours = false, night = 0) {
   let { w, h, scale, c, s, a, b, x, z, y, cx, cy } = cam;
   let { pixels, depth, light } = drawScene(world, cam, false);
   let { cam: L, depth: sh } = world.shadows;
@@ -133,13 +133,17 @@ function renderMap(world, cam, weather = 0, contours = false) {
     range = 1 / scale;
   const offsets = [1, -1, w, -w, 2 * w + 2, -2 * w + 2, 2 * w - 2, -2 * w - 2, 5, -5, 5 * w, -5 * w];
   const kernel = offsets.map((off, i) => (i < 4 ? 1.9 : i < 8 ? 4.5 : 7.5) * range);
+  // Tint the map and haze together. Figures, gun flashes and labels are drawn later.
+  const shade = night
+    ? (r, g, b) => rgb(mix(r, 9, night * 0.7), mix(g, 22, night * 0.56), mix(b, 48, night * 0.4))
+    : rgb;
   for (let v = 0, i = 0; v < h; v++) {
     let t = (v - cy) * range;
     for (let u = 0; u < w; u++, i++) {
       let color = pixels[i],
         d = depth[i];
       if (!color) {
-        pixels[i] = 0xff9db9aa;
+        pixels[i] = shade(170, 185, 157);
         continue;
       }
       let U = (u - cx) * range,
@@ -178,7 +182,7 @@ function renderMap(world, cam, weather = 0, contours = false) {
       let R = (color & 255) * (f - 0.11 * cold) + cold * 9,
         G = ((color >> 8) & 255) * (f - 0.04 * cold) + cold * 13,
         B = ((color >> 16) & 255) * (f + 0.16 * cold) + cold * 43;
-      pixels[i] = rgb(mix(R, 212, mist), mix(G, 210, mist), mix(B, 183, mist));
+      pixels[i] = shade(mix(R, 212, mist), mix(G, 210, mist), mix(B, 183, mist));
     }
   }
   return { pixels, depth, w, h };

@@ -582,7 +582,7 @@ export function mountPlayer(
       (offset + usable * 0.5) / px,
       (top + available * 0.51) / px
     );
-    base = renderMap(world, cam, actors.weather, prefs.contours);
+    base = renderMap(world, cam, actors.weather, prefs.contours, actors.night);
     frame = new ImageData(new Uint8ClampedArray(base.pixels.buffer), w, h);
     $('#compass span').style.transform = 'rotate(' + (-view[3] * 180) / PI + 'deg)';
     $('#zoomIn').disabled = zoom >= 3.5;
