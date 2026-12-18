@@ -6537,6 +6537,22 @@ test('Mandora separates the two rear guards and the two actions along the canal'
   assert.deepEqual(unit(b, 'mo').pos[10], places.Ruins);
 });
 
+test('Alexandria adds the new works to the Mandora ridge and separates the charges', () => {
+  const b = studies.get('alexandria');
+  const { places, terrain, scenes } = b.pack;
+  const earlier = studies.get('mandora').pack.terrain;
+  assert.deepEqual(terrain.coasts, earlier.coasts);
+  assert.deepEqual(terrain.hills, earlier.hills);
+  assert(terrain.earthworks.length > earlier.earthworks.length);
+  assert.deepEqual(unit(b, 'df').pos[1], unit(b, 'ou').pos[0]);
+  assert(passes(scenes[4].paths.rp, places['Outer ditch']));
+  assert.deepEqual(unit(b, 'br').pos[10], places['Dike bridge']);
+  assert(unit(b, 'bv').pos[9][1] < 0 && unit(b, 'rz').pos[9][1] > 0);
+  assert(passes(scenes[11].paths.rz, [21, -13]));
+  assert.deepEqual(unit(b, 'si').pos[11], places['Outer ditch']);
+  assert.deepEqual(unit(b, 'ab').pos[14], places['Lake depot']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

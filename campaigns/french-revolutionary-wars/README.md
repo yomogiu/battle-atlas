@@ -2098,6 +2098,12 @@ The dispatch and returns in the *London Gazette* date the landing to 8 March 180
 
 Dillon’s regiment took two pieces near the canal as Friant withdrew. The 44th later attacked a different post at a bridge beyond Green Hill. The first line waited under fire in the open plain until Abercromby brought it back to the Roman Camp. The dry bed of Mareotis still allowed Hutchinson to move across it. The works built after this battle appear in the next study.
 
+### Alexandria, 21 March 1801
+
+[The ruins, the redoubt and the gap behind them](battles/1801/alexandria.json) returns to the Mandora ridge. The battery of the 28th was open at the rear. The 58th had to cover breaks in the wall beside it. Wilson’s plan shows the routes into the camp and the movement of the Foreign Brigade from the second line. Reynier describes the attack at the canal, Valentin’s change of direction, the collision at the angle of the main work and the delay when the cavalry rode through Friant’s infantry.
+
+The returns for 20 and 21 March repeat the 13th under both Damas and Silly and omit the 32nd. The earlier organization and Reynier’s account place the 18th with Silly and the 32nd with Rampon. On the British side the reserve held the forward position on the right. Stuart’s brigade came up from behind it. The two lines of dragoons reach the camp separately. Wilson and Reynier differ on when Abercromby was wounded, and Wilson says the general himself could not identify the moment.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

@@ -138,7 +138,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 ## 1801
 
 - [x] [Aboukir landing](battles/1801/aboukir-landing.json)
-- [ ] Alexandria and the end of the Egyptian expedition
+- [x] [Alexandria and the end of the Egyptian expedition](battles/1801/alexandria.json)
 - [ ] Copenhagen
 - [ ] First Algeciras
 - [ ] Second Algeciras
