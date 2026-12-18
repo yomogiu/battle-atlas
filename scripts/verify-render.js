@@ -45,7 +45,7 @@ export function verifyRender(atlas, log = console.log) {
         }
       const [x, z, y, yaw, tilt] = b.view;
       const c = camera(288, 180, 1.55, yaw, i % 2 ? 1.52 : tilt, x, z, y);
-      const frame = renderMap(W, c, state.weather, !!W.hasRelief);
+      const frame = renderMap(W, c, state.weather, !!W.hasRelief, state.night);
       assert.equal(frame.depth.filter((p) => p < -9000).length, 0);
       assert(new Set(frame.pixels).size > 35);
       const ctx = {
@@ -82,7 +82,7 @@ export function verifyRender(atlas, log = console.log) {
           cz,
           cy
         );
-        const view = renderMap(W, shot, lesson.mist, !!W.hasRelief);
+        const view = renderMap(W, shot, lesson.mist, !!W.hasRelief, lesson.night);
         assert(
           new Set(view.pixels).size >= 35,
           b.id + ' scene ' + (i + 1) + ' has too little terrain in view.'
