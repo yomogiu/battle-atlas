@@ -67,6 +67,26 @@ function riverCrossing(W, P, length, width, shallow) {
   }
 }
 
+// A boat marks the middle of a ferry route before a bridge is ready.
+// Keep the ends of the crossing open and the hull level across the channel.
+function ferry(W, P, length, width) {
+  const scale = min(1, length / 9, width / 4);
+  const h = W.terrain(...P(0.5, 0)) + 0.39;
+  const point = (along, across) => P(0.5 + along * scale / length, across * scale);
+  const hull = [[-1.9, -0.43], [-1, -0.78], [1.1, -0.72], [2, 0],
+    [1.1, 0.72], [-1, 0.78], [-1.9, 0.43]].map(p => point(...p));
+  const rim = h + 0.51 * scale;
+  for (let i = 0; i < hull.length; i++) {
+    const a = hull[i], b = hull[(i + 1) % hull.length];
+    W.face([[...P(0.5, 0), h], [...a, h], [...b, h]], '#79472d');
+    W.rod(...a, ...b, 0.14 * scale, h - 0.12, rim, '#533728', '#d5a067');
+  }
+  for (const t of [-0.85, 0.68])
+    W.rod(...point(t, -0.72), ...point(t, 0.72), 0.31 * scale, h, rim - 0.08 * scale, '#ae7347', '#d5a067');
+  for (const side of [-1, 1])
+    W.rod(...point(0.16, side * 0.21), ...point(-0.65, side * 1.91), 0.12 * scale, rim, rim + 0.1 * scale, '#ebc994');
+}
+
 export function drawBridge(W, [x, z, u, v, w], type) {
   if (type === 'absent') return;
   const H = W.terrain;
@@ -76,6 +96,7 @@ export function drawBridge(W, [x, z, u, v, w], type) {
     n = Math.ceil(d / 0.95),
     h = max(H(x, z), H(u, v)) + (type === 'flooded' ? 0.4 : 0.69);
   const P = (t, k) => [x + t * dx + (k * dz) / d, z + t * dz - (k * dx) / d];
+  if (type === 'ferry') return ferry(W, P, d, w);
   if (type === 'ford' || type === 'swim') return riverCrossing(W, P, d, w, type === 'ford');
   if (type === 'covered' || type === 'covered-beams') cover(W, P, d, w, h);
   if (type === 'beams' || type === 'covered-beams') {

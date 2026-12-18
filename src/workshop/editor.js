@@ -622,7 +622,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         rivers: 'Width, then points',
         ice: 'River number, first scene, last scene. Count from one. Use zero for the sea and all lakes.',
         lakes: 'Trace the shore with at least three points. The last connects to the first.',
-        bridges: 'Two endpoints, width and optional type. Choose "timber", "stone", "pontoon", "flooded", "ford", "swim", "beams", "covered", "covered-beams", "broken" or "absent". To change by scene use {"1":"broken","4":"timber"}.',
+        bridges: 'Two endpoints, width and optional type. Choose "timber", "stone", "pontoon", "flooded", "ford", "swim", "ferry", "beams", "covered", "covered-beams", "broken" or "absent". To change by scene use {"1":"broken","4":"timber"}.',
         walls: 'Two endpoints and an optional scene number when the wall is breached',
         hedges: 'Two endpoints, with a separate segment after each gap',
         vines: 'Two endpoints for one row of vines. Leave gaps for roads.',

@@ -39,6 +39,14 @@ test('a ford is a strip of shallow water with ripples and no elevated structure'
   assert.deepEqual(wakes, deck.filter((_, i) => i % 2));
 });
 
+test('a ferry leaves water on both sides of the boat before a pontoon bridge goes in', () => {
+  const { deck, points, level, height } = crossing('ferry');
+  assert.ok(points.length && height > level);
+  assert.ok(points.every(([x, z]) => Math.abs(x) <= 2 && Math.abs(z) < 2.1));
+  assert.deepEqual(deck, crossing({ 1: 'ferry' }).deck);
+  assert.ok(crossing('pontoon').points.some(([, z]) => Math.abs(z) >= 5));
+});
+
 test('masonry has a paved deck and the boats extend beyond both edges of a pontoon bridge', () => {
   const paved = crossing('stone');
   assert.equal(paved.deck.filter(f => f.tex === stoneFloor).length, 1);
