@@ -1,0 +1,25 @@
+# Cape St Vincent and Camperdown, 1797
+
+[Campaign guide](../README.md#campaigns-and-battles) · [Orders of battle](../research/OOB.md) · [Reading the maps](../README.md#reading-the-maps)
+
+Compare the British approach to a divided Spanish fleet off Portugal with the decision to break through the Dutch line close to the coast.
+
+## Cape St Vincent, 14 February 1797
+
+In the [fleet action off Portugal](../battles/1797/st-vincent.json) the western group of Spanish ships has the wind. Watch the British turn from the other side of the line. [Escaño, in Príncipe de Asturias](https://www.todoababor.es/historia/parte-de-combate-de-antonio-de-escano-en-la-batalla-de-san-vicente/), identifies the ships cut off with him and explains the difficulty of getting back. [Córdova](https://www.todoababor.es/historia/parte-de-la-batalla-del-cabo-de-san-vicente-escrito-por-jose-de-cordova/) accounts for Oriente passing to leeward and for the absence of Pelayo and San Pablo until late in the day.
+
+[Jervis](https://www.thegazette.co.uk/London/issue/13987/data.pdf) reports a signal for twenty-five opposing ships of the line. His provisional list includes Bahama and Neptuno, which the [Spanish roster](https://www.todoababor.es/historia/composicion-de-la-escuadra-espanola-en-la-batalla-de-san-vicente/) puts with the gunboats off Algeciras. I use the latter’s twenty-four, including Santo Domingo. Six ships in the sailing list share markers with Concepción or San Genaro. The first two British columns are illustrative. The fifteen stations after the order for line ahead follow [James](https://archive.org/details/navalhistoryofgr02jameuoft/page/n51/mode/2up). The library has a catalog entry for [Nafziger 797NBAA](https://auls.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991006008250809191&context=L&vid=01AULS_INST:CARL&lang=en). No claim here depends on its unavailable text.
+
+Compare the [diagrams of the turn](https://archive.org/details/navalhistoryofgr02jameuoft/page/n53/mode/2up) with [Nelson’s account](https://archive.org/details/lettersdespatche00nelsiala/page/n135/mode/2up). Captain wears between Diadem and Excellent. Collingwood passes on after San Isidro strikes. The collision of the two Spanish ships lets Nelson cross from the deck of San Nicolás to San José. The gap between icons keeps both ships selectable. [James](https://archive.org/details/navalhistoryofgr02jameuoft/page/n60/mode/2up) records disagreement about Trinidad’s flag. The flagship escaped under escort.
+
+## Camperdown, 11 October 1797
+
+The [action off the dunes](../battles/1797/camperdown.json) begins with the Dutch forming line. [De Jonge](https://archive.org/details/geschiedenisvan04jonggoog/page/n340/mode/2up) describes two changes with consequences at opposite ends. Delft goes behind Alkmaar. Story brings Staten-Generaal into the station astern of Vrijheid because Wassenaar cannot reach it. The [Dutch plate](https://archive.org/details/geschiedenisvan04jonggoog/page/n349/mode/2up) and [James](https://archive.org/details/navalhistoryofgr02jameuoft/page/n91/mode/2up) both give sixteen in line, counting Mars. Nafziger 797NJAA omits Staten-Generaal. I follow the Dutch order for Gelijkheid and Beschermer and [Duncan’s published divisions](https://www.thegazette.co.uk/London/issue/14055/data.pdf) for the British roster. Ships approached out of station, including Director with Duncan.
+
+Compare the [two gaps at noon](https://archive.org/details/geschiedenisvan04jonggoog/page/n342/mode/2up) with the crossings. Onslow gets through at the first attempt. Duncan has to pass one ship farther astern than intended. [De Jonge](https://archive.org/details/geschiedenisvan04jonggoog/page/n354/mode/2up) takes both Montagu and Powerful around the last ship. I follow his sequence for the surrender of Jupiter and the last pair, and [James](https://archive.org/details/navalhistoryofgr02jameuoft/page/n92/mode/2up) for Triumph against Wassenaar. The accounts disagree about which British ship set Hercules on fire and how much help the Dutch center provided. The [arrival of Director](https://archive.org/details/geschiedenisvan04jonggoog/page/n378/mode/2up) and the [boat from Circe](https://archive.org/details/geschiedenisvan04jonggoog/page/n380/mode/2up) mark the end of resistance on the flagship.
+
+The shore follows the dune belt between Petten and Egmond on [Kraijenhoff’s map](https://www.topotijdreis.nl/kaart/1815/7/105990/518302). Ship spacing is enlarged. Duncan’s [first message](https://www.thegazette.co.uk/London/issue/14053/data.pdf) places Camperdown eight miles east-southeast at three. His longer dispatch gives nine fathoms and at most five miles to the nearest land. Three prizes failed to reach Britain. [Delft foundered, Monnikendam was wrecked and Embuscade was recovered](https://archive.org/details/navalhistoryofgr02jameuoft/page/n100/mode/2up).
+
+---
+
+[Rivoli, the eastern Alps and the Rhine](rivoli-rhine.md) · [Malta, Egypt and Syria](egypt.md) · [All campaigns](../README.md#campaigns-and-battles)

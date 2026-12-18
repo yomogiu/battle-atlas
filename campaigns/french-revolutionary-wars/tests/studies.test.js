@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { headcount, isVessel } from '../../../src/engine/index.js';
 import { bridgeType } from '../../../src/engine/terrain/bridges.js';
 import { frozen } from '../../../src/engine/terrain/changes.js';
@@ -37,6 +38,16 @@ test('Valmy preserves its effect timing and replay', () => {
 const studies = new Map(atlas.map((b) => [b.id, b]));
 const unit = (battle, id) => battle.sides.flatMap((s) => s.units).find((u) => u.id === id);
 const distance = ([x, z], [a, b]) => Math.hypot(x - a, z - b);
+
+test('the campaign guide reaches every published study through a narrative chapter', () => {
+  const index = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  const covered = new Set();
+  for (const [, file] of index.matchAll(/\]\((guide\/[^)]+\.md)\)/g)) {
+    const chapter = readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+    for (const [, id] of chapter.matchAll(/\]\(\.\.\/battles\/\d{4}\/([\w-]+)\.json\)/g)) covered.add(id);
+  }
+  assert.deepEqual(covered, new Set(studies.keys()));
+});
 
 test('the French campaign can be followed from Valmy using only the related studies', () => {
   const visited = new Set(['valmy']);
