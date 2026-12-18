@@ -6145,6 +6145,25 @@ test('The two Reuss crossings at St Gotthard precede the makeshift repair and re
   assert.equal(bridgeType(terrain.bridges[6], 21), 'broken');
 });
 
+test('Rosenberg holds the Muota as the eastern column seeks separate crossings on the Linth', () => {
+  const b = studies.get('muotatal');
+  const { scenes, places, terrain } = b.pack;
+  assert(passes(scenes[0].paths.ba, places.Kinzig));
+  assert(passes(scenes[5].paths.au, places.Pragel));
+  assert.equal(bridgeType(terrain.bridges[1], 14), 'covered');
+  assert(passes(scenes[14].paths.x, places['Stone bridge']));
+  assert(passes(scenes[15].paths.fr, places['Stone bridge']));
+  assert(passes(scenes[17].paths.rw, places['Netstal bridge']));
+  assert.equal(bridgeType(terrain.bridges[3], 18), 'broken');
+  assert.equal(bridgeType(terrain.bridges[3], 19), 'timber');
+  assert(passes(scenes[19].paths.tm, places['Netstal bridge']));
+  assert(passes(scenes[20].paths.hv, places['Näfels bridge']));
+  assert(passes(scenes[24].paths.mi, places['Schwanden bridge']));
+  assert(passes(scenes[27].paths.mi, places['Upper Sernf']));
+  assert.deepEqual(unit(b, 'mi').pos[27], places['Panix Pass']);
+  assert.equal(unit(b, 'tg').pos[28], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
