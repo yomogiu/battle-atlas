@@ -6553,6 +6553,19 @@ test('Alexandria adds the new works to the Mandora ridge and separates the charg
   assert.deepEqual(unit(b, 'ab').pos[14], places['Lake depot']);
 });
 
+test('The Cairo expedition uses the Menouf canal in both directions and takes the two banks in stages', () => {
+  const b = studies.get('cairo-1801');
+  const { scenes, places, terrain } = b.pack;
+  assert.equal(bridgeType(terrain.bridges[2], 7), 'ferry');
+  assert.equal(bridgeType(terrain.bridges[2], 8), 'absent');
+  assert(passes(scenes[8].paths.cv, places['Menouf canal']));
+  assert(passes(scenes[11].paths.bo, places['Menouf canal']));
+  assert(passes(scenes[14].paths.ty, [62, 114]));
+  assert.deepEqual(unit(b, 'gt').pos[14], places['Giza gate']);
+  assert.deepEqual(unit(b, 'ty').pos[14], places['Fort Sulkowski']);
+  assert.deepEqual(unit(b, 'st').pos[15], places.Citadel);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

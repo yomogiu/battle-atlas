@@ -2104,6 +2104,12 @@ Dillon’s regiment took two pieces near the canal as Friant withdrew. The 44th 
 
 The returns for 20 and 21 March repeat the 13th under both Damas and Silly and omit the 32nd. The earlier organization and Reynier’s account place the 18th with Silly and the 32nd with Rampon. On the British side the reserve held the forward position on the right. Stuart’s brigade came up from behind it. The two lines of dragoons reach the camp separately. Wilson and Reynier differ on when Abercromby was wounded, and Wilson says the general himself could not identify the moment.
 
+### Up the Nile, April to July 1801
+
+[Rosetta, Rahmanieh and the road to Cairo](battles/1801/cairo-1801.json) follows the army and its supply line. Spencer went along the beach strip north of Lake Edko. At Rosetta the French crossed in local boats. At Rahmanieh Stuart’s detached column moved up the opposite bank and Corry took his boats past the fort after dark. An unsuspecting French convoy then came down through the Menouf canal. The allied gunboats later used that channel in the other direction to avoid the shallow water upstream.
+
+The Grand Vizier approached Cairo from Syria. Hutchinson invested Giza on the other side of the Nile. The convention was signed on 27 June. Grenadiers and a detachment of the Capitan Pasha’s guard took a gate at Giza on the 28th while the 30th took Fort Sulkowski on the Cairo side. The 89th entered the citadel only after the evacuation on the night of 10 July. The replay uses the May marching order for Cradock and Doyle and follows the 89th separately with Stuart.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
