@@ -6063,6 +6063,39 @@ test('Winterthur depends on the restored Andelfingen bridge and the lower crossi
   assert(passes(scenes[23].paths.na, places['Pfungen bridge']));
 });
 
+test('The March and May rosters link directly to the supporting accounts and return', () => {
+  const cited = (id, key) => {
+    const { sources, orderOfBattle } = studies.get(id).pack;
+    return orderOfBattle.verification.units[key].identity.sources.map(i => sources[i - 1][1]);
+  };
+  assert(cited('stockach', 'mg').some(url => url.includes('/mmoiresdumar02soul/page/n43/')));
+  assert(cited('stockach', 'mg').some(url => url.includes('/bub_gb_-feOnggqHewC/page/n197/')));
+  const { sources, orderOfBattle } = studies.get('feldkirch').pack;
+  const battalion = orderOfBattle.verification.units.je.roster[0];
+  assert.equal(battalion.rating, 'limited');
+  assert.match(sources[battalion.sources[0] - 1][1], /Battle_of_Feldkirch/);
+  assert(cited('winterthur', 'ny').some(url => url.includes('/mmoiresdemassen04massgoog/page/n485/')));
+  assert(cited('winterthur', 'cw').some(url => url.includes('/bub_gb_-feOnggqHewC/page/n328/')));
+});
+
+test('At First Zürich the diversion to Dübendorf precedes the wading party and trestle bridges', () => {
+  const b = studies.get('zurich-first');
+  const { scenes, places, terrain, orderOfBattle } = b.pack;
+  assert.equal(bridgeType(terrain.bridges[0], 6), 'broken');
+  assert(passes(scenes[6].paths.lo, places['Dübendorf bridge']));
+  assert(passes(scenes[7].paths.ht, places['Dübendorf bridge']));
+  assert(passes(scenes[9].paths.hb, places['Glatt shallows']));
+  for (const i of [2, 3]) {
+    assert.equal(bridgeType(terrain.bridges[i], 11), 'absent');
+    assert.equal(bridgeType(terrain.bridges[i], 12), 'timber');
+  }
+  assert(passes(scenes[13].paths.wa, places['Lower trestle']));
+  assert(passes(scenes[15].paths.lc, places['First battery']));
+  assert(passes(scenes[19].paths.ou, places['Fahr crossing']));
+  assert(passes(scenes[21].paths.su, places['Sihl bridge']));
+  assert.equal(orderOfBattle.verification.units.hc.roster[0].rating, 'disputed');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
