@@ -2126,6 +2126,14 @@ Fischer’s eighteen vessels form a curve from *Prøvesteen* to *Hjælperen*. Th
 
 Clowes’s plan and James’s table give the British stations. Stewart’s account from *Elephant* explains the use of stern anchors and the danger of the exit. The crew of *Bellona* used a cable left by *Isis* to work free. The agreement of 9 April followed the exchange of messages during the action.
 
+### First Algeciras, 6 July 1801
+
+[The anchorage between Santiago and Isla Verde](battles/1801/algeciras.json) follows Hood’s loss of the lead, the turn of *Pompée* in the current and Ferris’s attempt to rake the French flagship. James took the coast and the French stations from a French chart and most British stations from the logs. He could only guess at the position of *Spencer*. His chart and Vidal Delgado place *Desaix* opposite the town and *Indomptable* nearest the island. Troude reverses the two and gives an earlier time for Linois’s order to cut the cables.
+
+The Spanish accounts identify Velasco at Santiago, Cabrera’s dragoons and the Ronda, Xérez and Jaén reinforcements. The *Gaceta de Madrid* supplement of 4 August puts three of Lodares’s launches to the north and four to the south. Vidal Delgado places the extra boat to the north. After four losses, the remaining three fired from between La Galera and the beach. The crews finally went to the shore batteries.
+
+The British lost the use of many boats. Some were shot through, others had to tow *Pompée*. Troude describes boats being repulsed near the island. James says Saumarez lacked the means to land his marines. The replay shows the reinforcement of the island and the attempts to assist the two disabled British ships. The inverted ensign on *Hannibal* brought yet more boats from *Calpe*.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

@@ -6597,6 +6597,21 @@ test('Copenhagen separates the three missed stations, the two changes of flag an
   assert.deepEqual(unit(b, 'be').pos[16], places['Isis anchorage']);
 });
 
+test('First Algeciras keeps the two shoals and the distinct British boat missions in order', () => {
+  const b = studies.get('algeciras');
+  const { places, scenes, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [3, 6]);
+  assert.deepEqual(unit(b, 'po').pos[2], places['Pompée at anchor']);
+  assert.deepEqual(unit(b, 'ha').pos[4], places['Tack towards shore']);
+  assert.deepEqual(unit(b, 'ha').pos[5], places['Northern shoal']);
+  assert.deepEqual(unit(b, 'de').pos[7], places['Shallows off the town']);
+  assert.deepEqual(unit(b, 'in').pos[7], places['South berth']);
+  assert.deepEqual(unit(b, 'po').pos[9], places['Tow line']);
+  assert.deepEqual(unit(b, 'au').pos[10], places['Reef edge']);
+  assert.equal(scenes[11].shipState.ha, 'dismasted');
+  assert.deepEqual(scenes[12].paths.gb[0].slice(1), unit(b, 'cp').pos[11]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
