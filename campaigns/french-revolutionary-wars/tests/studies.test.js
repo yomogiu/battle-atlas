@@ -6566,6 +6566,21 @@ test('The Cairo expedition uses the Menouf canal in both directions and takes th
   assert.deepEqual(unit(b, 'st').pos[15], places.Citadel);
 });
 
+test('Coote turns the isthmus by lake, brings ships in from the sea and meets the eastern column', () => {
+  const b = studies.get('alexandria-siege');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'th').pos[2], places['North work']);
+  assert.deepEqual(unit(b, 'nc').pos[2], places['Nole Hill']);
+  assert.deepEqual(scenes[4].paths.cv[0].slice(1), places['Landing place']);
+  assert(passes(scenes[6].paths.ch, places['Entrance channel']));
+  assert.deepEqual(unit(b, 'ch').pos[6], places['Inshore anchorage']);
+  assert.deepEqual(unit(b, 'cv').pos[8], places['Lake battery']);
+  assert(passes(scenes[11].paths.sm, places['Near the harbour']));
+  assert(passes(scenes[15].paths.gn, places.Nicopolis));
+  assert.deepEqual(unit(b, 'gn').pos[15], places['Pompey’s Pillar']);
+  assert.deepEqual(unit(b, 'sm').pos[15], places['Fort du Vivier']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

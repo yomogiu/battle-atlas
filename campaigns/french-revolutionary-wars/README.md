@@ -2110,6 +2110,14 @@ The returns for 20 and 21 March repeat the 13th under both Damas and Silly and o
 
 The Grand Vizier approached Cairo from Syria. Hutchinson invested Giza on the other side of the Nile. The convention was signed on 27 June. Grenadiers and a detachment of the Capitan Pasha’s guard took a gate at Giza on the 28th while the 30th took Fort Sulkowski on the Cairo side. The 89th entered the citadel only after the evacuation on the night of 10 July. The replay uses the May marching order for Cradock and Doyle and follows the 89th separately with Stuart.
 
+### The two fronts of Alexandria, August and September 1801
+
+[The last siege](battles/1801/alexandria-siege.json) turns the inundation into a route for the attacking army. Look south of Pompey’s Pillar for Coote’s boats. As the 30th held Green Hill against the French sortie, Finch demonstrated off the narrow shore in the west. The rest of the transports went farther along the lake. Marabout fell on 21 August and Cochrane took seven vessels into the harbour.
+
+On 22 August the Guards moved on the right in two columns, Ludlow on the left and Finch in reserve. The first battalion of the 27th went ahead. Stevenson’s boats in the lake and Cochrane’s ships in the harbour could hit opposite ends of Eppler’s line. Reynier gives him about 600 men and Wilson about 1,200. The map follows Coote’s dispatch for the formation and the date of the ships’ entry. The return for 22 August lists the 26th Foot. The mounted detachment with Smith on the night of the 25th belonged to the 26th Light Dragoons.
+
+The survey in the *Description de l’Égypte* supplies the shape of the isthmus. The April inundation determines which side the transports can approach. The terms distinguish the handover of the entrenched camp and forward works on 2 September from the later evacuation. The French returns count arrivals in France on several dates, including invalids and sick men. They provide no measure of the force fit to defend either front.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

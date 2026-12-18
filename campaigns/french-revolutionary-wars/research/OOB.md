@@ -2,7 +2,7 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 720 studies contain 37,205 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 721 studies contain 37,329 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
 The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 278 appear in the studies below. Choose a study to see the comparison and open its sources.
 
@@ -17,8 +17,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 278 
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
 | [1800](oob/1800.md) | 15 | 4 | 11 | 0 |
-| [1801](oob/1801.md) | 4 | 3 | 1 | 0 |
-| **Total** | 720 | 136 | 511 | 73 |
+| [1801](oob/1801.md) | 5 | 3 | 2 | 0 |
+| **Total** | 721 | 136 | 512 | 73 |
 
 ## 1792
 
@@ -769,3 +769,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 278 
 - [Battle of Mandora](oob/1801.md#mandora) · 12–13 March 1801
 - [Battle of Alexandria](oob/1801.md#alexandria) · 21 March 1801
 - [The advance to Cairo](oob/1801.md#cairo-1801) · 7 April – 11 July 1801
+- [The siege of Alexandria](oob/1801.md#alexandria-siege) · 17 August – 2 September 1801
