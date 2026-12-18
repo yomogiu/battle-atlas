@@ -111,7 +111,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [St Gotthard and the Devil’s Bridge](battles/1799/gothard.json)
 - [x] [Muotatal and the withdrawal through Glarus](battles/1799/muotatal.json)
 - [x] [Magnano](battles/1799/magnano.json)
-- [ ] Cassano
+- [x] [Cassano](battles/1799/cassano.json)
 - [ ] Trebbia
 - [ ] Novi
 - [ ] Genola

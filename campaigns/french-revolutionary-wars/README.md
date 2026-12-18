@@ -1932,6 +1932,14 @@ On the Adige, compare the position at Tomba with the interval between Victor and
 
 Schérer reports receiving news of the capture of Villafranca at five. By then the opposite wing was already giving way. The sources distinguish that report from the decision at six and the retreat at dusk. Delmas was at Isola della Scala around midnight. The March returns give brigade and regimental context for the April columns.
 
+### Cassano and the Adda, 26–29 April 1799
+
+[The line from Lecco to Cassano](battles/1799/cassano.json) shows why a single battalion stayed behind at Trezzo. News of a passage at Brivio led Moreau to reverse Sérurier’s march. By the time he understood which crossing was more dangerous, the leading parties of Ott’s division were already on the road to Vaprio.
+
+Follow the construction crews down the bank. The Vienna dispatch gives a boat party of thirty jägers and fifty men from Nádasdy, then six companies and a Cossack regiment on the completed bridge. The French account emphasizes the charge against Stentsch. The dispatch credits the same battalion and two squadrons with helping take Pozzo. The 1801 narrative closely follows the dispatch. Its four plates also distinguish the first positions at Cassano from the final deployments there and at Verderio.
+
+On the main road Melas had two obstacles. The 106th Line first held the Ritorto canal and then the earthwork at the Adda bridge. Jomini’s printed p. 274 confirms the number, obscured in the searchable text. The defenders started a fire but the bridge survived. At Verderio the account of the surrender distinguishes the request for terms, the agreement in the night and the laying down of arms next morning.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

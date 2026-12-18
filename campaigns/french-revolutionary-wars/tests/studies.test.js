@@ -6176,6 +6176,21 @@ test('Magnano separates the recovery of Isolalta from the intervention on the Ad
   assert.deepEqual(unit(b, 'de').pos[18], places['Isola della Scala']);
 });
 
+test('The Adda crossings open separately and before the surrender at Verderio', () => {
+  const b = studies.get('cassano');
+  const { terrain, scenes, places } = b.pack;
+  assert(passes(scenes[2].paths.vu, places['Brivio passage']));
+  assert.equal(unit(b, 'bt').icon, 'boat');
+  assert.equal(bridgeType(terrain.bridges[2], 4), 'absent');
+  assert.equal(bridgeType(terrain.bridges[2], 5), 'pontoon');
+  assert(passes(scenes[5].paths.rt, places['Trezzo bridge']));
+  assert.equal(bridgeType(terrain.bridges[3], 12), 'absent');
+  assert(passes(scenes[13].paths.me, places['Canal crossing']));
+  assert(passes(scenes[13].paths.ar, places['Adda bridge']));
+  assert(passes(scenes[15].paths.mo, places.Melzo));
+  assert.equal(unit(b, 'se').pos[19], null);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
