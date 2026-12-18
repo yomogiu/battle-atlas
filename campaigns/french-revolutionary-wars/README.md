@@ -2062,6 +2062,12 @@ The meeting of the two French attacks in Messkirch left a second struggle undeci
 
 Watch the ford near Rißegg. Three battalions wade first, the 4th and 100th follow, and the 5th Hussars barely make it through. The ford disappears when Richepanse sends his remaining cavalry by the bridge. Azan and the 10 May return identify the 17th Dragoons and 13th Cavalry. Their detour brings them onto the Austrian right, leaving the road east open. Bonamy’s crossing at Warthausen belongs to the separate march of Ney’s division.
 
+### Höchstädt, 18–19 June 1800
+
+[From the Danube to the Brenz](battles/1800/hochstadt.json) starts at the broken crossing of Dillingen. At Gremheim, watch the swimmers, the skiffs and the gunners who cross by a ladder to serve the captured pieces. The provisional footway stands for the first repairs. The French report describes two small craft collected by Quenot and two early battalions across. Jomini describes a boat shuttling reinforcements and four battalions over before the bridge could take all arms.
+
+Laval goes east towards Donauwörth while the main effort swings west through Höchstädt. The 37th follows the river road and Merlin’s cuirassiers come through Schretzheim. In the evening fighting, distinguish the 9th Hussars, driven back with the carabiniers, from the 9th Cavalry held back for the flank attack. The western passages at Dillingen and Lauingen reopen as the centre joins in. The last movements are compressed. Jomini places the retreat across the Brenz at ten, while the French report describes fighting at eleven.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

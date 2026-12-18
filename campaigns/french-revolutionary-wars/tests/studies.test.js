@@ -6443,6 +6443,26 @@ test('Biberach sends the 13th and 17th through town after the infantry and hussa
   assert(passes(scenes[10].paths.bn, places['Northern crossing']));
 });
 
+test('Höchstädt opens the Danube in stages before the evening crossings on the Brenz front', () => {
+  const b = studies.get('hochstadt');
+  const { terrain, places, scenes } = b.pack;
+  const [swim, gremheim, blindheim, dillingen, lauingen] = terrain.bridges;
+  assert.equal(bridgeType(swim, 2), 'swim');
+  assert(passes(scenes[2].paths.sw, places.Swimmers));
+  assert.equal(unit(b, 'bt').icon, 'boat');
+  assert.equal(bridgeType(gremheim, 2), 'broken');
+  assert.equal(bridgeType(gremheim, 3), 'beams');
+  assert.deepEqual(unit(b, 'pu').pos[3], places.Gremheim);
+  assert.deepEqual(unit(b, 'lv').pos[4], places.Blindheim);
+  for (const bridge of [gremheim, blindheim]) assert.equal(bridgeType(bridge, 5), 'timber');
+  assert(passes(scenes[9].paths.me, places.Schretzheim));
+  for (const bridge of [dillingen, lauingen]) {
+    assert.equal(bridgeType(bridge, 11), 'broken');
+    assert.equal(bridgeType(bridge, 12), 'timber');
+  }
+  assert.deepEqual(unit(b, 'mt').pos[13], places.Gundelfingen);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
