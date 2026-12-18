@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 723 studies contain 37,585 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 725 studies contain 37,732 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 280 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 281 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -17,8 +17,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 280 
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
 | [1800](oob/1800.md) | 15 | 4 | 11 | 0 |
-| [1801](oob/1801.md) | 7 | 5 | 2 | 0 |
-| **Total** | 723 | 138 | 512 | 73 |
+| [1801](oob/1801.md) | 9 | 7 | 2 | 0 |
+| **Total** | 725 | 140 | 512 | 73 |
 
 ## 1792
 
@@ -771,4 +771,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 280 
 - [Battle of Copenhagen](oob/1801.md#copenhagen) · 2 April 1801
 - [The advance to Cairo](oob/1801.md#cairo-1801) · 7 April – 11 July 1801
 - [First Battle of Algeciras](oob/1801.md#algeciras) · 6 July 1801
+- [Second Battle of Algeciras](oob/1801.md#algeciras-second) · 12–13 July 1801
+- [Venerable and Formidable](oob/1801.md#sancti-petri) · 13 July 1801
 - [The siege of Alexandria](oob/1801.md#alexandria-siege) · 17 August – 2 September 1801

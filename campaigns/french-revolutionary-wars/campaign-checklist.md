@@ -1,6 +1,6 @@
 # French Revolutionary Wars · Campaign checklist
 
-This list tracks the remaining campaign objectives after the first 350 studies, beginning with the completion of Fleurus. Each entry counts a battle, siege or related operation once. Its link opens the main study. A single entry can have several additional maps for separate dates or sectors. The [campaign guide](README.md) covers the whole collection and explains the sources.
+This checklist covers the 114 objectives selected after the first 350 studies. All 114 have a replay. Each entry counts a battle, siege or related operation once. Its link opens the main study. A single entry can have several additional maps for separate dates or sectors. The [campaign guide](README.md) covers the whole collection and explains the sources.
 
 ## 1793
 
@@ -141,4 +141,4 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Alexandria and the end of the Egyptian expedition](battles/1801/alexandria.json)
 - [x] [Copenhagen](battles/1801/copenhagen.json)
 - [x] [First Algeciras](battles/1801/algeciras.json)
-- [ ] Second Algeciras
+- [x] [Second Algeciras](battles/1801/algeciras-second.json)

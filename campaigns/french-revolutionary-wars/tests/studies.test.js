@@ -6612,6 +6612,50 @@ test('First Algeciras keeps the two shoals and the distinct British boat mission
   assert.deepEqual(scenes[12].paths.gb[0].slice(1), unit(b, 'cp').pos[11]);
 });
 
+test('Second Algeciras separates the tow, mistaken fire, two losses and the surrendered prize', () => {
+  const b = studies.get('algeciras-second');
+  const { places, scenes, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [9, 5]);
+  for (const id of ['ha', 'idn']) {
+    assert.ok(unit(b, id).pos[2][1] < places['Punta Carnero'][1]);
+    assert.deepEqual(unit(b, id).pos[12], unit(b, id).pos[2]);
+  }
+  assert.deepEqual(unit(b, 'su').pos[5], places['Line of fire']);
+  assert.deepEqual(scenes[6].exchange, [['he', 'rc', 'friendly-fire', 0.25]]);
+  assert.equal(scenes[7].shipState.he, 'burning');
+  assert.equal(scenes[7].night, 1);
+  assert.deepEqual(scenes[8].blast, places['First explosion']);
+  assert.equal(scenes[8].shipState.rc, 'wreck');
+  assert.equal(scenes[9].shipState.he, 'burning');
+  assert.deepEqual(scenes[10].blast, places['Second explosion']);
+  assert.equal(scenes[10].shipState.he, 'wreck');
+  assert.deepEqual(unit(b, 'an').pos[9], places['The prize']);
+  assert.deepEqual(scenes[11].exchange, [['ca', 'an', 'cannon', 1], ['ve', 'an', 'cannon', 1]]);
+  assert.ok(scenes[12].night < scenes[7].night);
+});
+
+test('Sancti Petri keeps Hood on the shoal until the boats reach him and distinguishes both tows', () => {
+  const b = studies.get('sancti-petri');
+  const { places, scenes, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [1, 2]);
+  assert.deepEqual(scenes[1].exchange, [['fo', 've', 'cannon', 1]]);
+  assert.deepEqual(unit(b, 'th').pos[4], places['Raking position']);
+  assert.deepEqual(unit(b, 've').pos[5], places.Mainmast);
+  for (let n = 6; n <= 10; n++) assert.deepEqual(unit(b, 've').pos[n], places['Rocky shoal']);
+  assert.deepEqual(scenes[6].paths.gi[0].slice(1), unit(b, 'ca').pos[5]);
+  assert.deepEqual(unit(b, 'gi').pos[7], places.Alongside);
+  assert.equal(scenes[7].shipState.ve, 'dismasted');
+  for (const [boat, ship] of [['bc', 'ca'], ['bs', 'sp']]) {
+    assert.deepEqual(scenes[10].paths[boat][0].slice(1), unit(b, ship).pos[9]);
+  }
+  assert.deepEqual(unit(b, 'th').pos[10], places['Thames at anchor']);
+  assert.deepEqual(unit(b, 'th').pos[11], places['The frigate’s tow']);
+  assert.deepEqual(unit(b, 've').pos[11], places['Safe water']);
+  assert.deepEqual(unit(b, 've').pos[12], places['Tow changes']);
+  assert.ok(unit(b, 'sp').pos[12][1] > unit(b, 've').pos[12][1]);
+  assert.equal(scenes[13].shipState.ve, 'damaged');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

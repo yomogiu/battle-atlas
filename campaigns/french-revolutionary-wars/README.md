@@ -2134,6 +2134,16 @@ The Spanish accounts identify Velasco at Santiago, Cabrera’s dragoons and the 
 
 The British lost the use of many boats. Some were shot through, others had to tow *Pompée*. Troude describes boats being repulsed near the island. James says Saumarez lacked the means to land his marines. The replay shows the reinforcement of the island and the attempts to assist the two disabled British ships. The inverted ensign on *Hannibal* brought yet more boats from *Calpe*.
 
+### Second Algeciras, 12–13 July 1801
+
+[The night pursuit through the Strait](battles/1801/algeciras-second.json) begins while the two squadrons can still see each other across the bay. Moreno’s order put three damaged French ships ahead of six heavier ships abreast. *Indienne* could not bring the prize *Hannibal* past Punta Carnero. She took her back to Algeciras. On the British side *Pompée* stayed behind, but *Superb* had returned from off Cádiz.
+
+Keats describes three ships nearly in line to port when he opened fire from the inshore side. His report, the Spanish account of the collision and the French account of the recognition signals leave scope for disagreement over the first mistaken shots. The map follows *Superb* past *Real Carlos* to *Saint-Antoine*. The two Spanish three-deckers fired on one another, collided and exploded about a quarter of an hour apart. The replay uses James’s times. The captured 74 still carried a pendant caught in her rigging. Several of Saumarez’s ships fired on her after she struck.
+
+[The morning action and the rescue off Sancti Petri](battles/1801/sancti-petri.json) begin with *Venerable* and *Thames* still moving in the light breeze under the land. Saumarez puts *Spencer* astern. Onésime-Joachim Troude puts *Superb* near the fight and assigns Darby to *Venerable*. The map follows Saumarez and James in placing Hood aboard *Venerable* and Darby aboard *Spencer*. The French history also describes an exchange with *Caesar* that the British accounts do not support.
+
+James calls the rocks San Pedro. The French account places the grounding between the fort of Sancti Petri and Roche. The replay locates the danger off the islet and enlarges the shoal. Brenton’s instructions to Hood depended on whether Moreno attacked. The appearance of *Audacious* and *Superb* from the south helped decide the issue. At two in the afternoon *Thames* and the boats of *Caesar* and *Spencer* helped get the ship afloat. At six *Spencer* took over the tow from the frigate.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
