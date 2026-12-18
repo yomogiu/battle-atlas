@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 684 studies contain 33,753 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 685 studies contain 33,829 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 202 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 203 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,8 +15,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 202 
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
-| [1799](oob/1799.md) | 6 | 2 | 0 | 4 |
-| **Total** | 684 | 118 | 493 | 73 |
+| [1799](oob/1799.md) | 7 | 2 | 1 | 4 |
+| **Total** | 685 | 118 | 494 | 73 |
 
 ## 1792
 
@@ -720,6 +720,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 202 
 ## 1799
 
 - [Siege of Jaffa](oob/1799.md#jaffa) · 3–10 March 1799
+- [Battle of Feldkirch](oob/1799.md#feldkirch) · 6–25 March 1799
 - [Siege of Acre](oob/1799.md#acre) · 19 March – 21 May 1799
 - [Battle of Ostrach](oob/1799.md#ostrach) · 21 March 1799
 - [Battle of Stockach](oob/1799.md#stockach) · 25 March 1799

@@ -6032,6 +6032,20 @@ test('At Stockach the pursuit divides before the grenadiers and cuirassiers reac
   assert(passes(scenes[22].paths.lt, places['Wahlwies bridge']));
 });
 
+test('Feldkirch separates the Nofels ford, the Tisis road and the wooded approach to Gallmist', () => {
+  const b = studies.get('feldkirch');
+  const { scenes, places, terrain } = b.pack;
+  assert.equal(bridgeType(terrain.bridges[1], 7), 'ford');
+  assert(passes(scenes[4].paths.ht, places['Town bridge']));
+  assert(passes(scenes[7].paths.no, places['Nofels ford']));
+  assert(passes(scenes[8].paths.ma, places['St Margaret']));
+  assert(passes(scenes[9].paths.mi, places.Egelsee));
+  assert(passes(scenes[11].paths.dg, places['Road gap']));
+  assert(passes(scenes[13].paths.fr, places.Barloch));
+  assert(passes(scenes[14].paths.ty, places.Roja));
+  assert(passes(scenes[15].paths.je, places.Tisis));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -103,7 +103,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Aboukir on land](battles/1799/aboukir.json)
 - [x] [Ostrach](battles/1799/ostrach.json)
 - [x] [Stockach](battles/1799/stockach.json)
-- [ ] Feldkirch
+- [x] [Feldkirch](battles/1799/feldkirch.json)
 - [ ] Winterthur
 - [ ] First Zürich
 - [ ] Second Zürich
