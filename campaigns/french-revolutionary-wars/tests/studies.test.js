@@ -6281,6 +6281,19 @@ test('Alkmaar distinguishes the two avenues, seizure of the road and occupations
   assert.deepEqual(unit(b, 'bu').pos[15], places.Alkmaar);
 });
 
+test('Castricum divides the pursuit and reopens the bridge before the counterattack', () => {
+  const b = studies.get('castricum');
+  const { scenes, places, terrain } = b.pack;
+  assert.deepEqual(unit(b, 'cl').pos[2], places.Akersloot);
+  assert(passes(scenes[8].paths.dr, places['Western track']));
+  assert(passes(scenes[8].paths.pa, places['Eastern road']));
+  assert.equal(bridgeType(terrain.bridges[0], 7), 'timber');
+  assert.equal(bridgeType(terrain.bridges[0], 8), 'broken');
+  assert.equal(bridgeType(terrain.bridges[0], 10), 'timber');
+  assert(scenes[8].exit.includes('rg'));
+  assert.deepEqual(unit(b, 'rg').pos[10], places['Russian gun line']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

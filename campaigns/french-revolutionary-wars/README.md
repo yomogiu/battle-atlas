@@ -1996,6 +1996,14 @@ At the inland edge York’s longer dispatch identifies the 85th and 27th at two 
 
 The British and Russian lists headed Bergen on 2 October refer to this action. The British engagement list leaves out Burrard’s Guards, who appear in the dispatch. The Russian loss return does not fix positions. York’s account of 6 October distinguishes the occupation of Bergen, the two Egmonds and Alkmaar on the 3rd from the fighting on the 2nd.
 
+### Castricum and the evacuation, 6 October – 19 November 1799
+
+[Two roads out of the village](battles/1799/castricum.json) ends the North Holland expedition. Use the villages at the dune edge and the crossing of the Schulpvaart to keep the two pursuits apart. Barbou’s cavalry went towards Bakkum. Pacthod took the eastern road. The charge from the hollow affected both parties. The stream and surrounding roads follow the early maps, with a conjectural bridge site and place of ambush.
+
+York records seven Russian battalions. The return on 7 October lists the whole corps. He names both the 7th and 11th Light Dragoons. Fortescue suggests the 7th made the charge, while the shorter list of troops engaged includes only the 11th. The losses of Chatham’s brigade are clearer than its position.
+
+The last scenes distinguish occupation of the outposts that night, retirement on 7–8 October, the convention of 18 October and the final embarkation from the Helder. See [Callantsoog](battles/1799/callantsoog.json) for the battery line that still protected the anchorage.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
