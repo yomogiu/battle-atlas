@@ -6164,6 +6164,18 @@ test('Rosenberg holds the Muota as the eastern column seeks separate crossings o
   assert.equal(unit(b, 'tg').pos[28], null);
 });
 
+test('Magnano separates the recovery of Isolalta from the intervention on the Adige', () => {
+  const b = studies.get('magnano');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[6].paths.av, places.Isolalta));
+  assert(passes(scenes[7].paths.se, places.Isolalta));
+  assert.equal(unit(b, 'cr').pos[8], null);
+  assert.deepEqual(unit(b, 'na').pos[11], places['San Giovanni']);
+  assert.deepEqual(unit(b, 'se').pos[12], places.Villafranca);
+  assert(passes(scenes[15].paths.vi, places['Villa Fontana']));
+  assert.deepEqual(unit(b, 'de').pos[18], places['Isola della Scala']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
