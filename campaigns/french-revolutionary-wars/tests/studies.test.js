@@ -6294,6 +6294,18 @@ test('Castricum divides the pursuit and reopens the bridge before the counteratt
   assert.deepEqual(unit(b, 'rg').pos[10], places['Russian gun line']);
 });
 
+test('Heliopolis leaves the small square at Matariya and sends Lagrange back to Cairo', () => {
+  const b = studies.get('heliopolis');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(scenes[1].squares, ['rl', 'rr', 'fa', 'fb', 'sm']);
+  assert.deepEqual(scenes[6].squares, ['rl', 'rr', 'fa', 'fb']);
+  assert.deepEqual(unit(b, 'sm').pos[9], places.Matariya);
+  assert.deepEqual(unit(b, 'ib').pos[5], places.Cairo);
+  assert.deepEqual(unit(b, 'le').pos[9], places['El Khanka']);
+  assert(passes(scenes[10].paths.lg, places.Matariya));
+  assert.deepEqual(unit(b, 'lg').pos[10], places['Northern gate']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

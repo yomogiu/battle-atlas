@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 701 studies contain 35,559 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 702 studies contain 35,646 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 254 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 257 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -16,7 +16,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 254 
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
-| **Total** | 701 | 129 | 499 | 73 |
+| [1800](oob/1800.md) | 1 | 0 | 1 | 0 |
+| **Total** | 702 | 129 | 500 | 73 |
 
 ## 1792
 
@@ -742,3 +743,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 254 
 - [Battle of Alkmaar](oob/1799.md#alkmaar) · 29 September – 3 October 1799
 - [Battle of Castricum](oob/1799.md#castricum) · 6 October – 19 November 1799
 - [Battle of Genola](oob/1799.md#genola) · 3–6 November 1799
+
+## 1800
+
+- [Battle of Heliopolis](oob/1800.md#heliopolis) · 17–20 March 1800

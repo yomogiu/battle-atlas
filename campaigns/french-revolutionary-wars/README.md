@@ -2004,6 +2004,14 @@ York records seven Russian battalions. The return on 7 October lists the whole c
 
 The last scenes distinguish occupation of the outposts that night, retirement on 7–8 October, the convention of 18 October and the final embarkation from the Helder. See [Callantsoog](battles/1799/callantsoog.json) for the battery line that still protected the anchorage.
 
+### Heliopolis, 17–20 March 1800
+
+[The five squares and the road to Cairo](battles/1800/heliopolis.json) follows the army from the Nile to Qubba, Matariya and the camp at El Khanka. The ruins of Heliopolis are close to Matariya. At the village watch the smaller square of the 25th. Its orders to disable the guns and look after the wounded help explain why it stays behind as the four larger squares go on towards the palms.
+
+Pajol describes the assault by Reynier’s picked companies while Friant moves beyond the village. Jomini reverses the divisional roles. The replay uses Pajol’s detailed sequence. Both accounts describe a mounted force getting through towards Cairo. Kléber’s evening letter from the captured camp says he intends to follow the grand vizier to Belbeis the next day.
+
+The September army list is useful for checking names. Its brigade pairings under Friant differ from the squares of 20 March. The records headed 1 and 20 March 1800 that also give dates in Year IX are a year out. Keep those lists for comparison with the operations near Alexandria in 1801.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

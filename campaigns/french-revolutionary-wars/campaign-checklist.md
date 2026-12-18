@@ -122,7 +122,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 
 ## 1800
 
-- [ ] Heliopolis
+- [x] [Heliopolis](battles/1800/heliopolis.json)
 - [ ] Siege of Genoa
 - [ ] Great St Bernard and Fort Bard
 - [ ] Montebello
