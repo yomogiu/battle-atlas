@@ -13,7 +13,9 @@ npm run build
 
 Serve the contents of `dist/` from any static host, including a GitHub Pages project directory. All asset paths are relative. A link ending in `#concord/2` opens Concord at scene 2, counting from zero. Building the site does not publish it.
 
-The web player loads a small catalogue and the selected study. Year, theater and naval filters work from that catalogue. The first text search or review request loads its own index. Returning to a study can reuse the browser cache. The map stops redrawing when paused and idle. During playback, the player adjusts the map resolution to keep motion smooth on slower devices.
+The web player starts with the selected study and its terrain code. A direct link to a saved study reads that one draft. **Battles**, **Order of battle**, **Field guide** and **Workshop** load separately. Browsing or following study links loads the catalogue. The first text search loads the search index. **For review** loads the files needed for the current page.
+
+The map stops redrawing when paused and idle. During playback, the player adjusts map resolution to keep motion smooth on slower devices. Recent views can reuse rendered terrain. On HTTPS and localhost, the browser can also keep the terrain from one public opening view across visits, up to 9 MiB. Opening a different published link replaces that view. Saved drafts stay out of this cache. The [startup measurements](docs/startup-performance.md) cover first visits, reloads and the cost of opening features for the first time.
 
 To use the full collection offline, keep the built folder together and open `dist/index.html` from disk. External source links still require internet access.
 
@@ -61,9 +63,11 @@ The campaign contains **240 studies in 15 theaters** from the April 1775 alarm t
 
 **Battles** searches titles, commanders, subordinate formations, vessel names, places and source notes. Try `Pulaski` for Pułaski or `HMS Falcon`. Filter by the year a study begins or by theater. **With ships** includes lake and river crossings, coastal operations and evacuations. **Naval charts** selects 76 open-water and island maps. **Vessel totals** selects the 42 studies with comparable ship counts.
 
+The list shows up to 20 results per page. Use the arrows or select a page directly. The menu remembers your page when you reopen it. Changing a search or filter returns you to the first page of matching studies. Each campaign heading counts all of its matches across pages.
+
 **Order of battle** lets you search within a study. A named subdivision or ship with a position can be selected on the map. The **Roster** below a formation lists additional names and roles without separate coordinates. The roster may cover a longer period than the strength return. **Export order of battle** saves a JSON roster with the comparison dates, command notes and evidence. On a phone, tap the title or its plus button to open the panel.
 
-**Battles → For review** shows pending questions alongside each study. Expand **Sources** to check which claims each link supports. Export the filtered notes as JSON or browse the [review queue by year](campaigns/american-revolution/research/REVIEW.md). The [coverage notes](campaigns/american-revolution/research/HANDOFF.md) explain the evidence and remaining gaps.
+**Battles → For review** shows pending questions alongside each study. Expand **Sources** to check which claims each link supports. **Export review notes** saves every filtered match across all pages as JSON. If a file fails to load, retry the export to finish the download. You can also browse the [review queue by year](campaigns/american-revolution/research/REVIEW.md). The [coverage notes](campaigns/american-revolution/research/HANDOFF.md) explain the evidence and remaining gaps.
 
 ## Explore
 
@@ -110,9 +114,18 @@ The Workshop and compiler read version 1 studies and older browser saves. Use `n
 | `npm run verify` | Published studies plus the trusted [training example](examples/training-field.js) |
 | `npm run audit:oob` | Published evidence, source numbers, Nafziger inventories and campaign reports |
 | `npm run audit:revolution` | Historical source index, review queue, links, totals, land positions and vessel routes |
-| `npm run test:browser` | Both editions at three screen sizes, project paths, failed downloads, navigation and idle rendering |
+| `npm run test:browser` | Both editions at three screen sizes, deferred downloads, saved links, cache invalidation, pagination, exports, retries and idle rendering |
+| `npm run benchmark -- --startup 11 70 4` | Cold visits, return visits and first clicks over 11 trials with gzip, 70 ms latency and a 4 Mbps download cap. Append `concord` to measure a direct link or `--mobile` to simulate a slower phone. |
+| `npm run benchmark -- concord 9 70` | Median roster export, startup, first visit, return and roster panel times over nine trials with 70 ms added per browser request |
+| `npm run benchmark -- --library 9` | First and repeated library, review, search and full export timings in both editions, plus initial review bytes and element count |
 
 Set `CHROMIUM_PATH` if Chromium is installed somewhere other than `/usr/bin/chromium`. Playwright uses a temporary browser profile. The tests serve assets from a temporary build and keep the offline edition disconnected.
+
+The library benchmark measures from an action through data loading and layout in a fresh page per trial. The byte count is the size of the requested review JSON after decompression. Add a delay in milliseconds after the trial count to simulate request latency. See the [library measurements and tradeoffs](docs/library-performance.md) for the 242-study comparison.
+
+For a local comparison, run `npm run benchmark -- concord` on each revision using the same machine and browser. The [benchmark](scripts/benchmark.js) defaults to seven trials with no added delay. Choose any published ID other than the opening study. Each trial opens a fresh page, switches to the chosen study, returns to the opening map and switches back. Browser times end when the terrain reaches the canvas. Roster timing includes starting a new Node process.
+
+For a checkout that predates the benchmark, copy `scripts/benchmark.js`, `scripts/benchmark-library.js` and `scripts/benchmark-startup.js` into its `scripts/` directory. Run `npm ci` there, then use the same benchmark command in both checkouts.
 
 ## Historical scope
 

@@ -5,6 +5,7 @@
   "engines": { "node": ">=20.19" },
   "scripts": {
     "build": "node atlas.cjs build",
+    "benchmark": "node scripts/benchmark.js",
     "offline": "node offline.cjs",
     "test": "node --test tests/*.test.js campaigns/*/tests/*.test.js",
     "test:engine": "node --test tests/engine.test.js",
@@ -17,6 +18,7 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
+    "fflate": "0.8.4",
     "playwright-core": "1.62.1"
   }
 }

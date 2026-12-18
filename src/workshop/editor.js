@@ -1,5 +1,5 @@
 import { placeFormation } from './placement.js';
-import { loadSaved, saveDraft, saveBatch } from './storage.js';
+import { saveDraft, saveBatch } from './storage.js';
 import { isVessel } from '../engine/index.js';
 import { min } from '../engine/math.js';
 import { $, $$, attr, download } from '../ui/dom.js';
@@ -7,10 +7,12 @@ import { icon } from '../ui/icons.js';
 import { studyBrief } from './brief.js';
 import { orderForm } from './order-form.js';
 import { createPlan } from './plan.js';
+import starterPack from '../../examples/starter.json' with { type: 'json' };
+import dialog from './dialog.html' with { type: 'text' };
+import styles from './dialog.css' with { type: 'text' };
 
-export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBattle, closeMenus, onOpen }) {
+export function createWorkshop({ atlas, bundled, compile, loadStudy, openStudy, closeMenus, onOpen }) {
   // Browser-only workshop. A pending preview and a saved study are distinct.
-  const bundled = new Set(atlas.map((b) => b.id));
   // Keep draft layout edits out of the portable ship/boat format. Key by ID
   // because the JSON tab and placement tool both replace the unit objects.
   const landLayouts = new Map();
@@ -23,21 +25,23 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
     raw = null,
     changed = false;
   const plan = createPlan();
-  let templateRequest = 0;
+  let templateRequest = 0,
+    planRequest = 0;
   function loadingTemplate(busy) {
     $('#workshop').setAttribute('aria-busy', busy);
     $('.workBody').inert = busy;
     for (const button of $$('.workFoot button, .workTools button')) button.disabled = busy;
   }
   function initWorkshop() {
-    try {
-      atlas.push(...loadSaved(localStorage, compile, bundled));
-    } catch {
-      /* Some file viewers disable browser storage. Import and export still work. */
-    }
+    const style = document.createElement('style');
+    style.textContent = styles;
+    document.head.append(style);
+    document.body.insertAdjacentHTML('beforeend', dialog);
+    for (const el of $$('#workshop [data-icon]')) el.innerHTML = icon(el.dataset.icon);
     $('#closeWork').onclick = () => $('#workshop').close();
     $('#workshop').onclose = () => {
       templateRequest++;
+      planRequest++;
       if ($('.workBody').inert) message('');
       loadingTemplate(false);
       dismissBatch();
@@ -193,7 +197,10 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
       }
       dismissBatch();
       $('#workshop').close();
-      setBattle(atlas.find((b) => b.id === pending[0].id));
+      openStudy(
+        atlas.find((b) => b.id === pending[0].id),
+        0
+      );
       message('Collection added to Battles.');
     };
   }
@@ -300,7 +307,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
       if (save && existing) atlas[atlas.indexOf(existing)] = b;
       else atlas.push(b);
       $('#workshop').close();
-      setBattle(b, save ? 0 : chapter);
+      openStudy(b, save ? 0 : chapter);
       message(
         save
           ? 'Saved in this browser. Export a backup for other devices.'
@@ -348,8 +355,26 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
       drawForm();
     });
   }
-  function drawMap() {
-    safely(() => plan.draw({ working, b: compile(working), page, chapter, unitId }));
+  async function drawMap() {
+    // An imported draft can use a registered terrain preset. Only fetch
+    // that preset, and never let a slow download paint over a later edit.
+    const request = ++planRequest;
+    const map = $('#plan');
+    try {
+      const b = compile(working);
+      if (b.pack.terrain?.preset) {
+        map.inert = true;
+        await loadStudy(b);
+        if (request !== planRequest) return;
+      }
+      plan.draw({ working, b, page, chapter, unitId });
+      map.inert = false;
+    } catch (error) {
+      if (request !== planRequest) return;
+      map.inert = true;
+      map.getContext('2d').clearRect(0, 0, map.width, map.height);
+      message(error.message, true);
+    }
   }
   function drawForm() {
     const form = $('#fields');

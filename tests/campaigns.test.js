@@ -1,9 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { discover, loadCatalog, starter } from '../scripts/catalog.js';
+import { discover, findStudy, loadCatalog, starter } from '../scripts/catalog.js';
 import { buildSite, buildOffline } from '../scripts/build.js';
 
 test('published orders of battle are already normalized, portable and free of runtime state', () => {
@@ -58,11 +58,28 @@ test('a campaign builds on its own without loading sibling studies or campaign c
   const target = path.join(dir, 'site');
   buildSite(selected, target);
   buildOffline(path.join(target, 'offline.html'), 'one', selected);
-  for (const filename of ['atlas.js', 'offline.html']) {
+  const metadata = readdirSync(path.join(target, 'data')).find((name) => name.startsWith('catalog.'));
+  assert.doesNotMatch(readFileSync(path.join(target, 'atlas.js'), 'utf8'), /Standalone practice exercise/);
+  for (const filename of [path.join('data', metadata), 'offline.html']) {
     const body = readFileSync(path.join(target, filename), 'utf8');
     assert.match(body, /Standalone practice exercise/);
     assert.doesNotMatch(body, /Unfinished sibling|campaigns\/.*\/extensions\//);
   }
+});
+
+test('a single published lookup validates only the matching study and rejects ambiguous IDs', (t) => {
+  const { dir, file, pack, put } = fixture(t);
+  put('practice/battles/1800/unfinished.json', { id: 'unfinished' });
+  put('practice/research/one.json', {});
+  assert.deepEqual(findStudy('one', dir), pack);
+  assert.equal(findStudy('../one', dir), undefined);
+  assert.equal(findStudy('missing', dir), undefined);
+  assert.throws(() => findStudy('unfinished', dir), /expected campaign/);
+  put(file, { ...pack, id: 'wrong' });
+  assert.throws(() => findStudy('one', dir), /filename/);
+  put(file, pack);
+  put('practice/battles/1800/one.json', pack);
+  assert.throws(() => findStudy('one', dir), /Duplicate battle one/);
 });
 
 test('campaign discovery scans only the battles tree, orders ties and chooses the requested opening', (t) => {

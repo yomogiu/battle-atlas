@@ -15,8 +15,7 @@ class Landscape {
   pick(a) {
     return a[floor(this.r() * a.length)];
   }
-  face(points, material, uv, shade) {
-    let [a, b, c] = points;
+  light(a, b, c) {
     let x = b[0] - a[0],
       z = b[1] - a[1],
       h = b[2] - a[2],
@@ -34,7 +33,10 @@ class Landscape {
     }
     let [sx, sz, sh] = this.sun;
     let lambert = (i * sx + j * sz + k * sh) / Math.hypot(i, j, k) / Math.hypot(sx, sz, sh);
-    let f = shade ?? 0.715 + 0.43 * max(0, lambert) + 0.07 * min(0, lambert);
+    return 0.715 + 0.43 * max(0, lambert) + 0.07 * min(0, lambert);
+  }
+  face(points, material, uv, shade) {
+    const f = shade ?? this.light(points[0], points[1], points[2]);
     let mat = paint(material),
       tex = typeof mat === 'object' ? mat : null;
     this.faces.push({ p: points, tex, c: tex ? 0 : mat, f, uv: uv || [0, 0, 1, 0, 1, 1, 0, 1] });

@@ -5,7 +5,7 @@ import path from 'node:path';
 import { buildSync } from 'esbuild';
 import { extensionFiles, readManifests, root } from '../scripts/catalog.js';
 
-function imports(entry) {
+function imports(entry, { initialOnly = false } = {}) {
   const { metafile } = buildSync({
     absWorkingDir: root,
     entryPoints: [entry],
@@ -16,7 +16,16 @@ function imports(entry) {
     write: false,
     treeShaking: false,
   });
-  return Object.keys(metafile.inputs).map((file) => file.split(path.sep).join('/'));
+  if (!initialOnly) return Object.keys(metafile.inputs).map((file) => file.split(path.sep).join('/'));
+  const initial = new Set();
+  function visit(file) {
+    if (initial.has(file)) return;
+    initial.add(file);
+    for (const edge of metafile.inputs[file].imports)
+      if (!edge.external && edge.kind !== 'dynamic-import') visit(edge.path);
+  }
+  visit(entry);
+  return [...initial];
 }
 
 test('the complete engine graph is independent of the DOM, tooling and campaigns', () => {
@@ -32,9 +41,27 @@ test('the complete engine graph is independent of the DOM, tooling and campaigns
   }
 });
 
-test('the browser receives the catalog at startup and the Workshop is independent of playback', () => {
-  for (const file of imports('src/main.js')) assert(file.startsWith('src/'), file);
+test('portable study validation does not load artwork, actors or the renderer', () => {
+  for (const file of imports('src/engine/validation/study.js'))
+    assert.doesNotMatch(file, /^src\/engine\/(actors|terrain|rendering)\//);
+});
+
+test('the player is campaign independent and only the Workshop imports the starter', () => {
+  for (const file of imports('src/main.js'))
+    assert(file.startsWith('src/') || file === 'examples/starter.json', file);
+  assert(imports('src/workshop/editor.js').includes('examples/starter.json'));
   for (const file of imports('src/workshop/editor.js')) assert(!file.startsWith('src/viewer/'), file);
+});
+
+test('optional views and their helpers stay out of the initial player graph', () => {
+  const files = imports('src/main.js', { initialOnly: true });
+  assert(files.includes('src/viewer/player.js'));
+  for (const file of files) {
+    assert.doesNotMatch(file, /^src\/workshop\/(editor|plan|placement|order-form|brief)\.js$/);
+    assert.doesNotMatch(file, /^src\/viewer\/(guide|library|roster|order-of-battle)\.js$/);
+    assert.doesNotMatch(file, /^src\/library\/(browse|embedded|order-of-battle)\.js$/);
+    assert.notEqual(file, 'examples/starter.json');
+  }
 });
 
 test('each trusted extension imports only its own code and the shared engine', () => {

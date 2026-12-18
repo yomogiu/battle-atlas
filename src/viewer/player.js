@@ -7,33 +7,31 @@ import {
   headcount,
   isVessel,
   positionAt,
-  renderMap,
-  shadowMap,
 } from '../engine/index.js';
 import { PI, clamp, floor, max, min, round } from '../engine/math.js';
 import { createAudio } from './audio.js';
 import { $, $$, attr } from '../ui/dom.js';
 import { createQuality } from './quality.js';
+import { createMapCache } from './map-cache.js';
 import { fitScene } from './framing.js';
-import { showGuide } from './guide.js';
+import { lazyView, onIntent } from '../ui/lazy-view.js';
 import { compass, flagIcon, icon } from '../ui/icons.js';
 import { placeLabels } from './labels.js';
-import { createLibrary } from './library.js';
-import { strengthLine } from './order-of-battle.js';
-import { showPanel } from './panel.js';
+import { strengthLine } from './summary.js';
+import { prepareRoster, showPanel } from './panel.js';
 import { formatUnit } from '../library/search.js';
-import { createWorkshop } from '../workshop/editor.js';
+import { createNavigation } from './navigation.js';
 
 // All mutable playback state belongs to this player. The library and editor
 // can select studies through callbacks without importing the viewer.
-export function mountPlayer(
-  { atlas, byStart, compile, opening, loadStudy, loadSearch, loadReviews },
-  starterPack
-) {
+export function mountPlayer(catalog, initialFrame) {
+  const { atlas, byStart } = catalog;
   const canvas = $('#scene'),
     ctx = canvas.getContext('2d', { alpha: false }),
+    panel = $('#panel'),
     main = $('main');
   const quality = createQuality(navigator);
+  const mapFrame = createMapCache(undefined, initialFrame);
   const small = () => matchMedia('(max-width:820px),(max-height:575px)').matches;
   // On short phones in landscape the timeline sits beside the map.
   const mapBottom = () =>
@@ -102,17 +100,19 @@ export function mountPlayer(
     play,
     setStatus,
   });
+  const showGuide = lazyView('the field guide', async () => (await import('./guide.js')).showGuide);
   function guide(notes = false) {
     pause();
     closeMenus();
-    showGuide(battle, notes);
+    $('#manual').showModal();
+    showGuide($('#guideText'), battle, notes);
   }
   function renderPanel() {
     const collapseSmall = () => {
       if (small()) fold(true);
     };
     showPanel(
-      { atlas, byStart, battle, units, step, active, child, tab, rosterQuery },
+      { atlas, byStart, loadCollection, battle, units, step, active, child, tab, rosterQuery },
       {
         switchTab,
         guide,
@@ -134,49 +134,8 @@ export function mountPlayer(
       }
     );
   }
-  // A late response must never replace a newer selection or Workshop preview.
-  let selection = 0;
-  function loading(busy) {
-    main.inert = busy || !battle;
-    for (const button of $$('header button:not(#battles)')) button.disabled = main.inert;
-    $('#studyStatus').hidden = !busy;
-    $('#cancelStudy').hidden = !battle;
-    $('#retryStudy').hidden = true;
-  }
-  function cancelSelection() {
-    if (!battle) return;
-    selection++;
-    loading(false);
-    updateLocation();
-  }
-  $('#cancelStudy').onclick = cancelSelection;
-  async function openStudy(entry, n) {
-    if (n === undefined && entry.id === battle?.id) {
-      cancelSelection();
-      return;
-    }
-    const request = ++selection;
-    pause();
-    loading(true);
-    $('#studyStatus span').textContent = 'Loading ' + entry.name + '…';
-    let study;
-    try {
-      study = await loadStudy(entry);
-    } catch {
-      if (request !== selection) return;
-      $('#studyStatus span').textContent = 'Could not load ' + entry.name + '.';
-      $('#retryStudy').hidden = false;
-      $('#retryStudy').onclick = () => openStudy(entry, n);
-      return;
-    }
-    if (request === selection) setBattle(study, n);
-  }
   function setBattle(b, n = 0) {
-    selection++;
-    pause();
     battle = b;
-    loading(false);
-    if (!$('#battleMenu').hidden) renderLibrary();
     step = clamp(n, 0, b.stages.length - 1);
     active = null;
     child = -1;
@@ -188,7 +147,6 @@ export function mountPlayer(
     world = b.build();
     prefs.contours = false;
     staticLength = world.faces.length;
-    shadowMap(world);
     document.title = b.name + ' · Battle Atlas';
     const [title, ...subtitle] = b.name.split(' · ');
     const deck = subtitle.length ? '<small> ' + attr(subtitle.join(' · ')) + '</small>' : '';
@@ -530,7 +488,7 @@ export function mountPlayer(
     const offset =
       collapsed || small() || document.body.classList.contains('expanded')
         ? 0
-        : $('#panel').offsetLeft + $('#panel').offsetWidth;
+        : panel.offsetLeft + panel.offsetWidth;
     let top = small() ? 58 : 0,
       right = small() ? 20 : 46;
     let usable = W - offset - right,
@@ -578,7 +536,16 @@ export function mountPlayer(
       (offset + usable * 0.5) / px,
       (top + available * 0.51) / px
     );
-    base = renderMap(world, cam, actors.weather, prefs.contours);
+    base = mapFrame({
+      battle,
+      world,
+      staticLength,
+      cam,
+      step,
+      geometry: geometryState,
+      weather: actors.weather,
+      contours: prefs.contours,
+    });
     frame = new ImageData(new Uint8ClampedArray(base.pixels.buffer), w, h);
     $('#compass span').style.transform = 'rotate(' + (-view[3] * 180) / PI + 'deg)';
     $('#zoomIn').disabled = zoom >= 3.5;
@@ -587,7 +554,8 @@ export function mountPlayer(
     labelsDue = true;
   }
   // Paused maps do no work until a gesture, layout change or selection.
-  let scheduled = false;
+  let scheduled = false,
+    labelPanelHeight = 0;
   function requestFrame() {
     if (scheduled || !battle || document.hidden) return;
     scheduled = true;
@@ -622,6 +590,7 @@ export function mountPlayer(
       const measure = playing && !moving && !dirty;
       if (dirty) renderScene();
       if (labelsDue) {
+        labelPanelHeight = panel.offsetHeight;
         placeLabels({
           world,
           actors,
@@ -737,10 +706,6 @@ export function mountPlayer(
       d.close();
   };
   $('#layers').onclick = () => popup('layers');
-  $('#battles').onclick = () => {
-    if ($('#battleMenu').hidden) renderLibrary();
-    popup('battles');
-  };
   document.addEventListener('pointerdown', (e) => {
     if (!e.target.closest('.popup,#battles,#layers')) closeMenus();
   });
@@ -855,6 +820,7 @@ export function mountPlayer(
     }
     if (
       main.inert ||
+      !$('#battleMenu').hidden ||
       $('dialog[open]') ||
       e.target.matches('input,textarea,select') ||
       e.metaKey ||
@@ -882,6 +848,13 @@ export function mountPlayer(
     e.preventDefault();
   });
   let previousSmall = small();
+  // Deferred content can grow the panel after a paused scene was drawn.
+  // Reposition labels without rebuilding terrain or repeating the first draw.
+  new ResizeObserver(() => {
+    if (panel.offsetHeight === labelPanelHeight) return;
+    labelsDue = true;
+    requestFrame();
+  }).observe(panel);
   addEventListener('resize', () => {
     if (small() !== previousSmall) {
       previousSmall = small();
@@ -898,36 +871,17 @@ export function mountPlayer(
     invalidate();
   });
 
-  const workshop = createWorkshop({
-    atlas,
-    compile,
-    starterPack,
-    loadStudy,
+  onIntent($('#guide'), showGuide.prepare);
+  onIntent($('#rosterTab'), prepareRoster);
+  const { loadCollection, openLocation } = createNavigation(catalog, {
+    getBattle: () => battle,
     setBattle,
     closeMenus,
-    onOpen() {
-      cancelSelection();
-      pause();
-    },
-  });
-  const renderLibrary = createLibrary({
-    atlas,
-    byStart,
-    getBattle: () => battle,
-    workshop,
-    closeMenus,
-    openStudy,
-    loadSearch,
-    loadReviews,
+    popup,
+    pause,
+    updateLocation,
     chime,
   });
-  function openLocation() {
-    const [key, initial] = location.hash.slice(1).split('/');
-    const entry = atlas.find((b) => b.id === (key || document.body.dataset.start || opening));
-    if (!entry && battle) return cancelSelection();
-    closeMenus();
-    openStudy(entry || atlas.find((b) => b.id === opening) || atlas[0], Number.parseInt(initial, 10) || 0);
-  }
   addEventListener('hashchange', openLocation);
   openLocation();
 }

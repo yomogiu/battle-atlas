@@ -129,61 +129,6 @@
       </div>
       <div id="guideText"></div>
     </dialog>
-    <dialog class="paper" id="workshop" aria-labelledby="workTitle">
-      <div class="dialogHead">
-        <h2 id="workTitle">Battle workshop</h2>
-        <button id="closeWork" aria-label="Close workshop"><i data-icon="close"></i></button>
-      </div>
-      <div class="workTools">
-        <label class="choose"
-          ><select id="workBase" aria-label="Start from a template"></select
-          ><i data-icon="down"></i
-        ></label>
-        <button id="importPack">Open JSON</button
-        ><input id="filePack" multiple type="file" accept=".json,application/json" hidden />
-        <button id="exportPack">Export JSON</button>
-        <button id="getPrompt">Copy study prompt</button>
-      </div>
-      <section id="batchReview" hidden>
-        <h3>Import a collection</h3>
-        <p>New studies will be saved in this browser. Existing battles will stay unchanged.</p>
-        <div id="batchList"></div>
-        <button id="saveBatch">Add studies</button> <button id="cancelBatch">Cancel</button>
-        <p id="batchStatus" role="status"></p>
-      </section>
-      <div class="workBody">
-        <section id="planning">
-          <div class="chartHead"><b>Map from above</b><span id="coords">North is up</span></div>
-          <canvas
-            width="760"
-            height="510"
-            id="plan"
-            aria-label="Placement map. Choose a unit and click its destination, or use the coordinate fields."
-          ></canvas>
-          <div class="chartHead">
-            <label class="choose"
-              ><select id="editUnit" aria-label="Map unit"></select
-              ><i data-icon="down"></i
-            ></label>
-            <label>East <input type="number" id="east" min="-150" max="150" /></label>
-            <label>South <input type="number" id="south" min="-150" max="150" /></label>
-          </div>
-          <div id="mapHelp"></div>
-        </section>
-        <section id="editing">
-          <div id="workTabs">
-            <button data-page="story">Scenes</button><button data-page="roster">Forces</button>
-            <button data-page="overview">Battle</button><button data-page="file">JSON</button>
-          </div>
-          <div id="fields"></div>
-        </section>
-      </div>
-      <div class="workFoot">
-        <div id="result" role="status"></div>
-        <button id="previewPack">Preview</button>
-        <button id="savePack" class="gold">Save in browser</button>
-      </div>
-    </dialog>
     <script src="atlas.js"></script>
   </body>
 </html>

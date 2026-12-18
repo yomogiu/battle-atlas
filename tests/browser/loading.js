@@ -20,12 +20,20 @@ export async function exerciseLoading(browser, dir, catalog) {
   const slow = new Promise((resolve) => {
     resume = resolve;
   });
+  let resumeEditor;
+  const slowEditor = new Promise((resolve) => {
+    resumeEditor = resolve;
+  });
+  const isEditor = (file) => file.startsWith('chunks/editor-');
   try {
     await page.addInitScript(() => {
       const write = CanvasRenderingContext2D.prototype.putImageData;
       window.paints = 0;
       CanvasRenderingContext2D.prototype.putImageData = function (...args) {
-        if (this.canvas.id === 'scene') window.paints++;
+        if (this.canvas.id === 'scene') {
+          window.paints++;
+          window.terrain = { hash: location.hash, buffer: args[0].data.buffer };
+        }
         return write.apply(this, args);
       };
       Object.defineProperty(navigator, 'hardwareConcurrency', { value: 2 });
@@ -36,6 +44,10 @@ export async function exerciseLoading(browser, dir, catalog) {
       const file = url.slice(root.length).split('?')[0];
       requests.push(file);
       if (file.startsWith('data/studies/lexington.')) await slow;
+      if (isEditor(file)) {
+        if (requests.filter(isEditor).length === 1) return route.fulfill({ status: 503 });
+        await slowEditor;
+      }
       if (
         (file.startsWith('data/studies/concord.') || file.startsWith('data/search.')) &&
         requests.indexOf(file) === requests.length - 1
@@ -67,7 +79,8 @@ export async function exerciseLoading(browser, dir, catalog) {
 
     await page.click('#battles');
     await page.selectOption('#libraryYear', '1775');
-    assert.equal(requests.filter((file) => file.startsWith('data/')).length, 2);
+    assert.equal(requests.filter((file) => file.startsWith('data/catalog.')).length, 1);
+    assert.equal(requests.filter((file) => file.startsWith('data/')).length, 3);
     await page.fill('#filterBattles', 'Lexington');
     await page.click('#libraryList button:text("Retry")');
     const delayed = page.waitForRequest('**/studies/lexington.*.json');
@@ -83,10 +96,41 @@ export async function exerciseLoading(browser, dir, catalog) {
     await page.waitForTimeout(150);
     assert.equal(new URL(page.url()).hash, '#valmy/1');
     await ready('valmy', 1);
+    // Verify actual reuse at the canvas even on a non-opening scene. Timing
+    // thresholds would depend on the test machine's CPU and frame cadence.
+    await page.waitForFunction(() => window.terrain?.hash === '#valmy/1');
+    const pixels = await page.evaluateHandle(() => window.terrain.buffer);
+    for (const hash of ['#concord/2', '#valmy/1']) {
+      await page.evaluate((hash) => {
+        location.hash = hash;
+      }, hash);
+      await page.waitForFunction((hash) => window.terrain.hash === hash, hash);
+    }
+    assert(await page.evaluate((old) => old === window.terrain.buffer, pixels));
+    await pixels.dispose();
+    assert.equal(requests.filter(isEditor).length, 0);
+    await page.click('#battles');
+    await page.click('#newStudy');
+    const retry = page.getByRole('button', { name: 'Retry Workshop' });
+    await retry.waitFor();
+    const pending = page.waitForRequest('**/chunks/editor-*.js');
+    await retry.click();
+    await pending;
+    await page.keyboard.press('Escape');
+    const downloaded = page.waitForEvent('requestfinished', (r) => r.url().includes('/chunks/editor-'));
+    resumeEditor();
+    await downloaded;
+    await page.waitForSelector('#newStudy[aria-busy]', { state: 'detached' });
+    assert.equal(await page.isVisible('#workshop'), false);
+    await page.click('#battles');
+    await page.click('#newStudy');
+    await page.waitForSelector('#workshop[open]');
+    assert.equal(requests.filter(isEditor).length, 2);
     assert.deepEqual(errors, []);
-    console.log('PASS deep link, retry, idle, adaptive resolution and late responses');
+    console.log('PASS deep link, retry, idle, adaptive resolution, late responses and on-demand editor');
   } finally {
     resume();
+    resumeEditor();
     await page.close();
   }
 }

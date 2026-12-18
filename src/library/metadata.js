@@ -61,11 +61,32 @@ export function searchTerms(pack) {
   return [...new Set(searchText(content.join(' ')).split(/\s+/))].join(' ');
 }
 
-export function searchIndex(packs) {
-  return Object.fromEntries(packs.map((p) => [p.id, searchTerms(p)]));
+// A build already has all packs in memory. Offline, read one at a time so
+// building an index does not also retain the full set of decoded studies.
+export function searchIndex(entries, read = (entry) => entry) {
+  return Object.fromEntries(entries.map((entry) => [entry.id, searchTerms(read(entry))]));
 }
-export function reviewIndex(packs) {
-  return Object.fromEntries(
-    packs.filter((p) => p.review).map((p) => [p.id, { review: p.review, sources: p.sources }])
-  );
+
+export const libraryPageSize = 20;
+
+// Keep the first download small. Later files each span two pages so paging
+// forward and exporting a collection take fewer round trips. The build and
+// player both partition the published chronology, before any local edits.
+export function reviewChunks(entries) {
+  const reviewed = entries.filter((e) => e.review);
+  const chunks = [];
+  for (let start = 0; start < reviewed.length; ) {
+    const end = start + (start === 0 ? 1 : 2) * libraryPageSize;
+    chunks.push(reviewed.slice(start, end));
+    start = end;
+  }
+  return chunks;
+}
+
+export function reviewFields({ review, sources }) {
+  return { review, sources };
+}
+
+export function reviewIndex(entries) {
+  return Object.fromEntries(entries.filter((e) => e.review).map((e) => [e.id, reviewFields(e)]));
 }

@@ -1,34 +1,17 @@
 import { fieldActors } from './actors/formations.js';
-import { migrateV1 } from './legacy.js';
-import { compileOrderOfBattle } from './order-of-battle.js';
-import { compileScenes } from './scenes.js';
 import { makeField } from './terrain/field.js';
-import { validateEvidence } from './validation/evidence.js';
-import { compilePlaces, validateMetadata } from './validation/metadata.js';
-import { terrainCheck } from './validation/terrain.js';
-import { check, limit, obj } from './validation/values.js';
+import { validateStudy } from './validation/study.js';
 
 // A compiler has its own set of trusted terrain presets. Imported JSON never
 // supplies an executable hook, a file name or a module path.
 function createCompiler(extensions = new Map()) {
   const presets = new Map(extensions);
   return function compile(input) {
-    const data = typeof input === 'string' ? input : JSON.stringify(input);
-    check(
-      data?.length <= limit && new TextEncoder().encode(data).length <= limit,
-      'Choose a JSON file under 512 KB.'
+    const { pack, overview, view, bounds, terrain, places, sides, story, symbols } = validateStudy(
+      input,
+      presets
     );
-    const parsed = obj(JSON.parse(data), 'Battle');
-    const pack = parsed.version === 1 ? migrateV1(parsed) : parsed;
-    const { overview, view, bounds } = validateMetadata(pack);
-    const terrain = pack.terrain ?? {};
-    terrainCheck(terrain, presets);
     const preset = presets.get(terrain.preset);
-    const positions = compilePlaces(pack);
-    const { places } = positions;
-    const forces = compileOrderOfBattle(pack.orderOfBattle, positions.resolve);
-    validateEvidence(pack.orderOfBattle, pack.sources);
-    const { story, symbols } = compileScenes(pack, forces, positions);
     function build() {
       const scene = preset ? preset.build() : makeField(terrain);
       // Ground-level labels always follow the generated surface.
@@ -60,7 +43,7 @@ function createCompiler(extensions = new Map()) {
       fleetAt,
       overview,
       pack: structuredClone(pack),
-      sides: forces.sides,
+      sides,
       places,
       view,
       bounds,

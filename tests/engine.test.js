@@ -2,7 +2,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { sample, draft, legacy } from './fixtures.js';
-import { compile, createCompiler, headcount, positionAt } from '../src/engine/index.js';
+import { camera, compile, createCompiler, headcount, positionAt } from '../src/engine/index.js';
+import { drawScene } from '../src/engine/rendering/raster.js';
+import { Landscape } from '../src/engine/terrain/landscape.js';
+import { makeField } from '../src/engine/terrain/field.js';
 
 const west = (p) => p.orderOfBattle.sides[0].units[0];
 
@@ -239,4 +242,74 @@ test('mounted symbols retain their last direction when paused', () => {
   const halted = b.actors(b.build(), 0, b, 0.4).figures.find((f) => f.id === 'west');
   assert(!halted.walking);
   assert.deepEqual(halted.direction, [12, 4]);
+});
+
+test('shared terrain corners render like the original independent triangles', () => {
+  const field = makeField({ seed: 123, hills: [[0, -5, 25, 12, 15]] });
+  const { points, tiles, backdrop } = field.grid;
+  const reference = new Landscape(123);
+  reference.faces.push(backdrop);
+  function triangle(a, b, c, material) {
+    const uv = [a, b, c].flatMap(([x, z]) => [x / 15, z / 15]);
+    reference.face([a, b, c], material, uv);
+  }
+  for (const [i, row] of tiles.entries()) {
+    for (const [j, material] of row.entries()) {
+      const a = points[i][j],
+        b = points[i + 1][j],
+        c = points[i + 1][j + 1],
+        d = points[i][j + 1];
+      triangle(a, b, c, material);
+      triangle(a, c, d, material);
+    }
+  }
+  // Include the distant floor at the edge of the field and the depth-only pass.
+  for (const cam of [
+    camera(188, 110, 1.5, 0.35, 0.9, 0, 0, 0),
+    camera(188, 110, 0.35, -0.6, 0.36, 145, -130, 0),
+  ]) {
+    for (const shadow of [false, true]) {
+      assert.deepEqual(drawScene(field, cam, shadow), drawScene(reference, cam, shadow));
+    }
+  }
+});
+
+test('flat shadow rows agree with the mesh and fall back at the edge of a field', () => {
+  const field = makeField({ sea: true, islands: [[20, -40, 10, 12]] });
+  field.block(-5, -4, 9, 7, 0, 11, '#d8be92');
+  for (const cam of [
+    camera(188, 110, 1.5, 0.35, 0.9, 15, 20, 1),
+    camera(188, 110, 0.35, -0.6, 0.36, 145, -130, 0),
+  ]) {
+    const fast = drawScene(field, cam, true);
+    const general = drawScene({ ...field, hasRelief: true }, cam, true);
+    assert.deepEqual(fast.depth, general.depth);
+  }
+});
+
+test('wide shadow spans preserve triangle coverage and interpolate the same visible depth', () => {
+  const world = new Landscape(42);
+  world.ground(-100, -100, 200, 200, -12, '#fab100');
+  world.face(
+    [
+      [-90, -30, 0],
+      [67, 6, 14],
+      [-30, 33, 2],
+    ],
+    '#defabc'
+  );
+  world.face(
+    [
+      [30, -50, 8],
+      [-40, -5, 7],
+      [-21, 57, 2],
+    ],
+    '#139562'
+  );
+  for (const yaw of [0, -0.6, Math.PI / 2]) {
+    const cam = camera(217, 137, 2.15, yaw, 0.95, 2, 8, 0);
+    const shadow = drawScene(world, cam, true);
+    const scene = drawScene(world, cam, false);
+    assert(shadow.depth.every((depth, i) => Math.abs(depth - scene.depth[i]) < 1e-5));
+  }
 });

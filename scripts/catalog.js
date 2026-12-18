@@ -4,7 +4,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { createAtlas } from '../src/library/catalog.js';
 import { check, limit, list, obj, slug, str } from '../src/engine/validation/values.js';
 
 const require = createRequire(import.meta.url);
@@ -75,16 +74,51 @@ export function readManifests(folder = campaignsDir) {
 
 // Only manifest entries in the trusted repository may name modules. Each
 // slug resolves to a fixed, campaign-local entry point.
-export function extensionFiles(manifests, dir = campaignsDir) {
+export function extensionFiles(manifests, dir = campaignsDir, only) {
   const files = new Map();
   for (const m of manifests)
     for (const id of m.extensions ?? []) {
+      if (only !== undefined && id !== only) continue;
       check(!files.has(id), 'Duplicate extension ' + id);
       const file = path.join(dir, m.id, 'extensions', id, 'index.js');
       check(fs.existsSync(file), 'Missing extension ' + file);
       files.set(id, file);
     }
   return files;
+}
+
+function readPublished(file, folder, manifest) {
+  const pack = readJson(file);
+  const id = slug(pack?.id, file + ' ID');
+  check(path.basename(file) === id + '.json', file + ' filename must match ' + id);
+  check(pack.campaign === manifest.name, file + ' expected campaign ' + manifest.name);
+  check(pack.version === 2, file + ' use the current format. Convert with node atlas.cjs migrate.');
+  const year = path.relative(folder, file).split(path.sep)[0];
+  check(
+    /^\d{4}$/.test(year) && typeof pack.start === 'string' && pack.start.slice(0, 4) === year,
+    file + ' must be filed under its start year.'
+  );
+  const preset = pack.terrain?.preset;
+  if (manifest.extensions?.includes(id))
+    check(preset === id, manifest.id + ' extension must match a local study and terrain preset for ' + id);
+  if (preset) check(manifest.extensions?.includes(preset), id + ' uses an undeclared campaign preset.');
+  return pack;
+}
+
+// Look up an ID using the published filename convention. Never turn an input
+// string into a path or parse unrelated studies to answer a single query.
+export function findStudy(id, folder = campaignsDir) {
+  const { dir } = campaignLocation(folder);
+  let match;
+  for (const manifest of readManifests(folder)) {
+    const battles = path.join(dir, manifest.id, 'battles');
+    for (const file of jsonFiles(battles)) {
+      if (path.basename(file) !== id + '.json') continue;
+      check(!match, 'Duplicate battle ' + id + ' in ' + match?.file + ' and ' + file);
+      match = { file, battles, manifest };
+    }
+  }
+  if (match) return readPublished(match.file, match.battles, match.manifest);
 }
 
 export function loadExtensions(files) {
@@ -106,17 +140,9 @@ export function discover(folder = campaignsDir) {
     const folder = path.join(dir, m.id, 'battles');
     const ids = new Map();
     for (const file of jsonFiles(folder)) {
-      const pack = readJson(file);
-      const id = slug(pack?.id, file + ' ID');
+      const pack = readPublished(file, folder, m);
+      const { id } = pack;
       check(!files.has(id), 'Duplicate battle ' + id + ' in ' + files.get(id) + ' and ' + file);
-      check(path.basename(file) === id + '.json', file + ' filename must match ' + id);
-      check(pack.campaign === m.name, file + ' expected campaign ' + m.name);
-      check(pack.version === 2, file + ' use the current format. Convert with node atlas.cjs migrate.');
-      const year = path.relative(folder, file).split(path.sep)[0];
-      check(
-        /^\d{4}$/.test(year) && typeof pack.start === 'string' && pack.start.slice(0, 4) === year,
-        file + ' must be filed under its start year.'
-      );
       ids.set(id, pack);
       files.set(id, file);
       packs.push(pack);
@@ -133,10 +159,6 @@ export function discover(folder = campaignsDir) {
         m.id + ' extension must match a local study and terrain preset for ' + key
       );
     }
-    for (const p of ids.values()) {
-      const custom = p.terrain?.preset;
-      if (custom) check(m.extensions?.includes(custom), p.id + ' uses an undeclared campaign preset.');
-    }
   }
   for (const p of packs) {
     if (Array.isArray(p.related))
@@ -146,6 +168,8 @@ export function discover(folder = campaignsDir) {
 }
 
 export function loadCatalog(dir = campaignsDir) {
+  // Metadata queries do not need the engine's rendering dependencies.
+  const { createAtlas } = require('../src/library/catalog.js');
   const collection = discover(dir);
   const extensions = loadExtensions(collection.modules);
   const catalog = createAtlas(collection, extensions);

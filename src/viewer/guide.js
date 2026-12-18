@@ -1,10 +1,7 @@
 import { $, attr } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
+import { reviewNote } from './summary.js';
 
-export function reviewNote(battle) {
-  const note = battle.pack?.review;
-  return note ? '<aside class="review"><strong>For review</strong> ' + attr(note) + '</aside>' : '';
-}
 export function showGuide(battle, notes = false) {
   const modal = $('#manual');
   const sources = battle.sources
@@ -49,6 +46,5 @@ export function showGuide(battle, notes = false) {
     '<h3>Sources</h3>',
     sources || '<p>No references supplied. Treat this entry as a study draft.</p>',
   ].join('');
-  modal.showModal();
   modal.scrollTop = notes ? $('#notes').offsetTop - 15 : 0;
 }

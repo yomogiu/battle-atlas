@@ -144,18 +144,23 @@ const standard = texture(18, 32, (R) => {
   R(1, 28, 16, 1, g);
 });
 
-const fieldPalette = [
-  '#a4b951',
-  '#a3b05c',
-  '#c5bc70',
-  '#8fa555',
-  '#a6bb6b',
-  '#cfa65f',
-  '#c9b664',
-  '#a9b962',
-  '#cba564',
-  '#8aa651',
-].map((c) => noise(c, 31, 1775));
+// The last consumer of the shared seeded stream. A city, custom landscape
+// or sea chart needs none of these ten tiles. Draw them once on first use.
+let fields;
+function fieldPalette() {
+  return (fields ??= [
+    '#a4b951',
+    '#a3b05c',
+    '#c5bc70',
+    '#8fa555',
+    '#a6bb6b',
+    '#cfa65f',
+    '#c9b664',
+    '#a9b962',
+    '#cba564',
+    '#8aa651',
+  ].map((c) => noise(c, 31, 1775)));
+}
 
 export {
   fieldPalette,

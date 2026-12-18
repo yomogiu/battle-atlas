@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { withShips } from '../../src/library/catalog.js';
+import { libraryPageSize } from '../../src/library/metadata.js';
 
 export async function exercisePlayer(page, catalog, opening, downloadJSON) {
   const click = (selector) => page.locator(selector).first().click();
@@ -26,7 +27,12 @@ export async function exercisePlayer(page, catalog, opening, downloadJSON) {
   const results = () => page.waitForSelector('#libraryList[aria-busy="false"]', { state: 'attached' });
   const count = async (n) => {
     await results();
-    assert.equal(await page.locator('.menuRow').count(), n);
+    assert.equal(await page.locator('.menuRow').count(), Math.min(n, libraryPageSize));
+    assert.equal(
+      await page.textContent('#libraryRange'),
+      n > libraryPageSize ? '1–' + libraryPageSize + ' of ' + n : n + (n === 1 ? ' result' : ' results')
+    );
+    assert.equal(await page.isVisible('#libraryPages'), n > libraryPageSize);
   };
   const attr = (s, k) => page.locator(s).first().getAttribute(k);
   const filter = (s, t) => page.selectOption(s, t);
@@ -46,6 +52,17 @@ export async function exercisePlayer(page, catalog, opening, downloadJSON) {
   const fleets = catalog.atlas.filter((b) => b.fleetAt);
   await click('#battles');
   await count(catalog.atlas.length);
+  if (catalog.atlas.length > libraryPageSize) {
+    assert(await page.isDisabled('#libraryPrev'));
+    await click('#libraryNext');
+    await results();
+    assert.equal(await page.inputValue('#libraryPage'), '2');
+    await click('#battles');
+    await click('#battles');
+    assert.equal(await page.inputValue('#libraryPage'), '2');
+    await click('#libraryPrev');
+    await count(catalog.atlas.length);
+  }
   await query('Pulaski main');
   assert((await page.locator('.menuRow').allTextContents()).some((t) => t.includes('Little Egg Harbor')));
   await click('#clearLibrary');
@@ -70,6 +87,7 @@ export async function exercisePlayer(page, catalog, opening, downloadJSON) {
   await click('#clearLibrary');
   await click('#reviewOnly');
   await count(reviews.length);
+  assert.equal(await page.locator('.queueNote a').count(), 0);
   const rows = await read();
   // The library groups campaigns. Changes to unrelated campaigns must not
   // disturb the chronological order of the matching studies within each.
@@ -86,6 +104,7 @@ export async function exercisePlayer(page, catalog, opening, downloadJSON) {
     assert.deepEqual(row.sources, expected.sources);
   }
   await click('.queueNote details summary');
+  if (rows[0].sources.length) await page.locator('.queueNote details[open] a').first().waitFor();
   assert.equal(await page.locator('.queueNote details[open] a').count(), rows[0].sources.length);
   assert.equal(await attr('.queueNote details[open] a', 'href'), rows[0].sources[0][1]);
   await click('#clearLibrary');

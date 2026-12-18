@@ -20,10 +20,10 @@ function slug(value, path = 'id') {
 }
 function obj(value, path, fields) {
   check(value && typeof value === 'object' && !Array.isArray(value), path + ' needs an object.');
+  const allowed = fields?.split(' ');
   for (const key of Object.keys(value)) {
     check(
-      !['__proto__', 'constructor', 'prototype'].includes(key) &&
-        (!fields || fields.split(' ').includes(key)),
+      !['__proto__', 'constructor', 'prototype'].includes(key) && (!allowed || allowed.includes(key)),
       path + ' has an unknown field “' + key + '”.'
     );
   }

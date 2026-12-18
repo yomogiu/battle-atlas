@@ -5,6 +5,7 @@ export async function exerciseWorkshop(page, downloadJSON, offline) {
   const tab = (key) => page.click('#workTabs [data-page="' + key + '"]');
   const open = async () => {
     await page.click('#battles');
+    if (await page.isEnabled('#clearLibrary')) await page.click('#clearLibrary');
     await page.click('#newStudy');
   };
   const read = async () => {
@@ -87,6 +88,30 @@ export async function exerciseWorkshop(page, downloadJSON, offline) {
   await page.click('#savePack');
   await page.waitForSelector('#workshop[open]', { state: 'detached' });
   await page.waitForURL((url) => url.hash === '#river-crossing/0');
+
+  // Cache a miss, then edit the same ID. Both the text search and the
+  // review export must see the replacement entry without a reload.
+  await page.click('#battles');
+  assert.match(await page.innerText('.menuRow[aria-current="true"]'), /River Crossing/);
+  const title = 'Zeta Ferry Exercise';
+  await page.fill('#filterBattles', title);
+  await page.locator('#libraryList', { hasText: 'No matching battles' }).waitFor();
+  await page.fill('#filterBattles', saved.id);
+  await page.locator('.shelfRow:has([aria-current="true"]) .editLocal').click();
+  await tab('overview');
+  await field('Battle name').fill(title);
+  await field('For review').fill('Verify the ford.');
+  await page.click('#savePack');
+  await page.waitForSelector('#workshop[open]', { state: 'detached' });
+  await page.click('#battles');
+  await page.fill('#filterBattles', title);
+  await page.click('#reviewOnly');
+  const notes = await downloadJSON('#exportReview');
+  assert.deepEqual(notes, [
+    { id: saved.id, name: title, date: saved.date, review: 'Verify the ford.', sources: saved.sources },
+  ]);
+  await page.keyboard.press('Escape');
+
   if (!offline) {
     const other = legacy();
     other.id = 'older-draft';
@@ -111,7 +136,7 @@ export async function exerciseWorkshop(page, downloadJSON, offline) {
   const backup = await downloadJSON('#backup');
   assert.deepEqual(
     backup.find((p) => p.id === saved.id),
-    saved
+    { ...saved, name: title, review: 'Verify the ford.' }
   );
   if (!offline) assert.equal(backup.find((p) => p.id === 'older-draft').version, 2);
 }

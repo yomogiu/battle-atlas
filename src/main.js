@@ -1,6 +1,6 @@
 import { createBrowserCatalog } from './library/loader.js';
 import { mountPlayer } from './viewer/player.js';
 
-export function start(library, extensions) {
-  mountPlayer(createBrowserCatalog(library, extensions), library.starter);
+export function start(library, presets) {
+  mountPlayer(createBrowserCatalog({ ...library, presets }), library.frame);
 }

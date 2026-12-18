@@ -1,10 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { compile, createCompiler, slug } from '../src/engine/index.js';
+import { validateStudy } from '../src/engine/validation/study.js';
+import { slug } from '../src/engine/validation/values.js';
+import { chronology } from '../src/library/chronology.js';
 import { orderOfBattleReport } from '../src/library/order-of-battle.js';
 import {
   campaignsDir,
+  discover,
   extensionFiles,
+  findStudy,
   jsonFiles,
   loadCatalog,
   loadExtensions,
@@ -12,7 +16,6 @@ import {
   readManifests,
   starter,
 } from './catalog.js';
-import { verifyRender } from './verify-render.js';
 
 const usage = [
   'node atlas.cjs new <id> [filename]',
@@ -35,17 +38,23 @@ function inputs(file) {
   return jsonFiles(fs.existsSync(path.join(file, 'campaign.json')) ? battles : file);
 }
 
-// A draft can be migrated or tested while another study is unfinished.
-// Load custom terrain only when requested, from the repository manifests.
-function readStudy(file, checkPublished = false) {
+function portableStudy(pack) {
+  const preset = pack?.terrain?.preset;
+  const files = preset ? extensionFiles(readManifests(), campaignsDir, preset) : undefined;
+  return validateStudy(pack, files).pack;
+}
+
+// Only a render check needs to execute the requested terrain preset.
+async function readPlayable(file) {
+  const { compile, createCompiler } = await import('../src/engine/compile.js');
   const pack = readJson(file);
   const preset = pack?.terrain?.preset;
   if (!preset) return compile(pack);
   const manifests = readManifests();
-  const extensions = loadExtensions(extensionFiles(manifests));
+  const extensions = loadExtensions(extensionFiles(manifests, campaignsDir, preset));
   const battle = createCompiler(extensions)(pack);
   const owner = manifests.find((m) => m.extensions?.includes(preset));
-  if (checkPublished && owner && battle.id === preset) {
+  if (owner && battle.id === preset) {
     const folder = path.join(campaignsDir, owner.id, 'battles');
     if (path.resolve(file).startsWith(folder + path.sep)) extensions.get(preset).prepare?.(battle);
   }
@@ -55,14 +64,7 @@ function readStudy(file, checkPublished = false) {
 export async function run([cmd, ...args]) {
   if (cmd === 'new') {
     const id = slug(args[0]);
-    if (
-      readManifests().some((m) =>
-        jsonFiles(path.join(campaignsDir, m.id, 'battles')).some(
-          (file) => path.basename(file) === id + '.json'
-        )
-      )
-    )
-      throw Error('That ID already belongs to a published study.');
+    if (findStudy(id)) throw Error('That ID already belongs to a published study.');
     writeNew(args[1] || id + '.json', {
       ...starter,
       id,
@@ -73,37 +75,37 @@ export async function run([cmd, ...args]) {
     });
   } else if (cmd === 'migrate') {
     if (args.length !== 2) throw Error(usage);
-    writeNew(args[1], readStudy(args[0]).pack);
+    writeNew(args[1], portableStudy(readJson(args[0])));
   } else if (cmd === 'oob') {
     if (args.length !== 1) throw Error(usage);
     const file = args[0];
-    const study = file.endsWith('.json') ? readStudy(file) : loadCatalog().atlas.find((b) => b.id === file);
-    if (!study) throw Error('Unknown study ' + file + '. Run node atlas.cjs list for published IDs.');
-    console.log(JSON.stringify(orderOfBattleReport(study.pack), null, 2));
+    const pack = file.endsWith('.json') ? readJson(file) : findStudy(file);
+    if (!pack) throw Error('Unknown study ' + file + '. Run node atlas.cjs list for published IDs.');
+    console.log(JSON.stringify(orderOfBattleReport(portableStudy(pack)), null, 2));
   } else if (cmd === 'check') {
+    const { verifyCatalog } = await import('./verify-catalog.js');
     if (
       !args.length ||
       (args.length === 1 &&
         (path.resolve(args[0]) === path.resolve(campaignsDir) ||
           (args[0] === 'packs' && !fs.existsSync('packs'))))
     ) {
-      verifyRender(loadCatalog().atlas);
-      return;
+      return verifyCatalog(loadCatalog().atlas);
     }
     if (
       args.length === 1 &&
       path.dirname(path.resolve(args[0])) === path.resolve(campaignsDir) &&
       fs.existsSync(path.join(args[0], 'campaign.json'))
     ) {
-      verifyRender(loadCatalog(args[0]).atlas);
-      return;
+      return verifyCatalog(loadCatalog(args[0]).atlas);
     }
     const selected = args.flatMap(inputs);
     if (!selected.length) throw Error('No JSON files found.');
+    const { verifyRender } = await import('./verify-render.js');
     const ids = new Set();
     for (const file of selected)
       try {
-        const battle = readStudy(file, true);
+        const battle = await readPlayable(file);
         if (ids.has(battle.id)) throw Error('Duplicate ID ' + battle.id);
         ids.add(battle.id);
         verifyRender([battle]);
@@ -113,15 +115,18 @@ export async function run([cmd, ...args]) {
       }
   } else if (cmd === 'build') {
     const catalog = loadCatalog();
+    const { verifyCatalog } = await import('./verify-catalog.js');
     const { buildSite } = await import('./build.js');
-    verifyRender(catalog.atlas);
+    await verifyCatalog(catalog.atlas);
     buildSite(catalog);
     console.log('Ready in dist/. Open dist/index.html in your browser.');
   } else if (cmd === 'offline') {
     const { buildOffline } = await import('./build.js');
     buildOffline(args[0] ?? 'Battle Atlas.html', args[1]);
   } else if (cmd === 'list') {
-    for (const b of loadCatalog().atlas) console.log(b.id + '   ' + b.name + ' · ' + b.campaign);
+    const { packs, manifests } = discover();
+    for (const b of packs.sort(chronology(manifests)))
+      console.log(b.id + '   ' + b.name + ' · ' + b.campaign);
   } else {
     console.log(usage);
     if (cmd) process.exitCode = 1;

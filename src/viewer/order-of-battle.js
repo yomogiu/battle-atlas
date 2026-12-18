@@ -2,13 +2,9 @@ import { headcount, isVessel } from '../engine/index.js';
 import { orderOfBattleReport } from '../library/order-of-battle.js';
 import { attr, download } from '../ui/dom.js';
 import { evidencePanel } from './evidence.js';
-import { reviewNote } from './guide.js';
+import { reviewNote } from './summary.js';
 import { flagIcon, icon, portrait } from '../ui/icons.js';
 
-function countText(entry) {
-  const n = headcount(entry);
-  return n ? n + ' ' + (entry.people === 1 ? 'person' : 'people') : 'Headcount unknown';
-}
 export function formationType(u) {
   const note = u.strengthNote;
   return [u.kind, note && !['Unknown', u.kind].includes(note) ? note : null]
@@ -33,43 +29,6 @@ export function sideTitle(battle, i, withTotal = false) {
     '</div>' +
     (withTotal ? commandLine(army) : '')
   );
-}
-export function compareForces(battle) {
-  if (!battle.fleetAt && !battle.sides.every((s) => headcount(s))) return '';
-  const label = battle.fleetAt
-    ? battle.fleetAt + ' · Vessels'
-    : (battle.strengthAt || 'Reference strength') + ' · People';
-  return (
-    '<button class="comparison" id="compare" title="Open the order of battle"><small>' +
-    attr(label) +
-    '</small>' +
-    battle.sides
-      .map(
-        (side, i) =>
-          '<span style="--side:var(--' +
-          (i ? 'red' : 'blue') +
-          ')">' +
-          flagIcon(i) +
-          '<b>' +
-          (side.vessels || headcount(side)) +
-          '</b><em class="captionSide">' +
-          attr(side.label) +
-          '</em></span>'
-      )
-      .join('') +
-    '</button>'
-  );
-}
-export function strengthLine(battle, u) {
-  const n = headcount(u),
-    army = battle.sides[u.side];
-  if (n) return countText(u) + (battle.strengthAt && !u.separate ? ' · ' + attr(battle.strengthAt) : '');
-  if (!u.separate && headcount(army)) return 'Part of ' + headcount(army) + ' · unit count unknown';
-  return isVessel(u.icon)
-    ? 'Crew size unknown'
-    : u.strengthNote === 'Disputed'
-      ? 'Headcount disputed'
-      : 'Headcount unknown';
 }
 export function renderRoster(battle, units, step) {
   const summary =

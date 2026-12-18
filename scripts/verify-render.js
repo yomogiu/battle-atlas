@@ -9,6 +9,15 @@ import {
   drawActors,
 } from '../src/engine/index.js';
 
+function hasColors(pixels, minimum) {
+  const found = new Set();
+  for (const pixel of pixels) {
+    found.add(pixel);
+    if (found.size >= minimum) return true;
+  }
+  return false;
+}
+
 // Exercise every scene and the same renderers used by the browser. Rebuild the
 // static geometry once per scene and sample several times within that scene.
 export function verifyRender(atlas, log = console.log) {
@@ -46,8 +55,8 @@ export function verifyRender(atlas, log = console.log) {
       const [x, z, y, yaw, tilt] = b.view;
       const c = camera(288, 180, 1.55, yaw, i % 2 ? 1.52 : tilt, x, z, y);
       const frame = renderMap(W, c, state.weather, !!W.hasRelief);
-      assert.equal(frame.depth.filter((p) => p < -9000).length, 0);
-      assert(new Set(frame.pixels).size > 35);
+      assert(!frame.depth.some((p) => p < -9000));
+      assert(hasColors(frame.pixels, 36));
       const ctx = {
         fillRect(x, y, w, h) {
           assert([x, y, w, h].every(Number.isFinite));
@@ -83,10 +92,7 @@ export function verifyRender(atlas, log = console.log) {
           cy
         );
         const view = renderMap(W, shot, lesson.mist, !!W.hasRelief);
-        assert(
-          new Set(view.pixels).size >= 35,
-          b.id + ' scene ' + (i + 1) + ' has too little terrain in view.'
-        );
+        assert(hasColors(view.pixels, 35), b.id + ' scene ' + (i + 1) + ' has too little terrain in view.');
         assert(lesson.seconds > 0);
         assert.equal(lesson.cues[0][0], 0);
         for (const [id] of lesson.keys) assert(list.some((u) => u.id === id && u.pos[i]));

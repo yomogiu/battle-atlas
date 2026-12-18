@@ -1,5 +1,6 @@
 import { TAU, clamp, cos, floor, max, min, mix, sin, sqrt } from '../math.js';
-import { cap, grass, limestone, fieldPalette, sand, shadeGrass, water } from '../rendering/materials.js';
+import { cap, grass, limestone, sand, shadeGrass, water } from '../rendering/materials.js';
+import { fieldGrid } from './grid.js';
 import { house } from './buildings.js';
 import { Landscape } from './landscape.js';
 
@@ -18,7 +19,7 @@ function makeField(spec) {
     return y;
   });
   W.hasRelief = hills.length > 0;
-  // A fine central mesh and coarse apron keep off-axis views covered.
+  // Raised road and river strips use the same texture coordinates as the field.
   const tile = (a, b, c, d, m, dy = 0) => {
     const p = [a, b, c, d].map(([x, z]) => [x, z, H(x, z) + dy]);
     const uv = p.flatMap(([x, z]) => [x / 15, z / 15]);
@@ -26,28 +27,7 @@ function makeField(spec) {
     W.face([p[0], p[2], p[3]], m, [...uv.slice(0, 2), ...uv.slice(4)]);
   };
   W.ground(-1400, -1400, 2800, 2800, -45, spec.sea ? water : grass, 150, 150);
-  const plots = new Map();
-  function plot(x, z) {
-    if (spec.sea) {
-      let distance = Infinity;
-      for (const [a, b, w, d] of spec.islands || [])
-        distance = min(distance, (Math.hypot((x - a) / w, (z - b) / d) - 1) * min(w, d));
-      return distance > 0 ? water : distance > -3 ? sand : grass;
-    }
-    const k = floor(x / 20) + ':' + floor(z / 16);
-    if (!plots.has(k)) plots.set(k, r() < 0.31 ? grass : W.pick(fieldPalette));
-    return plots.get(k);
-  }
-  const stops = [];
-  for (let i = -460; i < 460; i += i < -120 || i >= 120 ? 10 : 2.5) stops.push(i);
-  for (let i = 1; i < stops.length; i++)
-    for (let j = 1; j < stops.length; j++) {
-      const x = stops[i - 1],
-        z = stops[j - 1],
-        u = stops[i],
-        v = stops[j];
-      tile([x, z], [u, z], [u, v], [x, v], spec.sea ? plot((x + u) / 2, (z + v) / 2) : plot(x, z));
-    }
+  W.grid = fieldGrid(W, spec, W.faces[0]);
   // Joined strips share the bisector at bends. Split their width on slopes.
   function strip([width, ...points], mat, lift) {
     const normals = points.slice(1).map(([x, z], i) => {

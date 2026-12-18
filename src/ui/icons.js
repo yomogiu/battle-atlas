@@ -59,31 +59,62 @@ function art(w, h, content) {
     '</svg>'
   );
 }
-const box = (x, y, w, h, c) =>
-  '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '"/>';
+// The two sides share a fixed set of miniatures. Group the finished pixels
+// by color once, keeping translucent highlights above their base colors.
+// A long roster then needs a few paths per icon instead of a node per pixel.
+const miniatures = new Map();
+function miniature(key, width, height, paint) {
+  if (miniatures.has(key)) return miniatures.get(key);
+  const pixels = Array.from({ length: height }, () => Array(width));
+  paint((x, y, w, h, color) => {
+    for (let j = y; j < y + h; j++) {
+      for (let i = x; i < x + w; i++) {
+        if (color.length === 9 && pixels[j][i]) pixels[j][i].push(color);
+        else pixels[j][i] = [color];
+      }
+    }
+  });
+  const layers = [];
+  pixels.forEach((row, y) =>
+    row.forEach((colors, x) => {
+      colors.forEach((color, i) => {
+        const layer = (layers[i] ??= new Map());
+        const pixel = 'M' + x + ' ' + y + 'h1v1h-1z';
+        layer.set(color, (layer.get(color) ?? '') + pixel);
+      });
+    })
+  );
+  let svg = '';
+  for (const layer of layers)
+    for (const [color, path] of layer) svg += '<path fill="' + color + '" d="' + path + '"/>';
+  const result = art(width, height, svg);
+  miniatures.set(key, result);
+  return result;
+}
 function flagIcon(side = 'logo') {
-  let logo = side === 'logo',
-    f = box(2, 1, 1, 19, '#96582f') + box(1, 1, 1, 19, '#efb64c') + box(1, 0, 2, 2, '#ffdd81');
-  let colors = side === 0 ? ['#2053bd', '#396ce0', '#5285f8'] : ['#a5282a', '#d44440', '#e85845'];
-  for (let i = 0; i < 18; i++) {
-    let y = i < 2 ? 3 : i < 8 ? 2 : i < 10 ? 3 : i < 12 ? 4 : i < 16 ? 5 : 4;
-    let c = logo ? (i < 6 ? '#3976e8' : i < 12 ? '#fff6d8' : '#f14338') : colors[1];
-    f += box(3 + i, y, 1, 11, c) + box(3 + i, y, 1, 1, '#fff6dd66') + box(3 + i, y + 9, 1, 2, '#1f1b3c38');
-    if (i >= 9 && i <= 12) f += box(3 + i, y, 1, 11, '#23244d47');
-  }
-  return art(22, 21, f);
+  return miniature('flag-' + side, 22, 21, (box) => {
+    box(2, 1, 1, 19, '#96582f');
+    box(1, 1, 1, 19, '#efb64c');
+    box(1, 0, 2, 2, '#ffdd81');
+    const base = side === 0 ? '#396ce0' : '#d44440';
+    for (let i = 0; i < 18; i++) {
+      const y = i < 2 ? 3 : i < 8 ? 2 : i < 10 ? 3 : i < 12 ? 4 : i < 16 ? 5 : 4;
+      const color = side === 'logo' ? (i < 6 ? '#3976e8' : i < 12 ? '#fff6d8' : '#f14338') : base;
+      box(3 + i, y, 1, 11, color);
+      box(3 + i, y, 1, 1, '#fff6dd66');
+      box(3 + i, y + 9, 1, 2, '#1f1b3c38');
+      if (i >= 9 && i <= 12) box(3 + i, y, 1, 11, '#23244d47');
+    }
+  });
 }
 function portrait(type, side = 0) {
-  if (type === 'rider') {
-    let svg = '';
-    paintRider((...args) => (svg += box(...args)), side);
-    return art(20, 20, svg);
-  }
-  if (isVessel(type)) {
-    let svg = '';
-    paintShip((...args) => (svg += box(...args)), side, false, type);
-    return art(20, 20, svg);
-  }
+  return miniature(type + '-' + side, 20, 20, (box) => {
+    if (type === 'rider') paintRider(box, side);
+    else if (isVessel(type)) paintShip(box, side, false, type);
+    else paintPortrait(box, type);
+  });
+}
+function paintPortrait(box, type) {
   let citizen = type === 'citizen',
     red = type === 'swiss',
     brass = red || type === 'officer',
@@ -139,15 +170,16 @@ function portrait(type, side = 0) {
     '  xccxccucwwwxccx',
     '  xxxxcccowwcxxxx'
   );
-  let s = '';
   p.forEach((row, y) =>
     [...row].forEach((t, x) => {
-      if (P[t]) s += box(x, y, 1, 1, P[t]);
+      if (P[t]) box(x, y, 1, 1, P[t]);
     })
   );
-  if (!citizen) s += box(5, 4, 2, 2, '#cc362b') + box(5, 4, 1, 1, '#f7e0a9');
-  if (elder) s += box(10, 11, 4, 1, '#d8cfb5');
-  return art(20, 20, s);
+  if (!citizen) {
+    box(5, 4, 2, 2, '#cc362b');
+    box(5, 4, 1, 1, '#f7e0a9');
+  }
+  if (elder) box(10, 11, 4, 1, '#d8cfb5');
 }
 const compass = art(
   64,

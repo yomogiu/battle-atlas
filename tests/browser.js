@@ -5,9 +5,13 @@ import path from 'node:path';
 import { chromium } from 'playwright-core';
 import { buildSite, buildOffline } from '../scripts/build.js';
 import { loadCatalog } from '../scripts/catalog.js';
+import { reviewChunks } from '../src/library/metadata.js';
 import { exercisePlayer } from './browser/player.js';
 import { exerciseWorkshop } from './browser/workshop.js';
 import { exerciseLoading } from './browser/loading.js';
+import { exerciseLibrary } from './browser/library.js';
+import { exerciseStartup } from './browser/startup.js';
+import { exerciseOpeningFrame } from './browser/opening-frame.js';
 
 // Fulfil every browser request from the isolated build. No live server, login,
 // external site, current dist/ or persistent browser profile is involved.
@@ -17,7 +21,10 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PAT
 try {
   buildSite(catalog, dir);
   buildOffline(path.join(dir, 'offline.html'), 'lexington', catalog);
+  await exerciseStartup(browser, dir);
+  await exerciseOpeningFrame(browser, dir);
   await exerciseLoading(browser, dir, catalog);
+  await exerciseLibrary(browser, dir, catalog);
   for (const offline of [false, true]) {
     const prefix = '/battle-atlas/';
     const file = 'https://atlas.test' + prefix + (offline ? 'offline' : 'index') + '.html';
@@ -54,6 +61,11 @@ try {
         return JSON.parse(readFileSync(await download.path()));
       };
       try {
+        // Exercise the standalone reader in browsers that predate fromBase64.
+        if (offline && width === 390)
+          await page.addInitScript(() => {
+            delete Uint8Array.fromBase64;
+          });
         await page.goto(file);
         await page.waitForSelector('#eventName:not(:empty)');
         await page.evaluate(() => document.fonts.ready);
@@ -72,8 +84,14 @@ try {
         if (offline) assert.deepEqual(requests, [file]);
         else {
           assert.equal(requests.filter((url) => url.includes('/data/search.')).length, 1);
-          assert.equal(requests.filter((url) => url.includes('/data/reviews.')).length, 1);
+          const reviews = requests.filter((url) => url.includes('/data/reviews.'));
+          assert.equal(reviews.length, reviewChunks(catalog.atlas.map((b) => b.pack)).length);
+          assert.equal(new Set(reviews).size, reviews.length);
           assert.equal(requests.filter((url) => url.includes('/studies/concord.')).length, 1);
+          assert.equal(
+            requests.filter((url) => url.includes('/chunks/editor-')).length,
+            height >= 600 ? 1 : 0
+          );
         }
         assert.deepEqual(errors, []);
         console.log('PASS', offline ? 'offline' : 'site', width + '×' + height);
@@ -84,7 +102,7 @@ try {
           width,
           height,
           errors,
-          await page.locator('#result').textContent()
+          await page.locator('#result').allTextContents()
         );
         if (process.env.ATLAS_TEST_SCREENSHOT)
           await page.screenshot({ path: process.env.ATLAS_TEST_SCREENSHOT });

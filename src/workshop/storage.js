@@ -2,17 +2,25 @@
 // memory. We replace a stored file only when the user explicitly saves it.
 const shelf = 'battle-atlas:pack:1:';
 
+export function loadSavedStudy(storage, id, compile, known) {
+  if (known.has(id)) return;
+  try {
+    const data = storage.getItem(shelf + id);
+    if (data === null) return;
+    const battle = compile(data);
+    if (id === battle.id) return { ...battle, local: true };
+  } catch {
+    /* Isolate an unreadable entry so the rest of the library can load. */
+  }
+}
+
 export function loadSaved(storage, compile, bundled) {
   const saved = [];
   for (const key of Object.keys(storage)
     .filter((k) => k.startsWith(shelf))
     .sort()) {
-    try {
-      const battle = compile(storage.getItem(key));
-      if (key === shelf + battle.id && !bundled.has(battle.id)) saved.push({ ...battle, local: true });
-    } catch {
-      /* Isolate an unreadable entry so the rest of the library can load. */
-    }
+    const study = loadSavedStudy(storage, key.slice(shelf.length), compile, bundled);
+    if (study) saved.push(study);
   }
   return saved;
 }
