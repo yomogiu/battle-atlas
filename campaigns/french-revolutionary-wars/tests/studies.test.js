@@ -6524,6 +6524,19 @@ test('Aboukir separates the flat boats, transport boats, later lift and reinforc
   assert.deepEqual(unit(b, 'bc').pos[11], places['Blockade line']);
 });
 
+test('Mandora separates the two rear guards and the two actions along the canal', () => {
+  const b = studies.get('mandora');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'lx').pos[0], places.Ruins);
+  assert.deepEqual(unit(b, 'si').pos[0], places['Canal guns']);
+  assert(passes(scenes[6].paths.lx, places['Coastal track']));
+  assert.deepEqual(unit(b, 'dl').pos[6], places['Canal guns']);
+  assert.equal(unit(b, 'ft').pos[7], null);
+  assert(passes(scenes[8].paths.ft, places['Green Hill']));
+  assert.deepEqual(unit(b, 'ft').pos[8], places['Dike bridge']);
+  assert.deepEqual(unit(b, 'mo').pos[10], places.Ruins);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

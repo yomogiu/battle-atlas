@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 717 studies contain 36,913 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 718 studies contain 36,987 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 275 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 276 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -17,8 +17,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 275 
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
 | [1800](oob/1800.md) | 15 | 4 | 11 | 0 |
-| [1801](oob/1801.md) | 1 | 1 | 0 | 0 |
-| **Total** | 717 | 134 | 510 | 73 |
+| [1801](oob/1801.md) | 2 | 2 | 0 | 0 |
+| **Total** | 718 | 135 | 510 | 73 |
 
 ## 1792
 
@@ -766,3 +766,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 275 
 ## 1801
 
 - [Landing at Aboukir](oob/1801.md#aboukir-landing) · 7–9 March 1801
+- [Battle of Mandora](oob/1801.md#mandora) · 12–13 March 1801

@@ -2092,6 +2092,12 @@ The December return lists the 6th Light and 22nd with Monnier. Jomini places the
 
 The dispatch and returns in the *London Gazette* date the landing to 8 March 1801. The archived order prints 1800, as do several related tables for the expedition. Reynier’s list and account of the fighting identify the 61st despite the 67th printed in his description of its post. Wilson names the 50th beside the Guards. The reserve and casualty returns identify the 58th among the troops landing, but leave open exactly who checked the second charge. The slower boats of Coote’s first lift are separate from the boats returning for the next troops.
 
+### Mandora, 12–13 March 1801
+
+[Two columns from the date grove](battles/1801/mandora.json) follows the 90th and 92nd on separate tracks. The 92nd is listed under Coote in the order of battle. Abercromby puts it at the head of the second line during the advance. The partly hidden British centre explains why Lanusse thought he could reach the leading regiments before they found support.
+
+Dillon’s regiment took two pieces near the canal as Friant withdrew. The 44th later attacked a different post at a bridge beyond Green Hill. The first line waited under fire in the open plain until Abercromby brought it back to the Roman Camp. The dry bed of Mareotis still allowed Hutchinson to move across it. The works built after this battle appear in the next study.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
