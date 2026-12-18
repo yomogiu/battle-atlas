@@ -2118,6 +2118,14 @@ On 22 August the Guards moved on the right in two columns, Ludlow on the left an
 
 The survey in the *Description de l’Égypte* supplies the shape of the isthmus. The April inundation determines which side the transports can approach. The terms distinguish the handover of the entrenched camp and forward works on 2 September from the later evacuation. The French returns count arrivals in France on several dates, including invalids and sick men. They provide no measure of the force fit to defend either front.
 
+### Copenhagen, 2 April 1801
+
+[The battle in the King’s Deep](battles/1801/copenhagen.json) starts on the far side of the Middle Ground. Parker kept eight heavy ships north of the bank. Nelson took twelve round the southern end, where *Agamemnon* could not weather the spit. *Bellona* and *Russell* grounded within range of the Danish rear. Follow *Elephant* past them on the inshore side. The shortened British line left Riou’s frigates under the guns of Trekroner.
+
+Fischer’s eighteen vessels form a curve from *Prøvesteen* to *Hjælperen*. The Danish list and the British tables differ in the order of the small craft around *Dannebroge*. The biography of Willemoes places his 24-gun battery between that ship and *Sjælland*. Fischer left the burning flagship for *Holsteen* and later took command at the fort. The account by the Viking Ship Museum in Roskilde describes the flagship drifting north and exploding after the ceasefire.
+
+Clowes’s plan and James’s table give the British stations. Stewart’s account from *Elephant* explains the use of stern anchors and the danger of the exit. The crew of *Bellona* used a cable left by *Isis* to work free. The agreement of 9 April followed the exchange of messages during the action.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

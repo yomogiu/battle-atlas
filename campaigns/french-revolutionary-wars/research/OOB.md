@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 721 studies contain 37,329 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 722 studies contain 37,504 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 278 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 279 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -17,8 +17,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 278 
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
 | [1800](oob/1800.md) | 15 | 4 | 11 | 0 |
-| [1801](oob/1801.md) | 5 | 3 | 2 | 0 |
-| **Total** | 721 | 136 | 512 | 73 |
+| [1801](oob/1801.md) | 6 | 4 | 2 | 0 |
+| **Total** | 722 | 137 | 512 | 73 |
 
 ## 1792
 
@@ -768,5 +768,6 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 278 
 - [Landing at Aboukir](oob/1801.md#aboukir-landing) · 7–9 March 1801
 - [Battle of Mandora](oob/1801.md#mandora) · 12–13 March 1801
 - [Battle of Alexandria](oob/1801.md#alexandria) · 21 March 1801
+- [Battle of Copenhagen](oob/1801.md#copenhagen) · 2 April 1801
 - [The advance to Cairo](oob/1801.md#cairo-1801) · 7 April – 11 July 1801
 - [The siege of Alexandria](oob/1801.md#alexandria-siege) · 17 August – 2 September 1801

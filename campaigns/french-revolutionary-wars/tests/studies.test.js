@@ -6581,6 +6581,22 @@ test('Coote turns the isthmus by lake, brings ships in from the sea and meets th
   assert.deepEqual(unit(b, 'sm').pos[15], places['Fort du Vivier']);
 });
 
+test('Copenhagen separates the three missed stations, the two changes of flag and the withdrawal', () => {
+  const b = studies.get('copenhagen');
+  const { scenes, places, orderOfBattle } = b.pack;
+  assert.deepEqual(orderOfBattle.sides.map(s => s.vessels), [18, 12]);
+  assert.deepEqual(unit(b, 'be').pos[5], places['Edge of the bank']);
+  assert.deepEqual(unit(b, 'ru').pos[5], [49, 64]);
+  assert(unit(b, 'agm').pos[5][1] > places['Southern spit'][1]);
+  assert(passes(scenes[6].paths.el, places['Inside track']));
+  assert.deepEqual(unit(b, 'of').pos[8], places.Holsteen);
+  assert.equal(scenes[8].shipState.db, 'burning');
+  assert.deepEqual(scenes[13].paths.of[0].slice(1), places.Holsteen);
+  assert.deepEqual(unit(b, 'el').pos[15], places['Second grounding']);
+  assert.deepEqual(scenes[16].blast, places['Northward drift']);
+  assert.deepEqual(unit(b, 'be').pos[16], places['Isis anchorage']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
