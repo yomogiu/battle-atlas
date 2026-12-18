@@ -2050,6 +2050,12 @@ At [Stockach](battles/1800/stockach-1800.json) one battalion of the 36th enters 
 
 The two engagements overlap. As Lecourbe captures the stores and gains the roads north from Stockach, the danger to Kray’s communications helps explain the Austrian withdrawal from Engen. Modern relief fixes the hills on both maps. The extent of the marshes, crossing sites and edges of the woods are approximate.
 
+### Messkirch, 5 May 1800
+
+[The plateau and the Stockach road](battles/1800/messkirch.json) shows how the fire at the forest exit stopped Montrichard. One battalion of the 10th Light came up here and two went into action with Lorge at Heudorf. On the far side of the Ablach, Molitor formed three columns to attack the town. The commands shown follow his letter of 6 May to Lecourbe. In a later account he gives his aide Fridelsheim the right column. His descriptions of the detachment towards the Sigmaringen road also vary.
+
+The meeting of the two French attacks in Messkirch left a second struggle undecided. Look west as the grenadiers leave Rohrdorf, Wrede descends from Buchheim and the forces coming by Bietingen and Schwandorf reach the flank of the French reserve. Azan questions whether all these attacks were parts of one planned wheel. Each has its own approach here. The last French division divides at Krumbach, reinforcing Delmas and moving by Boll against the exposed end of the attack.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

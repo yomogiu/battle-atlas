@@ -6415,6 +6415,21 @@ test('Stockach separates Molitor, the two hussar regiments and the late 38th', (
   assert.deepEqual(unit(b, 'go').pos[9], places.Nellenburg);
 });
 
+test('Messkirch holds Montrichard until Molitor attacks and keeps a second front at Boll', () => {
+  const b = studies.get('messkirch');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'ar').pos[2], places['Guns at the exit']);
+  assert.deepEqual(unit(b, 'ar').pos[3], places['Krumbach wood']);
+  assert.deepEqual(unit(b, 'mo').pos[6], places.Messkirch);
+  assert(passes(scenes[7].paths.mt, places['Southwest plateau']));
+  assert.deepEqual(unit(b, 'mt').pos[7], places['Market street']);
+  assert.deepEqual(unit(b, 'lo').pos[9], places['Heudorf wood']);
+  assert.deepEqual(unit(b, 're').pos[12], places['Forest point']);
+  assert.deepEqual(unit(b, 'ba').pos[13], places['Road to Boll']);
+  for (const id of ['rb', 'rc']) assert(passes(scenes[14].paths[id], places.Krumbach));
+  assert.deepEqual(unit(b, 'rc').pos[14], places.Boll);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

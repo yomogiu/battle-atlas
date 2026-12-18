@@ -128,7 +128,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Montebello](battles/1800/montebello.json)
 - [x] [Marengo](battles/1800/marengo.json)
 - [x] [Engen and Stockach](battles/1800/engen.json)
-- [ ] Messkirch
+- [x] [Messkirch](battles/1800/messkirch.json)
 - [ ] Biberach
 - [ ] Höchstädt
 - [ ] Ampfing
