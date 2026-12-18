@@ -6367,6 +6367,28 @@ test('Montebello alternates possession of Casteggio before Victor’s 96th enter
   assert.deepEqual(unit(b, 'sc').pos[8], places.Genestrello);
 });
 
+test('Marengo opens the trestle before the grenadiers cross and the Guard falls back', () => {
+  const b = studies.get('marengo');
+  const { scenes, places, terrain } = b.pack;
+  assert.equal(bridgeType(terrain.bridges[4], 7), 'absent');
+  assert.equal(bridgeType(terrain.bridges[4], 8), 'timber');
+  assert.deepEqual(unit(b, 'lt').pos[8], places.Marengo);
+  assert.deepEqual(unit(b, 'rv').pos[9], places.Marengo);
+  assert.deepEqual(scenes[11].squares, ['gd']);
+  assert.deepEqual(unit(b, 'cc').pos[12], places['Castel Ceriolo']);
+  assert.deepEqual(unit(b, 'me').pos[13], places.Alessandria);
+});
+
+test('Marengo brings Boudet back before Kellermann cuts into Zach’s column', () => {
+  const b = studies.get('marengo');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[14].paths.ni, places['Cascina Grossa']));
+  assert(scenes[17].exit.includes('ds'));
+  assert(passes(scenes[17].paths.ke, places['North of the road']));
+  assert(scenes[18].exit.includes('za'));
+  assert.deepEqual(unit(b, 'ga').pos[20], places.Marengo);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

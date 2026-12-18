@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 707 studies contain 35,970 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 708 studies contain 36,108 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 263 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 264 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -16,8 +16,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 263 
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
-| [1800](oob/1800.md) | 6 | 2 | 4 | 0 |
-| **Total** | 707 | 131 | 503 | 73 |
+| [1800](oob/1800.md) | 7 | 3 | 4 | 0 |
+| **Total** | 708 | 132 | 503 | 73 |
 
 ## 1792
 
@@ -752,3 +752,4 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 263 
 - [Great St Bernard Pass](oob/1800.md#great-st-bernard) · 14–24 May 1800
 - [Fort Bard](oob/1800.md#bard) · 18 May – 1 June 1800
 - [Battle of Montebello](oob/1800.md#montebello) · 9 June 1800
+- [Battle of Marengo](oob/1800.md#marengo) · 13–14 June 1800

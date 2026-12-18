@@ -2036,6 +2036,12 @@ The upper work and the gorge are enlarged. Jomini describes the old masonry encl
 
 The 11 June return identifies the 6th and 24th as light infantry. The numbered regiments assigned to the reinforcing attack follow Thoumas with that correction. The direction of Rivaud’s attack follows Jomini, who sends him towards Montebello by the heights. Thoumas places Rivaud on the other flank. The two French claims for prisoners printed on the same page of the correspondence differ by two thousand.
 
+### Marengo, 13–14 June 1800
+
+[The Fontanone and the road to San Giuliano](battles/1800/marengo.json) starts with Gardanne driving the Austrian outposts back. Compare the space available at the Bormida bridgehead with the frontage Melas needs to bring his three columns into action. The French bulletin reports three bridges. The replay follows Jomini for two on the morning of the 14th, both feeding a single exit. Farther east, a trestle opens during the third attack at the Fontanone. Johnston’s maps show the changing fronts on either side of the road.
+
+The June returns help distinguish the troops present from the men who actually led them. The French order of battle puts Rivaud with the 96th. Jomini places him with the 43rd at the bend in the stream. The replay follows the latter account for that action and shows the Guard square falling back towards I Poggi. The duration of Carra Saint-Cyr’s hold on Castel Ceriolo is uncertain. Follow Boudet’s division back from the south under Desaix, then watch Kellermann turn across the road into the flank of Zach’s pursuing column.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
