@@ -6508,6 +6508,22 @@ test('The diversion at Pozzolo precedes the main passage above Borghetto', () =>
   assert.deepEqual(unit(b, 'le').pos[17], places.Bridgehead);
 });
 
+test('Aboukir separates the flat boats, transport boats, later lift and reinforcement of the castle', () => {
+  const b = studies.get('aboukir-landing');
+  const { places, scenes } = b.pack;
+  assert.equal(b.pack.start, '1801-03-08');
+  assert(scenes[4].exit.includes('rb'));
+  assert.deepEqual(unit(b, 'sp').pos[4], places['Height of the Wells']);
+  assert.equal(unit(b, 'gd').pos[5], null);
+  assert(scenes[6].exit.includes('gb'));
+  assert(scenes[7].exit.includes('lb'));
+  assert.deepEqual(scenes[7].paths.ct[0].slice(1), places['Transport beach']);
+  assert.equal(unit(b, 'nx').pos[7], null);
+  assert.deepEqual(scenes[9].paths.co[0].slice(1), unit(b, 're').pos[8]);
+  assert.deepEqual(unit(b, 'lt').pos[10], places['Battery on the spit']);
+  assert.deepEqual(unit(b, 'bc').pos[11], places['Blockade line']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

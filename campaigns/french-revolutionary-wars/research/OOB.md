@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 716 studies contain 36,821 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 717 studies contain 36,913 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 273 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 275 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -17,7 +17,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 273 
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
 | [1800](oob/1800.md) | 15 | 4 | 11 | 0 |
-| **Total** | 716 | 133 | 510 | 73 |
+| [1801](oob/1801.md) | 1 | 1 | 0 | 0 |
+| **Total** | 717 | 134 | 510 | 73 |
 
 ## 1792
 
@@ -761,3 +762,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 273 
 - [Battle of Ampfing](oob/1800.md#ampfing) · 1 December 1800
 - [Battle of Hohenlinden](oob/1800.md#hohenlinden) · 3 December 1800
 - [Crossing of the Mincio](oob/1800.md#mincio-1800) · 25–27 December 1800
+
+## 1801
+
+- [Landing at Aboukir](oob/1801.md#aboukir-landing) · 7–9 March 1801

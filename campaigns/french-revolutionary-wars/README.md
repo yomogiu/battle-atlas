@@ -2086,6 +2086,12 @@ The French report points towards Albaching for the troops that cut off Drouet. A
 
 The December return lists the 6th Light and 22nd with Monnier. Jomini places the 6th alongside Watrin’s 28th and 40th and the 22nd watching the Borghetto road. His text also differs from the return on Lesuire’s brigade. The replay leaves possession of Pozzolo open when the firing stops because Oudinot and Bellegarde both claimed it. Follow Suchet’s troops back over the lower bridges to see how they reached the upper crossing. Bellegarde’s account of the loss of the heights explains Hohenzollern’s move to cover the Villafranca road.
 
+### The landing at Aboukir, 7–9 March 1801
+
+[The boat divisions and the height of the Wells](battles/1801/aboukir-landing.json) uses Faden’s plan for the beach and the line of dunes. Compare the [1799 battle](battles/1799/aboukir.json) on the same spit. In 1801 the French had to defend a wide frontage with small detachments. The forces guarding Edko and Rosetta remained across the lake.
+
+The dispatch and returns in the *London Gazette* date the landing to 8 March 1801. The archived order prints 1800, as do several related tables for the expedition. Reynier’s list and account of the fighting identify the 61st despite the 67th printed in his description of its post. Wilson names the 50th beside the Guards. The reserve and casualty returns identify the 58th among the troops landing, but leave open exactly who checked the second charge. The slower boats of Coote’s first lift are separate from the boats returning for the next troops.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
