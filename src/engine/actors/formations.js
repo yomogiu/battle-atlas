@@ -131,7 +131,7 @@ function fieldActors(W, step, battle, t = 1) {
           h: W.terrain(x, z) + (small ? 1.9 : 0.25),
           target: [q.x, q.z + (1 - i) * 1.7, q.h + 1.5],
           small,
-          firing: !quiet && (source === a || t >= reply),
+          firing: !quiet && (source === a || (reply < 1 && t >= reply)),
         });
       }
     }

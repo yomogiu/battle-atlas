@@ -24,6 +24,14 @@ test('mistaken cannon fire requires two distinct allies and preserves the reply 
   assert.deepEqual(guns(0.25).map((g) => [g.side, g.small, g.firing]), [[0, false, true], [0, false, true]]);
 });
 
+test('fire against a surrendered ship stays one-sided on the final frame', () => {
+  const p = draft();
+  p.scenes[0].exchange = [['west', 'east', 'cannon', 1]];
+  const b = compile(p);
+  const guns = b.actors(b.build(), 0, b, 1).guns;
+  assert.deepEqual(guns.map((g) => g.firing), [true, false]);
+});
+
 test('night shades only the selected map and clears on replay', () => {
   const p = draft();
   for (const value of [-0.01, 1.1, 'dark']) {
