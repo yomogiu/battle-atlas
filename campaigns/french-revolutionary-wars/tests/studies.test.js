@@ -6205,6 +6205,20 @@ test('The Trebbia distinguishes the Tidone, the upper fords and Watrin’s retur
   assert(passes(scenes[21].paths.ot, places['Nure bridge']));
 });
 
+test('Novi covers the relief of the right and the blocked hollow way separately', () => {
+  const b = studies.get('novi');
+  const { scenes, places } = b.pack;
+  assert.equal(unit(b, 'jo').pos[2], null);
+  assert(passes(scenes[8].paths.cl, places['Gully crossing']));
+  assert.equal(unit(b, 'pa').pos[9], null);
+  assert(passes(scenes[14].paths.li, places['Gavi road']));
+  assert.equal(unit(b, 'lu').pos[15], null);
+  assert(passes(scenes[16].paths.ga, places['Upper Riasco']));
+  assert(passes(scenes[17].paths.co, places['Gavi gate']));
+  assert.deepEqual(unit(b, 'fa').pos[18], places['Hollow way']);
+  assert(passes(scenes[19].paths.mo, places['Riasco bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

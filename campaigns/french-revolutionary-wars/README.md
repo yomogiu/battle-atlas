@@ -1948,6 +1948,14 @@ The 8 June return covers Macdonald’s Army of Naples. Victor’s division joine
 
 On 19 June the delay in the centre gave the two wing attacks very different consequences. Bagration went upriver to stop the Poles. When he came back, the failure of Montrichard’s attack had freed troops to help close the gap at Casaliggio. On the Po, Watrin had already advanced nearly to the first day’s battlefield. The replay follows him all the way back before the retreat around Piacenza.
 
+### Novi, 15 August 1799
+
+[The ridge and its exits](battles/1799/novi.json) trace two advantages that the French lost at different hours. The walls of Novi allowed Gardanne’s troops to fire into the flank of an attack on the crest. The neck of high ground behind the town gave the army a way back towards Gavi. Bagration could make little progress against the first. Melas eventually cut the second.
+
+Jomini identifies both the 20th Light under the first attack and the grenadiers of the 34th in the recovery. The list of the 14th places both numbers under Lemoine. Each of the two principal returns for the 15th omits one. On the opposite wing the replay follows Petitot and the other brigades arriving separately, the pursuit onto the plain and Saint-Cyr’s charge with the 106th. Watrin escaped with part of the right while the road was briefly open.
+
+Macready walked the ridge and described the steep hollow way below Pasturana. Compare the final paths of Grandjean and the guns. One brigade bypassed the village. Fire from men of the Sztáray regiment stopped the leading teams of the convoy. The 74th’s last stand took place on the approach to the blocked descent.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
