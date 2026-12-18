@@ -2042,6 +2042,14 @@ The 11 June return identifies the 6th and 24th as light infantry. The numbered r
 
 The June returns help distinguish the troops present from the men who actually led them. The French order of battle puts Rivaud with the 96th. Jomini places him with the 43rd at the bend in the stream. The replay follows the latter account for that action and shows the Guard square falling back towards I Poggi. The duration of Carra Saint-Cyr’s hold on Castel Ceriolo is uncertain. Follow Boudet’s division back from the south under Desaix, then watch Kellermann turn across the road into the flank of Zach’s pursuing column.
 
+### Engen and Stockach, 3 May 1800
+
+At [Engen](battles/1800/engen.json) the peaks split Moreau’s advance. Follow Richepanse from Blumenfeld, then look for the gap left when he marches faster than Saint-Cyr. On the other side of the Hohenhewen the 67th takes the road to **Ehingen** while light infantry cross wet ground to the orchards. The counterattack throws them back. **Engen** lies farther north and Delmas’s grenadiers reach it only in the evening. Azan flags the confusion of these two names in the reports. His account of the 67th agrees with the assignment to Lorge in the 10 May return, despite its placement under Montrichard on 25 April and 1 May.
+
+At [Stockach](battles/1800/stockach-1800.json) one battalion of the 36th enters Wahlwies while two others help turn the Austrian left. Laval covers Bodman as Vandamme moves round the head of the lake. The 8th and 9th Hussars come in from different directions. Watch the 8th outrun the supporting infantry and meet a countercharge. The 38th under Goullus joins late. Its route follows Azan’s account via Orsingen and Eigeltingen. Sernatingen is today’s Ludwigshafen on Lake Constance.
+
+The two engagements overlap. As Lecourbe captures the stores and gains the roads north from Stockach, the danger to Kray’s communications helps explain the Austrian withdrawal from Engen. Modern relief fixes the hills on both maps. The extent of the marshes, crossing sites and edges of the woods are approximate.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

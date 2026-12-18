@@ -6389,6 +6389,32 @@ test('Marengo brings Boudet back before Kellermann cuts into Zach’s column', (
   assert.deepEqual(unit(b, 'ga').pos[20], places.Marengo);
 });
 
+test('Engen distinguishes the reverse at Ehingen from the later entry into Engen', () => {
+  const b = studies.get('engen');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'ri').pos[2], places.Watterdingen);
+  assert.deepEqual(unit(b, 'bo').pos[8], places.Ehingen);
+  assert.deepEqual(unit(b, 'li').pos[8], places.Orchards);
+  assert.deepEqual(unit(b, 'bo').pos[9], places.Mühlhausen);
+  assert.deepEqual(unit(b, 'gn').pos[9], places.Ehingen);
+  assert.deepEqual(unit(b, 'ne').pos[12], places.Stetten);
+  assert(passes(scenes[13].paths.br, places['Western wood']));
+  assert.deepEqual(unit(b, 'ja').pos[14], places.Engen);
+  assert.deepEqual(unit(b, 'bo').pos[14], places.Outskirts);
+});
+
+test('Stockach separates Molitor, the two hussar regiments and the late 38th', () => {
+  const b = studies.get('stockach-1800');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'mo').pos[3], places.Wahlwies);
+  assert.deepEqual(unit(b, 'la').pos[4], places['Bodman heights']);
+  assert.deepEqual(unit(b, 'va').pos[4], places['Lake road']);
+  for (const id of ['ei', 'ni']) assert(passes(scenes[7].paths[id], places.Stockach));
+  assert(passes(scenes[8].paths.ei, places.Pursuit));
+  assert.deepEqual(unit(b, 'go').pos[8], places.Eigeltingen);
+  assert.deepEqual(unit(b, 'go').pos[9], places.Nellenburg);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

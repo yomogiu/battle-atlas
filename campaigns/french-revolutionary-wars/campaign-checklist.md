@@ -127,7 +127,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Great St Bernard and Fort Bard](battles/1800/bard.json)
 - [x] [Montebello](battles/1800/montebello.json)
 - [x] [Marengo](battles/1800/marengo.json)
-- [ ] Engen and Stockach
+- [x] [Engen and Stockach](battles/1800/engen.json)
 - [ ] Messkirch
 - [ ] Biberach
 - [ ] Höchstädt
