@@ -1964,6 +1964,14 @@ At Genola the 93rd and 105th agree with the list for Victor dated 17 October. Th
 
 At the Stura compare the bridge at Cuneo on the 3rd with the absence of any permanent passage behind the rear guard on the 5th. The short path into the water represents the attempt to escape. Bentinck and Jomini give different prisoner counts and neither provides a measured crossing site.
 
+### Landing at Callantsoog, 27–30 August 1799
+
+[Through the dunes at Groote Keeten](battles/1799/callantsoog.json) starts offshore. Look down the beach as Crass follows the British right out of the dunes. The fleet can fire along the beach, while the infantry at the gap have to fight without field pieces. The boats and the companies forming from them appear separately.
+
+The position of the 23rd and 55th on the right is Fortescue’s inference. Their assignment to Macdonald’s reserve comes from Abercromby’s report and differs from the late August brigade list. The file headed Flanders 1794 includes a Helder order whose sequence fits the 1799 expedition.
+
+The earlier map preserves the tidal paths before reclamation of the Koegras. Watch the garrison leave by the flats while Moore moves up the dunes. The Nieuwediep vessels surrendered on the 28th. Story’s squadron surrendered farther east at the Vlieter on the 30th, beyond the map.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

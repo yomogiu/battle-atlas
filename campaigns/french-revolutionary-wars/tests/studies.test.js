@@ -6232,6 +6232,18 @@ test('Genola keeps Duhesme separate and distinguishes the bridge from the flight
   assert(passes(scenes[13].paths.sw, places['Unbridged bank']));
 });
 
+test('Callantsoog separates the landing from the two naval surrenders', () => {
+  const b = studies.get('callantsoog');
+  const { scenes, places, terrain } = b.pack;
+  assert.equal(terrain.dunes.length, 2);
+  assert(passes(scenes[1].paths.bo, places['First boats']));
+  assert(passes(scenes[10].paths.ha, places.Nieuwediep));
+  assert(passes(scenes[11].paths.mo, places.Huisduinen));
+  assert.deepEqual(unit(b, 'mo').pos[11], places['The Helder']);
+  assert(scenes[12].exit.includes('fl'));
+  assert(scenes[14].exit.includes('ne'));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

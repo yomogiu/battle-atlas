@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 696 studies contain 35,051 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 697 studies contain 35,140 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 235 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 239 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,8 +15,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 235 
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
-| [1799](oob/1799.md) | 18 | 9 | 5 | 4 |
-| **Total** | 696 | 125 | 498 | 73 |
+| [1799](oob/1799.md) | 19 | 10 | 5 | 4 |
+| **Total** | 697 | 126 | 498 | 73 |
 
 ## 1792
 
@@ -732,6 +732,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 235 
 - [Battle of the Trebbia](oob/1799.md#trebbia) · 17–20 June 1799
 - [Battle of Aboukir](oob/1799.md#aboukir) · 14 July – 2 August 1799
 - [Battle of Novi](oob/1799.md#novi) · 15 August 1799
+- [Landing at Callantsoog](oob/1799.md#callantsoog) · 27–30 August 1799
 - [St Gotthard and the Devil’s Bridge](oob/1799.md#gothard) · 24–26 September 1799
 - [Passage of the Linth](oob/1799.md#linth) · 25–26 September 1799
 - [Second Battle of Zürich](oob/1799.md#zurich-second) · 25–26 September 1799
