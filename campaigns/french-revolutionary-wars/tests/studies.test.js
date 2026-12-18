@@ -6430,6 +6430,19 @@ test('Messkirch holds Montrichard until Molitor attacks and keeps a second front
   assert.deepEqual(unit(b, 'rc').pos[14], places.Boll);
 });
 
+test('Biberach sends the 13th and 17th through town after the infantry and hussars ford the Riß', () => {
+  const b = studies.get('biberach-1800');
+  const { places, scenes, terrain } = b.pack;
+  assert(passes(scenes[5].paths.ri, places.Ford));
+  for (const id of ['ln', 'hu']) assert(passes(scenes[6].paths[id], places.Ford));
+  assert.equal(bridgeType(terrain.bridges[1], 6), 'ford');
+  assert.equal(bridgeType(terrain.bridges[1], 7), 'absent');
+  assert(passes(scenes[7].paths.dr, places['Town bridge']));
+  assert.deepEqual(unit(b, 'dr').pos[7], places['Memmingen road']);
+  assert.deepEqual(unit(b, 'br').pos[8], places.Mettenberg);
+  assert(passes(scenes[10].paths.bn, places['Northern crossing']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

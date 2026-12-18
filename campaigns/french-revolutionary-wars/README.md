@@ -2056,6 +2056,12 @@ The two engagements overlap. As Lecourbe captures the stores and gains the roads
 
 The meeting of the two French attacks in Messkirch left a second struggle undecided. Look west as the grenadiers leave Rohrdorf, Wrede descends from Buchheim and the forces coming by Bietingen and Schwandorf reach the flank of the French reserve. Azan questions whether all these attacks were parts of one planned wheel. Each has its own approach here. The last French division divides at Krumbach, reinforcing Delmas and moving by Boll against the exposed end of the attack.
 
+### Second Biberach, 9 May 1800
+
+[Two ways over the Riß](battles/1800/biberach-1800.json) returns to the ground of [October 1796](battles/1796/biberach.json). The Austrian force west of the river once again has to get back through the town. This time Saint-Cyr’s troops follow it over the bridge and climb towards Mettenberg.
+
+Watch the ford near Rißegg. Three battalions wade first, the 4th and 100th follow, and the 5th Hussars barely make it through. The ford disappears when Richepanse sends his remaining cavalry by the bridge. Azan and the 10 May return identify the 17th Dragoons and 13th Cavalry. Their detour brings them onto the Austrian right, leaving the road east open. Bonamy’s crossing at Warthausen belongs to the separate march of Ney’s division.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
