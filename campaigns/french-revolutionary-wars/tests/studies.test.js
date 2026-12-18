@@ -6490,6 +6490,24 @@ test('At Hohenlinden the 48th turns west while Walther holds and the Poles relie
   assert.deepEqual(unit(b, 'rs').pos.at(-1), places.Wasserburg);
 });
 
+test('The diversion at Pozzolo precedes the main passage above Borghetto', () => {
+  const b = studies.get('mincio-1800');
+  const { places, scenes, terrain } = b.pack;
+  const phase = (n) => terrain.bridges.map(span => bridgeType(span, n - 1));
+  assert.deepEqual(phase(2), ['ferry', 'absent', 'timber', 'absent', 'absent']);
+  assert.deepEqual(phase(3), ['pontoon', 'absent', 'timber', 'absent', 'absent']);
+  assert.deepEqual(unit(b, 'fl').pos[2], places['Borghetto road']);
+  assert(passes(scenes[8].paths.co, [-6, 59]));
+  assert(passes(scenes[10].paths.ga, [6, 59]));
+  assert.deepEqual(phase(12), ['pontoon', 'timber', 'timber', 'ferry', 'absent']);
+  assert.deepEqual(phase(13).slice(-2), ['pontoon', 'absent']);
+  assert.deepEqual(phase(15).slice(-2), ['pontoon', 'pontoon']);
+  assert.deepEqual(unit(b, 'ds').pos[13], places['Wood below Salionze']);
+  assert.deepEqual(unit(b, 'bo').pos[15], places['Heights of Valeggio']);
+  assert(scenes[17].exit.includes('bp'));
+  assert.deepEqual(unit(b, 'le').pos[17], places.Bridgehead);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

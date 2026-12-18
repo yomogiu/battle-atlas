@@ -133,7 +133,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Höchstädt](battles/1800/hochstadt.json)
 - [x] [Ampfing](battles/1800/ampfing.json)
 - [x] [Hohenlinden](battles/1800/hohenlinden.json)
-- [ ] Crossing of the Mincio
+- [x] [Crossing of the Mincio](battles/1800/mincio-1800.json)
 
 ## 1801
 

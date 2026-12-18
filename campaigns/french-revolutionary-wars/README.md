@@ -2080,6 +2080,12 @@ The French army list of 22 November gives Bastoul the reserve. The report says H
 
 The French report points towards Albaching for the troops that cut off Drouet. A later narrative identifies grenadiers detached by Kollowrat. The map marks the break without assigning a regiment. At Maitenbeth Walther stays with the 8th while Richepanse takes the 48th west. The two French patrols that recognize each other inside the forest explain the loss of the Austrian centre. The scenes at Saint Christoph and Tading return to fighting that overlapped the action on the highway.
 
+### The Mincio, 25–27 December 1800
+
+[Pozzolo, Monzambano and the heights of Valeggio](battles/1800/mincio-1800.json) follows the same river as [Borghetto in 1796](battles/1796/borghetto.json). On Christmas morning Dupont’s diversion becomes a battle before the main crossing can begin. Maçon’s skirmishers cross in boats. The pontoon bridge carries Watrin and Monnier before a second span on trestles becomes available. The bend shown on the plan of Pozzolo explains how the batteries could fire into the flank of attacks on the dike while remaining west of the Mincio.
+
+The December return lists the 6th Light and 22nd with Monnier. Jomini places the 6th alongside Watrin’s 28th and 40th and the 22nd watching the Borghetto road. His text also differs from the return on Lesuire’s brigade. The replay leaves possession of Pozzolo open when the firing stops because Oudinot and Bellegarde both claimed it. Follow Suchet’s troops back over the lower bridges to see how they reached the upper crossing. Bellegarde’s account of the loss of the heights explains Hohenzollern’s move to cover the Villafranca road.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
