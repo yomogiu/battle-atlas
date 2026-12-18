@@ -6108,6 +6108,22 @@ test('Second Zürich separates the ferry from the bridge and the two entries int
   assert(passes(scenes[21].paths.ma, places['Limmat bridge']));
 });
 
+test('On the Linth the swimmers precede the ferry and Grynau is repaired twice', () => {
+  const b = studies.get('linth');
+  const { scenes, terrain, places } = b.pack;
+  const [swim, grynau] = terrain.bridges;
+  assert.equal(bridgeType(swim, 3), 'swim');
+  assert(passes(scenes[3].paths.ds, places.Swimmers));
+  assert.equal(bridgeType(swim, 4), 'absent');
+  assert.deepEqual([9, 10, 12, 13].map(i => bridgeType(grynau, i)), ['broken', 'timber', 'broken', 'timber']);
+  assert(passes(scenes[11].paths.ld, places.Grynau));
+  assert(passes(scenes[13].paths.lp, places.Grynau));
+  assert.equal(unit(b, 'fy').pos[15], null);
+  assert(unit(b, 'fy').pos[16]);
+  assert(passes(scenes[18].paths.tu, places['Amden heights']));
+  assert(passes(scenes[18].paths.wg, places['Weesen bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

@@ -107,7 +107,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Winterthur](battles/1799/winterthur.json)
 - [x] [First Zürich](battles/1799/zurich-first.json)
 - [x] [Second Zürich](battles/1799/zurich-second.json)
-- [ ] Linth crossing
+- [x] [Linth crossing](battles/1799/linth.json)
 - [ ] St Gotthard and the Devil’s Bridge
 - [ ] Muotatal and the withdrawal through Glarus
 - [ ] Magnano
