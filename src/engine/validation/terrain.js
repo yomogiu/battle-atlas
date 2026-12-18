@@ -40,7 +40,7 @@ function crossingCheck(type, key, scenes) {
 }
 
 function terrainCheck(spec, presets, scenes) {
-  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes marshes shoals hills rivers roads causeways woods farms mills churches bridges walls hedges vines ditches earthworks ice');
+  obj(spec, 'terrain', 'seed preset surface sea islands coasts lakes marshes shoals relief hills rivers roads causeways woods farms mills churches bridges walls hedges vines ditches earthworks ice');
   if (spec.preset !== undefined) {
     check(
       presets.has(slug(spec.preset, 'Terrain preset')) && Object.keys(spec).length === 1,
@@ -49,6 +49,13 @@ function terrainCheck(spec, presets, scenes) {
     return;
   }
   if ('sea' in spec) check(typeof spec.sea === 'boolean', 'sea must be true or false.');
+  if ('relief' in spec) {
+    const rows = list(spec.relief, 'relief', 2, 61);
+    for (const [i, row] of rows.entries()) {
+      const key = 'relief[' + i + ']';
+      for (const h of list(row, key, rows.length)) num(h, key, 0, 35);
+    }
+  }
   if ('surface' in spec)
     check(['upland', 'alpine', 'snow', 'delta', 'arid'].includes(spec.surface), 'Choose an upland, alpine, snow, delta or arid surface.');
   const coastPoints = shoreCheck(spec, 'coasts');

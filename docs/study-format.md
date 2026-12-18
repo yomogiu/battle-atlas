@@ -25,6 +25,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | Shape | Values |
 | --- | --- |
 | hills | [east,south,east radius,south radius,height]. Negative height creates a hollow. |
+| relief | Optional square grid of heights from 0 to 35, with 2–61 rows. The first row runs west to east from [−150,−150] to [150,−150]. The last ends at [150,150]. Samples are evenly spaced. The field interpolates between them, adds any hills and slopes down to lake and sea edges. |
 | surface | Optional ground cover. Use `upland` for mountain pasture and exposed rock, `alpine` for snow on the upper slopes or `snow` for winter snow down to the valley floor. Use `delta` for cultivated Nile floodplain or `arid` for sand and bare ridges. Both of these draw palms, flat roofs and silt banks. Omit for the usual fields. Cover has no effect on elevation, tree positions or movement. Specify `ice` separately for any frozen water. |
 | woods | [east,south,east radius,south radius,tree count] |
 | roads, rivers | [width,[east,south],[east,south],…] |

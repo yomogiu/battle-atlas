@@ -1,6 +1,6 @@
 import { drawBridge } from './bridges.js';
 import { attachChanges } from './changes.js';
-import { TAU, clamp, cos, floor, max, mix, randomSource, sin, sqrt } from '../math.js';
+import { TAU, clamp, cos, floor, max, min, mix, randomSource, sin, sqrt } from '../math.js';
 import { cap, grass, limestone, fieldPalette, palmArt, sand, shadeGrass, shoal, silt, water, winterBank } from '../rendering/materials.js';
 import { church, courtyardHouse, house, postMill } from './buildings.js';
 import { coastMesh, landDepth, regionCover } from './coast.js';
@@ -13,6 +13,19 @@ const earthProfile = [[-1.65, 0.11], [-0.88, 0.92], [-0.56, 0.15], [0.56, 0.15],
 const drainProfile = [[-1, 0.09], [-0.6, 0.48], [-0.35, 0.09], [0.35, 0.09], [0.6, 0.48], [1, 0.09]];
 const vineProfile = [[-0.3, 0], [-0.65, 0.5], [-0.4, 1.08], [0.4, 1.08], [0.65, 0.5], [0.3, 0]];
 
+// Rows run north to south. The apron outside the playable square inherits
+// the nearest edge so the horizon stays continuous during a pan or rotation.
+function gridHeight(rows, x, z) {
+  const n = rows.length - 1;
+  const u = clamp((x + 150) * n / 300, 0, n);
+  const v = clamp((z + 150) * n / 300, 0, n);
+  const i = min(floor(u), n - 1);
+  const j = min(floor(v), n - 1);
+  const north = mix(rows[j][i], rows[j][i + 1], u - i);
+  const south = mix(rows[j + 1][i], rows[j + 1][i + 1], u - i);
+  return mix(north, south, v - j);
+}
+
 // Terrain motifs in atlas coordinates. Each field is generated once per visit.
 // Explicit landforms take precedence over procedural field and tree decoration.
 function makeField(spec, step = 0) {
@@ -24,6 +37,7 @@ function makeField(spec, step = 0) {
     bridges = spec.bridges || [];
   function height(x, z, depth) {
     let y = 0.1;
+    if (spec.relief) y += gridHeight(spec.relief, x, z);
     for (const [a, b, rx, rz, h] of hills) y += h * Math.exp(-(((x - a) / rx) ** 2 + ((z - b) / rz) ** 2));
     return depth >= 6 ? y : mix(0.1, y, clamp(depth / 6, 0, 1));
   }
@@ -35,7 +49,7 @@ function makeField(spec, step = 0) {
   const H = (W.terrain = traced
     ? (x, z) => height(x, z, landDepth(spec, x, z))
     : (x, z) => height(x, z, 6));
-  W.hasRelief = hills.length > 0;
+  W.hasRelief = hills.length > 0 || !!spec.relief;
   const surface = spec.surface && groundSurface(spec.surface);
   const warm = spec.surface === 'delta' || spec.surface === 'arid';
   if (warm) W.canopy = palmArt;
