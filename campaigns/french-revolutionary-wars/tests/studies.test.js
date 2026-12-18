@@ -6046,6 +6046,23 @@ test('Feldkirch separates the Nofels ford, the Tisis road and the wooded approac
   assert(passes(scenes[15].paths.je, places.Tisis));
 });
 
+test('Winterthur depends on the restored Andelfingen bridge and the lower crossing at Pfungen', () => {
+  const b = studies.get('winterthur');
+  const { scenes, terrain, places } = b.pack;
+  assert(passes(scenes[1].paths.es, places['Thur ford']));
+  assert(passes(scenes[3].paths.gp, places['Bridge at Andelfingen']));
+  assert.equal(bridgeType(terrain.bridges[0], 4), 'broken');
+  assert(passes(scenes[5].paths.ny, places['Pfyn bridge']));
+  assert(passes(scenes[8].paths.li, places['Murg bridge']));
+  assert(passes(scenes[11].paths.si, places['Pfyn bridge']));
+  assert.equal(bridgeType(terrain.bridges[0], 16), 'broken');
+  assert.equal(bridgeType(terrain.bridges[0], 17), 'timber');
+  assert(passes(scenes[17].paths.ch, places['Bridge at Andelfingen']));
+  assert(passes(scenes[20].paths.hm, places['Töss bridge']));
+  assert.deepEqual(unit(b, 'hm').pos[20], places.Dättnau);
+  assert(passes(scenes[23].paths.na, places['Pfungen bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

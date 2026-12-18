@@ -104,7 +104,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Ostrach](battles/1799/ostrach.json)
 - [x] [Stockach](battles/1799/stockach.json)
 - [x] [Feldkirch](battles/1799/feldkirch.json)
-- [ ] Winterthur
+- [x] [Winterthur](battles/1799/winterthur.json)
 - [ ] First Zürich
 - [ ] Second Zürich
 - [ ] Linth crossing
