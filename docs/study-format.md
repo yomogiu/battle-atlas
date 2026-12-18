@@ -31,6 +31,7 @@ Use [east,south] points, north up. The origin is the field centre. Start within 
 | roads, rivers | [width,[east,south],[east,south],…] |
 | causeways | Same path format as roads. Width is the flat top of an embankment with sloping sides. Each end descends to ground level. Break the path at each bridge and continue it on the opposite bank. |
 | marshes | Outline wet meadows, reed beds or flooded pasture with polygons in the same format as coasts. Use up to 24 polygons and 320 points for marshes. They change the ground cover on land. Rivers and lakes still define the open water. |
+| dunes | Outline sandy ground with up to 24 polygons and 320 points in the same format as marshes. Add hills or relief for the heights. Marshes can mark wet hollows within the dunes. Water and beach edges stay in place. |
 | ice | [river number, first scene, last scene]. Use 0 for the sea and all lakes together. |
 | bridges | [east1,south1,east2,south2,width,optional type] |
 | walls | [east1,south1,east2,south2,optional breach scene] |

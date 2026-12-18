@@ -66,8 +66,9 @@ function makeField(spec, step = 0) {
       freezable.push(surfaceFace);
     }
   }
-  // Apply wet meadows only to the dry ground left by the shoreline pass.
-  const cover = spec.marshes?.length ? regionCover(spec.marshes, marshMaterial(), face) : face;
+  // Clip ground cover to land, with wet hollows taking precedence over dunes.
+  const meadow = spec.marshes?.length ? regionCover(spec.marshes, marshMaterial(), face) : face;
+  const cover = spec.dunes?.length ? regionCover(spec.dunes, sand, meadow) : meadow;
   const sea = spec.shoals?.length ? regionCover(spec.shoals, shoal, face) : face;
   function drawGround(material) {
     if (material === water) return sea;

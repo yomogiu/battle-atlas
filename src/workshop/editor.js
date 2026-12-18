@@ -529,6 +529,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
             ['roads', 'Road'],
             ['causeways', 'Raised causeway'],
             ['marshes', 'Marsh or wet meadow'],
+            ['dunes', 'Sand dunes'],
             ['rivers', 'River'],
             ['lakes', 'Lake or pond'],
             ...(working.terrain?.sea || working.terrain?.rivers?.length || working.terrain?.lakes?.length
@@ -562,6 +563,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
                   roads: [4, [-80, 3], [80, 3]],
                   causeways: [4, [-50, 7], [-15, 7], [9, 1], [42, 3]],
                   marshes: [[-34, 1], [-14, -18], [27, -10], [34, 13], [5, 20], [-21, 23]],
+                  dunes: [[-35, -25], [-18, -22], [-12, 5], [-16, 23], [-30, 27], [-27, 1]],
                   rivers: [8, [0, -80], [0, 80]],
                   ice: [spec.rivers?.length ? 1 : 0, 1, working.scenes.length],
                   lakes: [[-16, 0], [-8, -8], [11, -7], [16, 4], [0, 10], [-12, 7]],
@@ -616,6 +618,7 @@ export function createWorkshop({ atlas, compile, starterPack, loadStudy, setBatt
         roads: 'Width, then points',
         causeways: 'Width across the top, then points. End at each bridge approach.',
         marshes: 'Outline wet ground with at least three points. The last connects to the first.',
+        dunes: 'Outline the sand with at least three points. Add hills to shape the ridges.',
         rivers: 'Width, then points',
         ice: 'River number, first scene, last scene. Count from one. Use zero for the sea and all lakes.',
         lakes: 'Trace the shore with at least three points. The last connects to the first.',

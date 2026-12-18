@@ -72,3 +72,32 @@ test('causeways and marshes reject malformed or excessive geometry', () => {
   assert.throws(() => field({ marshes: [[[0, 0], [1, 1], [2, 2]]] }), /area/);
   assert.throws(() => field({ marshes: Array(25).fill(marsh) }), /marshes/);
 });
+
+test('dune sand follows the slopes up from the beach and leaves the hollows wet', () => {
+  const coast = [[-30, -45], [24, -45], [24, 45], [-30, 45]];
+  const dunes = [[-45, -25], [8, -25], [8, 25], [-45, 25]];
+  const hollow = [[-12.5, -10], [-2.5, -10], [-2.5, 10], [-12.5, 10]];
+  const terrain = { sea: true, coasts: [coast], hills: [[-20, 2, 6, 13, 6]] };
+  const w = field({ ...terrain, dunes: [dunes], marshes: [hollow] });
+  const highSand = w.faces.filter(f => f.tex === sand && f.p.some(([, , h]) => h > 4));
+  assert.ok(highSand.length > 0);
+  assert.ok(w.faces.some(f => f.tex === marshMaterial()));
+  for (const f of w.faces.filter(f => f.tex === sand)) {
+    for (const [x, z] of f.p) {
+      assert.ok(x >= -30 - 1e-8);
+      assert.ok(x <= -12.5 || x >= -2.5 || z <= -10 || z >= 10);
+    }
+  }
+  const plain = field(terrain);
+  assert.equal(w.terrain(-20, 2), plain.terrain(-20, 2));
+  assert.deepEqual(w.faces.filter(f => f.tex === water), plain.faces.filter(f => f.tex === water));
+});
+
+test('dune outlines also work inland and share the limits on ground cover', () => {
+  const w = field({ dunes: [marsh] });
+  assert.ok(w.faces.some(f => f.tex === sand));
+  assert.throws(() => field({ dunes: [[[0, 0], [1, 1]]] }), /dunes/);
+  assert.throws(() => field({ dunes: Array(25).fill(marsh) }), /dunes/);
+  const loop = Array.from({ length: 20 }, (_, i) => [Math.cos(i), Math.sin(i)]);
+  assert.throws(() => field({ dunes: Array(17).fill(loop) }), /dune points/);
+});
