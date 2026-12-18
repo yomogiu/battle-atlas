@@ -6124,6 +6124,27 @@ test('On the Linth the swimmers precede the ferry and Grynau is repaired twice',
   assert(passes(scenes[18].paths.wg, places['Weesen bridge']));
 });
 
+test('The two Reuss crossings at St Gotthard precede the makeshift repair and retreat past Amsteg', () => {
+  const b = studies.get('gothard');
+  const { scenes, places, terrain } = b.pack;
+  assert.equal(terrain.relief.length, 61);
+  for (const row of terrain.relief) assert.equal(row.length, 61);
+  const field = b.build();
+  assert(field.terrain(...places.Hospice) > field.terrain(...places.Airolo));
+  assert(field.terrain(...places.Bäzberg) > field.terrain(...places.Andermatt));
+  assert(passes(scenes[6].paths.gu, places['Hospental bridge']));
+  assert(passes(scenes[8].paths.rs, places['Devil’s Bridge']));
+  assert.equal(bridgeType(terrain.bridges[0], 9), 'broken');
+  assert(passes(scenes[9].paths.lc, places['Night ford']));
+  assert(passes(scenes[13].paths.vo, places['Upper ford']));
+  assert.equal(bridgeType(terrain.bridges[0], 14), 'beams');
+  assert(passes(scenes[14].paths.ba, places['Devil’s Bridge']));
+  assert(passes(scenes[17].paths.da, places['Torrent bridge']));
+  assert.equal(bridgeType(terrain.bridges[5], 18), 'broken');
+  assert(passes(scenes[19].paths.su, places['Torrent bridge']));
+  assert.equal(bridgeType(terrain.bridges[6], 21), 'broken');
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
