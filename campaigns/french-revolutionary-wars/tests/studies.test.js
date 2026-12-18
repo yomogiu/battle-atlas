@@ -6332,6 +6332,30 @@ test('Genoa separates the two sorties, the capture of the galley and the evacuat
   assert.deepEqual(unit(b, 'vo').pos[17], places['To the Bocchetta']);
 });
 
+test('Lannes precedes the First Consul over the Great St Bernard while Chabran comes from the west', () => {
+  const b = studies.get('great-st-bernard');
+  const { places, scenes } = b.pack;
+  assert(passes(scenes[1].paths.la, places['Great St Bernard']));
+  assert.deepEqual(unit(b, 'la').pos[1], places['Saint-Rhémy']);
+  assert.deepEqual(unit(b, 'be').pos[2], places.Aosta);
+  assert.deepEqual(unit(b, 'na').pos[4], places.Martigny);
+  assert(passes(scenes[5].paths.na, places['Great St Bernard']));
+  assert(passes(scenes[4].paths.ch, places.Villeneuve));
+  assert.deepEqual(unit(b, 'cm').pos[7], places.Aosta);
+});
+
+test('Bard separates the mountain bypass, two gun routes and the later breach', () => {
+  const b = studies.get('bard');
+  const { places, scenes, terrain } = b.pack;
+  assert(passes(scenes[2].paths.la, places.Albard));
+  assert.deepEqual(unit(b, 'ri').pos[2], places.Albard);
+  assert(passes(scenes[5].paths.li, places['Cou ridge']));
+  assert(passes(scenes[6].paths.lo, places['Foot of the wall']));
+  for (const id of ['ma', 'tr']) assert(passes(scenes[7].paths[id], places['The street']));
+  assert.deepEqual(unit(b, 'ar').pos[9], places['Church battery']);
+  assert.equal(terrain.walls.filter(w => w[4] === 10).length, 1);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

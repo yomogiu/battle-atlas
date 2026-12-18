@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 704 studies contain 35,806 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 706 studies contain 35,904 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 259 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 261 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -16,8 +16,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 259 
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
 | [1799](oob/1799.md) | 23 | 13 | 6 | 4 |
-| [1800](oob/1800.md) | 3 | 1 | 2 | 0 |
-| **Total** | 704 | 130 | 501 | 73 |
+| [1800](oob/1800.md) | 5 | 2 | 3 | 0 |
+| **Total** | 706 | 131 | 502 | 73 |
 
 ## 1792
 
@@ -749,3 +749,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 259 
 - [Battle of Heliopolis](oob/1800.md#heliopolis) · 17–20 March 1800
 - [The break at Savona](oob/1800.md#liguria-1800) · 5–19 April 1800
 - [Siege of Genoa](oob/1800.md#genoa-siege) · 20 April – 5 June 1800
+- [Great St Bernard Pass](oob/1800.md#great-st-bernard) · 14–24 May 1800
+- [Fort Bard](oob/1800.md#bard) · 18 May – 1 June 1800

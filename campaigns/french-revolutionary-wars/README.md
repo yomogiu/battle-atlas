@@ -2022,6 +2022,14 @@ The 6 April army order repeats the 62nd Line with the same strength under two br
 
 At sea the two markers for La Prima follow a single galley before and after capture. Keith’s report from Minotaur explains how Beaver detected the galley during the bombardment. The harbour follows Luffman’s 1801 plan with the gap between the moles enlarged. The last scene separates the land column, the passage of headquarters to Antibes and the slower evacuation of the rest of the force. The 8,000 in the negotiations were the number permitted to depart by land.
 
+### Great St Bernard and Bard, May–June 1800
+
+[Great St Bernard Pass](battles/1800/great-st-bernard.json) follows the advance guard, field pieces, ammunition train and later divisions from the Rhône to Aosta. Chabran took the Little St Bernard to the west. Berthier’s report of entering Aosta on 26 Floréal and the operations report of 28 May support an initial crossing by Lannes on 15 May. The bulletin of 24 May puts it a day later. Jomini dates the departure from Saint-Pierre later still. The correspondence also explains why seemingly contradictory accounts of the guns can both describe the march. The first parties were over the divide several days before the 24th Light, 43rd and 96th Line bivouacked in the snow with their own artillery.
+
+[Fort Bard](battles/1800/bard.json) shows the old fort above the street and the road out towards Donnas. The infantry and cavalry took the path through Albard. Two 4-pounders were carried over the Cou ridge. The field train went through the village at night. Follow those guns past the lower work, then watch the battery of two 12-pounders that Chabran put in a church. The 3 June bulletin credits it with the breach. The road reopened behind the army on 1 June.
+
+The upper work and the gorge are enlarged. Jomini describes the old masonry enclosure and protected batteries. The fortress now on the spur dates to the subsequent rebuilding. The approach paths, the church battery’s exact position and the side of the enclosure breached are approximate.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
