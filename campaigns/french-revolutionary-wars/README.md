@@ -2068,6 +2068,12 @@ Watch the ford near Rißegg. Three battalions wade first, the 4th and 100th foll
 
 Laval goes east towards Donauwörth while the main effort swings west through Höchstädt. The 37th follows the river road and Merlin’s cuirassiers come through Schretzheim. In the evening fighting, distinguish the 9th Hussars, driven back with the carabiniers, from the 9th Cavalry held back for the flank attack. The western passages at Dillingen and Lauingen reopen as the centre joins in. The last movements are compressed. Jomini places the retreat across the Brenz at ten, while the French report describes fighting at eleven.
 
+### Ampfing, 1 December 1800
+
+[Grenier keeps the road to Haag open](battles/1800/ampfing.json) begins with Hardy filling the gap left by Legrand’s difficult approach. The French report and the account of the Austrian army printed in the same volume describe three axes. Baillet moves towards Dorfen along the Isen, Archduke John takes the main road, and Riesch attacks Aschau. The 25 November return describes the earlier organization of the army. A later two-column narrative assigns the attacks differently.
+
+The French army list of 22 November gives Bastoul the reserve. The report says Hardy assumed command on 30 November. His wound and Bastoul’s return are shown as a change of command within one division. The fight for two guns at Haigerloh is separate from the later ride of the 2nd Dragoons back through the defile to cover the gun teams. Boyer’s fresh brigade at Sachsenstätt buys time for the retreating battalions to pass through.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

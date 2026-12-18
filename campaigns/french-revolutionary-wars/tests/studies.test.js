@@ -6463,6 +6463,18 @@ test('Höchstädt opens the Danube in stages before the evening crossings on the
   assert.deepEqual(unit(b, 'mt').pos[13], places.Gundelfingen);
 });
 
+test('Ampfing changes command once and sends the dragoons back before the guns escape', () => {
+  const b = studies.get('ampfing');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'ds').pos[0], places['Aschau am Inn']);
+  assert.deepEqual(unit(b, 'au').pos[3], places.Rattenkirchen);
+  assert(scenes[5].exit.includes('ha'));
+  assert.deepEqual(scenes[5].paths.bs[0].slice(1), unit(b, 'ha').pos[4]);
+  for (const id of ['dg', 'cp']) assert(passes(scenes[7].paths[id], places['Ridge exit']));
+  assert.deepEqual(unit(b, 'by').pos[8], places.Sachsenstätt);
+  assert.deepEqual(unit(b, 'gj').pos[9], places.Ramsau);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

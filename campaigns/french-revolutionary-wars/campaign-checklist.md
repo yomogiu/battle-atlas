@@ -131,7 +131,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Messkirch](battles/1800/messkirch.json)
 - [x] [Biberach](battles/1800/biberach-1800.json)
 - [x] [Höchstädt](battles/1800/hochstadt.json)
-- [ ] Ampfing
+- [x] [Ampfing](battles/1800/ampfing.json)
 - [ ] Hohenlinden
 - [ ] Crossing of the Mincio
 
