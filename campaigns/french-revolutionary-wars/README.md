@@ -1972,6 +1972,14 @@ The position of the 23rd and 55th on the right is Fortescue’s inference. Their
 
 The earlier map preserves the tidal paths before reclamation of the Koegras. Watch the garrison leave by the flats while Moore moves up the dunes. The Nieuwediep vessels surrendered on the 28th. Story’s squadron surrendered farther east at the Vlieter on the 30th, beyond the map.
 
+### The Zijpe, 1–10 September 1799
+
+[Three attacks on the Zijpe](battles/1799/krabbendam.json) follows the line south from the Schagen road to Krabbendam and back northwest to the coast. Compare the original assignments of the two Batavian divisions with the roads they actually took after meeting near Eenigenburg.
+
+The British had to move men between posts divided by water. The temporary absence of the second battalion of the 20th left the first with five companies at the angle. The houses occupied by Dutch skirmishers and the defended passage are shown separately. Control of the former gave no assurance of crossing the canal.
+
+Abercromby’s dispatch of 11 September provides the names of the defending officers. Fortescue gives the sequence of the battalions. Jomini describes the changes of direction imposed on the attackers. The later September lists disagree on one of Macdonald’s regiments.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

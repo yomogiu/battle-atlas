@@ -6244,6 +6244,17 @@ test('Callantsoog separates the landing from the two naval surrenders', () => {
   assert(scenes[14].exit.includes('ne'));
 });
 
+test('Krabbendam separates the houses from the dike and recalls the second battalion', () => {
+  const b = studies.get('krabbendam');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[4].paths.bo, places.Junction));
+  assert.deepEqual(unit(b, 'bo').pos[4], places.Eenigenburg);
+  assert.deepEqual(unit(b, 'vt').pos[6], places.Krabbendam);
+  assert.deepEqual(unit(b, 'sm').pos[6], [1, -4]);
+  assert.deepEqual(unit(b, 'tw').pos[7], places.Burgerbrug);
+  assert.deepEqual(unit(b, 'mc').pos[8], places['First houses']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
