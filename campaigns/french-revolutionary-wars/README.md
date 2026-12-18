@@ -2012,6 +2012,16 @@ Pajol describes the assault by Reynier’s picked companies while Friant moves b
 
 The September army list is useful for checking names. Its brigade pairings under Friant differ from the squares of 20 March. The records headed 1 and 20 March 1800 that also give dates in Year IX are a year out. Keep those lists for comparison with the operations near Alexandria in 1801.
 
+### Liguria and the siege of Genoa, April–June 1800
+
+[The break at Savona](battles/1800/liguria-1800.json) follows the attempt to reunite the French army. Soult could beat Saint-Julien in the hills and still lose the shore road. Follow Fressinet from the coast to the ridge above Sassello, then look back at the four battalions left at Cogoleto. West of Savona, Suchet’s success at Settepani opened no road through San Giacomo. The two eastern columns came together again at Voltri while the garrison at Savona remained isolated.
+
+The 6 April army order repeats the 62nd Line with the same strength under two brigadiers. The wing return counts it once. Thiébault identifies Cassagne’s men in the retreat across the Polcevera. His account gives 28 Germinal for the fighting over the first bridge in Voltri and the following day for the river crossing. His account and Jomini’s differ over who directed the movement towards Sestri.
+
+[Siege of Genoa](battles/1800/genoa-siege.json) moves in to the valleys on either side of the walls. Compare the counterattack of 30 April, the turn above the Bisagno on 11 May and the failure at Creto two days later. On 13 May Gazan’s 92nd, 97th and 106th went north by the Two Brothers. Soult took a different set of battalions through the Roman Gate. Thiébault identifies both groups and Gachot describes the split near Molassana. The paths to the camps above the valley are approximate.
+
+At sea the two markers for La Prima follow a single galley before and after capture. Keith’s report from Minotaur explains how Beaver detected the galley during the bombardment. The harbour follows Luffman’s 1801 plan with the gap between the moles enlarged. The last scene separates the land column, the passage of headquarters to Antibes and the slower evacuation of the rest of the force. The 8,000 in the negotiations were the number permitted to depart by land.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

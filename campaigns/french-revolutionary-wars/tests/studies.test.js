@@ -6306,6 +6306,32 @@ test('Heliopolis leaves the small square at Matariya and sends Lagrange back to 
   assert.deepEqual(unit(b, 'lg').pos[10], places['Northern gate']);
 });
 
+test('Savona stays isolated as the two French columns rejoin at Voltri', () => {
+  const b = studies.get('liguria-1800');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'ga').pos[4], places.Sassello);
+  assert.deepEqual(unit(b, 'ga').pos[8], places.Pontinvrea);
+  assert(passes(scenes[9].paths.ga, places.Veirera));
+  assert(passes(scenes[10].paths.re, places.Voltri));
+  assert(passes(scenes[11].paths.gd, places.Polcevera));
+  assert.deepEqual(unit(b, 'fo').pos[11], unit(b, 'fo').pos[1]);
+});
+
+test('Genoa separates the two sorties, the capture of the galley and the evacuation', () => {
+  const b = studies.get('genoa-siege');
+  const { places, scenes } = b.pack;
+  assert.deepEqual(unit(b, 'sp').pos[4], places['Two Brothers']);
+  assert.deepEqual(unit(b, 'di').pos[5], places.Diamante);
+  assert.deepEqual(unit(b, 'so').pos[7], places['Monte Fasce']);
+  assert(passes(scenes[9].paths.ga, places['Two Brothers']));
+  assert.deepEqual(unit(b, 'so').pos[10], places['Creto ridge']);
+  assert(scenes[11].exit.includes('so'));
+  assert(scenes[14].exit.includes('lp'));
+  assert.deepEqual(unit(b, 'ma').pos[16], places['River bridge']);
+  assert.deepEqual(unit(b, 'ga').pos[17], places['Road to Voltri']);
+  assert.deepEqual(unit(b, 'vo').pos[17], places['To the Bocchetta']);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
