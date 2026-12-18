@@ -6269,6 +6269,18 @@ test('Bergen gives the four columns distinct objectives and waits for the repair
   assert.deepEqual(unit(b, 'ff').pos[17], [131, 60]);
 });
 
+test('Alkmaar distinguishes the two avenues, seizure of the road and occupations on 3 October', () => {
+  const b = studies.get('alkmaar');
+  const { places } = b.pack;
+  assert.deepEqual(unit(b, 'et').pos[6], places.Avenue);
+  assert.deepEqual(unit(b, 'nt').pos[9], places['Shell road']);
+  assert.deepEqual(unit(b, 'ha').pos[10], places['Gun line']);
+  assert.deepEqual(unit(b, 'et').pos[13], places.Bergen);
+  assert.deepEqual(unit(b, 'ab').pos[14], places['Egmond aan Zee']);
+  assert.deepEqual(unit(b, 'es').pos[14], places['Egmond aan den Hoef']);
+  assert.deepEqual(unit(b, 'bu').pos[15], places.Alkmaar);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

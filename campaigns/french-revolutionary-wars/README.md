@@ -1988,6 +1988,14 @@ York reports the capture of Hermann and the wounding and capture of Zherebtsov. 
 
 The order for Abercromby to return and the later order to Pulteney arrive in separate scenes. Fortescue describes the 55th left at Hoorn and the rain during the night march. Jomini puts the start of that retreat on the following morning.
 
+### Alkmaar and Egmond aan Zee, 29 September – 3 October 1799
+
+[From the tide line to the heights of Bergen](battles/1799/alkmaar.json) puts Abercromby on the beach and Macdonald among the dunes. Losing contact forced Moore to detach more and more of his brigade. Look for the 25th ahead of the rest when the French counterattack. Fortescue’s suggested position for this fight is opposite Wimmenum.
+
+At the inland edge York’s longer dispatch identifies the 85th and 27th at two different approaches to Bergen. He makes the advance of the 29th next to Macdonald the signal for the attack that cut the direct road. At the sea the exposed artillery stayed in British hands after Paget’s countercharge.
+
+The British and Russian lists headed Bergen on 2 October refer to this action. The British engagement list leaves out Burrard’s Guards, who appear in the dispatch. The Russian loss return does not fix positions. York’s account of 6 October distinguishes the occupation of Bergen, the two Egmonds and Alkmaar on the 3rd from the fighting on the 2nd.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 699 studies contain 35,333 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 700 studies contain 35,454 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 247 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 249 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,8 +15,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 247 
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
-| [1799](oob/1799.md) | 21 | 11 | 6 | 4 |
-| **Total** | 699 | 127 | 499 | 73 |
+| [1799](oob/1799.md) | 22 | 12 | 6 | 4 |
+| **Total** | 700 | 128 | 499 | 73 |
 
 ## 1792
 
@@ -739,4 +739,5 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 247 
 - [Passage of the Linth](oob/1799.md#linth) · 25–26 September 1799
 - [Second Battle of Zürich](oob/1799.md#zurich-second) · 25–26 September 1799
 - [Muotatal and the retreat through Glarus](oob/1799.md#muotatal) · 27 September – 10 October 1799
+- [Battle of Alkmaar](oob/1799.md#alkmaar) · 29 September – 3 October 1799
 - [Battle of Genola](oob/1799.md#genola) · 3–6 November 1799
