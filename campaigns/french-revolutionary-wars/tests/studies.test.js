@@ -6219,6 +6219,19 @@ test('Novi covers the relief of the right and the blocked hollow way separately'
   assert(passes(scenes[19].paths.mo, places['Riasco bridge']));
 });
 
+test('Genola keeps Duhesme separate and distinguishes the bridge from the flight through the Stura', () => {
+  const b = studies.get('genola');
+  const { scenes, places, terrain } = b.pack;
+  assert(passes(scenes[0].paths.vi, places['Cuneo crossing']));
+  assert.deepEqual(unit(b, 'el').pos[6], places.Genola);
+  assert.deepEqual(unit(b, 'gr').pos[7], places.Centallo);
+  assert(passes(scenes[8].paths.du, places['Maira bridge']));
+  assert(passes(scenes[9].paths.du, places['Varaita bridge']));
+  assert.equal(bridgeType(terrain.bridges[3], 12), 'absent');
+  assert.equal(bridgeType(terrain.bridges[3], 13), 'swim');
+  assert(passes(scenes[13].paths.sw, places['Unbridged bank']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

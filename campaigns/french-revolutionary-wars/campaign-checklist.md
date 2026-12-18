@@ -114,7 +114,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Cassano](battles/1799/cassano.json)
 - [x] [Trebbia](battles/1799/trebbia.json)
 - [x] [Novi](battles/1799/novi.json)
-- [ ] Genola
+- [x] [Genola](battles/1799/genola.json)
 - [ ] Landing at Callantsoog
 - [ ] Bergen
 - [ ] Alkmaar

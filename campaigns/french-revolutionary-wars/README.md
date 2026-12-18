@@ -1956,6 +1956,14 @@ Jomini identifies both the 20th Light under the first attack and the grenadiers 
 
 Macready walked the ridge and described the steep hollow way below Pasturana. Compare the final paths of Grandjean and the guns. One brigade bypassed the village. Fire from men of the Sztáray regiment stopped the leading teams of the convoy. The 74th’s last stand took place on the approach to the blocked descent.
 
+### Genola, 3–6 November 1799
+
+[From Savigliano to the Stura](battles/1799/genola.json) shows both armies taking the offensive on the same roads on the 4th. Bentinck describes three Austrian columns and a force coming back from Savigliano under Ott. Jomini distinguishes Mitrowsky’s movement from San Lorenzo to Savigliano and south to Genola. The second approach exposed Victor’s left. By the time Duhesme took Savigliano back, the two main French divisions were retiring.
+
+At Genola the 93rd and 105th agree with the list for Victor dated 17 October. The 17th Light and 31st Line are shown as the infantry that met the cavalry in Jomini’s account. Their position in the fighting is clearer than their assignment to a particular commander that morning.
+
+At the Stura compare the bridge at Cuneo on the 3rd with the absence of any permanent passage behind the rear guard on the 5th. The short path into the water represents the attempt to escape. Bentinck and Jomini give different prisoner counts and neither provides a measured crossing site.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
