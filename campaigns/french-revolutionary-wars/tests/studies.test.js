@@ -6096,6 +6096,18 @@ test('At First Zürich the diversion to Dübendorf precedes the wading party and
   assert.equal(orderOfBattle.verification.units.hc.roster[0].rating, 'disputed');
 });
 
+test('Second Zürich separates the ferry from the bridge and the two entries into the lower town', () => {
+  const { scenes, terrain, places } = studies.get('zurich-second').pack;
+  assert.equal(bridgeType(terrain.bridges[0], 5), 'absent');
+  assert.equal(bridgeType(terrain.bridges[0], 6), 'pontoon');
+  for (const id of ['hr', 'la', 'ou', 'bt'])
+    assert(passes(scenes[6].paths[id], places['Pontoon bridge']));
+  assert(passes(scenes[19].paths.ko, places.Glattbrugg));
+  assert(passes(scenes[20].paths.mo, places['Sihl gate']));
+  assert(passes(scenes[20].paths.kl, places['Baden gate']));
+  assert(passes(scenes[21].paths.ma, places['Limmat bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
