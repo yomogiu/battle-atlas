@@ -1,6 +1,6 @@
 # Reading an order of battle
 
-The review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md), [the Bastille](../campaigns/french-revolution/research/OOB.md) and [683 French Revolutionary Wars studies](../campaigns/french-revolutionary-wars/research/OOB.md). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
+The review covers [240 American Revolution studies](../campaigns/american-revolution/research/OOB.md), [the Bastille](../campaigns/french-revolution/research/OOB.md) and [684 French Revolutionary Wars studies](../campaigns/french-revolutionary-wars/research/OOB.md). Start with a study’s comparison, then check the particular claim you need. A battle can have a well-documented commander, a disputed total and a largely conjectural arrangement of units.
 
 In the atlas, expand **Order of battle evidence** to see the comparison and the two sides. Select a formation and open **Formation evidence** to see its people, commanders, mapped entries and roster. Numbers in brackets identify sources in the study. Each link has a note about the passage, table or date used. The same numbers travel with **Export order of battle** and the command-line export.
 
@@ -10,20 +10,20 @@ In the atlas, expand **Order of battle evidence** to see the comparison and the 
 
 | Rating | Claims | Interpretation |
 | --- | ---: | --- |
-| Corroborated | 7,110 | Multiple accounts agree. At least two supporting works remain after setting aside Wikipedia and Nafziger. Some accounts may share earlier evidence. |
-| Documented | 37,822 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
+| Corroborated | 7,112 | Multiple accounts agree. At least two supporting works remain after setting aside Wikipedia and Nafziger. Some accounts may share earlier evidence. |
+| Documented | 37,932 | At least one source beyond Wikipedia supports the claim. It may be the only account, or other accounts may depend on it. |
 | Limited | 1,854 | The source covers only part of the claim, a different date, a wider force or a detail still dependent on Wikipedia. |
-| Disputed | 751 | The evidence conflicts. Read the note before using the displayed name, role or number. |
+| Disputed | 753 | The evidence conflicts. Read the note before using the displayed name, role or number. |
 | Illustrative | 461 | A map grouping or representation is a reconstruction. |
 | Unverified | 0 | Reserved for a claim with no adequate citation. |
 
-Of the **47,998 assessments**, 26,636 concern identity or participation, 9,560 concern command, 1,274 concern people or vessels and 10,528 concern named subdivisions or roster entries. Wikipedia is the sole source for 908 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
+Of the **48,112 assessments**, 26,712 concern identity or participation, 9,586 concern command, 1,274 concern people or vessels and 10,540 concern named subdivisions or roster entries. Wikipedia is the sole source for 908 limited claims and 6 illustrative entries. Review coverage measures the work checked. It does not certify every participant, exact position or strength.
 
 ## The Nafziger comparison
 
 | Coverage | Studies | How to use it |
 | --- | ---: | --- |
-| Same action | 168 | A return concerns this engagement or an episode within the study. Check which side, date and echelon it covers. |
+| Same action | 169 | A return concerns this engagement or an episode within the study. Check which side, date and echelon it covers. |
 | Related forces only | 613 | The comparison uses a related army, station, campaign, expedition or adjacent date. It cannot establish attendance by itself. |
 | No matching return located | 143 | No usable match was found in the material screened. The study cites other evidence. New records may change this assessment. |
 

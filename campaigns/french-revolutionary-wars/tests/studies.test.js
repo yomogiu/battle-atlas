@@ -6018,6 +6018,20 @@ test('At Ostrach the restored Jettkofen bridge and the village ford carry differ
   assert.equal(bridgeType(terrain.bridges[7], 17), 'broken');
 });
 
+test('At Stockach the pursuit divides before the grenadiers and cuirassiers reach the plain', () => {
+  const b = studies.get('stockach');
+  const { scenes, places } = b.pack;
+  assert.deepEqual(unit(b, 'cy').pos[6], places.Worndorf);
+  assert(passes(scenes[6].paths.mo, places.Defile));
+  assert(passes(scenes[11].paths.na, places.Hirschlanden));
+  assert(passes(scenes[14].paths.cy, places.Meßkirch));
+  assert(passes(scenes[16].paths.gr, places.Schweingruben));
+  assert.deepEqual(unit(b, 'cu').pos[16], places['Gray Forest']);
+  assert(passes(scenes[19].paths.ei, places.Ederstetten));
+  assert.deepEqual(unit(b, 'ei').pos[19], places['Neuhausen ob Eck']);
+  assert(passes(scenes[22].paths.lt, places['Wahlwies bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {
