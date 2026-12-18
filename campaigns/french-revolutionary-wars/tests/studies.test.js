@@ -6255,6 +6255,20 @@ test('Krabbendam separates the houses from the dike and recalls the second batta
   assert.deepEqual(unit(b, 'mc').pos[8], places['First houses']);
 });
 
+test('Bergen gives the four columns distinct objectives and waits for the repair at Schoorldam', () => {
+  const b = studies.get('bergen');
+  const { scenes, places, terrain } = b.pack;
+  assert.deepEqual(unit(b, 'ab').pos[2], places.Hoorn);
+  assert.deepEqual(unit(b, 'dd').pos[5], places.Warmenhuizen);
+  assert.deepEqual(unit(b, 'es').pos[8], places.Bergen);
+  assert.equal(bridgeType(terrain.bridges[5], 10), 'broken');
+  assert.equal(bridgeType(terrain.bridges[5], 11), 'timber');
+  assert(scenes[11].exit.includes('he') && scenes[11].exit.includes('ze'));
+  assert.deepEqual(unit(b, 'dn').pos[13], places.Oudkarspel);
+  assert.deepEqual(unit(b, 'ab').pos[17], places.Schagen);
+  assert.deepEqual(unit(b, 'ff').pos[17], [131, 60]);
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

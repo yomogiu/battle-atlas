@@ -1980,6 +1980,14 @@ The British had to move men between posts divided by water. The temporary absenc
 
 Abercromby’s dispatch of 11 September provides the names of the defending officers. Fortescue gives the sequence of the battalions. Jomini describes the changes of direction imposed on the attackers. The later September lists disagree on one of Macdonald’s regiments.
 
+### Bergen, 18–20 September 1799
+
+[Four columns between two seas](battles/1799/bergen.json) includes the march to Hoorn, the two attacks on Warmenhuizen, the avenue at Bergen and Pulteney’s capture of the Oudkarspel position. The attack along the coast began before the central columns could cross the ditches. At the canal the three gunboats can pass a broken bridge before the British infantry can cross it.
+
+York reports the capture of Hermann and the wounding and capture of Zherebtsov. Fortescue describes Essen’s escape through the avenue and the subsequent relief of Schoorl. Compare the September returns before assigning a brigade to a particular dune. They disagree over the second division heading, the regiments with Prince William and the allocation of the 11th Light Dragoons.
+
+The order for Abercromby to return and the later order to Pulteney arrive in separate scenes. Fortescue describes the 55th left at Hoorn and the rain during the night march. Jomini puts the start of that retreat on the following morning.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.
