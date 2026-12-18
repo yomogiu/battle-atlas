@@ -1940,6 +1940,14 @@ Follow the construction crews down the bank. The Vienna dispatch gives a boat pa
 
 On the main road Melas had two obstacles. The 106th Line first held the Ritorto canal and then the earthwork at the Adda bridge. Jomini’s printed p. 274 confirms the number, obscured in the searchable text. The defenders started a fire but the bridge survived. At Verderio the account of the surrender distinguishes the request for terms, the agreement in the night and the laying down of arms next morning.
 
+### The Tidone and Trebbia, 17–20 June 1799
+
+[Three days by the Po](battles/1799/trebbia.json) start with the advance from Piacenza against Ott, before the two armies are fully assembled. The report from Vienna dates the battles to 17–19 June and distinguishes the pursuit over the Nure on the 20th. The Johnston plate starts a day later. Macdonald remembered giving orders to avoid the first engagement. Jomini describes a deliberate attempt to catch Ott.
+
+The 8 June return covers Macdonald’s Army of Naples. Victor’s division joined separately. Follow the 97th coming out of Rusca’s line to relieve a Polish battalion. On the other side, the 18 June list assigns Austrian mounted regiments to the Russian columns. Karaczay starts with Bagration, Lobkowitz with Schweikowsky and Levenehr with Förster. The name Rosenberg applies to a commander and to a grenadier regiment in the second echelon.
+
+On 19 June the delay in the centre gave the two wing attacks very different consequences. Bagration went upriver to stop the Poles. When he came back, the failure of Montrichard’s attack had freed troops to help close the gap at Casaliggio. On the Po, Watrin had already advanced nearly to the first day’s battlefield. The replay follows him all the way back before the retreat around Piacenza.
+
 ## Evidence and geography
 
 The [historical map service of Digitaal Vlaanderen](https://geo.api.vlaanderen.be/HISTCART/wms?SERVICE=WMS&REQUEST=GetCapabilities) supplies georeferenced views of the Ferrariskaart (1777). Individual references link to the area consulted. The atlas redraws the relative positions of roads, settlements and channels in its own coordinates. A map from before the war cannot establish which bridge still stood on a particular day.

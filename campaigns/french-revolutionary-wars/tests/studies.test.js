@@ -6191,6 +6191,20 @@ test('The Adda crossings open separately and before the surrender at Verderio', 
   assert.equal(unit(b, 'se').pos[19], null);
 });
 
+test('The Trebbia distinguishes the Tidone, the upper fords and Watrin’s return', () => {
+  const b = studies.get('trebbia');
+  const { scenes, places } = b.pack;
+  assert(passes(scenes[0].paths.po, places.Mottaziana));
+  assert(passes(scenes[5].paths.ba, places.Breno));
+  assert.equal(unit(b, 'ol').pos[6], null);
+  assert.deepEqual(unit(b, 'ol').pos[7], places['Borgo Sant’Antonio']);
+  assert(passes(scenes[9].paths.ro, places['Approach to Rivalta']));
+  assert(passes(scenes[12].paths.po, places.Rivalta));
+  assert(passes(scenes[19].paths.wa, places.Calendasco));
+  assert(passes(scenes[19].paths.wa, places['Lower ford']));
+  assert(passes(scenes[21].paths.ot, places['Nure bridge']));
+});
+
 // The renderer draws channels as strips and land as polygons or ellipses. Sample the
 // actual legs between scene waypoints, including fast crossings between cues.
 function onStrip(x, z, [a, b], [c, d], width) {

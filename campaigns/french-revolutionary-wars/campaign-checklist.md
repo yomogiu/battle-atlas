@@ -112,7 +112,7 @@ This list tracks the remaining campaign objectives after the first 350 studies, 
 - [x] [Muotatal and the withdrawal through Glarus](battles/1799/muotatal.json)
 - [x] [Magnano](battles/1799/magnano.json)
 - [x] [Cassano](battles/1799/cassano.json)
-- [ ] Trebbia
+- [x] [Trebbia](battles/1799/trebbia.json)
 - [ ] Novi
 - [ ] Genola
 - [ ] Landing at Callantsoog

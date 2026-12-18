@@ -2,9 +2,9 @@
 
 [How to read this review](../../../docs/oob-review.md) · [Nafziger inventory](nafziger.json)
 
-The 693 studies contain 34,726 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
+The 694 studies contain 34,839 assessments. Each one covers a particular identity, appearance, command, strength or roster entry. A match to the action can cover only one side or a single phase.
 
-The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 226 appear in the studies below. Choose a study to see the comparison and open its sources.
+The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 229 appear in the studies below. Choose a study to see the comparison and open its sources.
 
 | Year | Studies | Same action | Related forces only | No matching return |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,8 +15,8 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 226 
 | [1796](oob/1796.md) | 164 | 42 | 120 | 2 |
 | [1797](oob/1797.md) | 17 | 2 | 12 | 3 |
 | [1798](oob/1798.md) | 8 | 1 | 3 | 4 |
-| [1799](oob/1799.md) | 15 | 7 | 4 | 4 |
-| **Total** | 693 | 123 | 497 | 73 |
+| [1799](oob/1799.md) | 16 | 8 | 4 | 4 |
+| **Total** | 694 | 124 | 497 | 73 |
 
 ## 1792
 
@@ -729,6 +729,7 @@ The inventory lists 727 catalog records. Of the 697 archived PDFs screened, 226 
 - [Battle of Cassano and the Adda crossings](oob/1799.md#cassano) · 26–29 April 1799
 - [Battle of Winterthur](oob/1799.md#winterthur) · 25–27 May 1799
 - [First Battle of Zürich](oob/1799.md#zurich-first) · 2–6 June 1799
+- [Battle of the Trebbia](oob/1799.md#trebbia) · 17–20 June 1799
 - [Battle of Aboukir](oob/1799.md#aboukir) · 14 July – 2 August 1799
 - [St Gotthard and the Devil’s Bridge](oob/1799.md#gothard) · 24–26 September 1799
 - [Passage of the Linth](oob/1799.md#linth) · 25–26 September 1799
