@@ -411,6 +411,7 @@ Use the attached fictional example as a structural model. Use a unique lowercase
       <div class="runningHead">A military history <i>in</i> maps</div>
       <h1 id="atlasTitle" tabindex="-1" autofocus>Battle Atlas</h1>
       <div class="subtitle">Campaigns by Land &amp; Sea</div>
+      <div class="atlasByline">Created by <a href="https://github.com/yomogiu" target="_blank" rel="author noopener noreferrer" aria-label="yomogiu on GitHub">yomogiu</a></div>
       <figure>
         <a class="lexPlate" href="#lexington/0" aria-label="Open the battle of Lexington Green"></a>
         <figcaption><a href="https://www.loc.gov/item/2015650276/" target="_blank" rel="noopener noreferrer">The Battle of Lexington, April 19, 1775.</a><small>After Amos Doolittle</small></figcaption>
